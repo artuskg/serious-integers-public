@@ -50,3 +50,7 @@
 [inferred] **11. Which converse theorem and which normalization?** Track the twists, root numbers, possible poles, growth in vertical strips and the archimedean parameters actually supplied for Artin or elliptic coefficients. Evidence for Booker in degree two, a holomorphic weight-two converse, a Maass converse at $\nu=0$, or general $\mathrm{GL}_n$ twists would distinguish these predictions. First establish sign and twisted functional equations independently of a modularity conclusion. *Sol P2, spectral comparison 409–481* *(private archive)* *Sol P2, local Habiro 452–554* *(private archive)* · [07-artin-and-converse.md](07-artin-and-converse.md)
 
 See also [00-executive-synthesis.md](00-executive-synthesis.md) · [02-hard-filters-refuted.md](02-hard-filters-refuted.md) · [08-josebrox-repo-audit.md](08-josebrox-repo-audit.md)
+
+## Pass v8 review queue
+
+[read] At the v7 cut, the outstanding reviews are Carbon’s W4-01/02 and Fable’s 14-file deep audit. Full R8 and R9 retain the formal genus and uniform-encoding obligations. [Pass v8 queue](12-stage-b-plan-review.md#pass-v8-queue) · [Gate B #9](../../attacks/wave-05/gateb_lean_audit_w5_05_07_08_astra.md#L61-L72)

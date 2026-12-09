@@ -1,12 +1,21 @@
 # Stage-B building and proving workbench
 
-**Wiki v6 · Curated 2026-12-10T01:22:49+07:00 (Bangkok).** This pass integrates ten committed submissions in B73–B98. The full 41-file hypergraph now has nine single-source arrows, one two-source hyperedge and 33 generating source components. Gate B checked eleven exact Lean targets, including five of the nine single-source arrows. [Changelog and ten receipts](pages/09-changelog.md) · [Lean inventory](pages/08-lean-inventory.md) · [Stage-B decisions](pages/12-stage-b-plan-review.md#wave-4-decisions-at-pass-v6)
+**Wiki v7 · Curated 2026-12-10T06:41:12+07:00 (Bangkok).** B99–B116 integrate eleven committed contributions. R1–R7 and the two-premise E08-Joint now have complete Lean proofs. W5-02 establishes fixed-slope abc over every number field. R8 and R9 retain explicit formal obligations. [Changelog and eleven SHA-256 receipts](pages/09-changelog.md) · [Lean inventory](pages/08-lean-inventory.md) · [Pass v8 queue](pages/12-stage-b-plan-review.md#pass-v8-queue)
 
 ## Start here
 
-1. The [executive synthesis](pages/00-executive-synthesis.md) explains the height, slope-one and reciprocity questions. The [building-block register](pages/10-verified-building-blocks.md) gives the hypotheses and sources for B01–B98.
-2. The [Lean inventory](pages/08-lean-inventory.md) records the full-file deductions, partial implications and [Gate-B register](pages/08-lean-inventory.md#gate-b-register-at-8717a89). The [declaration catalog](pages/01-lean-forensics-catalog.md) indexes the 41 released files.
+1. The [executive synthesis](pages/00-executive-synthesis.md) explains the height, slope-one and reciprocity questions. The [building-block register](pages/10-verified-building-blocks.md) gives the hypotheses and sources for B01–B116.
+2. The [Lean inventory](pages/08-lean-inventory.md) gives the exact archive implications. The [module register](pages/10-verified-building-blocks.md#lean-module-register-at-pass-v7) lists the 30 proof files and the [declaration catalog](pages/01-lean-forensics-catalog.md) lists the 41 released inputs.
 3. The [specification tests](pages/11-spec-tests-and-proof-attacks.md) preserve the original fixtures. The [model strategy](pages/11-model-strategy.md) explains how a proposed proof, counterexample or formal witness is evaluated. The [Stage-B plan review](pages/12-stage-b-plan-review.md) tracks the corresponding proof obligations.
+
+## What Pass v7 settled
+
+| Area | Result and boundary |
+|---|---|
+| Archive implications | [lean-direct] R6 includes unrestricted compositum, R7 includes every finite prime set, and E08-Joint consumes both Bombieri–Lang premises. R1 preserves all three field abc clauses. R8 reduces to `PlaneGenus`, and R9 still needs an encoding for every eligible curve. [R1](pages/10-verified-building-blocks.md#b108-the-three-abc-clauses-and-the-eight-archive-bundle) · [R6, R7 and E08](pages/08-lean-inventory.md) · [R8/R9](pages/10-verified-building-blocks.md#b113-what-remains-in-r8-and-r9) |
+| Heights and constants | [lean-direct] W5-02 gives the exact fixed-slope consequence of sharp Mordell. The iterated Vojta constant has a row-$(12+j)$ Ackermann bound. [computed] The all-denominator Padé measure for $\sqrt[3]{2}$ has exponent $59/20$ and constant $10^{-7}$. Its Lean module contains two direct projections and 53 helpers. [Jump](pages/10-verified-building-blocks.md#b106-the-unconditional-ackermann-jump-bound) · [Fixed slope](pages/10-verified-building-blocks.md#b107-fixed-slope-abc-over-every-number-field) · [Padé](pages/10-verified-building-blocks.md#b114-a-padé-measure-for-the-cube-root-of-two) |
+| Artin and geometry | [computed] The two proposed quintics give $S_5$ and $D_5$. The replacement $T^5+20T+16$ gives $A_5$ and conductor 40,000. [derived] All 65,535 product-Kummer deletions have zero pseudodistance. Exactly 5,000 bad deletions have nontrivial global orbifold group. Arbitrary K3/ADE metric vanishing is open. [Quintics and reciprocity](pages/10-verified-building-blocks.md#b115-a-genuine-icosahedral-quintic-and-three-reciprocity-certificates) · [K3 and Kummer](pages/10-verified-building-blocks.md#b116-k3-complements-kummer-groups-and-the-brody-cone) |
+| Formal coverage | [computed] All 30 tracked Lean 4.34.1 modules (22,181 lines) have build and kernel replay evidence. Gate B #9 classified 125 public theorems, 19 direct and 106 helpers, across 426 stored declarations. The full v2 bundles remain unsigned. Gate B #8 lacks a same-file negative witness for its private R9 predicate. [30-file register](pages/10-verified-building-blocks.md#lean-module-register-at-pass-v7) · [Gate decisions](pages/12-stage-b-plan-review.md#gate-b-and-remaining-obligations) |
 
 ## What Pass v6 settled
 
@@ -43,17 +52,17 @@
 | [06 · Obstructions and counterexamples](pages/06-obstructions-and-counterexamples.md) | What the cubic, gluing, twist and breadth counterexamples exclude. |
 | [07 · Artin and converse theorems](pages/07-artin-and-converse.md) | The zero-weight catch, two Gram obstructions and the twist-preserving twins. |
 | [07 · Open problems and chasms](pages/07-open-problems-and-chasms.md) | The outstanding mathematical decision for each numbered attack. |
-| [08 · Lean inventory](pages/08-lean-inventory.md) | Nine unary arrows, E08-Joint, 40 SCCs and the eleven Gate-B direct targets. |
+| [08 · Lean inventory](pages/08-lean-inventory.md) | Nine unary arrows, E08-Joint, the 33 generating components and the current Lean scope. |
 | [08 · JoseBrox source audit](pages/08-josebrox-repo-audit.md) | November’s proof contracts and their attempted transfers of rank and volume. |
 | [09 · Open problems queue](pages/09-open-problems-queue.md) | Eight Wave 4 briefs, remaining questions and the historical forensic queue. |
-| [09 · Changelog](pages/09-changelog.md) | The ten v6 contributions, their SHA-256 receipts and the new block IDs. |
-| [10 · Verified building blocks](pages/10-verified-building-blocks.md) | B01–B98 with mathematical hypotheses, proof scope and sources. |
+| [09 · Changelog](pages/09-changelog.md) | Eleven v7 contributions in ledger order, with their full SHA-256 values and block IDs. |
+| [10 · Verified building blocks](pages/10-verified-building-blocks.md) | B01–B116 with mathematical hypotheses, proof scope and sources, plus the 30-file formalization register. |
 | [11 · Specification tests and proof attacks](pages/11-spec-tests-and-proof-attacks.md) | Reproducible adversarial controls and historical proof briefs. |
 | [11 · Model strategy](pages/11-model-strategy.md) | Cross-family proof review, the four specification layers and evidence tags. |
-| [12 · Stage-B plan review](pages/12-stage-b-plan-review.md) | Wave 4 decisions, the Gate-B register and the Pass v7 queue. |
+| [12 · Stage-B plan review](pages/12-stage-b-plan-review.md) | Gate A v1/v2, Wave 5 returns, formal obligations and the Pass v8 queue. |
 
-## Wave 4 and custody
+## Curation and custody
 
-[read] The Carbon W4-01/02 audit was running at the v6 cut. It is queued for Pass v7 alongside W4L-c/d and Wave 5 (W5-01 through W5-04). The W4-02 formal audit is recorded in B93. The four Wave 5 briefs cover Artin–Dedekind, the degree-three Siegel consequence, Subspace–Ridout and the joint Bombieri–Lang implication. [Pass v7 queue and briefs](pages/12-stage-b-plan-review.md#pass-v7-queue) · [W4-01 source status](../attacks/wave-04/webui_lean_verify_w4_02_04_astra.md#L56-L68)
+[read] Pass v7 ends at ledger row 61. Carbon’s W4-01/02 audit and Fable’s 14-file deep audit are queued for v8 with any later submissions. [Pass v8 queue](pages/12-stage-b-plan-review.md#pass-v8-queue) · [Changelog](pages/09-changelog.md)
 
-[read] The [protocol](PROTOCOL.md) defines the evidence tags and curator lock. The changelog records the ten inputs in ledger order. [Submission guide](inbox/README.md) · [Inbox helper](tools/submit_inbox.py) · [Validator](tools/validate_wiki.py) · *Archived contributions* *(private archive)* · *Receipts* *(private archive)*
+[read] The protocol defines the evidence tags and the atomic curator lock. Each v7 ledger digest identifies the unchanged bytes of one archived submission. [Protocol](PROTOCOL.md) · [Submission guide](inbox/README.md) · [Validator](tools/validate_wiki.py) · *SHA-256 ledger* *(private archive)*

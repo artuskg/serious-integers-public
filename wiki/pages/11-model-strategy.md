@@ -20,4 +20,4 @@
 
 ## Next mathematical decisions
 
-[read] **Pass v7.** Carbon’s W4-01/02 audit was running when this ten-entry manifest was frozen. W4L-c/d and W5-01 through W5-04 are queued alongside it. Wave 5 asks for direct proofs of R6, the degree-three Siegel consequence, R7 and E08-Joint. The W4-01 source receipt, a mathematical proof and a kernel-checked arrow each carry their own evidential weight. [Pass v7 queue](12-stage-b-plan-review.md#pass-v7-queue) · [W4-01 source status](../../attacks/wave-04/webui_lean_verify_w4_02_04_astra.md#L56-L60) · [Wave 5 briefs](../../attacks/wave-05/web_ui_prompts/)
+[read] **Pass v8.** The v7 manifest records the R6, W5-02, R7 and E08-Joint returns, the W4L reviews and both Wave 5 Gate-A red-team passes. The coordinator reserved Carbon’s W4-01/02 audit and Fable’s 14-file deep audit for the next cut. [Pass v8 queue](12-stage-b-plan-review.md#pass-v8-queue) · *Full receipts* *(private archive)* · [Theorem-level verdicts](../../attacks/wave-05/gateb_lean_audit_w5_05_07_08_astra.md#L74-L90)

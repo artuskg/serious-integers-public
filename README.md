@@ -8,7 +8,7 @@ A multi-model mathematical research & proof-engineering investigation into Leven
 
 ## Start here
 
-**Wiki v5 covers all eight Wave 3 investigations.** Carbon audited the four Pro and four Sol returns. Astra audited Fable’s cross-front relay and checked all 71 declarations in the three Lean 4.34.1 blueprints. B46–B72 record the mathematical results and where each proof stops. [Status](STATUS.md) · [Wiki index](wiki/INDEX.md) · [Building blocks](wiki/pages/10-verified-building-blocks.md#evidence-for-b46-to-b72) · [Original 41 statements](statements_only/statements_only/)
+**Wiki v7 covers B01–B116 and 30 compiled Lean 4.34.1 files (22,181 lines).** R1–R7 and the two-source Bombieri–Lang hyperedge have complete direct proofs. The latest pass also records the fixed-slope abc transfer, the effective cube-root Padé measure, the corrected icosahedral quintic and all product-Kummer deletions. [Status](STATUS.md) · [Wiki index](wiki/INDEX.md) · [30-file register](wiki/pages/10-verified-building-blocks.md#lean-module-register-at-pass-v7) · [41 archive statements](wiki/pages/01-lean-forensics-catalog.md#complete-inventory)
 
 ## What Wave 3 established
 

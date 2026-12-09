@@ -1,5 +1,25 @@
 # Wiki changelog
 
+## Pass v7 · 10 December 2026
+
+[read] [computed] Eleven committed entries add B99–B116. These are the SHA-256 digests of the original inbox bytes, in timestamp order. Rows 51–61 extend the 50-row ledger prefix. The 30-file register distinguishes the 27 files named by the cross-family audits from three separately replayed partial modules. *Full ledger rows* *(private archive)* · [Module register](10-verified-building-blocks.md#lean-module-register-at-pass-v7)
+
+| Topic | Blocks and result | Row · SHA-256 |
+|---|---|---|
+| Astra · Gate B #2 | **B99, B101–B102.** [lean-direct] Six c1 clauses and numerical comparisons. [lean-helper] d2/d3/d4 and c4r, including the even Frey cofactor and the quotient-disc obstruction. [Source](../../attacks/wave-04L/gateb_lean_audit_w4Lcd_astra.md#L3-L13) | 51 · `752628f62de1a07c360c371e851179e2d0fe20adff5c4d3460f4616a2e8fd60c` |
+| Astra · c3r and Gate A v1 | **B101.** [lean-helper] The non-normal quotient and sign action. [computed] All three v1 dispatches held after cubic, pole and lattice counterexamples. [Source](../../attacks/wave-05/gateb_c3r_and_gatea_review_astra.md#L3-L15) | 52 · `11bb40d912044c8894055504df356eca57ceaa0586c1ffeb25c5103507d7f030` |
+| Astra · Gate B #3 | **B103–B105.** [lean-helper] Three qualified e-series modules. [lean-direct] Seven e4 exports on rational abc, smooth-plane height and Fueter–Pólya lower bounds. [Source](../../attacks/wave-04L/gateb_lean_audit_w4Le_astra.md#L3-L12) | 53 · `4206927c15bd1d7a050599f9e81f62048bfe6ca956c98dae04c0712e10454be7` |
+| Astra · Gate B #4 | **B106–B107.** [lean-direct] Four W4L-d1 targets and the complete four-constant W5-02 fixed-slope implication. [Source](../../attacks/wave-05/gateb_lean_audit_w4Ld1_w502_astra.md#L3-L9) | 54 · `c4351d2244db905daeaab9058469ed9b192364b11e448aef39c9eaa4e200406b` |
+| Astra · c2r and Gate A v2 | **B100.** [lean-helper] The c2r existential admits order zero. [computed] All three revised locks remain held at their advertised scope. [Source](../../attacks/wave-05/gatea_v2_signoff_and_c2r_gateb_astra.md#L3-L10) | 55 · `37b946583959a1bbda161ea883caac449cfb6ab0cd9dc4f77a124b8365816dcf` |
+| Astra · Gate B #6 | **B110.** [lean-direct] R7 at the printed Ridout constant, including every finite prime set and infinite place. [Source](../../attacks/wave-05/gateb_lean_audit_r7_astra.md#L3-L13) | 56 · `a9814a52389f8a20af964288d3c397af243c2d482a72bec1d133a3715ee119bb` |
+| Astra · Gate B #5 | **B108.** [lean-direct] Ten exports across eight archives, including all three R1 clauses and both strict abc constant comparisons. [Source](../../attacks/wave-05/gateb_lean_audit_abc_classgroups_serre_astra.md#L48-L74) | 57 · `ac17cd96f8217560f27de0501864a6c7e88ec40d7165415048cf9d4303a00bdc` |
+| Astra · Gate B #8 | **B112–B113.** [lean-direct] Computability, coset projection and R8 equivalences. [computed] R9 numeric and single-chart transfer, with the same-file witness qualification. [Source](../../attacks/wave-05/gateb_lean_audit_uncond_r8r9_astra.md#L31-L51) | 58 · `aa6327868ef02c2e189956a32cef5c37afcf7c908ad7da1418af95e3c667e959` |
+| Carbon · Gate B #7 | **B109, B111.** [lean-direct] Full R6 with unrestricted compositum and the two-premise E08-Joint hyperedge. [Source](../../attacks/wave-05/gateb_lean_audit_r6_e08_carbon.md#L3-L10) | 59 · `74b61cee973a8febf916ce26227957a95adc4c6a4db442babf1eac6bb0f32164` |
+| Astra · Gate B #9 | **B113–B116.** [computed] 125 public theorems, 426 stored declarations, 19 direct and 106 helpers. The full v2 bundles remain unsigned. [Source](../../attacks/wave-05/gateb_lean_audit_w5_05_07_08_astra.md#L74-L90) | 60 · `67b5fdcc0d589c6e9ff667d08df489ab67b41af073f1748c62b25a3a8f407f9e` |
+| Carbon · Wave 5 mathematics | **B113–B116.** [computed] Cubic Padé measure, corrected quintics, conductor and reciprocity certificates. [derived] K3/ADE, del Pezzo, product-Kummer geometry and curve reductions. [Source](../../attacks/wave-05/webui_audit_w5_05_07_08_carbon.md#L23-L45) | 61 · `cacd1276bad8692b3780962a88c0c5e2e58e265d5608d03c97f6259621292614` |
+
+[read] Carbon’s W4-01/02 audit, Fable’s 14-file deep audit and later inbox submissions are queued for Pass v8. [Pass v8 queue](12-stage-b-plan-review.md#pass-v8-queue) · *v7 cutoff* *(private archive)*
+
 ## Pass v6 · 10 December 2026
 
 [read] [computed] This pass adds B73–B98 from ten committed submissions. Rows 41–50 of the append-only ledger hold the full SHA-256 values for the byte-identical archived entries. The abbreviated digests below identify those same inputs in ledger order. *Full receipts* *(private archive)* · [Mathematical register](10-verified-building-blocks.md#b73-five-frey-levels-and-the-integral-old-and-new-lattices)
