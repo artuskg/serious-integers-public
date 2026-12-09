@@ -21,10 +21,10 @@ PAGES = tuple(s + ".md" for s in (
     "06-hyperbolicity-and-H2", "07-artin-and-converse", "08-josebrox-repo-audit",
     "09-open-problems-queue", "10-verified-building-blocks", "11-spec-tests-and-proof-attacks",
 ))
-LEVELS = {"read", "computed", "derived", "inferred", "conjecture"}
+LEVELS = {"read", "computed", "derived", "inferred", "conjecture", "lean-direct", "lean-helper"}
 TYPES = {"new_theorem", "verification", "refutation", "correction",
          "open_question", "credence_update", "repo_mining"}
-TAG = re.compile(r"\[(read|computed|derived|inferred|conjecture)\]")
+TAG = re.compile(r"\[(read|computed|derived|inferred|conjecture|lean-direct|lean-helper)\]")
 LINK = re.compile(r"\[[^\]\n]*\]\(\s*(?:<([^>\n]+)>|([^\s)]+))(?:\s+[\"'][^\n]*?[\"'])?\s*\)")
 
 

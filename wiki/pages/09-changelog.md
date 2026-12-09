@@ -1,0 +1,20 @@
+# Wiki changelog
+
+## Pass v6 · 10 December 2026
+
+[read] [computed] This pass adds B73–B98 from ten committed submissions. Rows 41–50 of the append-only ledger hold the full SHA-256 values for the byte-identical archived entries. The abbreviated digests below identify those same inputs in ledger order. *Full receipts* *(private archive)* · [Mathematical register](10-verified-building-blocks.md#b73-five-frey-levels-and-the-integral-old-and-new-lattices)
+
+| Topic | Integrated result | Blocks | Receipt · SHA-256 prefix |
+|---|---|---|---|
+| Brief 1 · Carbon | [read] Five topological pairings, the old/new lattices at 32766 and the two companion orbits. [Source](../../attacks/wave-02/brief1_frey_dyadic_carbon.md#L24-L77) | [B73–B75](10-verified-building-blocks.md#b73-five-frey-levels-and-the-integral-old-and-new-lattices) | 41 · `2f531b458a2e6081` |
+| Brief 1 · Astra | [read] The ramified Tate comparison, the 3/96/288 separators and the stabilized 2-old congruence. [Source](../../attacks/wave-02/brief1_frey_dyadic_carbon.md#L98-L145) | [B73–B75](10-verified-building-blocks.md#b74-the-rational-companion-and-the-three-signed-separators) | 42 · `3182c20c56949738` |
+| W4-08 · Sol and Carbon | [read] R8 and R9, 33 generating components, the jump atlas, two integer clauses and the PMCD optimizer. [Source](../../attacks/wave-04/webui_audit_w4_08_carbon.md#L105-L133) | [B76–B81](10-verified-building-blocks.md#b76-the-reverse-mordell-arrow) | 43 · `461fe0bc11e18000` |
+| W4-02/03/04 · Astra | [read] The clearing denominator, finite-weight counterexample and single-factor Dedekind test. W4-01 had a source receipt only. [Source](../../attacks/wave-04/webui_lean_verify_w4_02_04_astra.md#L56-L68) | [B93](10-verified-building-blocks.md#b93-what-the-six-wave-4-blueprints-establish) | 44 · `ae2b5d69298e992b` |
+| W4-05/06/07 · Astra | [read] The precise Lean hypotheses behind the cubic, scalar-envelope and smooth-point results. [Source](../../attacks/wave-04/webui_lean_verify_w4_05_07_astra.md#L45-L95) | [B93](10-verified-building-blocks.md#b93-what-the-six-wave-4-blueprints-establish) | 45 · `49ac03d8de2a73a7` |
+| W4-03/04 · Carbon | [read] Restricted GL₃ converse, ramified cubic qualification, Selberg and ERH thresholds, and three principal ideals. [Source](../../attacks/wave-04/webui_audit_w4_03_04_carbon.md#L59-L92) | [B82–B84](10-verified-building-blocks.md#b82-the-restricted-gl₃-converse-threshold) | 46 · `5d97884ce9074436` |
+| W4-07 · Carbon | [read] Projective zero-distance partners, the compact quotient counterexample and all Kummer deletions. [Source](../../attacks/wave-04/webui_audit_w4_07_carbon.md#L111-L136) | [B90–B92](10-verified-building-blocks.md#b90-compact-projective-site-closure-and-the-quintic-fibers) | 47 · `2c3d5d066eb26f90` |
+| W4-05/06 · Carbon | [read] Halley contact, the rank-208 obstruction, both irrationality measures, conservation and zero-cover fixed-slope abc. [Source](../../attacks/wave-04/webui_audit_w4_05_06_carbon.md#L150-L172) | [B85–B89](10-verified-building-blocks.md#b85-halley-contact-and-the-cost-of-a-rational-orbit) | 48 · `f068fe8cbfd3b470` |
+| W4L-02 · Pro and local harness | [lean-direct] Initial direct R3 and R5 proofs against unchanged archives. [Source](../../attacks/lean_direct/DirectArrow_Szpiro_UnifMordell.lean#L240-L250) | [B94](10-verified-building-blocks.md#b94-direct-sharp-szpiro-and-uniform-mordell-arrows) | 49 · `9ec2367fd5905970` |
+| W4L-b · Astra Gate B | [lean-direct] [lean-helper] Eleven exact direct targets, 22 helper theorems and the explicit counterexample to uniqueness of worst PMCD capacities. [Source](../../attacks/wave-04L/gateb_lean_audit_w4Lb_astra.md#L206-L224) | [B80, B94–B98](10-verified-building-blocks.md#b98-the-wave34-arithmetic-helpers-and-their-witnesses) | 50 · `50f7285268a8546a` |
+
+[read] At this cut the Carbon W4-01/02 audit was still running. It is queued for Pass v7 with W4L-c/d and Wave 5, W5-01 through W5-04. [Pass v7 queue](12-stage-b-plan-review.md#pass-v7-queue) · [Earlier W4-01 receipt and W4-02 formal scope](../../attacks/wave-04/webui_lean_verify_w4_02_04_astra.md#L56-L68)

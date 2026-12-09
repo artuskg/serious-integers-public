@@ -31,7 +31,7 @@ wiki/
    timestamp: "YYYY-MM-DDTHH:MM:SS+07:00"
    target_pages: ["04-q-habiro-jets.md", "09-open-problems-queue.md"]
    claim_type: "new_theorem | verification | refutation | correction | open_question | credence_update | repo_mining"
-   evidence_level: "read | computed | derived | inferred | conjecture"
+   evidence_level: "read | computed | derived | inferred | conjecture | lean-direct | lean-helper"
    sources:
      - "/abs/path/to/file#L10-L40"
    ---
@@ -54,4 +54,10 @@ wiki/
 4. **Strict Epistemic & Safety Rules:**
    - **NEVER** modify `statements_only/statements_only/` or `<local-path>`.
    - **Fixed working premise:** Assume Alpöge's 41 Lean statements are mathematically sound; be ruthless about gaps, bugs, or dead ends in *our* candidate reconstructions.
-   - **Provenance first:** Every mathematical claim in `wiki/pages/*.md` must carry both an evidence tag (`[read]`/`[computed]`/`[derived]`/`[inferred]`/`[conjecture]`) and a source pointer.
+   - **Provenance first:** Every mathematical claim in `wiki/pages/*.md` must carry both an evidence tag (`[read]`/`[computed]`/`[derived]`/`[inferred]`/`[conjecture]`/`[lean-direct]`/`[lean-helper]`) and a source pointer.
+
+5. **4-Layer Formal Specification Integrity Protocol (User-Approved 2026-12-09):**
+   - **Direct Archive Anchoring:** Any formal Lean 4.34.1 theorem claiming a consequence of or implication between archived statements must `import` the exact unmodified `statements_only/statements_only/*.lean` module(s) and match the verbatim `Statement` type (never referencing `*.statement` `sorry` placeholders).
+   - **Mandatory Non-Vacuity & Falsifiability Witnesses:** Every custom `.lean` blueprint introducing new structures or predicates must prove both `exists_nontrivial_satisfier` (positive nontrivial instance) and `exists_counterexample_without_key_hyp` (bad instance refuting the predicate when the key hypothesis is dropped) in the same file.
+   - **Two-Gate Cross-Family Spec Review:** (Gate A) For new non-archive Lean targets, a different model family from the prover freezes a signature-only `.lean` stub before dispatch. (Gate B) Post-compile review splits Lean compilation + `#print axioms` + scratch vacuity attacks (Astra 6.2 max) from Math-to-Lean specification alignment (Carbon) and core-wall circularity review (Fable).
+   - **Explicit Wiki Formal Tags:** Curator passes MUST distinguish **`[lean-direct]`** (compiles unchanged against unmodified `statements_only` imports or a Gate-A locked stub, `#print axioms` clean, Gate-B passed) from **`[lean-helper]`** (compiles cleanly on standalone helper structures, with the prose/Python bridge audited cross-family). See `tools/spec_integrity_checklist.md`.

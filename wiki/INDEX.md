@@ -1,13 +1,23 @@
 # Stage-B building and proving workbench
 
-**Wiki v5 · Curated 2026-12-09T20:29:50+07:00 (Bangkok).** This pass integrates eight Wave 3 contributions covering W3-01–08, Fable’s cross-front relay, Astra’s audit of Fable and three formal audits. B46–B72 continue the numbered register. The 41 released propositions remain the specification for each proposed deduction. [Investigation status](../STATUS.md) · [Building blocks](pages/10-verified-building-blocks.md) · *Merge log* *(private archive)*
+**Wiki v6 · Curated 2026-12-10T01:22:49+07:00 (Bangkok).** This pass integrates ten committed submissions in B73–B98. The full 41-file hypergraph now has nine single-source arrows, one two-source hyperedge and 33 generating source components. Gate B checked eleven exact Lean targets, including five of the nine single-source arrows. [Changelog and ten receipts](pages/09-changelog.md) · [Lean inventory](pages/08-lean-inventory.md) · [Stage-B decisions](pages/12-stage-b-plan-review.md#wave-4-decisions-at-pass-v6)
 
 ## Start here
 
-1. [Executive synthesis](pages/00-executive-synthesis.md) explains the multi-scale height, slope-one and reciprocity mechanisms and the evidence linking them.
-2. [Verified building blocks](pages/10-verified-building-blocks.md) gives B01–B72 with proof scope and sources. [B46–B51 · heights](pages/10-verified-building-blocks.md#b46-polynomial-abc-from-moving-finite-places) · [B52–B59 · integral gluing](pages/10-verified-building-blocks.md#b52-good-and-bad-hecke-operators-at-level-42) · [B60–B62 · Artin](pages/10-verified-building-blocks.md#b60-two-obstructions-to-target-3d) · [B63–B72 · geometry, expansion, torsion and the DAG](pages/10-verified-building-blocks.md#b63-total-contact-at-level-seven)
-3. [Lean inventory](pages/08-lean-inventory.md) distinguishes the seven single-source arrows, the full-file two-source hyperedge, and the restricted Subspace and ERH consequences. The [declaration catalog](pages/01-lean-forensics-catalog.md) covers all 41 files.
-4. [Ten specification tests and eight Stage-B attacks](pages/11-spec-tests-and-proof-attacks.md) retain the original fixtures and the newer adversarial controls. The [Stage-B plan review](pages/12-stage-b-plan-review.md) gives the Wave 3 outcomes and the eight Wave 4 briefs.
+1. The [executive synthesis](pages/00-executive-synthesis.md) explains the height, slope-one and reciprocity questions. The [building-block register](pages/10-verified-building-blocks.md) gives the hypotheses and sources for B01–B98.
+2. The [Lean inventory](pages/08-lean-inventory.md) records the full-file deductions, partial implications and [Gate-B register](pages/08-lean-inventory.md#gate-b-register-at-8717a89). The [declaration catalog](pages/01-lean-forensics-catalog.md) indexes the 41 released files.
+3. The [specification tests](pages/11-spec-tests-and-proof-attacks.md) preserve the original fixtures. The [model strategy](pages/11-model-strategy.md) explains how a proposed proof, counterexample or formal witness is evaluated. The [Stage-B plan review](pages/12-stage-b-plan-review.md) tracks the corresponding proof obligations.
+
+## What Pass v6 settled
+
+| Blocks | Result | Boundary |
+|---|---|---|
+| [B73–B75 · Frey companions](pages/10-verified-building-blocks.md#b73-five-frey-levels-and-the-integral-old-and-new-lattices) | [computed] At level 32766 the rational companion is `32766j1` with degree 37440. The separate and joint signed denominators are 3, 96 and 288. The $W_2=-1$ stabilization of `16383.2.a.g` supplies the old factor 5. | The five optimal fixtures determine their individual lattices. An infinite-family modular-degree bound remains open. |
+| [B76–B81 · full graph and pruning](pages/10-verified-building-blocks.md#b76-the-reverse-mordell-arrow) | [derived] R2 and R8 give the single two-file SCC. R9 enters uniform Mordell count. E08-Joint leaves 33 generating sources among 40 components. The constant atlas includes $J^{24}$. | The Fueter–Pólya reverse transfer is constants-blocked. For PMCD, $(4,1)$ and $(3,2)$ both attain the worst minimum 5 at retained mass 3. [Counterexample](pages/10-verified-building-blocks.md#b80-pruned-fiber-energy-and-the-nonunique-worst-capacities) |
+| [B82–B84 · reciprocity](pages/10-verified-building-blocks.md#b82-the-restricted-gl₃-converse-threshold) | [derived] The restricted $\mathrm{GL}_3$ converse separates B62’s relative twist condition from absolute holomorphy with compatible functional equations. Three principal ideals in $F_{12}$ distinguish the historical flips without GRH. | Absolute holomorphy for the genuine shifted twists remains the missing analytic input. |
+| [B85–B89 · heights](pages/10-verified-building-blocks.md#b85-halley-contact-and-the-cost-of-a-rational-orbit) | [derived] [computed] The Halley carriers have contact 13 and degrees 51 and 63. At bidegree $(15,12)$ the maximum index is $13/15$. Tame conservation tracks the radical and different exactly. The degree-three Siegel transfer gives fixed-slope abc over every number field with zero cover. | The zero-cover proof uses the archived Siegel premise. A family of slopes approaching one remains open. [Exact constants](pages/10-verified-building-blocks.md#b89-fixed-slope-abc-over-every-number-field-with-zero-cover) |
+| [B90–B92 · projective geometry](pages/10-verified-building-blocks.md#b90-compact-projective-site-closure-and-the-quintic-fibers) | [derived] Compact non-general-type projective `Site` witnesses have $W_{\rm reg}\subseteq\mathcal Z(W)$ modulo Qin–Tian. Every smooth quintic and every finite Dwork fiber has pointwise zero-distance partners. Zhang gives a second smooth Calabi–Yau route. | The compact quotient counterexample rules out disc surgery. All 65,535 Kummer deletions are covered. General non-affine K3/Enriques ADE complements remain open. |
+| [B93–B98 · formal scope](pages/10-verified-building-blocks.md#b93-what-the-six-wave-4-blueprints-establish) | [computed] Six Wave 4 blueprints have individual axiom audits. At `8717a89` four [lean-direct] modules prove eleven exact targets and one [lean-helper] module proves 22 arithmetic statements. | The full reverse Mordell genus step, the two-sided nine-tower Fueter estimate, global conservation and geometric applications retain their separate mathematical proofs. [Gate-B witnesses and targets](pages/12-stage-b-plan-review.md#gate-b-decision-at-8717a89) |
 
 ## What Wave 3 settled
 
@@ -21,7 +31,7 @@
 
 ## Topic pages
 
-| Page | Scope at v5 |
+| Page | Scope |
 |---|---|
 | [01 · Lean forensics catalog](pages/01-lean-forensics-catalog.md) | Released declarations, their parameters and the numerical spine. |
 | [02 · Hard filters and refutations](pages/02-hard-filters-refuted.md) | Counterexamples, obstructed hypotheses and surviving routes. |
@@ -33,12 +43,17 @@
 | [06 · Obstructions and counterexamples](pages/06-obstructions-and-counterexamples.md) | What the cubic, gluing, twist and breadth counterexamples exclude. |
 | [07 · Artin and converse theorems](pages/07-artin-and-converse.md) | The zero-weight catch, two Gram obstructions and the twist-preserving twins. |
 | [07 · Open problems and chasms](pages/07-open-problems-and-chasms.md) | The outstanding mathematical decision for each numbered attack. |
-| [08 · Lean inventory](pages/08-lean-inventory.md) | Seven unary arrows, E08-Joint, restricted consequences and formal coverage. |
+| [08 · Lean inventory](pages/08-lean-inventory.md) | Nine unary arrows, E08-Joint, 40 SCCs and the eleven Gate-B direct targets. |
 | [08 · JoseBrox source audit](pages/08-josebrox-repo-audit.md) | November’s proof contracts and their attempted transfers of rank and volume. |
 | [09 · Open problems queue](pages/09-open-problems-queue.md) | Eight Wave 4 briefs, remaining questions and the historical forensic queue. |
+| [09 · Changelog](pages/09-changelog.md) | The ten v6 contributions, their SHA-256 receipts and the new block IDs. |
+| [10 · Verified building blocks](pages/10-verified-building-blocks.md) | B01–B98 with mathematical hypotheses, proof scope and sources. |
+| [11 · Specification tests and proof attacks](pages/11-spec-tests-and-proof-attacks.md) | Reproducible adversarial controls and historical proof briefs. |
+| [11 · Model strategy](pages/11-model-strategy.md) | Cross-family proof review, the four specification layers and evidence tags. |
+| [12 · Stage-B plan review](pages/12-stage-b-plan-review.md) | Wave 4 decisions, the Gate-B register and the Pass v7 queue. |
 
 ## Wave 4 and custody
 
-[read] The Pro pairs W4-01/02 and W4-03/04 test toric spread and the Artin sign from constructive and obstructive directions. Pro W4-05/06/07 address asymmetric cubic estimates, a Subspace-to-slope-one cover and K3–ADE/algebraic CY3s. Sol Extra High W4-08 tests the full-file graph and pruned pair energies. [Eight linked briefs and exact targets](pages/12-stage-b-plan-review.md#wave-4-proof-obligations)
+[read] The Carbon W4-01/02 audit was running at the v6 cut. It is queued for Pass v7 alongside W4L-c/d and Wave 5 (W5-01 through W5-04). The W4-02 formal audit is recorded in B93. The four Wave 5 briefs cover Artin–Dedekind, the degree-three Siegel consequence, Subspace–Ridout and the joint Bombieri–Lang implication. [Pass v7 queue and briefs](pages/12-stage-b-plan-review.md#pass-v7-queue) · [W4-01 source status](../attacks/wave-04/webui_lean_verify_w4_02_04_astra.md#L56-L68)
 
-[read] [computed] Carbon audited all eight Web-UI returns, Fable supplied the joint relay, and Astra audited the relay and the three Lean 4.34.1 blueprints. Their 22, 23 and 26 checked declarations use standard axioms only. W3-03 emitted one style warning. Evidence tags distinguish a source reading, finite computation, deduction, inference and conjecture. Only a mathematical contradiction, counterexample or proved obstruction rules out a candidate architecture. [Audit record](pages/10-verified-building-blocks.md#evidence-for-b46-to-b72) · [Protocol](PROTOCOL.md) · [Submission guide](inbox/README.md) · [Inbox helper](tools/submit_inbox.py) · [Validator](tools/validate_wiki.py) · *Archived contributions* *(private archive)* · *Receipts* *(private archive)*
+[read] The [protocol](PROTOCOL.md) defines the evidence tags and curator lock. The changelog records the ten inputs in ledger order. [Submission guide](inbox/README.md) · [Inbox helper](tools/submit_inbox.py) · [Validator](tools/validate_wiki.py) · *Archived contributions* *(private archive)* · *Receipts* *(private archive)*
