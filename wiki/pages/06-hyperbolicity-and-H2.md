@@ -2,11 +2,11 @@
 
 ## Workbench Summary
 
-> **What Works** · [derived] Appending $\theta$ to normalized projective coordinates costs exactly one slot, giving the projective $+6$ budget. Separately the arithmetic Lang statements imply algebraic degeneracy of low-genus images over $\mathbb C$ by either spreading or a direct self-map argument. *Astra R3 51–57* *(private archive)* *Astra on Fable, 04:22 50–56* *(private archive)*
+> **Proved cases** · [derived] A size-$H$ site of transcendence degree $n$ gives $\deg W\le H^{M-n}$. MD transfers the marked zero-distance closure, IF transfers fiberwise density, and S2 gives Zariski-dense entire curves on every complex projective surface with $\kappa(\widetilde W)<2$, including projective K3s. Log surfaces with $\bar\kappa=-\infty,1$ are covered. [Component, marked and surface proofs](../../attacks/wave-02/webui_audit_w2_05_08_carbon.md#L38-L56)
 
-> **Exact Obstruction** · [derived] A high point requires membership in the field-defined closure of zero-distance endpoints. To deduce this from a nongeneral-type witness, degeneration must escape an arbitrary exceptional hypersurface. Resolution can introduce contracted rational curves. In the log case a weighted boundary must also retain its finite-place count at the original $+5$ budget. *Carbon R3 78–90* *(private archive)* *Astra on Fable, 04:22 42–50* *(private archive)*
+> **Counterexamples** · [derived] The punctured special fiber in $(C_{g\ge2}\times\mathbb C^*)\setminus\{(c_0,1)\}$ has zero-distance partners off the entire-curve locus. Boundary-only compact covers can lose log Kodaira dimension, auxiliary branching can raise it, and compact-source zero distance need not survive descent to the punctured target. [Fiber and cover examples](../../attacks/wave-02/webui_audit_w2_05_08_carbon.md#L51-L59)
 
-> **Target Lemma** · [conjecture] Produce a marked witness with the required degeneration at the specified embedding, or prove the stronger pseudo-hyperbolic converse for all such resolutions. [Marked degeneration brief](11-spec-tests-and-proof-attacks.md#6-marked-degeneration-at-one-embedding) · *Astra R3 53–59* *(private archive)* *Carbon R3 253–262* *(private archive)*
+> **Remaining case** · [conjecture] Put the specified embedding outside the allowed exceptional set on the remaining log $\bar\kappa=0$ witnesses and in higher dimensions. For integral logarithmic $\theta$, all-chart parameter duplication preserves boundary counts at the row-21 $+5$ budget. The projective adjunction works for arbitrary $\theta\in F$ at $+6$. [Marked transfer and budgets](../../attacks/wave-02/webui_audit_w2_05_08_carbon.md#L42-L53) · [All-chart duplication](../../attacks/wave-01/webui_audit_05_08_carbon.md#L102-L115) · [W3-08](../../PLAN.md#L54)
 
 ## Faithfulness of the encoding
 

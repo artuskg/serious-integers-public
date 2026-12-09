@@ -55,3 +55,9 @@
 [derived] [inferred] **Contested / Open.** Astra’s Tate-top projection and Carbon’s three-step exterior quotient each remove curvature on their stated inputs. They retain different regulator coordinates. A common quotient needs the stable kernel in the polar radical of the actual marked height. Carbon’s local syntomic integrality survives Fable’s audit. The claim that its periods cannot share a global scalar needs a transcendence argument. [Exterior and retraction audit](../../attacks/wave-01/front2_fable.md#L59-L71) · [Quadratic descent and Kummer calculation](../../attacks/wave-01/webui_audit_01_04_astra.md#L82-L105)
 
 See also [02-hard-filters-refuted.md](02-hard-filters-refuted.md) · [03-diophantine-engine.md](03-diophantine-engine.md) · [04-q-habiro-jets.md](04-q-habiro-jets.md) · [08-josebrox-repo-audit.md](08-josebrox-repo-audit.md) · [09-open-problems-queue.md](09-open-problems-queue.md)
+
+## From a local section to the original marked determinant
+
+[derived] [computed] On the interpolated Tate triple $q_i=(tu^i)^2$, $\tau((e_0-2e_1+e_2)^4)=54$ gives the specified section after inverting 6. Mere equality of the three depths allows the nonzero Kummer class of 64 over $\mathbb Q_7$. For $d=v_p(t)>0$ the original local pair has index $p^{v_p(d)+s_p}$ with $s_p=d+5,d+1,d-1$ at $2,3,p\ge5$ respectively. At conductor 15 the proposed identification gives $4\log2$ on one side and $-2\log15$ on the other. [Section, Smith forms and Frey example](../../attacks/wave-02/webui_audit_w2_pro_astra.md#L139-L166)
+
+[conjecture] W3-04 seeks one global comparison on those endpoints that accounts for this local index and all archimedean metrics. The fixed-target $4$ and $1$ at level 42 also test whether a proposed invariant sees the polarized integral gluing. [Fixed-target models](../../attacks/wave-02/brief1_frey_dyadic_astra.md#L107-L121) · [Marked comparison specification](../../attacks/wave-02/webui_audit_w2_pro_astra.md#L215-L217)
