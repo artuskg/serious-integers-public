@@ -1,49 +1,51 @@
 # Stage-B building and proving workbench
 
-**Wiki v2.1 · Last curator pass 2026-12-09T11:12:44+07:00 (Bangkok).** Both December 9 submissions are integrated. The exact quartics settle the counterexamples at $N=8$ and $N=6$. Fable’s final R2 results and weights are indexed below. Only mathematical contradictions, explicit counterexamples and proved obstructions can eliminate an architecture. *Fable’s final report* *(private archive)* · [Coordinator’s rule](../PLAN.md#L4-L5) · *Merge log* *(private archive)*
+**Wiki v3 · Curated 2026-12-09T14:59:30+07:00 (Bangkok).** This pass integrates ten Wave 1/1B submissions, including Astra’s audit of Campaigns 01–04. Carbon’s later 05–08 submission is queued for v3.1. The 41 released Lean statements remain the specification. Their proof endpoints do not identify the hidden definition. [PLAN](../PLAN.md) · *Merge log* *(private archive)*
 
 ## Start here
 
-1. [Verified building blocks](pages/10-verified-building-blocks.md) — Import a statement with its hypotheses, normalization, proof and verification status. B13 gives the two quartics, three distinct elliptic invariants and four plane contacts. B01/B10 cover mixed primes, B02–B06 the Diophantine branch and B07–B09 Artin.
-2. [Shared Multi-LLM Iterative Attack Targets](pages/11-spec-tests-and-proof-attacks.md) — Astra 6.2 max and Carbon work iteratively on the same one or two targets per wave and exchange proofs or counterexamples through `wiki/inbox/`. Attacks 1–3 cover the two-prime determinant, controlled specialization and the one-weight Artin estimate. One final Fable 5.2 max run is reserved for the most useful deep algebraic construction. [Relay plan](../PLAN.md#L50-L54)
-3. [Executive synthesis and active candidate definitions](pages/00-executive-synthesis.md) — Compare the required root statements, model-specific credences and the evidence that would distinguish the proposed constructions.
+1. [Stage-B plan review](pages/12-stage-b-plan-review.md) assesses how far each front advances the reconstruction, audits all eight Wave 2 prompts, and gives three local proof briefs.
+2. [Verified building blocks](pages/10-verified-building-blocks.md) records B01–B27. B14–B17 cover horizontal multiplicity, B18–B22 cover specialization and the Frey denominator, and B23–B27 cover the Artin comparison. Each states its hypotheses, source and verification method.
+3. [Ten tests and ranked proof attacks](pages/11-spec-tests-and-proof-attacks.md) tracks T01–T10, keeps the eight attack numbers stable, and ranks the remaining work after Wave 1B.
+4. [Executive synthesis](pages/00-executive-synthesis.md) places these results alongside the candidate definitions and the investigators’ earlier credences.
 
-[conjecture] The leading reconstruction seeks one nonzero, integral evaluation that survives arithmetic specialization and has independently bounded archimedean and finite costs. [derived] The fixed-order pooled selector controls its denominator and coefficient norm. Ordinary polynomial width, the specialization index and the quadratic different in successive jets still have to be charged. *Pro’s constructive results and remaining step* *(private archive)* · *Astra R3, pooled construction* *(private archive)*
+## The three Wave 2 bottlenecks
 
-[computed] The exact check gives $j(E_\lambda)=11{,}090{,}466/2401$, $j(E_\lambda/G_2)=740{,}772/49$ and $j(E_\lambda/G_4)=432/7$. The last curve normalizes the degree-eight plane image and carries the four contact points. Attack 7 matches it to the 72 labeled dessins and 19 torsion orbits and tests for other survivors. [B13](pages/10-verified-building-blocks.md#b13-four-powers-at-five-six-seven-and-eight) · [Attack 7](pages/11-spec-tests-and-proof-attacks.md#7-match-the-verified-plane-octic-and-classify-the-remaining-orbits) · [Exact SymPy certificate](tools/check_elliptic_quartics.py)
+| Priority | Established in Wave 1/1B | What a new proof must supply |
+|---|---|---|
+| 1 · Axiom D (#2) | [derived] The saturated Frey–Hecke map attains $\Delta(y)=\log(c/\operatorname{rad}(abc))$ on primitive rational triples with $16\mid abc$. On these triples $abc$, the independent Attack #2 estimate, and $m_f\ll_\varepsilon N^{2+\varepsilon}$ are equivalent. | Bound the denominator of the selected Hecke idempotent, starting at two. The 29 exact modular degrees include $m_f=128$ at level 510. [Carrier and zero waste](pages/10-verified-building-blocks.md#b21-the-saturated-freyhecke-carrier) · [Theorem 5.1](../attacks/wave-01/front2_fable.md#L202-L225) |
+| 2 · Proposition H versus Theorem W (#1/#4) | [computed] The reported scalar bracket is about $[0.3857,0.4270]$. Its upper certificates use exact arithmetic and its LP lower endpoint uses a floating-point margin. At $k=20$, mass 556 attains the horizontal valuations, while the two vertical orders cost at least about $1.12\times10^{10}$ under that LP bound. | Produce an extra independent row at one marked point with all finite and archimedean costs charged on the same map. [Proposition H and U1–U3](../attacks/wave-01/front1_fable.md#L212-L258) · [Cubic control](../attacks/wave-01/webui_audit_01_04_astra.md#L39-L53) |
+| 3 · Target-3C (#3/#5) | [derived] The two primitive $A_5$ pole patterns $\Theta,\Xi$ survive all 17 Hecke character tests. Varying the bulk in Target-3B gives no independent bound on the sign. | Use external multiplicity and a projected operator second moment to prove signed cancellation between distinct divisor indices. Apply the same proposed inequality to the totally real quintic and to I′, III and IV. [Hecke lattice](../attacks/wave-01/front3_fable.md#L60-L83) · [No-reduction theorem](../attacks/wave-01/front3_fable.md#L211-L226) · [Uniform target](../attacks/wave-01/front3_fable.md#L311-L331) |
+
+[inferred] Attacks #6–#8 test three obligations outside those reductions. They ask for degeneration at the marked embedding, the marked orbit of the plane octic with $j=432/7$, and a CM-relative torsion bound strong enough to imply B11. [Open chasms](pages/07-open-problems-and-chasms.md) · [Eight proof attacks](pages/11-spec-tests-and-proof-attacks.md)
 
 ## Topic pages
 
-| Page | Status at v2.1 | Construction question |
-|---|---|---|
-| [01 · Lean forensics catalog](pages/01-lean-forensics-catalog.md) | All 41 files indexed, relative/slope-one exponents matched | Which bounds and quantifiers are on disk? What does seven jumps actually imply? |
-| [02 · Hard filters and refutations](pages/02-hard-filters-refuted.md) | Pure-math rule and exponent-eight meromorphic refutations | Which proposed inference fails on an explicit input? |
-| [03 · Diophantine engine](pages/03-diophantine-engine.md) | Octic and sextic quartics verified | How would the level-seven estimate yield a sharp bound on the marked octic? |
-| [04 · Cyclotomic jets and Habiro orders](pages/04-q-habiro-jets.md) | Pooled norm and denominator proved, parallel CRT Frobenius explicit | Can prime-local gains survive a global evaluation at arithmetic cost? |
-| [05 · Bounded relations and logarithmic determinants](pages/05-bounded-relations-log.md) | Exact tangent and local lifting | Can a saturated global comparison pay the different once and retain the regulator? |
-| [06 · Hyperbolicity and H″](pages/06-hyperbolicity-and-H2.md) | Algebraic GGL deduced, marked bridge open | Where do compact Brody, modulo-$\Delta$ and log hypotheses differ? |
-| [07 · Artin and converse theorems](pages/07-artin-and-converse.md) | Universal weight and minimal $A_5$ test | What detects a negative multiplicity on the critical line? |
-| [08 · JoseBrox source audit](pages/08-josebrox-repo-audit.md) | Specific obstructions for B, C and E | Which detector or descent construction can give an independent volume bound? |
-| [09 · Open problems queue](pages/09-open-problems-queue.md) | Shared Stage-B targets and earlier forensic queue | Which proof or counterexample should the next relay test? |
-
-[computed] All **41** extracted Lean statement files have an individual catalog entry. [read] The working premise accepts the statements as sound. The released theorem endpoints use `sorry`. Each deduction from one of these statements names its premise. [Lean catalog](pages/01-lean-forensics-catalog.md) · *Astra’s member-by-member comparison* *(private archive)*
+| Page | Scope at v3 |
+|---|---|
+| [01 · Lean forensics catalog](pages/01-lean-forensics-catalog.md) | All 41 files, their released constants and the rational Szpiro clause used by the Frey comparison. |
+| [02 · Hard filters and refutations](pages/02-hard-filters-refuted.md) | Mathematical counterexamples and the hypotheses they test. |
+| [03 · Diophantine engine](pages/03-diophantine-engine.md) | One-point cutoff, relative discriminants and what the rational Frey specialization buys. |
+| [04 · Cyclotomic jets and Habiro orders](pages/04-q-habiro-jets.md) | Pooled jets, mixed-prime Frobenius and the cost of horizontal multiplicity. |
+| [04 · Candidate root theorems](pages/04-root-theorem-candidates.md) | The integral evaluation, its independent denominator, and a signed seesaw. |
+| [05 · Bounded relations and logarithmic determinants](pages/05-bounded-relations-log.md) | The selected line, derived wild torsion, and the regulator coordinates retained by competing quotients. |
+| [06 · Hyperbolicity and H″](pages/06-hyperbolicity-and-H2.md) | Marked projective and logarithmic degeneracy and the exceptional set. |
+| [06 · Obstructions and counterexamples](pages/06-obstructions-and-counterexamples.md) | Scoped detector walls, the dyadic metric counterexample, the level-42 test and zero-slack bulk. |
+| [07 · Artin and converse theorems](pages/07-artin-and-converse.md) | Inertia-fixed coefficients, pole patterns and the signed correlation estimate. |
+| [07 · Open problems and chasms](pages/07-open-problems-and-chasms.md) | The next result needed from each shared attack. |
+| [08 · JoseBrox source audit](pages/08-josebrox-repo-audit.md) | November’s proof contracts and the failed rank and volume transfers. |
+| [09 · Open problems queue](pages/09-open-problems-queue.md) | Current priorities and the historical forensic queue. |
 
 ## Evidence and custody
 
-An evidence tag applies to its paragraph or table row. **[read]** identifies a declaration or a claim as stated by its source. **[computed]** identifies a finite computation, with the performing investigator named. **[derived]** identifies a mathematical deduction under its stated hypotheses. **[inferred]** identifies an interpretation of fingerprints or dependencies. **[conjecture]** identifies an unproved mechanism or target. Links labelled by a Lean filename refer directly to the primary export. Links labelled by model and round refer to the frozen investigator’s file and line range. A cited report can be the sole source for its account of an external paper or repository.
-
-The source drop’s manifest resolves the mixed filenames across all four prompt groups. In particular, the fourth inline response and the 72-dessin enumeration are attributed to **Pro P4**. The two Sol P4 responses supply the cofactor, trace-lattice and finite-field audits. *Response manifest* *(private archive)* · *Pro continuation 1* *(private archive)* · *Pro continuation 2* *(private archive)* · *Fable’s frozen notes* *(private archive)*
+An evidence tag applies to its paragraph or table row. **[read]** marks a declaration or reported statement. **[computed]** marks a finite check. **[derived]** marks a deduction under its stated hypotheses. **[inferred]** marks an interpretation and **[conjecture]** an open mechanism. The building blocks identify exact integer certificates, numerical approximations, Lean elaboration checks and literature inputs separately. Only mathematical contradictions, explicit counterexamples or proved obstructions eliminate a candidate. [Verification record](pages/10-verified-building-blocks.md#verification-boundary-for-b14-to-b27) · [PLAN](../PLAN.md#L3-L8)
 
 ## Contributing and curating
 
-Submit a new Markdown entry with the protocol frontmatter. Run the following from the investigation root. Use a new entry to correct an earlier one.
+Submit a new Markdown file with the protocol frontmatter. Use a new entry to correct an earlier one.
 
 ```sh
 python3 wiki/tools/submit_inbox.py --agent carbon-r3 --topic artin-sign contribution.md
 ```
 
-The curator holds the atomic directory lock while integrating ordered intake, publishes complete pages atomically, archives each original submission, appends its ledger row and updates this index. Pass v2.1 closes the 05:19 Fable and 10:56 Coordinator submissions. *Fable intake* *(private archive)* · *Coordinator correction* *(private archive)*
-
-After releasing the lock, run `python3 wiki/tools/validate_wiki.py` to check evidence tags, local links and line ranges, the Lean inventory and archive custody. With a Python environment containing SymPy, `python3 wiki/tools/validate_wiki.py --math` also runs all eight attack checks, the linked arithmetic-framework checks and the B13 quartic certificate.
-
-[Protocol](PROTOCOL.md) · [Submission instructions](inbox/README.md) · [Inbox helper](tools/submit_inbox.py) · [Validator](tools/validate_wiki.py) · *Archived entries* *(private archive)* · *Append-only merge log* *(private archive)*
+The curator holds the atomic directory lock while installing pages, moving each submitted original to the archive and appending its receipt. Run `python3 wiki/tools/validate_wiki.py` after release. With SymPy, `--math` also runs the eight canonical attack checks, the arithmetic-framework checks and the elliptic quartic certificate. [Protocol](PROTOCOL.md) · [Submission guide](inbox/README.md) · [Inbox helper](tools/submit_inbox.py) · [Validator](tools/validate_wiki.py) · *Archived entries* *(private archive)* · *Merge log* *(private archive)*

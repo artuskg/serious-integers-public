@@ -88,4 +88,8 @@
 | [ZilberPinkConjecture.lean](../../statements_only/statements_only/ZilberPinkConjecture.lean#L289-L312) | Shimura geometry | [read] Pure and mixed atypical/optimal loci with effective complexity bounds. |
 | [ZilberPinkHeights.lean](../../statements_only/statements_only/ZilberPinkHeights.lean#L380-L394) | Shimura geometry | [read] Pure model heights and arbitrary-model bounds together with mixed heights and positive-level models. |
 
+## What the rational Szpiro clause identifies
+
+[read] [inferred] The released rational sharp Szpiro statement bounds `faltingsHeightInt` along with Weierstrass coefficients and the Tamagawa product. On the semistable Frey family the height clause bounds the conductor-twisted square of the Hodge line. The modular degree appears in Fable’s comparison theorem. The released Szpiro statement supplies no proof that constructs a modular parametrization. The comparison therefore gives a testable specialization without establishing the direction of the unpublished proof. [Released statement](../../statements_only/statements_only/SzpiroConjectureSharp.lean#L238-L248) · [Frey specialization and scope](../../attacks/wave-01/front2_fable.md#L103-L123)
+
 See also [00-executive-synthesis.md](00-executive-synthesis.md) · [03-diophantine-engine.md](03-diophantine-engine.md) · [06-hyperbolicity-and-H2.md](06-hyperbolicity-and-H2.md) · [07-artin-and-converse.md](07-artin-and-converse.md) · [09-open-problems-queue.md](09-open-problems-queue.md)
