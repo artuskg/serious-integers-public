@@ -1,12 +1,22 @@
 # Stage-B building and proving workbench
 
-[computed] **Wiki v13 · 2026-12-10T23:07:44+07:00 (Bangkok) · `602d839795465ab4e1fb1387c1959952855497f3`.** The **65/65 Gate-B verified Lean 4.34.1 modules** contain **54,206 physical lines and 8,157 stored declarations**. [lean-direct] W10-01 unconditionally closes the field half of E09-Joint. The graph retains **33 pinned generating SCCs** pending `OverRationals`. Wave 10 Batch 1 adds B202–B220. W10-09 and W10-10 are active in Batch 2A. [Executive summary](pages/01-executive-summary.md) · [65-module census](pages/08-lean-inventory.md#verified-proof-modules-at-pass-v13) · [Custody receipts](pages/09-changelog.md#pass-v13--10-december-2026) · [Active queue](pages/09-open-problems-queue.md#wave-10-batch-2a)
+[lean-direct] **Wiki v14 · 2026-12-11T01:25:10+07:00 (Bangkok) · `5622106ffc8353fa3b913cbc638afef71ab566a8`. E09-Joint is unconditionally closed.** Carbon Gate B #20 returned **PASS** on module #70, `DirectArrow_E09Joint_Complete.lean` (1,297 lines, 212 declarations, 174 theorems), for `AbcInequalityFields.Statement → AbcInequalityRationals.Statement → SzpiroConjectureSharp.Statement`. [computed] The 41-file hypergraph falls from **33 to 32 irredundant generating SCCs**. The **70/70 independently certified Lean 4.34.1 modules** contain **62,186 physical lines and 9,265 stored declarations**. Two further author-replayed modules bring the tracked total to **72**. [Dependency graph](pages/01-dependency-graph.md) · [Certified corpus and pending modules](pages/08-lean-inventory.md#verified-proof-modules-at-pass-v14) · [v14 receipts](pages/09-changelog.md#pass-v14--11-december-2026)
 
 ## Start here
 
-1. [read] The executive pages explain the field implication, the partial rational results and the surviving geometric cases. Each building block gives its hypotheses and sources. [Executive summary](pages/01-executive-summary.md) · [Executive synthesis](pages/00-executive-synthesis.md) · [Building blocks B01–B220](pages/10-verified-building-blocks.md)
-2. [read] The Lean inventory records the checked archive implications and the 65 per-module receipts. The catalog describes the 41 released inputs. [Lean inventory](pages/08-lean-inventory.md) · *v13 manifest* *(private archive)* · [Declaration catalog](pages/01-lean-forensics-catalog.md)
+1. [read] The executive summary covers the abc-to-sharp-Szpiro implication, the disc and pluriform bounds and the remaining geometric cases. [Executive summary](pages/01-executive-summary.md) · [Executive synthesis](pages/00-executive-synthesis.md) · [Building blocks B01–B244](pages/10-verified-building-blocks.md)
+2. [read] Browse the 41 archive inputs, the 70 per-module certification receipts and the separate author replays for #71 and #72. [Declaration catalog](pages/01-lean-forensics-catalog.md) · [Lean inventory](pages/08-lean-inventory.md) · *v14 manifest* *(private archive)*
 3. [read] The [specification tests](pages/11-spec-tests-and-proof-attacks.md) preserve the original fixtures. The [model strategy](pages/11-model-strategy.md) explains how a proposed proof, counterexample or formal witness is evaluated. The [Stage-B plan review](pages/12-stage-b-plan-review.md) tracks the corresponding proof obligations.
+
+## What Pass v14 settled
+
+| Topic | Result and remaining question |
+|---|---|
+| E09-Joint | [lean-direct] W10-09 supplies Ogg nonemptiness and the first two rational bounds. The all-prime index proof completes the third, including at 2 and 3. Both abc premises now give all six sharp Szpiro bounds. [Theorem and constants](pages/05-abc-szpiro-vojta.md) · [32 generators and 41/41 closure](pages/01-dependency-graph.md) |
+| Meeting the integers | [derived] The genus-one disc ceilings are 529, 256 and 240. On $E_0$ disc height separates from Faltings height, and the exact dyadic exponent is $\lceil5m/4\rceil$. `PointHeightDiagonal` gives a semistable Frey bound of exponent three. [inferred] The surviving hybrid uses adelic germs with discs and forms plus Frobenius legs at height $\ge2$. [R1–R6 and open T2/T3](pages/03-diophantine-engine.md#meeting-the-integers-at-pass-v14) |
+| BMY and Test C | [lean-direct] BMY gives a good-outside-$S$ node bound and two independent divisorial-regular forms. The two charts at 277 satisfy `IsDualising` and `IsNodal`. [computed] The `[1+i]` three-prime test forces rank two with proposed degree-three margin $\log(1105/294)>0$. [BMY and rank loss](pages/03-diophantine-engine.md#bmy-and-the-image-of-an-evaluation) |
+| Fermat septic $X_7$ | [derived] All integral nonplanar curves of degree at most five and every nontrivial rational-sextic symmetry stratum are excluded over $\overline{\mathbb Q}$. The remaining trivial-stabilizer candidates have $1\le p_a\le4$, two degree-57 Plücker constraints per pencil and descent to $\mathbb Q(\zeta_7)$. [Wall 2 and formal scope](pages/06-wall2-fermat-septic.md) |
+| Active queue | [read] Wave 10 Batch 2B, Astra’s `IsDisc`/T3/T2/FreyArrow formalization, Wave 11 pre-flight and Carbon Gate B #21 on #71 are active. Module #72 awaits independent Carbon review. [Open problems](pages/09-open-problems-queue.md#pass-v14-active-work) |
 
 ## What Pass v13 settled
 
@@ -86,29 +96,32 @@
 
 | Page | Scope |
 |---|---|
-| [01 · Executive summary](pages/01-executive-summary.md) | The v13 field closure, the surviving rational implication and the geometric exclusions. |
+| [01 · Executive summary](pages/01-executive-summary.md) | E09-Joint, the core-engine tests and the remaining sextic locus. |
+| [01 · Dependency graph](pages/01-dependency-graph.md) | The two joint edges, 40 unary SCCs and 32 irredundant generating SCCs. |
 | [01 · Lean forensics catalog](pages/01-lean-forensics-catalog.md) | Released declarations, their parameters and the numerical spine. |
 | [02 · Hard filters and refutations](pages/02-hard-filters-refuted.md) | Counterexamples, obstructed hypotheses and surviving routes. |
-| [03 · Diophantine engine](pages/03-diophantine-engine.md) | Single-point height bounds, relative discriminants, Frey degrees and contact. |
-| [04 · Cyclotomic jets](pages/04-q-habiro-jets.md) | Pooled selectors, two-dimensional ghost repair and its degree cost. |
+| [03 · Diophantine engine](pages/03-diophantine-engine.md) | Meeting the integers, genus-one disc and pluriform heights, BMY and rank loss. |
+| [04 · Cyclotomic jets](pages/04-q-habiro-jets.md) | Cyclotomic selectors, lift budgets and height-one blindness. |
 | [04 · Candidate root theorems](pages/04-root-theorem-candidates.md) | Shared second moments and tests distinguishing the three mechanisms. |
+| [05 · abc, sharp Szpiro and the point-height arrow](pages/05-abc-szpiro-vojta.md) | The six-conjunct joint theorem and the conditional exponent-three Frey consequence. |
 | [05 · Bounded relations and logarithmic determinants](pages/05-bounded-relations-log.md) | Original marked endpoints, detector rank and the linear dyadic charge. |
+| [06 · Fermat septic](pages/06-wall2-fermat-septic.md) | Quintic exclusion, all monomial sextic strata and the trivial-stabilizer tests. |
 | [06 · Hyperbolicity and H″](pages/06-hyperbolicity-and-H2.md) | Pointwise coverage, marked density and the remaining geometric witnesses. |
 | [06 · Obstructions and counterexamples](pages/06-obstructions-and-counterexamples.md) | What the cubic, gluing, twist and breadth counterexamples exclude. |
-| [07 · Artin and converse theorems](pages/07-artin-and-converse.md) | The zero-weight catch, two Gram obstructions and the twist-preserving twins. |
+| [07 · Artin and converse theorems](pages/07-artin-and-converse.md) | Signed elliptic traces, exact five-cycle orientation and the remaining analytic inequality. |
 | [07 · Open problems and chasms](pages/07-open-problems-and-chasms.md) | The outstanding mathematical decision for each numbered attack. |
-| [08 · Lean inventory](pages/08-lean-inventory.md) | The 65 Gate-B verified modules, the proved field half of E09-Joint and the remaining rational target. |
+| [08 · Lean inventory](pages/08-lean-inventory.md) | 70 independent Gate-B certifications and the author replays of tracked modules #71 and #72. |
 | [08 · JoseBrox source audit](pages/08-josebrox-repo-audit.md) | November’s two index definitions and lift costs, the CP-070 tests and companion proofs. |
-| [09 · Open problems queue](pages/09-open-problems-queue.md) | The two active Batch 2A prompts, their pre-flight evidence and the earlier research questions. |
-| [09 · Changelog](pages/09-changelog.md) | Pass v13 receipts for rows 85–86, including archive, prefix, row and two-row digests. |
-| [10 · Verified building blocks](pages/10-verified-building-blocks.md) | B01–B220 with mathematical hypotheses, proof scope and sources. |
+| [09 · Open problems queue](pages/09-open-problems-queue.md) | Batch 2B, the genus-one Lean targets, Wave 11 pre-flight and Carbon Gate B #21. |
+| [09 · Changelog](pages/09-changelog.md) | Pass v14 receipts for rows 87–97, including archive, prefix, row and full-ledger digests. |
+| [10 · Verified building blocks](pages/10-verified-building-blocks.md) | B01–B244 with mathematical hypotheses, proof scope and sources. |
 | [11 · Specification tests and proof attacks](pages/11-spec-tests-and-proof-attacks.md) | Reproducible adversarial controls and historical proof briefs. |
 | [11 · Model strategy](pages/11-model-strategy.md) | Cross-family proof review, the four specification layers and evidence tags. |
-| [12 · Stage-B plan review](pages/12-stage-b-plan-review.md) | Wave 10 Batch 1 decisions and the archive-typed completion criteria for W10-09 and W10-10. |
+| [12 · Stage-B plan review](pages/12-stage-b-plan-review.md) | Batch 2A closure and the current mathematical and formal assignments. |
 
 ## Curation and custody
 
-[computed] Pass v13 ends at row 86. The 57,746 bytes of rows 1–84 match the pinned ledger. Rows 85–86 record Astra Gate B #18 and Carbon’s W10-03/W10-04 audit in filename order. [Archived-input and JSONL digests](pages/09-changelog.md#pass-v13--10-december-2026) · [Batch 2A completion criteria](pages/12-stage-b-plan-review.md#wave-10-batch-2a)
+[computed] Pass v14 ends at **row 97**. The first 86 rows match the 59,743-byte v13 prefix. Rows 87–97 record eleven byte-identical archives in filename order. [Source, row and ledger digests](pages/09-changelog.md#pass-v14--11-december-2026) · [Active queue](pages/09-open-problems-queue.md#pass-v14-active-work)
 
 [read] The protocol defines the evidence tags, atomic curator lock and append-only receipt rules. [Protocol](PROTOCOL.md) · [Validator](tools/validate_wiki.py)
 

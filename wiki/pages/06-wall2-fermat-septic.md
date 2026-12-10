@@ -1,0 +1,24 @@
+# Wall 2 on the Fermat septic
+
+[derived] On $X_7:\sum_{i=0}^3 X_i^7=0$ over $\overline{\mathbb Q}$, **there is no integral nonplanar curve of degree at most five**. Astra proved the remaining quintic case and Carbon independently verified the curve-level argument. For an integral nonplanar rational sextic, every nontrivial monomial symmetry stratum is excluded. The open case is an immersed singular rational sextic with trivial stabilizer and $1\le p_a\le4$. [Quintic verification](../../attacks/wave-10/carbon_audit_astra_w10_x7.md#L14-L38) · [Lower degrees, symmetry strata and remaining genera](../../attacks/wave-10/astra_w10_x7_sextics_c2_c4_nodal.md#L81-L112)
+
+## The obstruction for every quintic
+
+[derived] Write $T=\sum_L\binom{C\cdot L}{2}$. The 147-line lattice and adjunction give $T\ge 2d^2-7p_a+7$. For $d<7$ each coordinate-pair projection lifts on $C$ to the blowup of the 49 grid points, and the arithmetic genus of its strict transform is at least $p_a(C)$. The three pairings give $T\le3((d-1)^2-p_a)$. At $d=5$ a general plane section gives $p_a\le2$. For $p_a=0,1,2$ the possible intervals for $T$ are $[57,48],[50,45],[43,42]$, all empty. This includes singular, asymmetric and elliptic quintics. [Pair projections and genus argument](../../attacks/wave-10/astra_w10_x7_nodal_and_quintics.md#L14-L50) · [Carbon’s singular-curve checks](../../attacks/wave-10/carbon_audit_astra_w10_x7.md#L27-L44)
+
+## Rational sextics by symmetry
+
+| Topic | Exclusion over the algebraic closure |
+|---|---|
+| $A_4,S_4,D_4$ | [derived] The pinned equivariant systems have no solutions. Here $D_4$ has order eight. [Earlier symmetry calculation](../../attacks/wave-10/webui_audit_w10_03_04_carbon.md#L101-L111) · [Stratum register](../../attacks/wave-10/astra_w10_x7_sextics_c2_c4_nodal.md#L93-L105) |
+| $C_3,S_3$ | [derived] [computed] Two order-three eliminants have degrees 11 and 14 and resultant $55\bmod101$. Carbon independently checked the reduction. [Order-three system](../../attacks/wave-10/astra_w10_x7_nodal_and_quintics.md#L52-L67) · [Independent verification](../../attacks/wave-10/carbon_audit_astra_w10_x7.md#L44-L55) |
+| Single-transposition $C_2$, intransitive $V_4$ | [derived] [computed] Carbon solved the full single-transposition chart. The nonzero Wronskian and five of its 21 residual equations give incompatible resultants in every branch. The intransitive Klein group contains this involution. [Complete elimination](../../attacks/wave-10/carbon_audit_astra_w10_x7.md#L55-L63) |
+| Double-transposition $C_2$, $C_4$, transitive $V_4$ | [derived] [computed] Astra excludes both lifts of the involution. The negative lift gives rank 270 over $\mathbb F_{1009}$ in 270 columns, including the constant monomial. A four-cycle squares to a double transposition and every involution in the transitive Klein group is one. An independent cyclic elimination gives $62\bmod101$. [Both lifts, all source actions and characters](../../attacks/wave-10/astra_w10_x7_sextics_c2_c4_nodal.md#L7-L35) |
+
+## The remaining trivial-stabilizer locus
+
+[derived] At $p_a=1$ the curve has one ordinary node and $T=72$. At $p_a=2,3,4$ the ranges are respectively $65\le T\le69$, $58\le T\le66$ and $51\le T\le63$. These remaining nodal-sextic questions include tangential branch contacts or multiple branches at higher genus. The six coordinate pencils must each satisfy **two degree-57 Plücker equations at every identified pair**. Their resultant $42\bmod1009$ excludes a whole projective line of pencils. Existence on the remaining common zero locus is open. [Necessary forms and tested pencil line](../../attacks/wave-10/astra_w10_x7_sextics_c2_c4_nodal.md#L37-L55) · [Immersion and genus limits](../../attacks/wave-10/astra_w10_x7_sextics_c2_c4_nodal.md#L93-L112)
+
+[derived] Negativity $C^2=2p_a-20$ and the rational span of the 147 lines give descent of the image curve to $\mathbb Q(\zeta_7)$. At places above 29, 71 and 113, reduction retains one geometrically integral rational sextic of multiplicity one. Its four coordinate sections have no prime-field roots. [Descent and reduction](../../attacks/wave-10/astra_w10_x7_sextics_c2_c4_nodal.md#L57-L79)
+
+[computed] Astra compiled and self-replayed module #72, `Wave10_Wall2_FermatSeptic_AllQuintics_And_SexticSymmetries.lean`. Lean checks the normalized Bézout identities, quadratic interpolation, the quintic resultant and contradiction from Gram, genus and projection data. Constructing those data for arbitrary curves and deriving the involution rows are paper steps. Independent Carbon cross-family audit of #72 is pending. The number-field height clause of `FourTermEquation.Statement` remains open. [Precise formal scope](../../attacks/wave-10/astra_w10_x7_sextics_c2_c4_nodal.md#L81-L91) · [Replay receipt](../../attacks/wave-10/astra_w10_x7_sextics_c2_c4_nodal.md#L114-L136) · [Archive height clause](../../statements_only/statements_only/FourTermEquation.lean#L22-L38)

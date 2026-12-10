@@ -406,3 +406,11 @@ assert divmod(36 * conductor * x * y, g * radical) == (12, 0)
 ~~~
 
 [computed] Both W10-03 and W10-04 stages of Carbon’s pinned verifier passed again with Python ground types. It checks the two prompt/response hash pairs, signed traces, $A_5$ lattice indices, differential identity, 57 equations, elimination certificates, Gram spectrum and all 13 prime-field counts. Its 61-digit order-3 resultant and the distinct outputs for 29, 71 and 113 are exact arithmetic controls. [Inputs and verifier](../../attacks/wave-10/webui_audit_w10_03_04_carbon.md#L5-L19) · [Point-count and Gram checks](../../attacks/checks/webui_audit_w10_03_04_carbon_check.py#L1210-L1300)
+
+## Pass v14 controls
+
+[lean-direct] On module #70, Carbon’s fresh consumer compares the kernel expression for the curried E09-Joint implication, unpacks six conjuncts and specializes the non-normalized type-III examples at 2 and 3. Dropping either abc premise, dropping global minimality from `badIndex`, or strengthening the local comparison to a strict inequality all fail the type check. All three imported positive controls detect `sorryAx`. [Gate B #20 controls](../../attacks/wave-10/gateb_lean_audit_w10_e09joint_carbon.md#L49-L82)
+
+[computed] Test C pairs $1105\mid\det A$ with $|\det A|\le294$ at proposed rank three. Recomputing at rank two gives Smith factors $(1,1)$ and determinant-line coefficient $1/16$. A rank-three lift with the same characteristic-seven residues tests why a single local endomorphism cannot force the global rank. Carbon Gate B #21 on #71 is active. [Positive and negative rank witnesses](../../attacks/wave-10/astra_w10_testc_rankloss.md#L48-L90) · [Author replay](../../attacks/wave-10/astra_w10_testc_rankloss.md#L121-L147)
+
+[derived] [computed] On $X_7$ the empty $T$-intervals cover every arithmetic genus of an integral nonplanar quintic. For sextics Carbon’s single-transposition elimination and Astra’s double-transposition rank certificate apply to different involutions. The resulting Plücker forms exclude a projective line of pencils by resultant $42\bmod1009$. The unrestricted trivial-stabilizer locus remains open. [Independent quintic and involution audit](../../attacks/wave-10/carbon_audit_astra_w10_x7.md#L27-L63) · [Later symmetry and pencil tests](../../attacks/wave-10/astra_w10_x7_sextics_c2_c4_nodal.md#L19-L55)

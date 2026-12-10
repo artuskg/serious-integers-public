@@ -1,6 +1,6 @@
 # Verified building blocks for Stage B
 
-[read] These are statements to import with their hypotheses. A computation is identified by its author or script. The November Lean declarations have proof bodies at the cited commit. For December the 41 released files contain theorem statements with `sorry`. In particular B11 and B12 are proved **implications** from named December premises. [Pass v13 · the field half of E09-Joint](#b202-field-abc-implies-all-three-sharp-szpiro-bounds) · [Candidate tests and proof attacks](11-spec-tests-and-proof-attacks.md) · *Astra R3 99–110* *(private archive)* *Astra on Fable, 04:22 13–21* *(private archive)* *Astra on Fable, 04:22 50–56* *(private archive)* *November source audit, CP-048 1–3* *(private archive)*
+[read] These are statements to import with their hypotheses. A computation is identified by its author or script. The November Lean declarations have proof bodies at the cited commit. For December the 41 released files contain theorem statements with `sorry`. In particular B11 and B12 are proved **implications** from named December premises. [Pass v14 · E09-Joint and its generating SCCs](../../wiki/pages/10-verified-building-blocks.md#b224-the-e09-joint-implication-and-its-32-generators) · [Candidate tests and proof attacks](11-spec-tests-and-proof-attacks.md) · *Astra R3 99–110* *(private archive)* *Astra on Fable, 04:22 13–21* *(private archive)* *Astra on Fable, 04:22 50–56* *(private archive)* *November source audit, CP-048 1–3* *(private archive)*
 
 ## B01 Pooled cyclotomic selector
 
@@ -1338,3 +1338,105 @@ See also [Plan review](12-stage-b-plan-review.md) · [Ranked proof attacks](11-s
 197     53,697       25,872         1,176
 211     63,203       33,320           392
 ~~~
+
+## B221 Rational abc and the first two sharp bounds
+
+[lean-direct] For every nonsingular integral local model and every prime, W10-09 constructs an Ogg witness. Rational abc then implies the discriminant/size bound at the archive’s `sizeRoot` and the Faltings-height bound for every nonsingular globally minimal integral model. The proof handles either vanishing invariant separately. The weighted comparison for the other models is $g\,\operatorname{rad}(abc)\mid36N|c_4||c_6|$. Astra checked both projections against the literal archive in Gate B #19. [Ogg nonemptiness](../../attacks/lean_direct/DirectArrow_W10_E09_OverRationals_Conj12_Complete.lean#L927-L966) · [The two projections](../../attacks/lean_direct/DirectArrow_W10_E09_OverRationals_Conj12_Complete.lean#L2460-L2503) · [Independent audit](../../attacks/wave-10/gateb_lean_audit_w10_batch2a_astra.md#L49-L76)
+
+## B222 The normalized bad-prime quotient
+
+[lean-direct] W10-10 bounds the local index by two when $p$ divides all five coefficients and $p^2\nmid a_4$. Literal type III does not itself put a model in that chart. The two globally minimal examples in characteristics two and three expose the missing normalization. Squarefree nonsingular discriminant gives Tamagawa product one. For the general product, W10-10 reduces the third rational conjunct to `W1010.BadIndexGoal`. [Gate B #19 and the wild examples](../../attacks/wave-10/gateb_lean_audit_w10_batch2a_astra.md#L73-L106) · [Product and reduction](../../attacks/lean_direct/DirectArrow_W10_E09_BadPrime_LocalIndex_Partial.lean#L1130-L1195)
+
+## B223 The local index at every bad prime
+
+[lean-direct] For a globally minimal integral $W$ with $\Delta\ne0$ and each prime $p\mid\Delta$, `W1011.badIndex` gives $\mathrm{localIndex}(W_{\mathbb Z_p})\le v_p(|\Delta|)$. A unit coordinate change preserves the nonsingular subgroup and its quotient. Minimality rules out a nonunit scaling, and a unit shear puts the two wild type-III examples into the required chart. Finite coset labels, including a four-coset cover in type $I_m^*$, bound every Kodaira case at all primes. [All-prime theorem](../../attacks/lean_direct/DirectArrow_E09Joint_Complete.lean#L1217-L1265) · [Carbon’s chart audit and witnesses](../../attacks/wave-10/gateb_lean_audit_w10_e09joint_carbon.md#L86-L112)
+
+## B224 The E09-Joint implication and its 32 generators
+
+[lean-direct] **E09-Joint is unconditionally closed.** Module #70, `DirectArrow_E09Joint_Complete.lean`, exports `AbcInequalityFields.Statement → AbcInequalityRationals.Statement → SzpiroConjectureSharp.Statement`. All three field and all three rational conjuncts have their original constants. Carbon gave an unqualified **PASS** in Gate B #20. A fresh consumer matched the exact curried type and the conjunction form, composed with R3 to ordinary Szpiro, and rejected all four altered signatures. [computed] The 1,297-line module has 212 stored declarations, including 174 theorems. All passed the axiom audit and all three positive controls fired. [Rational and joint theorems](../../attacks/lean_direct/DirectArrow_E09Joint_Complete.lean#L1258-L1277) · [Mechanical and type checks](../../attacks/wave-10/gateb_lean_audit_w10_e09joint_carbon.md#L45-L82)
+
+[computed] In the 41-file hypergraph, relative abc supplies field abc through R1 and rational abc supplies the other premise. Sharp Szpiro drops out of the generator set. The number of generating strongly connected components falls **33 → 32**, with 41/41 forward closure and 32/32 single-generator deletions losing coverage. The unary graph still has 40 components. [Condensation and irredundancy](../../attacks/wave-10/gateb_lean_audit_w10_e09joint_carbon.md#L118-L124)
+
+## B225 The linear cost of a lift
+
+[derived] Fable’s R1 uses $R(x)=\sum_{n\le x}\Lambda(n)(1/n-1/x)-\log x+\gamma+1$. The positive and negative oscillations of $\sqrt x\,R(x)$ each reach amplitude at least $\kappa_1=(1/4+\gamma_1^2)^{-1}\simeq0.004999$ in the limit. If $R(x)\le K(1/m+c(m)/x)$ for all sufficiently large $x$ and every positive integer $m$, then for every $0<\kappa<\kappa_1$ there are arbitrarily large $m$ with $c(m)\ge(\kappa/2K)^2(m-1)$. Linear cost $c(m)=Cm$ forces $K\sqrt C\ge\kappa_1/2$. [Oscillation, lift cost and numerical witnesses](../../attacks/wave-10/fable_meet_the_integers_core_definition.md#L67-L101)
+
+## B226 Height-one jets and the factorial envelope
+
+[derived] R2 gives $\gamma(p,h)=1/(p-1)-1/(p^h-1)$, hence zero gain at height one. The torus has $D^p\equiv D$ and the cyclotomic factors of $[n]_q$ occur once. [computed] On $E_0:y^2=x^3-2x$, the split-prime tests at 5 and 13 pay $v_p(n!)$. The inert-prime jet valuations obey the tested upper envelope $\sum_{k\ge1}\lfloor n/p^{2k}\rfloor$. At $(p,n)=(3,11)$ the inequality is strict. [Formal-group calculation and counterexample](../../attacks/wave-10/fable_meet_the_integers_core_definition.md#L103-L121)
+
+## B227 Honda coordinates on 11a1
+
+[derived] [computed] R3 detects the signed trace through $D^p\equiv a_pD$. On `11a1` the formal-differential coefficients satisfy $c_p\equiv a_p\bmod p$ at every prime through 359. In Honda’s coordinate, integral through $q^{140}$, $F_p+V_p=a_p$ costs at most $\log(2\sqrt p)$ at infinity. At 359 the Weierstrass coefficient costs 348.35. The supersingular jet test gives $v_{19}(\partial_z^{361}T(0))=19$. The six supersingular primes through 1200 contribute total gain 0.7798. [Trace, coordinate costs and jet controls](../../attacks/wave-10/fable_meet_the_integers_core_definition.md#L123-L138)
+
+## B228 The oriented Frobenius sign modulo p squared
+
+[derived] [computed] At an unramified five-cycle prime of the totally real quintic of discriminant $41959^2$, order the five roots by the canonical local Frobenius lift. Their alternating Vandermonde is exactly $+41959$ or $-41959$, so reduction modulo $p^2$ gives the oriented sign without a precision parameter. Replacing Frobenius by its $k$th power multiplies the sign by $(k/5)$. The abstract cyclic subgroup loses that distinction. The quintic field has trivial automorphism group, so its global ring lifts Frobenius only at completely split primes (35 of 2,262 primes below 20,000). The global Artin zero-order inequality remains open. [R4 and the Frobenius census](../../attacks/wave-10/fable_meet_the_integers_core_definition.md#L140-L155) · [Brauer reduction](../../attacks/wave-10/webui_audit_w10_03_04_carbon.md#L85-L88)
+
+## B229 The genus-one disc ceilings
+
+[derived] Fable’s R5a/b applies to every literal genus-one `IsDisc 1` datum on a Weierstrass model. At finite places $\mu^4c_4$ and $\mu^{12}\Delta$ are integral. At infinite places $|\mu|_v^4|c_4|_v\le529$. Commutation with $[-1]$ gives 256, and commutation with an order-four automorphism gives 240. The infinite-place proof bounds six coefficients of the order-two and order-three witnesses. [Finite and infinite ceilings](../../attacks/wave-10/fable_meet_the_integers_core_definition.md#L157-L182)
+
+## B230 The disc height of the CM curve
+
+[derived] [computed] On $E_0:y^2=x^3-2x$ the unmarked height satisfies $-\tfrac14\log(529/96)-\tfrac34\log2\le h_{\rm disc}(E_0,O)\le-\tfrac14\log(1199/500)-\tfrac34\log2$. The endpoints are approximately $-0.946520,-0.738519$, both strictly above $h_{\rm Fal}(E_0)=-1.310533$ to six decimals. The admissible real disc has $\mu^4=1199/500>(1+2\sqrt3)/2$, the upper bound for real order-four-equivariant discs. Thus an extremal real disc must break CM symmetry. The corresponding complex extremum is Fable’s open T1. [Exact witness, Cauchy tail and height comparison](../../attacks/wave-10/fable_meet_the_integers_core_definition.md#L184-L207) · [Complex-place test](../../attacks/wave-10/fable_meet_the_integers_core_definition.md#L312-L318)
+
+## B231 The exact dyadic pluriform lattice
+
+[lean-direct] On $E_0/\mathbb Q$, with $\omega=dx/(2y)$, Astra’s module constructs the Catalan `IsDisc`, proves both pointed height certificates, classifies pluriforms as $c\omega^m$, reduces `FormsLe` to scalar families and proves sufficiency of $4k\ge5m$ for finite integrality. The nonzero unit-mass family $4^{-m}\omega^m$ forces every `FormsLe` height to be at least $-(2m+\lceil5m/4\rceil)\log2$. Carbon independently certified the module at `1593aad`. [Formal exports and boundary](../../attacks/wave-10/astra_w10_core_isdisc_formsle_km.md#L73-L81) · [Independent specification audit](../../attacks/wave-10/carbon_audit_astra_w10_core_and_bmy.md#L47-L75)
+
+[derived] For rational test functions, the Gauss valuation of $z=(x^2+2)/(4x)$ has ramification index four and basis values $(0,1/2,5/4,7/4)$. Its extension to the Laurent field forces $v_2(c)\ge5m/4$. Thus $k_m=\lceil5m/4\rceil$ for $m\ge1$, and the sharp logarithmic sum is $-\tfrac m2\log\mathcal A-k_m\log2$, with $\mathcal A=\Gamma(1/4)^4/(8\sqrt2\pi)$. The necessity and period bound have paper proofs with symbolic checks. Fable’s R5c gives the weaker $\lceil3m/4\rceil$ bound. The pinned report acknowledges the refinement. At $m=1$, $dx/y=2\omega$ fails the universal dyadic test. Reconciling the inbox wording of T2 with the archive in Lean remains open, as does the revised slope test on $y^2=x^3-x$. [Forcing place and period calculation](../../attacks/wave-10/astra_w10_core_isdisc_formsle_km.md#L20-L59) · [R5c and its qualification](../../attacks/wave-10/fable_meet_the_integers_core_definition.md#L209-L213) · [Revised T2 and T3](../../attacks/wave-10/fable_meet_the_integers_core_definition.md#L312-L318)
+
+## B232 PointHeightDiagonal on semistable Frey curves
+
+[derived] For $g=s=1$ over $\mathbb Q$, `PointHeightDiagonal` and the disc ceilings give $3\log|c_4|\le18\log\operatorname{rad}(N_E)+\log\gcd(c_4^3,\Delta_{\min})+12B_1+3\log529$, where $B_1$ is `nestedBound 22 1`. A semistable Frey curve of a primitive triple has $c_4=a^2+ab+b^2$ and gcd term one. Hence $\max(|a|,|b|,|c|)\ll\operatorname{rad}(abc)^3$. This is a conditional paper consequence of the named point-height premise. [Frey specialization](../../attacks/wave-10/fable_meet_the_integers_core_definition.md#L215-L217) · [Archive point-height predicate](../../statements_only/statements_only/SharpMordellConjecture.lean#L62-L75)
+
+## B233 The BMY envelope under base change
+
+[derived] For $g\ge2,s\ge0$, Fable’s R6 gives $\rho_g(s)=\min_{e\in\mathbb R,\,e\ge1}\{(2g-2)(1-1/e)+3s/e^2\}$. For $3s\ge g-1$ and $1\le e\le3s/(g-1)$, $(2g-2)(1-1/e)+\rho_g(s/e)/e=\rho_g(s)$. Restricting to integer degrees attains the envelope exactly when $3s\le g-1$ or $3s/(g-1)$ is integral. The `IsDisc` pole window already generates all orders from $2g$ with $[2g,4g-1]$. [Envelope, integer degrees and pole orders](../../attacks/wave-10/fable_meet_the_integers_core_definition.md#L219-L231) · [Archive definition of rho](../../statements_only/statements_only/BogomolovMiyaokaYau.lean#L245-L248)
+
+## B234 Adelic germs with Frobenius legs
+
+[inferred] In Fable’s comparison at `702934a`, Λ-integers lose nonabelian orientation and pure Habiro legs have zero height-one gain. Adelic germs can carry the archive’s discs, forms, different and BMY bounds, but a single germ pays its determinant gain through the product formula. **Adelic germs with discs and forms plus Frobenius legs at height at least two** are the sole surviving hybrid among the tested candidates. A strict global estimate for those legs remains open. [Candidate definitions and verdicts](../../attacks/wave-10/fable_meet_the_integers_core_definition.md#L235-L299)
+
+## B235 Two BMY consequences in other archives
+
+[lean-direct] From BMY, a stable model with Sharp Mordell good reduction outside a finite set $S$ has a uniform linear bound on its node-thickness sum, with frames constructed internally, for bounded field degree, $g\ge2$ and $\varepsilon>0$. BMY also supplies a curve over $\mathbb Q$ of genus at least two with two independent Bombieri–Lang divisorial-regular one-forms. Properness gives a centre for each divisorial valuation. A full `IsGeneralType` deduction still needs `HasTrdeg` and `IndependentRatios`. Carbon certified both consequences at `1593aad`. [Node bound](../../attacks/lean_direct/Wave10_BMY_GlobalModel_And_CrossFileAudit.lean#L473-L556) · [Divisorial forms](../../attacks/lean_direct/Wave10_BMY_GlobalModel_And_CrossFileAudit.lean#L838-L921) · [Cross-family verdict](../../attacks/wave-10/carbon_audit_astra_w10_core_and_bmy.md#L84-L89)
+
+## B236 Two integral charts at 277
+
+[lean-direct] On `277.a.277.1`, two monic rank-two finite-flat charts agree on their Laurent overlap under $(u,v)=(1/x,y/x^3)$. Both satisfy literal `IsDualising` and `IsNodal`. Their singular ideals are $(277,x-22,y-101)$ and $(277,u-63,v-103)$, retaining the scheme structure over rings with nilpotents. At 277 the node is nonsplit with smoothing residue 228. Constructing the glued archive `GlobalModel`, its generic fibre, genus and `IsStable` witness remains open. [Charts and gluing obligations](../../attacks/wave-10/astra_w10_bmy_globalmodel_and_arrows.md#L3-L11) · [Carbon’s ideal and overlap audit](../../attacks/wave-10/carbon_audit_astra_w10_core_and_bmy.md#L84-L97)
+
+## B237 The single different and the determinant charge
+
+[lean-helper] [computed] In Test B a top form pays one Jacobian factor, while four ordinary jets pay exponent six. The $\mathbb Q(\sqrt7)$ trace-dual index is 28 and the six-column order at $t=7^m$ absorbs the entire $3m\log7$ gain. In BMY Test E, `wedgeIndex` on a free integral frame is the norm of its determinant ideal. Under `DegreeIdentities` the index and wedge norm scale together. The forced-index example has $\log49+\log V_0=\log(7V_0)+\log7$ for $V_0>0$. [Single different and carrying](../../attacks/wave-10/astra_w10_core_isdisc_formsle_km.md#L61-L69) · [Rectangular carriers, wedge index and volume tests](../../attacks/wave-10/carbon_audit_astra_w10_core_and_bmy.md#L73-L97)
+
+## B238 Carrier index after rank loss
+
+[derived] For an integral evaluation $f:L\to\Lambda$, kernel $K$ and finite-index carrier $L_c$, the quotient sequence gives $[L:L_c]=[K:K\cap L_c][f(L):f(L_c)]$. On the primitive support $P$, $\operatorname{covol}(f(L))=[P:f(L)]\operatorname{covol}(P)$. Charging the whole carrier leaves a margin at most $-\log[K:K\cap L_c]$, with equality when all supported divisibility is counted and the bounds are exact. A common divisor larger than the absolute upper bound on every proposed $k$-minor forces rank $<k$. Astra recorded these proofs in self-replayed module #71. Carbon Gate B #21 is pending. [Image, carrier and rank criterion](../../attacks/wave-10/astra_w10_testc_rankloss.md#L5-L46) · [Kernel/image index identity](../../attacks/lean_direct/Wave10_CoreEngine_TestC_RankLoss_Analysis.lean#L136-L166)
+
+## B239 The degree-three test on the CM graph
+
+[derived] [computed] On the graph of $[1+i]$ of $E_0$, reductions at $5,13,17$ force $1105\mid\det A$ and the archimedean estimate gives $|\det A|\le294$ after charging the row clearing of 16. The strict degree-three margin $\log(1105/294)>0$ forces rank loss. The actual image has rank two, Smith factors $(1,1)$, squared covolume 4523 and rational determinant-line coefficient $1/16$. Its surviving margin is zero. Over $\mathbb F_{49}$ there is a degree-two endomorphism squaring to $[-2]$. Its local graph data admit integral lift matrices of ranks three and two with the same residues at seven. [Three-prime test and local lifts](../../attacks/wave-10/astra_w10_testc_rankloss.md#L48-L90) · [Author replay and separate numeric consumer](../../attacks/wave-10/astra_w10_testc_rankloss.md#L123-L147)
+
+[computed] For the rank-deficient jet at $t=s^3$ in $\mathbb Q(\sqrt7)$, one trace pairing gives determinant-line coefficients $38416$ and $784/9$, with ratio $441$. For $k$ distinct moving quadratic offsets the actual basis absorbs all $km$ powers of $p$ at rank $2k$. On the formal side, the self-replayed module also extracts nonvanishing of each selected infinite-place determinant from the archive’s `Frames` hypothesis. [Trace and moving-order calculations](../../attacks/wave-10/astra_w10_testc_rankloss.md#L89-L106) · [Frames implication](../../attacks/lean_direct/Wave10_CoreEngine_TestC_RankLoss_Analysis.lean#L248-L257)
+
+## B240 Exclusion of all integral nonplanar quintics
+
+[derived] **Every integral nonplanar curve of degree $d\le5$ on the Fermat septic $X_7$ is excluded over $\overline{\mathbb Q}$.** The lower degrees were already excluded. For quintics put $T=\sum_L\binom{C\cdot L}{2}$ over the 147 lines. The line lattice and adjunction give $T\ge57-7p_a$. Each pair projection lifts on the curve itself to the blowup of 49 grid points, so $T\le3(16-p_a)$ even for singular curves. A general plane section gives $p_a\le2$. The intervals $[57,48],[50,45],[43,42]$ are empty. Carbon independently checked Astra’s proof, including both quadric ranks and asymmetric singular curves. [Lifted projections and quintic resultant](../../attacks/wave-10/astra_w10_x7_nodal_and_quintics.md#L14-L50) · [Independent arithmetic-genus audit](../../attacks/wave-10/carbon_audit_astra_w10_x7.md#L27-L44) · [Earlier degrees and formal boundary](../../attacks/wave-10/astra_w10_x7_sextics_c2_c4_nodal.md#L81-L91)
+
+## B241 Three-cycles and single transpositions on sextics
+
+[derived] [computed] For nonplanar rational sextics, the order-three eliminants of degrees 11 and 14 have Sylvester determinant $55\bmod101$, excluding $C_3,S_3$. Earlier equations exclude $A_4,S_4,D_4$ (dihedral order eight). Carbon eliminated the full 21-polynomial single-transposition $C_2$ chart using its first five rows and a nonzero Wronskian. The intransitive $V_4$ contains such an involution. The audit also covers the four earlier secant pencils and immersion in every arithmetic genus. [Independent symmetry and secant eliminations](../../attacks/wave-10/carbon_audit_astra_w10_x7.md#L44-L63) · [Earlier equivariant cases](../../attacks/wave-10/webui_audit_w10_03_04_carbon.md#L101-L111)
+
+## B242 Double transpositions and the last symmetry strata
+
+[derived] [computed] A double transposition has fixed-point Wronskian $196a\Delta\ne0$. Its positive lift forces $\Delta=0$ and its negative lift would put a vector with constant coordinate one in the kernel of a $294\times270$ matrix of rank 270 modulo 1009. This excludes double-transposition $C_2$, every $C_4$ by squaring, and transitive $V_4$ by restriction. The independent cyclic resultant is $62\bmod101$. Together with B241 this excludes **every nontrivial monomial stabilizer** over $\overline{\mathbb Q}$. Astra’s module #72 self-replays the normalized characteristic-zero Bézout certificates. Its geometric reductions use the paper proof and its independent Carbon audit is pending. [Both lifts and the cyclic certificate](../../attacks/wave-10/astra_w10_x7_sextics_c2_c4_nodal.md#L7-L35) · [Formal scope and full stratum table](../../attacks/wave-10/astra_w10_x7_sextics_c2_c4_nodal.md#L81-L112)
+
+## B243 Two Plücker equations at each identified pair
+
+[derived] At two identified parameters of a rational sextic, each of the six coordinate pencils lies in $\mathrm{Gr}(2,\langle1+t^6,t,t^2,t^3,t^4,t^5\rangle)$ and must annul **two degree-57 Plücker forms**. A rank-at-most-two tensor in the kernel of the $19\times21$ pencil matrix forces both minors. [computed] On the tested projective line of pencils the resultant is $42\bmod1009$. The trivial-stabilizer locus remains open for $p_a=1,2,3,4$. There is one ordinary node at $p_a=1$. At higher arithmetic genus the immersion also permits tangent branches or multiple branches at one point. [Cofactors and excluded pencil line](../../attacks/wave-10/astra_w10_x7_sextics_c2_c4_nodal.md#L37-L55) · [Four residual genera](../../attacks/wave-10/astra_w10_x7_sextics_c2_c4_nodal.md#L93-L112)
+
+## B244 Cyclotomic descent and the three reductions
+
+[derived] A remaining rational sextic has $C^2=2p_a-20<0$. The 147 lines span the rational Néron–Severi group and are defined over $\mathbb Q(\zeta_7)$. Each conjugate has the same class, and a distinct effective conjugate would have negative intersection with $C$. The curve therefore descends to $\mathbb Q(\zeta_7)$. At places above 29, 71 and 113 the stable limit contains a single geometrically integral rational sextic of multiplicity one and the same arithmetic genus. Its coordinate sections have no prime-field roots. [computed] The off-line counts at those primes are $0,0,8232$. [Descent, specialization and counts](../../attacks/wave-10/astra_w10_x7_sextics_c2_c4_nodal.md#L57-L79)
