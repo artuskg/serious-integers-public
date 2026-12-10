@@ -1,11 +1,11 @@
 # Stage-B building and proving workbench
 
-[read] **Wiki v8 · Curated 2026-12-10T11:28:41+07:00 (Bangkok) at `497c5f1`.** Four contributions add B117–B128. The Wave 4 Pro reviews are complete, Gate B #10 passed Fable’s 54 exports, and the CP-070 Frobenius digit remains open. Twelve 6 Pro briefs are active in Wave 6. [Four curation receipts](pages/09-changelog.md) · [Module census](pages/08-lean-inventory.md#verified-proof-modules-at-pass-v8) · [Wave 6 batches](pages/12-stage-b-plan-review.md#wave-6-batches)
+[read] **Wiki v9 · 2026-12-10T15:01:26+07:00 (Bangkok) · `7e0558365405d6fc3285eeb992ccbd359deafa2e`.** Five Wave 6 contributions extend the register through B150. The 43 audited Lean modules cover Waves 1–6. Four Wave 7 candidates await curation in v10. The graph has 33 pinned generating SCCs and would have 32 with the full E09-Joint proof. [What Pass v9 settled](#what-pass-v9-settled) · [Five custody receipts](pages/09-changelog.md#pass-v9--10-december-2026) · [Verified census](pages/08-lean-inventory.md#verified-proof-modules-at-pass-v9)
 
 ## Start here
 
-1. [read] The [executive synthesis](pages/00-executive-synthesis.md) explains the height, slope-one and reciprocity questions. The [building-block register](pages/10-verified-building-blocks.md) gives the hypotheses and sources for B01–B128.
-2. [read] The [Lean inventory](pages/08-lean-inventory.md) gives the exact archive implications. Its [31-module census](pages/08-lean-inventory.md#verified-proof-modules-at-pass-v8) records source lines and stored declarations for each proof file. The [declaration catalog](pages/01-lean-forensics-catalog.md) describes the 41 released inputs.
+1. [read] The [executive synthesis](pages/00-executive-synthesis.md) explains the height, slope-one and reciprocity questions. The [building-block register](pages/10-verified-building-blocks.md) gives the hypotheses and sources for B01–B150.
+2. [read] The [Lean inventory](pages/08-lean-inventory.md) gives the exact archive implications. Its [v9 census](pages/08-lean-inventory.md#verified-proof-modules-at-pass-v9) accounts for 43 audited modules and the four candidates queued for v10. The [declaration catalog](pages/01-lean-forensics-catalog.md) describes the 41 released inputs.
 3. [read] The [specification tests](pages/11-spec-tests-and-proof-attacks.md) preserve the original fixtures. The [model strategy](pages/11-model-strategy.md) explains how a proposed proof, counterexample or formal witness is evaluated. The [Stage-B plan review](pages/12-stage-b-plan-review.md) tracks the corresponding proof obligations.
 
 ## What Pass v8 settled
@@ -61,17 +61,27 @@
 | [06 · Obstructions and counterexamples](pages/06-obstructions-and-counterexamples.md) | What the cubic, gluing, twist and breadth counterexamples exclude. |
 | [07 · Artin and converse theorems](pages/07-artin-and-converse.md) | The zero-weight catch, two Gram obstructions and the twist-preserving twins. |
 | [07 · Open problems and chasms](pages/07-open-problems-and-chasms.md) | The outstanding mathematical decision for each numbered attack. |
-| [08 · Lean inventory](pages/08-lean-inventory.md) | Nine unary arrows, E08-Joint, the 33 generating components and the current Lean scope. |
+| [08 · Lean inventory](pages/08-lean-inventory.md) | Nine unary arrows, E08-Joint, conditional E09-Joint, 43 audited modules and four Wave 7 candidates. |
 | [08 · JoseBrox source audit](pages/08-josebrox-repo-audit.md) | November’s proof contracts, the CP-070 rank and digit tests, and the companion proofs. |
-| [09 · Open problems queue](pages/09-open-problems-queue.md) | Active Wave 6 targets, completed reviews and earlier research questions. |
-| [09 · Changelog](pages/09-changelog.md) | Four v8 contributions in ledger order, with full SHA-256 values and block IDs. |
-| [10 · Verified building blocks](pages/10-verified-building-blocks.md) | B01–B128 with mathematical hypotheses, proof scope and sources. |
+| [09 · Open problems queue](pages/09-open-problems-queue.md) | Four Wave 7 research decisions and the v10 intake queue. |
+| [09 · Changelog](pages/09-changelog.md) | Five v9 receipts with exact submission, ledger-row and byte-range hashes. |
+| [10 · Verified building blocks](pages/10-verified-building-blocks.md) | B01–B150 with mathematical hypotheses, proof scope and sources. |
 | [11 · Specification tests and proof attacks](pages/11-spec-tests-and-proof-attacks.md) | Reproducible adversarial controls and historical proof briefs. |
 | [11 · Model strategy](pages/11-model-strategy.md) | Cross-family proof review, the four specification layers and evidence tags. |
-| [12 · Stage-B plan review](pages/12-stage-b-plan-review.md) | Gate A and Gate B decisions, closed v8 reviews and all twelve Wave 6 briefs. |
+| [12 · Stage-B plan review](pages/12-stage-b-plan-review.md) | Wave 6 mathematical and formal decisions and the Wave 7 Batch 1 review boundary. |
 
 ## Curation and custody
 
-[computed] Pass v8 ends at ledger row 65. The first 61 rows match the original 38,362 bytes at `497c5f1`. Rows 62–65 correspond to the Front 2 audit, CP-070 review, fifteen-file audit and Gate B #10. [Pass v8 changelog](pages/09-changelog.md#pass-v8--10-december-2026) · *Ledger rows* *(private archive)*
+[computed] Pass v9 ends at row 70. Rows 1–65 match the 41,326 bytes at `7e05583`. Rows 66–70 are the coordinator reread, Gate B #11, Gate B #11b and Carbon’s two Wave 6 audits in that order. [Digest table](pages/09-changelog.md#pass-v9--10-december-2026) · *Ledger rows* *(private archive)*
 
 [read] The protocol defines the evidence tags, atomic curator lock and append-only receipt rules. [Protocol](PROTOCOL.md) · [Validator](tools/validate_wiki.py)
+
+## What Pass v9 settled
+
+| Topic | Result and boundary |
+|---|---|
+| Archive heights and the Fermat septic | [lean-direct] The field discriminant survives an empty bad-prime sum. [derived] All nonplanar elliptic quartics and all smooth rational sextics on $X_7$ are excluded. The elliptic area estimate has $C_0=0$. Singular rational sextics remain open. [Septic and height results](pages/10-verified-building-blocks.md#b144-quartics-and-sextics-on-the-fermat-septic) |
+| Heights and Frey degrees | [derived] The first sharp marked disc is genus one with one extra marked point. A fixed-field octic family forces the $N=8$ exception. [computed] A degree-eight polynomial escapes the four unseparated jet ideals, and the dyadic projector at level 510 has denominators 8 in the endomorphism ring and 64, 32, 16 in the tested Hecke rings. [Marked discs](pages/10-verified-building-blocks.md#b130-the-first-sharp-marked-disc) · [Jets and Frey levels](pages/10-verified-building-blocks.md#b137-plastic-cardan-hermitepadé-and-four-local-ideals) · [Octic](pages/10-verified-building-blocks.md#b142-why-the-four-term-statement-excludes-exponent-eight) |
+| Artin and elliptic RH | [derived] The odd conductor-40,000 field gives an automorphic control. The totally real test needs the degree-four zeta quotient and the `5A` versus `5B` sign. For `11a1`, a one-sided prime-trace estimate suffices for RH. [Artin and Landau](pages/07-artin-and-converse.md#the-signed-five-cycle-estimate-and-the-odd-control) |
+| Geometry | [derived] A smooth rank-19 ADE locus contains a closed affine line and a different one has identically zero pseudodistance. Arbitrary complex fibres escape countable integer cutouts in the mixed shear example. [lean-direct] W6-L2 proves short archive chains at representatives. [ADE and Kummer results](pages/06-hyperbolicity-and-H2.md#plane-genus-ade-smooth-loci-and-kummer-representatives) · [Mixed cutouts](pages/06-hyperbolicity-and-H2.md#arbitrary-complex-fibres-of-the-mixed-cutout) |
+| Formal coverage | [computed] The 43 audited files have 34,330 physical lines and 5,038 stored declarations. All 12 Wave 6 files have Gate B #11 or #11b receipts. The four Wave 7 files bring the tracked total to 47 files and 37,119 physical lines. [Line-count reconciliation and declaration totals](pages/08-lean-inventory.md#verified-proof-modules-at-pass-v9) · [Queued reviews](pages/12-stage-b-plan-review.md#pass-v9-decisions) |

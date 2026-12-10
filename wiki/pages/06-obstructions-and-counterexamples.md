@@ -41,3 +41,7 @@
 [derived] The Fermat-septic classification leaves nonplanar elliptic quartics beyond the two coordinate swaps. Fable’s search over 34,240 solutions supplies a finite test for that class. Astra’s algebraic certificate covers the specified two-quadric family over the algebraic closure. [Scope of the search](../../attacks/wave-05/fable_remaining_archive_deep_audit.md#L117-L143) · [Exact geometric splitting](../../attacks/wave-05/gateb_lean_audit_fable_remaining_archive_astra.md#L152-L168)
 
 [computed] At the bad prime 5 of $y^2=x(x-5)(x-10)$ the Legendre radical and relative different both contribute zero. This refutes the universal tame-prime equality in Proposition 5.2(iv). Its one-sided bound suffices for the classical height estimate. [Curve, minimality and correction](../../attacks/wave-05/gateb_lean_audit_fable_remaining_archive_astra.md#L170-L178)
+
+## Pass v9 resolution of the septic quartic case
+
+[derived] The v8 two-swap argument left general nonplanar elliptic quartics open. W6-06 now excludes **all** such quartics on the Fermat septic. The 147 lines span the rank-91 rational Néron–Severi group, forcing $T\ge32$. Three pair projections imply $T\le24$. For smooth rational sextics the bounds are $79$ and $75$. For singular rational sextics they leave $1\le p_a\le4$ and $79-7p_a\le T\le75$. [Geometric verification](../../attacks/wave-06/webui_audit_w6_05_07_carbon.md#L97-L117) · [Formal numerical scope](../../attacks/wave-06/gateb_lean_audit_w6_11files_astra.md#L90-L94)

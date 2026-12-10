@@ -1,0 +1,42 @@
+# Wave 7 Slot W7-02 — Wall 3 & $E/\mathbb{Q}$ Dual Pivot: Non-CM Elliptic Curve `11a1` Half-Plane Stepanov Test + Totally Real Conductor-$41959^2$ $A_5$ `IsFrobeniusAt` Equivariant Stepanov-Gram
+
+You are attached the unmodified December 8, 2026 `statements_only.tar` archive (SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8`).
+
+## Background & Crucial Wave 6 Corrections
+Two major discoveries just transformed Wall 3 (`ExtendedRiemannHypothesis.lean`, `ArtinHolomorphy.lean`, `DedekindConjecture.lean`):
+1. **Astra's Critical Correction on $T^5 + 20T + 16$ (`conductor 40,000`):** Because $h(T) = T^5 + 20T + 16$ has signature $(1,2)$, complex conjugation is a double transposition in $A_5$, so its icosahedral lift $\tau : G_{\mathbb{Q}} \to \mathrm{GL}_2(\mathbb{C})$ is **odd** ($\det\tau(c) = -1$). By Khare–Wintenberger + Gelbart–Jacquet, **both 3D Artin $L$-functions $L(s, \chi_3)$, $L(s, \chi_3')$ and ALL their Dirichlet twists are ALREADY unconditionally entire!** (Similarly, Calegari Theorem 5.1 already covers the discriminant-1609 $S_5$ field.)
+   - **Consequence:** Conductor $40{,}000$ ($T^5+20T+16$) is a **calibrated known-automorphic control**, while the **totally real $A_5$ quintic of conductor $N_0 = 41959^2$** (where complex conjugation is trivial, every projective lift is **even**, and Khare–Wintenberger stops!) is the **genuinely open Wall 3 benchmark**!
+2. **Alpöge's Exact $E/\mathbb{Q}$ Reveal & `ArtinHolomorphy` Order of Deduction:**
+   - In the announcement, *"like with artin i expect automorphy via a particular converse theorem and continuing over the line"* reveals that `ArtinHolomorphy.lean` is proved **directly** (before automorphy!), while *"i've a line towards rh for motives which i believe has worked for $E/\mathbb{Q}$"* points straight to **non-CM elliptic curves $E/\mathbb{Q}$** — where modularity (Wiles/BCDT) ALREADY gives entire continuation and the functional equation, and **zero Brauer pole twins or subgroup-cone sign ambiguities exist!**
+   - Meanwhile, `W6-03` proved that the 12-twist Gram matrices $G_X$ **already satisfy a uniform spectral lower bound** ($\lambda_{\min}(G_X) \ge 225/19796$, $\det G_X \ge 119574225/262144$ for all $X \ge 73$) — completing the `TwistedLattice` lower bound half of `star_inequality`! And on the full group $A_5$, the extremal proper-subgroup character $\Theta = (0, -1, 1, 1, 0)$ has **negative** convolution quadratic form **$-1200 < 0$** on the $\chi_3$-isotypic block!
+
+## Your Three Concrete Falsifiable Research Targets
+
+### Target 1 (The $E/\mathbb{Q}$ Window): Non-CM Elliptic Curve `11a1` Half-Plane Stepanov Test
+Take the minimal non-CM elliptic curve **`11a1`**:
+$$E : y^2 + y = x^3 - x^2 - 10x - 20 \qquad (N = 11,\ \Delta = -11^5,\ j = -122023936/161051),$$
+whose unitary $L$-function $F_E(s) = L(E, s + 1/2)$ has central line $\Re s = 1/2$, good Euler factors $1 - \frac{a_p}{\sqrt{p}} T + T^2$ ($a_2 = -2, a_3 = -1, a_5 = 1, a_7 = -2, a_{11} = 1, a_{13} = 4, \dots$), and completed gamma factor $\Gamma_{\mathbb{C}}(s + 1/2)$.
+- In November's `grh-lean`, the Stepanov engine on $\zeta(s)$ and CM elliptic curves used rank-1 Frobenius/CM endomorphisms $\phi_p$ to build `ShortColumns` on $\Re s > 1/2$. On **non-CM** `11a1`, there are NO CM endomorphisms, only the characteristic-zero pointed curve $(E, O)$ (`IsPointedCurve 1 A`, `MilnorWood.IsDisc`) and the mod-$p$ Frobenius equation $\phi_p^2 - a_p \phi_p + p = 0$ on $E/\mathbb{F}_p$ (dimension 2 over $\mathbb{Q}$!).
+- **Decisive Questions:**
+  1. Explicitly construct and test the candidate 1D pointed `(1,1)` Stepanov-Gram matrix on `11a1` for primes $p \le X$ ($X = 100, 200, 500$): does pairing $\phi_p^2 - a_p\phi_p + p = 0$ with `FewTranslates` / `star_inequality` produce the required `ShortColumns` upper bound for $-F_E'/F_E(s)$ on $\Re s > 1/2$, or what exact obstruction arises from replacing rank-1 CM multiplication by rank-2 non-CM Frobenius (e.g., non-commuting reductions across distinct primes $p \neq q$, quadratic Weil-polynomial norm vs linear endomorphism degree)?
+  2. Explicitly test the **Booker–Krishnamurthy / Weil $\mathrm{GL}_2 \times \mathrm{GL}_1$ converse theorem** on `11a1` (exact conductor $11 q^2$, root numbers $\varepsilon(E \otimes \chi)$, and what "continuing over the line $\Re s = 1/2$" requires for primitive quadratic/Dirichlet twists $\chi$ coprime to $11$).
+
+### Target 2 (Corrected $A_5$ Benchmark): Single-Twist Hadamard Control on Conductor $40{,}000$ + Full-$A_5$ `IsFrobeniusAt` Stepanov-Gram on Totally Real Conductor $41959^2$
+1. **Conductor-$40{,}000$ Calibrated Control ($h(T) = T^5 + 20T + 16$):**
+   - Explicitly verify the exact bad Euler polynomials at $p \in \{2, 3, 5\}$ (note $p=3$ is class `5B`, nontrivial local factor, which $\eta_3 = \chi_{-3}$ deletes — use a second fixed twist of conductor $7$ to retain $p=3$!), verify the exact gamma factor $\Gamma_{\mathbb{R}}(s)\Gamma_{\mathbb{R}}(s+1)^2$, and prove the **single-quadratic-twist Hadamard reflection exclusion** of the explicit `B62` epoch counterfeit $L^\flat$: if $L^\flat_{\chi}$ satisfies the genuine finite-order completed functional equation for even ONE nontrivial real quadratic twist $\chi$ (with $U_\chi = L^\flat_\chi / L_\chi$ a holomorphic unit on $\Re s \ge 1/2$), then reflection forces $U_\chi$ entire zero-free of finite order $\implies U_\chi = e^{P(s)} \implies U_\chi \equiv 1$, contradicting coefficient discrepancy!
+2. **Genuinely Open Benchmark — Totally Real $A_5$ Quintic (Conductor $N_0 = 41959^2$, $\Gamma_{\mathbb{R}}(s)^3$):**
+   - Take an explicit defining quintic for the totally real $A_5$ field of field discriminant $41959^2$ (verify its discriminant, Galois group $A_5$, all 5 real roots, and Frobenius classes for $p \le 250$).
+   - Test **direct full-$A_5$-equivariant `IsFrobeniusAt` ($\sigma(x) - x^{Nv} \in Q$ on $\mathcal{O}_L$) Stepanov-Gram cancellation**:
+     - Project the equivariant Gram matrix by the full-$A_5$ $\chi_3$-idempotent $e_{\chi_3} \in \frac{1}{60}\mathbb{Z}[\frac{1+\sqrt{5}}{2}][A_5]$ (where the proper-subgroup cone witness $\Theta = (0,-1,1,1,0)$ has quadratic form $-1200 < 0$!).
+     - Compute the uniform Gram spectral floor $\lambda_{\min}(G_X)$ on the totally real field's shifted twists $\psi = \eta_3 \chi$ (matching `W6-03`!), and test precisely what `ShortColumns` upper bound on $\mathcal{O}_L$ (or Astra's 2-depth length difference $\ell_\zeta(u+1) - \ell_\zeta(u)$ + `B08` zero-free Mellin weight $W(s)$) is needed to force $\limsup_{\sigma \downarrow 0} \sigma \Re(-L'/L)(1/2 + \sigma + it, \chi_3 \otimes \psi) \le 0$ without invoking oddness!
+
+### Target 3: Exact Lean `4.34.1` Formalization (`Wave7_Wall3_11a1_And_TotRealA5_Formal.lean`)
+Deliver a complete, standalone Lean `4.34.1` (+ Mathlib `v4.34.1`) file directly importing unmodified `ArtinHolomorphy` and `ExtendedRiemannHypothesis` (`set_option autoImplicit false`, `set_option maxHeartbeats 1600000`, ZERO `sorry`, ZERO `admit`, ZERO custom `axiom`, ZERO `native_decide`, ZERO `*.statement`), formalizing:
+1. Exact Frobenius-polynomial and Weil-bound identities for `11a1` (exact $a_p$ for $p \in \{2, 3, 5, 7, 11, 13, 17, 19, 23\}$ via point counts over $\mathbb{F}_p$, $\phi_p^2 - a_p\phi_p + p = 0$, non-CM discriminator $a_p \neq 0$ at split/inert primes, and exact conductor/discriminant/minimal-model certificates);
+2. Full-$A_5$ group-algebra $\chi_3$-idempotent positivity vs the `-1200 < 0` negative quadratic form of $\Theta = (0,-1,1,1,0)$ (proving formally why full-$A_5$ equivariance kills the `CP-064` proper-subgroup witness!);
+3. Exact single-twist Hadamard reflection exclusion lemma (clean complex-analytic/entire-function kernel lemma: if $U$ is entire, zero-free, order $\le 1$ / exponential polynomial $e^{a s + b}$ with $U(\sigma) \to 1$ as $\sigma \to +\infty$, then $U \equiv 1$, plus positive/negative controls) and direct archive specializations of `ArtinHolomorphy.IsFrobeniusAt` / `ArtinHolomorphy.Statement` (`#print axioms` for every exported theorem).
+
+## Strict Delivery Requirements
+- **Pure-Mathematical Filter Rule:** Judge strictly on mathematical proof, exact algebra, and verified computations.
+- **NO `lake`, `elan`, `curl`, `.zip`, or external connectors.**
+- **Mandatory Inline Output:** Include the **COMPLETE, VERBATIM** Lean file `Wave7_Wall3_11a1_And_TotRealA5_Formal.lean` inside a single fenced ```` ```lean ```` block in your response.
