@@ -384,3 +384,25 @@ assert all(sum(column) % 13 == 0 for column in zip(*powers))
 for first, second in combinations(powers, 2):
     assert any((x + y) % 13 for x, y in zip(first, second))
 ~~~
+
+## Pass v13 controls for the rational radical and Fermat septic
+
+[computed] On `11a1` the exact normalized invariants test the failed radical divisibility and its weighted repair on the same model. The Lean counterexample uses $N=11^e$. The fixture uses the sharper $N=11$ justified by the pre-flight’s $I_5$ witness. Changing the prime support or omitting the gcd changes the arithmetic. [Formal refutation](../../attacks/lean_direct/DirectArrow_W10_E09_OverRationals_Partial.lean#L1267-L1328) · [Weighted example](../../attacks/wave-10/w10_09_overrationals_preflight_astra.md#L24-L35)
+
+~~~python
+from math import gcd, prod
+from sympy import factorint
+
+x, y, delta, conductor = 496, 20008, -(11**5), 11
+assert x**3 - y**2 == 1728 * delta
+g = gcd(x**3, y**2)
+a, b, c = sorted(value // g for value in (x**3, y**2, 1728 * abs(delta)))
+assert (g, a, b, c) == (64, 1906624, 4348377, 6255001)
+assert a + b == c and gcd(a, b) == 1
+radical = prod(factorint(a * b * c))
+assert radical == 5117046 and radical % 31 == 0
+assert (36 * conductor) % 31 != 0
+assert divmod(36 * conductor * x * y, g * radical) == (12, 0)
+~~~
+
+[computed] Both W10-03 and W10-04 stages of Carbon’s pinned verifier passed again with Python ground types. It checks the two prompt/response hash pairs, signed traces, $A_5$ lattice indices, differential identity, 57 equations, elimination certificates, Gram spectrum and all 13 prime-field counts. Its 61-digit order-3 resultant and the distinct outputs for 29, 71 and 113 are exact arithmetic controls. [Inputs and verifier](../../attacks/wave-10/webui_audit_w10_03_04_carbon.md#L5-L19) · [Point-count and Gram checks](../../attacks/checks/webui_audit_w10_03_04_carbon_check.py#L1210-L1300)

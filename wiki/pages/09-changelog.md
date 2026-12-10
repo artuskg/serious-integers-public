@@ -116,3 +116,14 @@
 | 84 | [computed] *Carbon · Wave 9 Part 2* *(private archive)* · [Cross-family audit](../../attacks/wave-09/webui_audit_w9_part2_carbon.md#L22-L40) | 7,471 | `885b5c0334a3afa7b0ba78fd2b5972d03ef6382f906aba9f4ef333b6973ccbc1` | 1,008 | `a693b55ee87d785a86a3373c97d0f1247031a849e9b8aeba2b4d8fe2304611dd` |
 
 [computed] Gate B #17 brings the verified Lean 4.34.1 corpus to **63/63 modules, 51,230 physical lines and 7,706 stored declarations**. The sorted receipt manifest has SHA-256 `45babbe6687d36a2d946cc4ca0a4fd852f7db06579ac418443b7c4e22bc8e45d`. [read] The 33 pinned generating SCCs remain current. The four active Wave 10 Batch 1 briefs were committed at `464776086dc6cd0c6d4b3c478f438dd4025b79ef`. [Module inventory and controls](../../wiki/pages/08-lean-inventory.md#verified-proof-modules-at-pass-v12) · [Wave 10 queue](../../wiki/pages/09-open-problems-queue.md#wave-10-batch-1)
+
+## Pass v13 · 10 December 2026
+
+[computed] The two Wave 10 Batch 1 submissions at `602d839795465ab4e1fb1387c1959952855497f3` add **B202–B220**. Each archive entry matches its pinned inbox blob byte for byte. The **57,746 bytes** of rows **1–84** retain SHA-256 `053cfb62d84eecce3af832493630bb186d44553230ad76d76e86b0a0de7cc1c2`. Rows **85–86** append **1,997 bytes**, SHA-256 `f08908647c3db706521e92db20a9117408dfec8e885eba4f323457874c3f1de4`. The complete **86-row ledger** has **59,743 bytes**, SHA-256 `d333fe92fc2327b995da33c290b15075d9718aa6979af09f3794055de986e36d`. Row and slice digests include their terminating LF. *Merge ledger* *(private archive)* · [Curation protocol](../../wiki/PROTOCOL.md#L40-L52)
+
+| Topic | Archived input and coverage | Archive bytes | SHA-256 of archive bytes | JSONL bytes | SHA-256 of JSONL row |
+|---|---|---:|---|---:|---|
+| 85 | [computed] *Astra · Gate B #18* *(private archive)* · [B202–B208](../../wiki/pages/10-verified-building-blocks.md#b202-field-abc-implies-all-three-sharp-szpiro-bounds) | 4,267 | `da4c7d8ba9b46b7d1e323ab80d0c0793cca9b77cbe35688aaaa41c13b877a0c1` | 984 | `f1f5212ddb160a654568d2c1f73fa299439b0072d426f486caeb07f4d32d1612` |
+| 86 | [computed] *Carbon · W10-03 and W10-04* *(private archive)* · [B209–B220](../../wiki/pages/10-verified-building-blocks.md#b209-source-corrections-for-the-core-engine) | 7,259 | `585dfb94705a0c390203cf70433f6eae24fc24a4ba303bf0bbf8047ca880e4ea` | 1,013 | `8b1d8489abd7e90d3dbdcceef9fe9074b1a02f56f26750885c84e5ba23b16f4f` |
+
+[computed] The 65-row manifest has SHA-256 `1a40eb9ad04e8d0f29c1a1f961821cdd657ee1331627ae7eca9a738d8185b318`. [lean-direct] The field implication closes at the archive constant. Five rational results and the `11a1` refutation leave `OverRationals` for Batch 2A. *Manifest* *(private archive)* · [Gate B #18](../../attacks/wave-10/gateb_lean_audit_w10_batch1_astra.md#L27-L64) · [W10-09 and W10-10](../../wiki/pages/12-stage-b-plan-review.md#wave-10-batch-2a)
