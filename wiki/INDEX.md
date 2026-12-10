@@ -1,12 +1,21 @@
 # Stage-B building and proving workbench
 
-**Wiki v7 · Curated 2026-12-10T06:41:12+07:00 (Bangkok).** B99–B116 integrate eleven committed contributions. R1–R7 and the two-premise E08-Joint now have complete Lean proofs. W5-02 establishes fixed-slope abc over every number field. R8 and R9 retain explicit formal obligations. [Changelog and eleven SHA-256 receipts](pages/09-changelog.md) · [Lean inventory](pages/08-lean-inventory.md) · [Pass v8 queue](pages/12-stage-b-plan-review.md#pass-v8-queue)
+[read] **Wiki v8 · Curated 2026-12-10T11:28:41+07:00 (Bangkok) at `497c5f1`.** Four contributions add B117–B128. The Wave 4 Pro reviews are complete, Gate B #10 passed Fable’s 54 exports, and the CP-070 Frobenius digit remains open. Twelve 6 Pro briefs are active in Wave 6. [Four curation receipts](pages/09-changelog.md) · [Module census](pages/08-lean-inventory.md#verified-proof-modules-at-pass-v8) · [Wave 6 batches](pages/12-stage-b-plan-review.md#wave-6-batches)
 
 ## Start here
 
-1. The [executive synthesis](pages/00-executive-synthesis.md) explains the height, slope-one and reciprocity questions. The [building-block register](pages/10-verified-building-blocks.md) gives the hypotheses and sources for B01–B116.
-2. The [Lean inventory](pages/08-lean-inventory.md) gives the exact archive implications. The [module register](pages/10-verified-building-blocks.md#lean-module-register-at-pass-v7) lists the 30 proof files and the [declaration catalog](pages/01-lean-forensics-catalog.md) lists the 41 released inputs.
-3. The [specification tests](pages/11-spec-tests-and-proof-attacks.md) preserve the original fixtures. The [model strategy](pages/11-model-strategy.md) explains how a proposed proof, counterexample or formal witness is evaluated. The [Stage-B plan review](pages/12-stage-b-plan-review.md) tracks the corresponding proof obligations.
+1. [read] The [executive synthesis](pages/00-executive-synthesis.md) explains the height, slope-one and reciprocity questions. The [building-block register](pages/10-verified-building-blocks.md) gives the hypotheses and sources for B01–B128.
+2. [read] The [Lean inventory](pages/08-lean-inventory.md) gives the exact archive implications. Its [31-module census](pages/08-lean-inventory.md#verified-proof-modules-at-pass-v8) records source lines and stored declarations for each proof file. The [declaration catalog](pages/01-lean-forensics-catalog.md) describes the 41 released inputs.
+3. [read] The [specification tests](pages/11-spec-tests-and-proof-attacks.md) preserve the original fixtures. The [model strategy](pages/11-model-strategy.md) explains how a proposed proof, counterexample or formal witness is evaluated. The [Stage-B plan review](pages/12-stage-b-plan-review.md) tracks the corresponding proof obligations.
+
+## What Pass v8 settled
+
+| Topic | Result and next question |
+|---|---|
+| Dyadic Frey degrees | [derived] Carbon cut the upper coefficient from 32 to 8 with an exact Vélu tree. The open Wall 2 test combines fixed small-prime operators with a polynomial numerical Sturm cutoff. [B117–B119](pages/03-diophantine-engine.md#wall-2-after-the-w4-01-and-w4-02-audit) |
+| Upstream arithmetic | [derived] The original three marked rows on the weight-four fibre $E_{96/215}$ have rank at most two. CP-070 leaves one Frobenius digit at 3. CP-064 gives $A_5$ minimum virtual degree 3, or 4 with $n_{\mathbf1}=0$. [CP-048 to CP-070](pages/08-josebrox-repo-audit.md#cp-048-to-cp-070) |
+| Archive deductions | [lean-direct] Both atypical covers and eight internal archive reductions passed Gate B #10. [derived] [computed] The geometric septic census leaves nonplanar cases. Field abc yields the classical elliptic-height slope with a tame local upper bound. [Exact archive types](pages/01-lean-forensics-catalog.md#gate-b-10-consequences-for-the-released-statements) · [Septic](pages/03-diophantine-engine.md#fourtermequation-at-exponent-seven) · [Height](pages/03-diophantine-engine.md#field-abc-and-the-dimension-one-height) |
+| Formal coverage | [computed] All 31 tracked modules have clean replay and axiom-audit receipts, covering 23,769 physical source lines and 3,059 stored declarations. Fable’s module adds 147 declarations with ten archive imports. [Per-module ledger](pages/08-lean-inventory.md#verified-proof-modules-at-pass-v8) |
 
 ## What Pass v7 settled
 
@@ -53,16 +62,16 @@
 | [07 · Artin and converse theorems](pages/07-artin-and-converse.md) | The zero-weight catch, two Gram obstructions and the twist-preserving twins. |
 | [07 · Open problems and chasms](pages/07-open-problems-and-chasms.md) | The outstanding mathematical decision for each numbered attack. |
 | [08 · Lean inventory](pages/08-lean-inventory.md) | Nine unary arrows, E08-Joint, the 33 generating components and the current Lean scope. |
-| [08 · JoseBrox source audit](pages/08-josebrox-repo-audit.md) | November’s proof contracts and their attempted transfers of rank and volume. |
-| [09 · Open problems queue](pages/09-open-problems-queue.md) | Eight Wave 4 briefs, remaining questions and the historical forensic queue. |
-| [09 · Changelog](pages/09-changelog.md) | Eleven v7 contributions in ledger order, with their full SHA-256 values and block IDs. |
-| [10 · Verified building blocks](pages/10-verified-building-blocks.md) | B01–B116 with mathematical hypotheses, proof scope and sources, plus the 30-file formalization register. |
+| [08 · JoseBrox source audit](pages/08-josebrox-repo-audit.md) | November’s proof contracts, the CP-070 rank and digit tests, and the companion proofs. |
+| [09 · Open problems queue](pages/09-open-problems-queue.md) | Active Wave 6 targets, completed reviews and earlier research questions. |
+| [09 · Changelog](pages/09-changelog.md) | Four v8 contributions in ledger order, with full SHA-256 values and block IDs. |
+| [10 · Verified building blocks](pages/10-verified-building-blocks.md) | B01–B128 with mathematical hypotheses, proof scope and sources. |
 | [11 · Specification tests and proof attacks](pages/11-spec-tests-and-proof-attacks.md) | Reproducible adversarial controls and historical proof briefs. |
 | [11 · Model strategy](pages/11-model-strategy.md) | Cross-family proof review, the four specification layers and evidence tags. |
-| [12 · Stage-B plan review](pages/12-stage-b-plan-review.md) | Gate A v1/v2, Wave 5 returns, formal obligations and the Pass v8 queue. |
+| [12 · Stage-B plan review](pages/12-stage-b-plan-review.md) | Gate A and Gate B decisions, closed v8 reviews and all twelve Wave 6 briefs. |
 
 ## Curation and custody
 
-[read] Pass v7 ends at ledger row 61. Carbon’s W4-01/02 audit and Fable’s 14-file deep audit are queued for v8 with any later submissions. [Pass v8 queue](pages/12-stage-b-plan-review.md#pass-v8-queue) · [Changelog](pages/09-changelog.md)
+[computed] Pass v8 ends at ledger row 65. The first 61 rows match the original 38,362 bytes at `497c5f1`. Rows 62–65 correspond to the Front 2 audit, CP-070 review, fifteen-file audit and Gate B #10. [Pass v8 changelog](pages/09-changelog.md#pass-v8--10-december-2026) · *Ledger rows* *(private archive)*
 
-[read] The protocol defines the evidence tags and the atomic curator lock. Each v7 ledger digest identifies the unchanged bytes of one archived submission. [Protocol](PROTOCOL.md) · [Submission guide](inbox/README.md) · [Validator](tools/validate_wiki.py) · *SHA-256 ledger* *(private archive)*
+[read] The protocol defines the evidence tags, atomic curator lock and append-only receipt rules. [Protocol](PROTOCOL.md) · [Validator](tools/validate_wiki.py)

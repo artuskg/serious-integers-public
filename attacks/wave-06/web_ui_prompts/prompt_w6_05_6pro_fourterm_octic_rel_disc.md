@@ -1,0 +1,62 @@
+# Wave 6 Research Attack `W6-05` — Priority-2 Structural Deep Dive: `FourTermEquation` (`N = 8` Octics vs. `N = 7` Gap) & Intrinsic Different / `AbcInequalityRelative` Discriminant Splitting
+
+## Context & Verified Starting Point
+You have the attached `statements_only.tar` (`41` Lean 4 statement files for Levent Alpöge & colleague's Dec 8 arithmetic framework). Through Waves 1–5 we kernel-verified the deductive spine (`R1–R7`, `E08-Joint`, `W5-02`, `B46`, `30` Lean files, `22,181` lines), and our open-problems queue (`wiki/pages/09-open-problems-queue.md`) highlights **two deeply revealing Priority-2 fingerprints** directly encoded in the unmodified archive files `FourTermEquation.lean` and `AbcInequalityRelative.lean`:
+1. **`FourTermEquation.lean` (`namespace Arithmetic.LevelSeven.NumberFieldForm`, `namespace Arithmetic.PlaneOctic`):**
+   ```lean
+   def HeightLe {F : Type} [Field F] [NumberField F] (n N : ℕ) (c x : Fin 4 → F) : Prop :=
+     N * logHeight x ≤ logHeight c⁻¹ + (ack 13 28 * (count fun v : HeightOneSpectrum (𝓞 F) =>
+       ∃ i, v.valuation F (c i) ≠ 1) + ack 13 (finrank ℚ F + n) * (1 + Real.log |(discr F : ℝ)|))
+
+   def OffLines : Prop := ∀ (F : Type) [Field F] [NumberField F] (N : ℕ), 7 ≤ N → N ≠ 8 → ∀ c x : Fin 4 → F,
+     (∀ i, c i ≠ 0) → ∑ i, c i * x i ^ N = 0 → (∀ i j, i ≠ j → c i * x i ^ N + c j * x j ^ N ≠ 0) → HeightLe 29 N c x
+   ```
+   - Notice the extraordinary structural signature: **`7 ≤ N` AND `N ≠ 8`**, with namespace `LevelSeven` and `PlaneOctic`!
+   - Earlier (`B13`), we verified an explicit $N = 8$ smooth genus-one quartic (`j = 11090466/2401`, `j(E/G2) = 740772/49`, `j(E/G4) = 432/7`) whose plane image is a **degree-8 octic with four smooth contacts of order 8**, explaining geometrically why `N = 8` is exceptional — **yet two critical questions remain open**:
+     (a) Can we exhibit an **explicit infinite family of off-line rational/number-field solutions of unbounded height** to $c_0 x_0^8 + c_1 x_1^8 + c_2 x_2^8 + c_3 x_3^8 = 0$ (literally refuting `OffLines` if `N ≠ 8` were dropped!), and classify the four-contact octics across the 72 labeled $N = 8$ dessins?
+     (b) Why does `N = 7` (`LevelSeven`) **survive** when the classical Wronskian/Riemann–Hurwitz degree argument loses $(N - 8) = -1$? What is the exact geometric/arithmetic extra input at `N = 7` (e.g., hyperbolic/general-type surface $c_0 x_0^7 + c_1 x_1^7 + c_2 x_2^7 + c_3 x_3^7 = 0 \subset \mathbb{P}^3$, its Fermat/diagonal quartic-to-septic maps, or Green–Griffiths / Vojta / Bombieri–Lang / `EffectiveSubspace` constants matching `ack 13 28` and `ack 13 (finrank ℚ F + 29)`)?
+2. **`AbcInequalityRelative.lean` (`RelativeAt`) & Intrinsic Different Preservation:**
+   - Expanding `AbcInequalityRelative.RelativeAt` via $\delta(F) = \delta(k) + \delta(F/k)$ ($\delta(L) = \log\lvert\operatorname{Disc} L\rvert/[L:\mathbb{Q}]$) gives **asymmetric** discriminant coefficients: **$t = 1 + \frac{1}{n+1}$ on the relative discriminant $\delta(F/k)$** versus **$t + C_{\mathrm{rel}}(r, n)$ on the base discriminant $\delta(k)$**, where $C_{\mathrm{rel}}(r, n) = 2^{2^{((r+3)!)^{160}(n+2)^2}}$ and $r = [F : k]$!
+   - Meanwhile, our earlier audits flagged a sharp obstruction on ordinary Wronskians / higher jets: for $x = m\sqrt{2}$ over $\mathbb{Q}$, can a saturated determinant yield intrinsic discriminant $8$ independently of $m$ while preserving its adelic norm bound — and what happens on genuinely ramified extensions $t = x^e$ under $n$ successive derivatives (where ordinary Wronskians lose the quadratic different exponent $\binom{n}{2} = n(n-1)/2$)?
+
+## Strict Gate-A v3 Specification & Sandbox Rules (Mandatory)
+- **NO uncoupled abstract proxy structs:** Every Lean theorem MUST bind strictly to unmodified `statements_only/` types (`FourTermEquation`, `AbcInequalityRelative`, `EffectiveSubspace`, `EffectiveRoth`) OR concrete Mathlib objects (`Polynomial`, `MvPolynomial`, `Matrix`, `Rat`, `Real`, `Fin 4`, explicit number-field algebraic identities). Any modular `[lean-helper]` lemma MUST include nontrivial positive AND negative witnesses in the same file.
+- **Pure mathematical truth only:** Back every claim with explicit algebraic proofs and Python/SymPy/mpmath verifications.
+- **Offline sandbox rules:** Python/SymPy/mpmath available; NO `lean`/`lake` binary, NO internet access, NO `.zip`. Always include **ONE complete standalone inline fenced ```` ```lean ```` file verbatim** in your response!
+
+## Concrete Research Targets (Attack ALL THREE Parts Deeply)
+
+### Part I — `FourTermEquation.lean`: Explicit `N = 8` Refutation of Unqualified `OffLines`, the 72 Dessins, and the Exact `N = 7` Extra Input
+1. **Explicit Unbounded-Height Off-Line Family at `N = 8`:**
+   - Using the `B13` smooth genus-one quartic (`j = 11090466/2401`, four contacts of order $8$) — or any positive-rank elliptic curve mapping into a Fermat octic surface $c_0 x_0^8 + c_1 x_1^8 + c_2 x_2^8 + c_3 x_3^8 = 0$ (`c_i ≠ 0`, off all pairwise lines $c_i x_i^8 + c_j x_j^8 = 0$) — construct in Python/SymPy an **EXPLICIT fixed coefficient tuple $(c_0, c_1, c_2, c_3) \in (\mathbb{Q}^\times)^4$ (or fixed number field $F$) AND an explicit positive-rank elliptic curve $E(F)$** (with a verified infinite-order rational point $P \in E(F)$, computing $P, 2P, 3P, \dots$ and checking `c_i x_i^8 + c_j x_j^8 ≠ 0` and unbounded `logHeight x`!) that **literally refutes `OffLines` at `N = 8`!**
+   - Wait: verify carefully whether the `B13` curve itself has positive Mordell–Weil rank over $\mathbb{Q}$ (or over an explicit quadratic field $\mathbb{Q}(\sqrt{d})$!), AND check classical known genus-1/genus-0 families on $c_0 x_0^8 + c_1 x_1^8 + c_2 x_2^8 + c_3 x_3^8 = 0$ (e.g., Demjanenko / Elkies / Bremner / Euler-type / `x_0^8 + ...` parametric genus-1 curves!).
+   - Also check the **72 labeled dessins** for $N = 8$: verify the two linear exactness conditions for differentials and the pole divisor at the fourth contact point, determining exactly how many of the 72 produce genuine smooth four-contact octics (versus degenerate or non-existent cases)!
+2. **The Exact `N = 7` (`LevelSeven`) Survival Mechanism vs. `N = 8` Failure:**
+   - Compute the exact **geometric genus / canonical bundle / Green–Griffiths jet / Vojta–Cartan–Nochka** invariants for the diagonal surface $S_N : \sum_{i=0}^3 c_i x_i^N = 0 \subset \mathbb{P}^3$ and its curves $C \subset S_N$ at **$N = 6, 7, 8, 9$**:
+     - For $N = 6$: smooth sextic curves of genus $0$ or $1$ exist on $S_6$ (check explicitly!).
+     - For $N = 7$: why does `N = 7` have **NO** nondegenerate genus-0 or genus-1 curves off the lines (`c_i x_i^7 + c_j x_j^7 = 0`)?! Check Demjanenko–Voloch–Green–Fujimoto–Brotbek / Cartan–Wronskian / `7 > 2*(4 - 1) = 6` vs the **exact 4-term Wronskian threshold**!
+     - Wait: WHY did `N = 8` fail while `N = 7` AND `N ≥ 9` are BOTH included in `FourTermEquation.lean` (`7 ≤ N → N ≠ 8`)?! **SOLVE THIS MYSTERY COMPLETELY!!** Look closely at the parity/divisibility of $N = 8$ vs $N = 7$ and $N \ge 9$:
+       - For $N = 8$: a degree-$4$ genus-$1$ curve $E \subset \mathbb{P}^3$ (intersection of two quadrics, or degree-$2$ cover of $\mathbb{P}^1$ ramified at $4$ points with ramification order $8$ via a map to the Fermat octic!) can satisfy $c_0 x_0^8 + c_1 x_1^8 + c_2 x_2^8 + c_3 x_3^8 = 0$ because $4 \mid 8$ or $2 \mid 8$ (check the exact Riemann–Hurwitz equation for a map from a genus-1 curve to $\mathbb{P}^1$ with ramification orders $(e_1, e_2, e_3, e_4)$ dividing $N$ or via $f_0 + f_1 + f_2 + f_3 = 0$ with $N$-th powers!!).
+       - For $N = 7$ (odd prime!) vs $N = 8$ vs $N \ge 9$: prove **rigorously** why $N = 8$ admits an off-line genus-$1$ curve (`B13`!), whether ANY $N \ge 9$ admits one, and what **exact** theorem/mechanism proves finiteness/height-boundedness at **`N = 7`** (and why `FourTermEquation.lean` has `namespace Arithmetic.LevelSeven.NumberFieldForm`, `namespace Arithmetic.PlaneOctic`, `ack 13 28`, and `ack 13 (finrank ℚ F + 29)` — cross-check `ack 13` against all other files in `statements_only.tar` in `/mnt/data`!!).
+
+### Part II — Intrinsic Different Preservation & `AbcInequalityRelative.RelativeAt` Discriminant Splitting
+1. **Exact Saturated Determinant Test for $x = m\sqrt{2}$ and Genuinely Ramified $t = x^e$:**
+   - Construct explicitly in Python/SymPy a saturated determinant over $\mathbb{Z}$ for $x = m\sqrt{2}$ over $\mathbb{Q}$ whose discriminant equals $8$ independently of $m \ge 1$ while keeping its archimedean/adelic norm bounded cleanly (explicit matrix + Smith Normal Form + Hadamard norm for $m = 1, 2, 5, 17, 100$).
+   - Now test **genuinely ramified $t = x^e$** ($e = 2, 3, 4$, wild $p = 2, 3$ and tame $p = 5$) under $n$ successive logarithmic/Hasse–Schmidt derivatives $D^{(k)}$ ($k = 0, \dots, n-1$):
+     - Compute the exact $p$-adic valuation of the ordinary Wronskian determinant $\det(D^{(j)}(f_i))$ vs. **first-order independent directions / logarithmic derivatives $t \frac{d}{dt}$** vs. **saturated Hasse–Schmidt divided-power jets**!
+     - Prove quantitatively whether the quadratic different loss $\binom{n}{2} = n(n-1)/2$ is **unavoidable** for single-variable $n$-th order jet Wronskians on a ramified cover $t = x^e$, OR can be avoided by switching to logarithmic Hasse–Schmidt operators (and compute the exact remaining different penalty $\Delta_{\mathrm{ram}}$!).
+2. **Exact Derivation of the `AbcInequalityRelative` Asymmetric Coefficient Signature ($t$ on $\delta(F/k)$ vs. $t + C_{\mathrm{rel}}(r, n)$ on $\delta(k)$):**
+   - Inspect `AbcInequalityRelative.lean` and `VojtaConjecture.lean` / `EffectiveSubspace.lean` in `statements_only.tar` in `/mnt/data`.
+   - Prove the exact algebraic decomposition of `RelativeAt` under $\delta(F) = \delta(k) + \delta(F/k)$ and derive **mathematically** why a relative Vojta / ramification / Belyi-cover descent produces **$1 + \frac{1}{n+1}$** on the relative discriminant $\delta(F/k)$ while multiplying the base discriminant $\delta(k)$ by **$t + C_{\mathrm{rel}}(r, n)$** (with $r = [F:k]$ and $((r+3)!)^{160}$)!
+   - Also check the **exact origin of $\varepsilon^{-6}\log^5$** in `EffectiveRoth.lean` (Priority-2 Open Problem #5: compare Dyson/Bombieri–Vaaler/Subspace cofactor cost $4^r$ against $\varepsilon^{-6}\log^5$ and inspect `EffectiveRoth.lean` + `EffectiveSubspace.lean` constants in `statements_only.tar`).
+
+### Part III — Complete Standalone Lean `4.34.1` Formalization (`Wave6_FourTermOctic_And_RelativeDiscriminant.lean`)
+Provide **ONE complete, self-contained, zero-`sorry`, zero-warning Lean `4.34.1` (`Mathlib v4.34.1`) file** verbatim inside a single ```` ```lean ```` fenced block, importing `Mathlib` and unmodified `FourTermEquation`, `AbcInequalityRelative`, `EffectiveRoth` (`set_option autoImplicit false`, `set_option maxHeartbeats 1600000`):
+1. **Unmodified `FourTermEquation.lean` Theorems & `N = 8` Off-Line Octic Certificates:**
+   - Prove exact algebraic identities for the `B13` $N = 8$ smooth genus-one quartic / four-contact octic (`j = 11090466/2401`, exact sextic/octic polynomial identities over `ℚ`) AND formalize your concrete `N = 8` off-line solution witness(es) satisfying `∑ i : Fin 4, c i * x i ^ 8 = 0` with `∀ i, c i ≠ 0` and `∀ i j, i ≠ j → c i * x i ^ 8 + c j * x j ^ 8 ≠ 0` (plus a concrete negative control showing a degenerate on-line point fails the off-line hypothesis!);
+   - Prove concrete direct lemmas on unmodified `FourTermEquation.Arithmetic.PlaneOctic.HeightLe` and `OffLines` (e.g., projective scaling invariance `x ↦ λ • x` and `c ↦ μ • c` of the equation and off-line condition, and exact height-bound monotonicity in `n`).
+2. **Unmodified `AbcInequalityRelative.lean` Discriminant-Splitting & Wild-vs-Tame Different Witnesses:**
+   - Prove the exact real algebraic identity decomposing `RelativeAt`'s discriminant terms into `t * δ(F/k) + (t + C_rel(r, n)) * δ(k)` directly against the literal expressions in `AbcInequalityRelative.lean`;
+   - Formalize the exact saturated-determinant theorem for $x = m\sqrt{2}$ (discriminant $8$ independent of $m \ge 1$) AND the exact Hasse–Schmidt / Wronskian valuation formulas for $t = x^e$ (both positive witness for logarithmic $t\frac{d}{dt}$ and negative quadratic-loss witness $\binom{n}{2}$ for ordinary Wronskians!).
+
+End the Lean file with `#print axioms` on every major theorem, and follow the Lean fence with a brief list of any Mathlib `v4.34.1` lemma names to verify on host compile.

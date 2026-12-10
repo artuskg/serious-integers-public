@@ -1,0 +1,41 @@
+# Wave 6 Formalization Batch `W6-L1` (`6 Pro`) — Complete Unconditional Lean `4.34.1` Proof of $|\sqrt[3]{2} - p/q| > 10^{-7} q^{-59/20}$
+
+## Objective (Zero Proxy Structs — Concrete Landmark Theorem!)
+Upgrade our verified Wave 5 `W5-05` mathematical breakthrough (`[computed]`) into a **100% self-contained, unconditional, kernel-verified Lean `4.34.1` (`Mathlib v4.34.1`) theorem** proving the explicit effective irrationality measure for $\sqrt[3]{2}$ for **ALL** integers $p \in \mathbb{Z}$ and **ALL** positive integers $q \ge 1$:
+
+```lean
+theorem cbrt_two_effective_irrationality_measure (p : ℤ) (q : ℕ) (hq : 1 ≤ q) :
+    (10 : ℝ) ^ (-7 : ℤ) * (q : ℝ) ^ (-(59 : ℝ) / 20) <
+      |(2 : ℝ) ^ ((1 : ℝ) / 3) - (p : ℝ) / (q : ℝ)|
+```
+*(Equivalently, with rational-exponent clearing: `(1 : ℝ) / 10 ^ 7 < |(2 : ℝ) ^ ((1 : ℝ) / 3) - (p : ℝ) / (q : ℝ)| * (q : ℝ) ^ ((59 : ℝ) / 20)` — prove BOTH forms, plus the clean `Real.rpow` vs `x^3 = 2` formulation `∀ γ : ℝ, γ ^ 3 = 2 → ...` so it requires ZERO `rpow` friction for downstream users!)*
+
+## Strict Execution & Offline Sandbox Rules (Mandatory)
+1. **Offline Sandbox Mode:** Your sandbox has Python/SymPy/mpmath, **NO `lean`/`lake` binary**, and **NO internet access**. Do NOT attempt external downloads or connectors. Write clean, idiomatic **Lean `4.34.1` + Mathlib `v4.34.1`** code (`set_option autoImplicit false`, `set_option maxHeartbeats 1600000`, NEVER `maxHeartbeats 0`, ZERO `sorry`, ZERO `admit`, ZERO custom `axiom`, ZERO `native_decide`).
+2. **Unmodified Archive Import:** Import `Mathlib` and unmodified `EffectiveRoth` from `statements_only.tar` (attached in `/mnt/data`), and also include the clean comparison showing that for `f = X^3 - 2` (`d = 3`), our unconditional effective constant `10^{-7}` & exponent `59/20 = 2.95` beats Liouville's `3` unconditionally with `q_0 = 1` (without assuming `EffectiveRoth.Statement`!).
+3. **Mandatory Delivery Format:** Print the **ENTIRE** Lean file `Wave6_Cbrt2_EffectiveMeasure_Formal.lean` verbatim inside **ONE single ```` ```lean ```` fenced code block** in your response (do NOT rely only on download links, NO `.zip` archives!). Immediately after the Lean block, list any Mathlib `v4.34.1` lemma names you are uncertain about so our local host compiler loop can verify and compile it in one quick pass.
+
+## Complete Self-Contained Mathematical Proof Blueprint (Verified in `W5-05` & Carbon Audit!)
+Use Python/SymPy/mpmath in your sandbox to double-check every single numeric bound and algebraic identity before writing the Lean proofs:
+1. **Hypergeometric Padé Polynomials & Exact Integral Denominator Saving (`a = 128, b = 125`):**
+   - For $\alpha = 1/3$, define the falling-product generalized binomials and
+     $$P_n(a, b) = \sum_{k=0}^n \binom{n + 1/3}{k} \binom{n - 1/3}{n - k} a^k b^{n-k}, \qquad Q_n(a, b) = \sum_{k=0}^n \binom{n - 1/3}{k} \binom{n + 1/3}{n - k} a^k b^{n-k}.$$
+   - Let $M_n = 3^{\nu_3(n!)}$ (or the clean sufficient integer clearing factor $3^{\lfloor n/2 \rfloor}$? Wait: verify the EXACT bound! With $M_n = 3^{\nu_3(n!)}$: since $3^k k! \binom{n \pm 1/3}{k} \in \mathbb{Z}$ and $\nu_3(n!) = \sum_{j \ge 1} \lfloor n/3^j \rfloor < n/2$, **prove in Lean** that $3^n M_n P_n(a,b) \in \mathbb{Z}$? Even cleaner: check the exact power of $3$ needed for $a = 128, b = 125$ (`a - b = 3`!!)! Because $a = 128 = b + 3$, expanding in powers of $(a - b) = 3$:
+     $$P_n(128, 125) = \sum_{j=0}^n \binom{n + 1/3}{j} \binom{2n - j}{n} 3^j 125^{n-j}!!$$
+     LOOK AT THAT MAGIC: the $3^j$ factor from $(128 - 125)^j = 3^j$ **AUTOMATICALLY CANCELS the $3^j$ denominator of $\binom{n + 1/3}{j}$**, leaving ONLY $j!$ in the denominator — and since $\gcd(3, j! / 3^{\nu_3(j!)}) = 1$ while $3^j \binom{n+1/3}{j} \cdot j! \in \mathbb{Z}$ and $\binom{2n-j}{n} \in \mathbb{Z}$, multiplying by **$M_n = 3^{\nu_3(n!)}$** clears EVERY prime (wait: check prime $p \neq 3$! For $p \neq 3$, $\nu_p(\binom{n+1/3}{j}) \ge 0$ because $\frac{1}{3}$ is a $p$-adic integer for all $p \neq 3$, so $3^j \binom{n+1/3}{j} = \frac{\prod_{i=0}^{j-1}(3n+1-3i)}{j!}$ has denominator ONLY a power of $3$ dividing $3^{\nu_3(j!)} \le 3^{\nu_3(n!)} = M_n$!!)!
+   - **Check how clean that is in Lean `4.34.1`:** Prove `∀ p : ℕ, p.Prime → p ≠ 3 → p ^ padicValNat p (j !) ∣ ∏ i ∈ Finset.range j, (3 * n + 1 - 3 * i)` (since `3` is invertible mod `p^k`, multiplying by `3⁻¹` turns the arithmetic progression `3n+1, 3n-2, ...` into `j` consecutive integers mod `p^k`, whose product is divisible by `j!` mod `p^k`!!). Hence $M_n \cdot P_n(128, 125) \in \mathbb{Z}$ and $M_n \cdot Q_n(128, 125) \in \mathbb{Z}$, so $p_n = 5 M_n P_n(128, 125) \in \mathbb{Z}$ and $q_n = 4 M_n Q_n(128, 125) \in \mathbb{Z}$!!
+2. **Exact Growth Upper Bound $0 < q_n < 8 Q^n$ (`Q < 877`):**
+   - From positivity of every term in the Vandermonde form (or explicit upper bound using $M_n \le 3^{n/2}$ and binomial sum bound), prove $0 < q_n < 8 \cdot 877^n$ for all $n \ge 0$!
+3. **Exact Approximation Remainder Bound $|q_n \sqrt[3]{2} - p_n| < \frac{1}{25} E^{-n}$ (`E > 162/5`):**
+   - Use the **exact elementary power-series / Taylor remainder** (NO fancy contour integration needed — avoids heavy `MeasureTheory` / `intervalIntegral` friction if desired, OR use a clean elementary `intervalIntegral` on `[0, 1]` of $t^n (1-t)^n (1 + \frac{3}{125} t)^{-n-1/3}$!):
+     - Recall the classical **Euler beta-integral representation** of the Padé remainder $R_n(z) = (1 + z)^{1/3} Q_n(1+z, 1) - P_n(1+z, 1)$ at $z = 3/125$:
+       $$R_n(z) = \frac{\sin(\pi/3)}{\pi} \cdot \dots \quad \text{OR purely elementary real integral:} \quad R_n(z) = \frac{\binom{n-1/3}{n}}{\dots} \text{ / direct Taylor series of } (1+z)^{1/3} Q_n(1+z) - P_n(1+z)!!$$
+     - **STOP AND CHECK WHICH IS CLEANEST IN LEAN `4.34.1`:** The **direct binomial series** $(1+z)^{1/3} = \sum_{m=0}^\infty \binom{1/3}{m} z^m$ (`Real.one_add_rpow_hasSum` / `hasSum_binomialSeries` at $|z| = 3/125 < 1$!) multiplied by the polynomial $Q_n(1+z)$ vanishes through degree $2n$ (`m = 0..2n` — purely algebraic polynomial identity!), and for EVERY $m \ge 2n+1$, the coefficient is an explicit finite alternating/bounded sum bounded directly by a geometric series in $z = 3/125$!!
+     - Verify in Python that the **purely algebraic series-tail bound** (zero `intervalIntegral` needed, just `tsum` / `HasSum` of a geometric series at $z = 3/125$!) gives $|q_n \sqrt[3]{2} - p_n| < \frac{1}{25} (162/5)^{-n}$ (or verify the exact cleanest constant $E > 162/5$ using either `intervalIntegral` or direct `HasSum` — pick whichever gives the cleanest, shortest, 100%-elementary Lean `4.34.1` proof!).
+4. **Non-Vanishing Adjacent Determinant $p_n q_{n+1} - p_{n+1} q_n \neq 0$:**
+   - Prove $P_n(T) Q_{n+1}(T) - P_{n+1}(T) Q_n(T) = c_n (T - 1)^{2n+1}$ with $c_n \neq 0$ (evaluating at $T = 128/125 \neq 1$ gives $p_n q_{n+1} - p_{n+1} q_n \neq 0$ for all $n \ge 0$!).
+5. **Standard Padé-to-Measure Transfer + Finite Small-$q$ Verification:**
+   - Prove the general elementary transfer lemma: if $0 < q_n < C_1 Q^n$, $|q_n \gamma - p_n| < C_2 E^{-n}$, and $p_n q_{n+1} - p_{n+1} q_n \neq 0$ for all $n \ge 0$, then for every $p \in \mathbb{Z}, q \ge 1$, $|\gamma - p/q| > c \cdot q^{-\mu}$ with $\mu = 1 + \frac{\log Q}{\log E}$ and explicit $c$!
+   - Plug in $Q = 877$, $E = 162/5$, prove the exact integer inequalities $877^{20} \cdot 5^{39} < 162^{39}$ (giving $\mu < 59/20$) and $25 \cdot 877^2 < 3 \cdot 10^7$ (giving $c > 10^{-7}$), and close all small $q$ cleanly (for $q \le q_{\mathrm{thresh}}$, note $|\gamma - p/q| \ge \frac{|2 q^3 - p^3|}{q^3 (\gamma^2 + \gamma|p/q| + (p/q)^2)} \ge \frac{1}{6 q^3}$ since $2q^3 - p^3 \neq 0$ is a nonzero integer!! Wait: $\frac{1}{6 q^3} > 10^{-7} q^{-59/20} \iff q^{1/20} < \frac{10^7}{6} \iff q < (10^7/6)^{20} \approx 10^{124}$!! **OH!! WAIT A SECOND!! CHECK THAT!!** Since $2q^3 - p^3 \neq 0$ is a nonzero integer (`Irrational (2^(1/3))`), elementary Liouville ALREADY gives $|\sqrt[3]{2} - p/q| > \frac{1}{6 q^3} > 10^{-7} q^{-59/20}$ for ALL $1 \le q \le 10^{120}$, completely eliminating ANY finite case-splitting for small $q$!! Double-check that in Python — it makes the small-$q$ regime a **5-line proof**!!).
+
+End the Lean file with `#print axioms cbrt_two_effective_irrationality_measure` and all major theorems!

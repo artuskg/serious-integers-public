@@ -2,6 +2,7 @@
 """Validate the wiki and, with --math, run its canonical mathematical checks."""
 import argparse
 import json
+import math
 import os
 import re
 import subprocess
@@ -13,6 +14,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
+DEFAULT_CHECK_TIMEOUT = 120
 SLUG = re.compile(r"[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*")
 NAME = re.compile(rf"\d{{8}}-\d{{6}}_{SLUG.pattern}_{SLUG.pattern}_[a-fA-F0-9]{{4}}\.md")
 PAGES = tuple(s + ".md" for s in (
@@ -71,7 +73,14 @@ def timestamp(value):
         raise ValueError("timestamp needs a UTC offset")
 
 
-def entry(data, directory):
+def run_check(label, command, check_timeout, **kwargs):
+    try:
+        return subprocess.run(command, text=True, capture_output=True, timeout=check_timeout, **kwargs)
+    except subprocess.TimeoutExpired as exc:
+        raise ValueError(f"{label} timed out after {check_timeout:g}s") from exc
+
+
+def entry(data, directory, check_timeout=DEFAULT_CHECK_TIMEOUT):
     match = re.match(r"\A---\n(.*?)\n---\n(.+)\Z", data, re.S)
     if not match or not match[2].strip():
         raise ValueError("expected YAML frontmatter followed by a contribution")
@@ -81,7 +90,7 @@ def entry(data, directory):
         # This Mac ships Psych with Ruby. No installation or network needed.
         script = ("require 'yaml'; require 'json'; require 'date'; "
                   "puts JSON.generate(YAML.safe_load(STDIN.read, permitted_classes: [Date, Time]))")
-        result = subprocess.run(["ruby", "-e", script], input=match[1], text=True, capture_output=True)
+        result = run_check("YAML frontmatter parser", ["ruby", "-e", script], check_timeout, input=match[1])
         if result.returncode:
             raise ValueError("invalid YAML frontmatter")
         meta = json.loads(result.stdout)
@@ -149,19 +158,18 @@ def visible_files(directory):
     return sorted(p for p in directory.iterdir() if not p.name.startswith(".") and p.name != "README.md")
 
 
-def math_checks():
+def math_checks(check_timeout=DEFAULT_CHECK_TIMEOUT):
     if find_spec("sympy") is None:
         raise ValueError("--math requires a Python environment with SymPy")
 
     def run(label, args):
-        result = subprocess.run([sys.executable, "-B", *args], cwd=ROOT.parent,
-                                env={**os.environ, "PYTHONOPTIMIZE": "0"},
-                                text=True, capture_output=True)
+        result = run_check(label, [sys.executable, "-B", *args], check_timeout, cwd=ROOT.parent,
+                           env={**os.environ, "PYTHONOPTIMIZE": "0"})
         if result.returncode:
             raise ValueError(f"{label} failed:\n{result.stderr or result.stdout}")
         return result.stdout.rstrip()
 
-    # Only the reviewed canonical attack page and its two named fixtures run.
+    # Only the reviewed canonical page and the explicitly named fixtures run.
     page = ROOT / "pages" / PAGES[-1]
     source = page.read_text(encoding="utf-8")
     blocks = list(re.finditer(r"^(?P<fence>~{3,}|`{3,})python[ \t]*\n(.*?)^(?P=fence)[ \t]*$",
@@ -171,12 +179,15 @@ def math_checks():
     for block in blocks:
         line = source.count("\n", 0, block.start()) + 1
         run(f"{page.name}:{line}", ["-c", block[2]])
+    run("Wave 5 carbon check", ["attacks/checks/webui_audit_w5_05_07_08_carbon_check.py"])
     run("arithmetic framework", ["history/external_drops/arithmetic_framework_checks.py"])
     print(run("B13 elliptic quartics", [str(ROOT / "tools" / "check_elliptic_quartics.py")]))
-    print(f"OK: {len(blocks)} attack checks, arithmetic framework and B13 SymPy certificate passed")
+    print(f"OK: {len(blocks) + 1} attack checks (including Wave 5), arithmetic framework and B13 SymPy certificate passed")
 
 
-def validate(run_math=False):
+def validate(run_math=False, check_timeout=DEFAULT_CHECK_TIMEOUT):
+    if not math.isfinite(check_timeout) or check_timeout <= 0:
+        raise ValueError("--check-timeout must be a finite positive number of seconds")
     lock = ROOT / ".curator.lock"
     if lock.exists():
         raise ValueError("curator lock present; validate a released pass")
@@ -199,7 +210,7 @@ def validate(run_math=False):
             if not path.is_file() or not NAME.fullmatch(path.name):
                 raise ValueError(f"invalid entry filename: {path.name}")
             try:
-                _, body = entry(path.read_text(encoding="utf-8"), directory)
+                _, body = entry(path.read_text(encoding="utf-8"), directory, check_timeout)
                 markdown(path, body)
             except ValueError as exc:
                 raise ValueError(f"{path.name}: {exc}") from exc
@@ -233,7 +244,7 @@ def validate(run_math=False):
     if not listed or len(files) != 41 or len(names) != 41 or set(names) != files:
         raise ValueError("catalog must contain one inventory row per Lean file")
     if run_math:
-        math_checks()
+        math_checks(check_timeout)
     if lock.exists():
         raise ValueError("another curator started; rerun after release")
     print(f"OK: {len(pages)} pages, {len(files)} Lean inventory rows, 0 broken internal links, "
@@ -243,8 +254,10 @@ def validate(run_math=False):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--math", action="store_true", help="also run the exact Python/SymPy checks")
+    parser.add_argument("--check-timeout", type=float, default=DEFAULT_CHECK_TIMEOUT,
+                        help="wall-clock seconds per subprocess check (default: 120)")
     args = parser.parse_args()
     try:
-        validate(run_math=args.math)
+        validate(run_math=args.math, check_timeout=args.check_timeout)
     except (ValueError, OSError, TypeError) as error:
         sys.exit(f"validation failed: {error}")

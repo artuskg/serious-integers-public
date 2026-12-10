@@ -1,0 +1,67 @@
+# Wave 6 Research Attack `W6-07` — Upstream CP-070 Open Frobenius Bit at $p=3$, FL25 Contact-Thickness & GT39 Weight-4 Wall-1 Tests, & CP-064 Wall-3 Cone Controls
+
+## Context & Verified Starting Point
+You have the attached `statements_only.tar` (`41` Lean 4 statement files for Levent Alpöge & colleague's Dec 8 arithmetic framework). An independent audit of external reverse-engineering efforts through checkpoint CP-070 isolated **four sharp, concrete, completely falsifiable mathematical tests** directly intersecting our **Wall 1** (simultaneous multi-prime integral determinants) and **Wall 3** (Artin holomorphy / Brauer virtual-character sign):
+1. **Wall 1 — Rank-2 Collapse & Open Single Frobenius Bit at $p = 3$ on $E_{96/215}$ (`CP-069`/`CP-070`):**
+   - For the weight-four Legendre fibre $E = E_{96/215}$ ($y^2 = x(x-1)(x - 96/215)$, bad/active set $S = \{2, 3, 5, 7, 17, 43, \infty\}$, $T = \mathrm{Sym}^4 T_2 E(1)$, $L = T^D$), the global free integral cohomology lattice $K = H^1(G_S, L)$ has **free rank `2`** (with reduction lag `7` from the $C_{128}$ summand of $H^2(G_S, L)$), forcing the exterior cube of the original three marked rows to vanish identically even after adjoining finitely many good primes!
+   - On the resulting 2-dimensional free plane, writing $y_0$ for a primitive generator of the kernel of the first mark and $H'(y_0) = 8b,\ Z'(y_0) = 8d$, the original two-zero ideal is zero if $b \neq 0$ and $16 d \mathbb{Z}_2$ if $b = 0$.
+   - For the residual $c_3 = (1, -714)$, finite duality prescribes a global primal class modulo $64$ with localization $4(H'-\eta)$ at $2$, $32 q_p$ at $p \in \{3, 5, 43\}$, and $0$ elsewhere, reducing the detection bit $\theta(c_3) = \langle H' - \eta, y_6\rangle / 8 \pmod 2$ via reciprocity to the **single Frobenius bit $(q_3(\mathrm{Frob}_3))_1 \in \mathbb{F}_2$** in the toric-first frame — **whose value is currently OPEN!**
+2. **Wall 1 — FL25 Exact Contact-Thickness Free-Plus-Torsion Conservation Law:**
+   - For a primitive positive triple $a + b = c$, $e = v_p(abc) > 0$, $r \mid e$, giving the source log chart generator value $p^r$ yields the relative log cotangent cone $[\mathbb{Z}_p^2 \xrightarrow{(p^r, e/r)} \mathbb{Z}_p]$. Putting $g = \min(r, v_p(e/r))$, the kernel generator is $(-(e/r)/p^g, p^{r-g})$, its free projection has index $p^{r-g}$, and its cokernel has length $g$, so **free index length $+$ torsion length $= (r - g) + g = r$ identically**!
+   - With the Euclidean metric, the full-contact determinant dual gives $\log\operatorname{covol} = \sum r_p \log p - \frac{1}{2}\log(a^2+c^2)$, whereas the reduced `abc` target needs $\log\operatorname{rad}(abc) - \log c + O(1)$; their exact ratio is $abc / \operatorname{rad}(abc)$ (already $\ge 2^{m-1}$ on $(1, 2^m, 2^m+1)$!).
+3. **Wall 1 — GT39 Global Weight-4 Polynomial Detector:**
+   - For $f(x) = x^4 + 10x^3 - 12x^2 + 4x - 2$ and homogenized $F(a, c) = c^4 f(a/c)$, $G(a, c) = c^4 f(1 - a/c)$ on primitive positive triples $a + b = c$:
+     - $f(x) - f(1 - x) = 3(2x - 1)^3$;
+     - $\gcd(F, G) = 27$ if $3 \nmid abc$ and $1$ if $3 \mid abc$;
+     - $c^4 / 2 \le \max(|F|, |G|) \le 29 c^4$!
+   - Meanwhile, at every weight $k$ divisible by $6$, all three first-derivative Wronskian brackets vanish simultaneously at the elliptic fixed points $x^2 - x + 1 = 0$!
+4. **Wall 3 — CP-064 Exact Subgroup-Character Monomial Cone Controls:**
+   - Exact enumeration of all subgroups and linear characters gives the exact minimal virtual degree with a negative Artin multiplicity:
+     - $S_4$ (`30` subgroups, `84` linear chars, `23` distinct inequalities): **NONE** survives (every irreducible unit row appears among the monomial constraints);
+     - $\mathrm{SL}_2(\mathbb{F}_3)$ (`15` subgroups, `58` linear chars, `20` inequalities): min virtual degree **`2`** (even with $n_{\mathbf{1}} = 0$);
+     - $A_5$ (`59` subgroups, `159` linear chars, `17` inequalities): min virtual degree **`3`** with witness `(1, 1, 1, -1, 0)` in degree order `(1, 3, 3', 4, 5)`, rising to **`4`** with witness `(0, -1, 1, 1, 0)` when $n_{\mathbf{1}} = 0$!
+
+## Strict Gate-A v3 Specification & Sandbox Rules (Mandatory)
+- **NO uncoupled abstract proxy structs:** Every Lean theorem MUST bind strictly to unmodified `statements_only/` types (`AbcInequalityRationals`, `ArtinHolomorphy`, `DedekindConjecture`) OR concrete Mathlib objects (`Polynomial`, `Matrix`, `Int`, `Nat`, `Rat`, `Real`, `Fin`, explicit integer/cyclotomic vectors). Any modular `[lean-helper]` lemma MUST include nontrivial positive AND negative witnesses in the same file.
+- **Pure mathematical truth only:** Back every computation and proof with exact Python/SymPy/mpmath scripts.
+- **Offline sandbox rules:** Python/SymPy/mpmath available; NO `lean`/`lake` binary, NO internet access, NO `.zip`. Always include **ONE complete standalone inline fenced ```` ```lean ```` file verbatim** in your response!
+
+## Concrete Research Targets (Attack ALL FOUR Parts Deeply)
+
+### Part I — Attacking the Open CP-070 Single Frobenius Bit at $p = 3$ on $E_{96/215}$
+1. Construct the exact minimal Weierstrass model of the Legendre elliptic curve $E_{96/215} : y^2 = x(x - 1)(x - 96/215)$ over $\mathbb{Q}$ in Python/SymPy:
+   - Compute its exact discriminant $\Delta_{\min}$, conductor $N_E$, Kodaira types and Tamagawa numbers at every bad prime in $S = \{2, 3, 5, 7, 17, 43\}$ (verify the exact bad prime set: $96 = 2^5 \cdot 3$, $215 = 5 \cdot 43$, $215 - 96 = 119 = 7 \cdot 17$!!).
+   - Compute exact Frobenius traces $a_p(E)$ for all good primes $p \le 200$ and the exact characteristic polynomials of $\mathrm{Frob}_p$ on $T = \mathrm{Sym}^4 T_2 E(1)$ (`dim = 5`, eigenvalues $\alpha_p^4/p, \alpha_p^3\beta_p/p, \dots, \beta_p^4/p$ — check the exact Tate twist convention!).
+   - Analyze **specifically at $p = 3$** ($96 = 2^5 \cdot 3$ gives multiplicative reduction at $p = 3$! Determine whether reduction at $p = 3$ is split or nonsplit multiplicative, its exact Tate parameter $q_E \in 3\mathbb{Z}_3$, and the exact Galois action of $G_{\mathbb{Q}_3}$ on $T = \mathrm{Sym}^4 T_2 E(1) / 64$!).
+   - Compute what determines the open Frobenius bit $\theta(c_3) = (q_3(\mathrm{Frob}_3))_1 \in \mathbb{F}_2$ (from the global Kummer / Selmer / $2$-adic cocycle class modulo $64$ unramified outside $S = \{2,3,5,7,17,43\}$):
+     - Determine **explicitly** whether the relevant mod-$2$ / mod-$4$ / mod-$64$ class field / $2$-Selmer extension over $\mathbb{Q}(E[2]) = \mathbb{Q}$ (all 2-torsion is rational!!) and $\mathbb{Q}(E[4])$ (compute $\mathbb{Q}(E[4])$ explicitly from $96, 215, 119$!) fixes or constrains $(q_3(\mathrm{Frob}_3))_1$!
+     - Be 100% honest: if you can compute the exact bit $0$ or $1$ with a complete verifiable algebraic proof, prove it; if the global mod-$64$ class requires an explicit $2^6$-division / modular-form-congruence computation beyond a closed-form radical, identify the **exact minimal finite polynomial / $L$-value / global class-field computation** that decides the bit!
+
+### Part II — FL25 Contact-Thickness Budget & GT39 Higher-Weight Generalization (Wall 1 Falsification Tests!)
+1. **FL25 Conservation & Escape Test:**
+   - Prove the exact Smith Normal Form / exact-sequence theorem for $[\mathbb{Z}_p^2 \xrightarrow{(p^r, e/r)} \mathbb{Z}_p]$ (`g = min(r, v_p(e/r))`, free index `p^{r-g}`, torsion length `g`, sum `= r`).
+   - Test quantitatively in Python whether **varying $r_p$ across primes** (e.g., choosing $r_p = 1$ at EVERY prime $p \mid abc$ instead of $r_p = e_p$!) gives covolume $\sum_{p \mid abc} \log p - \frac{1}{2}\log(a^2+c^2) = \log\operatorname{rad}(abc) - \log c + O(1)$ — AND prove explicitly **WHY** $r_p = 1$ fails to give a lower bound on the covolume (i.e., what exact torsion/extension/regulator obstruction prevents selecting a nonzero integral vector of norm $\le 1$ when $r_p = 1$ versus $r_p = e_p$!).
+2. **GT39 Higher-Weight Generalization & $6 \mid k$ Fixed-Point Obstruction:**
+   - Prove **symbolically for ALL primitive integer triples $a + b = c$ ($0 < a < c$)** every single property of GT39's weight-4 polynomial $f(x) = x^4 + 10x^3 - 12x^2 + 4x - 2$:
+     - $f(x) - f(1-x) = 3(2x-1)^3$;
+     - explicit Bézout polynomial identity over $\mathbb{Z}[x]$ proving $\gcd(F(a,c), G(a,c)) \mid 27$ (and exact mod-3 analysis proving $\gcd = 27 \iff 3 \nmid abc$, $\gcd = 1 \iff 3 \mid abc$!);
+     - exact real extrema on $x \in [0, 1]$ proving $\frac{1}{2} c^4 \le \max(|F|, |G|) \le 29 c^4$!
+   - Now test **higher weights $k = 6, 8, 10, 12$**: search explicitly in Python/SymPy for minimal-height reflection polynomials $f_k(x) \in \mathbb{Z}[x]$ of degree $k$ with $f_k(x) - f_k(1-x) = C_k (2x-1)^{k-1}$ and bounded resultant $\operatorname{Res}(f_k(x), f_k(1-x))$, and verify explicitly the exact vanishing of all three first-derivative Wronskian brackets at $x^2 - x + 1 = 0$ whenever $6 \mid k$!
+
+### Part III — Wall 3 Sharpening Beyond CP-064: Can Tensor-Square / Symmetric-Square Positivity Kill the Degree-3 & Degree-4 $A_5$ Witnesses?
+1. Independently verify CP-064's exact monomial subgroup-character inequalities in Python for $S_4$, $\mathrm{SL}_2(\mathbb{F}_3)$, and $A_5$ (reproducing `30/84/23`, `15/58/20`, `59/159/17` and the witnesses `(1,1,1,-1,0)` and `(0,-1,1,1,0)` on $A_5$).
+2. **Go BEYOND CP-064:** For $A_5$, test what happens when you adjoin **ALL known unconditionally holomorphic / non-negative Rankin–Selberg & symmetric-power $L$-function combinations** to the subgroup monomial cone! Specifically:
+   - For any pair of characters $\chi_1, \chi_2$ of $A_5$ (in particular $\chi_3, \chi_{3'}, \chi_4, \chi_5$), we know $L(s, \chi_i \otimes \bar\chi_i) = \prod_\rho L(s, \rho)^{\langle \chi_i\otimes\bar\chi_i, \rho\rangle}$ has a **pole ONLY at $s = 1$** (wait — is $L(s, \pi \times \tilde\pi)$ known holomorphic at $s_0 \neq 1$? Check exact Rankin–Selberg / Gelbart–Jacquet / Kim–Shahidi automorphy for $A_5$ icosahedral $\mathrm{GL}_2$ representations: $\chi_4 = \operatorname{Sym}^2 \sigma_2$? Wait: $\sigma_2 \subset \mathrm{SL}_2(\mathbb{C})$ has projective image $A_5$, $\chi_3, \chi_{3'}$ are the 3-dim adjoints $\operatorname{Sym}^2(\tilde\sigma_2)$, $\chi_4$ is $\operatorname{Sym}^3$ or $\sigma_2 \otimes \sigma_2'$ (4-dim!), and $\chi_5$ is $\operatorname{Sym}^4(\tilde\sigma_2)$!! Since **$\operatorname{Sym}^2, \operatorname{Sym}^3, \operatorname{Sym}^4$ of an automorphic $\mathrm{GL}_2$ representation** are ALL automorphic by Gelbart–Jacquet / Kim–Shahidi / Kim, **wait**: for an EVEN $A_5$ representation (not odd, so Langlands–Tunnell/Khare–Wintenberger doesn't automatically apply!), test BOTH the pure Brauer/monomial cone AND the **Rankin–Selberg bilinear cone** $\sum_{\chi,\psi} c_\chi \bar{c}_\psi n_{\chi \otimes \bar\psi} \ge 0$ (which is ONLY valid if $L(s, \chi_i \times \bar\chi_j)$ is holomorphic at $s_0$!) — check explicitly in Python whether the witnesses `(1,1,1,-1,0)` and `(0,-1,1,1,0)` violate $\operatorname{ord}_{s_0} L(s, \chi_4 \otimes \chi_4) \ge 0$ or $\chi_3 \otimes \chi_3$ or $\chi_3 \otimes \chi_{3'}$!!).
+   - Compute the **exact minimal virtual degree** under (a) monomial constraints alone (`3` / `4`), (b) monomial + self-Rankin–Selberg $\chi \otimes \chi$ constraints, and (c) full tensor-product constraints!
+
+### Part IV — Complete Standalone Lean `4.34.1` Deliverable (`Wave6_FL25_GT39_CP064_Controls.lean`)
+Provide **ONE complete, self-contained, zero-`sorry`, zero-warning Lean `4.34.1` (`Mathlib v4.34.1`) file** verbatim inside a single ```` ```lean ```` fenced block (`set_option autoImplicit false`, `set_option maxHeartbeats 1600000`), importing `Mathlib` and unmodified `AbcInequalityRationals`, `ArtinHolomorphy`:
+1. **FL25 Exact Contact-Thickness Theorem:** Prove for every prime $p$, $e > 0$, $r \mid e$, and $g = \min(r, v_p(e/r))$ that the exact integer lattice kernel of $(p^r, e/r) : \mathbb{Z}^2 \to \mathbb{Z}$ (localized at $p$) has free projection index $p^{r-g}$ and torsion length $g$ summing identically to $r$, PLUS concrete positive witness $(p=2, e=4, r=1 \implies g=1, r-g=0)$ and full/reduced exponential growth witness $(1, 2^m, 2^m+1)$ (`abc / rad(abc) ≥ 2^(m-1)`)!
+2. **GT39 Complete Weight-4 Polynomial Theorem (All Primitive Triples $a + b = c$):** Prove in Lean `4.34.1`:
+   - `f(x) - f(1-x) = 3 * (2*x - 1)^3` for `f(x) = x^4 + 10*x^3 - 12*x^2 + 4*x - 2`;
+   - Explicit Bézout polynomial certificate proving for **ALL** coprime integers `a, c` (`Int.gcd a c = 1`): `Int.gcd (F a c) (G a c) = 27` if `¬ (3 ∣ a * (c - a) * c)` and `1` if `3 ∣ a * (c - a) * c`!
+   - Exact real inequality `(c : ℝ) ^ 4 / 2 ≤ max |(F a c : ℝ)| |(G a c : ℝ)| ∧ max |(F a c : ℝ)| |(G a c : ℝ)| ≤ 29 * (c : ℝ) ^ 4` for ALL integers `0 < a < c`!
+   - Explicit $6 \mid k$ elliptic fixed-point vanishing witness at $\omega^2 - \omega + 1 = 0$!
+3. **CP-064 Exact $A_5$ & $\mathrm{SL}_2(\mathbb{F}_3)$ Monomial Cone Witness Theorems:** Formalize the exact $A_5$ subgroup-induction positivity check for `(1, 1, 1, -1, 0)` (virtual degree `3`, all `17` distinct monomial inequalities $\ge 0$, negative entry `-1` at $\chi_4$) and `(0, -1, 1, 1, 0)` (virtual degree `4`, $n_{\mathbf{1}} = 0$, all `17` monomial inequalities $\ge 0$, negative entry `-1` at $\chi_3$), PLUS your Part III Rankin–Selberg / tensor-square separation witness!
+
+End the Lean file with `#print axioms` on every major theorem, and follow the Lean fence with a brief list of any Mathlib `v4.34.1` lemma names to verify on host compile.

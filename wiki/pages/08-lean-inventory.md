@@ -78,4 +78,46 @@
 
 [computed] The [module register](10-verified-building-blocks.md#lean-module-register-at-pass-v7) links all 30 tracked proof files, with 22,181 physical lines at `2578b09`. The nine numbered Gate-B reports and the c2r/c3r reviews cover 27 distinct files. The curator separately replayed the three partial W5-02/03/04 precursors. The six v1/v2 Gate-A stubs are specification tests outside this 30-file denominator. [First numbered audit](../../attacks/wave-04L/gateb_lean_audit_w4Lb_astra.md#L44-L62) · [c3r and v1](../../attacks/wave-05/gateb_c3r_and_gatea_review_astra.md#L17-L30) · [c2r and v2](../../attacks/wave-05/gatea_v2_signoff_and_c2r_gateb_astra.md#L12-L34) · [Final three modules](../../attacks/wave-05/gateb_lean_audit_w5_05_07_08_astra.md#L3-L14)
 
-[lean-direct] The new clause-level results include the three-conjunct R1 bundle, the field-to-rational constant comparisons, the all-fields W5-02 fixed slope, the Ackermann jump bound, and the two unconditional computability conjuncts. Gate B #8 retains a same-file witness qualification on its private R9 predicate. W5-05/07/08 have 19 [lean-direct] and 106 [lean-helper] public results across 426 stored declarations. [Eight-archive bundle](../../attacks/wave-05/gateb_lean_audit_abc_classgroups_serre_astra.md#L48-L74) · [Jump and fixed-slope constants](../../attacks/wave-05/gateb_lean_audit_w4Ld1_w502_astra.md#L58-L69) · [Computability and witness](../../attacks/wave-05/gateb_lean_audit_uncond_r8r9_astra.md#L31-L51) · [Theorem census](../../attacks/wave-05/gateb_lean_audit_w5_05_07_08_astra.md#L88-L96)
+[lean-direct] The new clause-level results include the three-conjunct R1 bundle, the field-to-rational constant comparisons, the all-fields W5-02 fixed slope, the Ackermann jump bound, and the two unconditional computability conjuncts. At the v7 cut Gate B #8 recorded a missing same-file witness for its private R9 predicate. W5-05/07/08 have 19 [lean-direct] and 106 [lean-helper] public results across 426 stored declarations. [Eight-archive bundle](../../attacks/wave-05/gateb_lean_audit_abc_classgroups_serre_astra.md#L48-L74) · [Jump and fixed-slope constants](../../attacks/wave-05/gateb_lean_audit_w4Ld1_w502_astra.md#L58-L69) · [Computability and witness](../../attacks/wave-05/gateb_lean_audit_uncond_r8r9_astra.md#L31-L51) · [Theorem census](../../attacks/wave-05/gateb_lean_audit_w5_05_07_08_astra.md#L88-L96)
+
+## Verified proof modules at Pass v8
+
+[computed] At `497c5f1` all **31/31** tracked proof modules have matching source hashes, successful Lean 4.34.1 builds, kernel replays and stored-declaration scans. They total **23,769 physical source lines** and **3,059 stored declarations**, including private and generated constants. The 30-module `verify-all` run accounts for 22,206 lines and 2,912 declarations. Gate B #10 accounts for the other 1,563 lines and 147 declarations. The v7 subtotal of 22,181 lines predates the 25 net lines that added the two `umcGood` counterexamples and their public witness at `1c89cd5`. The earlier subtotal plus Fable alone would give 23,744. [Earlier register](10-verified-building-blocks.md#lean-module-register-at-pass-v7) · [Revised R8/R9 witnesses](../../attacks/lean_direct/DirectArrow_UnconditionalConjuncts_And_R8R9_Bridges.lean#L435-L469) · [Gate B 10 custody and replay](../../attacks/wave-05/gateb_lean_audit_fable_remaining_archive_astra.md#L9-L44)
+
+[read] In `tools/lean_4341_toolkit.py` the upgraded `verify-all` backend selects tracked sources, orders them by local imports, compiles each source, runs `leanchecker -v` and scans every stored declaration with `Lean.collectAxioms`. It follows dependencies to archived placeholders, checks positive controls and records per-module results. The counts below come from the hash-matched module receipts. Formal promotion is decided at the individual theorem type. [Backend contract](../../tools/spec_integrity_checklist.md#L40-L55) · [Independent scan and controls](../../attacks/wave-05/gateb_lean_audit_fable_remaining_archive_astra.md#L28-L44)
+
+| Topic | Physical source lines | Stored declarations |
+|---|---:|---:|
+| [DirectArrow_AbcFullChain_ClassGroups_Serre_PolyValues](../../attacks/lean_direct/DirectArrow_AbcFullChain_ClassGroups_Serre_PolyValues.lean) | [computed] 1,236 | 107 |
+| [DirectArrow_AbcRel_Erdos_Faltings](../../attacks/lean_direct/DirectArrow_AbcRel_Erdos_Faltings.lean) | [computed] 500 | 91 |
+| [DirectArrow_Artin_Dedekind](../../attacks/lean_direct/DirectArrow_Artin_Dedekind.lean) | [computed] 1,217 | 195 |
+| [DirectArrow_BombieriLang_Hyperedge](../../attacks/lean_direct/DirectArrow_BombieriLang_Hyperedge.lean) | [computed] 319 | 40 |
+| [DirectArrow_BombieriLang_Hyperedge_Complete](../../attacks/lean_direct/DirectArrow_BombieriLang_Hyperedge_Complete.lean) | [computed] 939 | 110 |
+| [DirectArrow_BombieriLang_Hyperedge_v2](../../attacks/lean_direct/DirectArrow_BombieriLang_Hyperedge_v2.lean) | [computed] 855 | 104 |
+| [DirectArrow_ConstantSpine_Vojta](../../attacks/lean_direct/DirectArrow_ConstantSpine_Vojta.lean) | [computed] 1,423 | 200 |
+| [DirectArrow_Constants_Skolem_Roth](../../attacks/lean_direct/DirectArrow_Constants_Skolem_Roth.lean) | [computed] 454 | 51 |
+| [DirectArrow_Fable_RemainingArchive](../../attacks/lean_direct/DirectArrow_Fable_RemainingArchive.lean) | [computed] 1,563 | 147 |
+| [DirectArrow_MordellSharp_FixedSlopeAbc](../../attacks/lean_direct/DirectArrow_MordellSharp_FixedSlopeAbc.lean) | [computed] 126 | 10 |
+| [DirectArrow_MordellSharp_FixedSlopeAbc_Complete](../../attacks/lean_direct/DirectArrow_MordellSharp_FixedSlopeAbc_Complete.lean) | [computed] 1,130 | 106 |
+| [DirectArrow_Mordell_Fueter](../../attacks/lean_direct/DirectArrow_Mordell_Fueter.lean) | [computed] 310 | 47 |
+| [DirectArrow_SmoothPlane_AbcQ_Fueter9Tower](../../attacks/lean_direct/DirectArrow_SmoothPlane_AbcQ_Fueter9Tower.lean) | [computed] 1,010 | 91 |
+| [DirectArrow_Subspace_PolyAbc](../../attacks/lean_direct/DirectArrow_Subspace_PolyAbc.lean) | [computed] 773 | 84 |
+| [DirectArrow_Subspace_Ridout](../../attacks/lean_direct/DirectArrow_Subspace_Ridout.lean) | [computed] 189 | 13 |
+| [DirectArrow_Subspace_Ridout_Complete](../../attacks/lean_direct/DirectArrow_Subspace_Ridout_Complete.lean) | [computed] 2,079 | 132 |
+| [DirectArrow_Szpiro_UnifMordell](../../attacks/lean_direct/DirectArrow_Szpiro_UnifMordell.lean) | [computed] 283 | 70 |
+| [DirectArrow_UnconditionalConjuncts_And_R8R9_Bridges](../../attacks/lean_direct/DirectArrow_UnconditionalConjuncts_And_R8R9_Bridges.lean) | [computed] 516 | 76 |
+| [Wave14_A5_Bulk_And_Characters_Formal](../../attacks/lean_direct/Wave14_A5_Bulk_And_Characters_Formal.lean) | [computed] 183 | 24 |
+| [Wave14_Frey_Dyadic_OldNew_Formal](../../attacks/lean_direct/Wave14_Frey_Dyadic_OldNew_Formal.lean) | [computed] 168 | 26 |
+| [Wave14_Front1_Diophantine_Formal](../../attacks/lean_direct/Wave14_Front1_Diophantine_Formal.lean) | [computed] 724 | 56 |
+| [Wave14_Front2_Front3_Algebraic_Formal](../../attacks/lean_direct/Wave14_Front2_Front3_Algebraic_Formal.lean) | [computed] 1,031 | 111 |
+| [Wave14_Geom_Hyperbolicity_Formal](../../attacks/lean_direct/Wave14_Geom_Hyperbolicity_Formal.lean) | [computed] 950 | 121 |
+| [Wave14_HMD_Symplectic_Hyperbolic_Formal](../../attacks/lean_direct/Wave14_HMD_Symplectic_Hyperbolic_Formal.lean) | [computed] 306 | 49 |
+| [Wave34_Verified_Obstructions](../../attacks/lean_direct/Wave34_Verified_Obstructions.lean) | [computed] 463 | 51 |
+| [Wave4_Artin_Selberg_Converse_Formal](../../attacks/lean_direct/Wave4_Artin_Selberg_Converse_Formal.lean) | [computed] 559 | 137 |
+| [Wave4_Frey_Companion_And_Separators_Formal](../../attacks/lean_direct/Wave4_Frey_Companion_And_Separators_Formal.lean) | [computed] 678 | 78 |
+| [Wave4_Kummer_Quintic_And_PMCD_Repair_Formal](../../attacks/lean_direct/Wave4_Kummer_Quintic_And_PMCD_Repair_Formal.lean) | [computed] 1,723 | 306 |
+| [Wave5_Front1_CubicPade_And_CoverSlope](../../attacks/lean_direct/Wave5_Front1_CubicPade_And_CoverSlope.lean) | [computed] 852 | 126 |
+| [Wave5_Front3_Artin_LogDeriv_And_Reciprocity](../../attacks/lean_direct/Wave5_Front3_Artin_LogDeriv_And_Reciprocity.lean) | [computed] 462 | 150 |
+| [Wave5_Geom_K3ADE_R8R9_Brody](../../attacks/lean_direct/Wave5_Geom_K3ADE_R8R9_Brody.lean) | [computed] 748 | 150 |
+
+[lean-direct] **Gate B #10 passed all 54 public theorems** in Fable’s module. Two zero-warning builds and two successful kernel replays include a fresh build against ten unchanged TAR imports. The 147 stored declarations contain 135 theorems, with zero nonstandard axioms, zero archived-placeholder dependencies and 10/10 positive controls. [computed] The paper audit covers fifteen files, with four additional comparison files. Astra independently ran Fable’s checker and obtained 9,829/9,829 assertions. The three-foundation sharpening is Astra’s separate scratch proof. The septic classification and classical elliptic-height estimate carry paper evidence. [Module verdict and individual types](../../attacks/wave-05/gateb_lean_audit_fable_remaining_archive_astra.md#L28-L104) · [Scratch strengthening](../../attacks/wave-05/gateb_lean_audit_fable_remaining_archive_astra.md#L108-L117) · [Checker](../../attacks/checks/fable_remaining_archive_check.py) · [Independent run and paper verdicts](../../attacks/wave-05/gateb_lean_audit_fable_remaining_archive_astra.md#L132-L188) · [Scope of the fifteen files](../../attacks/wave-05/fable_remaining_archive_deep_audit.md#L24-L46)

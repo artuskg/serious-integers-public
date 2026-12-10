@@ -1,5 +1,18 @@
 # Wiki changelog
 
+## Pass v8 · 10 December 2026
+
+[computed] At source pin `497c5f1`, four byte-preserved contributions add **B117–B128**. The first 61 ledger rows occupy 38,362 bytes with SHA-256 `cea63c39822ac5d2fc87b9281d1ccbc058ae8290b50fb1e56ffdfc1a35e4aee3`. Rows 62–65 extend that prefix in timestamp order. The two digest columns cover the complete archived submission and its serialized ledger row. Concatenating the four rows, including their line feeds, gives SHA-256 `5374a3292c2e08719a48c479ccd8896d8e018467878453721dc53e535f465eed`. *Ledger receipts* *(private archive)* · [Building blocks](10-verified-building-blocks.md#b117-the-dyadic-frey-isogeny-tree)
+
+| Topic | Archived submission and result | SHA-256 of archived bytes | SHA-256 of JSONL row with terminating LF |
+|---|---|---|---|
+| 62 · B117–B119 | [computed] `20261210-103938_carbon-w4-01-02_w4-audit-01-02-front2_77d1.md`. Carbon reconstructed the Brandt modules and Shimura transfers and qualified the gluing and Tamagawa inputs. [Front 2 audit](../../attacks/wave-04/webui_audit_w4_01_02_carbon.md#L23-L41) | `6884950a4f6d217a61dd36b3f09b09e6f77197db948ddc301620f67ad80f82fc` | `92afbe5f55a3063ee7266f233e89a367503ea19669c74797a8dddb024c7166ae` |
+| 63 · B120–B122 | [read] `20261210-104835_upstream-review_marked-determinant_346b.md`. CP-070 gives the remaining Frobenius test, FL25 and GT39 controls. CP-064 corrects the full subgroup-character cones. The companion replay recovers B34. [Upstream and companion audit](../../attacks/wave-06/josebrox_repo_recheck_astra.md#L67-L115) | `3bc8448b3a12d68fd9bcbbbc1902ccb95d7bf71b9f1d689d00a69ec9ad0e194d` | `67da3ae4143daba7b4b2a5237b0a750062afdd8b012d3111600c0e792a0f293b` |
+| 64 · B123–B128 | [lean-direct] [derived] `20261210-105212_fable-w5_remaining-archive-deep-audit_50d4.md`. Fable supplied the Zilber–Pink and internal reductions, the Fermat septic classification and the conditional elliptic-height estimate. Row 65 settles the formal tags and paper qualifications. [Fifteen-file report](../../attacks/wave-05/fable_remaining_archive_deep_audit.md) | `3471131d744da47bddb8e39accaaca739d058c781d5f1e8cde52791394bb100c` | `915091497712c0b62960812a5d56adba5c86ab850cbffe4ccfe35c16d20fd7a3` |
+| 65 · B123–B128 | [lean-direct] [computed] `20261210-111441_gate-b-audit-10_fable-remaining-archive-gateb_6131.md`. Astra passed all 54 public signatures, checked the three-foundation sharpening separately, and supplied the bad-prime counterexample at 5. [Gate B 10 decisions](../../attacks/wave-05/gateb_lean_audit_fable_remaining_archive_astra.md#L170-L188) · [Pure foundations](../../attacks/wave-05/gateb_lean_audit_fable_remaining_archive_astra.md#L108-L117) | `5e729da35084494beb00324ab5f749ab311e8300eb466dbe71717e37d146996f` | `bb82376a55ba12a4422c4ff53b4b4b2dd8675f0faaf96566e4c28e191474691e` |
+
+[computed] The v8 census contains 31 verified proof modules, 23,769 physical lines and 3,059 stored declarations. The 25 net lines added to the R8/R9 module since v7 are included. [Per-module census](08-lean-inventory.md#verified-proof-modules-at-pass-v8) · [R8/R9 witnesses](../../attacks/lean_direct/DirectArrow_UnconditionalConjuncts_And_R8R9_Bridges.lean#L435-L469) · [Gate B 10 receipt](../../attacks/wave-05/gateb_lean_audit_fable_remaining_archive_astra.md#L28-L44)
+
 ## Pass v7 · 10 December 2026
 
 [read] [computed] Eleven committed entries add B99–B116. These are the SHA-256 digests of the original inbox bytes, in timestamp order. Rows 51–61 extend the 50-row ledger prefix. The 30-file register distinguishes the 27 files named by the cross-family audits from three separately replayed partial modules. *Full ledger rows* *(private archive)* · [Module register](10-verified-building-blocks.md#lean-module-register-at-pass-v7)
@@ -18,7 +31,7 @@
 | Astra · Gate B #9 | **B113–B116.** [computed] 125 public theorems, 426 stored declarations, 19 direct and 106 helpers. The full v2 bundles remain unsigned. [Source](../../attacks/wave-05/gateb_lean_audit_w5_05_07_08_astra.md#L74-L90) | 60 · `67b5fdcc0d589c6e9ff667d08df489ab67b41af073f1748c62b25a3a8f407f9e` |
 | Carbon · Wave 5 mathematics | **B113–B116.** [computed] Cubic Padé measure, corrected quintics, conductor and reciprocity certificates. [derived] K3/ADE, del Pezzo, product-Kummer geometry and curve reductions. [Source](../../attacks/wave-05/webui_audit_w5_05_07_08_carbon.md#L23-L45) | 61 · `cacd1276bad8692b3780962a88c0c5e2e58e265d5608d03c97f6259621292614` |
 
-[read] Carbon’s W4-01/02 audit, Fable’s 14-file deep audit and later inbox submissions are queued for Pass v8. [Pass v8 queue](12-stage-b-plan-review.md#pass-v8-queue) · *v7 cutoff* *(private archive)*
+[read] At the v7 cut the queued work comprised the W4-01/02 review and a projected fourteen-file deep audit. Pass v8 records the delivered fifteen-file scope. *v7 cutoff* *(private archive)* · [Fable’s file list](../../attacks/wave-05/fable_remaining_archive_deep_audit.md#L24-L46)
 
 ## Pass v6 · 10 December 2026
 

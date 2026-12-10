@@ -365,7 +365,7 @@ theorem effectiveMordell_iff_mordellPlaneCurves_and_planeGenus :
 
 /-! ## Section 6: Exact `R9` Ackermann Domination (`UniformBombieriLang` → `UniformMordellCount`) -/
 
-private def umcGood (G : ℕ → ℕ) : Prop :=
+def umcGood (G : ℕ → ℕ) : Prop :=
   Monotone G ∧ ∀ x : ℕ, x + 2 ≤ G x
 
 private theorem umc_self_le_iterate {G : ℕ → ℕ} (hle : ∀ x : ℕ, x ≤ G x) :
@@ -440,6 +440,31 @@ private theorem umcGood_base : umcGood umcBase := by
     have hlt : x + 5 < ack (4 * x + 21) (x + 5) := lt_ack_right (4 * x + 21) (x + 5)
     dsimp [umcBase]
     omega
+
+/-- Negative witnesses for `umcGood`: dropping either growth or monotonicity falsifies it. -/
+private theorem umcGood_not_without_growth :
+    ∃ G : ℕ → ℕ, Monotone G ∧ ¬ umcGood G := by
+  refine ⟨fun x => x + 1, fun _ _ h => Nat.add_le_add_right h 1, ?_⟩
+  intro h
+  have h0 : 0 + 2 ≤ 0 + 1 := h.2 0
+  omega
+
+private theorem umcGood_not_without_monotone :
+    ∃ G : ℕ → ℕ, (∀ x : ℕ, x + 2 ≤ G x) ∧ ¬ umcGood G := by
+  refine ⟨fun x => if x = 0 then 4 else x + 2, ?_, ?_⟩
+  · intro x
+    dsimp only
+    split_ifs <;> omega
+  · intro h
+    have h01 := h.1 (by decide : 0 ≤ 1)
+    norm_num at h01
+
+/-- Public Layer-2 non-vacuity witness confirming both `umcGood` clauses are essential. -/
+theorem umcGood_witness_and_counterexamples :
+    (∃ G : ℕ → ℕ, umcGood G) ∧
+    (∃ G : ℕ → ℕ, Monotone G ∧ ¬ umcGood G) ∧
+    (∃ G : ℕ → ℕ, (∀ x : ℕ, x + 2 ≤ G x) ∧ ¬ umcGood G) :=
+  ⟨⟨umcBase, umcGood_base⟩, umcGood_not_without_growth, umcGood_not_without_monotone⟩
 
 theorem uniformBombieriLang_ack23_le_uniformMordellCount_degreeBound :
     ∀ b σ : ℕ, σ ≤ ack 20 (b + 5) →

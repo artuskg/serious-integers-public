@@ -2,6 +2,16 @@
 
 ## Active Stage-B queue
 
+[read] Wave 6 Batches 1–3 comprise **twelve active 6 Pro briefs**, with six, three and three submissions respectively at the v8 cut. The [plan review](12-stage-b-plan-review.md#wave-6-batches) indexes all twelve. The Wave 4 questions below preserve the original briefs. [Wall 2 decision](../../attacks/wave-04/webui_audit_w4_01_02_carbon.md#L179-L187) · [Archive priorities](../../attacks/wave-05/fable_remaining_archive_deep_audit.md#L445-L461) · [Upstream controls](../../attacks/wave-06/josebrox_repo_recheck_astra.md#L156-L165)
+
+| Topic | Open mathematical or formal decision |
+|---|---|
+| Batch 1 · W6-01, W6-03, W6-04, W6-L1, W6-L2, W6-L3 | [conjecture] Bound a common multi-prime jet determinant and the plastic cubic. Separate the genuine $A_5$ packet by a Gram or Stepanov estimate. Supply `PlaneGenus` and treat rank-19 K3/ADE. Formal targets are the cube-root Padé bound, Kummer and del Pezzo geometry, and GRH-free reciprocity with the quintic and cubic controls. [Wall 1](../../attacks/wave-06/web_ui_prompts/prompt_w6_01_6pro_wall1_multiprime_jets_plastic.md) · [Wall 3](../../attacks/wave-06/web_ui_prompts/prompt_w6_03_6pro_wall3_a5_gram_stepanov.md) · [Geometry](../../attacks/wave-06/web_ui_prompts/prompt_w6_04_6pro_geom_planegenus_rank19k3.md) |
+| Batch 2 · W6-02, W6-05, W6-L4 | [conjecture] Decide fixed-small-prime, polynomial-cutoff Brandt gluing and bound dyadic cofactor content. Separate the $N=8$ and $N=7$ four-term cases and retain the relative different. Supply the R9 algebraic core, the Brody cone controls and W5-05 formal improvements. [Brandt gluing](../../attacks/wave-06/web_ui_prompts/prompt_w6_02_6pro_wall2_sturm_brandt_gluing.md) · [Four-term and different](../../attacks/wave-06/web_ui_prompts/prompt_w6_05_6pro_fourterm_octic_rel_disc.md) · [Formal targets](../../attacks/wave-06/web_ui_prompts/prompt_w6_L4_6pro_r9_algebraic_core_and_w5_hardening_lean.md) |
+| Batch 3 · W6-06, W6-07, W6-L5 | [conjecture] Find or exclude nonplanar septic curves of genus at most one, prove the remaining pure Zilber–Pink foundations, and put the elliptic height inside the archive budget. Evaluate the CP-070 bit, account for FL25 contact, test GT39 and the CP-064 cones, and formalize the five outstanding archive targets. [Geometry and heights](../../attacks/wave-06/web_ui_prompts/prompt_w6_06_6pro_septic_zilberpink_heightdim1.md) · [Arithmetic controls](../../attacks/wave-06/web_ui_prompts/prompt_w6_07_6pro_cp070_fl25_gt39_cp064.md) · [Five formal targets](../../attacks/wave-06/web_ui_prompts/prompt_w6_L5_6pro_fable_remaining_arrows_formal_lean.md) |
+
+## Wave 4 briefs
+
 [read] [conjecture] Wave 4 pairs two Pro efforts on toric spread and two on the Artin sign. Three more Pro briefs address cubic approximation, covering curves and marked geometry. Sol Extra High handles the full-archive and pair-pruning tests. The [plan review](12-stage-b-plan-review.md#wave-4-proof-obligations) gives the quantitative success criteria and original briefs. Wave 3’s counterexamples set boundaries for those questions. [Post-Fable criteria](../../attacks/wave-03/audit_fable_unified_astra.md#L228-L232) · [Audit of the analytic and marked obstructions](../../attacks/wave-03/webui_audit_w3_02_04_carbon.md#L31-L34)
 
 | Topic | Decision required |
@@ -53,4 +63,4 @@ See also [00-executive-synthesis.md](00-executive-synthesis.md) · [02-hard-filt
 
 ## Pass v8 review queue
 
-[read] At the v7 cut, the outstanding reviews are Carbon’s W4-01/02 and Fable’s 14-file deep audit. Full R8 and R9 retain the formal genus and uniform-encoding obligations. [Pass v8 queue](12-stage-b-plan-review.md#pass-v8-queue) · [Gate B #9](../../attacks/wave-05/gateb_lean_audit_w5_05_07_08_astra.md#L61-L72)
+[read] **Closed at Pass v8.** Carbon delivered W4-01/02 and completed review of the seven Wave 4 Pro briefs. Fable delivered a fifteen-file audit and four comparisons, followed by Gate B #10 on all 54 exports. The remaining proof obligations are the simultaneous graph bundle, the nonplanar septic cases, the Zilber–Pink foundations, and the elliptic height normalization and additive constant. R8 still needs the genus bridge and R9 a uniform encoding. [Carbon’s decision problem](../../attacks/wave-04/webui_audit_w4_01_02_carbon.md#L175-L187) · [Fable’s residuals](../../attacks/wave-05/fable_remaining_archive_deep_audit.md#L445-L461) · [Gate B decisions](../../attacks/wave-05/gateb_lean_audit_fable_remaining_archive_astra.md#L170-L188) · [R8/R9 scope](../../attacks/wave-06/josebrox_repo_recheck_astra.md#L156-L165)
