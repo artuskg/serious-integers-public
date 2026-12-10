@@ -134,3 +134,7 @@ See also [02-hard-filters-refuted.md](02-hard-filters-refuted.md) · [04-q-habir
 ## Wave 10 test of the November scale
 
 [derived] Carbon checked the scale proposed in W10-03 against the two lift costs above. With $m>0$, $cm^2\le amX/\log X$ gives $m\le(a/c)X/\log X$. November’s independent admissibility budget $Cm^2\le x\log^2 b$ supplies the square-root restriction. [computed] For three translates of $7^m\sqrt2$, charging the exact order index $I_m$ absorbs all $3m\log7$ of the finite gain. W10-03 leaves a strict positive margin open. [W10-03 algebra and saturation example](../../attacks/wave-10/webui_audit_w10_03_04_carbon.md#L65-L72) · [Two November lift costs](../../wiki/pages/10-verified-building-blocks.md#b164-the-dyadic-window-and-the-two-lift-costs)
+
+## The November lift budget after Gate B 21
+
+[derived] [cross-family verified] Carbon checked that the $[1+i]$ rank certificate and kernel/image conservation leave both November’s finite B1 and archimedean B4 quadratic costs in place. Rank loss changes which determinant is measured. The single-different and moving-order controls give no discount on the surviving determinant. The December experiment imposes another exact quadratic cost on signed jets under extension-uniform vanishing. [Rank-loss and lift-cost audit](../../attacks/wave-10/carbon_audit_astra_w10_testc_rankloss.md#L58-L85) · [Signed-jet obstruction](../../attacks/wave-12/astra_w12_three_pillar_common_object.md#L48-L71)

@@ -1,0 +1,46 @@
+{
+  "git_commit_sha1": "bcaa2c01fc0106a47161a59ef3ef6d12d4573451",
+  "git_tree_sha1": "14ef61c711c74837ab738e99e4d2486577b54739",
+  "manifest_bytes": 52241,
+  "manifest_file": "manifest.txt",
+  "manifest_sha256": "1eb55295e9bb4d7feca25a16e837b2e8b416d395906018d655adac6f8b56714a",
+  "opentimestamps": {
+    "calendars_accepted": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://alice.btc.calendar.opentimestamps.org",
+      "https://bob.btc.calendar.opentimestamps.org"
+    ],
+    "calendars_failed": {},
+    "note": "Pending Bitcoin block confirmation (~1-2h); run `ots upgrade` + `ots verify` to lock offline Bitcoin header proof.",
+    "ots_bytes": 892,
+    "ots_file": "manifest.txt.ots",
+    "ots_sha256": "0f5e1f03a96b6516355df0c60df5aa579e83a88002684657500fb5abee8fa722",
+    "status": "ok"
+  },
+  "repository_url": "https://github.com/artuskg/serious-integers-public",
+  "rfc3161": {
+    "digicert": {
+      "status": "ok",
+      "timestamp": "Time stamp: Dec 10 22:27:28 2026 GMT",
+      "tsa_status": "Status: Granted.",
+      "tsa_url": "http://timestamp.digicert.com",
+      "tsr_file": "manifest.txt.digicert.tsr",
+      "tsr_sha256": "b02d8dfbc87522e0b109281e073c7ac884ab540bfd20e6f58bef09d4347d0b30"
+    },
+    "freetsa": {
+      "error": "HTTP Error 500: Internal Server Error",
+      "status": "error",
+      "tsa_url": "https://freetsa.org/tsr"
+    }
+  },
+  "software_heritage": {
+    "receipt_file": "software_heritage_receipt.json",
+    "save_request_date": "2026-12-10T22:27:37.192139+00:00",
+    "save_request_id": 2748504,
+    "save_request_status": "accepted",
+    "save_task_status": "pending",
+    "status": "ok"
+  },
+  "stamped_utc": "2026-12-10T22:27:27Z"
+}

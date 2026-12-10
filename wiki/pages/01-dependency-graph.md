@@ -1,6 +1,6 @@
 # Dependency graph of the 41 released statements
 
-[lean-direct] **E09-Joint is unconditionally closed.** Astra’s module #70, `DirectArrow_E09Joint_Complete.lean`, proves `AbcInequalityFields.Statement → AbcInequalityRationals.Statement → SzpiroConjectureSharp.Statement`. Carbon gave the exact archive implication an unqualified **PASS** in independent Gate B #20. [computed] Its 1,297 physical lines contain 212 stored declarations, including 174 theorems. [Archive exports](../../attacks/lean_direct/DirectArrow_E09Joint_Complete.lean#L1258-L1277) · [Replay, axiom scan and fresh consumer](../../attacks/wave-10/gateb_lean_audit_w10_e09joint_carbon.md#L45-L82)
+[lean-direct] **31 irredundant generating SCCs cover all 41 archive files.** Gate B #24 certified R10 (`EffectiveSubspace.Statement → FueterPolyaExplicit.Statement`) in module #78. Gate B #20 had already certified E09-Joint (`AbcInequalityFields.Statement → AbcInequalityRationals.Statement → SzpiroConjectureSharp.Statement`). The two changes are 33 → 32 and 32 → 31 respectively. [R10 theorem](../../attacks/lean_direct/DirectArrow_W11_EffectiveSubspace_FueterPolyaExplicit.lean#L1913-L1916) · [Closure and forced sources](../../attacks/wave-11/gateb_lean_audit_w11_m77_m79_fable.md#L272-L310) · [Earlier count](../../attacks/wave-10/gateb_lean_audit_w10_e09joint_carbon.md#L116-L136)
 
 ## From 33 to 32 generating SCCs
 
@@ -13,3 +13,14 @@
 | Irredundancy | [computed] Forward closure from the resulting **32** generators reaches **41/41** files. Removing any one of the 32 loses coverage. Thus **33 → 32** counts irredundant generating components of this hypergraph. [Closure and deletion test](../../attacks/wave-10/gateb_lean_audit_w10_e09joint_carbon.md#L118-L124) |
 
 [derived] The BMY node and regular-form consequences concern parts of other statements. The Frey height consequence has a semistable exponent-three conclusion. Neither adds a whole-file edge to this graph. [BMY hypotheses](../../attacks/wave-10/carbon_audit_astra_w10_core_and_bmy.md#L84-L89) · [Point-height deduction](../../attacks/wave-10/fable_meet_the_integers_core_definition.md#L215-L217) · [abc and Szpiro](../../wiki/pages/05-abc-szpiro-vojta.md)
+
+## From 32 to 31 generating SCCs
+
+[lean-direct] W11-01 removes `FueterPolyaExplicit` from the source set. `EffectiveSubspace` already generates `EffectiveRidout` through R7 and now also supplies injectivity of $(x,y)\mapsto x^n+3y^n$ at the printed odd-exponent threshold. The kernel scan found 12 literal theorem types realizing ten distinct whole-file implications: R1–R7, R10, E08-Joint and E09-Joint. [Literal arrow](../../attacks/lean_direct/DirectArrow_W11_EffectiveSubspace_FueterPolyaExplicit.lean#L1913-L1916) · [The ten implications](../../attacks/wave-11/gateb_lean_audit_w11_m77_m79_fable.md#L272-L296)
+
+| Topic | Unary components | Distinct unary targets | Generators before the two joint edges | Minimum after both | Closure and necessity |
+|---|---:|---:|---:|---:|---|
+| Recorded graph, including paper R8 and R9 | 40 | 7 | 33 | **31** | [computed] 41/41 reached, 31/31 forced. [Recorded closure](../../attacks/wave-11/gateb_lean_audit_w11_m77_m79_fable.md#L298-L310) |
+| Literal kernel arrows | 41 | 8 | 33 | **31** | [computed] 41/41 reached, 31/31 forced. [Kernel-only closure](../../attacks/wave-11/gateb_lean_audit_w11_m77_m79_fable.md#L298-L310) |
+
+[derived] R8 pairs the two Mordell files in the recorded graph. [QUALIFY] [lean-direct] #75 proves the exact reduction to Realization and Comparison. #73 and #74 give clause-level implications, #76 a BMY conjunct, #77 a conditional Frey estimate and #79 an ERH test on a module-local family of splitting fields. Of #73–#79, only #78 adds a whole-file edge. [Partial clauses and R8](../../attacks/wave-11/gateb_lean_audit_w11_m73_m76_fable.md#L181-L310) · [Graph scope](../../attacks/wave-11/gateb_lean_audit_w11_m77_m79_fable.md#L272-L310)

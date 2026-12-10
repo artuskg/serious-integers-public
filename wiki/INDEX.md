@@ -1,12 +1,22 @@
 # Stage-B building and proving workbench
 
-[lean-direct] **Wiki v14 · 2026-12-11T01:25:10+07:00 (Bangkok) · `5622106ffc8353fa3b913cbc638afef71ab566a8`. E09-Joint is unconditionally closed.** Carbon Gate B #20 returned **PASS** on module #70, `DirectArrow_E09Joint_Complete.lean` (1,297 lines, 212 declarations, 174 theorems), for `AbcInequalityFields.Statement → AbcInequalityRationals.Statement → SzpiroConjectureSharp.Statement`. [computed] The 41-file hypergraph falls from **33 to 32 irredundant generating SCCs**. The **70/70 independently certified Lean 4.34.1 modules** contain **62,186 physical lines and 9,265 stored declarations**. Two further author-replayed modules bring the tracked total to **72**. [Dependency graph](pages/01-dependency-graph.md) · [Certified corpus and pending modules](pages/08-lean-inventory.md#verified-proof-modules-at-pass-v14) · [v14 receipts](pages/09-changelog.md#pass-v14--11-december-2026)
+[lean-direct] **Wiki v15 · 2026-12-11T05:10:04+07:00 (Bangkok) · `19e0b9b`.** W11-01 (#78) takes the 41-file graph from **32 to 31 generating SCCs**. [computed] **79/79 modules #1–#79** have independent Gate-B certification across Audits #1–#24. Their 77,817 lines contain 11,197 stored declarations. #80 and #81 have author replays and await Gate B. [Dependency graph](pages/01-dependency-graph.md) · [Certified modules and pending audits](pages/08-lean-inventory.md#verified-proof-modules-at-pass-v15) · [Rows 98–113](pages/09-changelog.md#pass-v15--11-december-2026)
 
 ## Start here
 
-1. [read] The executive summary covers the abc-to-sharp-Szpiro implication, the disc and pluriform bounds and the remaining geometric cases. [Executive summary](pages/01-executive-summary.md) · [Executive synthesis](pages/00-executive-synthesis.md) · [Building blocks B01–B244](pages/10-verified-building-blocks.md)
-2. [read] Browse the 41 archive inputs, the 70 per-module certification receipts and the separate author replays for #71 and #72. [Declaration catalog](pages/01-lean-forensics-catalog.md) · [Lean inventory](pages/08-lean-inventory.md) · *v14 manifest* *(private archive)*
+1. [read] Start with the 31 generators, the concrete genus-two witnesses, the Fermat septic classification and the three-pillar experiment. [Executive summary](pages/01-executive-summary.md) · [Executive synthesis](pages/00-executive-synthesis.md) · [Building blocks B01–B271](pages/10-verified-building-blocks.md)
+2. [read] Look up the 41 archive statements or an individual Lean module’s proof scope. [Declaration catalog](pages/01-lean-forensics-catalog.md) · [Lean inventory](pages/08-lean-inventory.md) · *v15 manifest* *(private archive)*
 3. [read] The [specification tests](pages/11-spec-tests-and-proof-attacks.md) preserve the original fixtures. The [model strategy](pages/11-model-strategy.md) explains how a proposed proof, counterexample or formal witness is evaluated. The [Stage-B plan review](pages/12-stage-b-plan-review.md) tracks the corresponding proof obligations.
+
+## What Pass v15 settled
+
+| Topic | Result and remaining question |
+|---|---|
+| Effective Subspace and Fueter–Pólya | [lean-direct] Gate B #24 passed the literal R10 implication. The remaining 31 generators are individually forced. R8 retains its [derived] status with two geometric obligations. [R10](../wiki/pages/10-verified-building-blocks.md#b245-the-31-generators-of-the-archive) · [R8 qualification](../wiki/pages/10-verified-building-blocks.md#b248-the-two-remaining-genus-obligations) |
+| The pointed curve at 277 | [lean-direct] #76 supplies the first literal BMY `GlobalModel`. [computed] #81 supplies all-positive-degree marked forms and mass witnesses and `HeightLe 2` on the same curve, with independent review pending. [Stable global model](../wiki/pages/10-verified-building-blocks.md#b250-a-stable-global-model-at-discriminant-277) · [Finite lattice](../wiki/pages/10-verified-building-blocks.md#b251-the-integral-pluriform-lattice-at-the-marked-genus-two-point) · [Mass and height](../wiki/pages/10-verified-building-blocks.md#b252-unit-mass-and-disc-height-in-genus-two) |
+| The Fermat septic | [derived] [cross-family verified] The degree-six classification includes exactly 1,029 smooth genus-four space sextics alongside planar residuals. Astra’s 237,554,156-divisor sieve independently excludes rational sextics. [Wall 2 classification](pages/06-wall2-fermat-septic.md) · [Corrected line relations](../wiki/pages/10-verified-building-blocks.md#b268-two-integral-indices-in-the-fermat-line-calculation) |
+| Genus-one heights and Test C | [derived] T1 is YES. The 495 ceiling gives the paper bracket $[-0.929913,-0.768210]$. [lean-direct] #77 certifies the wider bracket and the Frey arrow. #71 certifies the $[1+i]$ witness. Example 2.4 lies on an endomorphism graph. [Test C](../wiki/pages/10-verified-building-blocks.md#b253-the-certified-rank-test-on-the-cm-graph) · [Counterexample](../wiki/pages/10-verified-building-blocks.md#b254-a-collinear-triple-on-an-endomorphism-graph) · [T1](../wiki/pages/10-verified-building-blocks.md#b256-t1-and-the-four-jet-ceiling) · [Frey](../wiki/pages/10-verified-building-blocks.md#b258-the-primitive-frey-bound-from-point-height) |
+| The three December pillars | [derived] The seven native `+4s` transfers connect discs and forms on paper. [inferred] The two-prime power-indexed object scores $(2,1,2)$. Its signed jet costs $\binom{m+1}{2}$ per prime. [Scheme heights](../wiki/pages/10-verified-building-blocks.md#b260-scheme-heights-and-the-seven-disc-to-forms-deductions) · [Common section](../wiki/pages/10-verified-building-blocks.md#b270-a-power-indexed-comparison-at-two-primes) · [Exact colength](../wiki/pages/10-verified-building-blocks.md#b271-the-colength-of-extension-uniform-labelled-jets) |
 
 ## What Pass v14 settled
 
@@ -96,32 +106,32 @@
 
 | Page | Scope |
 |---|---|
-| [01 · Executive summary](pages/01-executive-summary.md) | E09-Joint, the core-engine tests and the remaining sextic locus. |
-| [01 · Dependency graph](pages/01-dependency-graph.md) | The two joint edges, 40 unary SCCs and 32 irredundant generating SCCs. |
+| [01 · Executive summary](pages/01-executive-summary.md) | The 31 generators, genus-two witnesses, complete sextic classification and three-pillar experiment. |
+| [01 · Dependency graph](pages/01-dependency-graph.md) | R10, the two joint implications, and 31 forced generating SCCs. |
 | [01 · Lean forensics catalog](pages/01-lean-forensics-catalog.md) | Released declarations, their parameters and the numerical spine. |
 | [02 · Hard filters and refutations](pages/02-hard-filters-refuted.md) | Counterexamples, obstructed hypotheses and surviving routes. |
-| [03 · Diophantine engine](pages/03-diophantine-engine.md) | Meeting the integers, genus-one disc and pluriform heights, BMY and rank loss. |
+| [03 · Diophantine engine](pages/03-diophantine-engine.md) | Disc and forms heights, Test C and the scheme-side transfers. |
 | [04 · Cyclotomic jets](pages/04-q-habiro-jets.md) | Cyclotomic selectors, lift budgets and height-one blindness. |
 | [04 · Candidate root theorems](pages/04-root-theorem-candidates.md) | Shared second moments and tests distinguishing the three mechanisms. |
 | [05 · abc, sharp Szpiro and the point-height arrow](pages/05-abc-szpiro-vojta.md) | The six-conjunct joint theorem and the conditional exponent-three Frey consequence. |
 | [05 · Bounded relations and logarithmic determinants](pages/05-bounded-relations-log.md) | Original marked endpoints, detector rank and the linear dyadic charge. |
-| [06 · Fermat septic](pages/06-wall2-fermat-septic.md) | Quintic exclusion, all monomial sextic strata and the trivial-stabilizer tests. |
+| [06 · Fermat septic](pages/06-wall2-fermat-septic.md) | All integral curves through degree six, the two proof methods and their verification scope. |
 | [06 · Hyperbolicity and H″](pages/06-hyperbolicity-and-H2.md) | Pointwise coverage, marked density and the remaining geometric witnesses. |
 | [06 · Obstructions and counterexamples](pages/06-obstructions-and-counterexamples.md) | What the cubic, gluing, twist and breadth counterexamples exclude. |
 | [07 · Artin and converse theorems](pages/07-artin-and-converse.md) | Signed elliptic traces, exact five-cycle orientation and the remaining analytic inequality. |
 | [07 · Open problems and chasms](pages/07-open-problems-and-chasms.md) | The outstanding mathematical decision for each numbered attack. |
-| [08 · Lean inventory](pages/08-lean-inventory.md) | 70 independent Gate-B certifications and the author replays of tracked modules #71 and #72. |
+| [08 · Lean inventory](pages/08-lean-inventory.md) | 79 independent Gate-B certifications and the author replays of #80 and #81. |
 | [08 · JoseBrox source audit](pages/08-josebrox-repo-audit.md) | November’s two index definitions and lift costs, the CP-070 tests and companion proofs. |
-| [09 · Open problems queue](pages/09-open-problems-queue.md) | Batch 2B, the genus-one Lean targets, Wave 11 pre-flight and Carbon Gate B #21. |
-| [09 · Changelog](pages/09-changelog.md) | Pass v14 receipts for rows 87–97, including archive, prefix, row and full-ledger digests. |
-| [10 · Verified building blocks](pages/10-verified-building-blocks.md) | B01–B244 with mathematical hypotheses, proof scope and sources. |
+| [09 · Open problems queue](pages/09-open-problems-queue.md) | R8, higher-degree septic curves, the two pending audits and the global analytic estimate. |
+| [09 · Changelog](pages/09-changelog.md) | Pass v15 receipts for rows 98–113 and the archive, row and ledger-slice digests. |
+| [10 · Verified building blocks](pages/10-verified-building-blocks.md) | B01–B271 with mathematical hypotheses, proof scope and sources. |
 | [11 · Specification tests and proof attacks](pages/11-spec-tests-and-proof-attacks.md) | Reproducible adversarial controls and historical proof briefs. |
 | [11 · Model strategy](pages/11-model-strategy.md) | Cross-family proof review, the four specification layers and evidence tags. |
-| [12 · Stage-B plan review](pages/12-stage-b-plan-review.md) | Batch 2A closure and the current mathematical and formal assignments. |
+| [12 · Stage-B plan review](pages/12-stage-b-plan-review.md) | Wave 11 results and the remaining mathematical and formal obligations. |
 
 ## Curation and custody
 
-[computed] Pass v14 ends at **row 97**. The first 86 rows match the 59,743-byte v13 prefix. Rows 87–97 record eleven byte-identical archives in filename order. [Source, row and ledger digests](pages/09-changelog.md#pass-v14--11-december-2026) · [Active queue](pages/09-open-problems-queue.md#pass-v14-active-work)
+[computed] Pass v15 ends at **row 113**. All 69,220 bytes of the 97-row v14 prefix are preserved. Rows 98–113 record sixteen byte-identical archives in timestamp order. [Source, row and ledger digests](pages/09-changelog.md#pass-v15--11-december-2026) · [Open work](pages/09-open-problems-queue.md#pass-v15-open-work)
 
 [read] The protocol defines the evidence tags, atomic curator lock and append-only receipt rules. [Protocol](PROTOCOL.md) · [Validator](tools/validate_wiki.py)
 

@@ -1,0 +1,11 @@
+# Public Cryptographic Timestamps (`serious-integers-public`)
+
+Each directory below holds an independent 3-layer timestamp bundle proving the exact Git commit SHA, tree SHA, and file-by-file SHA-256 manifest of `artuskg/serious-integers-public` existed no later than the recorded UTC time:
+
+1. **OpenTimestamps (`.ots`):** Bitcoin blockchain Merkle proof (zero-trust; verify offline with `ots verify manifest.txt.ots` after upgrading once Bitcoin confirms).
+2. **RFC 3161 (`.tsr`):** Signed X.509 timestamp tokens from DigiCert and FreeTSA (inspect with `openssl ts -reply -in manifest.txt.digicert.tsr -text`).
+3. **Software Heritage (`software_heritage_receipt.json`):** Independent Inria/UNESCO Save Code Now archival receipt for `https://github.com/artuskg/serious-integers-public`.
+
+| Bundle | Public Commit | Stamped UTC | Manifest SHA-256 | RFC 3161 (DigiCert / FreeTSA) | OpenTimestamps | Software Heritage |
+|---|---|---|---|---|---|---|
+| [`20261210T222727Z_bcaa2c0`](20261210T222727Z_bcaa2c0/summary.json) | `bcaa2c0` | `2026-12-10T22:27:27Z` | `1eb55295e9bb4d7f...` | `ok` / `error` | `4 calendars` | `accepted` |

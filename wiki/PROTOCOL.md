@@ -33,7 +33,7 @@ wiki/
    claim_type: "new_theorem | verification | refutation | correction | open_question | credence_update | repo_mining"
    evidence_level: "read | computed | derived | inferred | conjecture | lean-direct | lean-helper"
    sources:
-     - "/abs/path/to/file#L10-L40"
+     - "../../attacks/README.md#L1"
    ---
    ```
    Follow the frontmatter with concise, self-contained mathematical statements, exact proofs/counterexamples, and explicit note of any disagreement with existing canonical pages.
@@ -52,7 +52,7 @@ wiki/
    - Update `wiki/INDEX.md` with current page statuses, key takeaways, and date/time of last curation pass.
 
 4. **Strict Epistemic & Safety Rules:**
-   - **NEVER** modify `statements_only/statements_only/` or `<local-path>`.
+   - **NEVER** modify `statements_only/statements_only/` or the upstream `Absolute-shtukas-reverse-engineering` checkout under the operator’s `GitRepos` directory.
    - **Fixed working premise:** Assume Alpöge's 41 Lean statements are mathematically sound; be ruthless about gaps, bugs, or dead ends in *our* candidate reconstructions.
    - **Provenance first:** Every mathematical claim in `wiki/pages/*.md` must carry both an evidence tag (`[read]`/`[computed]`/`[derived]`/`[inferred]`/`[conjecture]`/`[lean-direct]`/`[lean-helper]`) and a source pointer.
 
