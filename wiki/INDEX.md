@@ -1,12 +1,21 @@
 # Stage-B building and proving workbench
 
-[computed] **Wiki v10 · 2026-12-10T15:53:40+07:00 (Bangkok) · `99e3ca7308a82ab786e4bd2609a7e1bcee09ef26`.** All 50/50 Lean 4.34.1 proof modules have Gate-B receipts, covering 39,248 physical lines and 5,786 stored declarations. Wave 7 is fully audited and integrated. E09-Joint remains open at 33 pinned generating source SCCs. Wave 8 and Fable’s source follow-up are queued for v11. [Pass v10 findings](#what-pass-v10-settled) · [Five receipts](pages/09-changelog.md#pass-v10--10-december-2026) · [Verified census](pages/08-lean-inventory.md#verified-proof-modules-at-pass-v10)
+[computed] **Wiki v11 · 2026-12-10T19:55:41+07:00 (Bangkok) · `69a47638a1239599edd31e7d9ea7467328e8ab24`.** All **60/60 Gate-B verified Lean 4.34.1 modules** account for **48,695 physical lines and 7,295 stored declarations**. Wave 8 and Wave 9 Part 1 add B164–B185. E09-Joint retains **33 pinned generating SCCs**. Wave 9 Batch 2 is active for v12. [Executive summary](pages/01-executive-summary.md) · [Ten-module inventory](pages/08-lean-inventory.md#verified-proof-modules-at-pass-v11) · [Seven receipts](pages/09-changelog.md#pass-v11--10-december-2026)
 
 ## Start here
 
-1. [read] The [executive synthesis](pages/00-executive-synthesis.md) explains the height, slope-one and reciprocity questions. The [building-block register](pages/10-verified-building-blocks.md) gives the hypotheses and sources for B01–B163.
-2. [read] The [Lean inventory](pages/08-lean-inventory.md) gives the exact archive implications. Its [v10 census](pages/08-lean-inventory.md#verified-proof-modules-at-pass-v10) records all seven Wave 7 verdicts and reconciles the 50 audited modules against the pinned blobs. The [declaration catalog](pages/01-lean-forensics-catalog.md) describes the 41 released inputs.
+1. [read] Start with the v11 results and their open hypotheses. The longer synthesis explains how height, slope and reciprocity enter the reconstruction. [Executive summary](pages/01-executive-summary.md) · [Executive synthesis](pages/00-executive-synthesis.md) · [Building blocks B01–B185](pages/10-verified-building-blocks.md)
+2. [read] The Lean inventory records the archive implications and each of the ten new Gate-B receipts. The catalog describes the 41 released inputs. [Lean inventory](pages/08-lean-inventory.md) · [v11 census](pages/08-lean-inventory.md#verified-proof-modules-at-pass-v11) · [Declaration catalog](pages/01-lean-forensics-catalog.md)
 3. [read] The [specification tests](pages/11-spec-tests-and-proof-attacks.md) preserve the original fixtures. The [model strategy](pages/11-model-strategy.md) explains how a proposed proof, counterexample or formal witness is evaluated. The [Stage-B plan review](pages/12-stage-b-plan-review.md) tracks the corresponding proof obligations.
+
+## What Pass v11 settled
+
+| Topic | Result and remaining question |
+|---|---|
+| E09-Joint and archive reductions | [lean-direct] Pure Zilber–Pink and Skolem have exact reductions. The nonsingular area transfer is tracked, and the semistable first height bound follows from rational abc. The entire rational and number-field implications are still needed. [Archive reductions](pages/01-lean-forensics-catalog.md#wave-8-and-wave-9-archive-consequences) · [Rational proof and boundary](pages/10-verified-building-blocks.md#b176-rational-abc-on-the-semistable-locus) |
+| November and heights | [read] Both editions choose $\sqrt{x}\le m\le2\sqrt{x}$. Two lift costs explain the scale. [derived] The compact edition permits a twist-dependent carrier with half the loss in a two-dimensional example. The intrinsic volume obstruction survives. [Source comparison](pages/08-josebrox-repo-audit.md#the-dyadic-scale-in-the-readable-and-compact-editions) · [Genus-2 pluriforms](pages/10-verified-building-blocks.md#b169-the-raw-pluriform-sum-and-linear-section-growth) |
+| Geometry | [derived] The Fermat septic has 147 complex lines and integral plane sextics of genera 6, 8 and 10. [lean-direct] BMY reduces to finite bad support, I3 and I4 in its admissible range. [computed] The discriminant-277 example satisfies the four numerical bounds. [Septic pencil](pages/10-verified-building-blocks.md#b177-plane-curves-on-the-fermat-septic) · [BMY theorem](pages/10-verified-building-blocks.md#b184-boundswith-redundancy-and-the-sign-of-volume-scaling) · [Explicit curve](pages/10-verified-building-blocks.md#b185-the-genus-two-curve-of-discriminant-277) |
+| Reciprocity | [computed] The two three-dimensional Cartier factors over $\mathbb F_{11}$ have eigenvalues 7 and 4. [derived] Rational counterfeits can survive every test at a fixed precision and still have $4m$ poles. The sharp uniform ordinary jet bound on `11a1` is zero. [Cartier and ordinary-prime tests](pages/07-artin-and-converse.md#cartier-data-finite-precision-and-ordinary-elliptic-jets) |
 
 ## What Pass v10 settled
 
@@ -60,6 +69,7 @@
 
 | Page | Scope |
 |---|---|
+| [01 · Executive summary](pages/01-executive-summary.md) | The v11 conclusions, evidence and open implications. |
 | [01 · Lean forensics catalog](pages/01-lean-forensics-catalog.md) | Released declarations, their parameters and the numerical spine. |
 | [02 · Hard filters and refutations](pages/02-hard-filters-refuted.md) | Counterexamples, obstructed hypotheses and surviving routes. |
 | [03 · Diophantine engine](pages/03-diophantine-engine.md) | Single-point height bounds, relative discriminants, Frey degrees and contact. |
@@ -70,18 +80,18 @@
 | [06 · Obstructions and counterexamples](pages/06-obstructions-and-counterexamples.md) | What the cubic, gluing, twist and breadth counterexamples exclude. |
 | [07 · Artin and converse theorems](pages/07-artin-and-converse.md) | The zero-weight catch, two Gram obstructions and the twist-preserving twins. |
 | [07 · Open problems and chasms](pages/07-open-problems-and-chasms.md) | The outstanding mathematical decision for each numbered attack. |
-| [08 · Lean inventory](pages/08-lean-inventory.md) | Nine unary arrows, E08-Joint, conditional E09-Joint, and all 50 Gate-B verified modules. |
-| [08 · JoseBrox source audit](pages/08-josebrox-repo-audit.md) | November’s twisted lattice, four Supporting Read verdicts, the CP-070 tests and companion proofs. |
-| [09 · Open problems queue](pages/09-open-problems-queue.md) | The intrinsic lattice, the prescribed-order jet test, critical-line signs and the Wave 8 questions. |
-| [09 · Changelog](pages/09-changelog.md) | Pass v10 receipts for rows 71–75, with archived-submission, individual row and ledger-range digests. |
-| [10 · Verified building blocks](pages/10-verified-building-blocks.md) | B01–B163 with mathematical hypotheses, proof scope and sources. |
+| [08 · Lean inventory](pages/08-lean-inventory.md) | Nine unary arrows, E08-Joint, conditional E09-Joint, and all 60 Gate-B verified modules. |
+| [08 · JoseBrox source audit](pages/08-josebrox-repo-audit.md) | November’s two index definitions and lift costs, the CP-070 tests and companion proofs. |
+| [09 · Open problems queue](pages/09-open-problems-queue.md) | The intrinsic lattice, the prescribed-order jet test, critical-line signs and the post-Wave 9 Part 1 questions. |
+| [09 · Changelog](pages/09-changelog.md) | Pass v11 receipts for rows 76–82, with archived-input, individual-row and seven-row digests. |
+| [10 · Verified building blocks](pages/10-verified-building-blocks.md) | B01–B185 with mathematical hypotheses, proof scope and sources. |
 | [11 · Specification tests and proof attacks](pages/11-spec-tests-and-proof-attacks.md) | Reproducible adversarial controls and historical proof briefs. |
 | [11 · Model strategy](pages/11-model-strategy.md) | Cross-family proof review, the four specification layers and evidence tags. |
-| [12 · Stage-B plan review](pages/12-stage-b-plan-review.md) | Wave 7 mathematical and formal verdicts and the Wave 8 intake for v11. |
+| [12 · Stage-B plan review](pages/12-stage-b-plan-review.md) | Wave 8 and Wave 9 Part 1 decisions and the active Wave 9 Batch 2 queue for v12. |
 
 ## Curation and custody
 
-[computed] Pass v10 ends at row 75. Rows 1–70 match all 45,484 bytes of the pinned ledger. Rows 71–75 record Astra #12, Fable’s November source anatomy, Carbon Batch 1, Astra #13 and Carbon Batch 2, in that order. [Five archived inputs and row digests](pages/09-changelog.md#pass-v10--10-december-2026) · *Ledger rows* *(private archive)*
+[computed] Pass v11 ends at row 82. Rows 1–75 retain all 49,766 pinned bytes. Rows 76–82 record Fable, Astra #14, Carbon Wave 8 Part 1 and Part 2, Astra #15, Carbon Wave 9 Part 1 and Astra #16. [Seven archived-input and row digests](pages/09-changelog.md#pass-v11--10-december-2026) · [Pass v12 queue](pages/12-stage-b-plan-review.md#wave-9-batch-2-for-pass-v12)
 
 [read] The protocol defines the evidence tags, atomic curator lock and append-only receipt rules. [Protocol](PROTOCOL.md) · [Validator](tools/validate_wiki.py)
 

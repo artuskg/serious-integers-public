@@ -324,3 +324,31 @@ for c in (-1, 1):
 | #13 · Artin and area | [lean-helper] The rational-valued $5A$ indicator pairs nontrivially with the character difference. [lean-direct] The independently replayed analytic control gives the integer height bound on $y^2=x^3-2x$. On $y^2=x^3$ the integral is undefined and totalizes to zero, giving the counterexample at $X=1$. [Character controls](../../attacks/wave-07/gateb_lean_audit_w7_batch2_astra.md#L70-L89) · [Area probe](../../attacks/wave-07/gateb_lean_audit_w7_batch2_astra.md#reproducible-integrability-probe) |
 
 [computed] Gate B #12 detected `sorryAx` in 12/12 imported positive controls, and #13 detected it in 5/5. The seven candidate scans covered 748 stored declarations with zero nonstandard axioms or archive-placeholder dependencies. [Batch 1 scans](../../attacks/wave-07/gateb_lean_audit_w7_batch1_astra.md#L24-L33) · [Batch 2 scans](../../attacks/wave-07/gateb_lean_audit_w7_batch2_astra.md#L38-L47)
+
+## Pass v11 discriminant and metric controls
+
+[computed] For the two semistable controls, the invariant gcd can share a factor with 1728 even though $c_4$ is coprime to $\Delta$. For the genus-2 example, keep the two integral upper bounds through the logarithm. The check uses $\pi<355/113$ and a positive Taylor partial sum below $\exp(220.69)$, so every comparison is rational. [Semistable invariant tuples](../../attacks/wave-09/webui_audit_w9_part1_carbon.md#L104-L108) · [Integral majorants and determinant lower bound](../../attacks/checks/webui_audit_w9_part1_carbon_check.py#L1493-L1508)
+
+```python
+from fractions import Fraction
+from math import gcd
+
+for c4, c6, delta, expected in [(496, 20008, -(11**5), 64), (48, -1080, -611, 1728)]:
+    assert c4**3 - c6**2 == 1728 * delta
+    assert gcd(c4, delta) == 1
+    assert gcd(abs(c4)**3, c6**2) == expected
+
+pi_upper = Fraction(355, 113)
+inverse_radius = 10**15
+i0_upper = pi_upper * (12 * inverse_radius**4 + 36 * inverse_radius**6 + 18)
+i1_upper = pi_upper * (432 * inverse_radius**4 + 1296 * inverse_radius**6 + 1296)
+w1_upper = 271434 * 10**88
+assert 16 * i0_upper * i1_upper < w1_upper**2
+w2_lower = Fraction(4, 1029)
+log_ceiling = Fraction(22069, 100)
+term = exp_lower = Fraction(1)
+for degree in range(1, 351):
+    term *= log_ceiling / degree
+    exp_lower += term
+assert w1_upper / w2_lower < exp_lower
+```
