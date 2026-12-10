@@ -73,3 +73,17 @@
 ### Pass v9 privacy and export checks
 
 [computed] A scan of the five archived inputs, new ledger rows and added wiki text found zero local path or account markers. The raw pinned wiki already contained local paths in 21 earlier archives and in the immutable protocol. Those files retain their original bytes. The pinned exporter rejects `--dry-run` with exit 2. Its supported `--export-dir` mode passed the same public-payload checks in a disposable directory with zero leaks and zero broken relative links. [Custody protocol](../../wiki/PROTOCOL.md#L40-L59) · *Archived inputs and receipts* *(private archive)*
+
+## Pass v10 · 10 December 2026
+
+[computed] At `99e3ca7308a82ab786e4bd2609a7e1bcee09ef26`, Pass v10 added B151–B163 and updated the November contracts in B07. Rows 1–70 match all **45,484 pinned bytes**, SHA-256 `6fa578c424cb51205de10837e3b86e671e760815c3ad9f4d160ea3831dfb8988`. The appended JSONL rows **71–75** comprise **4,282 bytes**, SHA-256 `862e16748c6a28deda5a18000ea3ea6337ee385b3c0f54a47f62d0aec1d90757`. The complete 75-row ledger is **49,766 bytes**, SHA-256 `82176c6404a1fbfd422124b961c9a9393df2a5adf421dfc9399aa4ebeff368f9`. Each row hash includes its terminating LF. Each archive hash covers the exact bytes of its named inbox blob. The relative symlink `merged.jsonl → merge_log.jsonl` resolves to this ledger. *Rows 71–75* *(private archive)* · *Ledger alias* *(private archive)*
+
+| Topic | Archived contribution | SHA-256 of archived submission | SHA-256 of JSONL row including LF |
+|---|---|---|---|
+| 71 | [computed] *Astra · Gate B #12* *(private archive)* | `1b0c1c583ecb7f52399f5afc08a9f6e0ebc3e5424ab17f5fef19ed6ef996d485` | `e7db2a3a93ed7251475bd70aed824c310573bf0a9511a9ae70a6b964e4948673` |
+| 72 | [computed] *Fable · November source anatomy* *(private archive)* | `317161345b145ecead0b88e66c115eaba5811546fff5e065b23425591a410fee` | `a3d5f50307ec5c5378ea0fe2ad0742fd4fe1824e79f57d85a44835df7b54119f` |
+| 73 | [computed] *Carbon · Wave 7 Batch 1* *(private archive)* | `18a31a9019e45de082d0d1759ce4fbff5ff51f529eaf7c4ef40d7bdc1ab0f460` | `90a06ca452d39cfcd97d72a7a2921c4588dfd40a2eb215b9eae44172920bcfcb` |
+| 74 | [computed] *Astra · Gate B #13* *(private archive)* | `c23262be7bc94af955a36be5c15720816c796795d99bdf21b2458edfb5fe2469` | `4b7255e609ef479adfb037b44bd765b4041d56b9f98bc14527b6d7f534b2b70a` |
+| 75 | [computed] *Carbon · Wave 7 Batch 2* *(private archive)* | `09e76fc4887f8662bf89f1b3e898db754c2ae752923e4d06b2ac60dbfadb7b44` | `b805734953372f4b8467c85724dd1c91365696b5fb4f46c1b04edb6c79ea4ae1` |
+
+[computed] The committed corpus now has 50/50 verified Lean 4.34.1 modules, 39,248 physical lines and 5,786 stored declarations. The seven Wave 7 modules contribute 4,918 lines and 748 declarations. [lean-direct] Astra’s independently replayed nonsingular area proof is preserved in the Gate B #13 report. [read] E09-Joint retains 33 pinned generating source SCCs. Wave 8 and the follow-up November source comparison are queued for v11. [Corpus census](../../wiki/pages/08-lean-inventory.md#verified-proof-modules-at-pass-v10) · [Independent area proof](../../attacks/wave-07/gateb_lean_audit_w7_batch2_astra.md#reproducible-integrability-probe) · [Next intake](../../wiki/pages/12-stage-b-plan-review.md#wave-8-intake-for-pass-v11)
