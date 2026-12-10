@@ -352,3 +352,35 @@ for degree in range(1, 351):
     exp_lower += term
 assert w1_upper / w2_lower < exp_lower
 ```
+
+## Pass v12 controls for local models and the septic
+
+[computed] Carbon’s resumable verifier checks the type-II countermodels, the 28,346 admissible local tuples, the two hypothesis-deletion controls, the seventh-power determinant identities and the finite-field counts. All three stages passed in 2.36 seconds in the curator’s Python-ground-types replay. Carbon’s recorded runs took 2.62 seconds with FLINT and 2.32 seconds with Python ground types on CPython 3.14. The full verifier checks the input digests and supports `--stage`, `--checkpoint` and `--resume`. [Verifier and recorded runs](../../attacks/wave-09/webui_audit_w9_part2_carbon.md#L7-L23) · [Checkpoint implementation](../../attacks/checks/webui_audit_w9_part2_carbon_check.py#L1056-L1178)
+
+[computed] The two type-II fixtures test the cusp divisibilities, the exact discriminants and the first powers that fail to divide them. The characteristic-13 fixture checks the polynomial identity coefficient by coefficient. Checking all six pair sums keeps the Frobenius example off the cancelling lines. [Type-II witnesses](../../attacks/lean_direct/DirectArrow_W9_E09_OverRationals_Bridge.lean#L60-L145) · [Frobenius conic](../../attacks/wave-09/webui_audit_w9_part2_carbon.md#L151-L153)
+
+~~~python
+from itertools import combinations
+from math import comb
+from attacks.checks.webui_audit_w9_part2_carbon_check import weierstrass_invariants
+
+fixtures = [
+    ((0, 1, 0, 2, 2), 2, -1152, 7),
+    ((0, 0, 0, 0, 3), 3, -3888, 5),
+]
+for model, p, delta, order in fixtures:
+    invariants = weierstrass_invariants(*model)
+    a3, a4, a6 = model[2:]
+    assert all(value % p == 0 for value in (a3, a4, a6, invariants["b2"]))
+    assert a6 % (p**2) != 0 and invariants["Delta"] == delta
+    assert delta % (p**order) == 0 and delta % (p**(order + 1)) != 0
+
+forms = [(1, 0), (2, 1), (3, 10), (5, 4)]
+powers = [
+    [(comb(14, i) * a**i * b**(14-i)) % 13 for i in range(15)]
+    for a, b in forms
+]
+assert all(sum(column) % 13 == 0 for column in zip(*powers))
+for first, second in combinations(powers, 2):
+    assert any((x + y) % 13 for x, y in zip(first, second))
+~~~

@@ -1,6 +1,6 @@
 # Stage B plan review
 
-[computed] **Wave 8 and Wave 9 Part 1 are integrated in Wiki v11.** Seven pinned submissions cover ten new Lean modules. The active Wave 9 Batch 2 briefs W9-04, W9-05 and W9-06 are queued for Pass v12. [Pass v11 decisions](#pass-v11-decisions) · [Batch 2 queue](#wave-9-batch-2-for-pass-v12) · [60-module census](../../wiki/pages/08-lean-inventory.md#verified-proof-modules-at-pass-v11) · [Seven receipts](../../wiki/pages/09-changelog.md#pass-v11--10-december-2026)
+[computed] **Wiki v12 integrates Wave 9 Part 2.** Gate B #17 and Carbon’s cross-family audit add B186–B201 and complete the 63-module census. [read] The active Wave 10 Batch 1 comprises W10-01 through W10-04. E09-Joint retains **33 pinned generating SCCs**. [Pass v12 decisions](#pass-v12-decisions) · [Four active prompts](#wave-10-batch-1) · [Census and receipts](../../wiki/pages/08-lean-inventory.md#verified-proof-modules-at-pass-v12)
 
 ## Front-by-front scorecard
 
@@ -199,8 +199,25 @@
 
 ## Wave 9 Batch 2 for Pass v12
 
-| Topic | Active brief and completion criterion |
+| Topic | Wave 9 brief at v11 intake |
 |---|---|
 | W9-04 · Rational sharp Szpiro | [read] [open] Prove all-symbol `IsTateForm → Δ ≠ 0`, the local radical factor 36 on general minimal models, the exceptional $c_4=0$ and $c_6=0$ estimates, and the actual `localIndex` bounds at good and bad primes. Assemble all of `OverRationals` from rational abc. [W9-04 targets](../../attacks/wave-09/web_ui_prompts/prompt_w9_04_6pro_e09_over_rationals_bridge.md#L25-L70) · [Semistable starting point](../../attacks/wave-09/gateb_lean_audit_w9_part1_astra.md#L101-L113) |
 | W9-05 · Number-field sharp Szpiro | [read] [open] Prove `AbcInequalityFields.Statement → SzpiroConjectureSharp.OverField`. Match the printed constants for the minimal discriminant, absolute $j$-height and naive height, including the wild and field-discriminant terms. [W9-05 target and local quantities](../../attacks/wave-09/web_ui_prompts/prompt_w9_05_6pro_e09_over_field_abc_to_szpiro_sharp.md#L13-L65) · [Three archived inequalities](../../statements_only/statements_only/SzpiroConjectureSharp.lean#L112-L128) |
 | W9-06 · Fermat septic | [read] [open] Resolve nonplanar rational sextics and nonplanar elliptic quintics on $X_7$. Test the remaining Wronskian and quotient constraints and relate any proposed arithmetic family to the literal `OffLines` height condition at seven. [W9-06 geometric and formal targets](../../attacks/wave-09/web_ui_prompts/prompt_w9_06_6pro_wall2_x7_nonplanar_sextics_elliptic_quintics.md#L33-L71) · [Existing conditional refutations](../../attacks/lean_direct/Wave8_FermatSeptic_NodalSextic_And_FourTermN7.lean#L705-L748) |
+
+## Pass v12 decisions
+
+[computed] At `da55b48457b25f5a366290324a2e5bba3bfd8640` the two archived audits account for 3 new modules, 2,535 physical lines and 411 stored declarations. [lean-direct] W9-04 establishes literal type-II counterexamples and the Ogg witness criterion. W9-05 aligns field abc with the exact tower and transfers the generalised bound to the discriminant bound. [derived] Carbon found no mathematical obstruction to the local-uniformizer and place-sum proof. W10-01 and W10-02 still own the two full archive implications. Retain **33 pinned generating SCCs** until both close, including the rational Tamagawa conjunct. [Rational interface](../../attacks/wave-09/gateb_lean_audit_w9_part2_astra.md#L44-L54) · [Number-field obligations](../../attacks/wave-09/gateb_lean_audit_w9_part2_astra.md#L56-L77) · [Carbon’s local-to-global argument](../../attacks/wave-09/webui_audit_w9_part2_carbon.md#L108-L119)
+
+[lean-helper] W9-06 excludes all nonplanar rational quintics and every nonplanar rational sextic with a repeated or shared coordinate root. [derived] The five-cubic resolution constrains smooth elliptic quintics in $\mathbb P^3$, and a cuspidal genus-one image can lie on a quadric. [lean-direct] A fixed-field off-line polynomial parametrization would refute `FourTermEquation.Statement` by Northcott. These conclusions leave the disjoint-root sextics and both elliptic quintic cases for W10-04. [Formal hypotheses and archive refutation](../../attacks/wave-09/gateb_lean_audit_w9_part2_astra.md#L79-L98) · [Genus-one cases](../../attacks/wave-09/webui_audit_w9_part2_carbon.md#L146-L153)
+
+## Wave 10 Batch 1
+
+[read] The following four **active** prompts were committed at `464776086dc6cd0c6d4b3c478f438dd4025b79ef`. Rows 83–84 record Wave 9 evidence. Wave 10’s proposed constructions and closure criteria are open. [Active research questions](../../wiki/pages/09-open-problems-queue.md#wave-10-batch-1) · [Wave 9 receipts](../../wiki/pages/09-changelog.md#pass-v12--10-december-2026)
+
+| Topic | Completion criterion |
+|---|---|
+| W10-01 · Lean 4.34.1 | [read] Prove `AbcInequalityFields.Statement → SzpiroConjectureSharp.OverField` at the printed constant, covering the generalised height, discriminant and $j$-height. Supply the actual `VariableChange F` and `Height.logHeight₁` decompositions. [W10-01 field prompt](../../attacks/wave-10/web_ui_prompts/prompt_w10_01_6pro_e09_overfield_close_lean.md) |
+| W10-02 · Lean 4.34.1 | [read] Priority A proves rational conjuncts 1–2 for all nonsingular globally minimal models, including additive, wild and exceptional cases. Priority B seeks `AbcInequalityRationals.Statement → SzpiroConjectureSharp.OverRationals` via `localIndex`. The brief also accepts a result explicitly conditional on the bad-prime index bound as partial progress. [W10-02 rational prompt](../../attacks/wave-10/web_ui_prompts/prompt_w10_02_6pro_e09_overrationals_close_lean.md) |
+| W10-03 · Pure mathematics and exact computation | [read] Measure finite-place gain against archimedean and carrying costs on a benchmark. Test the intrinsic `CompactIndexLe` obstruction, ordinary-prime data and $A_5$ poles, and give evidence for a common definition or distinct mechanisms. [W10-03 core-engine prompt](../../attacks/wave-10/web_ui_prompts/prompt_w10_03_6pro_core_engine_right_definition.md) |
+| W10-04 · Pure mathematics and exact computation | [read] Test the proposed third-order Fuchsian system by jets, dual curves and finite fields. Seek a proof or a parametrization for the remaining sextics, and intersect the septic with the smooth or singular elliptic quintic ideals. Qualify any consequence for the number-field height clause. [W10-04 Wall 2 prompt](../../attacks/wave-10/web_ui_prompts/prompt_w10_04_6pro_wall2_x7_fuchsian_sextics_and_elliptic_quintics.md) |
