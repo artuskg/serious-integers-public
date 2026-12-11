@@ -1,6 +1,6 @@
 # Model strategy for the Stage-B proof work
 
-[read] The research objective is a mathematical reconstruction from 41 released statements. A candidate loses support when a contradiction, counterexample or proved obstruction applies to its hypotheses. A missing formal library or an unfinished build changes the evidence available for a claim. The three fronts remain open to a common mechanism. *Research premise* *(private archive)* · [Cross-front comparison](../../attacks/wave-03/fable_unified_breakthrough.md#L84-L110)
+[read] The research objective is a mathematical reconstruction from 41 released statements. A candidate loses support when a contradiction, counterexample or proved obstruction applies to its hypotheses. A missing formal library or an unfinished build changes the evidence available for a claim. The three fronts remain open to a common mechanism. Research premise (Git blob `a04680132e62`, lines 3–23) · [Cross-front comparison](../../attacks/wave-03/fable_unified_breakthrough.md#L84-L110)
 
 ## What each review contributes
 
@@ -27,3 +27,7 @@
 ## Wave 17 decisions
 
 [read] Gate C asks for the exact arrow to each relevant archive anchor or concrete benchmark and one sentence of **Foundational Leverage** naming the independent mathematical structure that connects previously separate inputs. A no-go inherits its proved hypotheses. A new proposal may reopen the route by naming the hypothesis it escapes. Sol adopted the 20/35/20/10/15/0 portfolio after the Fable and Carbon reviews. H1 is **SEALED / UNCOMPUTED**. [Operating rules and six anchors · `726f75b`](../../STRENGTH_LEDGER.md#L3-L21) · [Allocation and custody](../../wiki/pages/10-verified-building-blocks.md#b359-the-six-anchors-of-wave-17-phase-iv) · [Phase-IV obligations](../../wiki/pages/12-stage-b-plan-review.md#wave-17-phase-iv-lock)
+
+## Evidence admitted at Pass v20
+
+[read] [computed] The 26-class coefficient proof, the W17-6P1 headline tally and its itemized verdicts, the four W12 compilation receipts and Gate-B Audit #31 answer different questions. The first classifies fixed-field thresholds on paper with symbolic certificates. The cross-family audit checks specific claims. Gate B certifies the 94 tracked modules with their individual specifications. H1 remains sealed and unscored. [Classification](../../wiki/pages/10-verified-building-blocks.md#b390-the-elliptic-logarithmic-slope-at-every-rational-prime) · [Claim scores](../../wiki/pages/10-verified-building-blocks.md#b386-w17-6p1-on-bolza-and-the-nodal-curve-at-277) · [Embedded proofs](../../wiki/pages/10-verified-building-blocks.md#b385-four-compiled-reductions-and-twelve-geometric-leaves) · [Tracked proof corpus](../../wiki/pages/10-verified-building-blocks.md#b398-gate-b-certifies-all-94-tracked-modules)
