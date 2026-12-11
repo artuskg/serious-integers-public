@@ -2,7 +2,7 @@
 
 Standing ground truth for screening proposed invariants, heights and conservation arguments before they use Lean, audit or 6 Pro slots. Pinned to `4f43998` (refreshed in place, capped at 10 controls). Checker: [`tools/check_calibration_atlas.py`](../tools/check_calibration_atlas.py) (Python stdlib + SymPy, no network, no LLM).
 
-> **NOT YET REFUTED ≠ VALIDATED.** The checker only kills or downgrades. A survivor is `NOT_YET_REFUTED` or `CONDITIONAL_ON_LOWER_BOUND`, never `VALIDATED`, and survival is no evidence for a Gate-B verdict. Only contradictions, counterexamples and proved obstructions kill ([PLAN filter rule](../PLAN.md)). Items marked OPEN are not ground truth.
+> **NOT YET REFUTED ≠ VALIDATED.** The checker only kills or downgrades. A survivor is `NOT_YET_REFUTED` or `CONDITIONAL_ON_LOWER_BOUND`, never `VALIDATED`, and survival is no evidence for a Gate-B verdict. Only contradictions, counterexamples and proved obstructions kill (*PLAN filter rule* *(private archive)*). Items marked OPEN are not ground truth.
 
 Tags: `lean` kernel-checked module · `cert` exact certificate in a committed audit · `exact` recomputed by `--verify-atlas` · `num` numerical only · `cited` taken from the audit, not recomputed.
 

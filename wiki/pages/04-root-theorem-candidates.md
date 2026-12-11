@@ -1,6 +1,6 @@
 # Candidate root theorems after Wave 3
 
-[inferred] There are three plausible levels at which to reconstruct the missing definition. The first specifies the point and its tangent, the second gives arithmetic force to evaluation, and the third transports a sign across primes. Wave 1 supplied examples of the first level on both branches. A construction implementing the other two on shared data would distinguish a common root from separate Diophantine and analytic theorems. [PLAN objective](../../PLAN.md#L3-L8) · [November comparison](../../wiki/pages/10-verified-building-blocks.md#b07-november-grh-engine-primitives) · [Stage-B strategic review](12-stage-b-plan-review.md)
+[inferred] There are three plausible levels at which to reconstruct the missing definition. The first specifies the point and its tangent, the second gives arithmetic force to evaluation, and the third transports a sign across primes. Wave 1 supplied examples of the first level on both branches. A construction implementing the other two on shared data would distinguish a common root from separate Diophantine and analytic theorems. *PLAN objective* *(private archive)* · [November comparison](../../wiki/pages/10-verified-building-blocks.md#b07-november-grh-engine-primitives) · [Stage-B strategic review](12-stage-b-plan-review.md)
 
 ## A relation-selected arithmetic evaluation
 

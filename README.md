@@ -35,4 +35,4 @@ A multi-model mathematical research & proof-engineering investigation into Leven
 5. **Exact Local Diophantine Machinery:**
    Bordered Schur-complement block determinant $\pi d \det J \in R$ (paying one presentation different + one shared boundary in any dimension) vs. higher-jet quadratic different blowup $d^{-n(n-1)/2}$; exact bounded-relation tangent line $K_N / T_{\mathrm{rel}}$; Evertse–Ferretti Prop. 17.5 $4^r$ + Plücker cofactor zero-discriminant hyperplane in `EffectiveSubspace.lean`; and two independent proofs of Algebraic Green–Griffiths–Lang over $\mathbb{C}$ from `BombieriLangHeights`/`BombieriLangConjecture`.
 
-See [Attack reports](attacks/README.md) · [Research plan](PLAN.md) · [Specification integrity checklist](tools/spec_integrity_checklist.md)
+See [Attack reports](attacks/README.md) · [Strength ledger](STRENGTH_LEDGER.md) · [Specification integrity checklist](tools/spec_integrity_checklist.md)

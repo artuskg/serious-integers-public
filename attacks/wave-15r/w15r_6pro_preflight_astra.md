@@ -1,6 +1,6 @@
 # Wave 15R · GPT-6 Pro preflight
 
-Three P0 first messages are ready at research pin `9854b62144bcb2d032233ff0bdd333c316e7e2d9`. Attach the same original TAR to each message. P1, P2 and P3 correspond respectively to the first, second and third accounts in the commissioning brief. P1 and P2 request paper proofs with exact arithmetic. P3 requests one live-compiled Lean source. The brief supplies the historical 14/14 live verbatim compile tally. The measurements below cover the new local preflight. *Original attachment* *(private archive)* · [Strategic reset](../../PLAN.md#L23)
+Three P0 first messages are ready at research pin `9854b62144bcb2d032233ff0bdd333c316e7e2d9`. Attach the same original TAR to each message. P1, P2 and P3 correspond respectively to the first, second and third accounts in the commissioning brief. P1 and P2 request paper proofs with exact arithmetic. P3 requests one live-compiled Lean source. The brief supplies the historical 14/14 live verbatim compile tally. The measurements below cover the new local preflight. *Original attachment* *(private archive)* · *Strategic reset* *(private archive)*
 
 ## Dispatch files
 

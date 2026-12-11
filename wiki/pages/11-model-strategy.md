@@ -1,6 +1,6 @@
 # Model strategy for the Stage-B proof work
 
-[read] The research objective is a mathematical reconstruction from 41 released statements. A candidate loses support when a contradiction, counterexample or proved obstruction applies to its hypotheses. A missing formal library or an unfinished build changes the evidence available for a claim. The three fronts remain open to a common mechanism. [Research premise](../../PLAN.md#L3-L23) · [Cross-front comparison](../../attacks/wave-03/fable_unified_breakthrough.md#L84-L110)
+[read] The research objective is a mathematical reconstruction from 41 released statements. A candidate loses support when a contradiction, counterexample or proved obstruction applies to its hypotheses. A missing formal library or an unfinished build changes the evidence available for a claim. The three fronts remain open to a common mechanism. *Research premise* *(private archive)* · [Cross-front comparison](../../attacks/wave-03/fable_unified_breakthrough.md#L84-L110)
 
 ## What each review contributes
 

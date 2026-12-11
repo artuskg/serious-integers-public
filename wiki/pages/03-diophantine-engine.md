@@ -217,7 +217,7 @@ See also [01-lean-forensics-catalog.md](01-lean-forensics-catalog.md) · [02-har
 
 [derived] [computed] The earlier #82 three-point abc consumer assumed that the required projective pairs and conductor existed. #90 supplies them. On the family $(1,N-1,N)$ the optimized all-degree forms height is $\log N-\tfrac12\log\log N+O(1)$, whereas the disc height attains $\log N$. W12-P05 also computes finite radii on four- and five-punctured lines and checks the associated complex periods by independent quadrature. [The cusp calculation](../../attacks/wave-12/astra_gateb26_audit_fable_m82_smoothcurve.md#L112-L124) · [Three-point construction](../../attacks/wave-12/astra_w12_p1_sharp_mordell_to_abc_lean.md#L5-L15) · [Four and five punctures](../../attacks/wave-12/fable_audit_w12_p01_p08_swarm.md#L40-L44)
 
-[computed] On the zero-TAR Diophantine holdout, a structurally correct Wave 14 construction recovered the order defect at 2 but missed all twelve withheld points, including the local Laurent-disc law. Lane A now tests a proposed common normalization against `IsDisc` and the other printed predicates on specified instances. [Itemized grades](../../attacks/wave-14/carbon_audit_w14_p07_p08_blind_holdouts.md#L52-L66) · [Lane A](../../PLAN.md#L31-L35)
+[computed] On the zero-TAR Diophantine holdout, a structurally correct Wave 14 construction recovered the order defect at 2 but missed all twelve withheld points, including the local Laurent-disc law. Lane A now tests a proposed common normalization against `IsDisc` and the other printed predicates on specified instances. [Itemized grades](../../attacks/wave-14/carbon_audit_w14_p07_p08_blind_holdouts.md#L52-L66) · *Lane A* *(private archive)*
 
 ## Pass v17 local thresholds and global comparisons
 

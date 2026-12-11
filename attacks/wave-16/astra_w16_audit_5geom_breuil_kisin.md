@@ -166,7 +166,7 @@ The Atlas at `29ce3c3` called the quartic good and accepted the form. During thi
 
 ## 8. Scores against the common-integer objective
 
-Scores are ordinal judgments about the constructions tested here. For **Information Gain**, 0 repeats supplied data, 1 verifies or narrows one rival prediction, and 2 separates rivals by a theorem or counterexample. For **Explanatory Compression**, 0 supplies the answer as input, 1 accounts for one independent phenomenon, and 2 derives multiple phenomena from the same input. For **Proof Gap Reduction**, 0 closes no mathematical step, 1 closes a local or class-level step, and 2 would supply a new global implication toward the archive objective. Replication and a failed construction can give information without furnishing the proposed theory. [Research criteria](../../PLAN.md#L26-L36)
+Scores are ordinal judgments about the constructions tested here. For **Information Gain**, 0 repeats supplied data, 1 verifies or narrows one rival prediction, and 2 separates rivals by a theorem or counterexample. For **Explanatory Compression**, 0 supplies the answer as input, 1 accounts for one independent phenomenon, and 2 derives multiple phenomena from the same input. For **Proof Gap Reduction**, 0 closes no mathematical step, 1 closes a local or class-level step, and 2 would supply a new global implication toward the archive objective. Replication and a failed construction can give information without furnishing the proposed theory. *Research criteria* *(private archive)*
 
 | Construction or test | Information Gain | Explanatory Compression | Proof Gap Reduction | Mathematical reason |
 |---|---:|---:|---:|---|

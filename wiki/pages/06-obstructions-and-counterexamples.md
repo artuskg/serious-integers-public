@@ -1,6 +1,6 @@
 # Obstructions and counterexamples after Wave 3
 
-[read] Each row identifies a hypothesis under which a construction fails, and the work still possible outside it. This is the mathematical filter in the investigation plan. [PLAN](../../PLAN.md#L3-L8) · [Earlier hard filters](02-hard-filters-refuted.md) [Pass v18 corrections](../../wiki/pages/06-obstructions-and-counterexamples.md#explicit-counterexamples-at-pass-v18)
+[read] Each row identifies a hypothesis under which a construction fails, and the work still possible outside it. This is the mathematical filter in the investigation plan. *PLAN* *(private archive)* · [Earlier hard filters](02-hard-filters-refuted.md) [Pass v18 corrections](../../wiki/pages/06-obstructions-and-counterexamples.md#explicit-counterexamples-at-pass-v18)
 
 ## Horizontal and specialization obstructions
 

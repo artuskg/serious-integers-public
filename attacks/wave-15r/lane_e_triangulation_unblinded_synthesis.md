@@ -70,7 +70,7 @@ Combining both blind matrices (`21` Stage-1 pairs + `10` Stage-2 pairs = **`31` 
 
 ## 3. Rival-1 vs. Rival-2 Decision & Operational Cut (PLAN §2)
 
-Under our Wave 15R strategic decision rule ([PLAN.md](../../PLAN.md#L24-L42)):
+Under our Wave 15R strategic decision rule (*PLAN.md* *(private archive)*):
 
 - **What Lane E Decisively Cuts (Zero Further Blind-Prose Budget):**
   - **Retire blind single-pillar prose/slogan reconstruction of a monolithic 3-pillar object ("Strong Rival 1 from statement inspection alone").** Two stages of isolated cross-family triangulation (`0/31` mergers, `5/5` unanimous Stage-2 `RIVAL_2`, and `0`-file `T-Control` matching/outperforming archive-fed rooms) prove that statement-level single-pillar reading does **not** force a unique unified object across all three pillars.

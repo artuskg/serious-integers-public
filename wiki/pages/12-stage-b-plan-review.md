@@ -35,14 +35,14 @@
 
 ## Wave 15R strategic direction reset
 
-[read] **Rival 1** proposes a common object for Diophantine height, analytic cancellation and absolute shtukas. **Rival 2** proposes a model-free size and positivity theorem for Items 1–5, with separate mechanisms for Items 6–7. The four zero-TAR holdouts earned 0/39 keyed points. The Wave 15R plan retired Lane B, parked further zero-attachment paraphrase runs and registered predictions for both rivals. These decisions concern the experiments. The mathematical choice between the rivals remains open. [Blind scores](../../wiki/pages/10-verified-building-blocks.md#b293-the-zero-attachment-blind-holdouts) · [Master plan](../../PLAN.md#L23-L40) · [Rival prediction matrix](../../attacks/wave-15r/w15r_p0_reset_manifest_astra.md#L34-L49)
+[read] **Rival 1** proposes a common object for Diophantine height, analytic cancellation and absolute shtukas. **Rival 2** proposes a model-free size and positivity theorem for Items 1–5, with separate mechanisms for Items 6–7. The four zero-TAR holdouts earned 0/39 keyed points. The Wave 15R plan retired Lane B, parked further zero-attachment paraphrase runs and registered predictions for both rivals. These decisions concern the experiments. The mathematical choice between the rivals remains open. [Blind scores](../../wiki/pages/10-verified-building-blocks.md#b293-the-zero-attachment-blind-holdouts) · *Master plan* *(private archive)* · [Rival prediction matrix](../../attacks/wave-15r/w15r_p0_reset_manifest_astra.md#L34-L49)
 
 | Topic | P0 test and criterion |
 |---|---|
-| E · Blind single-pillar reconstruction | [read] Seal archive-only predictions before releasing the clue. The Diophantine, analytic, geometric and empty control lanes receive 9, 2, 4 and 0 files respectively, with 26 bridge files withheld. Compare proposed objects before opening five keys and check derivability with a positive control. [Seals and calibration](../../PLAN.md#L27-L35) |
-| D · Diophantine positivity | [read] Compare the native disc height and the stable marked cotangent line over a function field with pair conductor. Test candidate local laws against the $7/8,5/4,1/4$ base slopes, then ask which induction forces the levels 16 and 19. [Function-field and wild tests](../../PLAN.md#L30-L35) · [Registered alternatives](../../attacks/wave-15r/w15r_p0_reset_manifest_astra.md#L36-L44) |
-| A · One definition in Lean | [read] Derive `IsIntegralForm`, `IsLogarithmic`, `IsDivisorialForm` and `smoothMultipliers` from one adelic pseudonorm. Test both disc/Weil comparisons on multiples of $(-1,1)$ on $y^2=x^3-2x$. [Required outputs](../../PLAN.md#L31-L35) |
-| C · Class conservation and Stepanov | [read] Prove or refute net margin $\le0$ for every prime-additive carrier. Calibrate a candidate saving over $\mathbb F_q[t]$ without using base Frobenius and test the Dedekind join–meet rule. Carrying-index conservation, factorial covolume and labelled jets give exact controls. Producing slope $1+\varepsilon$ or exponent $1/2$ still requires a sign estimate. [Conservation and positivity](../../PLAN.md#L27-L35) · [Class-wide tests](../../attacks/wave-15r/w15r_p0_reset_manifest_astra.md#L42-L49) |
+| E · Blind single-pillar reconstruction | [read] Seal archive-only predictions before releasing the clue. The Diophantine, analytic, geometric and empty control lanes receive 9, 2, 4 and 0 files respectively, with 26 bridge files withheld. Compare proposed objects before opening five keys and check derivability with a positive control. *Seals and calibration* *(private archive)* |
+| D · Diophantine positivity | [read] Compare the native disc height and the stable marked cotangent line over a function field with pair conductor. Test candidate local laws against the $7/8,5/4,1/4$ base slopes, then ask which induction forces the levels 16 and 19. *Function-field and wild tests* *(private archive)* · [Registered alternatives](../../attacks/wave-15r/w15r_p0_reset_manifest_astra.md#L36-L44) |
+| A · One definition in Lean | [read] Derive `IsIntegralForm`, `IsLogarithmic`, `IsDivisorialForm` and `smoothMultipliers` from one adelic pseudonorm. Test both disc/Weil comparisons on multiples of $(-1,1)$ on $y^2=x^3-2x$. *Required outputs* *(private archive)* |
+| C · Class conservation and Stepanov | [read] Prove or refute net margin $\le0$ for every prime-additive carrier. Calibrate a candidate saving over $\mathbb F_q[t]$ without using base Frobenius and test the Dedekind join–meet rule. Carrying-index conservation, factorial covolume and labelled jets give exact controls. Producing slope $1+\varepsilon$ or exponent $1/2$ still requires a sign estimate. *Conservation and positivity* *(private archive)* · [Class-wide tests](../../attacks/wave-15r/w15r_p0_reset_manifest_astra.md#L42-L49) |
 
 ## Front-by-front scorecard
 
@@ -74,7 +74,7 @@
 
 ## Three next local proofs or experiments
 
-[read] These are the three briefs commissioned at v3. Their Wave 2 outcomes follow. The [Wave 3 slate](#wave-3-proof-obligations) gives the next experiments and [PLAN](../../PLAN.md#L46-L56) records their roles.
+[read] These are the three briefs commissioned at v3. Their Wave 2 outcomes follow. The [Wave 3 slate](#wave-3-proof-obligations) gives the next experiments and *PLAN* *(private archive)* records their roles.
 
 1. [derived] [computed] **Frey denominator.** Astra met the structural-separation alternative with two fixed-target models at level 42. Five stored basis products give the full classical exponent and the first four levels have separate Fourier allocations. At $A=128$, the record establishes $5+8$ dyadic bits and the full odd part 45. Its old/new odd split and the fifth Fourier denominator are outside this five-entry cut. The infinite-family upper bound remains open. [Matrices and exact sequence](../../attacks/wave-02/brief1_frey_dyadic_astra.md#L7-L50) · [Separation](../../attacks/wave-02/brief1_frey_dyadic_astra.md#L107-L123)
 
@@ -103,7 +103,7 @@
 
 ## Wave 4 proof obligations
 
-[read] The eight Wave 4 briefs specify **seven Pro lanes and one Sol Extra High lane**. W4-01 continues the separator work and W4-05 continues the cubic work. Each row below states what would advance the proof. The briefs specify investigations, and the table preserves the questions as posed at the Wave 3 cut. [Allocation policy](../../PLAN.md#L12-L23) · [W4-01 continuation](../../attacks/wave-04/web_ui_prompts/prompt_w4_01_pro_cont_toric_spread_prove.md#L1-L7) · [W4-05 continuation](../../attacks/wave-04/web_ui_prompts/prompt_w4_05_pro_cont_asymmetric_halley_roth.md#L1-L7) · [W4-08 remit](../../attacks/wave-04/web_ui_prompts/prompt_w4_08_sol_full_41file_dag_pmcd.md#L1-L7)
+[read] The eight Wave 4 briefs specify **seven Pro lanes and one Sol Extra High lane**. W4-01 continues the separator work and W4-05 continues the cubic work. Each row below states what would advance the proof. The briefs specify investigations, and the table preserves the questions as posed at the Wave 3 cut. *Allocation policy* *(private archive)* · [W4-01 continuation](../../attacks/wave-04/web_ui_prompts/prompt_w4_01_pro_cont_toric_spread_prove.md#L1-L7) · [W4-05 continuation](../../attacks/wave-04/web_ui_prompts/prompt_w4_05_pro_cont_asymmetric_halley_roth.md#L1-L7) · [W4-08 remit](../../attacks/wave-04/web_ui_prompts/prompt_w4_08_sol_full_41file_dag_pmcd.md#L1-L7)
 
 | Topic | Proof or counterexample sought | Deciding comparison |
 |---|---|---|

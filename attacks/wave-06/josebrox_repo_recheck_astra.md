@@ -236,7 +236,7 @@ The first table orders all 27 main commits. Each subsequent list names every net
 | Change | File at the audited head | Scope or check result |
 |---|---|---|
 | M | [GUIDE.md](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/dadffaafa8543a4715dec9fd496d13d68b6ee19d/GUIDE.md) | Source register, handoff or project status. |
-| M | [MASTER_PLAN.md](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/dadffaafa8543a4715dec9fd496d13d68b6ee19d/MASTER_PLAN.md) | Source register, handoff or project status. |
+| M | *MASTER_PLAN.md* *(private archive)* | Source register, handoff or project status. |
 | M | [README.md](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/dadffaafa8543a4715dec9fd496d13d68b6ee19d/README.md) | Source register, handoff or project status. |
 | M | [WORKFLOW.md](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/dadffaafa8543a4715dec9fd496d13d68b6ee19d/WORKFLOW.md) | Source register, handoff or project status. |
 | A | [checkpoints/CP-049-cyclotomic-boundary-anisotropic-tate.md](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/dadffaafa8543a4715dec9fd496d13d68b6ee19d/checkpoints/CP-049-cyclotomic-boundary-anisotropic-tate.md) | Checkpoint / claim register. |
@@ -554,7 +554,7 @@ The first table orders all 27 main commits. Each subsequent list names every net
 
 | Change | File at the audited head | Scope or check result |
 |---|---|---|
-| M | [MASTER_PLAN.md](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/3febbcb4c13df043546cdeba0f4eaf7d8f2d54cb/MASTER_PLAN.md) | Source register, handoff or project status. |
+| M | *MASTER_PLAN.md* *(private archive)* | Source register, handoff or project status. |
 | A | [checkpoints/F0-5c-C14-distribution-root-nerve.md](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/3febbcb4c13df043546cdeba0f4eaf7d8f2d54cb/checkpoints/F0-5c-C14-distribution-root-nerve.md) | Checkpoint / claim register. |
 | A | [checkpoints/F0-5c-C15-monodromy-unit-symbol-quotient.md](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/3febbcb4c13df043546cdeba0f4eaf7d8f2d54cb/checkpoints/F0-5c-C15-monodromy-unit-symbol-quotient.md) | Checkpoint / claim register. |
 | A | [checkpoints/F0-5c-C16-mixed-coefficient-realization.md](https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/3febbcb4c13df043546cdeba0f4eaf7d8f2d54cb/checkpoints/F0-5c-C16-mixed-coefficient-realization.md) | Checkpoint / claim register. |

@@ -36,7 +36,7 @@
 
 ## Mathematical obstructions to specific constructions
 
-[read] **Pure-mathematical filter rule.** We retract the v2 use of missing upstream Mathlib libraries, custom Mathlib extension effort or a “days after GRH” engineering timeline to eliminate or down-weight B, C or E. Only a contradiction (*Widerspruch*), an explicit counterexample (*Gegenbeweis*) or a proved obstruction refutes an architecture in its stated scope. The rows identify the construction to which each result applies and the mathematical question left open. [Coordinator’s directive](../../PLAN.md#L4-L5) · *Carbon R3’s historical argument* *(private archive)*
+[read] **Pure-mathematical filter rule.** We retract the v2 use of missing upstream Mathlib libraries, custom Mathlib extension effort or a “days after GRH” engineering timeline to eliminate or down-weight B, C or E. Only a contradiction (*Widerspruch*), an explicit counterexample (*Gegenbeweis*) or a proved obstruction refutes an architecture in its stated scope. The rows identify the construction to which each result applies and the mathematical question left open. *Coordinator’s directive* *(private archive)* · *Carbon R3’s historical argument* *(private archive)*
 
 | Topic | Specific obstruction and what survives |
 |---|---|
