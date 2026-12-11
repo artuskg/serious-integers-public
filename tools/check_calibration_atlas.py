@@ -315,10 +315,11 @@ def si04():
     req({tdisc(((1, 0), (0, 1))), tdisc(((1, 0), (1, 1)))} == {-4}, "Z[i]: trace discriminant -4")
     req({tdisc(((1, 0), (0, 2))), tdisc(((1, 0), (1, 2)))} == {-16}, "Z[2i]: trace discriminant -16 = 2^2 (-4)")
     req([rank_mod(J_B, p) for p in (2, 3, 5)] == [1, 2, 2], "j has a kernel only mod 2")
-    m, e = 4, 4                       # 8 omega^4 on y^2 = x^3 - 2x; K = Q_2(alpha), alpha^4 = 2, u = alpha^3
+    m, e = 4, 4                       # 8 omega^4 on y^2 = x^3 - 2x: REJECT over Q and Q_2(2^{1/4}); ACCEPT over genuine good-reduction field
     req(vp(8, 2) == 3 < -((-5 * m) // 4) == 5, "Q: v_2(8) = 3 < 5 = ceil(5m/4): REJECT")
-    req(3 * 12 == e * vp(2**9, 2) and 3 * 4 == e * vp(8, 2), "u^12 = 2^9 (unit Disc'), u^4 = 8: (u omega)^4 = 8 omega^4")
-    req(all(e * -((-5 * mm) // 4) - 3 * mm * e // 4 == e * mm // 2 for mm in (4, 8, 12, 16)), "colength e m / 2")
+    req(Fr(2) < Fr(4) * Fr(9, 16), "Q_2(2^{1/4}): E_0 ~ X^3 - X stays wild, v(4) = 2 < 4*(9/16) = 9/4: REJECT (987c4bd/51dce55)")
+    req(3 * 12 == e * vp(2**9, 2) and 3 * 4 == e * vp(8, 2), "genuine good-reduction field scaling: u^12 = 2^9, u^4 = 8 => 8 omega^4 = omega_good^4")
+    req(all(e * -((-5 * mm) // 4) - 3 * mm * e // 4 == e * mm // 2 for mm in (4, 8, 12, 16)), "stable-vs-base colength e m / 2")
     x, y = sp.symbols("x y")
     x1i = sp.expand(((sp.I * y - y) / (-2 * x))**2).subs(y**2, x**3 - 2 * x)   # x(P + [i]P), [i](x,y) = (-x, iy)
     req(sp.simplify(2 * sp.I * x * x1i - (x**2 - 2)) == 0, "Z = 2i x(P) x([1+i]P) = X - 2 identically")
@@ -332,7 +333,7 @@ def si04():
             req(g.degree(X) >= 2 and g.degree(Y) >= 2, "no linear shear makes it linear in a variable")
     req(sp.expand(f.subs(X, X + Y**2)) == X**2 + Y, "the polynomial shear X -> X + Y^2 gives X^2 + Y")
     return {"j_index": 2, "smith": [1, 2], "trace_discs": [-16, -4], "rank_mod_2_3_5": [1, 2, 2],
-            "entry_sums": sums, "carbon_pair_matrix": "diag(1,2) twice", "8w4": ["Q: REJECT 3<5", "good: ACCEPT"],
+            "entry_sums": sums, "carbon_pair_matrix": "diag(1,2) twice", "8w4": ["Q: REJECT 3<5", "Q_2(2^1/4): REJECT 2<9/4", "good: ACCEPT"],
             "ZX2_kernel": "Z-X+2", "shear_quartic": "surjective, (1,0)~(-1,0), linear-shear stable"}
 
 
