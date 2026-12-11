@@ -1,0 +1,54 @@
+{
+  "git_commit_sha1": "9687d0e90aefc22d9d475e43882155c49dc1b4db",
+  "git_tree_sha1": "ed027454399779d9a0cf252b9fd91639f78b23db",
+  "manifest_bytes": 100030,
+  "manifest_file": "manifest.txt",
+  "manifest_sha256": "5e50c92483e4e9e0170e4658e74ca6d7ecdac17d0c6335a65287562673389fa2",
+  "opentimestamps": {
+    "calendars_accepted": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "calendars_failed": {},
+    "note": "Pending Bitcoin block confirmation (~1-2h); run `ots upgrade` + `ots verify` to lock offline Bitcoin header proof.",
+    "ots_bytes": 856,
+    "ots_file": "manifest.txt.ots",
+    "ots_sha256": "24b26a0df6eabee1d5ef3b34bd28ac5483a3a48ab6430ce570d5ac8eee6d97bb",
+    "status": "ok"
+  },
+  "repository_url": "https://github.com/artuskg/serious-integers-public",
+  "rfc3161": {
+    "digicert": {
+      "status": "ok",
+      "timestamp": "Time stamp: Dec 11 18:04:56 2026 GMT",
+      "tsa_status": "Status: Granted.",
+      "tsa_url": "http://timestamp.digicert.com",
+      "tsr_file": "manifest.txt.digicert.tsr",
+      "tsr_sha256": "26d2e1e9c2a8a18219d7f0dee8ed0fa2485a433ab60f398b6d35c3efbe37ae61"
+    },
+    "freetsa": {
+      "error": "HTTP Error 500: Internal Server Error",
+      "status": "error",
+      "tsa_url": "https://freetsa.org/tsr"
+    },
+    "sectigo": {
+      "status": "ok",
+      "timestamp": "Time stamp: Dec 11 18:04:59 2026 GMT",
+      "tsa_status": "Status: Granted.",
+      "tsa_url": "http://timestamp.sectigo.com",
+      "tsr_file": "manifest.txt.sectigo.tsr",
+      "tsr_sha256": "48fbb61f75be99c111d7ff59ef4408b3cc93e54bf17b68069bb583f28bf42af8"
+    }
+  },
+  "software_heritage": {
+    "receipt_file": "software_heritage_receipt.json",
+    "save_request_date": "2026-12-11T18:05:08.866329+00:00",
+    "save_request_id": 2751267,
+    "save_request_status": "accepted",
+    "save_task_status": "pending",
+    "status": "ok"
+  },
+  "stamped_utc": "2026-12-11T18:04:56Z"
+}
