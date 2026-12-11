@@ -6,6 +6,7 @@ Each directory below holds an independent 3-layer timestamp bundle proving the e
 2. **RFC 3161 (`.tsr`):** Signed X.509 timestamp tokens from DigiCert and FreeTSA (inspect with `openssl ts -reply -in manifest.txt.digicert.tsr -text`).
 3. **Software Heritage (`software_heritage_receipt.json`):** Independent Inria/UNESCO Save Code Now archival receipt for `https://github.com/artuskg/serious-integers-public`.
 
-| Bundle | Public Commit | Stamped UTC | Manifest SHA-256 | RFC 3161 (DigiCert / FreeTSA) | OpenTimestamps | Software Heritage |
+| Bundle | Public Commit | Stamped UTC | Manifest SHA-256 | RFC 3161 (DigiCert / Sectigo / FreeTSA) | OpenTimestamps | Software Heritage |
 |---|---|---|---|---|---|---|
-| [`20261210T222727Z_bcaa2c0`](20261210T222727Z_bcaa2c0/summary.json) | `bcaa2c0` | `2026-12-10T22:27:27Z` | `1eb55295e9bb4d7f...` | `ok` / `error` | `4 calendars` | `accepted` |
+| [`20261210T222727Z_bcaa2c0`](20261210T222727Z_bcaa2c0/summary.json) | `bcaa2c0` | `2026-12-10T22:27:27Z` | `1eb55295e9bb4d7f...` | `ok` / `n/a` / `error` | `4 calendars` | `accepted` |
+| [`20261210T223657Z_b9dd6bd`](20261210T223657Z_b9dd6bd/summary.json) | `b9dd6bd` | `2026-12-10T22:36:57Z` | `aacd316875180e84...` | `ok` / `ok` / `error` | `4 calendars` | `accepted` |

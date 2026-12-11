@@ -20,17 +20,24 @@ To eliminate single-family blind spots and circular self-audits, every major the
 
 ---
 
-## 2. Strategic Reframing (Wave 11 Full Hindsight Re-Reviews)
+## 2. Strategic Reset & Weighted Fair-Share Scheduling (Wave 15R+)
 
-Two independent full-corpus hindsight re-reviews (covering all 41 archive files, Waves 1–10, all raw rollouts, and Wiki v14) identified a critical blind spot and locked our methodological pivot for Wave 12+:
+Independent cross-family reviews (Carbon, Astra, Fable, Sol) identified that raw formalization and probe throughput had decoupled from **information gain** (discriminating between rival foundational hypotheses) and **explanatory power** (one construction forcing multiple independent phenomena). From Wave 15R onward, every major assignment explicitly names **two rival hypotheses**, what each predicts before execution, and what gets cut if a rival loses:
 
-- **The November-Anchoring Blind Spot:** Waves 7–10 over-focused on patching the November single-prime Frobenius/determinant mechanism (proving sharp obstructions: linear lift-cost law $m \asymp \sqrt{x}$, height-1 blindness, non-CM height-$\ge 2$ Frobenius-leg failure, Test C carrying-index conservation $[L:L_c] = [K:K\cap L_c][f(L):f(L_c)]$, and the sharp quadratic jet-colength obstruction $d\binom{m+1}{2}$ per prime).
-- **The Untouched `Arithmetic.SmoothCurve` Half:** The archive's sharpest Diophantine machinery lives in `SharpMordellConjecture.lean` (`IsDisc`, `IsIntegralForm`, `FormsLe`, `HasUnitMass`, `HeightLe`, `IsLogarithmic`, `CanonicalLe`, `IsPsiHeight`, `PsiFibre`, `WeilOfDiscs`, `DiscsOfWeil`, `DiscIsPsi`, `Pair.DiscLe`/`DiscMordell`) and `BogomolovMiyaokaYau.lean` (`GlobalModel`, `IsStable`, reciprocal node-thickness weight $\rho_g$). All seven printed `Disc → Forms (+4s)` comparisons have verified paper deductions, and Bost–Chambert-Loir capacitary metrics on the adelically metrized cotangent ($\Psi$-)line naturally bridge the Diophantine side.
-- **The Three-Pillar Unification Filter:** Any serious candidate for the single underlying mathematical object $\mathcal{O}(\mathbb{Z})$ must simultaneously engage all three pillars without ad-hoc patching:
-  1. **Diophantine:** `IsDisc` / `SmoothCurve` / `DiscIsPsi` / `Pair.DiscLe` → `abc` (slope $1+\varepsilon$), sharp Mordell, `BMY` $\rho_g(s)$.
-  2. **Analytic:** The second, lasting Stepanov-style proof of GRH at the $\sqrt{x}$ scale (`ArtinHolomorphy` $\det(1-zA)$, `ERH`, `DedekindConjecture` compositum identity; covering `11a1` and `41959²` $A_5$).
-  3. **Geometric:** Absolute shtukas (two distinct-prime modifications commuting with base change) and the stable-model / unlikely-intersection geometry (`HeightConjecture`, `LangSilvermanConjecture`, `ZilberPink*`).
-- **The Wall 2 Triangulation Principle:** On the Fermat septic $X_7$, decisive progress did not come from optimizing one narrow method, but from **independent convergence of two completely different mathematical representations** (an arithmetic $\mathbb{F}_{29}$ contact-divisor sieve and a characteristic-zero Picard-lattice classification arriving at the exact same `1,029` smooth genus-4 space sextics and `147` plane projections). Wave 12 applies this exact triangulation principle to the Core Engine via blind, physically isolated single-pillar reconstructions.
+- **Core Rival Split (Tested, Not Assumed):**
+  - **Rival 1 (Unified 3-Pillar Object):** One intrinsic mathematical object $\mathcal{O}(\mathbb{Z})$ underlies Diophantine (`SharpMordell`/`abc`/`BMY`), Analytic (`ERH`/`ArtinHolomorphy`/`Dedekind`), and Geometric (`Absolute Shtukas`) pillars.
+  - **Rival 2 (Size Normalization / Positivity + Cousin Engines):** The "right definition" for Items 1–5 is a model-free arithmetic size/positivity normalization (`IsDisc` / valuative log-pluricanonical forms / Milnor–Wood positivity inequality), while Item 7 (`ERH` via Stepanov) and Item 6 (absolute shtukas) use separate cousin mechanisms.
+- **Positivity vs. Conservation:** Waves 6–12 proved sharp *conservation* equalities (Test C carrying-index conservation, factorial covolume, exact $d\binom{m+1}{2}$ labelled-jet colength). Slope $1+\varepsilon$ and exponent $1/2$ require a **positivity/sign theorem** (analogous to Hodge index, Milnor–Wood, Schwarz–Yau, or Miyaoka–Yau) together with the size normalization that makes it true.
+- **Four Active Foundational Lanes (`P0`) — Replacing Lane B Artifact:**
+  - **Lane E (Blind Single-Pillar Reconstruction & Positive Control):** Physically isolated clean rooms (`T-Dioph` 9 files, `T-Anal` 2 files, `T-Geom` 4 files, `T-Control` 0 files; 26 bridge files withheld) with **Two-Stage Seal-Before-Clue**, blind pre-key equivalence adjudication, 5 pre-registered holdout keys, and a positive calibration control. Directly tests Rival 1 vs. Rival 2.
+  - **Lane D (Intrinsic Diophantine Positivity, Wild `7/8` Lattice & Constant-Ladder Forensics):** (a) Prove/test the $\mathbb{C}(B)$ function-field analogue of `DiscMordell` with pair conductor via Milnor–Wood positivity without smuggling `abc`; (b) exploit our Gate-B certified **`7/8 ≠ 3/4`** wild defect on $y^2=x^3-x$ (`#82`) and `1/4` on $y^2=x^3+1$ at $3$ as genuine non-Swan base-field lattice data; (c) reverse-engineer the literal Ackermann/factorial constant ladders (`16` vs. `19`, depths `22–24`, `((r+3)!)^{160}`, $T_6$).
+  - **Lane A (Fixed-Output-Type Lean Unification — Zero Prose Essays):** (a) Build one Lean `4.34.1` definition deriving `IsIntegralForm`, `IsLogarithmic`, `IsDivisorialForm`, and `smoothMultipliers` as instances (`predicates derived − primitives introduced > 0`); (b) test `WeilOfDiscs`/`DiscsOfWeil` on positive-genus multiples of $P=(-1,1)$ on $y^2=x^3-2x$ under $f=x^2/2$.
+  - **Lane C (Single Class Conservation Theorem & $\mathbb{F}_q[t]$ Calibration):** (a) Prove or refute ONE class theorem that every prime-additive carrier has net margin $\le 0$ (unifying Test C, factorial covolume, and $d\binom{m+1}{2}$); (b) calibrate on $\mathbb{F}_q[t]$ with base Frobenius forbidden + test `Dedekind` join–meet functoriality $\operatorname{coker}(\pi^H\oplus\pi^{H'}\to\pi^{H\cap H'})$.
+- **Non-Preemptive Weighted Fair-Share Priority System (`P0 > P1 > P2 > P3`) + Aging:**
+  - **`P0` (Foundational discovery / rival-discriminating):** Guaranteed `≥ 60%` of scarce deep-reasoning capacity, `~50%` of formalization capacity, and `~70%` of high-throughput exploration capacity; `15m` latency SLA on the next freed slot (non-preemptive — never kill healthy running work).
+  - **`P1` (High-value consolidation / flagship closures):** `~30%` share (e.g., `SharpMordell → AbcRationals`, weakest `IsExpansion` / parametric Schwarz lemma, sealing $X_7$ $d\le 6$, and deep cross-family audits of triaged breakthroughs). Un-audited `P0` discoveries age to `P0` after `2h`.
+  - **`P2` (Essential verification, curation & timestamping hygiene):** Batched Gate-B sweeps (`≥ 3` modules), routine triage audits on overflow pools, and Wiki curation + 3-layer public timestamped exports (ages to `P1` at `≥ 12` inbox entries or `6h` elapsed so shared docs never drift stale).
+  - **`P3` (Parked unless triggered by a transferable `P0` lemma):** `0%` compute — stops $X_7$ $d\ge 7$ / $X_5$ / $X_9$ / $X_{11}$ enumeration extensions, isolated generating-SCC scoreboard chasing (except exact-constant-match arrows), zero-attachment paraphrase holdouts (floor locked at `0/39`), and ad-hoc per-prime lift-cost variants.
 
 ---
 
@@ -61,17 +68,17 @@ Over $\overline{\mathbb{Q}}$ (and $\overline{\mathbb{F}}_{29, 71, 113}$), **ever
 
 ---
 
-## 4. Active Wave 12+ Roadmap
+## 4. Active Wave 15R+ Roadmap (Priority-Weighted Execution)
 
-1. **Blind Three-Pillar Triangulation Experiment (Core Engine Flagship):**
-   - Run **3 physically isolated, zero-leakage clean-room reconstructions** (`T-Dioph` `9` files, `T-Anal` `2` files, `T-Geom` `4` files; **`26` bridge/leakage-trap files held out from all three**), using a **Two-Stage "Seal Before Clue" protocol** (archive-only seal first; then minimal single-pillar quote for `T-Anal` and `T-Geom` only, zero cross-pillar awareness, zero `grh-lean` code, zero narrative priming) plus a **matched zero-TAR prior control** (and optional cross-family mirror).
-   - Enforce a **3-Part / 5-Tuple Quantitative Contract** (typed construction + presentation equivalence, derived invariant + explicit self-obstruction, and frozen finite calculation on $\mathbb{Z}[2i] \hookrightarrow \mathbb{Z}[i] \pmod{2,3,5}$ plus neutral arithmetic testbeds).
-   - Conduct **two-step blind cross-family adjudication**: judge anonymized structural equivalence FIRST, then score against **5 pre-registered blind holdout keys** (`BMY` reciprocal node thickness $\rho_g$, `IsDisc`/`DiscIsPsi`, `DedekindConjecture` compositum factor $(1-T)^{-2}$ at $p=71$, `TorsionConjecture` CM quantifier order, and `AbcInequalityRelative` + `BombieriLangHeights.IsLogForm` $\det(D_j u_i/u_i)$).
-2. **Complete `Arithmetic.SmoothCurve` & Frobenius-Free `Disc → Forms` Formalization:**
-   - Formalize `DiscHeightAt → HeightWith (+4s)`, test `Pair.DiscLe`/`DiscMordell` genus-0 `abc` (including $a=1, b=N$ and Bost–Chambert-Loir capacitary metrics), and audit the 16-probe Wave 12 Frobenius-free + $X_7$ $d=7$ pure-math swarm (including its blind clean-room holdout `W12-P09`).
-3. **Next Graph Collapses (`31 → 30 → 29` Generating SCCs):**
-   - Pre-flight and formally close the highest-ROI multi-premise / single-premise arrows (`E10-Joint+`, `W12-L1`/`W12-L2`) directly against unmodified `statements_only/` imports with full Gate-B cross-family replay.
-4. **Wall 2 ($X_7$) Complete Closure & Publication Readiness:**
-   - Complete cross-family Gate-B certification of `#80` (Astra $\mathbb{F}_{29}$ sieve), `#81` (`277.a` genus-2 `FormsLe`), and `#82` (`Wave12_Wall2_X7_Complete_Degree6_Classification.lean`), verify literature novelty for the `1,029` smooth genus-4 space sextics classification, and extend Picard-lattice / specialization attacks to degree $d = 7$.
-5. **Wiki v15+ Curation & Public Synchronization:**
-   - Curate Wave 11–12 validated inbox batches (`rows 98–113+`), refresh `README.md` and `STATUS.md`, run `validate_wiki.py --math` (`0` errors, `0` leaks), and publish cleanly to both private and public repositories.
+1. **`P0-1` — Lane E Blind Triangulation (`T-Dioph`, `T-Anal`, `T-Geom`, `T-Control` + Positive Calibration Control):**
+   - Complete Stage-1 archive-only seals, release Stage-2 single-pillar clues, run blind pre-key equivalence adjudication + 5 pre-registered holdout keys, and calibrate key derivability via a positive control.
+2. **`P0-2` — Lane D Diophantine Positivity & Constant Forensics (`Wave 15R` + Deep Proof):**
+   - Test $\mathbb{C}(B)$ `DiscMordell` with pair conductor via Milnor–Wood positivity, explain the non-Swan base-field wild exponents (`7/8` on $y^2=x^3-x$, `5/4` on $y^2=x^3-2x$, `1/4` on $y^2=x^3+1$ at 3), and reverse-engineer the archive Ackermann/factorial constant ladders (`16/19`, `22–24`, `((r+3)!)^{160}`, $T_6$).
+3. **`P0-3` — Lane A Fixed-Output-Type Lean Unification:**
+   - Formalize one unified adelic pseudonorm deriving `IsIntegralForm`, `IsLogarithmic`, `IsDivisorialForm`, and `smoothMultipliers`, and test `WeilOfDiscs`/`DiscsOfWeil` on multiples of $P=(-1,1)$ on $y^2=x^3-2x$ under $f=x^2/2$.
+4. **`P0-4` — Lane C Class Conservation Theorem & $\mathbb{F}_q[t]$ Calibration:**
+   - Prove or refute the prime-additive carrier conservation theorem (`margin ≤ 0`), calibrate on $\mathbb{F}_q[t]$ without base Frobenius, and test `Dedekind` join–meet functoriality.
+5. **`P1` — High-Value Consolidations:**
+   - Complete `SharpMordell → AbcRationals` (measuring exact constant slack), consolidate remaining 4 `+4s` pairs (`{1, 2, 6, 7}`) around the weakest `IsExpansion` / parametric Schwarz lemma (`#87` & `#88` already closed Pairs 3 & 4 unconditionally and Gate-B #29 certified **`88/89`** modules!), and wrap $X_7$ $d\le 6$ (`#83`, dual cross-family verified) as a standalone publication-ready asset.
+6. **`P2` — Aged Hygiene & Cryptographic Public Sync:**
+   - Curate Wiki v16 once `≥ 12` inbox entries or `6h` accumulate and publish to the public mirror with automatic 3-layer cryptographic timestamping (RFC 3161 DigiCert/Sectigo + OpenTimestamps Bitcoin block-header proofs + Software Heritage).

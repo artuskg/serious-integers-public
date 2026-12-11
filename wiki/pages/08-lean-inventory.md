@@ -1,6 +1,6 @@
 # Lean inventory and proved implications
 
-[computed] **At `19e0b9b`, Gate-B Audits #1–#24 certify modules #1–#79** on Lean 4.34.1. All 79 passed compilation, named kernel replay and stored-declaration audits covering 11,197 declarations in 77,817 source lines. Two additional committed modules, #80 and #81, have author replays and await independent Gate B. [lean-direct] R10 gives 31 generators for all 41 files. [v15 module register](../../wiki/pages/08-lean-inventory.md#verified-proof-modules-at-pass-v15) · [Graph audit](../../attacks/wave-11/gateb_lean_audit_w11_m77_m79_fable.md#L272-L310) · [Census](../../attacks/wave-11/gateb_lean_audit_w11_m77_m79_fable.md#L326-L368)
+[computed] **Pass v16 at `42e905a` tracks 90 Lean 4.34.1 modules. Gate B certifies 88/90 through Audit #29.** Modules #89 and #90 have author kernel replays and await batched Gate B #30. The 41 archive statements still require 31 generating SCCs. [Current module register](../../wiki/pages/08-lean-inventory.md#verified-proof-modules-at-pass-v16) · *88 certified file receipts* *(private archive)* · [Graph](../../wiki/pages/01-dependency-graph.md#clause-reductions-at-pass-v16)
 
 ## Seven full-file implications
 
@@ -264,7 +264,34 @@
 
 ### Committed modules awaiting Gate B
 
+[read] This is the historical v15 queue at `19e0b9b`. The subsequent audits of both modules are in the [v16 register](../../wiki/pages/08-lean-inventory.md#verified-proof-modules-at-pass-v16).
+
 | Topic | Author compilation and kernel evidence | Independent status at the pin |
 |---|---|---|
 | #80 · Seventh contact at 29 | [lean-helper] 112 lines, 29 axiom-free declarations, including four theorems. Checks 31 distinct smooth points per terminal equation, binomial coefficients and comparison Jacobian minors. | Fable’s cross-family audit of Astra’s route is pending. The 237,554,156-divisor exhaustion and specialization have paper/computational scope. [Source and author replay](../../attacks/wave-11/astra_w11_x7_pa4_and_p29_sieve.md#L108-L136) |
 | #81 · Marked genus two | [computed] 3,533 lines, 780 declarations, 659 theorems. The author checked eight exact types, 32 named consumer results and two positive placeholder controls. | Independent Gate B pending. The literal results include `IsPointedCurve 2`, all-positive-degree `FormsLe` and `HasUnitMass` witnesses and `HeightLe 2 A (Real.log 8)`. [Author receipt and height restriction](../../attacks/wave-11/astra_w11_genus2_277a_formsle_and_mass.md) |
+
+## Verified proof modules at Pass v16
+
+[computed] At `42e905a197258f7eb98ec6c49b822b0d89f429d8` the 90 tracked sources have **99,670 physical lines**. Audits #1–#29 cover **#1–#88**, comprising **94,636 lines and 13,846 stored declarations**. The v16 TSV carries forward all 79 v15 receipts and adds the nine audited sources below, sorted by repository path. Every source digest and line count matches the pin. The manifest has 12,354 bytes and SHA-256 `674d72dd65e41e0729e8cbe874264f426d8a20811cee7afb31ab835a3940c457`. *v16 manifest* *(private archive)* · [Audit census and source hashes](../../attacks/wave-12/gateb_lean_audit_w12_m81_m83_m87_m88_fable.md#L263-L283)
+
+| Topic | Lines | Stored declarations | Gate B and mathematical scope |
+|---|---:|---:|---|
+| #80 · Seventh contact | 112 | 29 | [lean-helper] #25 QUALIFIED. The ten point certificates and comparison minors pass. Two source commands set the heartbeat cap to 8,000,000. [Independent audit](../../attacks/wave-11/fable_audit_astra_x7_all_rational_sextics.md#L168-L201) |
+| #81 · Pointed curve at 277 | 3,533 | 780 | [lean-direct] #27 PASS, consolidated in #29. All positive tensor degrees at $(0,0)$, with `HeightLe 2 A (Real.log 8)`. [Type checks and scope](../../attacks/wave-12/gateb_lean_audit_w12_m81_m83_m87_m88_fable.md#L152-L166) |
+| #82 · Logarithmic forms | 597 | 63 | [lean-direct] #26 PASS for `LogFormsAreDivisorial`, `regularOff` and the stated three-point consumers. [derived] The base $7/8$ threshold has a separate mathematical audit. [Verdicts](../../attacks/wave-12/astra_gateb26_audit_fable_m82_smoothcurve.md#L3-L13) |
+| #83 · Fermat line lattice | 1,774 | 427 | [lean-helper] #27 PASS for the stated theorems, consolidated in #29. Rank, saturation certificate and 1,176 words are in Lean. Geometric identification and exhaustive classification have separate proofs. [Certificate boundaries](../../attacks/wave-12/gateb_lean_audit_w12_m81_m83_m87_m88_fable.md#L168-L195) |
+| #84 · R9 | 1,040 | 83 | [lean-direct] #28 PASS for the reduction with the tricanonical quadratic cover as a premise. [Exact type](../../attacks/wave-12/gateb_lean_audit_w12_m84_m86_fable.md#L8-L22) |
+| #85 · Positive and marked forms | 832 | 86 | [lean-direct] #28 QUALIFY. The 44 named public theorems pass. The three locked exports are absent. [Specification audit](../../attacks/wave-12/gateb_lean_audit_w12_m84_m86_fable.md#L8-L22) |
+| #86 · Signed pairing | 557 | 75 | [lean-direct] #28 PASS on all three locked exports. Linear shears and low-degree collisions reduce `NoIntPairing` to the restricted exclusion. [Audit and remaining premise](../../attacks/wave-12/gateb_lean_audit_w12_m84_m86_fable.md#L11-L22) |
+| #87 · Pair 3 | 3,172 | 447 | [lean-direct] #29 PASS for the unconditional positive-genus implication with $+4r$. [Ring theorem and consumers](../../attacks/wave-12/gateb_lean_audit_w12_m81_m83_m87_m88_fable.md#L197-L216) |
+| #88 · Pair 4 | 5,202 | 659 | [lean-direct] #29 PASS for Pair 4 and the divisor-to-canonical implication. Five native pairs in this module retain chart hypotheses. [Audited exports and hypotheses](../../attacks/wave-12/gateb_lean_audit_w12_m81_m83_m87_m88_fable.md#L218-L245) |
+
+[read] The #27/#29 report compiled and inspected #81, #83, #87 and #88 and checked the other 84 certified sources against earlier audit digests. Compilation, kernel replay and declaration checks passed across the 88. Seven sources still contain eight heartbeat settings above 1,600,000. The individual specification qualifications above apply to the certified total. [Audit scope and cap findings](../../attacks/wave-12/gateb_lean_audit_w12_m81_m83_m87_m88_fable.md#L263-L283)
+
+### Batched Gate B 30 pending
+
+| Topic | Lines | Stored declarations | Author evidence at the v16 pin |
+|---|---:|---:|---|
+| #89 · Fueter–Pólya clauses and shears | 537 | 83 | [computed] Author replay passed with six positive controls. Three clauses follow from named archive premises. `NoRatPairing` retains its pencil hypothesis, and the reduced `NoIntPairing` exclusion is open. Source SHA-256 `191b6da74422f7bdddfc277c8b59e6c597effea418a3a2e78bd9edfbf4c41c3d`. [Theorems](../../attacks/wave-12/astra_w12_fueterpolya_4of5_lean.md#L3-L25) · [Replay](../../attacks/wave-12/astra_w12_fueterpolya_4of5_lean.md#L27-L38) |
+| #90 · Marked projective line and rational abc | 4,497 | 510 | [computed] Author replay passed with three positive controls. Pairs 1 and 6 hold on the explicit line. All-ε rational abc follows from Sharp Mordell with a larger constant than the archive requires. Source SHA-256 `5d65d9e775e06e427dc51c8f6609190211e854d0d0603864851fce6b3ac01dc9`. [Constant comparison](../../attacks/wave-12/astra_w12_p1_sharp_mordell_to_abc_lean.md#L28-L34) · [Replay](../../attacks/wave-12/astra_w12_p1_sharp_mordell_to_abc_lean.md#L36-L49) |

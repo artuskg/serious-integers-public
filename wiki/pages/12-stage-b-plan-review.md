@@ -1,6 +1,17 @@
 # Stage B plan review
 
-[computed] **Wiki v15 at `19e0b9b`** integrates rows 98–113 and B245–B271. R10 reduces the generator count to 31. All 79 modules through #79 have independent Gate B, with #80 and #81 awaiting certification. The $d\le6$ septic classification and both genus-two witnesses now change the open questions. [Current queue](../../wiki/pages/09-open-problems-queue.md#pass-v15-open-work) · [Module scope](../../wiki/pages/08-lean-inventory.md#verified-proof-modules-at-pass-v15) · [Wall 2 verdict](../../attacks/wave-11/astra_audit_fable_x7_d6_classification.md#L3-L11)
+[read] **Wiki v16 at `42e905a`.** Wave 15R shifts priority to experiments that distinguish two explanations for the three pillars. Rows 114–132 record B272–B294, two unconditional disc-to-forms implications and cross-family verification of the septic classification. The graph has 31 generating SCCs and 88 of 90 tracked modules have passed independent kernel review. [Current decisions](../../wiki/pages/12-stage-b-plan-review.md#wave-15r-strategic-direction-reset) · [Exact scopes](../../wiki/pages/08-lean-inventory.md#verified-proof-modules-at-pass-v16) · [Nineteen receipts](../../wiki/pages/09-changelog.md#pass-v16--11-december-2026)
+
+## Wave 15R strategic direction reset
+
+[read] **Rival 1** proposes a common object for Diophantine height, analytic cancellation and absolute shtukas. **Rival 2** proposes a model-free size and positivity theorem for Items 1–5, with separate mechanisms for Items 6–7. The four zero-TAR holdouts earned 0/39 keyed points. The plan retires Lane B, parks further zero-attachment paraphrase runs and registers predictions for both rivals. These decisions concern the experiments. The mathematical choice between the rivals remains open. [Blind scores](../../wiki/pages/10-verified-building-blocks.md#b293-the-zero-attachment-blind-holdouts) · [Master plan](../../PLAN.md#L23-L40) · [Rival prediction matrix](../../attacks/wave-15r/w15r_p0_reset_manifest_astra.md#L34-L49)
+
+| Topic | P0 test and criterion |
+|---|---|
+| E · Blind single-pillar reconstruction | [read] Seal archive-only predictions before releasing the clue. The Diophantine, analytic, geometric and empty control lanes receive 9, 2, 4 and 0 files respectively, with 26 bridge files withheld. Compare proposed objects before opening five keys and check derivability with a positive control. [Seals and calibration](../../PLAN.md#L27-L35) |
+| D · Diophantine positivity | [read] Compare the native disc height and the stable marked cotangent line over a function field with pair conductor. Test candidate local laws against the $7/8,5/4,1/4$ base slopes, then ask which induction forces the levels 16 and 19. [Function-field and wild tests](../../PLAN.md#L30-L35) · [Registered alternatives](../../attacks/wave-15r/w15r_p0_reset_manifest_astra.md#L36-L44) |
+| A · One definition in Lean | [read] Derive `IsIntegralForm`, `IsLogarithmic`, `IsDivisorialForm` and `smoothMultipliers` from one adelic pseudonorm. Test both disc/Weil comparisons on multiples of $(-1,1)$ on $y^2=x^3-2x$. [Required outputs](../../PLAN.md#L31-L35) |
+| C · Class conservation and Stepanov | [read] Prove or refute net margin $\le0$ for every prime-additive carrier. Calibrate a candidate saving over $\mathbb F_q[t]$ without using base Frobenius and test the Dedekind join–meet rule. Carrying-index conservation, factorial covolume and labelled jets give exact controls. Producing slope $1+\varepsilon$ or exponent $1/2$ still requires a sign estimate. [Conservation and positivity](../../PLAN.md#L27-L35) · [Class-wide tests](../../attacks/wave-15r/w15r_p0_reset_manifest_astra.md#L42-L49) |
 
 ## Front-by-front scorecard
 

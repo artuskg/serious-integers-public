@@ -2,7 +2,20 @@
 
 ## Active Stage-B queue
 
-[computed] At `19e0b9b` there are 31 forced generating SCCs, 79 certified modules and a complete degree-six classification on the Fermat septic. The open work concerns the hypotheses and degree ranges in the v15 table. [Current mathematical and formal questions](../../wiki/pages/09-open-problems-queue.md#pass-v15-open-work) · [Graph audit](../../attacks/wave-11/gateb_lean_audit_w11_m77_m79_fable.md#L272-L310) · [Septic verdict](../../attacks/wave-11/astra_audit_fable_x7_d6_classification.md#L3-L11)
+[read] **Wave 15R at `42e905a`.** The four active P0 lanes test whether a common object accounts for a sign as well as a size. The exact open archive targets and the two modules queued for Gate B #30 follow below. [Lane decisions](../../wiki/pages/12-stage-b-plan-review.md#wave-15r-strategic-direction-reset) · [Evidence and pending audits](../../wiki/pages/08-lean-inventory.md#verified-proof-modules-at-pass-v16)
+
+### Pass v16 open work
+
+| Topic | Next mathematical decision |
+|---|---|
+| P0 · E, D, A, C | [read] E tests sealed single-pillar reconstructions with a positive calibration. D seeks an intrinsic positivity inequality explaining the fieldwise lattices and constants. A asks one Lean definition to derive four named predicates. C tests conservation on every prime-additive carrier and calibrates the analytic step over a function field. [Targets and test conditions](../../PLAN.md#L27-L40) |
+| P1 · Sharp Mordell | [computed] The four independent global disc-to-forms targets are Pairs 1, 2, 6 and 7. #90 supplies the explicit line for 1 and 6. Construct the genus-zero isomorphism over the base field, the positive-genus split and reduction charts, and a uniform proof of the finite abc tests at the printed tower. [Chart hypotheses](../../attacks/wave-12/gateb_lean_audit_w12_m81_m83_m87_m88_fable.md#L230-L245) · [Projective line and finite tests](../../attacks/wave-12/astra_w12_p1_sharp_mordell_to_abc_lean.md#L21-L34) |
+| Remaining archive premises | [lean-direct] #84 still needs the quadratic affine tricanonical cover. [computed] #89 needs `BoundedPencilSections` and the polynomial-shear-restricted signed bijection exclusion. R8 retains its realization and comparison steps. [R9 and signed exclusion](../../attacks/wave-12/gateb_lean_audit_w12_m84_m86_fable.md#L8-L22) · [Fueter–Pólya](../../attacks/wave-12/astra_w12_fueterpolya_4of5_lean.md#L7-L25) · [R8](../../wiki/pages/10-verified-building-blocks.md#b248-the-two-remaining-genus-obligations) |
+| Genus-two and wild heights | [derived] Certify the minimizing frame for $\kappa$ at 277, test the tame base-to-stable equality beyond the three computed controls, and determine the unrestricted positive-genus disc extremum. [Numerical frame](../../attacks/wave-12/fable_audit_w12_p09_p15_swarm.md#L99-L106) · [Wild and tame cases](../../attacks/wave-12/fable_audit_w12_p01_p08_swarm.md#L32-L36) · [Scope of the archimedean bounds](../../attacks/wave-11/fable_audit_w11_p01_p06_swarm.md#L51-L58) |
+| P2 · Gate B #30 | [read] #89 and #90 have author kernel replays. Both await the next batched independent audit. [Pending source receipts](../../wiki/pages/08-lean-inventory.md#batched-gate-b-30-pending) |
+| P3 · Parked | [read] The degree-seven rational-septic problem reduces to a finite search at 29 and 71. The nonzero torsion strata and the number-field height bound remain open. Wave 15R parks higher-degree enumeration, zero-attachment paraphrase tests and isolated SCC searches pending a transferable P0 result. [Finite reduction](../../attacks/wave-12/fable_audit_w12_p09_p15_swarm.md#L103-L107) · [Priority decision](../../PLAN.md#L36-L40) |
+
+[derived] [computed] W11-03/04 leaves open a section outside the known endomorphism-graph ideal with controlled degree. The $11a1$ disc extremum and the number-field signed inequality for the oriented quintic are further quantitative tests. A proof of the $41959^2$ finite census fixes neither of the two conjugate orientations globally. [Missing rank-loss step](../../attacks/wave-11/fable_audit_w11_03_04.md#L239-L248) · [Wall 3 scope](../../attacks/wave-10/fable_audit_w10_05_06.md#L223-L255)
 
 ### Pass v14 active work
 

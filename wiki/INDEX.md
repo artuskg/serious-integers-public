@@ -1,12 +1,22 @@
 # Stage-B building and proving workbench
 
-[lean-direct] **Wiki v15 · 2026-12-11T05:10:04+07:00 (Bangkok) · `19e0b9b`.** W11-01 (#78) takes the 41-file graph from **32 to 31 generating SCCs**. [computed] **79/79 modules #1–#79** have independent Gate-B certification across Audits #1–#24. Their 77,817 lines contain 11,197 stored declarations. #80 and #81 have author replays and await Gate B. [Dependency graph](pages/01-dependency-graph.md) · [Certified modules and pending audits](pages/08-lean-inventory.md#verified-proof-modules-at-pass-v15) · [Rows 98–113](pages/09-changelog.md#pass-v15--11-december-2026)
+[computed] **Wiki v16 · 2026-12-11T11:09:34+07:00 (Bangkok) · `42e905a`.** The 41-file graph has **31 generating SCCs**. Of 90 tracked Lean 4.34.1 modules, **88/90 are Gate-B certified through Audit #29**. #89 and #90 await batched Gate B #30. [Module census](../wiki/pages/08-lean-inventory.md#verified-proof-modules-at-pass-v16) · [Rows 114–132](../wiki/pages/09-changelog.md#pass-v16--11-december-2026) · [Wave 15R priorities](../wiki/pages/12-stage-b-plan-review.md#wave-15r-strategic-direction-reset)
 
 ## Start here
 
-1. [read] Start with the 31 generators, the concrete genus-two witnesses, the Fermat septic classification and the three-pillar experiment. [Executive summary](pages/01-executive-summary.md) · [Executive synthesis](pages/00-executive-synthesis.md) · [Building blocks B01–B271](pages/10-verified-building-blocks.md)
-2. [read] Look up the 41 archive statements or an individual Lean module’s proof scope. [Declaration catalog](pages/01-lean-forensics-catalog.md) · [Lean inventory](pages/08-lean-inventory.md) · *v15 manifest* *(private archive)*
+1. [read] Start with the paired height implications, the Fermat sextics and the two rivals guiding Wave 15R. [Executive summary](pages/01-executive-summary.md) · [Executive synthesis](pages/00-executive-synthesis.md) · [Building blocks B01–B294](pages/10-verified-building-blocks.md)
+2. [read] Look up the 41 archive statements or an individual Lean module’s proof scope. [Declaration catalog](pages/01-lean-forensics-catalog.md) · [Lean inventory](pages/08-lean-inventory.md) · *v16 manifest* *(private archive)*
 3. [read] The [specification tests](pages/11-spec-tests-and-proof-attacks.md) preserve the original fixtures. The [model strategy](pages/11-model-strategy.md) explains how a proposed proof, counterexample or formal witness is evaluated. The [Stage-B plan review](pages/12-stage-b-plan-review.md) tracks the corresponding proof obligations.
+
+## What Pass v16 settled
+
+| Topic | Result and evidence |
+|---|---|
+| Archive clauses | [lean-direct] #82 proves `LogFormsAreDivisorial`. #87 and #88 prove Pairs 3 and 4 at $+4r$. Pair 7 supplies Pair 5. [Log forms](../wiki/pages/10-verified-building-blocks.md#b272-logarithmic-forms-are-divisorial) · [Archive redundancies](../wiki/pages/10-verified-building-blocks.md#b276-redundant-forms-clauses-in-sharp-mordell) |
+| Projective line and pairings | [computed] #90 constructs $\mathbb P^1_F$, specializes Pairs 1 and 6 and derives all-ε rational abc. Its constant exceeds the printed tower. #89 proves three Fueter–Pólya clauses from archive premises and strengthens the reduction by shears. [Sharp Mordell and abc](../wiki/pages/10-verified-building-blocks.md#b283-all-epsilon-rational-abc-and-its-constant) · [Pairing thresholds](../wiki/pages/10-verified-building-blocks.md#b280-three-fueterpólya-clauses-from-the-archive-premises) |
+| Core Engine | [derived] The three fieldwise integration exponents are $7/8,5/4,1/4$. The 495 ceiling makes the `11a1` disc height positive. The interval-certified sign of $\kappa$ on `277.a.277.1` is negative. [Fieldwise valuations](../wiki/pages/10-verified-building-blocks.md#b273-three-exact-base-field-exponents) · [Elliptic disc](../wiki/pages/10-verified-building-blocks.md#b285-a-positive-disc-height-lower-bound-on-11a1) · [Arakelov bounds](../wiki/pages/10-verified-building-blocks.md#b287-negative-arakelov-kappa-on-the-curve-at-277) |
+| Geometry | [derived] [computed] The Fermat classification has independent checks in both directions. The finite census distinguishes 3,087 planar from 1,029 space sextics over $\mathbb F_{29}$. A moving elliptic family closes B269 on the full ADE smooth locus. [Fermat sextics](../wiki/pages/10-verified-building-blocks.md#b277-two-classifications-of-the-fermat-sextics) · [K3 proof](../wiki/pages/10-verified-building-blocks.md#b289-zero-kobayashi-distance-throughout-the-ade-smooth-locus) |
+| Analytic tests and priorities | [computed] The $41959^2$ census reaches $10^6$ and eigenvalue 11 excludes the counterfeit family. The zero-TAR holdout floor is 0/39. [read] Four P0 lanes now test the two rivals. [Oriented census](../wiki/pages/10-verified-building-blocks.md#b290-the-oriented-quintic-census-to-one-million) · [Tensor test](../wiki/pages/10-verified-building-blocks.md#b291-eigenvalue-11-detects-the-full-counterfeit-family) · [Blind grading](../wiki/pages/10-verified-building-blocks.md#b293-the-zero-attachment-blind-holdouts) · [Wave 15R](../wiki/pages/10-verified-building-blocks.md#b294-the-rival-tests-in-wave-15r) |
 
 ## What Pass v15 settled
 
@@ -120,18 +130,18 @@
 | [06 · Obstructions and counterexamples](pages/06-obstructions-and-counterexamples.md) | What the cubic, gluing, twist and breadth counterexamples exclude. |
 | [07 · Artin and converse theorems](pages/07-artin-and-converse.md) | Signed elliptic traces, exact five-cycle orientation and the remaining analytic inequality. |
 | [07 · Open problems and chasms](pages/07-open-problems-and-chasms.md) | The outstanding mathematical decision for each numbered attack. |
-| [08 · Lean inventory](pages/08-lean-inventory.md) | 79 independent Gate-B certifications and the author replays of #80 and #81. |
+| [08 · Lean inventory](pages/08-lean-inventory.md) | 88 of 90 modules certified, audit qualifications, and #89 and #90 queued for Gate B #30. |
 | [08 · JoseBrox source audit](pages/08-josebrox-repo-audit.md) | November’s two index definitions and lift costs, the CP-070 tests and companion proofs. |
-| [09 · Open problems queue](pages/09-open-problems-queue.md) | R8, higher-degree septic curves, the two pending audits and the global analytic estimate. |
-| [09 · Changelog](pages/09-changelog.md) | Pass v15 receipts for rows 98–113 and the archive, row and ledger-slice digests. |
-| [10 · Verified building blocks](pages/10-verified-building-blocks.md) | B01–B271 with mathematical hypotheses, proof scope and sources. |
+| [09 · Open problems queue](pages/09-open-problems-queue.md) | Wave 15R P0 lanes, four independent paired clauses, exact abc constants and two pending audits. |
+| [09 · Changelog](pages/09-changelog.md) | Pass v16 receipts for rows 114–132, with archive, row and ledger-slice digests. |
+| [10 · Verified building blocks](pages/10-verified-building-blocks.md) | B01–B294 with mathematical hypotheses, proof scope and sources. |
 | [11 · Specification tests and proof attacks](pages/11-spec-tests-and-proof-attacks.md) | Reproducible adversarial controls and historical proof briefs. |
 | [11 · Model strategy](pages/11-model-strategy.md) | Cross-family proof review, the four specification layers and evidence tags. |
-| [12 · Stage-B plan review](pages/12-stage-b-plan-review.md) | Wave 11 results and the remaining mathematical and formal obligations. |
+| [12 · Stage-B plan review](pages/12-stage-b-plan-review.md) | Wave 15R rival predictions, P0 lane tests and prior mathematical decisions. |
 
 ## Curation and custody
 
-[computed] Pass v15 ends at **row 113**. All 69,220 bytes of the 97-row v14 prefix are preserved. Rows 98–113 record sixteen byte-identical archives in timestamp order. [Source, row and ledger digests](pages/09-changelog.md#pass-v15--11-december-2026) · [Open work](pages/09-open-problems-queue.md#pass-v15-open-work)
+[computed] Pass v16 ends at **row 132**. The 82,354-byte prefix and all 113 earlier archives match the pin. Rows 114–132 record the nineteen named submissions in timestamp order. [Archive and row digests](../wiki/pages/09-changelog.md#pass-v16--11-december-2026) · [Research queue](../wiki/pages/09-open-problems-queue.md#pass-v16-open-work)
 
 [read] The protocol defines the evidence tags, atomic curator lock and append-only receipt rules. [Protocol](PROTOCOL.md) · [Validator](tools/validate_wiki.py)
 
