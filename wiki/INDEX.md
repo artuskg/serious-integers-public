@@ -1,12 +1,21 @@
 # Stage-B building and proving workbench
 
-[computed] **Wiki v18 · 2026-12-11T18:24:43+07:00 (Bangkok) · `a8d904a`.** The 41-file graph has **31 generating SCCs**. Of 91 tracked Lean 4.34.1 modules, **90/91 are Gate-B certified through Audit #30**. #89 and #90 pass with specification qualifications. Wave 16 Lane A #91 awaits Gate B #31. The original W15R-6P3 failed verbatim, ending the reported streak at 14/15. [Lean inventory](../wiki/pages/08-lean-inventory.md#lean-register-at-pass-v18) · [Rows 145–157 and B324–B353](../wiki/pages/09-changelog.md#pass-v18--11-december-2026) · [Phase IV and Rival 3](../wiki/pages/12-stage-b-plan-review.md#phase-iv-and-rival-3)
+[computed] **Wiki v19 · 2026-12-11T20:56:30+07:00 (Bangkok) · `4c917bcd3973ac34be3dabdca4cf67d38e8028c0`.** The 41-file graph has 31 generating SCCs. **90/93 tracked Lean 4.34.1 modules are Gate-B certified through Audit #30**. #91, #92 and #93 await batched #31. The eleven archived submissions add B354–B375 in rows 158–168. [Wave 17 overview](../wiki/pages/01-overview.md) · [Lean inventory](../wiki/pages/08-lean-inventory.md#lean-register-at-pass-v19) · [Pass v19 receipts](../wiki/pages/09-changelog.md#pass-v19--11-december-2026)
 
 ## Start here
 
-1. [read] Start with the local slope theorems, the Fermat septic classification and the blind comparison of the two rival architectures. [Executive summary](pages/01-executive-summary.md) · [Executive synthesis](pages/00-executive-synthesis.md) · [Building blocks B01–B353](pages/10-verified-building-blocks.md)
-2. [read] Look up the 41 archive statements or an individual Lean module’s proof scope. [Declaration catalog](pages/01-lean-forensics-catalog.md) · [Lean inventory](pages/08-lean-inventory.md) · *88 earlier receipts* *(private archive)* · [Audit #30 and the 91st module](pages/08-lean-inventory.md#lean-register-at-pass-v18)
+1. [read] Start with the local slope theorems, the Fermat septic classification and the blind comparison of the two rival architectures. [Executive summary](pages/01-executive-summary.md) · [Executive synthesis](pages/00-executive-synthesis.md) · [Building blocks B01–B375](pages/10-verified-building-blocks.md)
+2. [read] Look up the 41 archive statements or an individual Lean module’s proof scope. [Declaration catalog](pages/01-lean-forensics-catalog.md) · [Lean inventory](pages/08-lean-inventory.md) · *88 earlier receipts* *(private archive)* · [Audit #30 and the three pending modules](pages/08-lean-inventory.md#lean-register-at-pass-v19)
 3. [read] The [specification tests](pages/11-spec-tests-and-proof-attacks.md) preserve the original fixtures. The [model strategy](pages/11-model-strategy.md) explains how a proposed proof, counterexample or formal witness is evaluated. The [Stage-B plan review](pages/12-stage-b-plan-review.md) tracks the corresponding proof obligations.
+
+## What Pass v19 settled
+
+| Topic | Result and open scope |
+|---|---|
+| Elliptic logarithmic slopes | [derived] The law stable $+\mathrm{Sw}_p/12$ holds at every odd prime. Three dyadic excesses and the filtered-inertia isogeny test restrict a wild law. Exact pole profiles and field towers separate equal scalar lattices. [Odd-prime classification](../wiki/pages/10-verified-building-blocks.md#b366-the-logarithmic-slope-at-every-odd-prime) · [Dyadic counterexamples](../wiki/pages/10-verified-building-blocks.md#b370-a-type-ii-anomaly-and-two-dyadic-isogenies) · [Pole profiles](../wiki/pages/10-verified-building-blocks.md#b361-a-single-divisor-for-each-dyadic-pole-lattice) · [Towers](../wiki/pages/10-verified-building-blocks.md#b375-seven-quadratic-fields-and-a-separating-flex-quartic) |
+| Arithmetic geometry | [derived] Four forward disc-to-forms comparisons have paper proofs. Pair 1’s degree-only route fails over $\mathbb Q(i)$. Mixed witnesses strictly lower both fixed-field surface slopes. [Forward implications](../wiki/pages/10-verified-building-blocks.md#b363-forward-disc-to-forms-comparisons-on-four-pairs) · [Intercept](../wiki/pages/10-verified-building-blocks.md#b369-the-native-intercept-in-pair-1) · [Surface slopes](../wiki/pages/10-verified-building-blocks.md#b367-mixed-logarithmic-wedges-on-two-surfaces) |
+| Frey and Artin | [derived] [computed] Numerical Frey data separate in both regimes. The signed Brauer identity, 59/159/17 cone census and $F_{12}$ root numbers leave the genuine analytic estimates open. Order zero excludes Wall 3A spikes. [Frey collision](../wiki/pages/10-verified-building-blocks.md#b365-modular-degrees-in-both-dyadic-frey-regimes) · [Brauer and cone](../wiki/pages/10-verified-building-blocks.md#b371-the-signed-brauer-identity-and-the-positive-cone) · [Root numbers](../wiki/pages/10-verified-building-blocks.md#b372-the-four-ramified-primes-of-the-degree-twelve-field) · [Sharp threshold](../wiki/pages/10-verified-building-blocks.md#b360-the-sharp-vertical-order-for-wall-3a) |
+| Phase IV | [read] Six Gate C anchors and the 20/35/20/10/15/0 portfolio govern P0 work. H1 is **SEALED / UNCOMPUTED**. [Decision and holdout](../wiki/pages/10-verified-building-blocks.md#b359-the-six-anchors-of-wave-17-phase-iv) · [Open obligations](../wiki/pages/12-stage-b-plan-review.md#wave-17-phase-iv-lock) |
 
 ## What Pass v18 settled
 
@@ -135,6 +144,7 @@
 
 | Page | Scope |
 |---|---|
+| [01 · Wave 17 overview](pages/01-overview.md) | Local lattices, forward implications, analytic estimates and the Phase-IV decision at the v19 pin. |
 | [01 · Executive summary](pages/01-executive-summary.md) | The 31 generators, dyadic and triadic slopes, current height bounds and rival decision. |
 | [01 · Dependency graph](pages/01-dependency-graph.md) | R10, the two joint implications, and 31 forced generating SCCs. |
 | [01 · Lean forensics catalog](pages/01-lean-forensics-catalog.md) | Released declarations, their parameters, clause reductions and consumer checks. |
@@ -151,18 +161,18 @@
 | [06 · Obstructions and counterexamples](pages/06-obstructions-and-counterexamples.md) | Source-linked counterexamples and the limits of the height, curve, graph and signed-operator claims. |
 | [07 · Artin and converse theorems](pages/07-artin-and-converse.md) | Signed elliptic traces, exact five-cycle orientation and the remaining analytic inequality. |
 | [07 · Open problems and chasms](pages/07-open-problems-and-chasms.md) | The outstanding mathematical decision for each numbered attack. |
-| [08 · Lean inventory](pages/08-lean-inventory.md) | 90/91 certified through Audit #30, the two specification qualifications, the failed W15R-6P3 original and #91 pending #31. |
+| [08 · Lean inventory](pages/08-lean-inventory.md) | 90/93 certified through Audit #30, #89 and #90’s specification qualifications, and author replays of #91–#93 pending #31. |
 | [08 · JoseBrox source audit](pages/08-josebrox-repo-audit.md) | Two independent audits of JoseBrox CP-071–077 and the cghart and grogan comparisons. |
-| [09 · Open problems queue](pages/09-open-problems-queue.md) | Wave 16 cross-prime and simultaneous-witness tests, undecided heights, archive clauses and pending formal reviews. |
-| [09 · Changelog](pages/09-changelog.md) | Pass v18 receipts for rows 145–157, with archive, row and ledger-slice digests and the file inventory. |
-| [10 · Verified building blocks](pages/10-verified-building-blocks.md) | B01–B353 with mathematical hypotheses, proof scope and sources. |
+| [09 · Open problems queue](pages/09-open-problems-queue.md) | Wild dyadic geometry, native Pair 1, Frey modular degrees, analytic estimates and pending formal reviews. |
+| [09 · Changelog](pages/09-changelog.md) | Pass v19 receipts for rows 158–168, with archive, row and ledger-slice digests and the file inventory. |
+| [10 · Verified building blocks](pages/10-verified-building-blocks.md) | B01–B375 with mathematical hypotheses, proof scope and sources. |
 | [11 · Specification tests and proof attacks](pages/11-spec-tests-and-proof-attacks.md) | Reproducible adversarial controls, both stages of Lane E and the limits of calibration. |
 | [11 · Model strategy](pages/11-model-strategy.md) | Cross-family proof review, the four specification layers and evidence tags. |
-| [12 · Stage-B plan review](pages/12-stage-b-plan-review.md) | The Wave 16 five-point gate and the Phase-IV Rival 3 roadmap, with separate height and analytic obligations. |
+| [12 · Stage-B plan review](pages/12-stage-b-plan-review.md) | Wave 17’s six Gate C anchors, locked portfolio and open arithmetic, analytic and geometric obligations. |
 
 ## Curation and custody
 
-[computed] Pass v18 moved the **13 named inbox submissions** at `a8d904a` and appended ledger rows **145–157**. The first 144 rows retain SHA-256 `2fd0cc452024c2fc570dd7b54e7ff7c23a747b370d2f0e3a7fdf460d1629c87b`. The v18 append has SHA-256 `3bb13f379b1e03816886be9191b92fef242831ce14180645f44a49120dbc3d9b`, and the complete 157-row ledger has SHA-256 `71e5f8dcfdb10e733bb482533f8feac5f293ccbbcb954f83773a7096ade45970`. [Per-archive and per-row receipts](../wiki/pages/09-changelog.md#pass-v18--11-december-2026) · [Exact edited files and archive move inventory](../wiki/pages/09-changelog.md#files-curated-in-v18)
+[computed] The 117,191-byte v18 prefix (rows 1–157) retains SHA-256 `71e5f8dcfdb10e733bb482533f8feac5f293ccbbcb954f83773a7096ade45970`. Rows 158–168 record the eleven named archives. The complete 168-row ledger has SHA-256 `172f85693e22e5cfb6a6202d8ef0cc6b79c0fbbc65da5a52606359d31e061b63`. [Archive, row and ledger receipts](../wiki/pages/09-changelog.md#pass-v19--11-december-2026) · [Edited files and moves](../wiki/pages/09-changelog.md#files-curated-in-v19)
 
 [read] The protocol defines the evidence tags, atomic curator lock and append-only receipt rules. [Protocol](PROTOCOL.md) · [Validator](tools/validate_wiki.py)
 
