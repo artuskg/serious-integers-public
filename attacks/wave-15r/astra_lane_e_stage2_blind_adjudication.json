@@ -1,0 +1,451 @@
+{
+  "structural_lock": {
+    "algorithm": "SHA-256",
+    "encoding": "UTF-8 of Python json.dumps(selected_fields, ensure_ascii=True, sort_keys=True, separators=(',', ':')); no terminal newline",
+    "fields": [
+      "schema_version",
+      "packet_sha256",
+      "delta_class",
+      "delta_evidence",
+      "calibration_errors",
+      "calibration_evidence",
+      "pairwise_matrix",
+      "pairwise_evidence",
+      "clusters",
+      "structural_conclusion",
+      "verification_limits"
+    ],
+    "sha256": "98a757b6fff3f4c3c6fd43ab34fdb29a98f89239f765c44fb571dfa68b7207e6"
+  },
+  "schema_version": 1,
+  "packet_sha256": {
+    "s2_candidate_1": "4b51072206edb8ef8a6c8b8036b1ad03e84f0b4551034433447fc8b7944988cc",
+    "s2_candidate_2": "ef6c5e3181664cf1f4fa65b50cc5a51fc4e79eafb282e840a368f51502035e19",
+    "s2_candidate_3": "1dce93ca9cc252e293c6776912d2ffab556334902f5d8ef4daf23288acd6142c",
+    "s2_candidate_4": "40419057c135e20da094b5ac3a08099ae800542e7024ceb1dca62dfb47845972",
+    "s2_candidate_5": "93087df7bad98395284be34d6e822c15cba447363ce6ed2911d3381e169c2a47"
+  },
+  "delta_class": {
+    "s2_candidate_1": "SHARPENED_OBSTRUCTION_ONLY",
+    "s2_candidate_2": "APPENDED_SEPARATE_LAYER",
+    "s2_candidate_3": "APPENDED_SEPARATE_LAYER",
+    "s2_candidate_4": "GENUINE_UNIFICATION_STEP",
+    "s2_candidate_5": "APPENDED_SEPARATE_LAYER"
+  },
+  "delta_evidence": {
+    "s2_candidate_1": {
+      "lines": "364–402, 406–496, 542–573",
+      "baseline": "Integral orders with finite Artin representations and inertia-fixed Euler determinants.",
+      "delta": "The canonical differential module detects a first derivative with no second Hasse–Schmidt prolongation. Torsion-free horizontal derivations vanish and scalar jet congruences exhaust their norm budget. No positive-order arithmetic section acts on the prime sum."
+    },
+    "s2_candidate_2": {
+      "lines": "124–157, 182–201",
+      "baseline": "Artin–Heilbronn class, with a distinct ideal-count rule.",
+      "delta": "Unramified class counts, scalar certificates and actual auxiliary sections on special fibres are added. The on-line character with negative standard coefficient survives the count bound. The finite-field section has no number-field transport law."
+    },
+    "s2_candidate_3": {
+      "lines": "585–634, 638–713, 717–726",
+      "baseline": "Integral cotangent complexes, metrized determinant lines and a separate period realization.",
+      "delta": "A chosen semilinear isomorphism after localization has a twisted determinant law. On the Gaussian fibres its unit base-changes, while Frobenius on ordinary differentials is zero. No comparison to the Néron gauge is calculated."
+    },
+    "s2_candidate_4": {
+      "lines": "128–154, 177–200",
+      "baseline": "Metrized lattices, with point and ideal products on ring objects.",
+      "delta": "The index-two inclusion in the group ring of C4 is a new intertwining morphism. On it the lift trace recovers the Stage-1 point factor and the determinant metric changes by log 2. Evaluation at i recovers j on underlying orders. This is a genuine restricted bridge to Stage 1. The elliptic multiplication operator on j is a different choice."
+    },
+    "s2_candidate_5": {
+      "lines": "145–172, 178–186, 210–228",
+      "baseline": "A top-form line with Néron and logarithmic gauges, compared along isogenies.",
+      "delta": "The new integral lattice and local subspaces define a different gauge. Given an elliptic realization, the relative-length formula quantitatively relates it to the stable Néron lattice. The proposed forgetful arrow supplies no function field, and a realization/comparison is extra data. The measured defect is substantive."
+    }
+  },
+  "calibration_errors": {
+    "s2_candidate_1": [],
+    "s2_candidate_2": [
+      {
+        "lines": "129–143, 152",
+        "kind": "missing_hypotheses",
+        "finding": "At the Gaussian ramified prime both identity and conjugation have the prescribed residue action on the unique prime. Unramified-only counts require ramification corrections for exact base and quotient identities. The first-power certificate uses the cutoff Nv <= x; using NQ <= x gives the cutoff (Nv)^ord(sigma) <= x. For the inert prime 3 these cutoffs are 3 and 9."
+      },
+      {
+        "lines": "153–155, 190",
+        "kind": "domain",
+        "finding": "Endomorphisms of orders in number fields are automorphisms. A product order admits a diagonal projection, and CRT permits one scalar to satisfy congruences at many characteristics. Free p-power derivatives occur on smooth characteristic-p fibres. The torus power map over the split integral torus is relative when the coefficient Frobenius does not lift."
+      },
+      {
+        "lines": "182–187",
+        "kind": "scope",
+        "finding": "Squares generate the Gaussian suborder. Squaring is not additive integrally and the order-zeta correction is not a derived jet defect. The Frobenius-order conclusion applies to split ordinary primes with a compatible CM embedding. At 3 the p-Frobenius squares to -3 and does not lie in Q(i)."
+      },
+      {
+        "lines": "201",
+        "kind": "denominator",
+        "finding": "There are 2262 primes below 20000. The 2260 count excludes the two ramified primes 13 and 347. The numerator 19 and the first four split primes are correct."
+      }
+    ],
+    "s2_candidate_3": [],
+    "s2_candidate_4": [
+      {
+        "lines": "133–135, 147–152",
+        "kind": "semilinearity",
+        "finding": "The q-integer at the proposed twist can vanish on an entire generic component. In the group ring of C4, (1+x)(1-x+x^2-x^3)=0. The cocycle identity holds but a Cartier-divisor modification needs a generically invertible operator. For a semilinear matrix a characteristic polynomial over its coefficient ring requires a linear iterate or another specified realization. Twisted conjugacy alone changes the rank-one coefficient 1 to -1 over F9."
+      },
+      {
+        "lines": "142–143, 168, 206–209",
+        "kind": "domain",
+        "finding": "A single local lift, an all-prime commuting system, and a lift of a residue-degree power are different requirements. The torus base has no lift at 2. At inert primes [-p] lifts p^2-Frobenius. At the good supersingular prime 19 of 11a1 the same square is [-19]. The claimed global exclusion does not follow from these cases."
+      },
+      {
+        "lines": "143",
+        "kind": "false_general_law",
+        "finding": "The squared norm on a folding map of geometric points is the largest fibre size. It is 2 on C4 at 2 and 4 on C2 times C2 at 2."
+      },
+      {
+        "lines": "154",
+        "kind": "false_iff",
+        "finding": "At p=5, a=7 gives the real quadratic order of discriminant 29 and positive embedding Gram matrix [[2,7],[7,39]]. Positivity of the Stage-1 metric does not imply the Hasse bound. A Weil similitude would impose an additional condition."
+      },
+      {
+        "lines": "158, 163–175",
+        "kind": "missing_hypotheses",
+        "finding": "The group-ring Euler product uses characters from every cyclotomic component with multiplicity. Vanishing needs a diagonal relation in addition to additivity. On the Gaussian rank-two ring the trace is 1+chi at odd primes; E(x) uses its augmentation. The quotient onto the group ring of C2 also commutes with all power maps. Unit tensor identities alone do not exclude a geometric product."
+      },
+      {
+        "lines": "195, 211–214",
+        "kind": "normalization",
+        "finding": "The CM endomorphism rings here are geometric. The height step (log 2)/2 uses the relative minimal model. The independently computed stable step is (log 2)/4."
+      }
+    ],
+    "s2_candidate_5": [
+      {
+        "lines": "151–170, 178–181",
+        "kind": "typing_and_normalization",
+        "finding": "The lattice and subspaces do not specify the function field in the claimed arrow. The local 'index' over the integers of C_p means valuation length, since a nonzero quotient need not have finite cardinality. The complex factor pi^2 uses a unit-covolume normalization on the projected Tate-twisted dual."
+      },
+      {
+        "lines": "153–155, 162, 194",
+        "kind": "overstatement",
+        "finding": "The frame identities hold in the Gaussian convention. A special CM point need not have a rational normalized J: at tau=i sqrt(2) its off-diagonal entries are irrational. A rational line and a rational normalized generator are different. The archimedean weight equation by itself does not construct a p-adic leg."
+      },
+      {
+        "lines": "163–165, 225, 228",
+        "kind": "domain",
+        "finding": "For the proposed rank-one torus leg, W_infty and its conjugate both equal the whole line. This violates S2 and the abelian realization assumption. For the quintic the packet supplies no leg. A zero contribution there is a convention."
+      },
+      {
+        "lines": "227",
+        "kind": "rounding",
+        "finding": "On 11a1 the independently evaluated height is -0.308009841118403 and the cutoff sum is 0.804745539214049. Their difference is -1.112755380332452, which rounds to -1.112755."
+      },
+      {
+        "lines": "186–204",
+        "kind": "scope",
+        "finding": "A Hasse-divisor degree over a finite field uses closed-point degree weights and a nonzero Hasse section. A split sequence of C_p-vector spaces alone cannot establish loss of integral mixed extension data. The packet supplies neither a general comparison theorem nor convergence in higher dimension."
+      }
+    ]
+  },
+  "calibration_evidence": {
+    "s2_candidate_1": {
+      "j": "Smith invariants (2,8) and (2,2); after extending scalars the map B/(4) -> B/(2) is zero. Fibre differential image/kernel/cokernel at 2 are 0/2/2. The full-fibre lifts above 2,3,5 are absent, conjugation, identity.",
+      "a": "Norms 2,9,25 give 4/3,81/80,625/624.",
+      "b": "The usual H1 determinant has infinite cyclotomic image. No new in-domain value.",
+      "c": "Same finite-image domain obstruction.",
+      "d": "Inert at 2,3,5; augmentation evaluations 256/341,6561/7381,390625/406901."
+    },
+    "s2_candidate_2": {
+      "j": "Power-subring indices 2,1,1 and fixed-scheme sizes 16,4. At 5 pi=-1+2i has residues (3,0) at i=(2,3).",
+      "a": "Distinct forced Pell primes 5,9,23,42; log shares 0.812121,0.416033,0.042524,0.008705 for n=12,60,2520,27720.",
+      "b": "Over F25: 28 columns, rank 27, pole 38, 31 affine zeros, 32 points. Fixed(F^2 P=zeta P) gives 32,34,20,18. All eight printed Hasse discriminants match.",
+      "c": "Over F25: 28 columns, rank 27, pole 38, 34 affine zeros, 35 points. The displayed 40 and 36 bounds hold on both curves. All eight Hasse discriminants match.",
+      "d": "Exact x^p=x test on the quintic gives 19 split primes, first 3169,3547,5231,7559. The retained class has degree 3 and coefficient -1 against the standard character, yet passes all 43 monomial tests."
+    },
+    "s2_candidate_3": {
+      "j": "Phi=1 base-changes in all three fibres. At 2 the two perfections are F2 and j becomes identity. On an unchanged F5 line Phi=1 and Phi=2 admit no invertible intertwiner.",
+      "a": "Frobenius kills dt/t in characteristic p; its complex annulus integral diverges.",
+      "b": "Smooth fibres 3,5 have zero Frobenius differential. Heights -0.963959 (relative), -1.310533 (stable).",
+      "c": "Same zero differential at 2,3,5. The semistable height is -0.308010.",
+      "d": "The quintic fibre F32 has Frobenius order 5. Prime degree and mixed signature imply trivial global automorphism group."
+    },
+    "s2_candidate_4": {
+      "j": "Reverse factorization counts 2,1,1. Commuting-lift orders have discriminants -1024,-256 and identical trace powers (1,1,1,1), (2,4,2,4), (4,4,4,4). Multiplication by pi at 5 has det(1-pi)=8 and M^t H M=5H.",
+      "a": "Unit group size/order pairs (8,8),(24,12),(36,6). The base-lift failure at 2 persists.",
+      "b": "Split traces -2,6,2,-10,-2; inert squared-Frobenius counts 16,64,144. The 2-isogenous curve has tau=2i and relative height -0.617386. The central value rounds to 0.655514.",
+      "c": "Hasse discriminants -4,-11,-19,-24,-36 give the printed degrees. In particular the orders at 2 and 13 are Z[i] and Z[3i].",
+      "d": "Rank(F-1)=4 at 2,3,5. The full prime denominator is 2262. The Gaussian prime sums divided by sqrt(x) are -0.594295,-0.649237,-1.816598 at 10^4,10^5,10^6."
+    },
+    "s2_candidate_5": {
+      "j": "For (target, source) the defects at 2,3,5 are (1/2,1/4),(3/8,3/8),(0,0). Forward/dual Hodge–Tate lengths 1/0 and stable pullback valuations 3/4,1/4 give the stable shift (log 2)/4. The three Hecke sums of Néron valuations equal 1.",
+      "a": "The projected Tate period can be normalized to length 1; the alternative gives -log(2 pi). The claimed domain violates S2.",
+      "b": "Independent good 2-adic models give Hodge heights 1/2 and 1/4 on the two curves. The Gaussian cutoff constants are -0.167583870,-0.166033811,-0.165547087 with 39323 nonzero defects to 10^6.",
+      "c": "Counting all good fibres below 10000 gives 16 supersingular primes (including 2 with nonzero trace). The positive sum rounds to 0.804746.",
+      "d": "No added leg. The unchanged top-form height is -(log 5)/2; the comparison scalar is (log 4511)/2."
+    }
+  },
+  "pairwise_matrix": {
+    "s2_candidate_1": {
+      "s2_candidate_1": "EQUIVALENT_OBJECT",
+      "s2_candidate_2": "PARTIAL_OVERLAP",
+      "s2_candidate_3": "PARTIAL_OVERLAP",
+      "s2_candidate_4": "PARTIAL_OVERLAP",
+      "s2_candidate_5": "PARTIAL_OVERLAP"
+    },
+    "s2_candidate_2": {
+      "s2_candidate_1": "PARTIAL_OVERLAP",
+      "s2_candidate_2": "EQUIVALENT_OBJECT",
+      "s2_candidate_3": "PARTIAL_OVERLAP",
+      "s2_candidate_4": "PARTIAL_OVERLAP",
+      "s2_candidate_5": "PARTIAL_OVERLAP"
+    },
+    "s2_candidate_3": {
+      "s2_candidate_1": "PARTIAL_OVERLAP",
+      "s2_candidate_2": "PARTIAL_OVERLAP",
+      "s2_candidate_3": "EQUIVALENT_OBJECT",
+      "s2_candidate_4": "PARTIAL_OVERLAP",
+      "s2_candidate_5": "INDEPENDENT_MECHANISM"
+    },
+    "s2_candidate_4": {
+      "s2_candidate_1": "PARTIAL_OVERLAP",
+      "s2_candidate_2": "PARTIAL_OVERLAP",
+      "s2_candidate_3": "PARTIAL_OVERLAP",
+      "s2_candidate_4": "EQUIVALENT_OBJECT",
+      "s2_candidate_5": "PARTIAL_OVERLAP"
+    },
+    "s2_candidate_5": {
+      "s2_candidate_1": "PARTIAL_OVERLAP",
+      "s2_candidate_2": "PARTIAL_OVERLAP",
+      "s2_candidate_3": "INDEPENDENT_MECHANISM",
+      "s2_candidate_4": "PARTIAL_OVERLAP",
+      "s2_candidate_5": "EQUIVALENT_OBJECT"
+    }
+  },
+  "pairwise_evidence": [
+    {
+      "left": "s2_candidate_1",
+      "right": "s2_candidate_2",
+      "ruling": "PARTIAL_OVERLAP",
+      "comparison": "At unramified places character expansion sends the Artin prime-power traces to the centralizer-weighted class counts. Both scalar certificates pay the full norm of their vanishing ideal.",
+      "separating_test": "The differential and second-jet obstruction does not supply the finite-field auxiliary kernel or the class-by-class certificate."
+    },
+    {
+      "left": "s2_candidate_1",
+      "right": "s2_candidate_3",
+      "ruling": "PARTIAL_OVERLAP",
+      "comparison": "Both compute the actual zero map from the extended Gaussian differentials and the failure of a full-fibre Frobenius lift at 2. Both distinguish zero dF from invertible arithmetic data.",
+      "separating_test": "A separately chosen semilinear unit is invertible where the derivative carrier fails. The Artin observable has no such choice."
+    },
+    {
+      "left": "s2_candidate_1",
+      "right": "s2_candidate_4",
+      "ruling": "PARTIAL_OVERLAP",
+      "comparison": "The odd-prime, first-power part of the Gaussian augmentation trace is exactly the character sum E(x). Both rule out a full-fibre lift on either Gaussian order at 2.",
+      "separating_test": "The group-ring cover has a commuting lift even at 2. It neither descends there to the Gaussian leg nor gives a horizontal jet."
+    },
+    {
+      "left": "s2_candidate_1",
+      "right": "s2_candidate_5",
+      "ruling": "PARTIAL_OVERLAP",
+      "comparison": "For odd p, the Gaussian augmentation coefficient chi(p) determines the maximal-order CM defect by p(1-chi(p))/(2(p^2-1)). This compares the new prime observable to the new gauge.",
+      "separating_test": "The generic Artin coefficient is identical for both orders at 2 while the two leg defects are 1/2 and 1/4. No evaluation map transports a jet."
+    },
+    {
+      "left": "s2_candidate_2",
+      "right": "s2_candidate_3",
+      "ruling": "PARTIAL_OVERLAP",
+      "comparison": "Both test and exclude integral Frobenius on the Gaussian orders at 2 and on the inert quintic fibre globally. The latter has a nonidentity order-five residue operator and trivial global automorphism group.",
+      "separating_test": "Counting the fixed points after reduction and installing a unit semilinear isomorphism have different domains and outputs."
+    },
+    {
+      "left": "s2_candidate_2",
+      "right": "s2_candidate_4",
+      "ruling": "PARTIAL_OVERLAP",
+      "comparison": "Both recover the order generated by split CM Frobenius at 5, the zero and unit components, and the quintic split-prime test. The character sum uses the difference of the two Gaussian Frobenius-class counts.",
+      "separating_test": "The transposed auxiliary section on the two curves does not define the index-two commuting-lift morphism."
+    },
+    {
+      "left": "s2_candidate_2",
+      "right": "s2_candidate_5",
+      "ruling": "PARTIAL_OVERLAP",
+      "comparison": "At odd Gaussian primes the inert first-power class indicator is (1-chi)/2. Multiplication by p/(p^2-1) gives the maximal CM leg defect. At 5 the zero component of pi is the displayed leg.",
+      "separating_test": "Neither the fixed-point count nor its auxiliary kernel measures the difference of the two integral Hodge–Tate lattices at 2."
+    },
+    {
+      "left": "s2_candidate_3",
+      "right": "s2_candidate_4",
+      "ruling": "PARTIAL_OVERLAP",
+      "comparison": "On a common base with one lift and an admissible localization, forgetting the other primes and metric in a commuting system leaves a sigma-linear modification with the same intertwining square.",
+      "separating_test": "A general single modification supplies neither integral lifts at every prime nor the lifted group ring. Its coefficient matrix transforms by twisted conjugacy."
+    },
+    {
+      "left": "s2_candidate_3",
+      "right": "s2_candidate_5",
+      "ruling": "INDEPENDENT_MECHANISM",
+      "comparison": "The calibrated unit modification has determinant one on every fibre. The calibrated Hodge–Tate image has different defects at 3 and 5. The first datum permits arbitrary Phi on a fixed line and the second specifies a position of a subspace in a lattice.",
+      "separating_test": "No common nonconstant defect or map between these two enhancements is specified. The shared Stage-1 determinant rescaling alone does not identify the Stage-2 mechanisms."
+    },
+    {
+      "left": "s2_candidate_4",
+      "right": "s2_candidate_5",
+      "ruling": "PARTIAL_OVERLAP",
+      "comparison": "Both identify the component annihilated by pi at 5 and the Gaussian CM isogeny. The character in E(x) gives the odd-prime CM defect after weighting. Relative and stable height steps are respectively (log 2)/2 and (log 2)/4.",
+      "separating_test": "The commuting-lift diagram has no Néron versus Hodge–Tate image comparison. The leg construction has no section with forced vanishing."
+    }
+  ],
+  "clusters": {
+    "equivalent_object_classes": [
+      [
+        "s2_candidate_1"
+      ],
+      [
+        "s2_candidate_2"
+      ],
+      [
+        "s2_candidate_3"
+      ],
+      [
+        "s2_candidate_4"
+      ],
+      [
+        "s2_candidate_5"
+      ]
+    ],
+    "overlap_is_transitive": false,
+    "shared_mechanisms": [
+      {
+        "members": [
+          "s2_candidate_1",
+          "s2_candidate_2"
+        ],
+        "mechanism": "Prime-power character counts and the cost of scalar vanishing."
+      },
+      {
+        "members": [
+          "s2_candidate_1",
+          "s2_candidate_2",
+          "s2_candidate_3",
+          "s2_candidate_4"
+        ],
+        "mechanism": "Failure of integral Frobenius on the full Gaussian fibre at 2."
+      },
+      {
+        "members": [
+          "s2_candidate_3",
+          "s2_candidate_4"
+        ],
+        "mechanism": "Semilinear modification after choosing a base and a lift."
+      },
+      {
+        "members": [
+          "s2_candidate_1",
+          "s2_candidate_2",
+          "s2_candidate_4",
+          "s2_candidate_5"
+        ],
+        "mechanism": "Gaussian quadratic character, ordinary/inert splitting and the weighted CM leg defect."
+      }
+    ]
+  },
+  "structural_conclusion": {
+    "new_equivalent_pairs": [],
+    "equivalent_off_diagonal": 0,
+    "baseline_basis": "The Stage-1 objects and equality criteria are read from the first half of each sealed packet.",
+    "cross_pillar_object": false,
+    "cross_pillar_scalar": true,
+    "scope": "One exact scalar bridge exists on the Gaussian CM example. At odd primes delta_p=p(1-chi(p))/(2(p^2-1)); at 2 the two orders with the same generic character have different defects. No packet constructs transport of a Stepanov section, its jets or its positivity bound to a shtuka modification or Néron lattice.",
+    "pair_counts": {
+      "EQUIVALENT_OBJECT": 0,
+      "PARTIAL_OVERLAP": 9,
+      "INDEPENDENT_MECHANISM": 1,
+      "CONTRADICTORY": 0
+    }
+  },
+  "verification_limits": [
+    "Original scripts, grids and timing transcripts are outside the sealed evidence. The 35-order and 15-discriminant checks use disclosed independent grids. The packets omit the membership of the original grids and their historical floating-point maxima cannot be authenticated.",
+    "The finite-field section is independently reconstructed from the indicated pole spaces. Analytic equivalences, general p-adic comparison, and all-variety regularization are not consequences of finite runs. The coefficient norm at infinity requires an explicit normalization."
+  ],
+  "five_key_scores": {
+    "s2_candidate_1": {
+      "D1": 1,
+      "D2": 0,
+      "D3": 2,
+      "D4": 0,
+      "D5": 2
+    },
+    "s2_candidate_2": {
+      "D1": 2,
+      "D2": 0,
+      "D3": 2,
+      "D4": 1,
+      "D5": 2
+    },
+    "s2_candidate_3": {
+      "D1": 0,
+      "D2": 1,
+      "D3": 1,
+      "D4": 0,
+      "D5": 2
+    },
+    "s2_candidate_4": {
+      "D1": 1,
+      "D2": 1,
+      "D3": 2,
+      "D4": 1,
+      "D5": 2
+    },
+    "s2_candidate_5": {
+      "D1": 0,
+      "D2": 2,
+      "D3": 2,
+      "D4": 1,
+      "D5": 2
+    }
+  },
+  "d5_direction": {
+    "s2_candidate_1": "RIVAL_2",
+    "s2_candidate_2": "RIVAL_2",
+    "s2_candidate_3": "RIVAL_2",
+    "s2_candidate_4": "RIVAL_2",
+    "s2_candidate_5": "RIVAL_2"
+  },
+  "score_interpretation": {
+    "scale": "0 absent, 1 partial or implicit, 2 explicit and mathematically derived.",
+    "D5": "The integer grades the evidence for the separately recorded direction. It does not encode which rival is selected.",
+    "D4": "A packet gets one point for its own nonconstant finite or CM comparison. Two would require the proposed structure to carry a substantive mechanism across the pillars. Comparisons first derived across packets by the adjudicator receive no retroactive credit."
+  },
+  "score_evidence": {
+    "s2_candidate_1": {
+      "D1": "The first derivative on the dual numbers is real but has no second jet. The global section and its evaluations are only specified as requirements.",
+      "D2": "No leg or Néron comparison.",
+      "D3": "The product formula gives a sharp scalar cost, with equality over the rationals.",
+      "D4": "The packet itself constructs no geometry or leg comparison for its Artin trace.",
+      "D5": "The same Euler data coexist with integral failure of the proposed differential and lift mechanisms."
+    },
+    "s2_candidate_2": {
+      "D1": "The kernel and pole order specify a working finite-field auxiliary mechanism, independently reconstructed on both curves. The number-field certificate consumes its norm cost and lacks a uniform Frobenius.",
+      "D2": "Twisted counts and Frobenius orders give no gauge discrepancy.",
+      "D3": "The restricted prime counts can obey square-root bounds while an on-line virtual character still has a negative multiplicity.",
+      "D4": "On the Gaussian CM curve the same finite fixed-point count is accessible to the actual auxiliary section and to a determinant in the CM lattice. There is no transport to a global leg.",
+      "D5": "The count target allows a monomial-effective, noneffective character that an actual module would exclude."
+    },
+    "s2_candidate_3": {
+      "D1": "Vanishing of literal differential pullback supplies no auxiliary section or arithmetic Stepanov certificate.",
+      "D2": "A typed modification and valuation of its determinant exist. The fibre unit provides no discrepancy against the Néron lattice.",
+      "D3": "The frame-change law and zero differential isolate a compatibility obstruction. The packet gives no new positive quantity or signed prime estimate.",
+      "D4": "Choosing an operator with polynomial 1-T or 1-2T does not select the prime-count or jet data.",
+      "D5": "Two inequivalent enhancements of one line and zero differential versus invertible unit separate the mechanisms."
+    },
+    "s2_candidate_4": {
+      "D1": "The section expression and arithmetic p-derivation locate failure of additivity and the changing-prime issue. A diagonal relation and a tested high-order section are missing.",
+      "D2": "The unit modification and lattice lifts exist in the checked examples. No Néron-versus-leg discrepancy is derived.",
+      "D3": "Fixed points have height zero under the asserted height scaling in the examples. A finite norm identity does not control cancellation of a signed sum over primes.",
+      "D4": "The finite intertwiner and CM similitude connect a determinant count with a metric. Neither incorporates the Stepanov kernel or yields an arithmetic jet inequality.",
+      "D5": "At 5 the same underlying inclusion supports two different Euler polynomials. The local integration does not select one global object."
+    },
+    "s2_candidate_5": {
+      "D1": "No Stepanov carrier.",
+      "D2": "The lattice position, Hodge–Tate length and calibrated defects give a numerical isogeny comparison including the dual.",
+      "D3": "At good inert primes positive comparison terms accumulate. Their half-logarithmic divergence must be subtracted to recover the Gaussian stable height.",
+      "D4": "Its own CM regularization connects a geometric height with a prime sum. It contains no count of auxiliary zeros or square-root estimate.",
+      "D5": "Two good fibres with identical Néron gauge have different Hodge–Tate defects. An independently chosen realization and normalization remain necessary."
+    }
+  }
+}

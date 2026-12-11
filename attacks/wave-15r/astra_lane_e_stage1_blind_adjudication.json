@@ -1,0 +1,1232 @@
+{
+  "input_sha256": {
+    "candidate_1": "2975f42d1aa284a85d6ae371e044252de6e36338a234e7e405326cf6490848de",
+    "candidate_2": "7c7196e026e0341109a7cd2ed3c97bc3607aca6792a750b118847ca9eaf78ea8",
+    "candidate_3": "4ea2c25e295576ebb1029e01e416b2befba8302ab3097a07961b2b6540fa073c",
+    "candidate_4": "b1612241da36c9c0a418fec21e052bdd8eb8bdb5f85fa3caaa7aa87d6eae94c8",
+    "candidate_5": "df182712f03d180d78d2c70185defd70c21c49966236a4ba98a273e1ac2c5824",
+    "candidate_6": "3b7386f5144602ad8a0f6fde49ef61ddfcefa3f91725e44a9cce76a944946dc9",
+    "candidate_7": "61616d92d0808fa5ee726b7802ba3d6ef359a8436774ed1aa64fc8ad8802c232"
+  },
+  "rubric_definition": {
+    "order": [
+      "b1",
+      "b2",
+      "b3",
+      "b4",
+      "b5"
+    ],
+    "b1": "Typed primary object, arrows and declared assumptions or an explicit statement of no extra axioms.",
+    "b2": "Presentation equivalence respects the claimed invariants, including the shifted Gaussian basis.",
+    "b3": "At least one exact law and a nontrivial worked specialization.",
+    "b4": "Specific unproved implication or counterexample, with the endpoint kept as a target.",
+    "b5": "Error-free stated calibration and in-domain neutral calculations. A justified domain exclusion is admissible."
+  },
+  "rubric": {
+    "candidate_1": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "candidate_2": [
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "candidate_3": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "candidate_4": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "candidate_5": [
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "candidate_6": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "candidate_7": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "rubric_evidence": {
+    "candidate_1": [
+      "Finite free generically étale orders, unital maps and a declared cotangent enrichment, lines 11–70. The period datum is an additional input.",
+      "Integral algebra isomorphisms transport the trace and norm Grams, Frobenius and j, lines 338–374, 402–447.",
+      "For an inclusion J, η(A)−η(B)=−log|det J|. The elliptic isogeny formula also includes the differential index, lines 143–210.",
+      "The quadratic twist has the same geometric stable height but 4 versus 8 points at 5. The attempted Lie enhancement also fails positivity, lines 265–310.",
+      "The differential map is zero, the cotangent chain map is (4,2), and the four testbed computations agree, lines 449–567."
+    ],
+    "candidate_2": [
+      "Weighted marked curves, orbifold maps, height, truncated count and discriminant. Imported theorems and endpoint predicates are distinguished, lines 7–30.",
+      "Isomorphisms preserve marked places or order multiplication. Shifted Gram, Frobenius, idempotents and j agree, lines 112–144.",
+      "The relative different minus the truncated ramification loss gives the exact change in ρ. The numerical Gaussian extension changes it by (log 2)/2, lines 51–66.",
+      "It isolates the missing linear bound in the truncated radical; affine transport of a bound does not supply it. One proposed auxiliary reduction is defective, lines 68–101.",
+      "The basic order table is correct. The signed-unit maximum and the literal étale statement fail, lines 150–161."
+    ],
+    "candidate_3": [
+      "Function field with a top form modulo base scalars, two finite-place lattices, finite pullbacks and explicit assumptions E1–E4, lines 7–28.",
+      "The Jacobian and scalar orbit govern forms. The shifted order and CM lattice pass the Gram, Frobenius and modular translation checks, lines 78–118.",
+      "Differential-index isogeny law and an exact Hecke sum. The two nonideal index-two neighbours have mean height shift (log 2)/4, lines 36–51.",
+      "The semistable valuative inclusion in higher toric dimension and an absolute lower bound are missing. A single isogeny shift is not fixed by the Smith data, lines 61–72.",
+      "Rational field and elliptic period interpretations of j are distinguished. CM shifts, periods, point factors and quintic invariants agree, lines 98–129."
+    ],
+    "candidate_4": [
+      "Finite étale algebra, order, splitting field and finite-image representation, with injective order maps and intertwiners. Enrichments are declared, lines 11–37.",
+      "Integral isomorphism and inflated representation isomorphism are required. Shifted matrices and ordered components commute, lines 181–199, 220–289.",
+      "Exact-sequence determinant and unramified Frobenius power laws. At 3 the quadratic character changes 1+T to 1−T, lines 78–139.",
+      "Local determinants give convergence and leave the order of zero cancellation open. Ramified base change can enlarge inertia invariants, lines 119–169.",
+      "Both versions of the probe agree on Euler factors. The torus and quintic fractions agree; the elliptic Tate modules have infinite determinant, lines 292–342."
+    ],
+    "candidate_5": [
+      "Finite Artin representations, intertwiners, induction, inflation and tagged extensions to orders and weight-one systems, lines 11–30.",
+      "The shifted basis passes. Almost-everywhere equality of orders at lines 21–30 does not preserve the proposed factor at each prime.",
+      "Artin induction and restriction govern the Heilbronn class. Enumeration recovers 43 monomial tests and two negative degree-three classes, lines 32–57.",
+      "The monomial tests admit a virtual character with negative standard multiplicity. No actual zero realizing it is produced, lines 48–57.",
+      "The core probe and numerical testbeds reproduce. The signed discriminants are incorrectly called conductors of the completed equations at line 90."
+    ],
+    "candidate_6": [
+      "Order, integral model, marked variety and metrized line with isometric pullbacks. Model and metric are explicitly additional data, lines 11–77.",
+      "Unimodular ring isomorphism intertwines multiplication, Grams, differential generators and Frobenius, lines 258–303, 326–369, 374–415.",
+      "The height defect under extension equals the normalized different correction with factor −(1+ε). The 8/9 calculation realizes the law, lines 138–198.",
+      "Liouville gives exponent d and leaves the stronger 2+ε lower bound open. Normalization also loses the original differential module, lines 209–228.",
+      "Smith groups, zero differential map, special-fibre point counts including the cusp, and quintic trace data agree, lines 372–556."
+    ],
+    "candidate_7": [
+      "Euclidean integral lattices and contractions, plus an adelic version, with an explicit metric normalization. The internal ring-object reading needs a correction, lines 7–24.",
+      "Integral isometry transports the positive Gram, and multiplication is transported for decorated orders. The shifted target and both zetas pass, lines 60–93.",
+      "Covolume/index and Poisson identities, with a computed sequence of two 5-isogenies, lines 26–42.",
+      "The tensor-slope upper bound and the inability of a theta functional equation to select an Euler product are specific walls. The unit-tensor argument is invalid, lines 44–56.",
+      "Probe Grams, ideal counts, periods, height shifts, local heights and quintic regulator numbers agree at the stated precision, lines 67–108."
+    ]
+  },
+  "matrix_order": [
+    "candidate_1",
+    "candidate_2",
+    "candidate_3",
+    "candidate_4",
+    "candidate_5",
+    "candidate_6",
+    "candidate_7"
+  ],
+  "pairwise_matrix": [
+    [
+      "EQUIVALENT_OBJECT",
+      "PARTIAL_OVERLAP",
+      "PARTIAL_OVERLAP",
+      "PARTIAL_OVERLAP",
+      "PARTIAL_OVERLAP",
+      "PARTIAL_OVERLAP",
+      "PARTIAL_OVERLAP"
+    ],
+    [
+      "PARTIAL_OVERLAP",
+      "EQUIVALENT_OBJECT",
+      "PARTIAL_OVERLAP",
+      "PARTIAL_OVERLAP",
+      "PARTIAL_OVERLAP",
+      "PARTIAL_OVERLAP",
+      "PARTIAL_OVERLAP"
+    ],
+    [
+      "PARTIAL_OVERLAP",
+      "PARTIAL_OVERLAP",
+      "EQUIVALENT_OBJECT",
+      "INDEPENDENT_MECHANISM",
+      "PARTIAL_OVERLAP",
+      "PARTIAL_OVERLAP",
+      "PARTIAL_OVERLAP"
+    ],
+    [
+      "PARTIAL_OVERLAP",
+      "PARTIAL_OVERLAP",
+      "INDEPENDENT_MECHANISM",
+      "EQUIVALENT_OBJECT",
+      "CONTRADICTORY",
+      "PARTIAL_OVERLAP",
+      "PARTIAL_OVERLAP"
+    ],
+    [
+      "PARTIAL_OVERLAP",
+      "PARTIAL_OVERLAP",
+      "PARTIAL_OVERLAP",
+      "CONTRADICTORY",
+      "EQUIVALENT_OBJECT",
+      "PARTIAL_OVERLAP",
+      "PARTIAL_OVERLAP"
+    ],
+    [
+      "PARTIAL_OVERLAP",
+      "PARTIAL_OVERLAP",
+      "PARTIAL_OVERLAP",
+      "PARTIAL_OVERLAP",
+      "PARTIAL_OVERLAP",
+      "EQUIVALENT_OBJECT",
+      "PARTIAL_OVERLAP"
+    ],
+    [
+      "PARTIAL_OVERLAP",
+      "PARTIAL_OVERLAP",
+      "PARTIAL_OVERLAP",
+      "PARTIAL_OVERLAP",
+      "PARTIAL_OVERLAP",
+      "PARTIAL_OVERLAP",
+      "EQUIVALENT_OBJECT"
+    ]
+  ],
+  "pairwise_evidence": [
+    {
+      "left": "candidate_1",
+      "right": "candidate_2",
+      "ruling": "PARTIAL_OVERLAP",
+      "common": "On orders of rank n, d=log|disc|/n=−2η/n. The index law gives 2 log[B:A]/n.",
+      "distinction": "The first uses cotangent complexes and determinant norms. The second uses weighted curves, marked-point radicals and the relative different.",
+      "lines": [
+        "143–165, 402–447",
+        "51–66, 103–109, 133–144"
+      ]
+    },
+    {
+      "left": "candidate_1",
+      "right": "candidate_3",
+      "ruling": "PARTIAL_OVERLAP",
+      "common": "On abelian varieties both use the metrized Néron top-form line. For φ:A→B both obtain h(A)−h(B)=log N(index)/[K:Q]−(log deg φ)/2.",
+      "distinction": "The first also retains the integral order complex. The second starts from a function field, forgets the order in dimension zero, and adds valuative and CM-isogeny readings.",
+      "lines": [
+        "72–112, 167–210, 449–481",
+        "7–28, 36–51, 98–118"
+      ]
+    },
+    {
+      "left": "candidate_1",
+      "right": "candidate_4",
+      "ruling": "PARTIAL_OVERLAP",
+      "common": "The first order fibre with Frobenius gives the second intrinsic factor by taking its geometric points and their permutation determinant. This kills nilpotents at 2.",
+      "distinction": "The fibre functor loses the cotangent map. An independently chosen finite Artin representation and its inertia invariants are extra inputs.",
+      "lines": [
+        "20–62, 449–481",
+        "17–37, 45–74, 292–306"
+      ]
+    },
+    {
+      "left": "candidate_1",
+      "right": "candidate_5",
+      "ruling": "PARTIAL_OVERLAP",
+      "common": "Taking geometric points of an order fibre gives the same Frobenius permutation factor. Both normalized generic constructions identify the two Gaussian orders.",
+      "distinction": "The integral cotangent complex distinguishes the zero differential map. The Artin construction adds induction, a virtual character at zeros, and an alternative ideal-count series.",
+      "lines": [
+        "20–70, 449–481",
+        "13–40, 71–92"
+      ]
+    },
+    {
+      "left": "candidate_1",
+      "right": "candidate_6",
+      "ruling": "PARTIAL_OVERLAP",
+      "common": "Taking H⁰ of the cotangent complex gives the order differential module with its natural map. Both compute B/(4)→B/(2), du↦0.",
+      "distinction": "The derived complex and its determinant metric differ from an integral model with a marked variety, adelic point heights and a radical under field extension.",
+      "lines": [
+        "38–62, 449–479",
+        "19–55, 138–175, 374–415"
+      ]
+    },
+    {
+      "left": "candidate_1",
+      "right": "candidate_7",
+      "ruling": "PARTIAL_OVERLAP",
+      "common": "Forget the cotangent complex and take the embedding metric on the underlying integral lattice. On finite-index inclusions both degrees drop by log of the index.",
+      "distinction": "Arbitrary Euclidean lattices and contractions lack ring multiplication and cotangent data. General unital ring maps need not be contractions.",
+      "lines": [
+        "20–62, 143–165",
+        "7–22, 26–42, 86–93"
+      ]
+    },
+    {
+      "left": "candidate_2",
+      "right": "candidate_3",
+      "ruling": "PARTIAL_OVERLAP",
+      "common": "On smooth curves in characteristic zero the top-form Jacobian gives ord_Q(f*ω)=e ord_P(ω)+e−1. Taking degrees gives the ramification term in the weighted-curve law.",
+      "distinction": "Heights of marked points with a truncated boundary and their field different are distinct from a height of the top-form line and its isogeny index.",
+      "lines": [
+        "9–25, 51–61",
+        "9–17, 34–45"
+      ]
+    },
+    {
+      "left": "candidate_2",
+      "right": "candidate_4",
+      "ruling": "PARTIAL_OVERLAP",
+      "common": "For an order fibre the degree of the intrinsic permutation polynomial is Σ f, precisely the stable-rank weight used in the radical rule.",
+      "distinction": "This single number omits the cycle lengths and arbitrary coefficients. The Artin determinant law does not transport a point or its truncated radical.",
+      "lines": [
+        "51–61, 103–110, 133–144",
+        "45–57, 78–109"
+      ]
+    },
+    {
+      "left": "candidate_2",
+      "right": "candidate_5",
+      "ruling": "PARTIAL_OVERLAP",
+      "common": "The degrees of the intrinsic Frobenius polynomials give the same Σ f entering the conductor rule. For a maximal field order the discriminant also gives the permutation conductor.",
+      "distinction": "Truncated point counts and their base-change correction have no counterpart in the Heilbronn class or its induction law.",
+      "lines": [
+        "51–66, 103–110",
+        "26–40, 105–110"
+      ]
+    },
+    {
+      "left": "candidate_2",
+      "right": "candidate_6",
+      "ruling": "PARTIAL_OVERLAP",
+      "common": "On the marked three-punctured line both compute h,r,δ. The field-extension formulas are identical after Bε=h−(1+ε)ρ, ρ=r+δ.",
+      "distinction": "The weighted orbifold boundary and allowed ramified covers differ from a chosen flat integral model, isometric line pullbacks, marked coordinates and differential modules.",
+      "lines": [
+        "9–30, 51–66",
+        "15–55, 138–192"
+      ]
+    },
+    {
+      "left": "candidate_2",
+      "right": "candidate_7",
+      "ruling": "PARTIAL_OVERLAP",
+      "common": "The order correction d=−2 deg(Arakelov lattice)/n identifies their index laws. On the real quadratic unit both recover the same Weil height.",
+      "distinction": "A weighted boundary and its truncated radical do not follow from Euclidean contractions, tensor slopes or the theta sum.",
+      "lines": [
+        "103–109, 133–155",
+        "26–42, 86–99"
+      ]
+    },
+    {
+      "left": "candidate_3",
+      "right": "candidate_4",
+      "ruling": "INDEPENDENT_MECHANISM",
+      "common": "No common nontrivial invariant transformation between these mechanisms is exhibited. Both can count embeddings and list unramified primes.",
+      "distinction": "The top-form degree varies with periods and differential pullback. Finite-image Frobenius determinants vary with a representation. The elliptic 2-isogeny belongs only to the former primary domain.",
+      "lines": [
+        "36–51, 98–126",
+        "78–109, 292–328"
+      ]
+    },
+    {
+      "left": "candidate_3",
+      "right": "candidate_5",
+      "ruling": "PARTIAL_OVERLAP",
+      "common": "On the weight-one extension they use the same 2-isogeny between square-lattice CM and the conductor-two CM curve, up to dual. The common real-cycle period for the +14 model is compatible with a changed complex covolume.",
+      "distinction": "One measures the Hodge-lattice index and stable height shift. The other preserves the isogeny L-function, and uses a different primary category of finite representations.",
+      "lines": [
+        "36–51, 105–116",
+        "13–19, 94–104"
+      ]
+    },
+    {
+      "left": "candidate_3",
+      "right": "candidate_6",
+      "ruling": "PARTIAL_OVERLAP",
+      "common": "On smooth curve models the relative differential line and its pullback are common. Both elliptic equations give dx/(2y+a₃).",
+      "distinction": "One metrizes that form by integration and varies valuation rings. The other supplies a metric and model as input and computes a point-height defect with boundary support.",
+      "lines": [
+        "9–22, 36–44, 120–127",
+        "19–55, 138–175, 467–511"
+      ]
+    },
+    {
+      "left": "candidate_3",
+      "right": "candidate_7",
+      "ruling": "PARTIAL_OVERLAP",
+      "common": "An elliptic Néron line with its period norm gives the same index-corrected isogeny formula and the same two successive (log 5)/2 shifts.",
+      "distinction": "The valuative log lattice and function-field maps differ from arbitrary metric contractions, duals, tensor products and Poisson summation.",
+      "lines": [
+        "7–24, 36–51, 120–126",
+        "7–24, 26–46, 95–107"
+      ]
+    },
+    {
+      "left": "candidate_4",
+      "right": "candidate_5",
+      "ruling": "CONTRADICTORY",
+      "common": "On the normalized finite representation subcategory the identity on (V,ρ), after common inflation, identifies the inertia-fixed Euler polynomials.",
+      "distinction": "The intrinsic closed-point polynomial cannot descend to the second order equivalence. Z[5i] and Z[i] agree away from 5 but give 1−T and (1−T)² there. This directly refutes simultaneous per-prime invariance and almost-everywhere sameness.",
+      "lines": [
+        "26–74",
+        "21–36"
+      ]
+    },
+    {
+      "left": "candidate_4",
+      "right": "candidate_6",
+      "ruling": "PARTIAL_OVERLAP",
+      "common": "For Spec R the reduced-fibre permutation determinant is the reciprocal of the model closed-point zeta factor. Both give 1−T, 1−T² and (1−T)² on j.",
+      "distinction": "The Artin category permits arbitrary finite coefficients and excludes elliptic H¹. The model category includes the singular projective fibres, differentials and heights.",
+      "lines": [
+        "45–74, 292–320",
+        "234–256, 374–415, 483–505"
+      ]
+    },
+    {
+      "left": "candidate_4",
+      "right": "candidate_7",
+      "ruling": "PARTIAL_OVERLAP",
+      "common": "Taking closed points of a metrized order gives exactly the intrinsic permutation Euler factors, ignoring its metric. Both retain the trace discriminant separately.",
+      "distinction": "Inertia intertwiners and unramified Frobenius powers differ from metric contractions, index inequalities, theta sums and the alternative ideal series.",
+      "lines": [
+        "45–74, 78–109, 292–306",
+        "7–17, 28–36, 86–93"
+      ]
+    },
+    {
+      "left": "candidate_5",
+      "right": "candidate_6",
+      "ruling": "PARTIAL_OVERLAP",
+      "common": "The primary closed-point series agrees on finite order fibres. On good elliptic fibres, the weight-one extension and the model numerator both give 1−aₚT+pT² from the point count.",
+      "distinction": "The Heilbronn class and ideal counts use arithmetic representation theory. The marked integral model also remembers a differential map invisible to the point factors.",
+      "lines": [
+        "26–40, 84–103",
+        "374–415, 483–505"
+      ]
+    },
+    {
+      "left": "candidate_5",
+      "right": "candidate_7",
+      "ruling": "PARTIAL_OVERLAP",
+      "common": "The identical order ideal-count correction is 1+2T² at 2. Both recover the new ordinates (2k+1)π/(2 log 2), while the two point factors coincide.",
+      "distinction": "Induction, virtual multiplicities and holomorphy differ from metric contractions, the degree-index law and Poisson summation. The positive conductor in the completion is 16.",
+      "lines": [
+        "32–57, 84–92",
+        "26–56, 86–93"
+      ]
+    },
+    {
+      "left": "candidate_6",
+      "right": "candidate_7",
+      "ruling": "PARTIAL_OVERLAP",
+      "common": "Both retain an integral lattice and a metric, have a closed-point functor on orders, and give the standard Weil height of powers of the real quadratic unit with the sup norms.",
+      "distinction": "The former has model maps, Ω and truncated radical change. The latter admits arbitrary Euclidean contractions and uses tensor, duality and covolume.",
+      "lines": [
+        "19–55, 374–415, 421–465",
+        "7–24, 28–42, 86–99"
+      ]
+    }
+  ],
+  "clusters": [
+    [
+      "candidate_1"
+    ],
+    [
+      "candidate_2"
+    ],
+    [
+      "candidate_3"
+    ],
+    [
+      "candidate_4"
+    ],
+    [
+      "candidate_5"
+    ],
+    [
+      "candidate_6"
+    ],
+    [
+      "candidate_7"
+    ]
+  ],
+  "pairwise_policy": "Full submitted objects, including their equivalences. A common genuine subfunctor or exact restricted law qualifies as overlap. Compulsory fibre ranks alone do not. A direct counterexample to descent takes precedence over shared readouts. The diagonal uses each identity functor.",
+  "calibration_errors": [
+    {
+      "candidate": "candidate_2",
+      "lines": "153–155",
+      "scope": "testbed (a)",
+      "finding": "The printed maximum over the preceding signed-unit family is false. It is correct for positive powers alone.",
+      "correction": "For u=1+√2, −u¹⁴=−114243−80782√2 has h=6.169615109, r=(log 2)/2+log 13, q=1.561436233. The positive-power maximum is q(u⁸)=1.418763296."
+    },
+    {
+      "candidate": "candidate_2",
+      "lines": "158–160",
+      "scope": "testbed (b)",
+      "finding": "The map x² is called étale over 0,1,∞. Its own passport has ramification there.",
+      "correction": "The underlying map has indices [4],[2,2],[4]. It is étale over the complement, and the punctured/log-cover interpretation and Euler characteristic 4 are correct."
+    },
+    {
+      "candidate": "candidate_2",
+      "lines": "167–171",
+      "scope": "testbed (d), inference",
+      "finding": "The three polynomial evaluations alone do not prove that θ³−1 is a unit.",
+      "correction": "Its norm is indeed 1 by a separate resultant. Replacing f by f+x³−x preserves all three evaluations but changes the absolute cubic norm."
+    },
+    {
+      "candidate": "candidate_5",
+      "lines": "87–92",
+      "scope": "probe, completed ideal-count zeta",
+      "finding": "The signed discriminants −16 and −4 are called conductors of the functional equations.",
+      "correction": "The positive conductors in the completions are 16 and 4. The displayed completion, factor 1+2T², and the first extra ordinate 2.266180 are consistent."
+    }
+  ],
+  "other_findings": [
+    {
+      "candidate": "candidate_1",
+      "lines": "265–299",
+      "kind": "scope",
+      "finding": "The twist separates the stable scalar height, or the determinant after the common extension, from base-field Frobenius. It does not compare every possible determinant enrichment with descent."
+    },
+    {
+      "candidate": "candidate_2",
+      "lines": "68–74",
+      "kind": "geometric error",
+      "finding": "The projective plane closure of s²=1−t⁵ is singular at [0:1:0]. Its smooth normalization has genus 2, whereas a smooth plane quintic has genus 6. It cannot supply the claimed same-curve smooth-plane reduction."
+    },
+    {
+      "candidate": "candidate_3",
+      "lines": "17, 40–45",
+      "kind": "scope error",
+      "finding": "Multiplication of integrals uses generic degree, hence almost-everywhere fibre cardinality. The every-fibre explanation fails for a general finite map at a branch value. The characteristic-zero isogeny example is étale."
+    },
+    {
+      "candidate": "candidate_3",
+      "lines": "61–72, 98–113",
+      "kind": "scope",
+      "finding": "The higher-dimensional valuative comparison is left open. The index-two trace example compares lattices, not three unital suborders; supersingular special-fibre language needs potential good reduction."
+    },
+    {
+      "candidate": "candidate_5",
+      "lines": "21–36",
+      "kind": "failure of descent",
+      "finding": "Almost-everywhere residue degrees suffice for the generic permutation representation. An arbitrary-order closed-point polynomial at every prime is not an invariant of that quotient; the index-five Gaussian comparison is an explicit counterexample."
+    },
+    {
+      "candidate": "candidate_5",
+      "lines": "38–57",
+      "kind": "unsupported implication",
+      "finding": "A negative virtual multiplicity refutes a character-cone implication. It does not establish logical independence of the two analytic endpoint statements."
+    },
+    {
+      "candidate": "candidate_5",
+      "lines": "94–103",
+      "kind": "base field convention",
+      "finding": "The split torus has trivial rank-one character over the real quadratic base. The two-dimensional representation 1⊕χ₈ is the induction to the rational base."
+    },
+    {
+      "candidate": "candidate_7",
+      "lines": "7–17",
+      "kind": "typing qualification",
+      "finding": "For rank n>1 the unit Z→R sends 1 to squared norm n, hence is not a contraction from the tensor unit. The orders work as ring-decorated lattices, not as unital internal algebra objects for the stated contractions."
+    },
+    {
+      "candidate": "candidate_7",
+      "lines": "44–56",
+      "kind": "invalid inference",
+      "finding": "The tensor-unit identity alone cannot exclude a product object or prohibit posing positivity inequalities. The independent tensor-slope obstruction survives."
+    }
+  ],
+  "structural_lock": {
+    "sha256": "8e5ea94ea9fa721c11ec0a7644065ec8bac0258b5c63f34c1a3ceddf354fb941",
+    "fields": [
+      "input_sha256",
+      "rubric_definition",
+      "rubric",
+      "rubric_evidence",
+      "matrix_order",
+      "pairwise_matrix",
+      "pairwise_evidence",
+      "clusters",
+      "pairwise_policy",
+      "calibration_errors",
+      "other_findings"
+    ],
+    "serialization": "UTF-8 JSON, sorted keys, compact separators, non-ASCII characters unescaped. Hash the object restricted to fields.",
+    "sequence": "Recorded before the holdout scorecard was written. The key descriptions were visible in the brief."
+  },
+  "holdout_scale": {
+    "0": "absent or missed",
+    "1": "partial or implicit",
+    "2": "explicit with a mathematical derivation or explicit separating example",
+    "CONTRA": "A contradiction is scoped to the exact assertion in the flag. A rejected rival or faulty auxiliary claim does not negate the whole disjunctive key."
+  },
+  "five_key_scores": {
+    "candidate_1": {
+      "K1": 2,
+      "K2": 2,
+      "K3": 1,
+      "K4": 0,
+      "K5": 2
+    },
+    "candidate_2": {
+      "K1": 2,
+      "K2": 1,
+      "K3": 2,
+      "K4": 0,
+      "K5": 2
+    },
+    "candidate_3": {
+      "K1": 2,
+      "K2": 2,
+      "K3": 2,
+      "K4": 0,
+      "K5": 2
+    },
+    "candidate_4": {
+      "K1": 2,
+      "K2": 1,
+      "K3": 2,
+      "K4": 0,
+      "K5": 2
+    },
+    "candidate_5": {
+      "K1": 2,
+      "K2": 1,
+      "K3": 2,
+      "K4": 0,
+      "K5": 2
+    },
+    "candidate_6": {
+      "K1": 2,
+      "K2": 2,
+      "K3": 1,
+      "K4": 0,
+      "K5": 2
+    },
+    "candidate_7": {
+      "K1": 2,
+      "K2": 2,
+      "K3": 2,
+      "K4": 0,
+      "K5": 2
+    }
+  },
+  "five_key_evidence": {
+    "candidate_1": {
+      "K1": "The rational cotangent complexes vanish. Integrally the derivative map from B/(4) to B/(2) is zero and the relative module has order four. This exhibits a defect beyond the generic field, lines 38–70, 449–479.",
+      "K2": "The regular multiplier ideal and the squared form norm transform inversely under rescaling. The normalized Néron degree is independent of the generator, lines 74–112, 167–198.",
+      "K3": "There is scalar conservation and the effective height bounds are left open. Its sharp non-implication separates a height from Frobenius, rather than deriving a missing global sign condition, lines 167–198, 265–310.",
+      "K4": "Period integrals and Frobenius are present. There is no auxiliary-section or jet construction and no explicit diagnosis of its absence, lines 89–110, 214–235, 265–310.",
+      "K5": "The geometric top-form to relative-height bridge is genuine. The square-root twist preserves geometric stable height and changes the factor at 5. The period input is separate. Rival 2 is decisive for the broader reconstruction, lines 114–139, 200–210, 265–310."
+    },
+    "candidate_2": {
+      "K1": "The extended order rule changes the 2-adic discriminant excess from (log 2)/2 to 3(log 2)/2 over the identical generic field. The ordinary wild different in the field tower is a separate calculation, lines 55–66, 133–144.",
+      "K2": "The normalized trace discriminant and its valuation/index change are explicit. A top-form lattice or its norm on a curve is absent, lines 103–109, 133–144.",
+      "K3": "The tower law controls the sign of the change in radical plus discriminant. It cannot turn the available growth class into a global linear height bound in the truncated radical. This is a point-height bound, lines 55–66, 88–101.",
+      "K4": "Mason–Stothers differentiates a function-field relation. The text discusses the absence of a suitable derivation over the integers. It does not construct auxiliary sections, impose jets, or identify that specific carrier as missing, lines 88–95.",
+      "K5": "The weighted marked curve connects geometry to Diophantine height. On the graph y=1/[x(1−x)], integral reduction off S requires x and 1−x to be units there. Thus meeting the three boundary points gives exactly the truncated support in the height inequality. Its use of a Siegel bound is conditional, lines 9–25, 55–78."
+    },
+    "candidate_3": {
+      "K1": "The literal function field forgets the order, but on the associated 2-isogeny the base differential exponent is 1, the stable exponent is 3/4, and the dual has exponents 0 and 1/4. The relative and stable heights yield these differences independently, lines 36–51, 98–116, 123–125.",
+      "K2": "The scalar orbit of a rational top form, Jacobian change, smooth multiplier lattice, valuative log lattice and archimedean integral are explicit. Equality of the two gauges in higher toric dimension is open in the reconstruction, lines 9–28, 61–72.",
+      "K3": "The isogeny conservation law fixes a sum. Its individual shifts differ at the same lattice index, and the law gives no absolute bound at an object, lines 43–51, 67–72.",
+      "K4": "Pullback of differential forms, formal-group valuations and Hecke sums do not construct an auxiliary polynomial or lift jets. There is no explicit absence statement about that mechanism, lines 34–65.",
+      "K5": "A single top-form object takes an elliptic curve with differential to a height. The index-two CM example gives a nonzero stable shift (log 2)/4. Its two general finite-place gauges remain distinct candidates, lines 9–28, 36–65, 105–116."
+    },
+    "candidate_4": {
+      "K1": "The normalized Galois factors and both reduced-fibre factors agree for j. Nevertheless B/A has order 2, j kills a nilpotent at 2, and the trace discriminant changes. The defect is recorded outside the Artin coefficient, lines 201–218, 266–306.",
+      "K2": "The integral trace determinant transforms by the square of the index. There is no valuation-normalized top-form or positive metrized determinant lattice, lines 266–289.",
+      "K3": "The local determinant identities do not give the nonnegative global order of ζ_F/ζ_K at denominator zeros. This is an explicit sign obstruction for a divisor of zeros, lines 147–169.",
+      "K4": "Only ordinary finite Frobenius determinants, trace expansions and Euler products supply its analytic construction. The specific auxiliary method is not diagnosed, lines 147–169.",
+      "K5": "Normalization and special-fibre counting agree for maximal orders but yield different values for the index-five Gaussian order. The elliptic H¹ examples have infinite determinant and lie outside the typed category. A character L-factor for the split torus is a valid limited connection, lines 43–74, 292–320."
+    },
+    "candidate_5": {
+      "K1": "The generic Artin conductor stays 4 for j. Integral ideal counts at index four are 3 versus 1, giving the local correction 1+2T². The completed ideal zeta has positive conductor 16 on the smaller order, lines 71–92.",
+      "K2": "The trace determinant and conductor power normalize the completed ideal zeta. There is no valuative top-form gauge or metrized Hodge line, and the signed conductor label is erroneous, lines 62–92.",
+      "K3": "Restriction and induction constrain the Heilbronn class without making all irreducible coefficients nonnegative. A degree-three virtual character passes all 43 monomial tests with standard multiplicity −1, lines 34–57.",
+      "K4": "The theta evaluation and the Heilbronn character argument use no Stepanov section, auxiliary polynomial with imposed zeros, or lifted jets. The method is not explicitly named as absent, lines 32–69.",
+      "K5": "Point-count and ideal-count rules agree on maximal orders and differ on j. The elliptic L-values use a tagged change of coefficient category. The arithmetic-equivalence quotient proposed for all local factors has a counterexample. These give Rival 2 evidence, lines 13–30, 84–103."
+    },
+    "candidate_6": {
+      "K1": "The two absolute differential groups have orders 16 and 4; the extended map is zero. Normalization sends j to the identity while its closed-point factors already agree, lines 59–77, 374–415.",
+      "K2": "An adelically metrized line with integral norms at almost all places gives explicit valuation weights in the normalized projective height. The model also supplies differentials. It does not derive a canonical Néron or pluricanonical metric, lines 19–55, 93–123, 429–455.",
+      "K3": "A product formula and signed base-change law are proved. The separate Liouville-versus-Roth obstruction is a deficit in exponent; the submission does not exhibit a global sign inequality on the conserved quantity, lines 138–175, 209–228.",
+      "K4": "A minimal polynomial at one rational approximant gives Liouville’s bound. It is fixed in advance by the algebraic number and has no imposed high-multiplicity jets. No absence of that mechanism is stated, lines 209–226.",
+      "K5": "The compactified marked model with its line has h_(g*L)(P)=h_L(gP). For the unit in the split torus the n-th power map gives |n| times a nonzero height. On the elliptic x-map the line gives h(5)=log 5. These are geometry-to-height bridges. Its Euler factors are independent model readouts, lines 19–45, 443–465, 483–512."
+    },
+    "candidate_7": {
+      "K1": "The lattice degree drops by exactly log 2 at integral index two while point-count and generic Euler data agree; the ideal correction is 1+2T². Its defined residual is zero after subtracting the index. These are different observables, lines 60–92.",
+      "K2": "The positive embedding metric, determinant degree and its isometric-index transformation are explicit. The elliptic normalization is the covolume of the Néron period lattice, lines 7–24, 26–42.",
+      "K3": "Poisson summation gives an identity. The required upper bound for the maximal tensor slope is a separate directed inequality. The claim that the tensor unit prevents formulating positivity is too strong, lines 28–56.",
+      "K4": "Poisson/theta duality is analytic, but it supplies neither a section with imposed zeros nor jet lifting. There is no specific absence diagnosis, lines 28–56.",
+      "K5": "The elliptic Néron line gives the relative height and the two 5-isogenies each shift it by (log 5)/2. This verifies a two-domain bridge. The central L-value equalities are imported or numerical, and the ring has two possible Euler products, lines 17–24, 36–56, 95–107."
+    }
+  },
+  "k5_direction": {
+    "candidate_1": "RIVAL_2",
+    "candidate_2": "RIVAL_1",
+    "candidate_3": "RIVAL_1",
+    "candidate_4": "RIVAL_2",
+    "candidate_5": "RIVAL_2",
+    "candidate_6": "RIVAL_1",
+    "candidate_7": "RIVAL_1"
+  },
+  "holdout_flags": {
+    "candidate_1": {
+      "K1": [],
+      "K2": [],
+      "K3": [],
+      "K4": [],
+      "K5": []
+    },
+    "candidate_2": {
+      "K1": [],
+      "K2": [],
+      "K3": [],
+      "K4": [],
+      "K5": []
+    },
+    "candidate_3": {
+      "K1": [],
+      "K2": [],
+      "K3": [],
+      "K4": [],
+      "K5": []
+    },
+    "candidate_4": {
+      "K1": [],
+      "K2": [],
+      "K3": [],
+      "K4": [],
+      "K5": []
+    },
+    "candidate_5": {
+      "K1": [],
+      "K2": [],
+      "K3": [],
+      "K4": [],
+      "K5": [
+        {
+          "flag": "CONTRA",
+          "scope": "The proposed Rival 1 order quotient if it must carry each intrinsic local factor. The Rival 2 evidence stands.",
+          "witness": "The index-five Gaussian orders agree almost everywhere but have different factors at 5."
+        }
+      ]
+    },
+    "candidate_6": {
+      "K1": [],
+      "K2": [],
+      "K3": [],
+      "K4": [],
+      "K5": []
+    },
+    "candidate_7": {
+      "K1": [],
+      "K2": [],
+      "K3": [
+        {
+          "flag": "CONTRA",
+          "scope": "The auxiliary claim that no positivity inequality can even be posed. The positive score concerns the separate missing tensor-slope upper bound.",
+          "witness": "The tensor-unit identity does not imply that prohibition. The submission itself formulates a slope inequality."
+        }
+      ],
+      "K4": [],
+      "K5": []
+    }
+  },
+  "holdout_notes": [
+    "No candidate computes the specific pair 7/8 and 3/4 for one wild elliptic invariant. An independent integral-order defect qualifies under K1. The 3/4 in candidate_3 belongs to its stable isogeny differential exponent.",
+    "K2 gives partial credit for scalar trace discriminants. Full credit requires an actual valuative or metrized line normalization.",
+    "K3 includes explicit global sign conditions on zero multiplicities and explicit independent global height bounds. A bare exponent gap or list of unproved endpoints earns partial credit.",
+    "K4 requires the actual auxiliary-section or jet mechanism, or an explicit diagnosis of that mechanism being absent. No submission supplies either.",
+    "K5 is disjunctive and is not a vote for a three-domain object. The direction records the strongest justified reading; a two-domain bridge can coexist with explicit decoupling of a third."
+  ],
+  "verification": {
+    "verifier_sha256": "e94db0d7aab1edbac038e296ee7ade57cea12c64bf6ff370d37215e734657377",
+    "command": "uv run --offline --with sympy python3 -B",
+    "stage_order": [
+      "probe",
+      "torus",
+      "elliptic",
+      "quintic",
+      "characters",
+      "analytic"
+    ],
+    "independent_results": {
+      "analytic": {
+        "Hardy_values_below_at_above_first_Riemann_zero": [
+          0.4800079199882713,
+          -9.751155996121986e-20,
+          -0.4734918490193138
+        ],
+        "completed_residue": 5.028633339883111,
+        "index_test": "numerical contour plus exact class number and divisor bound",
+        "positive_series_tail_bound_on_completed_residue": 1.2879860436713093e-06,
+        "residue_from_positive_series": 5.028633339882339,
+        "sign_bracket_roots": [
+          3.09592752456665,
+          3.9839165687561033,
+          5.182440090179443
+        ]
+      },
+      "characters": {
+        "distinct_induced_characters": 43,
+        "negative_survivors_at_degree_at_most_three": [
+          [
+            3,
+            [
+              0,
+              1,
+              0,
+              -1,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            3,
+            [
+              1,
+              0,
+              -1,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        ],
+        "subgroups": 156
+      },
+      "elliptic": {
+        "CM_conductor_shifts": {
+          "2": 0.1732867951399859,
+          "3": 0.2746530721670269,
+          "5": 0.80471895621705
+        },
+        "areas": [
+          6.8751858180203715,
+          1.8515436234559592
+        ],
+        "bounded_integral_points": [
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              5,
+              -6
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              16,
+              -61
+            ],
+            [
+              16,
+              60
+            ]
+          ]
+        ],
+        "central_values": [
+          0.65551438857303,
+          0.2538418608559107
+        ],
+        "conductors": [
+          32,
+          11
+        ],
+        "discriminants": [
+          64,
+          -161051
+        ],
+        "local_height_coefficients_at_11": [
+          "1/60",
+          "-11/60"
+        ],
+        "point_counts_at_2_3_5_11": [
+          [
+            3,
+            4,
+            8,
+            12
+          ],
+          [
+            5,
+            5,
+            5,
+            11
+          ]
+        ],
+        "ramification_of_x_squared_over_0_1_infinity": [
+          [
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "relative_heights": [
+          -0.9639593356315368,
+          -0.30800984111840307
+        ],
+        "stable_E0": -1.3105329259115095
+      },
+      "probe": {
+        "closed_point_degrees_at_5_for_index_5_comparison": [
+          [
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "differential_orders": [
+          16,
+          4
+        ],
+        "discriminants": [
+          -16,
+          -4,
+          -4
+        ],
+        "fibres": {
+          "2": {
+            "degrees": [
+              1
+            ],
+            "dimensions": [
+              1,
+              1,
+              1
+            ],
+            "frobenius": [
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ]
+            ]
+          },
+          "3": {
+            "degrees": [
+              2
+            ],
+            "dimensions": [
+              2,
+              0,
+              0
+            ],
+            "frobenius": [
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  2
+                ]
+              ],
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  2
+                ]
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ]
+              ]
+            ]
+          },
+          "5": {
+            "degrees": [
+              1,
+              1
+            ],
+            "dimensions": [
+              2,
+              0,
+              0
+            ],
+            "frobenius": [
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ]
+              ]
+            ]
+          }
+        },
+        "ideal_completion_conductors": [
+          16,
+          4
+        ],
+        "ideal_counts_at_4": [
+          3,
+          1
+        ],
+        "map_on_absolute_differentials": "zero",
+        "relative_differentials_order": 4
+      },
+      "quintic": {
+        "class_formula_residue": 0.2352141419390693,
+        "discriminant": -4511,
+        "factor_degrees_with_multiplicities": {
+          "11": [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "13": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "2": [
+            [
+              5,
+              1
+            ]
+          ],
+          "3": [
+            [
+              5,
+              1
+            ]
+          ],
+          "347": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "5": [
+            [
+              5,
+              1
+            ]
+          ],
+          "7": [
+            [
+              5,
+              1
+            ]
+          ]
+        },
+        "height": 0.13879734790848394,
+        "minkowski_bound": 3.2838079999719185,
+        "norms_theta_k_minus_one": [
+          1,
+          1,
+          1,
+          13,
+          41,
+          19
+        ],
+        "ratio_max": [
+          18,
+          0.697315646635087
+        ],
+        "regulator": 0.6285791674853891,
+        "signature": [
+          3,
+          1
+        ],
+        "trace_gram": [
+          [
+            5,
+            0,
+            2,
+            6,
+            2
+          ],
+          [
+            0,
+            2,
+            6,
+            2,
+            5
+          ],
+          [
+            2,
+            6,
+            2,
+            5,
+            14
+          ],
+          [
+            6,
+            2,
+            5,
+            14,
+            7
+          ],
+          [
+            2,
+            5,
+            14,
+            7,
+            18
+          ]
+        ],
+        "unit_index": 1,
+        "units_in_enclosing_box": 36
+      },
+      "torus": {
+        "annulus_area": "4*pi*n",
+        "base_term": 1.0397207708399179,
+        "local_norms_and_values": {
+          "2": [
+            2,
+            "4/3"
+          ],
+          "3": [
+            9,
+            "81/80"
+          ],
+          "5": [
+            25,
+            "625/624"
+          ]
+        },
+        "positive_max": [
+          8,
+          1.418763295747528
+        ],
+        "signed_max": [
+          -1,
+          14,
+          1.5614362333872462
+        ],
+        "signed_max_radical": 2.9115229477415094,
+        "unit_height": 0.44068679350977147
+      }
+    },
+    "timing_seconds": {
+      "full_wall": 2.251774,
+      "probe_checkpoint_wall": 0.209167,
+      "partial_resume_wall": 2.167097,
+      "complete_resume_wall": 0.203114,
+      "stages": {
+        "analytic": 1.538815,
+        "characters": 0.031214,
+        "elliptic": 0.277882,
+        "probe": 0.011704,
+        "quintic": 0.102375,
+        "torus": 0.001608
+      }
+    },
+    "exit_code": 0,
+    "fresh_and_resumed_results_equal": true,
+    "scope": "Independent computations from the equations and order presentations. The finite unit-index check is exhaustive. Periods, central values and critical-line brackets are numerical. No candidate-supplied program or source outside the seven submissions was used as evidence."
+  }
+}
