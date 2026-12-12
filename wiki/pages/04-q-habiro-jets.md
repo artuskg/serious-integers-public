@@ -85,3 +85,9 @@ See also [02-hard-filters-refuted.md](02-hard-filters-refuted.md) · [05-bounded
 ## A Hecke comparison for the Frey newform
 
 [computed] The full integral Hecke order distinguishes two sources of congruence in the Frey examples. At $N=510$, the old projection and the restriction to new homology give $128=32\cdot4$, whereas the Brandt filtration splits it as $16\cdot4\cdot2$. Individual newform orbits account for $41,5,7,59$ and the $2^8$ pair denominator at the larger levels. These are integral congruence and period data against which a proposed newform construction can be compared. [Pairing and saturation](../../wiki/pages/10-verified-building-blocks.md#b379-old-level-and-newspace-factors-of-the-frey-congruence-index) · [Orbits and Néron area](../../wiki/pages/10-verified-building-blocks.md#b389-squarefree-frey-congruences-and-the-symmetric-square-period)
+
+## An analytic jet test with a different normalization
+
+[derived] The R-J jet is a truncated Taylor convolution at $s=2$ with scale $\lceil\sqrt n\rceil$, not a cyclotomic interpolation imposed at finite primes. For entire inputs the fixed fractional $n\log n$ saving is a quantitative zero-separation requirement. Generic vertical shifts do not prove it at shift zero. [B472](../../wiki/pages/10-verified-building-blocks.md#b472-the-power-saving-required-by-scaled-bézout-jets) · [B492](../../wiki/pages/10-verified-building-blocks.md#b492-twin-a-on-what-survives-descent)
+
+[derived] As a sign check take $f=1-z$ and $H=1,f,f^2$ in order. For $g=H/f$ the limiting pairs (two-column, single-column) are $(0,1),(0,0),(1,0)$. Removing a denominator from only the columns, not the target, would lose the equal-order control. [B490](../../wiki/pages/10-verified-building-blocks.md#b490-meromorphic-r-j-distinguishes-excess-zeros-from-poles) · [Three polynomial controls](../../attacks/wave-20/astra63_w20_spar3_tilted_41959_weil_converse_and_rj_crossing.md#L161-L177)
