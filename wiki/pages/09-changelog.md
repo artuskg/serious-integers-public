@@ -539,3 +539,55 @@
 ### Verification of v22
 
 [read] This pass checks the pinned inputs, exact archive and ledger bytes, canonical evidence tags and internal links, and the privacy pattern across the 31 edited files and 32 destinations. The lightweight check runs after lock release. No Lean build, mathematical replay or public export is part of this curator pass. [Wiki validator](../../wiki/tools/validate_wiki.py) · *Ledger rows* *(private archive)*
+
+## Pass v23 · 12 December 2026
+
+[computed] Source pin `594a818c3428919060a552fdefd90b54c8a5b1da`. Lock timestamp for ledger rows `2026-12-12T17:05:59+07:00`. Integrated exactly 15 pinned submissions as **B496–B519**, with ledger rows **240–254**. The pinned archive alias `wiki/archive` resolves to `wiki/archive_inbox`. Both ledger aliases resolve to `wiki/ledger/merge_log.jsonl`. [Pinned cohort custody](../../wiki/PROTOCOL.md)
+
+[computed] The complete 254-row ledger is **186,059 bytes**, SHA-256 `53e2953ee63c44ab0dbd753191f986a3985ccfd2558cd39375fa7920d527e067`. Its exact 177,333-byte prefix (rows 1–239), SHA-256 `ea37280f80a856b6d3b240e9d5533c8a1a3a5e303261db1611f59890ef19b2f4`, and all 239 previous archive blobs match `594a818`. The 15-row append is **8,726 bytes**, SHA-256 `e298f807c5d0fb8ebecceefe195f1d4442a20342eda4e9b29b9637c705337ee0`. The archive and JSONL row hashes below are ordinary SHA-256, with the LF included for each row. *Append-only ledger* *(private archive)*
+
+[read] **Gate C: 0/6. Research Leverage: HIGH.** The 41-file minimum basis remains 21 qualitative and 28 exact. The all-rank Vojta implication and adaptive sparse real exponent remain pending Opus 5.5 audit. The independent Lean record remains 96/96 modules, 123,612 lines and 18,096 stored declarations with its existing specification qualifications. [Status](../../STATUS.md) · [Strength ledger](../../STRENGTH_LEDGER.md)
+
+### Files moved in v23
+
+| Index | Pinned entry moved from `wiki/inbox/` | Blocks | Archive SHA-256 | JSONL row SHA-256 |
+|---:|---|---|---|---|
+| 240 | [computed] *Archived entry* *(private archive)* | [B496](../../wiki/pages/10-verified-building-blocks.md#b496-bmy-degree-costs-and-the-rank-five-vojta-proposal) | `c544cf3a4eeaee1a4543c38fd8200806e388f7aea984cf7244da5c0f57d29b49` | `53abeaed99f57a2232785f4b40ba0c55ee7a2413b3c4e227ac3ff6c3b1e15332` |
+| 241 | [computed] *Archived entry* *(private archive)* | [B497](../../wiki/pages/10-verified-building-blocks.md#b497-real-separation-on-a-longer-prefix), [B498](../../wiki/pages/10-verified-building-blocks.md#b498-why-real-proximity-leaves-an-integral-lifting-problem) | `4e8b5a529ea1dbba290d4e44324fa99af8cde5c84f1daf6f152124fa157e63d6` | `1f44f823387253025525563094a0fc5961c27d14365798fe6fc53591902b5e27` |
+| 242 | [computed] *Archived entry* *(private archive)* | [B499](../../wiki/pages/10-verified-building-blocks.md#b499-opus-audit-a-of-w19-6p3-and-the-frontier-15-and-sol-deductions) | `3e5ad5e24ea3efb809402b1bc2a157e9c3877c6aca526bb5f072bb16e854e575` | `d5f8bce499ab708c127ed5cb694ffb2102a128f437f522127b4915d323a675a8` |
+| 243 | [computed] *Archived entry* *(private archive)* | [B500](../../wiki/pages/10-verified-building-blocks.md#b500-opus-audit-b-of-twin-a-r-w-degree-four-r-j-and-voronoï) | `86aaf008791ed11ae6e9a2c12114e289f7345fa906127aea6031266c27616f4a` | `6f35ade002d22a1173df38e9032b94ca82329b47e22529fa2da93ce3fa8d0f7b` |
+| 244 | [computed] *Archived entry* *(private archive)* | [B501](../../wiki/pages/10-verified-building-blocks.md#b501-bookers-fixed-twist-pole-dichotomy-and-ideal-count-costs) | `8ce93e7747951f451b86f27553815b2eaf3c2f287c824263f204bfdbd100e49b` | `78dca842a46e0de9448a66565276af6d2dfe7643a1d6d03bee43adde798c005b` |
+| 245 | [computed] *Archived entry* *(private archive)* | [B502](../../wiki/pages/10-verified-building-blocks.md#b502-étale-prym-obstruction-and-a-degree-16-averaging-obstruction), [B503](../../wiki/pages/10-verified-building-blocks.md#b503-bmy-correspondence-costs-and-the-pending-all-rank-subspace-edge) | `93dba232e52657bd8a7e1cbfe7002af152b72bedc657839d09cb7dc6948378e5` | `7b60c1a040ec819e3e59cda7ed8462a7de3b90f004112ecf3542a2cc55b180db` |
+| 246 | [computed] *Archived entry* *(private archive)* | [B504](../../wiki/pages/10-verified-building-blocks.md#b504-adaptive-sparse-real-separation-at-exponent-two), [B505](../../wiki/pages/10-verified-building-blocks.md#b505-all-cusps-polar-functionals-operators-and-phases) | `fdb621f45926fea1fc05afbd001153ef94214a1b87cb70db885b9abc8867b702` | `86b7396acd2a0ef882ec208ebeafa038f936d0122c828c61adf05f65aa643521` |
+| 247 | [computed] *Archived entry* *(private archive)* | [B506](../../wiki/pages/10-verified-building-blocks.md#b506-a-single-fixed-genus-two-receiver-for-qualitative-abc), [B507](../../wiki/pages/10-verified-building-blocks.md#b507-a-power-saving-fixed-quartic-slice-and-its-search-champion), [B508](../../wiki/pages/10-verified-building-blocks.md#b508-h4-mode-1-support-statistic-erratum) | `99cca164f5d2d20482828becc6a900c8273464c97c50d7f89300a07528c2aefb` | `eea87473f16f25e60c98391ea45e5fbcf99d0be092f9ef4e8e53dca7a303f79b` |
+| 248 | [computed] *Archived entry* *(private archive)* | [B509](../../wiki/pages/10-verified-building-blocks.md#b509-big2-cyclotomic-descent-and-finite-coherence), [B510](../../wiki/pages/10-verified-building-blocks.md#b510-big2-formal-euler-chain-and-the-virtual-41959-pole) | `39373b5033e3f8f3bb9d98760cd344d39faf4a22304337fbedefed298ea1d88e` | `c3034ff9c86b11d7feca8c1bd292710d85e55f9f8bfd45cbd591db0997b2b196` |
+| 249 | [computed] *Archived entry* *(private archive)* | [B511](../../wiki/pages/10-verified-building-blocks.md#b511-big1-localized-frobenius-carrier-iff-theorem), [B512](../../wiki/pages/10-verified-building-blocks.md#b512-big1-frey-orders-spin-lift-and-rational-points) | `9627f4653a58222cabd056df9b3947b32c2c93bc714505a32cb35d83ef623dc6` | `3f363efa8f7eccf78c828fcc2440e43929a23663d9278f72f622bb1fc02b36ed` |
+| 250 | [computed] *Archived entry* *(private archive)* | [B513](../../wiki/pages/10-verified-building-blocks.md#b513-one-cusp-eta-spanning-fails-unconditionally), [B514](../../wiki/pages/10-verified-building-blocks.md#b514-frobenius-kernel-and-weight-one-polar-data) | `ad8f1772d43d37597bd1b679573318267e91e07b3757c0b9c59d1fe7d8ab51f6` | `84db81db0f889cdfef9236c6f5802cdf86425309c41cee69fa963120ae3daf15` |
+| 251 | [computed] *Archived entry* *(private archive)* | [B515](../../wiki/pages/10-verified-building-blocks.md#b515-unmatched-pole-excesses-and-the-laguerre-phase-barrier), [B516](../../wiki/pages/10-verified-building-blocks.md#b516-all-powers-two-step-ideal-class-obstruction) | `27f0d163187b113767360842109854c116febc90a614690ebfaf1d1a127b4a6b` | `c99a76b946b67a3bdcd170fd2d52b23ef8b34f88714ad76e38623b4c2c3492f4` |
+| 252 | [computed] *Archived entry* *(private archive)* | [B517](../../wiki/pages/10-verified-building-blocks.md#b517-big5-booker-mass-sharpening-and-41959-calibrations) | `baf994b6e6645f6c57877aff551138926bb8dd69718aac1a49b2eab7455a34ac` | `3671239143f2b1c675509ae9f3830a07b95b69f52f5f6c13baee17791c128aef` |
+| 253 | [computed] *Archived entry* *(private archive)* | [B518](../../wiki/pages/10-verified-building-blocks.md#b518-big4-unrestricted-all-cusps-row-divisibility) | `4cd92558782afbbd178864b91657737746c57abb1d21faee5cd5f60a8dd85ac9` | `4d3f21c84cc511aadb368e3a4014faa7512db2ca6d59b5efa9c2b9e1b9ff2f2c` |
+| 254 | [computed] *Archived entry* *(private archive)* | [B519](../../wiki/pages/10-verified-building-blocks.md#b519-fable-audits-the-bmy-lift-and-all-height-radical-census) | `e5b538f5be98feafe9221473f04420c23c1c9db4a3fc5b913ac6b84c8b2a9970` | `f1ca3c266743e67ff1c7ef5526dc48b0a5683a8a86c95c1779edcf67a42a94d3` |
+
+### Files edited in v23
+
+[read] The v23 file inventory follows the curation register. [Protocol](../../wiki/PROTOCOL.md)
+- [STATUS.md](../../STATUS.md)
+- [STRENGTH_LEDGER.md](../../STRENGTH_LEDGER.md)
+- [calibration/ATLAS.md](../../calibration/ATLAS.md)
+- [wiki/INDEX.md](../INDEX.md)
+- *wiki/ledger/merge_log.jsonl* *(private archive)*
+- [wiki/pages/00-executive-synthesis.md](00-executive-synthesis.md)
+- [wiki/pages/01-dependency-graph.md](01-dependency-graph.md)
+- [wiki/pages/01-executive-summary.md](01-executive-summary.md)
+- [wiki/pages/02-hard-filters-refuted.md](02-hard-filters-refuted.md)
+- [wiki/pages/03-diophantine-engine.md](03-diophantine-engine.md)
+- [wiki/pages/05-abc-szpiro-vojta.md](05-abc-szpiro-vojta.md)
+- [wiki/pages/05-bounded-relations-log.md](05-bounded-relations-log.md)
+- [wiki/pages/05-geometric-engine.md](05-geometric-engine.md)
+- [wiki/pages/07-artin-and-converse.md](07-artin-and-converse.md)
+- [wiki/pages/07-open-problems-and-chasms.md](07-open-problems-and-chasms.md)
+- [wiki/pages/09-changelog.md](09-changelog.md)
+- [wiki/pages/09-open-problems-queue.md](09-open-problems-queue.md)
+- [wiki/pages/10-verified-building-blocks.md](10-verified-building-blocks.md)
+- [wiki/pages/11-spec-tests-and-proof-attacks.md](11-spec-tests-and-proof-attacks.md)
+- [wiki/pages/12-stage-b-plan-review.md](12-stage-b-plan-review.md)
