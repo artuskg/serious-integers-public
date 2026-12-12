@@ -1,0 +1,27 @@
+222e paired short indices [1, 2, 2, 1, 1, 1, 2]
+degree 21 mark discriminant, 10 rational double roots, 4095 parity tests; low 337^2 fully absorbed
+contact degrees [1, 4, 16, 64] floor cases 13056 quartics 20
+credit, auxiliary loss, complete [48234375, 121] [[4, 1, True], [2, 1, True], [1, 1, True], [1, 1, False]]
+credit, auxiliary loss, complete [48384, 15625] [[5, 1, True], [1, 1, True], [1, 1, True], [1, 337, False]]
+credit, auxiliary loss, complete [32761, 7] [[2, 1, True], [3, 9, True], [1, 27, True], [1, 27, False]]
+credit, auxiliary loss, complete [4374, 1] [[1, 1, True], [1, 1, True], [1, 1, True], [1, 1, True]]
+million-term prefix 1048576 flips 670 same max / min [-125035936, -125035935] [116508140, 116508141]
+cut1 [[432294505, 432294506], [421484286, 421484287], [10810219, 10810220]]
+cut2 [[59492941, 59492942], [176154231, 176154232], [-116661290, -116661289]]
+cut3 [[410713910, 410713911], [127167100, 127167101], [283546810, 283546811]]
+squarefree [[101508397, 101508398], [274501873, 274501874], [-172993476, -172993475]]
+oddsf [[43854725, 43854726], [153657064, 153657065], [-109802340, -109802339]]
+flip [[5530719606, 5530719607], [421484286, 421484287], [5109235320, 5109235321]]
+shell1 [[408, 409], [4523341, 4523342], [-4522933, -4522932]]
+shell2 [[61523, 61524], [1409397, 1409398], [-1347874, -1347873]]
+shell [[67287, 67288], [5932738, 5932739], [-5865452, -5865451]]
+cup, (dimension,path) x2, (labels,height,index,response) ['2130n', 1447680, [20, 10], [19, 2], {'sym': [2416, 1, 98021, 1447680], 'half': [3080, 2, 98252, 1447680], 'split': [3488, 1, 98252, 1447680], 'sum': [2952, 2, 98252, 1447680]}]
+cup, (dimension,path) x2, (labels,height,index,response) ['1290h', 1068480, [14, 6], [10, 9], {'sym': [3136, 1, 46102, 1068480], 'half': [4608, 1, 46322, 1068480]}]
+cup, (dimension,path) x2, (labels,height,index,response) ['1218h', 120960, [15, 3], [10, 2], {'sym': [656, 1, 40807, 120960], 'half': [648, 1, 40807, 120960]}]
+cup, (dimension,path) x2, (labels,height,index,response) ['1110c', 49280, [9, 12], [10, 3], {'sym': [320, 1, 35226, 49280], 'half': [392, 1, 35929, 49280]}]
+cup, (dimension,path) x2, (labels,height,index,response) ['222e', 2484, [8, 2], [1, 3], {'sym': [120, 1, 2645, 4968], 'half': [64, 1, 2645, 2484], 'split': [60, 1, 2645, 2484]}]
+selectors_r2.json ae834ebe74cc7b43c03d9e94027963e6597f0d9db04233be4ea0de935b0c4008
+cofactors_r2.json 53765ac7e6a15c0de7fedfa5b377a82cf5239c7139e363549b1ba08e51f09bff
+contacts_r2.json 4a9d237cbbce5e122965bde3ee7e60a6df895a7f0d551bc10f84a7edf9658a99
+scripts/verify_r2.py de4a06e0ffd68b8ac9b2b47c27b318528eda573600f029897b8e71bac47ac6e9
+PASS; mutations rejected 30 degree,sign,dimension price,width,height,coset,duplicate,2130-split,sibling-matrix,target-matrix,collision-cost,collision-root,wrong-tree,extra prime,G1,threshold,complement,partial,quartic,wrong dilation,speed,variance,flips,same_max,same_min,shell_cross,interactions,oddsf,flip,cut1

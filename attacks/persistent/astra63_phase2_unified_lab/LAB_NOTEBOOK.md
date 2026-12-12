@@ -265,3 +265,99 @@ For r=b²/H², |y|=4√(r(1−r)); its eighth root absorbs **all** of L(r)=1+log
 **R.** Beat n^(−2δ) in the liminf for the deterministic squared signed test. Geometrically, bound the explicit excess product over the squarefree branch form. Modularly, pass from the tested centres to uniform sparse lift bounds.
 
 **P.** Freeze the finite certificates, complete proofs and adversarial replay. Keep the entire power loss visible.
+
+## R2.9 — late discovery: saturation is a maximum over branches, not a sum of deficits
+
+**H.** Pass from (7) to the exact rational scalar of the differential numerator at every power. Retain all branches by proving full specialization degree first. For $z_i=1-u_i^4$, its quadratic norm equals $-64z_{i-1}(1-z_{i-1})/(1-2z_{i-1})^4$. A nonsquare ac starts an induction excluding both signs as squares. For ac square use the first-field square-area obstruction, then the same induction. Thus every step and the final quartic have full degree, including the cases not covered by a single odd valuation.
+
+**S.** For a mark of order l priced by d the zero child has minimal corrected order plus different $K-l+1+(l-\gcd(l,d))/d$, K the sum of all contact orders at p. The pole child costs no more. Thus the true defect is a **maximum** of $l-1-(l-\gcd(l,d))/d$. At $m=2^{n+1}$ all odd fractions are integral after scaling. At 2 for odd $k=v_2(ac)$ every radical has odd pre-extraction order in its current field, giving normalized different $n+3-1/2^{n+2}$ exactly. At depth four the product G₀G₁G₂ has odd discriminant factors $3^{20}7^8 17^8 337^{12}2129^8$. Ten rational multiple residual roots occur at the last two primes. The low control $-48384/15625$ reduces to −155 modulo 337, a double root of G₂ with total order two: two separate first-order contacts, so the saturated denominator is $337^2$, not 337. This **removes** the tentative 337 penalty in R2.6 on the saturated line, without changing the safe (7) ledger.
+
+**M.** The safe W loses at collisions, even at odd tame primes. Over a larger ambient field extra ramification may improve denominators; exactness is asserted in the given coordinate field only. The first discriminant pilot accidentally treated the sign −1 as a modulus. Adding the sharp test initially left an early main call; the integrated pass moves the call after all definitions. The separate uniformizer pilot needed an unshadowed polynomial variable.
+
+**R.** Charge only the largest one-branch defect in the field comparison. Study whether it can be dominated jointly with the original squarefree defect. This is still a global point-height problem.
+
+**P.** Promote the collision and dyadic rules to the main theorem, not a footnote. Keep both the uniform witness and the exact line normalization.
+
+## R2.10 — stronger decoy transfer, decisive local replay and handoff
+
+**H.** Prove the moving rough squarefree filter still detects all late central flips, not just the original observable. Check wild exponents via an independent local generator: a Bézout power of the fourth-root coordinate is an Eisenstein uniformizer when k is odd.
+
+**S.** Cutting convolutions at log³ n separates a unique large summand from a superpolynomially small middle. On the scaled disk the sieve multiplier extends an additional constant/log Y and costs only powers of log Y, so it transports the full-index log law. The independently built local polynomials through degree 64 give power-one exponents 7,7,7,8 for the matched high input and 6,7,7,8 for the anti-dyadic one. The final optimized standalone replay passed: 30 rejected mutations, both relevant endomorphisms at each level, 13,056 floor checks, 4,095 collision parity checks, the exact prefix reaccumulation. Separate uniformizer replay rejected its wrong-wild-bit mutation. The frozen artifacts retain their original ordinary hashes.
+
+**M.** The anti-dyadic conductor comparison, the two-point shift, tilted complement, characteristic-p, virtual, central-flip and patched-prefix controls do not prove the global estimates. The cofactor prefix is not the full order-12 observable. The least saturated rational-line vector need not be an unrestricted shortest vector. Positive search certificates do not control universal covering radii.
+
+**R.** Focus next on (10b) with one maximal branch defect, on sparse terminal radii in (5), and on deterministic rough squarefree cofactor decorrelation (17). No universal anchor closed.
+
+**P.** Round 2 packaged. Prefer a fresh independent proof check of B3′ and B8 over repetition of the finite pilots. Worker resumption shards retained. No unattended work required.
+
+## R3.0 — outcome / constraints / verification loop opened
+
+**H (outcome).** Three falsifiable tests: does the negative-coordinate contact rule gain again over the post-power eighth line? Can one round every dyadically eligible lift over a small sign core, then find primitive ternary rows beyond 2130? Does balancing remove the signed doublet obstruction, or only the auxiliary odd symmetric powers?
+
+**S (constraints).** Read the transfer, fibres, support and split-orientation notes; the small-core and balanced-decoy study; the two-prime discrepancy study; and the Adams and covolume arguments. Distinguish negative and split parameters, actual and virtual doublets, primitive and multiple responses, and the calibrated ray versus the finite prefix. Only the designated worker runs searches and replays. Reports and replay programs of both earlier rounds remain frozen.
+
+**M (verification).** A terminal-field comparison alone does not preserve a prescribed line. A decrease of the moving filter's first-prime count is not a cofactor bound. A primitive sign certificate can become imprimitive after Walsh averaging. Check all three before promoting any result.
+
+**R.** Isolate the genuinely moving prime loss; replace wide adjacent norms by orthogonal conditional errors; determine the two opposite spin responses under balancing.
+
+**P.** Use exact residue tests, independent symbol reconstruction, and a new extended signed prefix. Keep Gate C at 0/6.
+
+## R3.1 — pilot: hard levels and exceptional residues
+
+**H (outcome).** Require response exactly m on all cusp labels, height one, total count at most the specified cap. Try the previous pursuit without extending the prime matrices at all. Test whether depth-four internal coincidences are even accessible with a sixteenth power denominator.
+
+**S (constraints / verification).** The worker's elldata and absolute cups give 2730k, 2310o, 3570m and 3570b. Signs give slice responses 13440, 1440, 900, 6720 and T=32. Search using just primes up to sign Sturm found 66, 38, 33, 65 signed indices, respectively, all ternary. A rational 2-torsion root query initially used a missing function; factoring the cubic gives the full split models explicitly. Prime data for the 41959 lift extended in seven disjoint worker shards through 2^23. At the negative sixteenth-power parameter only the shared −1 at 337 is accessible among multiple roots. At the negative seventh-power parameter only the internal 212 at 2129 is accessible.
+
+**M.** The sign successes here involve no nontrivial dyadic repair; they cannot test a worst-case full lattice by themselves. 3570b is an additional rational elliptic control, not labelled Frey. A measurement of all powers at fixed exceptional primes must not imply an uncontrolled prime has multiplicity one.
+
+**R.** Prove a joint bound for fixed-prime losses including the original radical with an explicit remaining moving budget, and an actual whole-kernel bound on these sign supports.
+
+**P.** Retain all four pilots pending exact replay. Separate the post-power and collision savings prime by prime.
+
+## R3.2 — charging fixed primes jointly, rather than discarding collisions
+
+**H (outcome).** Keep the archimedean pair a,b in the p-adic subspace theorem. At each fixed prime charge the largest contact of the squarefree homogeneous product. The simultaneous S part should cost at most $ab c^{o(1)}$, irrespective of how many factors meet modulo a small prime.
+
+**S (constraints / verification).** Distinct projective factors have bounded common valuation on primitive pairs. Choose a closest algebraic linear factor and a transverse unit locally. The two-form product is then bounded above by a fixed multiple of the reciprocal S part. With the infinite pair, the subspace theorem leaves only finitely many primitive exceptions. Off-S repeated charges are $p^{l-1-(l-\gcd(l,d))/d}$. Price all fixed primes at $1-1/D$ per order, including 2. Cancelling the exact baseline gives $c^{-3/D} b^{1/D}$ times off-S losses up to subpower. On $(1,2^k-1,2^k)$ the dyadic cost saturates the weakest exponent after dividing off the moving factor.
+
+**M.** This does not allow S to grow. A fixed p is not uniformly negligible on its own: one needs the charge jointly with the original radical. Rational split coordinates require a different base. For $B=r^8$ the product $(r^{16}+16)(r^{16}-16)$ is squarefree as a polynomial; its fixed-prime part is at most $r^{1+o(1)}$. This leaves explicit latitude for mobile loss on the two-branch minimum.
+
+**R.** Prove an independent moving-prime inequality with this latitude, or partition by the largest prime with a repeated contact. Test the two-branch ratio and confirm where the strict eighth-power gain already exhausts the old line.
+
+**P.** Pursue a large-square divisor isolation on integer parameters.
+
+## R3.3 — amplification by deliberately asymmetric local deletion
+
+**H (outcome).** Replace the log-squared cutoff in the genuine critical test by $Y$ nearly quadratic in n. A plain deletion need not have an inverse of polynomial size. Instead append a trace-selective collar, fixed without knowing any pole or coefficient sign sum.
+
+**S (constraints / verification).** Both degree-two traces equal +1 and −1 on two positive-density classes. The ordinary truncated first moment is little-oh of $\sqrt Y/\log Y$ by fixed-field prime density. In a collar $Y<p\le hY$ the selected moment is proportional to $\Re(Y^{-it}(h^{1/2-it}-1)/(1/2-it))$. For h=2,4 these two complex directions span unless $t\log 2$ is a multiple of π. Add 3,9 to avoid that resonance, and allow either class. At t=0 a single negative collar works. For $Y\asymp n^2/\log^2 n$, logarithmic derivatives at a boundary pole cost $o(n^j)$ and the outer contour moves by $1/\log n$.
+
+**M.** A single dyadic collar has a genuine resonance. The multiplier is not fixed, and the selected prime labels must be taken before testing the signed coefficients. The balanced relabeling flips neither trace-one class but forces opposite first-power contributions in the two doublets. Its analytic product can therefore miss a large signed signal.
+
+**R.** Establish the eight-filter dichotomy and carry it through a deterministic full-index comparison; check whether Fourier recovery for the two-prime test survives deleting the very modulus being measured.
+
+**P.** Replace chasing a trend in the raw cross term by explicit sign changes and ray-dependent exclusion tests. Keep the finite prefix separate from the asymptotic proof.
+
+## R3.4 — the dyadic saving was not a rounding bit
+
+**H (outcome).** Initially predicted successive unit-Kummer differents of one for all ramified first steps at k=4. Test the square class before claiming exactness.
+
+**S (constraints / verification).** At $a=16$, $b$ odd, $\theta^2=-c$, the first two radicals are $\theta,\sqrt{-2b\theta}$. At $b\equiv1\bmod4$ put $\pi=1+\theta$ and $U=-2b\theta/\pi^2$. If $b\equiv1\bmod8$, then $U/\theta^2\equiv1\pmod4$, so step two is unramified or split. At $b\equiv5\bmod8$, the order of $U-1$ in the quadratic field is three. Normalized increments are 1, 1/2, then 1 thereafter. Direct 2-maximal discriminants at depth two for every odd b through 79 gave 54,62,56,62 by b modulo eight. Forward eliminants through depth three give the twelve values in `branches_r3.json`.
+
+**M.** The initial all-ramified prediction missed cancellation in $2/\pi^2$. A depth-four direct discriminant pilot overflowed its initial GP stack. The receipt uses degrees 8,16,32, not a claim of an independent degree-64 integral-basis calculation. The paper induction continues. At depth two the published eighth witness spent *none* of the wild different. It can be divided by exactly $2^{27},2^{28},2^{31}$ according to case, with no second copy of the odd-prime saving.
+
+**R.** After fixed-prime elimination only moving repeated factors remain. On the positive split orientation the exact minimum is already saturated at two; the negative-coordinate saving cannot be imposed there.
+
+**P.** Establish and tabulate the exact k=4 induction. Use a square-divisor window to isolate a large-prime bottleneck for the split eighth powers.
+
+## R3.5 — real sign geometry, an imprimitive control and the finite rays
+
+**H (outcome).** Merge the adjacent right inverses with leverage deletion. Test a genuinely dyadic class as well as the requested levels. Assess the true moving rough cutoff, not odd-squarefree alone.
+
+**S (constraints / verification).** At 2534e, the sign primitive produces $2m$. Siblings 2534a and 2534i were parity eligible on the sign prefix; 2534b and 2534h were not. A joint pursuit at 2534a and low-band solve gave a 178-term height-two vector, 712 cusp labels at m. The exact sign-core calculation at 2730k removes 19 columns from 99, all leverages below 0.238, terminal orthogonal row energy below 69.409. First GP core pilot used a reserved function name; renamed it before replay. Sampled rays at orders 12–14 through $2^{23}$ all had positive cross at the actual log-squared cutoff. At order 14 the higher cutoff gives a negative cross, changing back to positive for every negative trace-one collar. The paired finite decoy used 4,522 disjoint pairs. It preserves the diagonal but has an enormous positive cross.
+
+**M.** Finite pairing does not implement the asymptotic progression staircase. No claim that ternary fails at 2534. The nontrivial correction at 2534e is not needed at 2730k. Repeated-cutoff recovery of additive twists loses the q-divisible terms unless explicitly restored.
+
+**R.** Replace a whole support estimate by terminal Gram–Schmidt row energy or projected volumes. For twists, restore the small Euler factors *inside* the analytic coefficient extractor, before comparing either orientation.
+
+**P.** Include independent full matrix and extended prime replay, mutation tests and precise signed conditions. Retain both raw and rough statements.
