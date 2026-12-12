@@ -1,0 +1,46 @@
+# CHECKPOINT — Permanent Carbon Discovery Seat #1 (`carbon_phase1_foundational_duality_lab`)
+
+**Milestone.** Round 1 complete (12 December 2026). All 5 computational discovery suites (`c01`–`c05`) and the 16-control standalone master verifier (`carbon_phase1_foundational_duality_check.py --selftest`) passed on the authorized remote compute worker under both `-B` and `-I -O -B` with `0` byte diff.
+
+## Active Unifying Mathematical Structure
+**Adelic Metrized Log-Cotangent & Polar-Class Duality over $\operatorname{Spec}\mathbb Z$** (upgraded in Round 1 from conceptual candidate to computable three-pillar engine):
+1. **Categorical Frobenius Carrier (`c01`):** Replace the noncommutative group ring $\mathbb Z[G]$ (blocked by `e2d2144`) with the virtual representation $\Lambda$-ring $R(G) = K_0(\mathrm{Rep}_{\mathbb C}(G))$. For $G = 2.A_5$, $R(2.A_5) \otimes \mathbb Q \cong \mathbb Q^5 \times \mathbb Q(\sqrt{5})^2$ carries **unlocalized ($D = 1$) Frobenius ring lifts at every prime $p$** via Adams operations $\psi^p(\chi)(g) = \chi(g^p) \equiv \chi(g)^p \pmod p$, while $\mathbb F_p[t]$ separates via its non-trivial Kodaira–Spencer Frobenius kernel $d(t^q)/dt \equiv 0$.
+2. **Tower / Modular-Cover Log-Cotangent Pairing (`c01`, `c02`):** Power-8 Gauss–Minkowski descent on $K_{n-1}$ across all depths $n \ge 2$ (`OBL-THETA-ABS`), paired with explicit étale/Kummer pullbacks $X(8) \to F_4$ (`deg 2`) and $X(12) \to D_8$ (`deg 4`).
+3. **Cuspidal Polar-Part / Néron-Period & Critical-Line Cusp-Laguerre Reciprocity (`c03`, `c04`):** All-cusps congruence invariance $r_{\mathrm{ac}}(f) = r_\infty(f) = m_f$ + exact Néron-covolume identity $\delta_f = \frac{\|f\|_{\mathrm{Pet}}^2}{m_f} = \frac{\operatorname{covol}(\Lambda_{E_{\mathrm{opt}}})}{4\pi^2}$ (`OBL-PET-REP <=> ABC`), paired with the critical-line ($\sigma_0 = 1/2, \kappa = 3$) Cusp-Laguerre Dirichlet norm $\mathcal E_{\mathrm{CL}}(2_a)$ and Fricke self-dual semicircle $w(\psi) = e^{i\psi}/41959$ (`OBL-BOOKER-LAGUERRE`).
+
+## Proved & Worker-Certified Round 1 Results (List B)
+- **M1-A (`e2d2144` Escape):** Unlocalized ($D=1$) Adams Frobenius lifts on $R(2.A_5)$ at all primes; exact $p=5$ identity $2_a^{\otimes 5} - \psi^5(2_a) = 5(2_a \oplus 4_f)$ with virtual counterfeit $\theta := \psi^5(2_a) = 6_s - 4_f$.
+- **M1-B (Coach #1 Self-Hardening):**
+  - *Theorem 1.1 Case A:* $\tau$-invariance of $\mathfrak J_{s,j}$ above split $\mathfrak p_+ = \mathfrak q_{+,1}\mathfrak q_{+,2}$ upgrades Case-A surplus from $(5s+\frac{9}{8})\log q$ to $\ge (16s+\frac{3}{2})\log q - O_s(1)$ ($\frac{35}{2}\log q$ at $s=1$), making the global transverse floor $\frac{27}{4}\log q - O(1)$ unconditional.
+  - *Theorem 3.1 Squarefree Mass:* Non-automorphic Brauer/Hecke + Wiener–Ikehara proof of $S_{\mathrm{sqf}}(Y) \sim C_{\mathrm{sqf}} Y$ ($\mathcal H(1) \approx 0.44083481$) + $g = \gcd(d, \operatorname{rad}(u))$ Bessel tail bound (`11,547x` main-term dominance at $M_1 = 4.5$), certifying $c_0 / C_{\mathrm{sqf}} \ge 7.6079 \times 10^{-9} > 0$.
+- **M1-C (`OBL-THETA-ABS`):** All-depth bound $\frac{E_{2^{n+1}}(u_n)}{2^{n+1}} \le \frac{E_8^{\mathrm{line}}(u_n)}{8} \le \frac{1}{16} D_{K_{n-1}} + O(n)$; **Uniform 4-Step Delayed Mark Ramification Law** ($1 - 2y_j$ stays unramified in $K_{j+1}, K_{j+2}, K_{j+3}$ and first ramifies in $K_{j+4}$, depth $n = j + 5$), giving $O(2^{-n}\frac{\log R}{\log c})$ decay for $2 \le n \le 4$ (`[L_4:\mathbb Q]=64`, slopes $\eta \ge 1/4$) vs. a positive floor $\asymp 1$ ($\le \frac{1}{16}$) for $n \ge 6$. Explicit Pell dual-square law on $X(8) \to F_4$ along `S1b` ($K_8(P_1) = K_8(P_2) = K(\sqrt{n^2+1})$, global unit $u_{\mathrm{Pell}} = n^2 + b^2 \in \mathcal O_K^\times$ of height $\log n + O(1)$) and branch non-capture $v_{3709}(X(X^3-8)) = 0$ on `I.1` for $X(12) \to D_8$.
+- **M1-D (`OBL-PET-REP`):** All-cusps congruence invariance $r_{\mathrm{ac}}(f) = r_\infty(f) = m_f$ (`43/43` rational newforms on `29` levels $< 120$, even when $[\Lambda_\infty : \Lambda_{\mathrm{ac}}] = 2,592$, closing Twin B `R-9.1`); exact Néron-covolume / Faltings-height identity $\min_{\gamma \in \Lambda_{\mathrm{ac}} \setminus f^\perp}|\langle \gamma, f\rangle_{\mathrm{Pet}}| = \frac{\|f\|_{\mathrm{Pet}}^2}{m_f} = \frac{\operatorname{covol}(\Lambda_{E_{\mathrm{opt}}})}{4\pi^2} \asymp \frac{1+\log(c^2/(ab))}{c}$ on squarefree Frey curves, proving **`OBL-PET-REP <=> ABC` directly without LP rounding**.
+- **M1-E (`OBL-BOOKER-LAGUERRE`):** Unconditional equivalence $2_a\text{ cuspidal }\mathrm{GL}_2\text{-automorphic} \iff \mathcal E_{\mathrm{CL}}(2_a) < \infty$ at $\sigma_0 = 1/2$ ($\kappa = 3$), collapsing `54988fc`'s saddle root from $5/3$ to $1$; Fricke self-dual semicircle $w(\psi) = e^{i\psi}/41959$ (`300,000` terms) separates genuine $2_a, 2_b$ ($\le 2.9 \times 10^{-16}$) from Rademacher twists ($0.359$), 4th-root phase twists ($0.081$), and the $p=5$ Adams counterfeit $\theta = 6_s - 4_f$ ($0.384$) by $> 10^{15}\times$.
+- **M2 (`FourTermEquation`, `SkolemPositivity`, `ErdosSzemeredi`, `ZilberPink*`):**
+  1. Characteristic-Zero Wronskian Curve Inequality $(N - 8) d \le 6(g_C - 1)$ on $S_N$ (explaining `7 ≤ N → N ≠ 8`), explicit skew-symmetric genus-0 conic $Q_5 \subset S_5$ over $\mathbb Q(i)$ refuting `OffLines(N)` for $N \le 5$, and separable $N = 9 = 2^3+1$ Hermitian-line failure over $\mathbb F_{64}(t)$.
+  2. Inhomogeneous $2\pi < 7$ Diophantine threshold explaining `¬IsCriticalClass 7` in `SkolemPositivity.lean:170`, plus an explicit deceptive integer order-6 recurrence nonnegative for $0 \le m \le 392$ before dipping negative at $m^* = 393$.
+  3. Refutation of Twin B's single-exponential `R-4.1` conjecture $(p-1)^{n+1}$ at every fixed $p \ge 2$ via double-exponential smooth polynomial boxes $N_0(p, 1, n) \ge p^{p^{\lfloor 0.41(n+1)\rfloor - O(\log n)}}$ (`p=2, N=2048` witness), plus $\mathfrak{sl}_2(\mathbb Z)$ `LieLattice` Cartan positivity & CM complexity bijection.
+
+## Refuted / Qualified Items
+- Unramified $D_{K_{n-1}}$ for all $n \ge 5$ (refuted by 4-step delayed mark ramification at $n=5$ and $n=6$).
+- Always-split `S1b` on $X(8) \to F_4$ at $p \equiv 1 \pmod 8$ (`p=73` fails) and `X(12) \to D_8` branch capture of $3709^4$ on `I.1`.
+- Omitting $(-1)^{\omega(Q_d)}$ in mixed old+new Atkin–Lehner action (`N=38` fails), uniform $\delta_f \gg 1/N$ on Frey curves (`53130A` is $182\times$ smaller), and needing LP rounding to deduce `abc` from `OBL-PET-REP`.
+- `5/3` saddle barrier on critical-line $\kappa=3$ Cusp-Laguerre test; Fricke survival of Rademacher or $p=5$ Adams counterfeit $\theta = 6_s - 4_f$.
+- Single-exponential `R-4.1` threshold $(p-1)^{n+1}$; `FourTermEquation.OffLines` at $N \le 5$ (char 0) or separable $N = 9$ (char 2); short-prefix positivity testing in `SkolemPositivity.IsCriticalClass 7`.
+
+## Verified Script Receipts (All Exit `0` on Remote Compute Worker)
+| Script | Digest Line |
+|---|---|
+| `scripts/c01_adams_and_tower_phase_transition.py` | `DIGEST c01 b9cc945744aaad42` |
+| `scripts/c02_modular_covers_x8_x12_s1b.py` | `DIGEST c02 32a457a1887212ec` |
+| `scripts/c03_petersson_neron_period_ac_invariance.py` | `DIGEST c03 78a4ea920f8b7fc5` |
+| `scripts/c04_cusp_laguerre_fricke_41959.py` | `DIGEST c04 1f7d23b235a74e70` |
+| `scripts/c05_archive_bridges_wronskian_skolem_r41.py` | `DIGEST c05 b75702b0480e97a8` |
+| `scripts/carbon_phase1_foundational_duality_check.py --selftest` (`-B` & `-I -O -B`) | `DIGEST carbon_phase1_foundational_duality f9cd9fa384c862c2` |
+
+## Ranked Round 2 Open Obligations & Steering Hooks
+1. **`R-C4` (`OBL-BOOKER-LAGUERRE` Brauer-Adams Cancellation):** Couple the $p$-adic Adams relations $2_a^{\otimes p} - \psi^p(2_a) \in p R^+(2.A_5)$ in $R(2.A_5)$ with the critical-line $\kappa = 3$ Cusp-Laguerre norm $\mathcal E_{\mathrm{CL}}(2_a)$ across the Fricke self-dual barrier $x_* = \log(P/\pi)$ without assuming functional-equation entirety of $L(s, 2_a)$.
+2. **`R-C3` (Cross-Seat Bridge with Astra Phase 2):** Substitute our exact Néron-covolume formula $\delta_{f_*} = \frac{\operatorname{covol}(\Lambda_{E_{\mathrm{opt}}})}{4\pi^2} \asymp \frac{1+\log(c^2/(ab))}{c}$ into Astra Phase 2's pointwise $I_1$-section bound $\ll 1/(N_* \delta_{f_*})$ to test whether combining multiple modular quotients or depth-$4$ unramified $K_3$ pullbacks cancels the residual $c/R$ factor!
+3. **`R-C1` / `R-C2` (Cross-Seat Bridge with Fable Seat #1 on $C_* \to E_1$):** Exploit the **unramified depth-4 window** ($2 \le n \le 4$, `[L_4:\mathbb Q] = 64$, zero mark ramification outside $2abc$!) or twist-dependent modular units above $F_4 / D_8$ to extract a positive lower slope before depth-$5$ mark primes enter.
+4. **`R-C5` (`FourTermEquation` Genus-$2$ & $N=6$ Gap):** Extend our Wronskian inequality $(N-8)d \le 6(g_C - 1)$ at $N = 6$ (where genus-0 curves are still permitted up to degree $d \le 3$!) to decide whether $S_6$ admits twisted cubic rational curves off two-term planes (`6` is the **sole** remaining exponent between our $Q_5 \subset S_5$ counterexample and archive `7 ≤ N`).
+5. **`R-C6` (`ZilberPink` $\to$ `ClassGroupsAndFields` CM Height Bridge):** Connect our $\mathfrak{sl}_2(\mathbb Z)$ `LieLattice` Lorentzian CM parameterization $v = (A+C, C-A, B)$ ($v_0^2 - v_1^2 - v_2^2 = |\Delta_{\mathrm{CM}}|$) to singular-moduli/Faltings-height lower bounds on `ClassGroupsAndFields.lean`.

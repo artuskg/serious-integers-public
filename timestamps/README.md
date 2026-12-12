@@ -17,3 +17,4 @@ Each directory below holds an independent 3-layer timestamp bundle proving the e
 | [`20261211T180456Z_9687d0e`](20261211T180456Z_9687d0e/summary.json) | `9687d0e` | `2026-12-11T18:04:56Z` | `5e50c92483e4e9e0...` | `ok` / `ok` / `error` | `4 calendars` | `accepted` |
 | [`20261211T230811Z_1a13809`](20261211T230811Z_1a13809/summary.json) | `1a13809` | `2026-12-11T23:08:11Z` | `3d31c8bc486d3bb0...` | `ok` / `ok` / `error` | `4 calendars` | `accepted` |
 | [`20261212T064034Z_9ff74d7`](20261212T064034Z_9ff74d7/summary.json) | `9ff74d7` | `2026-12-12T06:40:34Z` | `66287045f1429711...` | `ok` / `ok` / `error` | `4 calendars` | `accepted` |
+| [`20261212T101513Z_42a72cf`](20261212T101513Z_42a72cf/summary.json) | `42a72cf` | `2026-12-12T10:15:13Z` | `2b0b4a14a4aa7eaf...` | `ok` / `ok` / `error` | `4 calendars` | `accepted` |
