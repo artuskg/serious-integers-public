@@ -1,5 +1,17 @@
 # JoseBrox source audit and November GRH proof anatomy
 
+## Pass v24 · External tests through the pinned intake
+
+[derived] **[Cross-Family Verified]** At the optimal curve $e^{s(U_E)}=4\pi N d_E\delta_f$. The additional distance $d_E$ makes Milestone 2 stronger than the primal repulsion target. The unramified jet multiplier is constant across points. These conclusions leave the global Hodge bound open. [B548](../../wiki/pages/10-verified-building-blocks.md#b548-conductor-contacts-and-cyclotomic-divisibility) · [B555](../../wiki/pages/10-verified-building-blocks.md#b555-audit-5-on-elliptic-products-and-external-transfers)
+
+[derived] **[Single-Family Paper Proof — Pending Independent Cross-Family Audit]** PR 21 through IR41 informs the contact-depth dictionary. Test 4 still asks for MEB. The 150-decision register separately compares common-label rows, augmented minors and short gaps in actual cells. IR42–46 lack full independent review at this pin. [B566](../../wiki/pages/10-verified-building-blocks.md#b566-five-readings-of-the-same-contact-depth) · [B576](../../wiki/pages/10-verified-building-blocks.md#b576-five-bin-transfer-decisions-and-the-sharp-spectral-floor)
+
+[derived] **[Qualified / Disputed / Repaired — Active Errata]** IR30 obstructs the uniform Frey-family bound below exponent $2/3$. The CM-orbit positivity argument is a proposed Siegel-zero calibration pending a second reader. The fixture equivalence only checks nonzero expansions. [B566](../../wiki/pages/10-verified-building-blocks.md#b566-five-readings-of-the-same-contact-depth) · [B571](../../wiki/pages/10-verified-building-blocks.md#b571-orbit-port-and-the-external-fixture-audit)
+
+[derived] **[Single-Family Paper Proof — Pending Independent Cross-Family Audit]** The separate 23-entry Cinna intake draws on solved-conjectures for polynomial, depth-two, Fourier and period tests. Local classifications are preserved without cross-family promotion. [B577](../../wiki/pages/10-verified-building-blocks.md#b577-cinna-transfers-from-solved-conjectures)
+
+[read] **[External Unaudited Claim — Under Active Hostile Audit]** On 12 December the `openai/math` release at `0a7d702b` added 12 manuscripts in Families 382–384. Their tensor, height and zeta arguments are under triple-family hostile audit. The two conditional consequences have no Gate C credit. [B573](../../wiki/pages/10-verified-building-blocks.md#b573-twelve-external-manuscripts-and-two-conditional-tests)
+
 ## Workbench Summary
 
 > **What Works** · [read] The November `star_inequality` combines upper and lower bounds on the same nonzero Gram determinant with a measured rank and carrying index. CP-048 contains exact arithmetic analogues for individual steps. [MainInequality.lean 87–108](../../attacks/wave-07/november_grh_deep_anatomy_fable.md#L47-L61 "Upstream grh-lean at 72fead102f663d5c7a407964a13dc0cf9d977207, grh/src/New/Reduction/MainInequality.lean L87-L108") *November source audit, CP-048 5–15* *(private archive)* *Transfer lemmas, CP-048 21–44* *(private archive)*

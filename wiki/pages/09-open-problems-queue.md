@@ -2,7 +2,25 @@
 
 ## Active Stage-B queue
 
-[read] **Wave 20 at `594a818`.** The current queue follows the v23 pinned intake. The 41-file minima are 21 and 28. All six universal anchors remain open. [Gate-B inventory](../../wiki/pages/08-lean-inventory.md#lean-register-at-pass-v22) · [41-file register](../../wiki/pages/01-dependency-graph.md#the-41-file-register-at-pass-v22) · [Six anchors](../../STRENGTH_LEDGER.md)
+### Pass v24 · What would decide the remaining questions
+
+[read] **`7efd5b8` · Gate C: 0/6.** ABC, AXD, ERH, ARTIN, DED and GEOM all remain open. [Status](../../STATUS.md) · [Decisions and sources](../../wiki/pages/09-changelog.md#pass-v24--13-december-2026)
+
+[inferred] **[Cross-Family Verified]** The B486 binding and B504 real-exponent reviews are complete. Remaining work includes a printed intercept, unconditional height control, a short integral lift and arbitrary simple factors beyond the audited CM range. [B528](../../wiki/pages/10-verified-building-blocks.md#b528-the-sparse-real-exponent-and-the-linear-vojta-argument) · [B551](../../wiki/pages/10-verified-building-blocks.md#b551-b486-promoted-at-paper-level) · [B563](../../wiki/pages/10-verified-building-blocks.md#b563-every-cm-surface-and-their-mixed-products)
+
+[inferred] **[Qualified / Disputed / Repaired — Active Errata]** Resolve B4.3–B4.6 by geometric descent, independently certify the preprint quadratures and recover the missing BIG4 Turn-2 source and final audit before relying on the corresponding stronger readings. [B528](../../wiki/pages/10-verified-building-blocks.md#b528-the-sparse-real-exponent-and-the-linear-vojta-argument) · [B553](../../wiki/pages/10-verified-building-blocks.md#b553-excluding-central-order-seven) · [B559](../../wiki/pages/10-verified-building-blocks.md#b559-formal-height-and-prime-nongaps)
+
+[inferred] **[Cross-Family Verified]** Seek genuine cancellation in both pole channels and control the B-type cosets relative to $X^{1+a}$. Only $g=1,3,5$ survive the central-order screen. The harmonic bounds alone leave order five open. [B553](../../wiki/pages/10-verified-building-blocks.md#b553-excluding-central-order-seven) · [B561](../../wiki/pages/10-verified-building-blocks.md#b561-primitive-poles-at-powerful-level) · [B562](../../wiki/pages/10-verified-building-blocks.md#b562-detecting-a-compensated-pole) · [B574](../../wiki/pages/10-verified-building-blocks.md#b574-audit-9-on-cm-surfaces-and-the-analytic-tests)
+
+[inferred] **[Single-Family Paper Proof — Pending Independent Cross-Family Audit]** Run 8 covers the earlier cyclic and BIG4 arguments. Run 10 covers the new response ideals, split dictionary and moving probes. Open arithmetic tests include cap two at 53,130, seven versus eight at 330 and the large-square remainder in MEB. [B560](../../wiki/pages/10-verified-building-blocks.md#b560-the-earlier-cyclic-quartic-route) · [B559](../../wiki/pages/10-verified-building-blocks.md#b559-formal-height-and-prime-nongaps) · [B564](../../wiki/pages/10-verified-building-blocks.md#b564-the-restricted-response-ideal-and-two-geometric-extensions) · [B566](../../wiki/pages/10-verified-building-blocks.md#b566-five-readings-of-the-same-contact-depth) · [B569](../../wiki/pages/10-verified-building-blocks.md#b569-moving-inversion-versus-reflected-jets)
+
+[inferred] **[Single-Family Paper Proof — Pending Independent Cross-Family Audit]** Run 11 concerns the C1/C2 and A4 arguments and the external port. The two-reader general CM review, independent check of the one-conductor growth law and second-family review of fixed-level transfer remain pending. New tests must allow all spectral orbits to move. [B567](../../wiki/pages/10-verified-building-blocks.md#b567-opposite-poles-and-conditional-non-cm-products) · [B570](../../wiki/pages/10-verified-building-blocks.md#b570-the-proposed-extension-to-all-cm-dimensions) · [B571](../../wiki/pages/10-verified-building-blocks.md#b571-orbit-port-and-the-external-fixture-audit) · [B572](../../wiki/pages/10-verified-building-blocks.md#b572-many-twists-at-one-conductor) · [B575](../../wiki/pages/10-verified-building-blocks.md#b575-fixed-level-involution-and-cusp-jumps)
+
+[inferred] **[External Unaudited Claim — Under Active Hostile Audit]** Audit the dependencies from tensor geometry into heights and examine the Dedekind zero argument independently. Retain signed multiplicity on the line even if the off-line argument passes. [B573](../../wiki/pages/10-verified-building-blocks.md#b573-twelve-external-manuscripts-and-two-conditional-tests)
+
+## Earlier queues
+
+[read] **Wave 20 at `594a818`.** This historical queue predates the v24 dispositions above. The 41-file minima are 21 and 28. All six universal anchors remain open. [Gate-B inventory](../../wiki/pages/08-lean-inventory.md#lean-register-at-pass-v22) · [41-file register](../../wiki/pages/01-dependency-graph.md#the-41-file-register-at-pass-v22) · [Six anchors](../../STRENGTH_LEDGER.md)
 
 ## Open questions at Pass v23
 

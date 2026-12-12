@@ -1,5 +1,11 @@
 # Model strategy for the Stage-B proof work
 
+## Pass v24 · Reading a hostile audit
+
+[read] **[Cross-Family Verified]** The numbered audits distinguish mathematical review from large external replays. Their grades apply to the named claims with the stated repairs. The zero-refutation totals in these reviews do not undo refutations in the underlying experiments. [B532](../../wiki/pages/10-verified-building-blocks.md#b532-audit-1-on-compression-and-reciprocity) · [B539](../../wiki/pages/10-verified-building-blocks.md#b539-audit-2-on-reciprocal-primes-and-wild-transfer) · [B555](../../wiki/pages/10-verified-building-blocks.md#b555-audit-5-on-elliptic-products-and-external-transfers) · [B558](../../wiki/pages/10-verified-building-blocks.md#b558-audit-6-on-two-escape-proofs-and-height-bounds) · [B565](../../wiki/pages/10-verified-building-blocks.md#b565-audit-7-on-slopes-and-harmonic-exclusion) · [B574](../../wiki/pages/10-verified-building-blocks.md#b574-audit-9-on-cm-surfaces-and-the-analytic-tests) · [B579](../../wiki/pages/10-verified-building-blocks.md#b579-audits-3-and-4-on-the-intermediate-steps)
+
+[read] **[Qualified / Disputed / Repaired — Active Errata]** Replay-only cells, missing source materials and pre-eviction compile evidence stay separate. A mutation count measures the verifier on its controls. It cannot establish the surrounding paper argument. [B528](../../wiki/pages/10-verified-building-blocks.md#b528-the-sparse-real-exponent-and-the-linear-vojta-argument) · [B559](../../wiki/pages/10-verified-building-blocks.md#b559-formal-height-and-prime-nongaps) · [B571](../../wiki/pages/10-verified-building-blocks.md#b571-orbit-port-and-the-external-fixture-audit)
+
 [read] The research objective is a mathematical reconstruction from 41 released statements. A candidate loses support when a contradiction, counterexample or proved obstruction applies to its hypotheses. A missing formal library or an unfinished build changes the evidence available for a claim. The three fronts remain open to a common mechanism. Research premise (Git blob `a04680132e62`, lines 3–23) · [Cross-front comparison](../../attacks/wave-03/fable_unified_breakthrough.md#L84-L110)
 
 ## What each review contributes

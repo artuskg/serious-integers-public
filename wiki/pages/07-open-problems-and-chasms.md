@@ -1,5 +1,11 @@
 # Open problems after Wave 3
 
+## Pass v24 · The unproved estimates
+
+[derived] **[Cross-Family Verified]** The verified results isolate three outstanding questions. Bound the full short integral lift beyond equality of exact-new projections, control actual two-channel late coefficients and extend beyond the audited simple CM dimensions. [B552](../../wiki/pages/10-verified-building-blocks.md#b552-octic-sharpness-and-a-linear-depth-three-obstruction) · [B562](../../wiki/pages/10-verified-building-blocks.md#b562-detecting-a-compensated-pole) · [B563](../../wiki/pages/10-verified-building-blocks.md#b563-every-cm-surface-and-their-mixed-products)
+
+[derived] **[Single-Family Paper Proof — Pending Independent Cross-Family Audit]** The split-family radical inequality, the arbitrary-dimensional CM argument and the primitive-twist upper estimate remain separate tests. The moving order-five witness only models the prescribed observations. [B566](../../wiki/pages/10-verified-building-blocks.md#b566-five-readings-of-the-same-contact-depth) · [B570](../../wiki/pages/10-verified-building-blocks.md#b570-the-proposed-extension-to-all-cm-dimensions) · [B572](../../wiki/pages/10-verified-building-blocks.md#b572-many-twists-at-one-conductor)
+
 [inferred] Fable’s three mechanisms lead to different open estimates. The first needs a priced nonzero evaluation at one approximation, the second a bound on an integral modular denominator, and the third a sign on a genuine $A_5$ packet. The numbered attacks below are the continuing Stage-B problems. The [Wave 4 briefs](12-stage-b-plan-review.md#wave-4-proof-obligations) give their current assignments. [Fable’s synthesis](../../attacks/wave-03/fable_unified_breakthrough.md#L84-L110) · [Astra’s assessment](../../attacks/wave-03/audit_fable_unified_astra.md#L228-L232)
 
 | Topic | What remains and how to decide it |

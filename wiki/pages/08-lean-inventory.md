@@ -1,6 +1,12 @@
 # Lean inventory and proved implications
 
-[computed] **Pass v22 at `62723c5`: 96/96 pinned Lean 4.34.1 modules independently Gate-B certified**, 123,612 lines and 18,096 stored declarations. The two consumers are separate. Read the specification qualifications with the mechanical verdicts. [Gate-B inventory](../../wiki/pages/08-lean-inventory.md#lean-register-at-pass-v22) · [Audit 32 subtotal](../../attacks/wave-17/opus55_gateb_audit32_m95.md#L370) · [Audit 33 census](../../attacks/wave-19/opus_gateb_audit33_m96.md#L623)
+## Pass v24 · Outside the certified corpus
+
+[derived] **[Single-Family Paper Proof — Pending Independent Cross-Family Audit]** The source report for `DirectArrow_W20_ZP_OrbitPort_cghart.lean` records Lean 4.34.1 `verify-all` 2/2 before eviction. Fresh AWS Lean replay and independent review are pending. The module supplies the pure orbit clause from `ModelHeights`. It retains two other pure and six mixed premises. The previous certified population stays at 96 through Audit 33. [B571](../../wiki/pages/10-verified-building-blocks.md#b571-orbit-port-and-the-external-fixture-audit)
+
+[derived] **[Qualified / Disputed / Repaired — Active Errata]** Treat `ledgerBalances` as a nonzero-expansion predicate. The report’s 35 accepted adversarial examples rule out its advertised role as a product-formula check. Name overlap alone gives no dependency edge. [B571](../../wiki/pages/10-verified-building-blocks.md#b571-orbit-port-and-the-external-fixture-audit) · [B525](../../wiki/pages/10-verified-building-blocks.md#b525-what-the-november-vocabulary-measures)
+
+[computed] **Historical baseline at Pass v22 at `62723c5`: 96/96 pinned Lean 4.34.1 modules independently Gate-B certified**, 123,612 lines and 18,096 stored declarations. The two consumers are separate. Read the specification qualifications with the mechanical verdicts. [Gate-B inventory](../../wiki/pages/08-lean-inventory.md#lean-register-at-pass-v22) · [Audit 32 subtotal](../../attacks/wave-17/opus55_gateb_audit32_m95.md#L370) · [Audit 33 census](../../attacks/wave-19/opus_gateb_audit33_m96.md#L623)
 
 ## Seven full-file implications
 

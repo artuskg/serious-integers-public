@@ -1,24 +1,26 @@
-# Serious Integers — Arithmetic Framework Investigation & Stage-B Proof Workbench
+# Serious Integers
 
-A multi-model mathematical research & proof-engineering investigation into Levent Alpöge and his colleague's December 8, 2026 announcement and 41-file Lean 4 export (`statements_only.tar`).
+This workbench studies the 41 Lean statements released with the December 2026 arithmetic geometry announcement. The statements supply the targets. Paper proofs, finite checks and kernel certification have separate records.
 
-**Working Premise:** Assume the 41 announced Lean 4 statements are mathematically sound. Separate what is formally proved or computationally verified from conjecture, refute weak candidate frameworks strictly by mathematical contradiction (*Widerspruch*), explicit counterexample (*Gegenbeweis*), or proved obstruction, and shift from reverse-engineering (**Stage A**) into active mathematical construction and theorem proving (**Stage B**).
+**Wiki Pass v24 · 13 December 2026 · through `7efd5b8`**
 
----
+**Gate C: 0/6.** ABC, AXD, ERH, ARTIN, DED and GEOM are all **open**. [Six anchors](STRENGTH_LEDGER.md)
 
-## Start here
+[Status](STATUS.md) · [Wiki index](wiki/INDEX.md) · [Proofs and reviews](wiki/pages/10-verified-building-blocks.md#pass-v24-evidence) · [Timestamp receipts](timestamps/README.md)
 
-**Wiki v15 · 11 December 2026 · `19e0b9b`.** The 41-file implication graph now has **31 irredundant generating strongly connected components**, down from 32. Gate B #24 certified the new whole-file theorem `EffectiveSubspace.Statement → FueterPolyaExplicit.Statement` (W11-01, module #78). Audits #1–#24 cover **79/79 modules #1–#79**, with 77,817 physical lines and 11,197 stored declarations. Modules #80 and #81 are committed and await independent Gate B. The wiki records 113 archived submissions and building blocks B01–B271. [Status](STATUS.md) · [Wiki index](wiki/INDEX.md) · [Dependency graph](wiki/pages/01-dependency-graph.md) · [Per-module receipts](wiki/pages/08-lean-inventory.md#verified-proof-modules-at-pass-v15)
+## What the evidence supports
 
-## Results through Wiki v15
+**[Cross-Family Verified]** **CM factors and abc.** All three Lang–Silverman clauses have a paper proof for every CM surface and mixed products of simple CM factors of dimension at most two. Separately, literal genus-two BMY implies bounded-degree abc for every positive slack with a free intercept. BMY itself remains open. [B563](wiki/pages/10-verified-building-blocks.md#b563-every-cm-surface-and-their-mixed-products) · [B551](wiki/pages/10-verified-building-blocks.md#b551-b486-promoted-at-paper-level)
 
-| Area | Result at the pin |
-|---|---|
-| Archive implications | R10 removes `FueterPolyaExplicit` as a generator after E09-Joint removed sharp Szpiro in v14. Forward closure reaches all 41 files. Gate B #23 certified #75’s reduction of R8 to smooth-proper realization and genus comparison. The full R8 arrow remains [derived]. [Graph audit](attacks/wave-11/gateb_lean_audit_w11_m77_m79_fable.md#L272-L310) · [R8 qualification](attacks/wave-11/gateb_lean_audit_w11_m73_m76_fable.md#L256-L310) |
-| Genus two at `277.a.277.1` | #76 gives the first premise-free kernel witness of `BogomolovMiyaokaYau.GlobalModel`, Gate B #23 PASS. On the same curve, #81 constructs the marked `IsPointedCurve 2`, `FormsLe` and nonzero `HasUnitMass` witnesses in every positive degree, and `HeightLe 2 A (Real.log 8)`. Its author replay is complete. [Global model](attacks/wave-11/gateb_lean_audit_w11_m73_m76_fable.md#L312-L374) · [Marked forms, mass and height](attacks/wave-11/astra_w11_genus2_277a_formsle_and_mass.md) |
-| Fermat septic $X_7$ | The complete degree-$d\le6$ list consists of 147 lines ($g=0$), 343 smooth plane quartics ($g=3$), residual plane sextics ($g=6,8,10$) and **1,029 smooth genus-four space sextics**. Degrees 2, 3 and 5 have no integral curves. Fable’s characteristic-zero classification is independently verified by Astra. Astra’s 237,554,156-divisor sieve at 29 independently excludes rational sextics, with #80 in Fable review. [Equations, projections and both proofs](wiki/pages/06-wall2-fermat-septic.md) |
-| Disc and forms heights | On $E_0:y^2=x^3-2x$, **T1 is YES** at $\mu^4=6751/2500$. The universal archimedean ceiling falls from 529 to 495. The audited paper disc-height bracket is **$[-0.929913,-0.768210]$** (rounded). #77 certifies a wider bracket and the exponent-three Frey consequence of `PointHeightDiagonal`. #71 certifies the $[1+i]$ Test C witness. [Core results and proof scopes](wiki/pages/03-diophantine-engine.md#disc-forms-and-rank-tests-at-pass-v15) |
-| Three December pillars | The previously unanalyzed `Arithmetic.SmoothCurve` definitions lead to seven paper `Disc → Forms` deductions at the printed `+4s` allowance. Astra’s two-prime experiment scores $(2,1,2)$ on the marked norm, second Stepanov mechanism and absolute-shtuka geometry. Its signed jet has exact colength $\binom{m+1}{2}$ per prime. The global signed estimate remains open. [Scheme definitions and seven deductions](attacks/wave-11/astra_w11_inspect_fable_post2am_and_synthesis.md#L61-L107) · [Jet cost](attacks/wave-12/astra_w12_three_pillar_common_object.md#L48-L71) · [Two-prime experiment](attacks/wave-12/astra_w12_three_pillar_common_object.md#L116-L146) |
+**[Cross-Family Verified]** **Conductor 41959.** A two-channel test detects a pole hidden by its partner. Harmonic bounds exclude central order seven. Orders one, three and five remain possible. The escape threshold using published estimates is $0.83229751058563\ldots$. [B557](wiki/pages/10-verified-building-blocks.md#b557-the-published-sieve-bound-and-paired-coefficients) · [B553](wiki/pages/10-verified-building-blocks.md#b553-excluding-central-order-seven) · [B562](wiki/pages/10-verified-building-blocks.md#b562-detecting-a-compensated-pole)
+
+**[Single-Family Paper Proof — Pending Independent Cross-Family Audit]** **Still under review.** The proposed bound for all CM dimensions is $(2D)^{2\,684\,354\,560g^{10}}$. The non-CM elliptic-product argument assumes (A5) and degree controls. A moving order-five model survives all 149 tests. [B570](wiki/pages/10-verified-building-blocks.md#b570-the-proposed-extension-to-all-cm-dimensions) · [B567](wiki/pages/10-verified-building-blocks.md#b567-opposite-poles-and-conditional-non-cm-products) · [B572](wiki/pages/10-verified-building-blocks.md#b572-many-twists-at-one-conductor)
+
+**[Qualified / Disputed / Repaired — Active Errata]** The all-rank Vojta reduction still needs geometric descent. The sharper sieve decimal uses uncertified quadratures. The period-frame tests require the original labels. [B528](wiki/pages/10-verified-building-blocks.md#b528-the-sparse-real-exponent-and-the-linear-vojta-argument) · [B553](wiki/pages/10-verified-building-blocks.md#b553-excluding-central-order-seven) · [B568](wiki/pages/10-verified-building-blocks.md#b568-the-torus-minimum-and-the-normalized-surplus)
+
+**[External Unaudited Claim — Under Active Hostile Audit]** On 12 December 2026 `openai/math` at `0a7d702b` released 12 manuscripts in Families 382–384. Their arithmetic tensor geometry, abc/Vojta/Zilber–Pink and Dedekind ERH claims are under active triple-family hostile review. They receive zero Gate C credit. [B573](wiki/pages/10-verified-building-blocks.md#b573-twelve-external-manuscripts-and-two-conditional-tests)
+
+The audited baseline covers [96 Lean modules](wiki/pages/08-lean-inventory.md#lean-register-at-pass-v22). The [41-file graph](wiki/pages/01-dependency-graph.md#the-41-file-register-at-pass-v22) retains 21 free and 28 printed generators. [Pass v24 receipts](wiki/pages/09-changelog.md#pass-v24--13-december-2026) cover 56 new submissions and 310 archived in total.
 
 ## Foundational verified results
 

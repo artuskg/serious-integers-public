@@ -1,6 +1,18 @@
 # Stage B plan review
 
-[read] **Wiki v22 at `62723c5`.** ABC, AXD, ERH, ARTIN, DED and GEOM are all OPEN. The historical decisions below retain their own pins. [Six anchors](../../STRENGTH_LEDGER.md) · [Current decisions](../../wiki/pages/12-stage-b-plan-review.md#pass-v22-decisions) · [Open tests](../../wiki/pages/09-open-problems-queue.md#open-questions-at-pass-v22)
+## Pass v24 · Decisions for the next proof attempts
+
+[read] **`7efd5b8` · Gate C: 0/6.** ABC, AXD, ERH, ARTIN, DED and GEOM all remain open. [Status](../../STATUS.md) · [Decisions and sources](../../wiki/pages/09-changelog.md#pass-v24--13-december-2026)
+
+[derived] **[Cross-Family Verified]** Record C22 and C29 as verified at paper level. Keep the real sparse exponent and retire III(c) as independent evidence. The gradient cap concerns generic forced contact and leaves arithmetic specialization open. [B551](../../wiki/pages/10-verified-building-blocks.md#b551-b486-promoted-at-paper-level) · [B528](../../wiki/pages/10-verified-building-blocks.md#b528-the-sparse-real-exponent-and-the-linear-vojta-argument) · [B578](../../wiki/pages/10-verified-building-blocks.md#b578-retiring-the-stacked-convolution-test)
+
+[derived] **[Qualified / Disputed / Repaired — Active Errata]** Retain original labels, the $1+a$ sampling threshold and the curved Subspace gap. The rank-five height improvement does not establish geometric membership. [B568](../../wiki/pages/10-verified-building-blocks.md#b568-the-torus-minimum-and-the-normalized-surplus) · [B574](../../wiki/pages/10-verified-building-blocks.md#b574-audit-9-on-cm-surfaces-and-the-analytic-tests) · [B528](../../wiki/pages/10-verified-building-blocks.md#b528-the-sparse-real-exponent-and-the-linear-vojta-argument)
+
+[derived] **[Single-Family Paper Proof — Pending Independent Cross-Family Audit]** Test the common-field CM estimate, radical-mass inequality and primitive pole growth independently. Passing computational controls cannot close these audit requests. [B570](../../wiki/pages/10-verified-building-blocks.md#b570-the-proposed-extension-to-all-cm-dimensions) · [B566](../../wiki/pages/10-verified-building-blocks.md#b566-five-readings-of-the-same-contact-depth) · [B572](../../wiki/pages/10-verified-building-blocks.md#b572-many-twists-at-one-conductor)
+
+[read] **[External Unaudited Claim — Under Active Hostile Audit]** Hold Families 382–384 outside the accepted implications throughout hostile review. Gate C remains 0/6. [B573](../../wiki/pages/10-verified-building-blocks.md#b573-twelve-external-manuscripts-and-two-conditional-tests)
+
+[read] **Historical baseline at Wiki v22 at `62723c5`.** ABC, AXD, ERH, ARTIN, DED and GEOM are all OPEN. The historical decisions below retain their own pins. [Six anchors](../../STRENGTH_LEDGER.md) · [Current decisions](../../wiki/pages/12-stage-b-plan-review.md#pass-v22-decisions) · [Open tests](../../wiki/pages/09-open-problems-queue.md#open-questions-at-pass-v22)
 
 ## Wave 16 foundational attack plan v3
 

@@ -1,6 +1,14 @@
 # Dependency graph of the 41 released statements
 
-[computed] **Pass v22: 21 free or 28 printed generators for all 41 files.** [41-file register](../../wiki/pages/01-dependency-graph.md#the-41-file-register-at-pass-v22) · [B449](../../wiki/pages/10-verified-building-blocks.md#b449-the-21-free-and-28-printed-generators) · [B470](../../wiki/pages/10-verified-building-blocks.md#b470-the-scope-of-the-five-commit-opus-audit). Previous counts below belong to their dated rule sets.
+## Pass v24 · Which implications enter the graph
+
+[derived] **[Cross-Family Verified]** The 41-file register stays at 21 free and 28 printed. The BMY arrow reaches bounded-degree abc with an existential intercept. The independent syntax review places the field discriminant outside the bad-place sum, including empty support. [B528](../../wiki/pages/10-verified-building-blocks.md#b528-the-sparse-real-exponent-and-the-linear-vojta-argument) · [B551](../../wiki/pages/10-verified-building-blocks.md#b551-b486-promoted-at-paper-level) · [B544](../../wiki/pages/10-verified-building-blocks.md#b544-big6-turn-2-and-discriminant-costs)
+
+[derived] **[Qualified / Disputed / Repaired — Active Errata]** B503 has a verified linear half but B4.3–B4.6 still lack uniform curved realization and descent. The hypothetical free count 20 is excluded. The unmarked shortcut in §2.3 also remains qualified. [B528](../../wiki/pages/10-verified-building-blocks.md#b528-the-sparse-real-exponent-and-the-linear-vojta-argument) · [B527](../../wiki/pages/10-verified-building-blocks.md#b527-the-two-gauss-charts-discharge-c22)
+
+[derived] **[Single-Family Paper Proof — Pending Independent Cross-Family Audit]** The pure orbit premise follows from `ModelHeights` in the reported port. Two further pure premises and six mixed premises remain. No whole-file elimination is recorded. [B571](../../wiki/pages/10-verified-building-blocks.md#b571-orbit-port-and-the-external-fixture-audit)
+
+[computed] **Historical baseline at Pass v22: 21 free or 28 printed generators for all 41 files.** [41-file register](../../wiki/pages/01-dependency-graph.md#the-41-file-register-at-pass-v22) · [B449](../../wiki/pages/10-verified-building-blocks.md#b449-the-21-free-and-28-printed-generators) · [B470](../../wiki/pages/10-verified-building-blocks.md#b470-the-scope-of-the-five-commit-opus-audit). Previous counts below belong to their dated rule sets.
 
 ## From 33 to 32 generating SCCs
 
@@ -85,4 +93,4 @@
 
 ## Pass v23 disposition
 
-[derived] `c6f0ed7` proposes all-rank Vojta $\Rightarrow$ free-threshold `EffectiveSubspace`. The edge is pending Opus 5.5 cross-family audit. [computed] The resulting hypothetical 20/28 scenario is outside the accepted **`K_qual = 21`, `K_exact = 28`** register. [B503](../../wiki/pages/10-verified-building-blocks.md#b503-bmy-correspondence-costs-and-the-pending-all-rank-subspace-edge) · [B519](../../wiki/pages/10-verified-building-blocks.md#b519-fable-audits-the-bmy-lift-and-all-height-radical-census)
+[derived] `c6f0ed7` proposes all-rank Vojta $\Rightarrow$ free-threshold `EffectiveSubspace`. **[Qualified / Disputed / Repaired — Active Errata]** The audit now qualifies the curved steps. [B528](../../wiki/pages/10-verified-building-blocks.md#b528-the-sparse-real-exponent-and-the-linear-vojta-argument) [computed] The resulting hypothetical 20/28 scenario is outside the accepted **`K_qual = 21`, `K_exact = 28`** register. [B503](../../wiki/pages/10-verified-building-blocks.md#b503-bmy-correspondence-costs-and-the-pending-all-rank-subspace-edge) · [B519](../../wiki/pages/10-verified-building-blocks.md#b519-fable-audits-the-bmy-lift-and-all-height-radical-census)

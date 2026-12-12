@@ -1,5 +1,11 @@
 # Candidate root theorems after Wave 3
 
+## Pass v24 · Which tests add information
+
+[derived] **[Cross-Family Verified]** The collision ledger is invariant under Frobenius. Stacked convolution is algebraically redundant. In contrast the square of the difference in the two-channel test can expose a pole hidden by its companion. [B536](../../wiki/pages/10-verified-building-blocks.md#b536-the-collision-identity-on-a-fixed-curve) · [B562](../../wiki/pages/10-verified-building-blocks.md#b562-detecting-a-compensated-pole) · [B578](../../wiki/pages/10-verified-building-blocks.md#b578-retiring-the-stacked-convolution-test)
+
+[derived] **[Single-Family Paper Proof — Pending Independent Cross-Family Audit]** The common depth function and the fixed-level involution propose distinct transfers. Each still needs an independently justified global bound. [B566](../../wiki/pages/10-verified-building-blocks.md#b566-five-readings-of-the-same-contact-depth) · [B575](../../wiki/pages/10-verified-building-blocks.md#b575-fixed-level-involution-and-cusp-jumps)
+
 [inferred] There are three plausible levels at which to reconstruct the missing definition. The first specifies the point and its tangent, the second gives arithmetic force to evaluation, and the third transports a sign across primes. Wave 1 supplied examples of the first level on both branches. A construction implementing the other two on shared data would distinguish a common root from separate Diophantine and analytic theorems. Research objective (Git blob `a04680132e62`, lines 3–8) · [November comparison](../../wiki/pages/10-verified-building-blocks.md#b07-november-grh-engine-primitives) · [Stage-B strategic review](12-stage-b-plan-review.md)
 
 ## A relation-selected arithmetic evaluation

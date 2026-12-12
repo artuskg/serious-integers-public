@@ -1,6 +1,16 @@
 # Stage-B overview
 
-[computed] **Pass v22 · `62723c5`.** Across seven clusters the 41-file minima are 21 free and 28 printed. [41-file register](../../wiki/pages/01-dependency-graph.md#the-41-file-register-at-pass-v22) · [computed] **96/96 pinned Lean 4.34.1 modules certified**, 123,612 lines and 18,096 stored declarations through Opus Gate-B Audits #32 (M95) and #33 (M96). [Gate-B inventory](../../wiki/pages/08-lean-inventory.md#lean-register-at-pass-v22). [read] All six universal targets remain open. [Six anchors](../../STRENGTH_LEDGER.md)
+## Pass v24 · Reading the evidence
+
+[read] **`7efd5b8` · Gate C: 0/6.** ABC, AXD, ERH, ARTIN, DED and GEOM all remain open. [Status](../../STATUS.md) · [Decisions and sources](../../wiki/pages/09-changelog.md#pass-v24--13-december-2026)
+
+[derived] **[Cross-Family Verified]** The numbered reviews adjudicate specific proofs. Their positive findings include the lower-dimensional CM theorem and the exclusion of order seven. Read the qualification columns separately from the mathematical conclusions. [B555](../../wiki/pages/10-verified-building-blocks.md#b555-audit-5-on-elliptic-products-and-external-transfers) · [B558](../../wiki/pages/10-verified-building-blocks.md#b558-audit-6-on-two-escape-proofs-and-height-bounds) · [B565](../../wiki/pages/10-verified-building-blocks.md#b565-audit-7-on-slopes-and-harmonic-exclusion) · [B574](../../wiki/pages/10-verified-building-blocks.md#b574-audit-9-on-cm-surfaces-and-the-analytic-tests) · [B579](../../wiki/pages/10-verified-building-blocks.md#b579-audits-3-and-4-on-the-intermediate-steps)
+
+[derived] **[Single-Family Paper Proof — Pending Independent Cross-Family Audit]** The formal 4,096-column minimum, restricted 53,130 image and general CM argument are separate audit targets. A finite witness can establish a benchmark without bounding a family. [B559](../../wiki/pages/10-verified-building-blocks.md#b559-formal-height-and-prime-nongaps) · [B564](../../wiki/pages/10-verified-building-blocks.md#b564-the-restricted-response-ideal-and-two-geometric-extensions) · [B570](../../wiki/pages/10-verified-building-blocks.md#b570-the-proposed-extension-to-all-cm-dimensions)
+
+[read] **[External Unaudited Claim — Under Active Hostile Audit]** The outside manuscripts have no place in the accepted graph while their dependencies remain under review. [B573](../../wiki/pages/10-verified-building-blocks.md#b573-twelve-external-manuscripts-and-two-conditional-tests)
+
+[computed] **Historical baseline at Pass v22 · `62723c5`.** Across seven clusters the 41-file minima are 21 free and 28 printed. [41-file register](../../wiki/pages/01-dependency-graph.md#the-41-file-register-at-pass-v22) · [computed] **96/96 pinned Lean 4.34.1 modules certified**, 123,612 lines and 18,096 stored declarations through Gate-B Audits #32 (M95) and #33 (M96). [Gate-B inventory](../../wiki/pages/08-lean-inventory.md#lean-register-at-pass-v22). [read] All six universal targets remain open. [Six anchors](../../STRENGTH_LEDGER.md)
 
 ## What the local lattice determines
 

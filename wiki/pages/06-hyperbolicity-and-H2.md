@@ -1,5 +1,11 @@
 # Hyperbolicity at one embedding and H″
 
+## Pass v24 · Frobenius and the collision term
+
+[derived] **[Cross-Family Verified]** For characteristic different from two, Frobenius can transfer the whole defect to the singularities. The fixed-receiver identity alone therefore supplies no arithmetic sign. The generic genus-three obstruction concerns finite étale Prym transport. [B536](../../wiki/pages/10-verified-building-blocks.md#b536-the-collision-identity-on-a-fixed-curve) · [B528](../../wiki/pages/10-verified-building-blocks.md#b528-the-sparse-real-exponent-and-the-linear-vojta-argument)
+
+[derived] **[Qualified / Disputed / Repaired — Active Errata]** The positive-rank sextic example lies below the permitted exponent range. Its torsion includes $C_2$. It tests an attempted extension only. [B537](../../wiki/pages/10-verified-building-blocks.md#b537-adams-congruences-and-the-sextic-curve)
+
 ## Workbench Summary
 
 > **Proved cases** · [derived] A size-$H$ site of transcendence degree $n$ gives $\deg W\le H^{M-n}$. MD transfers the marked zero-distance closure, IF transfers fiberwise density, and S2 gives Zariski-dense entire curves on every complex projective surface with $\kappa(\widetilde W)<2$, including projective K3s. Log surfaces with $\bar\kappa=-\infty,1$ are covered. [Component, marked and surface proofs](../../attacks/wave-02/webui_audit_w2_05_08_carbon.md#L38-L56)

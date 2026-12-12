@@ -1,5 +1,15 @@
 # abc, sharp Szpiro and the point-height arrow
 
+## Pass v24 · B486 and the split test
+
+[derived] **[Cross-Family Verified]** The stable-model comparison and mass bounds discharge C22. C29 gives all-$\epsilon$ bounded-degree abc and the corresponding generalized Szpiro implication from literal genus-two BMY, with free intercepts. At fixed $C_*$ use the two-sided comparison constants $20/3$ and $3/2$. The discriminant estimate itself is open. [B527](../../wiki/pages/10-verified-building-blocks.md#b527-the-two-gauss-charts-discharge-c22) · [B551](../../wiki/pages/10-verified-building-blocks.md#b551-b486-promoted-at-paper-level) · [B542](../../wiki/pages/10-verified-building-blocks.md#b542-a-fixed-receiver-and-the-connected-packet)
+
+[derived] **[Qualified / Disputed / Repaired — Active Errata]** The unmarked-only transfer is sketched. All-rank Vojta to Subspace still needs geometric realization and descent. Neither edge supplies the printed tower. [B528](../../wiki/pages/10-verified-building-blocks.md#b528-the-sparse-real-exponent-and-the-linear-vojta-argument) · [B551](../../wiki/pages/10-verified-building-blocks.md#b551-b486-promoted-at-paper-level)
+
+[derived] **[Single-Family Paper Proof — Pending Independent Cross-Family Audit]** At $B=r^8$ the remaining MEB target is $\ell(r)\le(2+o(1))\log r$. The signed pole calculation prices both orientations. Its common-label width cost must be included before claiming a gain. [B566](../../wiki/pages/10-verified-building-blocks.md#b566-five-readings-of-the-same-contact-depth) · [B567](../../wiki/pages/10-verified-building-blocks.md#b567-opposite-poles-and-conditional-non-cm-products)
+
+[read] **[External Unaudited Claim — Under Active Hostile Audit]** If the external Theorem A holds, the one-triple loss is at most $(17/16)\log r+\log2$ above its cutoff. The local reduction leaves the external premise to be audited. [B573](../../wiki/pages/10-verified-building-blocks.md#b573-twelve-external-manuscripts-and-two-conditional-tests)
+
 [lean-direct] **E09-Joint is unconditionally closed at its literal two-premise type** `AbcInequalityFields.Statement → AbcInequalityRationals.Statement → SzpiroConjectureSharp.Statement`. Carbon certified Astra’s `DirectArrow_E09Joint_Complete.lean` (module #70, 1,297 lines, 212 declarations, 174 theorems) with an unqualified **PASS** in independent Gate B #20. The two abc statements are the premises of the theorem. In the 41-file hypergraph this takes the irredundant generating SCCs **33 → 32**. [Bad index and joint exports](../../attacks/lean_direct/DirectArrow_E09Joint_Complete.lean#L1217-L1277) · [Literal archive type](../../attacks/wave-10/gateb_lean_audit_w10_e09joint_carbon.md#L68-L82) · [Graph and irredundancy](../../wiki/pages/01-dependency-graph.md)
 
 ## How the six archive bounds follow

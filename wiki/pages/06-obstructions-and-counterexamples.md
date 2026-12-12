@@ -1,5 +1,13 @@
 # Obstructions and counterexamples after Wave 3
 
+## Pass v24 · Counterexamples to stronger formulations
+
+[derived] **[Cross-Family Verified]** A fixed additive error fails at $g/2$. A trace expectation of linear order need not imply typical failure. The missing-cell graph loses 40 dimensions out of 1,200 at 10169. [B549](../../wiki/pages/10-verified-building-blocks.md#b549-endpoint-height-and-an-order-six-sign-change) · [B550](../../wiki/pages/10-verified-building-blocks.md#b550-squarefree-descent-below-five-sixths) · [B552](../../wiki/pages/10-verified-building-blocks.md#b552-octic-sharpness-and-a-linear-depth-three-obstruction)
+
+[derived] **[Qualified / Disputed / Repaired — Active Errata]** The diagonal matrix $(1,1,10)$ forces the spectral clamp. A first-order test on one kernel vector can miss the relevant class. The proposed two-power sequence loses integrality, and the ramified DVR test defeats the stated extension. [B568](../../wiki/pages/10-verified-building-blocks.md#b568-the-torus-minimum-and-the-normalized-surplus) · [B551](../../wiki/pages/10-verified-building-blocks.md#b551-b486-promoted-at-paper-level) · [B566](../../wiki/pages/10-verified-building-blocks.md#b566-five-readings-of-the-same-contact-depth)
+
+[derived] **[Single-Family Paper Proof — Pending Independent Cross-Family Audit]** SC-17 through SC-20 flag composition, individual rather than whole-block leverage, changed pencil starts and vanishing exponential growth in signed spectra. These are scoped tests awaiting cross-family confirmation. [B577](../../wiki/pages/10-verified-building-blocks.md#b577-cinna-transfers-from-solved-conjectures)
+
 [read] Each row identifies a hypothesis under which a construction fails, and the work still possible outside it. This is the mathematical filter in the investigation plan. Research directive (Git blob `a04680132e62`, lines 3–8) · [Earlier hard filters](02-hard-filters-refuted.md) [Pass v18 corrections](../../wiki/pages/06-obstructions-and-counterexamples.md#explicit-counterexamples-at-pass-v18)
 
 ## Horizontal and specialization obstructions

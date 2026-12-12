@@ -1,5 +1,19 @@
 # Artin holomorphy, multiplicity signs and converse theorems
 
+## Pass v24 · Pole transport and the remaining upper bounds
+
+[derived] **[Cross-Family Verified]** At 41959 the virtual doublet quotient has a pole below 0.67. A real pole forces a quartet. The separate rank-four virtual square has a pole below 15. Genuine doublet holomorphy remains open. [B526](../../wiki/pages/10-verified-building-blocks.md#b526-coherent-multiplication-and-a-virtual-pole) · [B535](../../wiki/pages/10-verified-building-blocks.md#b535-the-virtual-quartet-and-the-corrected-pairing) · [B542](../../wiki/pages/10-verified-building-blocks.md#b542-a-fixed-receiver-and-the-connected-packet)
+
+[derived] **[Cross-Family Verified]** The critical split norm survives thin cubing. A 69-coefficient product test separates pairs. The 36-coefficient joint test adds $(a-b)^2/5$ to $ab$ and detects compensated poles in its disk. Completely split prime means remove the $3/4$ exception at the closing step. [B538](../../wiki/pages/10-verified-building-blocks.md#b538-short-cusp-blocks-and-mobile-contacts) · [B540](../../wiki/pages/10-verified-building-blocks.md#b540-exact-cyclotomic-descent) · [B557](../../wiki/pages/10-verified-building-blocks.md#b557-the-published-sieve-bound-and-paired-coefficients) · [B562](../../wiki/pages/10-verified-building-blocks.md#b562-detecting-a-compensated-pole)
+
+[derived] **[Cross-Family Verified]** Under reciprocity one primitive twist pole persists at every allowed powerful level. The sharp cyclic height is $\varphi(d)/2$. The H-type count is bounded. The stacked equations add no independent constraint. [B561](../../wiki/pages/10-verified-building-blocks.md#b561-primitive-poles-at-powerful-level) · [B574](../../wiki/pages/10-verified-building-blocks.md#b574-audit-9-on-cm-surfaces-and-the-analytic-tests) · [B578](../../wiki/pages/10-verified-building-blocks.md#b578-retiring-the-stacked-convolution-test)
+
+[derived] **[Qualified / Disputed / Repaired — Active Errata]** At $d=1/5$ compare the B-type frequency exponent with $1+a$. A bound $8d$ would still suffice to pass $4/5$. Extract Laurent data only after keeping higher-order contributions. [B574](../../wiki/pages/10-verified-building-blocks.md#b574-audit-9-on-cm-surfaces-and-the-analytic-tests) · [B568](../../wiki/pages/10-verified-building-blocks.md#b568-the-torus-minimum-and-the-normalized-surplus)
+
+[derived] **[Single-Family Paper Proof — Pending Independent Cross-Family Audit]** C1 tests the opposite poles. C2 and its Green-function refinement price regularized differences. The proposed single-conductor multiplicity and mass lower bounds require full reciprocity. Fixed-level second-kind symbols face the four KC-6 obstructions. [B567](../../wiki/pages/10-verified-building-blocks.md#b567-opposite-poles-and-conditional-non-cm-products) · [B572](../../wiki/pages/10-verified-building-blocks.md#b572-many-twists-at-one-conductor) · [B575](../../wiki/pages/10-verified-building-blocks.md#b575-fixed-level-involution-and-cusp-jumps)
+
+[read] **[External Unaudited Claim — Under Active Hostile Audit]** The conditional off-line conclusion from Family 384 leaves a signed critical-line problem even if every asserted zero location is granted. [B573](../../wiki/pages/10-verified-building-blocks.md#b573-twelve-external-manuscripts-and-two-conditional-tests)
+
 ## Workbench Summary
 
 > **What Works** · [derived] Astra’s single smooth $w$ has Mellin transform zero-free on $\Re s>0$. For coefficients of $L(s,\rho)$ itself, an independent $S_{\rho,w}(X)=o_\rho(\sqrt X)$ would exclude poles of every order on the critical line. The separate one-sided completely split prime criterion gives off-line control. *Astra R3 41–47* *(private archive)* *PL1–PL3, CP-048 48–74* *(private archive)*

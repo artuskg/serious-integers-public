@@ -1,5 +1,11 @@
 # Selected cyclotomic jets
 
+## Pass v24 · Derivations and marked contacts
+
+[derived] **[Cross-Family Verified]** If infinitely many $\Phi_{p^2}$ divide the derivative factor in the corresponding local power series rings then it vanishes. Injectivity gives the Habiro version. At good reduction the least transfer multiplier $p^{m-1}$ is independent of the marked point. [B548](../../wiki/pages/10-verified-building-blocks.md#b548-conductor-contacts-and-cyclotomic-divisibility) · [B555](../../wiki/pages/10-verified-building-blocks.md#b555-audit-5-on-elliptic-products-and-external-transfers)
+
+[derived] **[Single-Family Paper Proof — Pending Independent Cross-Family Audit]** The proposed contact dictionary locates the arithmetic in the depths of the marks. Local data at finitely many primes leave the global radical-mass inequality open. [B566](../../wiki/pages/10-verified-building-blocks.md#b566-five-readings-of-the-same-contact-depth)
+
 ## Workbench Summary
 
 > **What Works** · [derived] One Laurent polynomial $F_{r,S}$ has the exact least denominator $\prod_{p\in S}p^{\lceil r/(p-1)\rceil}$ and coefficient norm bounded solely in terms of $r$. Pool all large-prime kernels before correcting their Taylor coefficients. *Astra R3 9–17* *(private archive)* *Pro continuation 2 13–38* *(private archive)*

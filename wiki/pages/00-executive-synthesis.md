@@ -1,5 +1,19 @@
 # Executive synthesis
 
+## Pass v24 · What changed in the proofs
+
+[read] **`7efd5b8` · Gate C: 0/6.** ABC, AXD, ERH, ARTIN, DED and GEOM all remain open. [Status](../../STATUS.md) · [Decisions and sources](../../wiki/pages/09-changelog.md#pass-v24--13-december-2026)
+
+[derived] **[Cross-Family Verified]** Two results have different logical force. B486 starts from literal genus-two BMY and obtains all positive slacks for bounded-degree abc with a free intercept. The Lang–Silverman proof for mixtures of CM elliptic and surface factors needs no such conjectural premise and allows arbitrary total dimension. Neither yields a universal anchor. [B551](../../wiki/pages/10-verified-building-blocks.md#b551-b486-promoted-at-paper-level) · [B563](../../wiki/pages/10-verified-building-blocks.md#b563-every-cm-surface-and-their-mixed-products) · [B546](../../wiki/pages/10-verified-building-blocks.md#b546-varying-cm-elliptic-factors)
+
+[derived] **[Single-Family Paper Proof — Pending Independent Cross-Family Audit]** The proposed extension to arbitrary simple CM factors replaces reflex-rank arguments by a common-field isogeny count. The non-CM elliptic-product theorem retains the concentration and degree assumptions in A4. These arguments still need independent review. [B570](../../wiki/pages/10-verified-building-blocks.md#b570-the-proposed-extension-to-all-cm-dimensions) · [B567](../../wiki/pages/10-verified-building-blocks.md#b567-opposite-poles-and-conditional-non-cm-products)
+
+[derived] **[Cross-Family Verified]** At 41959 a second channel detects cancellation hidden in the product. The stacked convolution system adds no equation. Full reciprocity transports a pole to primitive twists, leaving an upper estimate on genuine arithmetic data as the missing step. [B562](../../wiki/pages/10-verified-building-blocks.md#b562-detecting-a-compensated-pole) · [B561](../../wiki/pages/10-verified-building-blocks.md#b561-primitive-poles-at-powerful-level) · [B578](../../wiki/pages/10-verified-building-blocks.md#b578-retiring-the-stacked-convolution-test)
+
+[derived] **[Qualified / Disputed / Repaired — Active Errata]** The curved Subspace edge, preprint sieve quadratures and unrestricted period-frame tests remain outside the verified conclusions. The accepted 41-file register stays at 21 free and 28 printed generators. [B528](../../wiki/pages/10-verified-building-blocks.md#b528-the-sparse-real-exponent-and-the-linear-vojta-argument) · [B553](../../wiki/pages/10-verified-building-blocks.md#b553-excluding-central-order-seven) · [B568](../../wiki/pages/10-verified-building-blocks.md#b568-the-torus-minimum-and-the-normalized-surplus)
+
+[read] **[External Unaudited Claim — Under Active Hostile Audit]** The 12 manuscripts in Families 382–384 are under active triple-family hostile review. The single-triple and Heilbronn tests are conditional and earn zero Gate C credit. [B573](../../wiki/pages/10-verified-building-blocks.md#b573-twelve-external-manuscripts-and-two-conditional-tests)
+
 [read] On the investigation’s working premise, the 41 released Lean statements from Levent Alpöge’s December 8 announcement are sound. They expose definitions and numerical bounds, with `sorry` at the theorem endpoints. Their statements constrain any reconstruction, but leave the root theorem, the proposed absolute shtuka and the proofs of the analytic assertions unpublished in this corpus. The “via Stepanov” clue and Scholze attribution come from the announcement as quoted in the frozen reports. *Astra R1 5–9* *(private archive)* *Fable R1 3–21* *(private archive)* *Coordinator R2 11–24* *(private archive)* [ArtinHolomorphy.lean 42–60](../../statements_only/statements_only/ArtinHolomorphy.lean#L42-L60) [Pass v19 · fields, slopes and global benchmarks](../../wiki/pages/01-overview.md) [Current v23 synthesis](../../wiki/pages/00-executive-synthesis.md#pass-v23-evidence)
 
 ## Pass v23 evidence
