@@ -1,0 +1,19 @@
+Status info:
+Status: Granted.
+Status description: unspecified
+Failure info: unspecified
+
+TST info:
+Version: 1
+Policy OID: 2.16.840.1.114412.7.1
+Hash Algorithm: sha256
+Message data:
+    0000 - d4 c6 93 74 59 29 be 55-96 96 98 b2 86 c8 e1 03   ...tY).U........
+    0010 - cf 6a 36 da 0f 2d 83 fc-99 b2 88 34 e0 14 b6 2f   .j6..-.....4.../
+Serial number: 0xED06D2C7673C4793F59859F4B2AA7AAF
+Time stamp: Dec 12 19:01:36 2026 GMT
+Accuracy: unspecified
+Ordering: no
+Nonce: 0x3756A889141D3136
+TSA: unspecified
+Extensions:

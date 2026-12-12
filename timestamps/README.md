@@ -1,10 +1,20 @@
-# Public Cryptographic Timestamps (`serious-integers-public`)
+# Public cryptographic timestamps
 
-Each directory below holds an independent 3-layer timestamp bundle proving the exact Git commit SHA, tree SHA, and file-by-file SHA-256 manifest of `artuskg/serious-integers-public` existed no later than the recorded UTC time:
+Each manifest identifies a public Git commit, its tree and the SHA-256 digest of every tracked file. The UTC column records when the tool created the bundle. Each signed token carries its own time.
 
-1. **OpenTimestamps (`.ots`):** Bitcoin blockchain Merkle proof (zero-trust; verify offline with `ots verify manifest.txt.ots` after upgrading once Bitcoin confirms).
-2. **RFC 3161 (`.tsr`):** Signed X.509 timestamp tokens from DigiCert and FreeTSA (inspect with `openssl ts -reply -in manifest.txt.digicert.tsr -text`).
-3. **Software Heritage (`software_heritage_receipt.json`):** Independent Inria/UNESCO Save Code Now archival receipt for `https://github.com/artuskg/serious-integers-public`.
+1. **RFC 3161.** A granted token binds the manifest digest to the issuing authority’s signed time. The table lists each authority’s response separately.
+2. **OpenTimestamps.** A calendar receipt is pending until a Bitcoin attestation is available. Use `ots upgrade` on a working copy and `ots verify` to check the Bitcoin proof.
+3. **Software Heritage.** The original receipt records the Save Code Now request. The service reports the resulting visit and archived revision separately.
+
+## Wiki Pass v24
+
+[Manifest](20261212T190133Z_7c5b875/manifest.txt) for public commit `7c5b875e52cd8a8838e12be7f33e3b407bcce180` · SHA-256 `d4c693745929be55969698b286c8e103cf6a36da0f2d83fc99b28834e014b62f`
+
+- DigiCert signed at **2026-12-12 19:01:36 UTC** and Sectigo at **19:01:37 UTC**. Both tokens verified against the manifest and the original query. Sectigo’s signing certificate list uses the cross-signed R46 certificate chained to the USERTrust RSA Certification Authority. The additional FreeTSA endpoint returned HTTP 500.
+- All four calendar submissions succeeded. The [detached proof](20261212T190133Z_7c5b875/manifest.txt.ots) contains four pending attestations. Bitcoin confirmation remains outstanding in this bundle.
+- [Save Code Now request 2754346](https://archive.softwareheritage.org/api/1/origin/save/2754346/) completed a full visit. The [snapshot](https://archive.softwareheritage.org/api/1/snapshot/54843fa59eae0442528cd03fbac8dbc412346825/) records this exact revision on `main`. The [saved branch mapping](20261212T190133Z_7c5b875/software_heritage_snapshot.json) supplements the original pending receipt.
+
+## Bundle index
 
 | Bundle | Public Commit | Stamped UTC | Manifest SHA-256 | RFC 3161 (DigiCert / Sectigo / FreeTSA) | OpenTimestamps | Software Heritage |
 |---|---|---|---|---|---|---|
@@ -19,3 +29,4 @@ Each directory below holds an independent 3-layer timestamp bundle proving the e
 | [`20261212T064034Z_9ff74d7`](20261212T064034Z_9ff74d7/summary.json) | `9ff74d7` | `2026-12-12T06:40:34Z` | `66287045f1429711...` | `ok` / `ok` / `error` | `4 calendars` | `accepted` |
 | [`20261212T101513Z_42a72cf`](20261212T101513Z_42a72cf/summary.json) | `42a72cf` | `2026-12-12T10:15:13Z` | `2b0b4a14a4aa7eaf...` | `ok` / `ok` / `error` | `4 calendars` | `accepted` |
 | [`20261212T182731Z_d9606e8`](20261212T182731Z_d9606e8/summary.json) | `d9606e8` | `2026-12-12T18:27:31Z` | `499b64eecbad5310...` | `ok` / `ok` / `error` | `4 calendars` | `accepted` |
+| [`20261212T190133Z_7c5b875`](20261212T190133Z_7c5b875/summary.json) | `7c5b875` | `2026-12-12T19:01:33Z` | `d4c693745929be55...` | `ok` / `ok` / `error` | `4 calendars` | `accepted` |

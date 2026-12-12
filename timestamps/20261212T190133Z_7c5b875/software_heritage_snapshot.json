@@ -1,0 +1,16 @@
+{
+  "branches": {
+    "HEAD": {
+      "target": "refs/heads/main",
+      "target_type": "alias",
+      "target_url": "https://archive.softwareheritage.org/api/1/revision/7c5b875e52cd8a8838e12be7f33e3b407bcce180/"
+    },
+    "refs/heads/main": {
+      "target": "7c5b875e52cd8a8838e12be7f33e3b407bcce180",
+      "target_type": "revision",
+      "target_url": "https://archive.softwareheritage.org/api/1/revision/7c5b875e52cd8a8838e12be7f33e3b407bcce180/"
+    }
+  },
+  "id": "54843fa59eae0442528cd03fbac8dbc412346825",
+  "next_branch": null
+}
