@@ -1,0 +1,14 @@
+segments regenerated d45e904ad27bccbf4f6d78205a83fa8ac50d7af4686f9ac33f2e73db0165e091
+segments rejected 91 direct 91 regeneration 0
+strips regenerated 9c6ddc621a81d43cb6227a6870491b9c926315bcdbac9ff933421bb07b4dac7a
+strips rejected 220 direct 220 regeneration 0
+rank regenerated 8f0ed5c3a3c14ee0054479d828890d565d9469825f9952428277bb3f8e366691
+rank rejected 51 direct 51 regeneration 0
+products regenerated 39e5ab5e72fc826280bf5cc174ff6b605dd2b1f39d879b757710bb7eca82666f
+products rejected 121 direct 72 regeneration 49
+density regenerated 77b9b5f30654cf60275753992766986e6d73901342606c6cb8c606b90ee80800
+density rejected 35 direct 35 regeneration 0
+split regenerated fe6c4fbd36a8fe8c0938b58fb46b43575b0fd340d0a95f851bb205163338ec0b
+split rejected 86 direct 86 regeneration 0
+PASS 604 distinct mutations rejected, 555 direct, 49 by regeneration
+No analytic, modular or asymptotic inference follows from mutation counts.

@@ -49,3 +49,41 @@ Each lead states the proved/certified result (`[P]` / `[C]`), why it changes the
   2. *`SkolemPositivity.lean`:* `¬IsCriticalClass 7` reflects the exact one-sided inhomogeneous threshold $2\pi \approx 6.283185 < 7$; explicit order-6 integer witness (`|B|/A = 0.5 < 7`) stays $\ge 0$ for $0 \le m \le 392$ and turns negative at $m^* = 393$.
   3. *`ErdosSzemeredi.lean` & `ZilberPink*`:* Refutes Twin B's single-exponential `R-4.1` conjecture $(p-1)^{n+1}$ at every fixed $p \ge 2$ via double-exponential smooth boxes $N_0(p, 1, n) \ge p^{p^{\lfloor 0.41(n+1)\rfloor - O(\log n)}}$ (`p=2, N=2048` witness), and certifies $\mathfrak{sl}_2(\mathbb Z)$ `LieLattice` Cartan positivity & CM complexity $v_0^2 - v_1^2 - v_2^2 = |\Delta_{\mathrm{CM}}|$.
 - **Pointers:** `LAB_NOTEBOOK.md` `R1-05`; `FINAL_REPORT.md` §6; `scripts/c05_archive_bridges_wronskian_skolem_r41.py` (`DIGEST c05 b75702b0480e97a8`).
+
+
+---
+
+# ROUND 2 ADDENDUM — Audit Corrections (`Lane 3 R4`) & Four New Actionable Leads (`Leads 7–10`)
+
+> **Audit Correction Notice on Round 1 Leads 1, 3, 6 (`Astra Lane 3 R4`):**
+> - In **Lead 1**, $r_{\mathrm{ac}} = r_\infty = m_f$ (`43/43` forms) and `OBL-PET-REP <=> ABC` hold strictly on the **primal** integral cusp-expansion lattices $S_{\mathrm{ac}} \subseteq S_\infty$ with unnormalized Petersson norm ($\delta_f = \|f\|^2 / m_f = \operatorname{area}(\Lambda_{E_{\mathrm{opt}}})/(4\pi^2)$; dual lattices reverse inclusion and have minimum $1$ by primitivity of $f$), with corrected signed Frey optimal/Frey period area ratios `2, 2, 4` (`53130A`: $121 + 48234375 = 48234496$, $\delta_f \approx 2.06798 \times 10^{-7}$, shortfall $\approx 91$ vs $1/N$).
+> - In **Lead 3**, use strictly the **repaired split-cusp transform** $C(s) = \pi^{3/2}\int_0^{1/\pi} T(y)(\pi y)^{s-1/2} dy/y$ (`Coach #1 Thm 3.2`, $\mathcal E_{\mathrm{CL}}^{\mathrm{rep}} = \sum_{j \ge 1} j |b_j|^2 = \pi^3 \int_0^\infty x |T(e^{-x}/\pi)|^2 dx$) and even-doublet gamma factor $\Gamma_{\mathbb R}(s + 1)^2$ (raw $L(s(z))$ Dirichlet energy is always infinite).
+> - In **Lead 6**, separate genus-0 families handle $N = 1..5$ (`N=3` sum on $Q_5$ is $24 u v w \neq 0$), char-7 uses $(t, t+1, 1, -2t-2)$, fixed-prime `R-4.1` improves to $N_0(p, 1, n) > p^{(c n)^{n+1}}$, and `ZilberPinkHeights.ComplexityAtMost` uses the index-2 lattice $L_{\mathrm{even}}$ and existential generator framing below (`Lead 10`).
+
+---
+
+## 7. Unconditional `ZFC` Refutation of `FourTermEquation.OffLines` at $N = 6$ Even Over $F = \mathbb Q$ (`[P]`, `[C]`)
+- **Result:** Using $(x_0^2 + x_0 x_1 - x_1^2)^3 + (x_0^2 - x_0 x_1 - x_1^2)^3 = 2 x_0^6 - 2 x_1^6$, the smooth degree-$4$ genus-$1$ quadric intersection
+  $$E_6^{\mathbb Q} : \bigl\{5 x_2^2 = x_0^2 + x_0 x_1 - x_1^2,\;\; x_3^2 = x_0^2 - x_0 x_1 - x_1^2\bigr\} \;\subset\; S_6 : -2 x_0^6 + 2 x_1^6 + 125 x_2^6 + x_3^6 = 0$$
+  over $F = \mathbb Q$ ($c = (-2, 2, 125, 1)$) is $\mathbb Q$-birationally isomorphic (via basepoint $[2:1:1:1]$) to $E_{\min} : Y^2 = X^3 + 325 X + 4250$, which has **Mordell–Weil rank $\ge 1$ over $\mathbb Q$** (generator $P_{\min} = (-5, 50)$, $\hat h(P_{\min}) \approx 0.9333935 > 0$). Because $E_6^{\mathbb Q}$ meets the $6$ two-term planes in at most $144$ geometric points, $\{k \cdot P_{\min} : k \ge 1\}$ generates infinitely many primitive integer quadruples (`k=1`: $[-82, 19, -31, 89]$; `k=7`: $46$-digit integers, $\log H = 105.35$) of unbounded height, **closing `Lead 6`'s `R-C5` open slot and proving `7 ≤ N` in `FourTermEquation.lean:26` is 100% sharp over $\mathbb Q$!**
+- **Pointers:** `LAB_NOTEBOOK.md` `R2-03`; `ROUND2_REPORT.md` §4.1; `scripts/c08_four_term_sextic_resolution.py` (`DIGEST c08 7511546424709ef0`).
+
+---
+
+## 8. Odd Adams Orbit Exhaustion & the Same-Index $\sqrt{5}$-Adic Congruence Barrier $\theta_5 = \psi^5(2_a)$ (`[P]`, `[C]`)
+- **Result:** In $R(2.A_5)$, the $6$-element odd Adams orbit $\{\psi^m(2_a) : m\text{ odd}\} = \{2_a, 2_b, 4_f - 2_a, 4_f - 2_b, 6_s - 4_f, 6_s - 2_a - 2_b\}$ exhausts $\{2_a, 2_b\}$ plus all four det-$1$ virtual spin counterfeits (`3d5fa8d` §4.1), with $\psi^1(2_a) + \psi^3(2_a) + \psi^5(2_a) = 6_s$ coupling $2_a$ to Hecke entirety of $L(s, 6_s)$ against infinite positive-density $-I \mapsto +I$ relabeling. Crucially, $\theta_5 = \psi^5(2_a) = 6_s - 4_f = 2H - G$ has an exact global $\mathrm{SL}_2$ Euler product matching $2_a$'s conductor $41959^2$, $L_P \equiv 1$, $\Gamma_{\mathbb R}(s+1)^2$, $W = -1$, $|\theta_5(q)| \le 2$, all Adams congruences ($\psi^p(\theta_5) = \theta_5$ for $p \ge 5$), and all primitive twist functional equations, **and** satisfies $a_n(2_a) \equiv a_n(2_b) \equiv a_n(\theta_5) \pmod{\sqrt{5}\,\mathbb Z[\varphi]}$ for **every** $n \ge 1$ (`100,000/100,000` checked)—while $\mathcal E_{\mathrm{CL}}^{\mathrm{rep}}(\theta_5) = \infty$ unconditionally! Meanwhile, `d2f22a3` §3's signed reflected decoy $D(s)$ has $\mathcal E_{\mathrm{CL}}^{\mathrm{rep}}(D) = \infty$ and real-ray Fricke violation $2 T_D(1/P) = 0.2696763006$.
+- **Direct Handoff to Analytic `41959` Lanes:** Stop trying to prove $\mathcal E_{\mathrm{CL}}^{\mathrm{rep}}(2_a) < \infty$ from $p$-adic Adams congruences or twist functional equations alone ($\theta_5$ blocks every such proof!); focus exclusively on archimedean / integer zero-multiplicity positivity of $F = L(s, 6_s)L(s, 4_s)$ to eliminate $\theta_5$'s low-height virtual-pole boxes (`Lane 3 R4 §1.1`).
+- **Pointers:** `LAB_NOTEBOOK.md` `R2-01`; `ROUND2_REPORT.md` §2; `scripts/c06_adams_relabeling_and_decoy_energy.py` (`DIGEST c06 b4f1acb9a3c4908b`).
+
+---
+
+## 9. Depth-2 Optimality of 1D Kodaira–Spencer Tower Sections & Primal $J_0(N)$ $m_f$-Conservation (`[P]`, `[C]`)
+- **Result:** Pulling back `8ec7dca` §B4–B5's logarithmic differential across all tower depths gives $\frac{\omega_n}{d\log(\tilde t/(1-\tilde t))} = 2^{-(n+2)} D_n$ with $D_n = \frac{T_0}{u_n}\prod_{j=1}^{n-1}((1-2z_j)u_j^{-2})$. Across $L_2, L_3, L_4$ (`deg 16, 32, 64`), $c/R$ survives with invariant exponent $1$, $W_0^{(n)}$ dilutes monotonically (`[1, 3^9, 1+3^9]`: `2 -> 1`), and squared step-1 marks incur a new $-1$ pole (`[13, 5, 18]`: `0 -> -1`). On $J_0(N)$, the primal Gram factorization $\det G_{\mathrm{Pet}}(S_\infty) = \frac{\delta_f}{m_f}\det G_{\mathrm{Pet}}(S_-)$ (`29/29` forms) yields $h_{\mathrm{mod}}(J_0(N)) = h_{\mathrm{Fal}}(E_{\mathrm{opt}}) + h_{\mathrm{mod}}(A_-) + \frac{1}{2}\log m_f$, cancelling $\log m_f$ across isogeny glue.
+- **Direct Handoff to Diophantine Lanes (Astra & Fable):** Neither climbing the 1D Belyi tower past $n = 2$ nor summing single-variable modular differentials across $J_0(N)$ cancels $c/R$; any genuine Kodaira–Spencer breakthrough must change the **geometric base dimension** (product / Hilbert modular surface).
+- **Pointers:** `LAB_NOTEBOOK.md` `R2-02`; `ROUND2_REPORT.md` §3; `scripts/c07_kodaira_spencer_tower_and_j0_faltings.py` (`DIGEST c07 c562bf7f20a17f5b`).
+
+---
+
+## 10. `ZilberPinkHeights` Adjoint Neatness Boundary (`3 ∣ M`), Lorentz CM Bounds, & Rank-7 `MixedShimura.Datum 7` (`[P]`, `[C]`)
+- **Result:** Explains `3 ∣ M` in `ZilberPinkHeights.lean:255` via explicit `M = 2` order-2 adjoint torsion $\gamma_2 = \operatorname{diag}(1, -1, -1) \in \mathtt{congruenceSubgroup}(L_{\mathrm{even}}, J_0, 2)$ negating $B_0 = (0, 1, i)^T$ and forcing all odd-weight `IsForm`s to vanish at $J_0$; proves generator/orbit-independent Lorentz lower bounds $\omega \ge \lceil\sqrt{D_{\mathrm{prim}}}\rceil$ + Gauss-reduced existential upper bounds on `ComplexityAtMost`; and certifies an explicit non-pure rank-7 `MixedShimura.Datum 7` ($\mathfrak{csp}_2(\mathbb Z) \ltimes \mathfrak{heis}_3(\mathbb Z)$, `complexDimension - finrank_Q u = 3 - 1 = 2`).
+- **Pointers:** `LAB_NOTEBOOK.md` `R2-04`; `ROUND2_REPORT.md` §4.2; `scripts/c09_zilber_pink_boundaries_and_mixed_datum.py` (`DIGEST c09 916b36ecb7becdb2`).

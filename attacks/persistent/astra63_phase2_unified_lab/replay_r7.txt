@@ -1,0 +1,22 @@
+regenerating rank
+rank a1ffa9d30763c79354df96e45c8758aff5b8d776064b5048562182197a50d056
+endpoint e24 [[677024894143658047138395, 677024894143658047138396], [832297510585634195286160, 832297510585634195286161]] actual fiber slack [-48524, 1371235]
+rank distinct rejected 34 by direct invariants 34 by full regeneration 0
+regenerating spectral
+spectral a6c3d7e2b01c1a24baae70fbc671e31ee2e32623c2c674fde48bdb48bf23cad9
+Poisson e18 [[26271419530337842885, 26271574616916358854], [28021786682907670029, 28021941769486185998], [33941835134886065079, 33941990221464581048], [19096224136858774907, 19096418770515209596]] terms [148932, 149235] fixed block 33
+spectral distinct rejected 47 by direct invariants 4 by full regeneration 43
+regenerating window
+window e5d07fc65326244940da8d4ef3953f991680c9e24ef322369723552a60121145
+minimax product offsets [-3, 65] test starts [4, 29, 95]
+window distinct rejected 32 by direct invariants 29 by full regeneration 3
+regenerating brox
+brox c1c468e903d499c1f495c70eba52535e91b336082188ebfa8e283905bad4a2d4
+rows 90 vanishing determinant by orientation [36, 30]
+brox distinct rejected 52 by direct invariants 52 by full regeneration 0
+regenerating mobile
+mobile f6ada22b7bdd363231f37939615baa1e7264f50742647c988eaa7251620c3d96
+lifts [720006, 360211, 3] [[17, 14], [1873, 1770], [463297, 67121]] charge e18 [73363705193065266, 73363705193065267]
+mobile distinct rejected 37 by direct invariants 32 by full regeneration 5
+rejected 202 of 202 distinct negative controls
+PASS Round 7 finite checks. Gate C 0/6.

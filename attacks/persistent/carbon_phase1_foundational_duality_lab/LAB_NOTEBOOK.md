@@ -191,3 +191,103 @@
   - Verified archive custody (`346,624` bytes, SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8`, `41` `.lean` files, `8` archive anchor bindings), all `5` sub-suite digests (`c01`–`c05`), and **`16/16` adversarial negative mutation controls (`M01`–`M16`)** `REJECTED_AS_EXPECTED`.
 
 - **P (Round 1 Checkpoint Decision).** Freeze Round 1 deliverables with strict `Gate C: 0/6` and `Research Leverage: HIGH`, sync `CHECKPOINT.md`, `FINAL_REPORT.md`, `MINING_INDEX.md`, and one validated `wiki/inbox/` entry, and stand ready for Round 2 steering on `R-C1`–`R-C6`.
+
+
+---
+
+## ROUND 2 · Continuity From `0b30c36`, Lane 3 R4 Hostile-Audit Integration, & Three Round 2 Discovery Missions (`R2-A`, `R2-B`, `R2-C`)
+
+**Round 2 Baseline.** 12 December 2026 (`0b30c36`). Preserves Round 1 snapshot (`FINAL_REPORT.md` and `scripts/carbon_phase1_foundational_duality_check.py`) untouched while integrating Wave 20 landmarks (`8ec7dca`, `0ff3957`, `d2f22a3`, `3d5fa8d`) and all verified corrections from Astra Lane 3 R4 (`attacks/wave-20/astra63_w20_r4_uncond_pole_core_and_carbon_0b30c36_audit.md`):
+1. **`OBL-PET-REP` Primal Repair (`Lane 3 R4 §3.1`):** Uses strictly the **primal** integral cusp-expansion lattices $S_{\mathrm{ac}} \subseteq S_\infty$ and unnormalized Petersson norm $\|f\|^2 = \int_{X_0(N)} |f|^2 dx\,dy$, where $\delta_f = \|f\|^2 / m_f = \operatorname{area}(\Lambda_{E_{\mathrm{opt}}}) / (4\pi^2)$ (the dual lattices reverse inclusion and have minimum $1$ by primitivity of $f$), together with the corrected signed Frey triples and optimal-to-Frey period area ratios `2, 2, 4` (`53130A`: $121 + 48234375 = 48234496$, shortfall $\approx 91$ vs $1/N$).
+2. **Repaired Split-Cusp $\kappa = 3$ Transform (`Coach #1 Thm 3.2` / `Lane 3 R4 §3.2`):** Uses strictly $C(s) = \pi^{3/2}\int_0^{1/\pi} T(y)(\pi y)^{s-1/2} dy/y$, $b_j = [z^j] C(s(z))$, $\mathcal E_{\mathrm{CL}}^{\mathrm{rep}} = \sum_{j \ge 1} j |b_j|^2 = \pi^3 \int_0^\infty x |T(e^{-x}/\pi)|^2 dx$, and even-doublet gamma factor $\Gamma_{\mathbb R}(s + 1)^2$ (zero raw-$L(s(z))$ Dirichlet energy usage).
+3. **Archive Refinements (`Lane 3 R4 §3.4–§3.6`):** Separate genus-0 four-term families for $N = 1..5$ (cubic sum on $Q_5$ is $24 u v w \neq 0$), repaired char-7 family $(t, t+1, 1, -2t-2)$, rank-2 two-column Wronskian bound covering missing coordinates, stronger fixed-prime `R-4.1` bound $N_0(p, 1, n) > p^{(c n)^{n+1}}$ ($0 < c < e$), and index-2 parity + existential generator framing on `ZilberPinkHeights.ComplexityAtMost`.
+
+---
+
+### Entry R2-01 · Mission R2-A (`R-C4`): Odd Adams Orbit Classification on $R(2.A_5)$, Thin-Prime Relabeling Dichotomy, $p$-Adic Adams Barrier $\theta_5$, & Repaired Split-Cusp Screen on Signed Reflected Decoy $D(s)$
+
+- **H (Hypothesis & Object).**
+  1. Classify all exterior powers $\lambda^k(\chi)$ and the full odd Adams monoid orbit $\{\psi^m(2_a) : m \ge 1\text{ odd}\}$ in $R(2.A_5)$.
+  2. Test whether $\Lambda$-ring / mod-$p$ Adams congruences eliminate `3d5fa8d` §4.2's deterministic thin-prime relabeling ($-I \mapsto +I$).
+  3. Test whether unlocalized $p$-adic Adams congruences + twist functional equations can prove $\mathcal E_{\mathrm{CL}}^{\mathrm{rep}}(2_a) < \infty$, or whether $\theta_5 = \psi^5(2_a) = 6_s - 4_f$ creates an exact same-index congruence barrier.
+  4. Test `d2f22a3` §3's signed reflected decoy $D(s)$ strictly under the **repaired split-cusp transform $C_D(s)$** and the real-ray / finite-angle Fricke Cosh-Laplace formula.
+
+- **S (Exact Worker Execution & Receipt).**
+  - Script: `scripts/c06_adams_relabeling_and_decoy_energy.py` (`python -B`), exit `0`, `[C]` receipt:
+    `DIGEST c06 b4f1acb9a3c4908b`
+  - Verified outputs:
+    - All $9$ irreps of $2.A_5$ have effective exterior powers $\lambda^k(\chi) \in R^+(2.A_5)$ and top $\det(\chi) = 1$.
+    - Odd Adams orbit $\{\psi^m(2_a) : 1 \le m \le 119\text{ odd}\}$ has exact size `6`: $\{2_a, 2_b, 4_f - 2_a, 4_f - 2_b, 6_s - 4_f, 6_s - 2_a - 2_b\} = \{U - G, V - G, 2G - H - U, 2G - H - V, 2H - G, 2H - Q_s\}$, with $\mathrm{Sym}^4$ defect $(e_3, e_5) = (\mathbf{1}_{3 \mid m}, \mathbf{1}_{5 \mid m})$, odd telescoping $\psi^1(2_a) + \psi^3(2_a) + \psi^5(2_a) = 6_s$, and $\psi^p(\theta_5) = \theta_5$ for all primes $p \ge 5$.
+    - Thin-prime relabeling ($-I \mapsto +I$): leaves even irreps `['1', '3_a', '3_b', '4', '5']` unchanged and jumps spin traces by `{'2_a': 4, '2_b': 4, '4_f': 8, '6_s': 12}` ($\log(\widetilde L_q(s, 6_s)/L_q(s, 6_s)) = 12 \sum_{j\text{ odd}} q^{-js}/j$); incoherent $2_a$-only relabeling has mod-3 defect `1 != 0` and mod-5 defect `4 != 0`.
+    - Exact same-index congruence $a_n(2_a) \equiv a_n(2_b) \equiv a_n(\theta_5) \pmod{\sqrt{5}\,\mathbb Z[\varphi]}$ verified across **`100,000/100,000` Dirichlet coefficients** (`0` exceptions, including multiples of $41959$), while $|2 T_{\theta_5}(1/P)| = 0.384259 \neq 0$.
+    - Repaired split-cusp blowup on `d2f22a3` decoy $D(s)$: Cauchy–Schwarz ratios jump from `5.6579` ($r=0.9$) to `6559.1037` ($r=0.9999$), pole-directed jet limit $[z^n] C_D(s_{-1}(z)) \to \frac{16}{15}\Gamma(3/4)^2 = 1.5957691918 \neq 0$, and Fricke Cosh-Laplace signal is `0.2696763006` across $\psi = 0^\circ, 15^\circ, 30^\circ$ (outer poles $\tau \ge 16$ damped $< 6.4 \times 10^{-7}$).
+
+- **M (Autopsy — What Died, What Survived).**
+  - *Died:* Pure local mod-$p$ Adams congruences alone do **not** kill group-coherent $-I \mapsto +I$ relabeling (`+I` is an honest element of $2.A_5$); and any hope of proving $\mathcal E_{\mathrm{CL}}^{\mathrm{rep}}(2_a) < \infty$ solely from mod-$\sqrt{5}$ Adams congruences + twist functional equations died against the exact global Euler-product barrier $\theta_5 = \psi^5(2_a) = 2H - G$.
+  - *Survived & Proved `[P]`:* Odd Adams Orbit Classification (`6` elements exhausting all det-1 virtual spin counterfeits); Coherence-vs-Entirety Dichotomy via $\psi^1 + \psi^3 + \psi^5 = 6_s$; Same-Index $\sqrt{5}$-Adic Adams Barrier Theorem; and strict repaired split-cusp + real-ray Fricke elimination of `d2f22a3`'s signed reflected decoy $D(s)$.
+
+---
+
+### Entry R2-02 · Mission R2-B (`R-C3 / R-C1`): All-Depth Kodaira–Spencer Conductor Section in $L_2, L_3, L_4$ & Primal Multi-Factor $J_0(N)$ Arakelov–Congruence Conservation
+
+- **H (Hypothesis & Object).**
+  1. Pull back Astra `8ec7dca` §B4–B5's logarithmic differential $\omega_n / d\log(\tilde t / (1 - \tilde t))$ ($\tilde t = (1 - 2z_0)^{-2} = b^2/(a+c)^2$) across our unramified depth-4 window $n = 2, 3, 4$ ($L_2, L_3, L_4$ of degrees $16, 32, 64$) to test whether the residual factor $c/R$ cancels or survives.
+  2. Test on the **primal** integral expansion lattice $S_\infty \subset S_2(\Gamma_0(N))$ whether global Faltings height $h_{\mathrm{Fal}}(J_0(N)) \sim \frac{g}{2}\log N$ constrains individual $h_{\mathrm{Fal}}(E_{\mathrm{opt}})$ across composite squarefree levels.
+
+- **S (Exact Worker Execution & Receipt).**
+  - Script: `scripts/c07_kodaira_spencer_tower_and_j0_faltings.py` (`python -B`), exit `0`, `[C]` receipt:
+    `DIGEST c07 c562bf7f20a17f5b`
+  - Verified outputs:
+    - Symbolic proof of $\frac{\omega_n}{d\log(\tilde t/(1-\tilde t))} = 2^{-(n+2)} D_n$ with $D_n = \frac{T_0}{u_n}\prod_{j=1}^{n-1}((1 - 2z_j) u_j^{-2})$.
+    - PARI/GP $I_1(L_n)$ valuation audits:
+      - `T235` (`(2, 3, 5)` across $L_2, L_3, L_4$, up to degree `64`): `p = 3, 5, 7` stay at exponent `m = 1` across all three depths ($c/R$ survives with invariant exponent `1`), while simple step-1 mark prime `13921` stays at `m = 0`.
+      - `T1_3pow9` (`(1, 3^9, 1+3^9)`): `p = 3` exponent drops `2 -> 1` from $L_2$ to $L_3$ ($W_0^{(n)}$ dilutes `3 -> 1`!).
+      - `T13_5_18` (`(13, 5, 18)`, where $7^2 \parallel \mathrm{mark}_1$): `p = 7` exponent drops `0 -> -1` from $L_2$ to $L_3$ (new $-1$ pole requiring extra clearing factor $7$!).
+    - PARI/GP 38-digit primal $J_0(N)$ conservation check across `17` squarefree levels ($11 \le N \le 114$) and `29` rational newforms: `gcd(z_f) == 1` confirmed on `29/29` forms (verifying dual minimum $= 1$) and $|h_{\mathrm{mod}}(J_0(N)) - (h_{\mathrm{Fal}}(E_{\mathrm{opt}}) + h_{\mathrm{mod}}(A_-) + \frac{1}{2}\log m_f)| \le 2.41 \times 10^{-34}$. On `53130A` ($g = 13,793$, optimal/Frey area $= 2$, shortfall $= 91.02$), $\log m_f / (g\log N) = 0.00014114$.
+
+- **M (Autopsy — What Died, What Survived).**
+  - *Died:* Climbing the 1D Belyi tower to $n = 3, 4$ does **not** cancel $c/R$ (and strictly worsens $W_0^{(n)}$ and squared step-1 mark poles, proving **$n = 2$ is optimal** for 1D logarithmic-differential sections); global $h_{\mathrm{Fal}}(J_0(N)) \sim \frac{g}{2}\log N$ does **not** bound individual $h_{\mathrm{Fal}}(E_{\mathrm{opt}})$ beyond $\log m_f \ll g\log N$ due to exact $(+\frac{1}{2} + \frac{1}{2} - 1)\log m_f = 0$ isogeny-glue conservation.
+  - *Survived & Proved `[P]`:* Exact all-depth Kodaira–Spencer formula $2^{-(n+2)} D_n$ + Depth-2 Optimality Theorem, and the Primal Multi-Factor $J_0(N)$ Arakelov–Congruence Conservation Law.
+
+---
+
+### Entry R2-03 · Mission R2-C1 (`R-C5`): Unconditional `ZFC` Refutation of `FourTermEquation.OffLines` at $N = 6$ Over $F = \mathbb Q$
+
+- **H (Hypothesis & Object).** Settle `FourTermEquation.Arithmetic.PlaneOctic.OffLines` at the **sole remaining exponent $N = 6$** below archive `7 ≤ N` (`FourTermEquation.lean:26`). While our Wronskian bound $(6 - 8)d \le 6(g_C - 1)$ permits $(g_C, d) = (0, 3)$ and $(g_C, d) = (1, 4)$, test whether a smooth degree-$4$ genus-$1$ complete intersection of two quadrics in $\mathbb P^3_{\mathbb Q}$ embeds into $S_6$ with positive Mordell–Weil rank over $\mathbb Q$!
+
+- **S (Exact Worker Execution & Receipt).**
+  - Script: `scripts/c08_four_term_sextic_resolution.py` (`python -B`), exit `0`, `[C]` receipt:
+    `DIGEST c08 7511546424709ef0`
+  - Verified outputs:
+    - Exact algebraic identity $(x_0^2 + x_0 x_1 - x_1^2)^3 + (x_0^2 - x_0 x_1 - x_1^2)^3 = 2 x_0^6 - 2 x_1^6$.
+    - Smooth quadric-intersection elliptic curve $E_6^{\mathbb Q} : \{5 x_2^2 = x_0^2 + x_0 x_1 - x_1^2,\; x_3^2 = x_0^2 - x_0 x_1 - x_1^2\} \subset S_6 : -2 x_0^6 + 2 x_1^6 + 125 x_2^6 + x_3^6 = 0$ over $F = \mathbb Q$ ($c = (-2, 2, 125, 1)$), pencil discriminant $4\det(\alpha M_A + \beta M_B) = -5\alpha\beta(5\alpha^2 + 6\alpha\beta + 5\beta^2)$ (4 distinct roots).
+    - Minimal Weierstrass model $E_{\min} : Y^2 = X^3 + 325 X + 4250$ over $\mathbb Q$, torsion order `1`, infinite-order point $P_{\min} = [-5, 50]$ with $\hat h(P_{\min}) = 0.9333935030 > 0$.
+    - Explicit primitive integer solutions $v_k \in \mathbb Z^4$ for $k = 1..7$ (`k=1`: `[-82, 19, -31, 89]`, $\log H = 4.4886$; `k=7`: $46$-digit integers, $\log H = 105.3523$), all satisfying $-2 x_0^6 + 2 x_1^6 + 125 x_2^6 + x_3^6 = 0$ and $c_i x_i^6 + c_j x_j^6 \neq 0$ for all $6$ pairs!
+    - Also verified Lane 3 R4 §3.4 corrected controls (`N = 3` rational genus-0 family, char-7 family $(t, t+1, 1, -2t-2)$, rank-2 exclusion $45 > 34$ for $(6,3,0)$, and degree-12 reduced Wronskian factorization $W(y_1^6, y_2^6, y_3^6) = 36 (y_1 y_2 y_3)^4 W_{\mathrm{red}}$).
+
+- **M (Autopsy — What Died, What Survived).**
+  - *Died:* `OffLines(N = 6)` died unconditionally—not merely over $\mathbb Q(\sqrt{5})$, but over **$F = \mathbb Q$ itself**!
+  - *Survived & Proved `[P]`:* **`FourTermEquation.lean:26`'s lower threshold `7 ≤ N` (together with `N ≠ 8`) is 100% sharp in characteristic zero**: `OffLines(N)` is false for every $1 \le N \le 6$ (over $\mathbb Q$ for $N = 1, 2, 3, 6$, over $\mathbb Q(i)$ for $N = 4, 5$).
+
+---
+
+### Entry R2-04 · Mission R2-C2 (`R-C6`): `ZilberPinkHeights` Neatness Boundary (`3 ∣ M`), CM Complexity Sandwich, & Rank-7 `MixedShimura.Datum 7`
+
+- **H (Hypothesis & Object).** Explain why `ZilberPinkHeights.lean:255` imposes `3 ∣ M` on `congruenceSubgroup L J_0 M`; establish rigorous generator- and orbit-independent bounds on `ComplexityAtMost` respecting Lane 3 R4 §3.6's index-2 parity and existential quantifier audit; and construct a certified non-pure `MixedShimura.Datum 7` in `ZilberPinkConjecture.lean:173–244`.
+
+- **S (Exact Worker Execution & Receipt).**
+  - Script: `scripts/c09_zilber_pink_boundaries_and_mixed_datum.py` (`python -B`), exit `0`, `[C]` receipt:
+    `DIGEST c09 916b36ecb7becdb2`
+  - Verified outputs:
+    - At $M = 2$ on $L_{\mathrm{even}} \subset \mathfrak{sl}_2(\mathbb Z)$, $\gamma_2 = \operatorname{diag}(1, -1, -1) \in \mathtt{congruenceSubgroup}(L_{\mathrm{even}}, J_0, 2)$ has order $2$, fixes $J_0 = (1/2, 0, 0)$, and satisfies $\gamma_2 B_0 = -B_0$ on $B_0 = (0, 1, i)^T$ (killing all odd-weight `IsForm`s at $J_0$), whereas $3$-adic Minkowski margins $\min(2r+1, 3r) - (r+1) \ge 1$ enforce neatness for all $3 \mid M$.
+    - Across all reduced classes of $D \in \{3, 4, 23, 47, 71, 163, 652\}$ (`h = 1, 1, 3, 5, 7, 1, 4`), verified $g_v \in \{1, 2\}$, $D = g_v^2 D_{\mathrm{prim}}$, generator/orbit-independent Lorentz lower bound $\omega \ge \lceil\sqrt{D_{\mathrm{prim}}}\rceil$, and Gauss-reduced existential upper bound $\omega_{\mathrm{Gauss}} \le (D_{\mathrm{prim}} + 5)/2$ (`[1,0,1]` at $D = 4$: $g_v = 2, v_{\mathrm{prim}} = (1,0,0), \omega = 1$).
+    - Rank-7 `MixedShimura.Datum 7` ($\mathfrak{csp}_2(\mathbb Z) \ltimes \mathfrak{heis}_3(\mathbb Z)$): `alt`, `jac`, $K = \operatorname{diag}(6, -10, 10, 10, 0, 0, 0)$, `deg`, `cen`, `Pure D J` (Cartan $\operatorname{diag}(10,10,10)$, polarization $(a^2+b^2)/2$), `complexDimension = 3`, and `complexDimension - finrank_Q u = 2`.
+
+---
+
+### Entry R2-05 · Round 2 Master Standalone Verifier & 16-Control Mutation Gate
+
+- **S (Exact Worker Execution & Receipt).**
+  - Script: `scripts/carbon_phase1_r2_check.py --selftest`, executed under both `python -B` and `python -I -O -B` on the authorized remote compute worker with `0` byte diff (`DIFF_ZERO_OK`), exit `0`, `[C]` receipt:
+    `DIGEST carbon_phase1_r2 5fa78b6a05286dec`
+  - Verified archive custody (`346,624` bytes, SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8`, `41` `.lean` files, `8` archive anchor bindings), all `4` Round 2 sub-suite digests (`c06`–`c09`), and **`16/16` Round 2 adversarial negative mutation controls (`R2-M01`–`R2-M16`)** `REJECTED_AS_EXPECTED`.

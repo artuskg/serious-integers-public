@@ -1,0 +1,16 @@
+contact tables, 12 local fields, 94 sevenths, 50 split eighths; Adams and affine checks passed
+extended genuine labels 564163 pairs 4522
+order 12 Y,H 6 16 base paired cross [290759923, 290759924] [38885836127, 38885836128]
+order 13 Y,H 7 18 base paired cross [158551384, 158551385] [27550418738, 27550418739]
+order 14 Y,H 7 21 base paired cross [67448690, 67448691] [26027407152, 26027407153]
+matrix 2310o 46080 [36, 38, 1216, 98208, 16015, 111025] 19 [60, 60, 41, 0, 3491138, 1076318] [160513]
+matrix 2534e 49500 [91, 178, 712, 120787, 17979, 127559] 48 [] [36, 1, []]
+matrix 2730k 430080 [42, 66, 2112, 141151, 19734, 142641] 19 [99, 80, 61, 2378, 1908293, 694081] [137410]
+matrix 3570b 215040 [54, 65, 2080, 207727, 27596, 213306] 33 [95, 95, 62, 0, 16970793, 3116110] [285923]
+matrix 3570m 28800 [54, 33, 1056, 73920, 27596, 213306] 24 [71, 71, 47, 0, 11854277, 1199299] [172388]
+rejected 40 target/height; target/repeat; target/sign; target/wrong cup; target/index; target/weight; opposite/height; opposite/repeat; opposite/sign; opposite/wrong cup; opposite/index; opposite/weight; sum fixed, wrong sibling; core variance; core leverage; core rank; wild different; split sf; P eighth; extra p^6; dyadic gain; internal; lift; residue; rough cutoff; high cutoff; pair count; width; channel; pq cross; diagonal; paired cross; collar sign; between; wrong Adams cubic; wrong Adams linear; image parity in ambient coordinates; missing nonunit q terms; old exponent; wrong saddle
+branches_r3.json af24471f30924aa1de1384201cae89152bc1ed9026f425a6fdcb56a1ec2de9a3
+cores_r3.json 1235fe241bf0f527c7865fa368999241b6ca057fb19ddad60fe3cd81ff501b8b
+rays_r3.json 25873fca811574edc39df78073d03702a8a21e5584f8c0e2bc9abfc4b58d21e5
+selectors_r3.json 4876983cebd8ef7c0f37e90d0c27e20e0860c05d656adf0342cb1a2041b40e73
+PASS finite Round 3 replay; no general proof is certified by the program.

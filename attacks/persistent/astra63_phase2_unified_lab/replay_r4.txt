@@ -1,0 +1,13 @@
+2730k sealed raw cup 430080 alphabet [42, 99, 569, 2112, 141151, 19734, 142641] ladder [19, 42, 569, 47, 427875, 406263, 608430, 488124] radius E5 414424
+3990g sealed raw cup 26880 alphabet [60, 94, 569, 1920, 187561, 31712, 252035] ladder [29, 60, 569, 72, 510903, 585882, 1265203, 682929] radius E5 490194
+4290u sealed raw cup 1161216 alphabet [63, 146, 666, 3744, 278091, 34720, 280987] ladder [33, 63, 666, 69, 518742, 859760, 1472728, 944110] radius E5 582767
+old indices and jumps [[110, 15, 36, 32, [1600, [[2, 4], [3, 5], [4, 10], [6, 2], [10, 2], [18, 2]]]], [330, 65, 144, 144, [625816214470656000000000, [[2, 4], [3, 3], [4, 5], [5, 12], [6, 20], [7, 11], [8, 15], [9, 22], [10, 30], [11, 33], [12, 5], [13, 6], [14, 10], [15, 3], [16, 2], [18, 2], [19, 3], [20, 5], [21, 6], [22, 10], [24, 15], [25, 2], [26, 6], [29, 2], [30, 2], [34, 2], [35, 3], [37, 6], [38, 2], [40, 3], [42, 2], [50, 2], [51, 3], [53, 2]]]]] 53130 local 13793 561
+geometry degrees [[2, 1, 17], [3, 2, 33], [4, 3, 49], [5, 4, 65], [6, 5, 81], [7, 6, 97], [8, 7, 113], [9, 8, 129], [10, 9, 145], [11, 10, 161], [12, 11, 177]] eighth lifts 7 fixed orders [8, 16, 24, 32, 64, 128]
+formal: cusp pullback through 12, 35 central orders, 4 probability filters, cubic DFT, two derivatives and two dampings
+GP extended class SHA256 65089972d4415a0eef5ae7e1d0ecd447caa13758170b3338e50bd6e21c327547
+86M signed prefixes 5670 bins; R3 overlaps 30 unit error <= 3220359757074913345193
+n=14 base cross [67448690, 38379171, -953240, -9014859, -604838] n=20 between [-154296, -7647, -43993]
+two-group radius upper E3 {'2730k': 3908, '3990g': 4378, '4290u': 4852}
+simultaneous k=7,8 primes [241, 257, 353, 977, 1153]
+negative controls rejected 72 resonant-slope-5 resonant-slope-11/2 linearized-phase-norm degenerate-phase drop-second-derivative same-neighbour-twice split-radius-2730k split-radius-3990g split-radius-4290u second-contact-7 second-contact-8 height-2730k duplicate-2730k sign-2730k cup-2730k GS-2730k peak-2730k row-2730k radius-2730k height-3990g duplicate-3990g sign-3990g cup-3990g GS-3990g peak-3990g row-3990g radius-3990g height-4290u duplicate-4290u sign-4290u cup-4290u GS-4290u peak-4290u row-4290u radius-4290u index-110 step-110 index-330 step-330 dual-is-primal index-inversion coordinate-radius trivial-infinity-chain lift-0 lift-1 lift-2 even-input degree-112 tensor-repeat-8 tensor-repeat-16 tensor-repeat-24 second-wild-credit reward-ramified mobile-fixed-swap lost-margin bin-0 bin-1 bin-2 bin-3 bin-4 bin-5 bin-6 bin-7 bin-8 bin-9 bin-10 no-reversal separate-positive prefix-monotone all-positive wrong-collar-order wrong-scale
+PASS: exact finite inputs and models, not asymptotic or formal certification

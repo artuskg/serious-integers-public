@@ -1,0 +1,6 @@
+rejected leading (-1, 1)
+rejected leading (1, 2)
+rejected jetcost (0,)
+rejected transport ([1, 1, 1],)
+rejected budget (Fraction(3, 2),)
+PASS: extracted leading term h=1..12; four unit means through order 10; eligibility and leverage; mobile cost; 5 mutations

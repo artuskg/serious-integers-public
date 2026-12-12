@@ -361,3 +361,491 @@ For r=b²/H², |y|=4√(r(1−r)); its eighth root absorbs **all** of L(r)=1+log
 **R.** Replace a whole support estimate by terminal Gram–Schmidt row energy or projected volumes. For twists, restore the small Euler factors *inside* the analytic coefficient extractor, before comparing either orientation.
 
 **P.** Include independent full matrix and extended prime replay, mutation tests and precise signed conditions. Retain both raw and rough statements.
+
+## R3.6 — adversarial reversal, and the stronger collar scale
+
+**H (outcome).** Try to promote the eight-filter signal from $n/\log^2 n$ to $n/\log n$ in the logarithm without a simplicity assumption. Verify the odd-character signs without assuming the printed group labels.
+
+**S (constraints / verification).** In the formal algebra $t^2=t+1$, the Chebyshev replay contradicted the inherited sentence on the order-five pair. For $x=-t,y=1-t$, the fifth traces are +2 and −2. It is $g_x,-g_y$ that have order five. The full period replay still cancels odd changes of Sym³, Sym⁵, Adams fifth and the two-trace sum. In the analytic test take $Y=\lfloor(\kappa_\xi n)^2\rfloor$ with a small prescribed constant. On a $1/(C_\xi\log n)$ enlargement, $\log M$ costs $O(\kappa_\xi n/\log n)$. Keep its first derivative inside the top binomial coefficient; the leading factor becomes $(1+\partial_u\log M/n)^{h-1}$ and stays separated from zero. Higher log derivatives cost $o(n^j)$.
+
+**M.** Treating the first derivative as little-oh at the quadratic cutoff is unjustified. A single collar misses possible phases. The two pairs of incommensurable scales avoid that defect. The finite higher-cutoff table tests the slower schedule, not the small-constant asymptotic scale. The finite countermodel is not a new Galois representation.
+
+**R.** Bound positive signed energy by a subexponential of scale $n/\log n$ on common subsequences of eight entirely prescribed filters. At right-hand candidates beyond 13/15 a different, affine disk lets one remove primes through $n^{15/2}$ and restore the required unit and nonunit Fourier pieces by causal inversion.
+
+**P.** Write the stronger theorem with its contour budget and explain the exact reach of executable checks. The mutation pilot rejects 40 perturbations; keep the integrated pass separate.
+
+## R3.7 — close the loop: what is tested and what is not
+
+**H (outcome).** Demand an exact check of the displayed selectors, local exponents and measured energies, plus negative controls of all three different kinds. Preserve earlier seals.
+
+**S (constraints / verification).** The integrated worker replay passed under optimization, rejecting 40 mutations. Independent smaller formal models passed five more negative controls including an injected leading quadratic curvature and a missing nonunit Fourier term. All four ternary and the one height-two primitive actions were replayed; the 2730k sign radius bound is 13.7410 on the tested support, not a consequence of height one alone. Fresh extension labels number 482,138. The 94 odd-prime and 50 split tests and the twelve dyadic integral discriminants were reproduced. The scoped wiki validator accepted six sources, report and index links, all eight fields and both normalized document seals. Frozen report and verifier digests agree with the handoff.
+
+**M.** The executable adversaries include changed receipts compared with recomputed data, not independent proofs of every general lemma. The degree-64 maximal-order pilot was not used. The arithmetic bound (1) is an application of the existing binary-form S-part theorem with the actual contact weights, not a new Subspace Theorem. Neither an amplified criterion nor the fixed-pair extractor proves signed cancellation. No claim that large square divisors are rare follows from (6) without additional work.
+
+**R.** Test the new common-subsequence upper bound (10), then the mobile square contributions in (5)–(6) and terminal quotient volumes in (9). Independent proof audit is needed before promoting any of these to an archive implication.
+
+**P.** Round 3 handed back as local research artifacts only. No universal anchor closed and no further worker job required.
+
+## R4.1 — which cross terms can possibly be small?
+
+**H (outcome).** Replace the positive cross in R3 (10) by separate estimates on the even and odd numbers of rough prime factors. Compare with the *split* cusp transform, not the raw L-function energy. Search actual levels larger than 3570 and isolate a terminal obstruction that survives affine core deletion.
+
+**S (constraints / verification).** Frobenius regeneration started from the supplied oriented determinant chart; the full grid-check import requires an unavailable arithmetic module, so only its GP chart and shard definitions were used. The independent degree-24 frozen prefix will be used for comparison. An elliptic database screen found model 4290u2 with root gaps 255879,121 and 3990g2 with gaps 19,6125. Signed action searches on the two levels started, one at a time. All new computation uses the assigned worker at reduced priority and with two OpenMP threads.
+
+**M.** Parity is not innocent. On squarefree m, weighting by the parity sign changes the Euler product to the inverse L times a quadratic correction with leading term **minus one**, not the adjoint. Thus nonreal zeros can amplify parity while the true two-channel sum is negligible. At the centre the inverse zeta correction can cancel a simple zero; this case must not be used as a shortcut.
+
+**R.** Prove a dichotomy using noncentral zeros or genuine poles, and quantify the required between-parity cancellation by a signed angle or relative-deficit inequality. Bind it to split-cusp coefficients by an exact finite causal identity.
+
+**P.** Retain parity as a diagnostic **of** cancellation; compute it for every collar and cut. Keep original cofactor classes separately.
+
+## R4.2 — use three colours, not two
+
+**H (outcome).** Force an obstruction on the original minus-one ray itself, with no extra angle set for zeros. Put $z=\exp(2\pi i/3)$ and mark each rough m by $z^{\Omega(m)}$. Then the second Euler term gives $L^z\zeta(2s)^{(z-z^2)/2}L(2s,\mathrm{Ad})^{-(z+z^2)/2}$ up to analytic units. At a signed central order v the net exponent is $-v/2+i\sqrt3(v-1)/2$. Unlike the parity exponent this is singular even at a simple central zero.
+
+**S (constraints / verification).** The 86 million oriented extension agrees with the supplied concatenation digest. A first integer aggregation used four bins (1,2,odd larger,even larger); those bins cannot resolve three colours. A second pass therefore uses exact factor counts one through seven, on the original base, slower collars and the actual small-constant collars. The grouped integer centres will be compared where both passes overlap. Search proposed height-one rows with 117 indices on 4290u and 60 on 3990g. Separate absolute cups: 1161216 and 26880, respectively 32 times the sign responses 36288 and 840.
+
+**M.** The centre alone is not enough: nearer genuine zeros need not be excluded. On a fixed preimage circle, nearest zeros or poles with smallest real part form at most one conjugate pair. The moving collar with common trace sign and incommensurable apertures can break their tie since the colouring is not real. This avoids an invalid single-singularity assumption or a claim about the angular distribution of genuine zeros.
+
+**R.** Prove moving Hankel transfer at the central branch point and at every nearest interior branch point. Test how adding smoother intermediate labels changes the terminal radius while preserving both actual selectors.
+
+**P.** Push the three-colour obstruction and use two independent radius alphabets. The intended contradiction is to *separately* small colour energies, not to the unchanged signed target.
+
+## R4.3 — a narrow split-cusp window, and a small perturbation
+
+**H (outcome).** Detect any surviving pole from only one angle-free block of actual split-cusp coefficients. Try to break stable versions of signed cancellation, not merely its absolute-value analogue.
+
+**S (constraints / verification).** Conditional on no interior poles, normalizing the entire induced numerator and denominator on local disks about $2+it$ costs powers of $2+|t|$. Remove Blaschke zeros before taking their quotient. On $|w|=1-1/n$ this loses at most $(2+|t|)^{A\log n}$, with **no gamma cost for large positive real s** because the cusp has been split. At a finite boundary point $w_*$ use a probability polynomial in $w/w_*$ with zero at 1, positive constant and linear terms. Raising to a large fixed multiple of $\log n$ kills both the tail near 1 and the complementary arc without enlarging the coefficient 1-norm. The pole contributes coherently on every late translate. At a genuine zero of the unmarked L, the first two derivatives in the multiplicative factor marker have distinct phases; for a nonreal tied pair the ratio of the two aperture vectors is neither real nor purely imaginary in the minus-one disk.
+
+**M.** A polynomial merely peaking at the desired angle without zero at 1 would have paid an extra log-log in this argument. A parity or cubic colouring need not reflect the actual smallness of the sum. The single real phase derivative can also cancel against its conjugate, so retain the second derivative. Uniform decay of *all* tiny completely multiplicative deformations is a stronger and vulnerable claim.
+
+**R.** Show short-block mean-square smallness for the genuine split cusp without postulating its full Dirichlet energy. Test the two-derivative and near-unit finite-difference statements against local transfer and exact DFT identities.
+
+**P.** Formalize as necessary instability of a proof by robustness. The signed target itself is not contradicted.
+
+## R4.4 — wider stepping stones and genuine cofactor reversals
+
+**H (outcome).** Add actual smooth intermediate indices, 40 available ranks per dyadic shell, rather than gamble that every last wide column has a cheap projection onto the tiny old support. Preserve the same nonzero rows.
+
+**S (constraints / verification).** At 2730k the naked increasing order can incur an insertion squared norm above 719 in floating exploration; the 40-step prescription certifies a maximum below 4.279. Exact raw-symbol and determinant checks give whole-slice radius bounds 4.14424, 4.90194, 5.82767 at 2730k, 3990g, 4290u on 569, 569, 666 indices. At order 14 the base signed cross drops from 67448690 to −604838 billionths between the old cutoff and 86 million; at order 20 all three ordinary cofactor interactions are negative at 86 million. Full moment replay covers 5670 bins and agrees with all 30 frozen overlap sets. One R3 table entry used the upper rather than lower endpoint for the order-14 prime versus three-or-more interaction; the frozen interval itself is correct.
+
+**M.** This is a new alphabet, not proof that the old 2730 radius was exactly 13.741. The 86 million coefficient prefix is much shorter than the theoretical cutoff. Oldform indices are not interchangeable with primitive pairing responses.
+
+**R.** Bound terminal prefix energy or its projected volumes and construct well-conditioned actual ladders uniformly. On the signed side control the complete series, not these prefixes.
+
+**P.** Add an example hiding a large character despite small singleton projections, and compare the exact projected index to both oldform lattices.
+
+## R4.5 — a derivative wall for moving square divisors
+
+**H (outcome).** Force an unbounded moving eighth-power chunk while neutralizing tensor-order savings. Put $f=x^{16}+16$, $q=f/16$, and $R_k=x\sum_{j<k}\binom{-1/16}j(-q)^j$. Then $R_k'=C_k q^{k-1}$ exactly. Evaluate at $x=2^{4(k-1)+v_2((k-1)!)}u$ for odd u. This removes powers of two from R, not from the positive branch's different.
+
+**S (constraints / verification).** For k=8, degree 113 and x of order 32 at two. Every odd prime in q has its entire order multiplied by 8 in $f(R)$ except possibly primes dividing a fixed binomial constant. Exclude those primes by congruences on u. Then the forced mobile loss is $q^7\asymp c^{7/113}$, while the power-one to fourth-power odd gain on this chunk is exactly one. With k=7 a forced seventh power and a varying composite base are not a prime-order-seven assertion; retain this qualification.
+
+**M.** A root of multiplicity k in the composition needs multiplicity k−1 in the derivative. Thus no fixed characteristic-zero polynomial reparametrization can force more than degree minus one of total formal weighted loss, including both other signs. This is a bound on polynomial factors, not on accidental square divisors of values. Saturating the separate fixed-prime exponent is possible with lifts at 17 of order divisible by eight. Their simultaneous saturation with an independent mobile loss is not proved.
+
+**R.** Look for genuinely arithmetic extra multiplicities, or a height-saving estimate conditional on the fixed contact. A single fixed worst-case tax cannot be relaxed by tensor reordering.
+
+**P.** Check the integer parametrization and its exact lower bound, give a joint fixed-contact budget using arbitrary finite rational shifts, and identify what cannot be recovered by polynomial families alone.
+
+## R4.6 — force a second prime without losing the first, and audit transfer constants
+
+**H (outcome).** The cofactor $G_8$ of the eighth lift has simple roots disjoint from q. Use one of its own unbounded primes l to force exact order seven or eight. Test whether a single genuine unit-modulus deformation can already break robustness.
+
+**S (constraints / verification).** The polynomial derivative is $113a_7 q^7 A_8^{15}$ for $q^8G_8$. An initial expanded symbolic-power pilot was stopped and replaced by direct polynomial-ring multiplication, with the same identities through k=12. The exact two-contact witnesses use l = 241, 257, 353, 977, 1153 at each order, verifying $q^8l^e\parallel c$ in the sense of coprime remaining quotient. The 8,8 price is $c^{903/14464}$; 8,7 gives $c^{451/7232}$ with simultaneous positive tensor separation. A real two-derivative test becomes one complex measurement at $(1+i\epsilon)/(1-i\epsilon)$ because its Taylor observation determinant is $4\epsilon^3/(1+\epsilon^2)^2$.
+
+**M.** The conditional phase result uses the assumed entirety only to prove an obstruction to robustness. At the boundary disk it would be incorrect to drop possible additional tied zeros away from its tangency point. They have larger real part, so the centre dominates only after choosing the appropriate collar. The mixed-volume proof must use the tail lattice *projection* and the mixed exterior term; the row parallelepiped does not generally factor as an equality.
+
+**R.** Bound the actual split-cusp block mean, retaining the exact carrier phase. On the modular side test the terminal prefix quotient volumes on the protected sign image; in geometry seek moving losses beyond the forced common chunk rather than adding saved wild powers.
+
+**P.** Include all tied singularities, pure-phase controls, split union-bound radii, and a scoped document seal.
+
+## R4.7 — integration and handback
+
+**H (outcome).** Keep the unmarked analytic target separate from its unstable perturbations, the protected ladder separate from all modular slices, and the polynomial contacts separate from an arithmetic upper bound.
+
+**S (constraints / verification).** Integrated replay with the unit-phase and simultaneous-contact controls rejects 72 mutations. The two-group union bound certifies radii 3.908, 4.378 and 4.852. All six R1–3 report/verifier digests match the frozen handoff. The initial virtual validation tree joined an absolute source name instead of its file name, leaving the report unavailable in that tree; repairing that staging path made all six source links, scoped Markdown, YAML fields and both normalized seals pass. No publication step.
+
+**M.** The contact obstruction gives exponent 903/904 in r, not the needed upper bound 9/8. The interval table is partial; the signed sums beyond the cutoff remain uncontrolled. The 72 tests include receipt mutations, not 72 proofs. The report and inbox use the same normalized internal document hashes; ordinary byte hashes are separate.
+
+**R.** Find one sequence of short quiet blocks for the genuine split cusp. Do not replace the missing cancellation by phase stability or colour-by-colour smallness.
+
+**P.** Ready for independent review; no further computation running. Gate C 0/6.
+
+## R5.1 — two prices on the same prime starts
+
+**H (outcome).** Separate C,F losses from G in the degree-64 three-isogeny construction. Use the degree-eight identities $1+4p^4(p^4-1)=F_+^2$ and $F_-^2+4(p^4-1)=p^8$. Price both via primitive selectors, not by an assumed abc inequality on unrelated triples.
+
+**S (constraints / verification).** The worker factored all ten odd primes 3 through 31, both signs, comparing global reductions of four curves per input and an independent Vélu quotient. The reciprocal minus norm is a **signed polynomial** before taking an absolute value; the initial sign in that resultant test failed and was corrected. G,H have no repeated prime on these inputs; at 13 plus the factor F alone loses 239. The degree-8 and degree-64 discriminants and exact conductor radicals agree.
+
+**M.** New threshold conditional on **two** marked families: $x=\log_p R(C)R(F)$ (logarithm of the product), $y=\log_p R(G)$ give $x+y/4\le 1+22\eta/(1+\eta)+o(1)$, rather than $1+64\eta/(1+\eta)$. No conductor control from the auxiliary Tate model alone.
+
+**R.** Price the partial two-term weighted combination, not a uniform height bound across all elliptic forms.
+
+**P.** Keep the old single-family contract separate and test actual image-to-section flags.
+
+## R5.2 — an actual small-order cusp calculation
+
+**H (outcome).** Compute both split jets and the signed binomial transform using an exponential of the logarithmic Euler polynomial, not by treating a finite time window as full Laguerre coefficients.
+
+**S (constraints / verification).** Reused the authenticated prime ledger. Computed exact prime-linear moments through degree 45, added known prime powers through the cutoff, then translated the positive missing zeta-log exponential by the log cutoff. Ball arithmetic for the complementary half integral and the translated coefficients gives signed intervals for the two embeddings and the virtual Adams function. At order six the first split coefficient is negative, the virtual one positive. The native moment digest starts `9fb21f90`. No Fricke identity in this calculation.
+
+**M.** At higher orders the absolute Euler remainder quickly overwhelms the signal. The finite test does not remove the congruent virtual counterexample. Thin cubing has smooth but not analytic boundary data at the central point.
+
+**R.** Test the central binomial transform at its natural stretched-exponential scale and the original short-block condition separately.
+
+**P.** Keep the calculation, seek rigorous angular localization and a fixed-scale geometric obstruction.
+
+## R5.3 — pivot, exact section and a second polynomial contact
+
+**H (outcome).** On each real coefficient matrix compute two different tests: restrict to the pivot plus two labels and integrate its genuine polygon; on the whole support delete the least-leverage coordinates. For the moving family apply polynomial Hensel interpolation at the *simple cofactor*, not by composing the eighth lift with itself.
+
+**S (constraints / verification).** The pivot array in the first GP attempt was a small-vector type; explicit ordinary-vector conversion fixes indexing. Exact masked flags and both full-coordinate lifts finished at six levels. Matched level 53130 admits the two-row calculation (not all rows): on the cusp rectangle the two image indices are 2 with widths 293504 and 282240. First generic polynomial-interpolation steps in the compressed variable produced degrees 113, 226, 339, unexpectedly below the degree allowance $105(j+1)-1$.
+
+**M.** The source of the degree drop is $R'=c_0 q^7$. With $f(R)/16=q^8g$ and $T=t+qU$, the coefficients $L_i=q^{i-8}R^{(i)}/i!$ are polynomials of degree $15(i-1)$ for $1\le i\le7$ and $L_1=c_0$ constant. Invert $\sum L_i U^i$ against $R\sum_{j=1}^7 a_j q^{8(j-1)} z^j$ modulo $z^8$, specialize $z=g$. Then $q(T)^8 g(t)^8$ divides $f(R(T))/16$ by coprimality, with $\deg T\le12657$. This is better than one additional bounded-budget digit lift. Exact local denominator and leading-degree checks pending.
+
+**R.** Can the derivative remainder of this second interpolation also be priced or removed without repeating old multiplicities?
+
+**P.** Replace large modular interpolation with the shorter divided Taylor recurrence and verify its integer specialization directly.
+
+## R5.4 — divided Taylor replay, fixed-source boundary and the third prime
+
+**H (outcome).** Check whether the second lift gives more than the single-digit R4 method, and whether its degree deficit comes from a further unpriced target component.
+
+**S (constraints / verification).** The first inversion via large quotient rings gave compressed degrees 113,226,339,452 through four steps. I retained those states and switched to the divided Taylor recurrence. A literal variable substitution in the first parity check overflowed the arithmetic stack. Pricing each nonzero exponent $1+16j$ by its coefficient valuation instead yields exact slope −32, next valuation margin 508, degree 12657. In the derivative outside the two known components the residual degree is 896 and its gcd with the pullback of the full target is one modulo 1000000007 with leading degree retained. The polynomial piece alone forces exponent $29778/476747$ in c. One more separate order-eight prime on the now-certified simple cofactor gives $11434759/183070848$.
+
+**M.** The residual derivative contributes no further target ramification. A fixed map with infinitely many integral values has at most two poles on a rational source. Its weighted formal loss cannot exceed one r-power, even allowing an entire source-height repeat budget in the polynomial case. Integer specializations need not obey such a budget. The quartic ideal records one contact, not four.
+
+**R.** Bound the excess on the actually simple pullback factors, or construct a family whose source repeat quotient exceeds the explicit threshold in (8).
+
+**P.** Preserve the improvement and state the fixed-source wall with its arithmetic remainder visible.
+
+## R5.5 — cubic compression and the five marked points
+
+**H (outcome).** Send the four points $0,1,\infty,-8$ in $A/B$ to cubic fibers. Test minimality after the additional quadratic change into the normalized square coordinate.
+
+**S (constraints / verification).** The cross-ratio search found $2(z-1)/(z+2)$ and $3z/(z-4)$ among the permutations of the cubic preimages. Expansion gives the two cubes of (1), with 40 further exact conductor checks. A first two-clean-fiber enumeration found no degree below six, but omitted the possible two extra points in different fibers at degree five. The completed rational elimination checks 448 assignments of that type and 56 surviving rational candidates, all excluded.
+
+**M.** The exponent 5/1403 of R5.1 is superseded **if** the large-price premise is moved to one of the smaller curves. A single degree-48 premise gives 5/3067; combining it with degree 8 gives 5/1147. Minimality holds in u, not on all covers. A nontrivial repeat 361 at the minus-23 end factor is a saving, not common content of the triple.
+
+**R.** Prove the weighted pair of prices on these starts only. A sharper map would have to leave the searched rational coordinate or change what is priced.
+
+**P.** Record the three separate costs and the exact paired flags. The lift bound on the actual wide alphabets is strongest on selected low-leverage cuts, not a supremum over all extensions.
+
+## R5.6 — distinguishing an angular cancellation from critical finiteness
+
+**H (outcome).** Test the same signed b data through a binomial transform at the central angle, and check that the thin multiplier does not silently inherit a functional equation.
+
+**S (constraints / verification).** The actual Euler-tail estimates resolve the original signs through six and the central signs through ten. After using the common Euler denominator, both tiny thin changes are resolved for b through 13 and for u through 14. The genuine absolute sum mean for the block starting at six is strictly between .943 and 1.400. No uncomputed tail has been set to zero.
+
+**M.** The localized central moment has a conditional stretched-exponential obstruction for the thin sequence. In contrast, the R4 quiet test cannot distinguish thin cubing even at infinite length: on the boundary the ratio is smooth and invertible, enough for the peak proof. Fricke cannot be transferred to the counterfeit. The virtual Adams pole survives arbitrary finite prefix replacement, but the patched function need not keep its twist equations.
+
+**R.** Obtain one genuine sequence of supergeometrically small consecutive central signed moments without first proving critical energy.
+
+**P.** Seal after independent finite tests. The first integrated calculation rejected 81 negative controls. Adding the cubic slope and radical controls gives 89 in the final pass. These do not certify the paper arguments. Gate C 0/6; no publication step.
+
+## Round 6 · Attempt 1 · Finite row values and an integer relation
+
+**Outcome / constraints / verification.** Seek one-sided escape past the two-population threshold, without a trace-density subtraction. Preserve the earlier ledgers and snapshots. The new chart run starts after 86 million with a one-million overlap and resumable ten-million shards.
+
+**H.** Keep the ordinary-prime color descent of Lane 2 Round 7, adding the unmultipled A row at every retained auxiliary. Its unnormalized mean belongs to the additive span of a single finite alphabet with integer counts of size at most X. The proposed replacement for the final fourth-moment comparison is a short integer relation in a cluster of nearby arguments.
+
+**S.** For h alphabet letters choose more than 3h+1 distinct arguments in one interval of polylogarithmic length with identical trace and determinant. Pigeonhole coefficient vectors of height at most the square root of X against h counts and the sum. Take the first nonzero integer moment of offsets. Lower derivatives cancel exactly. The next power is negligible even after paying the height. The dominant power is rho for a nonzero trace and 2rho minus one for trace zero.
+
+**M.** At real rho equal to one half the zero-trace power becomes constant. Also a finite span with unspecified denominators does not give the small integer relation. The rank proof must transfer actual attained values and include the unscaled A chart.
+
+**R.** Verify the single-population recursion, especially the required residue classes and unramified ascent. Check the virtual twists and determine what is forced at the actual low pole without assuming its real part large.
+
+**P.** Use one population and test the signed coefficients independently. Do not infer the asymptotic response from any finite prefix.
+
+## Round 6 · Attempt 2 · Integral flags and product price
+
+**Outcome / constraints / verification.** Test the marked price on the actual degree-eight starts and the earlier stress levels. Preserve the distinction between a full cusp lattice and a saturated sign projection.
+
+**H.** In each sign let V be the saturated coefficient chart and h its primitive eigenline vector. Compare the pivot determinant, least multiple of h on the pivot basis, and exact real cube price. Work in the tensor product of three degree-eight copies and one degree-48 copy. Integral kernel vectors on individual coordinate lines span the product kernel over the reals. Rounding there after taking powers has cost linear in the power for each fixed frame.
+
+**S.** At 2370i and 4830bi the pivots have indices 1 and 2, but the single-basis lifts have heights 4827 and 4427. Both searches give height-one rows on 62 indices. Rational duality checks put the prefix costs above 7 and 12, the augmented costs below 1. A second modular-symbol computation checks the operators and the Betti cups. Full infinity pivot indices at 110, 330 and 690 are 6, 34590 and 10878590160094593022464.
+
+**M.** The tensor limit removes rounding loss, but the real marked price still involves the primitive response. An unmarked Wronskian by itself does not compute this response.
+
+**R.** Bound the combined primitive price below the strict power threshold by an independent estimate on the tensor. Check whether the explicit integral Brox lifts expose a common simplification.
+
+**P.** Keep the exact tensor limit and record the cost of each gate separately.
+
+## Round 6 · Attempt 3 · Arithmetic remainder after the old fixed-source lift
+
+**Outcome / constraints / verification.** Attack the remaining simple factor J, keeping the valuation of the original progression at 2 intact and allowing any fixed omitted S.
+
+**H.** On the squarefree J of degree M construct the degree at most 8M minus one Hermite representative B congruent to the argument modulo J with J(B) divisible by the eighth power of J. Correct B at zero by a constant multiple of that eighth power. This buys arbitrary local integral inputs there without spending an extra degree. A further moving prime is forced on a remaining simple factor. Separately count the entire small-prime repeat quotient by an intermediate square divisor.
+
+**S.** The degree budget of the new parameter is 8M. Its forced charge is 7M plus a further 7/8 from the lifted prime. The old parameter thus has strictly more than 7/8 of charged arithmetic repeat. At size X a repeat above the square of X to the power a with repeated primes at most X to the power 1 minus 2a supplies a square divisor with root between X to the powers a and 1 minus a.
+
+**M.** Moving modulus size alone does not pay the remaining degree-16 price. The counting argument has no estimate for arbitrary prime squares above the cutoff.
+
+**R.** Control the large square factors outside the counted set. Test the lift and the count with exact small instances.
+
+**P.** Retain both the new lower exponent and the exceptional-set decomposition.
+
+## Round 6 · Attempt 4 · Actual late-index diagnostics and final checks
+
+**Outcome / constraints / verification.** Distinguish the two genuine channels from the virtual one with absolute tail errors, and distinguish a finite diagnostic from an asymptotic result. Earlier ledger and replay bytes are protected.
+
+**H.** In the forward window hold the shift h fixed across a Hankel matrix and let it grow linearly between matrices. The weight of a pole is its reciprocal distance in the signed coordinate times its reciprocal disk radius to the power of the shift ratio. For the computable backward differences instead multiply the Taylor function by a fixed polynomial with its zero in the Euler region.
+
+**S.** The 606 million pilot still left zero in the first order-11 interval. At 1206 million the extended ledger has 60,741,361 good primes. The raw order-11 signs are minus, minus, plus. At both 11 and 12 the fourth-filter adjacent determinants have those same signs. The second-order comparison costs no joint-distribution assumption. The full [replay](replay_r6.txt) rejected 120 of 120 mutations including the filtered and unfiltered interval fields.
+
+**M.** The degree-ten support estimate gives the new one-sided statement for beta above 333/400. It cannot be invoked at an unspecified low pole. The low-pole input and the separate moving-angle argument do give infinite virtual rank. No finite diagram proves a late block on the genuine channels.
+
+**R.** Preserve the actual integer counts in a larger rank regime. Control the residual large square primes in the specialization. Obtain a mixed marked bound independent of the response itself.
+
+**P.** Submit the [five-bucket report](ROUND6_REPORT.md). The scoped worker schema check and the complete checkout wiki check have separate roles because a legacy mathematical fixture is absent on the worker. No publication.
+
+## Round 7 · Stage 0 · Scope and inherited hypotheses
+
+**H.** Test the reciprocal row problem at a fixed Laurent coefficient, the joint Brox grid on the marked cubics, and specialization repeats of the positive mobile family. Outcome sought is a theorem or an explicit obstruction to a stated step.
+
+**S.** Read the active corrections, v2 schema, R6 proof, the ordinary-prime integral and integer spectra of Lane 2 R8, and the exact-new projection and depth-three family in BIG7. Preserve all R1–R6 snapshots. Use separate worker checkpoints, including for falsified trial reductions.
+
+**M.** The proposed larger predecessor range cannot be inferred from the product of two prime factors. Missing cells in two fibers already give nullity forty in the 10169 example. An integral sign lattice projection retains its old congruence spacing. Formal contact alone stops at the fixed-source bound.
+
+**R.** Improve the actual-rank or density input while retaining attained values, isolate the joint real price, and test the large-square charge pointwise.
+
+**P.** Use separate derivations and executable controls for all three. Gate C remains 0/6.
+
+### R7.1 · Population and joint spectral direction
+
+**H.** Use the component costs in the published Baker–Harman integral and the R6 short-relation finish. In the signed germ test, convolve completed doublet jets with each other and the six, retaining the entire bulk in each input.
+
+**S.** Baker–Harman p. 356 immediately below (7.4) states three bounds 0.241, saving greater than 0.002, loss below 0.00004. Their sum is strictly below 0.23904. Preliminary outward arithmetic gives an endpoint in (0.83229751058,0.83229751059). In the strip the six has only simple zeros through 0.93. At a virtual pole of order k below 0.40 the doubled input multiplied by the six has remaining order at least 2k−1.
+
+**M.** This uses the published components of a numerical sieve estimate. It cannot be attributed to an independent recomputation of its regions. The coupled germ addresses the genuine pair versus the same virtual channel in both slots. An individual genuine pole is compatible with cancellation by a conjugate-channel zero.
+
+**R.** Certify the root gap, including its block version, and quantify the actual prime interpolation regime. A future individual test needs a divisor bound for one factor before forming a product.
+
+**P.** Retain both tests. Seek an elementary variant using only the low zeros to reduce dependence on the global stack.
+
+### R7.2 · A long Hensel lift and a second-order translation
+
+**H.** Test the large-square residue criterion by directly enumerating sixteenth roots. Test for cancellation of successive terms in the two signed Brox displacements after dividing by the individual repeat quotients.
+
+**S.** First scan found odd prime 67121 with 463297 squared dividing its sixteenth power plus 16. The normalized cubic displacements have candidate limiting values −3/2 and −3, with a possible second-order term involving log(27/16).
+
+**M.** One prime square can exceed the unit-constant mobile budget. A fixed finite exception cannot disprove an asymptotic inequality with an unspecified constant. The two grids have different periods.
+
+**R.** Verify a complete bounded lift census, a pointwise criterion after the moderate-prime truncation, and the nonzero logarithmic curvature of the joint translations.
+
+**P.** Record the raw data and alternative checks separately before drawing consequences.
+
+### R7.3 · Translation determinant on the sharp real frames
+
+**H.** Keep the full Sturm prefix in the adaptive frame. Projection of the primal lattice onto the rational eigenline is unchanged at all cusps. Thus the integral response is the modular degree. Cube duality prices the real height by that degree divided by a distance of exponent two. This makes an exact exponent comparison possible.
+
+**S.** The 90 grids and their three translations per grid are in `brox_r7.json`. On plus 17 the translation vector is (−133,−412,−824). Both cubic sizes are below .021. The normalized cubic difference is positive in 89 of 90 cases. Minus 3 has reversed sign. Worker factorization was rerun after silencing the printed function definition in its output stream. All 20 shared starts reproduce the R6 translations.
+
+**M.** The unrounded period coordinates share the constant direction (−3/2,−3) and their inverse-log terms also align. The next difference has coefficient log(27/16) divided by 256 or 128. It survives rounding when the smaller translation is polynomially large. With small translations the integer determinant can vanish.
+
+**R.** Bound the weighted integer determinant in this large regime. Any subpower argument paying only the bounded fractional parts must first control the unbounded period indices.
+
+**P.** Compare positive-part prices after rounding, including the case when the degree-eight coordinate rounds to zero.
+
+### R7.4 · Short lifts on the odd source
+
+**H.** At an odd split prime test the order of the residue of the fourth power divided by two together with one moving-base Fermat quotient.
+
+**S.** Through one hundred million there are 720006 primes congruent to one modulo 16, 360211 admitting roots and three short positive lifts. The only odd one is 67121 at 463297. Its Fermat quotients for the argument and two are 232027 and 1514, and the two side values are both squarefree. A prime-proof factorization and all sixteen second digits are retained.
+
+**M.** The product obstruction can occur entirely in one large prime, even with trivial small repeat product. The resulting finite coefficient exceeds both 1/16 and 9/128, without a uniform asymptotic conclusion.
+
+**R.** Bound the joint size of exceptional moving-base Fermat quotients, including sub-source primes. Test a global tail argument only after it reproduces the odd lift.
+
+**P.** Keep the exact finite reduction and the witness.
+
+### R7.5 · Joint quiet blocks and sample thresholds
+
+**H.** Use the common six as a short convolution mask on signed products, retaining each entire bulk. Reduce the needed leading block length with a positive difference of three Poisson tests at c=1.5.
+
+**S.** The full Euler enclosures at translates 0, 2, 9 give difference in (19.0962,19.0965). Each leading orbit on the right, with a reflected point charged if off-axis, costs more than .55 for each leading location. The compulsory center costs more than .60. The sample program counted 16448039 and 32098458 primes respectively. At the second scale the smallest log fiber among eight counts was 8019931.
+
+**M.** The first-scale cardinality does not meet the two-support bound. This gives no rank-deficiency conclusion. The signed product uses all earlier doublet coefficients through convolution, even when the final six mask uses a short interval.
+
+**R.** Isolate an individual signed factor without paying for a possible compensating zero. For the row descent, crossing a new fixed exponent still calls for a better sparse estimate or a new predecessor theorem.
+
+**P.** Preserve both scales. Reuse existing worker checkpoints after the connection reset.
+
+### R7.6 · Recovery, fixed-width solver and hostile checks
+
+**H.** Instead of approximating the full six, allow the order-three denominator for its first three simple zeros to vary in an interval. Use a confluent Vandermonde bound uniform over the fitted polynomial.
+
+**S.** All four experiment stages survived the worker replacement on the retained volume. The first integrated run rejected 170 changes. The added rational solver gives a zero optimum at the known simple pair and center, positive optima on double pairs, and 7/150 on the double center. It preserves the value after deleting indices below n−3. The final full worker replay regenerated all five receipts and rejected 202/202 distinct changes, of which 151 violated explicit invariant checks and 51 disagreed with regenerated fields.
+
+**M.** A fitted polynomial can nearly cancel the leading term of a double-pole sequence at one index. Counting full multiplicities and using 66 output positions avoids that inference. This test consumes 69 product coefficients and no exact zero data. It still allows an individual pole compensated by its partner. The separate sublogarithmic shifts break ties in a single complex output when the six mask is retained.
+
+**R.** A one-channel test needs an additional independently justified order inequality. A sharper selector estimate needs growth control of the weighted translation determinant in the positive-exponent regime. A mobile family needs a uniform weighted bound on the screened digits or infinitely many controlled violations.
+
+**P.** Keep the 69-coefficient test, exact price comparison and finite short-lift census for independent audit. No earlier artifact changed.
+
+## Round 8 · opening tests · 12 December 2026
+
+**H** Use independent spin inductions with a common low-divisor fit. For the marked starts intersect the two nearest-integer strips. On the large-prime branch combine a short-lift search with norm-equation spacing.
+
+**S** Read the current errata, Wave 21 strategy, R9 pole and population gates, and R7 receipts. The worker holds the previous five receipts. Use fresh segmented counts beyond the old prime cutoff.
+
+**M** Product cancellation is compatible with a pole in one factor. The fixed-source wall applies to contact, and the finite short-lift maximum does not determine an asymptotic exponent.
+
+**R** Detect opposite orders without assuming individual entirety. Classify the determinant exactly and bound moving exceptions. Estimate the exceptional set of prime squares beyond the argument.
+
+**P** Keep the three stages independently resumable under `phase2_lab_r8_ckpt`. Test candidate implications on compensating local germs before applying them to the actual arithmetic.
+
+## Round 8 · segmented lifts and logarithmic strips
+
+**H** For each split prime use two base-prime digits through four squarings. For each signed cubic compute the nearest integer using the hypergeometric logarithmic series at the smaller gap.
+
+**S** `segments_r8.json` counts 24,873,591 primes congruent to one modulo 16 and 12,435,525 with roots through 4,200,000,000. The only three short solutions remain the R7 solutions. `strips_r8.json` gives counts (36,0,8,1) and (30,1,14,0) for the two strip failures with bit weights 1 and 2. Only the minus starts at 3, 5 and 7 require any positive-degree series term.
+
+**M** A rounded reciprocal vanishes when aligned and defined, and can be singular at plus 3. At every nonzero determinant with prime above three its reduced numerator retains the moving prime. The normalized unrounded logarithm has a different limit from many rounded rows.
+
+**R** For a separable fixed polynomial isolate repeat factors above the argument scale, retaining the weights of each marked branch. For the square problem bound the exceptional cofactor range with a uniform determinant spacing inequality.
+
+**P** Preserve the prime-count segments individually. Next test the anti-invariant product `(U−V)²` and the signed two-channel fit at a common divisor.
+
+## Round 8 · low divisor, actual norms and sampling
+
+**H** Couple $ab$ to $(a-b)^2/5$ using the same real cubic mask. The entire companions $U^2,V^2$ are independently induced Euler products. The anti-invariant square $(U-V)^2/5$ packages both. On a nearest imaginary pair the derivative in the radial variable has a nonzero imaginary component. For sampling, take divided differences separately inside each fixed cofactor character and reduce modulo the prime above the large predecessor divisor.
+
+**S** `products_r8.json` confirms all 19 early centre-test signs are positive, 88 bounded order fixtures and exact joint optima on three windows. The initial finite polynomial fixture needed zero padding to cover the full window. `rank_r8.json` gives 22 prime observations at modulus 83 of rank 22, with just 11 observations on each cofactor fibre. Four CRT norm checks use the ledger traces at 3, 13, 17 and 23.
+
+**M** An interval optimizer can cancel one real component of the highest pole coefficient. The transverse term survives, so distinct locations suffice. The fitted square exposes opposite orders even though the bare induced product inequalities allow them. The new rank argument controls the largest frequency count in a single cofactor character. A whole large-prime character coset can still cause a missing-cell ambiguity.
+
+**R** Bound the true late central signs or the true joint window. Exclude a dense coset of denominator zeros with companion double zeros on a positive fraction of predecessor primes.
+
+**P** Preserve the old published endpoint and the distinct preprint endpoint. Test the moving-parameter sieve jointly with the square-lift cofactor counts.
+
+## Round 8 · split-prime closure after the architectural steer
+
+**H** Use the exact nonprincipal support split of [Fable §4.1](../../wave-20/fable52_breakthrough_blueprint_v2_review.md#L88-L99). First try trace-zero means until the denominator-two exception. A split prime instead gives a quadratic with exactly one root in the radius-p disk, so run the whole closing argument with split primes alone.
+
+**S** The normalized products on squarefree split moduli give a finite-dimensional cyclotomic space of multipliers. Apply six exponentials to the quadratic roots. Once the exponent is rational the small root is fixed over the field of means, so central inertia excludes every rational in $(1/2,1)$. [Split controls](split_r8.json) include the fourth-root sign at eight actual split primes, 91 bounded B-type order vectors and strict margins at $.7205$.
+
+**M** The companion twelve must have a double zero at a B-type frequency. The paired doublet product loses that pole. The squared difference has twice the pole order. The degree-six count applies to H-type twists, and leaves the B-type count unresolved. No stacked systems are needed.
+
+**R** On a positive proportion of predecessor rows, prove a power saving from r for the largest B-type coset. At the low divisor, bound the actual late signed coefficients.
+
+**P** Keep the entire split-prime closing lemma and the H count separate from the conditional $.7205$ escape. [Section 1.5](ROUND8_REPORT.md#L132-L183) gives the calculation.
+
+## Round 8 · moving exceptional sets and replay
+
+**H** Extract $d\operatorname{rad}(d)$ at the first threshold crossing. For $r^{16}+16=s y^2$ bound the number of arguments per s by integral determinant spacing, then count s in the splitting semigroup.
+
+**S** The separable degrees are 64, 64 and 32. The discriminant is $2^{124}$. All 165 splitting primes through 25,000 pass an independent polynomial gcd check. Each dyadic block gives at most four arguments per sign class of y modulo eight for fixed s. This yields $O(T/\log(2T)^{15/16})$ pairs with $s\le T$.
+
+**M** The number of admissible cofactors is still large in the middle range. No generic polynomial contact is used. The first replay needed a corrected nested index for the joint-fit mutation fixture. The expanded final run rejected 604 distinct edits, 555 directly and 49 by regenerated comparison. The preliminary 518-control run is included in that count.
+
+**R** Control large-prime coincidences in (11) and the remaining middle-range square lifts on arguments.
+
+**P** Keep the six receipts and segmented files under the round identity. No universal anchor moved.
+
+## Round 9 · first checkpoint
+
+**H** Restrict the two equations for a companion double zero to one order-r coset. Test the exact helper-prime norm there. Use the existing oriented chart for the signed centre test. Compare the centered finite-frame inequality on the actual selector chain and isolate the middle square range.
+
+**S** The active plan, errata, v2 schema and *period-frame supplement* *(private archive)* are pinned at `afd74e6`. Fresh working directory `phase2_lab_r9_ckpt`. The earlier chart and segment checkpoints are intact.
+
+**M** The extra derivative is a second value constraint but the conductor exponent is twelve. Projection onto a single coset requires tracking aliases in every moment. The centre test concerns the restored product. Earlier systems and other seats' derivatives are excluded.
+
+**R** Establish a power saving for actual B-type twists in one coset, or the sharp loss of the specified analytic inputs. Quantify the remaining moving square range.
+
+**P** Stage new receipts independently. Reuse only authenticated earlier inputs.
+
+## Round 9 · new centre horizon and interpolation candidate
+
+**H** Use a common logarithmic error for the ten and isolate the linear and quadratic parts of the doublet difference. At one fixed pole try a dual interpolation theorem for arbitrary bounded coefficient packets on actual moduli.
+
+**S** Rebuilt the degree-ten prime moments from the 60,741,361 oriented ledger entries and added 4,011 higher prime powers. The common tail certifies $T_0$ through $T_{31}$ positive. Separate majorants reach 29. The actual difference square has signs positive through six and negative at seven through eleven.
+
+**M** The next interval includes zero. A double zero at one point is two linear conditions. Controlling only bounded coefficient size may allow simultaneous interpolation of both. The proposed lower estimate for the dual norm uses fourth-order independence of residue groups, truncating unusually large values before applying the fourth moment.
+
+**R** Prove uniform comparability of weighted first moments at length above $X^4$ with the independent model. Test simultaneous interpolation with an actual arithmetic prefix and isolate precisely where Euler multiplication is lost.
+
+**P** Preserve the calibrated centre calculation. Use the proof and finite tests to assess the information content of the restricted sieve.
+
+## Round 9 · large-prime arithmetic and finite frames
+
+**H** Weight the square cofactor by the number of roots at each small prime. On a typical argument the deleted large square leaves this weight in place. Use the two equal-sign rows 2730k and 2730l for the finite frame.
+
+**S** The root-weight logarithmic mean is $\log16$ for the Galois binomial. For real-root polynomials in a fourth power the mean is at least $3\log(2)/2$ by the two classes modulo four. A second moment uses primes up to $X^{1/6}$ and products up to $X^{1/3}$. The two rational newforms have signs $(+,-,+,+,+)$. The first three signed terms of the selector give a common line, so the rest of the unchanged word supplies the second direction.
+
+**M** Mean log weights alone require an exceptional set. A local translation of the arguments at a distinct split prime for each start can force a large square while preserving complete-period counts. This tests an input class only, since the translated argument need no longer be diagonal.
+
+**R** Check the entropy constant and polynomial irreducibility, retain the prime-argument denominator, test the exact frame against both centered inequalities and the inverse deficit.
+
+**P** Preserve an actual block partition of the selector with one scalar on the full projected map.
+
+## Round 9 · simultaneous interpolation
+
+**H** On a dyadic interval longer than $X^{4+\delta}$ compare the first moment of a sum of character packets with independent uniform residue groups. Normalize the total absolute coefficient mass to one. Cut each variable at the common level t with aggregate truncated quadratic expectation $1/64$ after scaling. Write A for total large first moment.
+
+**S** Single-large events give a lower bound of order A by pairwise and triple independence. When A is small compared with t, second and fourth moments of the truncated variables give order t. Fourier projection gives $1\ll\sqrt M\,t+K A$ with M rows and K per prime. Smooth summation supplies the first four joint laws to arbitrary power accuracy. Fixed jets follow by localizing around a maximal interpolation node in $\log(n/N)$.
+
+**M** This allows simultaneous interpolation at the ten and twelve lengths. It does not give Euler coefficients for the appended tails. In particular a short nonzero mollifier preserves the manufactured zero orders.
+
+**R** Test the derivative direction and the exact helper transfer independently. Price the true arithmetic prefix before appending bounded tails and keep coset-size assumptions explicit.
+
+**P** Compare packet sharpness at the full population, one coset per modulus and the actual helper matrices.
+
+## Round 9 · symmetric completion, cofactor entropy and actual projected rows
+
+**H** Replace a sharp packet by the exact theta split at one. For a degree J gamma product write $W_s(u)=\int_1^\infty f(ut)t^s\,dt/t$ with f its inverse Mellin kernel. Change the same real coefficients on $N<n<2N$ on both halves, keeping all root numbers and the dual functional equations.
+
+**S** The Mellin transforms of the jet kernels are the gamma product times $i!/(z-s)^{i+1}$. Distinct forward, reflected and conjugate points give independence at all positive scales. Compactness supplies a finite grid of full rank for every conductor ratio in a fixed compact interval. For independent centered residues the first-moment norm is unconditional under bounded scalars per prime by symmetrization. Parity splits by replacing the unit by its negative. This lets a common maximizing grid node work with varying prime-specific scales. Use the same fourth-moment comparison also on derivatives in the scale, integrating their absolute sum over the small grid interval.
+
+**M** The model keeps the actual tails on both sides outside that interval and exact entire reflection, but the modified theta functions need not unfold to the modified Dirichlet series. No new zero of a genuine L-function follows.
+
+**R** Test kernel independence, reflection and the sharp alias obstruction numerically. To beat the exponent, use unfolding or coefficient multiplication on the transition itself.
+
+**P** Bind the strongest obstruction to the two-sided split. The frame run identified [blocks](frame_r9.json) $(-1,-1),(-1,-1),(1,1),(13441,1)$ and one scalar 32. Its observed deficit forces tightness above .21389.
+
+## Round 9 · quartic orientations
+
+**H** For the quartic factors in $t=p^4$ label each prime of the square cofactor by the selected root t. At each label all four linear factors have fixed valuation parity outside finitely many primes. Adjoin their square roots. Differences and sums are units outside a fixed set, giving a unit equation in bounded degree.
+
+**S** All ten selector polynomials are irreducible with real places. Each selected t has two or four fourth roots at a good prime. Counting labelled cofactors by the full number of fourth roots gives a linear weighted sum. Truncated inclusion-exclusion on exactly-once small divisors gives explicit logarithmic savings. For the degree-sixteen binomial, the gain is valid at the old cutoff divided by a further power of the logarithm, including prime arguments. [Arithmetic checks](arithmetic_r9.json) also verify six orbit swaps at marked primes.
+
+**M** The exact local conjugations preserve joint root data but change evaluation on the rational diagonal. The new upper estimates apply to products of squares, with no conversion of a general repeat into its square.
+
+**R** Control the moving middle where a single quartic square carries weight four, or exploit actual common rational evaluation.
+
+**P** Keep the unit-equation proof for both G factors and all four endpoints. It has no dependence on a reciprocal Pell formula.
+
+## Round 9 · strengthened price and helper checks
+
+**H** Use the exact dual norm with a global Euclidean budget and maximum per-prime sum of target magnitudes. Test a single helper on all polar orders in the truncated Laurent module.
+
+**S** On arbitrary M prescribed rows with $M\le X^{2bd}$, $b=5,6$, the powered short-block large sieve and Hölder give Euclidean norm $X^{bd+o(1)}$ for the genuine jets after division by $N^\beta$. Summing squared per-prime absolute sums costs at most an extra X. Remove $o(X/\log X)$ moduli by a slowly growing subpower factor. Hence one common perturbation interpolates every requested row on the remaining primes. This works for every nonprincipal character on the twelve at $\beta\le5/6$ and on both degrees at $\beta\le4/5$.
+
+**M** Complete theta reflection alone permits these zeros. The prescribed packet need not unfold. An independent exact calculation at 83 certified two six-point kernel solves. At a trace-zero helper the Laurent operator is cyclic on every active frequency of a pole, with Jordan length its depth. Actual norms from powers of the same helper collapse by parity, so they cannot be counted as repeated applications of this operator.
+
+**R** Use the vanishing of the actual theta inversion defect across the transition or control the rank of the polar-vector orbit. Test this against the full degree-twelve reflection model before counting a derivative gain.
+
+**P** Write the weighted form and per-modulus deletion into the proof. [Packet checks](packet_r9.json) save the exact rational and interval fixtures.
+
+## Round 9 · moving mesh converse
+
+**H** Impose actual theta inversion at small arguments. The forward kernel has a logarithmic power expansion at zero. In a bounded transition interval, finitely many powers suffice to extrapolate to the entire jet integral with a power-saving error.
+
+**S** Use $J=2b,\ M=\lceil K\log X\rceil$, $R=J(M+1)$ equally spaced logarithmic probes from $(\log X)^{-3b}$ up to $(\log X)^{-2b}$. On the reflected side the kernel decays as $\exp(-c(\log X)^2)$. Move the gamma contour to $-e-2M-1$. After dividing by $t^{2M+e}$ the error is at most $N X^{o(1)} C^{M+1} t/(M!)^J$. The truncated scaled sequence has nodes $\exp(-2(M-m)h)\le1$, each of multiplicity J. Hermite interpolation of $z^k$ at these nodes for $R\le k\le 6R$ costs only $\exp(O(R))$ in coefficient sum. At $t\le(A\log X)^b$ the factorial cancels the logarithmic powers and choosing K large gives any fixed power saving. Beyond it the kernel decays directly.
+
+**M** Scaling before interpolation is essential. A uniform unweighted error on the full probe interval loses a factor $(\log X)^{2bM}$. The argument controls a difference supported in a bounded ratio window. It cannot treat an unknown contribution from every smaller coefficient.
+
+**R** Quantify the complementary contribution outside that interval on a genuine B-type coset.
+
+**P** Add exact repeated-node fractional extrapolation checks and separate the fixed-grid obstruction from this logarithmic-mesh rigidity theorem.
+
+## Round 9 · closeout and residual tests
+
+**H** Separate genuine identities, bounded transition changes, and the actual signed centre. Use a labelled cofactor count for every selector factor. Verify the frame on the same chain in both projections.
+
+**S** [Report](ROUND9_REPORT.md) and [replay](replay_r9.txt). All four receipts regenerated on the worker. Of 594 distinct negative controls, 507 were rejected by direct invariants and 87 by regenerated values. At q equal to 83 the two confluent determinant log floors are −125 and −141. The helper fixture has support 32 and total depth 63. The 2730k grouped Walsh image has factors 32 and 430080. The true centre is positive through order 31. The degree-sixteen upper square cutoff has log-power limits $\log(16)/2$ for odd integers and $(\log(16)-1)/2$ for primes.
+
+**M** The supported interpolation retains fixed split data but lacks unfolding. Full theta inversion detects a power-sized repair through the moving mesh. The signed outside coefficients remain costly. Uniform subpower selectors and the arithmetic middle square range remain open.
+
+**R** At one genuine B-type coset control the signed sum from outside the transition interval after pairing with the helper correlation. Quantify cancellation before taking absolute values.
+
+**P** Preserve all prior snapshots. Keep the separate analytic and finite evidence in [the index](MINING_INDEX.md). Gate C remains 0/6.

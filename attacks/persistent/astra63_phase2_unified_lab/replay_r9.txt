@@ -1,0 +1,13 @@
+centre regenerated and matched
+centre rejected 106 direct 56 regeneration 50
+T ++++++++++++++++++++++++++++++++????????????????? D +++++++-----?????????????????????????????????????
+frame regenerated and matched
+frame rejected 156 direct 156 regeneration 0
+image [[1, 10], [32, 320], [1, 13440], [32, 430080]] inverse [21389289266924, 21389289266925]
+arithmetic regenerated and matched
+arithmetic rejected 64 direct 55 regeneration 9
+packet regenerated and matched
+packet rejected 268 direct 240 regeneration 28
+polar fixture [32, 63] log10 determinants [-125, -141]
+PASS 594 distinct mutations rejected, 507 direct, 87 by regeneration
+The finite tests do not verify the asymptotic, complex analytic or arithmetic proofs.
