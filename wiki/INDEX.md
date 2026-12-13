@@ -1,10 +1,22 @@
 # Stage-B building and proving workbench
 
-[computed] **Wiki Pass v24 · 13 December 2026 · `7efd5b857201920bea363b1d218e09be281ae8ed`.** Ledger time `2026-12-13T01:47:43+07:00`. The 56 pinned submissions extend the archive to 310. B520–B575 follow the submissions and B576–B579 add context. **Research Leverage: HIGH.** **Gate C: 0/6.** ABC, AXD, ERH, ARTIN, DED and GEOM are all **open**. [Six anchors](../STRENGTH_LEDGER.md) · [Status](../STATUS.md) · [Curation receipts](pages/09-changelog.md#pass-v24--13-december-2026)
+[computed] **Wiki Pass v25 · 13 December 2026 · `7b75f51d37e1c7ebe15d09214b350894b2ca0278`.** At `2026-12-13T09:36:03+07:00` the 85 pinned submissions bring the ledger to 395. B580–B664 follow the submissions. B665–B670 give the final review and cross-topic results. [Curation receipt](pages/09-changelog.md#pass-v25--13-december-2026) · [Strength ledger](../STRENGTH_LEDGER.md) · [Status](../STATUS.md)
+
+[read] **Gate C uses only Tier-1 Lean-checked declarations.** **1/6** kernel-compiled anchors and **3/41** whole files paper-closed, including the compiled file. **38/41** remain open. **Gate D has 0/6 and 0/41** without external imports. [Gate C and benchmarks](pages/03-gate-c-and-benchmarks.md)
+
+[lean-direct] [trusted_external_import] **Row 20 · ANCHOR-ERH** matches the archive type in Lean 4.34.1 at `17f07df` with 135,920 declarations fresh-replayed across seven queries. The two other files, **Row 31 SkolemPositivity** and **Row 27 PolynomialValues**, are multi-family paper deductions. [B649](pages/10-verified-building-blocks.md#b649-direct-erh-at-the-archive-type) · [B622](pages/10-verified-building-blocks.md#b622-the-two-paper-adapters)
+
+[read] **[CONDITIONAL-PREPRINT]** The triple-audited deduction for Rows 22 and 23 needs five V/W lemmas. The qualified all-field $g=1$ Lang–Silverman extension needs 16 W/VJ/AC statements. Both receive zero credit. [Shelf](pages/03-gate-c-and-benchmarks.md#conditional-preprint)
+
+## Pass v25 by proof obligation
+
+[derived] **[Cross-Family Verified]** All-CM fixed torsion, simple positivity through nine, the odd-coordinate square sieve, ordinary central regularity, rational septic floor 35 and the quaternionic comparison are [unconditional slices](pages/03-gate-c-and-benchmarks.md#unconditional-results). Use the exact hypotheses at [B661](pages/10-verified-building-blocks.md#b661-two-unconditional-counts-on-the-cm-locus) · [B660](pages/10-verified-building-blocks.md#b660-the-corrected-genus-two-intercept-and-three-precision-guards) · [B627](pages/10-verified-building-blocks.md#b627-the-odd-coordinate-square-sieve) · [B664](pages/10-verified-building-blocks.md#b664-ordinary-central-poles-over-the-rationals) · [B666](pages/10-verified-building-blocks.md#b666-the-klein-beltrami-regulator-and-the-resolved-theta-surface).
+
+[derived] **[Qualified / Disputed / Repaired — Active Errata]** Row 05 requires a compatible global model. Row 18 requires the printed entrance height. Signed orders remain open even with ERH. The proposed stronger septic floors and the larger solvable range await review. [Pillars](pages/02-pillars.md) · [Open problems](pages/07-open-problems.md) · [Negative results](pages/08-negative-results.md) · [B652](pages/10-verified-building-blocks.md#b652-new-septic-floors-and-a-proposed-all-genus-argument) · [B656](pages/10-verified-building-blocks.md#b656-larger-solvable-groups-and-new-field-count-proposals) · [B665](pages/10-verified-building-blocks.md#b665-the-two-unresolved-steps-in-the-bmy-argument)
 
 ## Start here
 
-1. [read] Start with the local slope theorems, the Fermat septic classification and the blind comparison of the two rival architectures. [Executive summary](pages/01-executive-summary.md) · [Executive synthesis](pages/00-executive-synthesis.md) · [Building blocks B01–B579](pages/10-verified-building-blocks.md)
+1. [read] Start with the local slope theorems, the Fermat septic classification and the blind comparison of the two rival architectures. [Executive summary](pages/01-executive-summary.md) · [Executive synthesis](pages/00-executive-synthesis.md) · [Building blocks B01–B670](pages/10-verified-building-blocks.md)
 2. [read] Look up the 41 archive statements or an individual Lean module’s proof scope. [Declaration catalog](pages/01-lean-forensics-catalog.md) · [Lean inventory](pages/08-lean-inventory.md) · [Audit #31 and the four module verdicts](pages/08-lean-inventory.md#lean-register-at-pass-v20) · [Audits #32 and #33, scope and totals](pages/08-lean-inventory.md#lean-register-at-pass-v22)
 3. [read] The [specification tests](pages/11-spec-tests-and-proof-attacks.md) preserve the original fixtures. The [model strategy](pages/11-model-strategy.md) explains how a proposed proof, counterexample or formal witness is evaluated. The [Stage-B plan review](pages/12-stage-b-plan-review.md) tracks the corresponding proof obligations.
 
@@ -214,7 +226,9 @@
 | [01 · Executive summary](pages/01-executive-summary.md) | The 21 free and 28 printed generators, Gate B versus Gate C, and H1 and H4 scores. |
 | [01 · Dependency graph](pages/01-dependency-graph.md) | Both minimum bases, joint prerequisites, the coset deduction and the remaining height bundle. |
 | [01 · Lean forensics catalog](pages/01-lean-forensics-catalog.md) | The 41 release signatures, the M95 and M96 interfaces and independent consumer checks. |
+| [02 · Four mathematical pillars](pages/02-pillars.md) | The 38 open files grouped by heights, signs, models and primes. |
 | [02 · Hard filters and refutations](pages/02-hard-filters-refuted.md) | Mathematical exclusions, including the unscaled cap, higher-weight rounding and the limits of functional equations. |
+| [03 · Gate C and benchmarks](pages/03-gate-c-and-benchmarks.md) | The Tier-1 counter, zero-credit shelf, Gate D and unconditional slices. |
 | [03 · Diophantine engine](pages/03-diophantine-engine.md) | Original-field integrality, disc comparisons, singleton heights and the Skolem budgets. |
 | [04 · Analytic engine](pages/04-analytic-engine.md) | Tensor cones, joint-zero exclusions, two jet radii and the tilted-contour cost at 41959. |
 | [04 · Cyclotomic jets](pages/04-q-habiro-jets.md) | Cyclotomic selectors, lift budgets and the distinct analytic Bézout jet test. |
@@ -225,18 +239,22 @@
 | [06 · Fermat septic](pages/06-wall2-fermat-septic.md) | The classified curves and finite exclusions at quotient degrees 14, 22 and 56. |
 | [06 · Hyperbolicity and H″](pages/06-hyperbolicity-and-H2.md) | Pointwise coverage, marked density, hyperelliptic transport and the Heisenberg obstruction. |
 | [06 · Obstructions and counterexamples](pages/06-obstructions-and-counterexamples.md) | Counterexamples with their scopes: unmarked spectra, incidence, rounding and the remaining alternatives. |
+| [07 · Current open problems](pages/07-open-problems.md) | The model and height comparisons still needed, with decisive tests. |
 | [07 · Artin and converse theorems](pages/07-artin-and-converse.md) | Genuine versus virtual doublets, lower-unipotent periods, self-squares and the remaining coincidence test. |
 | [07 · Open problems and chasms](pages/07-open-problems-and-chasms.md) | The unsolved estimates after the two-window, conductor and complex-analytic tests. |
+| [08 · Negative results](pages/08-negative-results.md) | Counterexamples, repaired constants and the hypotheses that fail. |
 | [08 · Lean inventory](pages/08-lean-inventory.md) | 96/96 certified through Audit #33, with separate consumer and W12 receipts and exact specification limits. |
 | [08 · JoseBrox source audit](pages/08-josebrox-repo-audit.md) | CP-071–082 and H Milestone 1 versus the distinct Hecke-frame and period bounds. |
 | [09 · Open problems queue](pages/09-open-problems-queue.md) | Open BMY inputs, integral Frey lifting, unmatched pole orders and geometric costs. |
-| [09 · Changelog](pages/09-changelog.md) | Pass v24 receipts for rows 255–310, archive and ledger digests, and the edited file inventory. |
-| [10 · Verified building blocks](pages/10-verified-building-blocks.md) | B01–B579 with hypotheses, evidence levels, computational boundaries and sources. |
+| [09 · Changelog](pages/09-changelog.md) | Pass v25 receipts for rows 311–395, archive and ledger digests, and the edited file inventory. |
+| [10 · Verified building blocks](pages/10-verified-building-blocks.md) | B01–B670 with hypotheses, evidence levels, computational boundaries and sources. |
 | [11 · Specification tests and proof attacks](pages/11-spec-tests-and-proof-attacks.md) | Original attack fixtures, the H4 scorecard and the two distinct cap refutations. |
 | [11 · Model strategy](pages/11-model-strategy.md) | Audit populations, hypothesis checks and the boundary between council proposals and scored tests. |
-| [12 · Stage-B plan review](pages/12-stage-b-plan-review.md) | Six open Gate C anchors, the four Wave 20 proposals and results of the discriminating tests. |
+| [12 · Stage-B plan review](pages/12-stage-b-plan-review.md) | The historical six-anchor plan, the four Wave 20 proposals and results of the discriminating tests. |
 
 ## Curation and custody
+
+[computed] At `7b75f51`, Rows 1–310 retain their 215,131 bytes and SHA-256 `c36d66f405caeb77796cf20cb0dbfe53ed7073aa8b8cb241934a356e8290ede6`. Rows 1–395 occupy 254,674 bytes with SHA-256 `f29b26fb1ceb054cb09a77b264ae0752f370712a56f770d6d35542614b1eff20`. [Pass v25 receipts](pages/09-changelog.md#files-moved-in-v25)
 
 [computed] At `7efd5b8`, rows 1–254 occupy 186,059 bytes with SHA-256 `53e2953ee63c44ab0dbd753191f986a3985ccfd2558cd39375fa7920d527e067`. The unchanged prefix plus rows 255–310 occupies 215,131 bytes with SHA-256 `c36d66f405caeb77796cf20cb0dbfe53ed7073aa8b8cb241934a356e8290ede6`. [Archive and row digests](../wiki/pages/09-changelog.md#files-moved-in-v24) · [Edited files](pages/09-changelog.md#files-edited-in-v24)
 

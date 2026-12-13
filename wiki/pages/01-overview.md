@@ -1,5 +1,17 @@
 # Stage-B overview
 
+## Pass v25 · 13 December 2026
+
+[read] **Tier-1 Gate C has 1/6 kernel-compiled anchors and 3/41 paper-closed files.** Row 20 is in both counts. Its proof constructs a cleared zeta function and checks the entire positive half-plane. Rows 31 and 27 use the frozen Vojta declarations at paper level. The other 38/41 files remain open. [Gate definitions](../../STRENGTH_LEDGER.md) · [B649](../../wiki/pages/10-verified-building-blocks.md#b649-direct-erh-at-the-archive-type) · [B622](../../wiki/pages/10-verified-building-blocks.md#b622-the-two-paper-adapters)
+
+[read] **CONDITIONAL-PREPRINT** keeps Rows 22 and 23 and the all-field elliptic Lang–Silverman extension outside both counts. Independent checks of the deductions leave five V/W and sixteen W/VJ/AC manuscript statements, respectively, outside the frozen Lean interfaces. [Exact dependencies](../../wiki/pages/03-gate-c-and-benchmarks.md#conditional-preprint) · [B647](../../wiki/pages/10-verified-building-blocks.md#b647-the-odd-power-deduction-and-its-five-premises) · [B658](../../wiki/pages/10-verified-building-blocks.md#b658-all-field-elliptic-heights-remain-conditional)
+
+[derived] **Gate D remains 0/6 and 0/41.** The unconditional results include all-CM heights and fixed torsion, simple positivity through order nine, the odd-coordinate square sieve, ordinary central regularity over $\mathbf Q$, the rational septic floor 35 and the quaternionic regulator bounds. Each has a narrower domain than its archive file. [Unconditional results](../../wiki/pages/03-gate-c-and-benchmarks.md#unconditional-results) · [B661](../../wiki/pages/10-verified-building-blocks.md#b661-two-unconditional-counts-on-the-cm-locus) · [B660](../../wiki/pages/10-verified-building-blocks.md#b660-the-corrected-genus-two-intercept-and-three-precision-guards) · [B627](../../wiki/pages/10-verified-building-blocks.md#b627-the-odd-coordinate-square-sieve) · [B664](../../wiki/pages/10-verified-building-blocks.md#b664-ordinary-central-poles-over-the-rationals) · [B666](../../wiki/pages/10-verified-building-blocks.md#b666-the-klein-beltrami-regulator-and-the-resolved-theta-surface)
+
+[derived] **What changed for the next proof.** Row 18 already has a computable entrance height and the required normal under the effective Vojta premise. The unresolved comparison is its size. At Row 05 the critical issue is keeping characteristic classes unchanged while passing to a scheme cover. At Rows 04 and 10 one must control the signs of orders on the line. [Pillars](../../wiki/pages/02-pillars.md) · [Open problems](../../wiki/pages/07-open-problems.md) · [Negative results](../../wiki/pages/08-negative-results.md) · [B603](../../wiki/pages/10-verified-building-blocks.md#b603-all-rank-descent-with-a-computable-cutoff) · [B665](../../wiki/pages/10-verified-building-blocks.md#b665-the-two-unresolved-steps-in-the-bmy-argument) · [B655](../../wiki/pages/10-verified-building-blocks.md#b655-a-sparse-prime-sweep-and-a-residue-obstruction)
+
+[read] The receipt at [Pass v25](../../wiki/pages/09-changelog.md#pass-v25--13-december-2026) fixes the cohort at `7b75f51`. Earlier pass sections below describe their own pins, including the earlier meaning of Gate C.
+
 ## Pass v24 · Reading the evidence
 
 [read] **`7efd5b8` · Gate C: 0/6.** ABC, AXD, ERH, ARTIN, DED and GEOM all remain open. [Status](../../STATUS.md) · [Decisions and sources](../../wiki/pages/09-changelog.md#pass-v24--13-december-2026)

@@ -1,10 +1,30 @@
 # Investigation status
 
-**Pass v24 · 13 December 2026 · `7efd5b857201920bea363b1d218e09be281ae8ed`.** **Gate C: 0/6.** ABC, AXD, ERH, ARTIN, DED and GEOM are all **open**. [Six anchors](STRENGTH_LEDGER.md)
+**Pass v25 · 13 December 2026 · `7b75f51d37e1c7ebe15d09214b350894b2ca0278`** · [Wiki](wiki/INDEX.md) · [Curation receipt](wiki/pages/09-changelog.md#pass-v25--13-december-2026) · [Strength ledger](STRENGTH_LEDGER.md)
 
-The frozen pass adds **56 submissions**, **B520–B579** and **ledger rows 255–310**. [Wiki](wiki/INDEX.md) · [Receipts](wiki/pages/09-changelog.md#pass-v24--13-december-2026) · [Open tests](wiki/pages/09-open-problems-queue.md) · [Active errata](attacks/wave-20/ACTIVE_ERRATA.md)
+[computed] This pass integrates **85/85** tracked submissions in rows **311–395**. B580–B664 follow the submissions in filename order. B665–B670 gather the final review and related comparisons. Later arrivals remain pending. [Evidence](wiki/pages/10-verified-building-blocks.md#pass-v25-evidence)
 
-## Confirmed scope
+## Archive status
+
+[read] **Gate C, Tier-1 Lean-checked imports only.** **1/6** canonical anchors kernel-compiled and **3/41** whole files paper-closed, with **38/41 open**. ABC, AXD, ARTIN, DED and GEOM remain open. [Gate table](wiki/pages/03-gate-c-and-benchmarks.md)
+
+- [lean-direct] [trusted_external_import] **Row 20 · ANCHOR-ERH.** Lean 4.34.1 returned `defeq direct_erh ExtendedRiemannHypothesis.statement true` with `[propext, Classical.choice, Quot.sound]`. At `17f07df` the fresh replay covered 135,920 declarations across seven queries. [B649](wiki/pages/10-verified-building-blocks.md#b649-direct-erh-at-the-archive-type)
+- [derived] [Cross-Family Verified] [trusted_external_import] **Row 31 · SkolemPositivity** has all ten clauses under EV. **Row 27 · PolynomialValues** has all three leaves under EV or TV. Both archive adapters are paper-only. [B622](wiki/pages/10-verified-building-blocks.md#b622-the-two-paper-adapters)
+- [read] **[CONDITIONAL-PREPRINT] Zero credit at either gate.** The triple-audited Rows 22 and 23 deduction needs five internal V/W lemmas. The qualified all-field $g=1$ Lang–Silverman and actual-product deduction needs 16 internal W/VJ/AC statements. The [shelf](STRENGTH_LEDGER.md#L38-L47) preserves the exact exclusions. [B647](wiki/pages/10-verified-building-blocks.md#b647-the-odd-power-deduction-and-its-five-premises) · [B658](wiki/pages/10-verified-building-blocks.md#b658-all-field-elliptic-heights-remain-conditional)
+
+[derived] **Gate D, no external imports.** **0/6 anchors and 0/41 whole files.** Verified unconditional paper results include all-CM heights and TorsionCM using Guo’s bound at `3b65a17`, simple positivity through $k=9$, odd-coordinate LandauFew $O_\varepsilon(X^{27/28+\varepsilon})$, ordinary $A_5$ and degree-37 central-pole exclusion over $\mathbf Q$, rational two-active FourTerm floor 35 and the Klein–Beltrami comparison $9m^4\le R\le36m^4$. [Hypotheses and normalization](wiki/pages/03-gate-c-and-benchmarks.md#unconditional-results)
+
+## Remaining proof obligations
+
+[derived] **Row 05 remains open.** Review 04 verifies the local node defect and rank-two step. The pullback over the good locus, effective algebraic collar comparison and all-field Vojta call still have to work on the compatible model. **Row 18** still needs the printed entrance height. With the three granted files its five-file reach is the largest in the specified implication graph. [B665](wiki/pages/10-verified-building-blocks.md#b665-the-two-unresolved-steps-in-the-bmy-argument) · [B603](wiki/pages/10-verified-building-blocks.md#b603-all-rank-descent-with-a-computable-cutoff) · [B662](wiki/pages/10-verified-building-blocks.md#b662-cyclic-profiles-and-the-implication-graph)
+
+[read] [Four pillars](wiki/pages/02-pillars.md) · [Next tests](wiki/pages/07-open-problems.md) · [Refutations and repairs](wiki/pages/08-negative-results.md) · [Active errata](attacks/wave-20/ACTIVE_ERRATA.md)
+
+## Historical scope at Pass v24
+
+[read] The following review queue records the earlier pin `7efd5b8`. For later judgments on the all-CM proof, the finite windows, the orbit comparison and the trusted declarations, use the [v25 register](wiki/pages/10-verified-building-blocks.md#pass-v25-evidence).
+
+### Confirmed at the v24 pin
 
 **[Cross-Family Verified]** **Lang–Silverman.** All three literal clauses hold on paper for varying CM elliptic powers, mixed CM elliptic products and every mixture with simple CM surface factors, including $V_4,C_4,D_4$. The last bound is $(2D)^{1\,433\,600g^8}$ for total dimension $g$. [B541](wiki/pages/10-verified-building-blocks.md#b541-a-fixed-elliptic-isogeny-family) · [B546](wiki/pages/10-verified-building-blocks.md#b546-varying-cm-elliptic-factors) · [B563](wiki/pages/10-verified-building-blocks.md#b563-every-cm-surface-and-their-mixed-products)
 
@@ -12,7 +32,7 @@ The frozen pass adds **56 submissions**, **B520–B579** and **ledger rows 255�
 
 **[Cross-Family Verified]** **Analytic tests.** Published inputs give escape above $0.83229751058563\ldots$. The 36-coefficient detector distinguishes individual poles. The split-prime closing step covers $(1/2,1)$ under its rank and support inputs. At each allowed powerful level, full reciprocity forces at least one primitive twist pole. These results leave the upper estimate open. [B557](wiki/pages/10-verified-building-blocks.md#b557-the-published-sieve-bound-and-paired-coefficients) · [B561](wiki/pages/10-verified-building-blocks.md#b561-primitive-poles-at-powerful-level) · [B562](wiki/pages/10-verified-building-blocks.md#b562-detecting-a-compensated-pole) · [B574](wiki/pages/10-verified-building-blocks.md#b574-audit-9-on-cm-surfaces-and-the-analytic-tests)
 
-## Awaiting independent review at the pin
+### Awaiting independent review at the v24 pin
 
 **[Single-Family Paper Proof — Pending Independent Cross-Family Audit]** **CM.** The all-dimensional claim at `ee7233d` uses $(2D)^{2\,684\,354\,560g^{10}}$. Its 35/35 rejected mutations leave two independent reviews pending. The separate Run 8 review of the earlier cyclic proof remains pending. [B570](wiki/pages/10-verified-building-blocks.md#b570-the-proposed-extension-to-all-cm-dimensions) · [B560](wiki/pages/10-verified-building-blocks.md#b560-the-earlier-cyclic-quartic-route)
 
