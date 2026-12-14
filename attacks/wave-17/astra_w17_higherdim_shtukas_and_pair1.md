@@ -150,7 +150,7 @@ In `BombieriLangHeights`, `PluriForm` is the right tensor of exterior powers. `l
 
 ## 5. What the geometric pillar actually specifies
 
-**U2, source result.** All 41 regular tar members have matching pinned blobs and working bytes. No source contains the case-insensitive token `shtuka`. The four archived names below also matched the four staged Lane E sources byte for byte. Lane E describes the four-file slice and the subsequent external leg clue separately. An announcement about absolute shtukas supplies no definition of objects, morphisms, Frobenius, or legs in this archive. [Lane E slice and second-stage clue](../wave-15r/lane_e_triangulation_unblinded_synthesis.md#L16-L39) · [Archive and announcement provenance](../../wiki/pages/00-executive-synthesis.md#L3)
+**U2, source result.** All 41 regular tar members have matching pinned blobs and working bytes. No source contains the case-insensitive token `shtuka`. The four archived names below also matched the four staged Lane E sources byte for byte. Lane E describes the four-file slice and the subsequent external leg clue separately. An announcement about absolute shtukas supplies no definition of objects, morphisms, Frobenius, or legs in this archive. *Lane E slice and second-stage clue* *(private archive)* · [Archive and announcement provenance](../../wiki/pages/00-executive-synthesis.md#L3)
 
 | Actual Lane E file | Core data and endpoint |
 |---|---|

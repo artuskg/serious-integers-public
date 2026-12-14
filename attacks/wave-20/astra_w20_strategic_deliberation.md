@@ -19,7 +19,7 @@ The archive inventory is their result. H4 is a prospective protocol. [Pinned inv
 | Direct UniformBombieriLang excision of one fixed sum–product fibre for \(h\ge3\) | Fixing the other coordinates leaves a swept family of cubics of geometric genus at most one. A proper exceptional locus cannot absorb the sweeping family. Any replacement must couple constraints or count incidences across fibres. |
 
 Preserve the eventual zero-defect and reduced-entirety theorems and their exact hypotheses for publication.
-[Geometric endpoints](../wave-19/astra_w19_cluster7_erdos_szemeredi_and_d2_k3_closures.md#L5-L17) · [Surface and register verdicts](../wave-19/astra_w19_blind_twin_w19_6p3_benchmark.md#L3-L14) · [Analytic theorem](../wave-19/astra_w19_universal_analytic_tensor_stabilization.md#L3-L10)
+[Geometric endpoints](../wave-19/astra_w19_cluster7_erdos_szemeredi_and_d2_k3_closures.md#L5-L17) · *Surface and register verdicts* *(private archive)* · [Analytic theorem](../wave-19/astra_w19_universal_analytic_tensor_stabilization.md#L3-L10)
 
 ## 2. Two attacks with different arithmetic inputs
 
@@ -109,7 +109,7 @@ For each \(B_j\) separately, isolate its zeros in disjoint disks each of count a
 Those certificates would give holomorphy of both triplets throughout the box. Zeros of different functions may coincide.
 A certificate needs explicit tails and outward-rounded enclosures keeping every contour zero-free. Plotted ordinates cannot establish multiplicity.
 Extending arithmetic multiplicity control to unbounded height is open. Assuming global simplicity would earn no credit.
-[Tensor and cone boundary](../wave-19/astra_w19_universal_analytic_tensor_stabilization.md#L14-L30) · [Multiplicity witnesses](../wave-19/astra_w19_blind_twin_w19_6p3_benchmark.md#L14-L44)
+[Tensor and cone boundary](../wave-19/astra_w19_universal_analytic_tensor_stabilization.md#L14-L30) · *Multiplicity witnesses* *(private archive)*
 
 ### Scope of every inherited obstruction
 
@@ -234,7 +234,7 @@ Recording only stabilized reduced entirety discards much more. At a point \(s_0\
  \sum_{\pi\ne1} [\rho^{\otimes d}:\pi]\, n_\pi\ge0 .
 \]
 These sums discard the sign of an individual summand and the pattern of coincident zeros paying for a pole. Wave 19 gives integral witnesses of arbitrary pole depth even with the stronger self-square tests.
-Recovering a character by division does not invert those inequalities. [Scalar slice](../wave-19/astra_w19_universal_analytic_tensor_stabilization.md#L28-L45) · [Same-point order tests](../wave-19/astra_w19_blind_twin_w19_6p3_benchmark.md#L14-L44)
+Recovering a character by division does not invert those inequalities. [Scalar slice](../wave-19/astra_w19_universal_analytic_tensor_stabilization.md#L28-L45) · *Same-point order tests* *(private archive)*
 
 **A common piece of arithmetic that survives before taking determinants is the degree-one Galois descent datum.**
 On both quadratic examples it is the same independently defined character \(\eta\), including its values on inertia and Frobenius.

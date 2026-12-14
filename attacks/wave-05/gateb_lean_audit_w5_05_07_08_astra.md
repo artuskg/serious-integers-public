@@ -37,7 +37,7 @@ W5-05’s warnings comprise eight unreachable-tactic and eight unused-tactic not
 
 ## W5-05 — cubic contact, Padé and cover slopes
 
-**Admit the two archive projections as `[lean-direct]` and the other 53 public lemmas as `[lean-helper]`.** The bivariate theorem proves the requested ordinary-derivative obstruction at every order. The pinned module supplies finite Padé and cover estimates. An effective irrationality measure and an archive slope transfer require further theorems. [Dispatched claims](web_ui_prompts/prompt_w5_05_6pro_front1_breakthrough_v2.md#L44-L54)
+**Admit the two archive projections as `[lean-direct]` and the other 53 public lemmas as `[lean-helper]`.** The bivariate theorem proves the requested ordinary-derivative obstruction at every order. The pinned module supplies finite Padé and cover estimates. An effective irrationality measure and an archive slope transfer require further theorems. *Dispatched claims* *(private archive)*
 
 | Claim | Exact result and tests |
 |---|---|
@@ -73,7 +73,7 @@ W5-05’s warnings comprise eight unreachable-tactic and eight unused-tactic not
 
 ## Gate-A signatures and same-file controls
 
-All three files import the named archives directly. None imports its Gate-A v2 module. I separately compiled the three pinned v2 stubs unchanged and compared **every stored theorem type** in each target, including generated and private theorems, with **every** corresponding `Target_W5_*` body by Lean definitional equality. The result was zero literal matches for all six W5-05 targets, all three W5-07 targets and all five W5-08 targets. The six in W5-05 include alternatives. The dispatch prompts request standalone archive-importing files. The v2 specification separately requires a verbatim imported lock for locked credit. [v2 dispatch contract](gate_a_stubs/GATE_A_CONTRACTS_v2.md#L132-L157) · [W5-07 brief](web_ui_prompts/prompt_w5_07_6pro_front3_breakthrough_v2.md#L46-L56) · [W5-08 brief](web_ui_prompts/prompt_w5_08_6pro_geom_r8r9_breakthrough_v2.md#L54-L65)
+All three files import the named archives directly. None imports its Gate-A v2 module. I separately compiled the three pinned v2 stubs unchanged and compared **every stored theorem type** in each target, including generated and private theorems, with **every** corresponding `Target_W5_*` body by Lean definitional equality. The result was zero literal matches for all six W5-05 targets, all three W5-07 targets and all five W5-08 targets. The six in W5-05 include alternatives. The dispatch prompts request standalone archive-importing files. The v2 specification separately requires a verbatim imported lock for locked credit. [v2 dispatch contract](gate_a_stubs/GATE_A_CONTRACTS_v2.md#L132-L157) · *W5-07 brief* *(private archive)* · *W5-08 brief* *(private archive)*
 
 - **W5-05.** The v2 bivariate target uses integral `MvPolynomial (Fin 2)`, the exclusion of all affine linear differences, support-wise bounds, and a real uniform power estimate on a unit box. The returned theorem uses nested rational polynomials, a nonzero diagonal and ordinary mixed derivatives. Its stronger divisibility conclusion is genuine. A representation change and the estimate-to-jet implication are still needed for the literal lock. There is also no single-orbit/archive-Roth bundle, whole cover contract or subcubic measure in the stored exports. [Locked bivariate type](gate_a_stubs/GateA_W5_05_Front1_Cubic_SlopeOne_Spec_v2.lean#L642-L655) · [Other targets](gate_a_stubs/GateA_W5_05_Front1_Cubic_SlopeOne_Spec_v2.lean#L585-L640)
 - **W5-07.** The constructions of the `F₁₂` ideal classes, twist-system/finite-cutoff witnesses and the combined ERH/packet/calibrated detector contract remain outside the exports. The returned file defines `EulerContinuation` and `HasSimplePoleWithResidue` but does not exhibit both required companion controls for either predicate in that file. The scratch tests establish falsifiability and expose the generic product specialization. They do not supply the missing same-file witnesses. [Locks](gate_a_stubs/GateA_W5_07_Front3_Artin_Reciprocity_Spec_v2.lean#L403-L444) · [Predicates](../lean_direct/Wave5_Front3_Artin_LogDeriv_And_Reciprocity.lean#L220-L233) · [Same-file requirement](../../tools/spec_integrity_checklist.md#L13-L16)
@@ -249,7 +249,7 @@ From the repository root at the audit pin, the following commands write build ou
 
 ```sh
 set -eu
-audit_dir=$(mktemp -d /tmp/gateb9-replay.XXXXXXXX)
+audit_dir=$(mktemp -d ./gateb9-replay.XXXXXXXX)
 report=attacks/wave-05/gateb_lean_audit_w5_05_07_08_astra.md
 export TMPDIR="$audit_dir" LEAN4341_WORK_DIR="$audit_dir/work" PYTHONDONTWRITEBYTECODE=1
 lean_bin=$(python3 -B -c 'import runpy; print(runpy.run_path("tools/lean_4341_toolkit.py")["DEFAULT_LEAN_BIN"])')

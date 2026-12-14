@@ -3,7 +3,7 @@
 **Date:** 2026-12-11 · **Auditor:** Carbon (Ultra B, 1 lane — Google cross-family adversarial audit of OpenAI GPT-6 Pro `W16-6P5`) · **Pinned HEAD:** `90bb9c0`
 **Filter:** Pure-Mathematical Filter Rule (`VERIFIED`, `QUALIFIED`, `REFUTED`, `OPEN`, and `UNVERIFIABLE` for ephemeral provider links absent from repository custody).
 **Holdout Hygiene:** Sealed holdout `H1` was **NEVER** touched, referenced by curve equation, or evaluated (`100%` sealed).
-**Standalone Verifier:** [`carbon_audit_w16_6p5_check.py`](../checks/carbon_audit_w16_6p5_check.py) (`1,828` lines, `83,103` bytes, SHA-256 `983a590729109b107480232583795ea32273c16dd813bbb63c40708e08cb308f`) — passes **`8/8` stages in `2.77 s`** (every stage $\le 1.47\text{ s}$ under a `15 s` `SIGALRM` per-stage budget; overall facts digest `17b2b0dee8e38278`) and **`12/12` `--selftest` mutation + checkpoint/resume controls in `0.98 s`**.
+**Standalone Verifier:** *private checker (omitted from this export)* (`1,828` lines, `83,103` bytes, SHA-256 `983a590729109b107480232583795ea32273c16dd813bbb63c40708e08cb308f`) — passes **`8/8` stages in `2.77 s`** (every stage $\le 1.47\text{ s}$ under a `15 s` `SIGALRM` per-stage budget; overall facts digest `17b2b0dee8e38278`) and **`12/12` `--selftest` mutation + checkpoint/resume controls in `0.98 s`**.
 
 ---
 
@@ -19,7 +19,7 @@
 | **List B #4** (§2.5) | Signed Brauer identity $\rho_4 = \operatorname{Ind}_{S_3}^{A_5}\mathrm{sgn} - \operatorname{Ind}_{D_5}^{A_5}\mathrm{sgn}$ (refuting signed Brauer defect) + positive-cone separator $\ell(m) = m_1 + m_3 + m_{3'} - m_4 + m_5 \ge 0$ across all `59` subgroups & `159` linear inductions ($\ell(\rho_4) = -1$) | **`VERIFIED`** | `listb4_a5_brauer_cone` (`0.517 s`): exact $\mathbb{Q}(\zeta_{15})$ cyclotomic enumeration confirms `59` subgroups, `159` linear inductions, `17` distinct multiplicity vectors, virtual character $(8, 0, -1, 3, 3)$, all `9` subgroup-pairing rows, and order vector $(1,1,1,-1,1)$. Holomorphy of $L(s, \rho_4)$ properly left `OPEN`. |
 | **List B #5** (§2.1–§2.4) | $F_{12}$ invariants $D_{F_{12}} = 41959^8$, $\Gamma_{\mathbb{R}}(s)^{12}$, $W(\xi_1) = W(\xi_2) = +1$; full separate Weil positivity $\Longleftrightarrow \mathrm{GRH}(L(s, \xi_j))$ vs automatic Bochner/Gram positivity; weak fake $F_\beta(s) = H(s) P_\beta(r^{-s})$ | **`VERIFIED` + `QUALIFIED`** | `listb5_f12_and_fakes` (`1.472 s`): **List A #5 closed** from $h(T) \equiv (T+12190)(T+16862)(T+4302)^3 \pmod{41959}$; $W = +1$ agrees with `90bb9c0` Fröhlich–Queyrut; Weil explicit formula normalization verified to `< 10^{-12}` on $\chi_5$; $D_{\mathrm{fake}}(2^M)$ & Davenport–Heilbronn verified. *Qualification:* $F_\beta(s)$ plants zeros on $\Re s = \beta > 1/2$, whereas `90bb9c0` `T-4^{++}` stays zero-free of order $11/14 < 1$; pairing both yields the sharp $2 \times 2$ analytic gate matrix (§5.2). |
 | **List B #6** (§1.1–§1.4, §2.6) | Buium Wronskian $W_p(a,b)$, log-jet $v_p(\ell_p(n))$, exact height $h(\ell_p(n)) = (p-1)\log n + \mathbf{1}_{\{p\mid n\}}\log p$, $[\delta_p, \delta_q]$ vs $\phi_p = \mathrm{id}_{\mathbb{Z}}$, 2-line Mason Wronskian obstruction, and $\varepsilon D_{\mathrm{spec}}(e_2 - 2e_1) = 2\log 2 \ne 0$ | **`VERIFIED`** | `listb6_z5_and_crosspillar` (`0.130 s`): verified across `622` coprime triples and `720` exact rational height checks (including $n = 1$, $p = 2$, $p \mid n$, $p \nmid n$, Wieferich-at-2 cases); Mason obstruction **strengthened** to drop $\Delta(1) = 0$ ($W_\Delta(a, a+b) = W_\Delta(a, b) \implies \Delta(n) = n\Delta(1) \implies W_\Delta \equiv 0$). Global $Z5$ properly left `OPEN`. |
-| **External Links** | 8 ChatGPT library links (`W16-6P5_certificate.zip`, logs, JSONs; L16, L952, L954) | **`UNVERIFIABLE`** | Absent from `attacks/wave-16/private-response-archive/6b1bd30e-9ba0-83ec-b43e-6e205e69dd62/`; zero external attachments trusted; 100% of mathematical claims re-proved independently here. |
+| **External Links** | 8 ChatGPT library links (`W16-6P5_certificate.zip`, logs, JSONs; L16, L952, L954) | **`UNVERIFIABLE`** | Absent from `attacks/wave-16/private-response-archive/archived-response-1/`; zero external attachments trusted; 100% of mathematical claims re-proved independently here. |
 
 ---
 
@@ -159,7 +159,7 @@ In exact cyclotomic arithmetic over $\mathbb{Q}(\zeta_{15}) = \mathbb{Q}[z]/(\Ph
 ## 6. Mandatory Dual Lists & Verification Receipts
 
 ### List A — Remaining Technical Uncertainties
-1. **Ephemeral provider archive (`UNVERIFIABLE`):** The 8 external ChatGPT library links in `W16-6P5` (L16, L952, L954; archive SHA-256 `bcb313b0…`) are absent from repository custody; all mathematical dependencies are replaced by [`carbon_audit_w16_6p5_check.py`](../checks/carbon_audit_w16_6p5_check.py).
+1. **Ephemeral provider archive (`UNVERIFIABLE`):** The 8 external ChatGPT library links in `W16-6P5` (L16, L952, L954; archive SHA-256 `bcb313b0…`) are absent from repository custody; all mathematical dependencies are replaced by *private checker (omitted from this export)*.
 2. **Complete dyadic sub-stratum classification (`OPEN`):** While $(\mathrm{II}, 6, 6, 4)$ is now proved to split between $B \equiv 1, C \equiv 0 \pmod 4$ ($\alpha = 5/6$) and $y^2 = x^3 + 2x + 2$ ($\alpha = 7/8$), the exhaustive partition of all wild dyadic Weierstrass congruence strata into exact $\alpha(E, 2)$ values (needed for `P0-1` before unsealing `H1`) remains open.
 3. **Open target walls (`OPEN`):** Global `Z5` (`DivisorFormsAt 0 3` $\Longleftrightarrow$ `AbcInequalityRationals`), unconditional individual Weil positivity on $F_{12}$ ($\Longleftrightarrow \mathrm{GRH}(L(s, \xi_j))$), and denominator-zero cancellation in $L(s, \rho_4) = L(s, \operatorname{Ind}_{S_3}\mathrm{sgn}) / L(s, \operatorname{Ind}_{D_5}\mathrm{sgn})$ (`<= DedekindConjecture`) remain open.
 
@@ -176,8 +176,8 @@ In exact cyclotomic arithmetic over $\mathbb{Q}(\zeta_{15}) = \mathbb{Q}[z]/(\Ph
 |---|---:|---|---|
 | *`statements_only.tar`* *(private archive)* (`41` `.lean` files, `7,424` lines) | `346,624` B | `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8` | `PINNED` |
 | *`prompt_w16_6p5_response.md`* *(private archive)* | `35,061` B | `206b8b7c1cc20541023a831b840fba7db3cf7d1a31865d0ca42055eff0e76ae6` | `PINNED` |
-| [`prompt_w16_6p5_..._q8_defect.md`](web_ui_prompts/prompt_w16_6p5_6pro_z5_vs_z2_transport_and_q8_defect.md) | `14,277` B | `66f83752b8ddaf14cf7fd9a7ddc6e55f1c75b03b3d54cdf19e37d2d9fd60d262` | `PINNED` |
-| [`carbon_audit_w16_6p5_check.py`](../checks/carbon_audit_w16_6p5_check.py) (`1,828` lines) | `83,103` B | `983a590729109b107480232583795ea32273c16dd813bbb63c40708e08cb308f` | `8/8 PASS` (`2.77 s`) |
+| *`prompt_w16_6p5_..._q8_defect.md`* *(private archive)* | `14,277` B | `66f83752b8ddaf14cf7fd9a7ddc6e55f1c75b03b3d54cdf19e37d2d9fd60d262` | `PINNED` |
+| *private checker (omitted from this export)* (`1,828` lines) | `83,103` B | `983a590729109b107480232583795ea32273c16dd813bbb63c40708e08cb308f` | `8/8 PASS` (`2.77 s`) |
 | Stage 1 `custody` | `0.011 s` | `9241470b0b62` | `PASS` |
 | Stage 2 `listb1_typeii_78` | `0.232 s` | `f7843129628e` | `PASS` |
 | Stage 3 `listb2_controls` | `0.380 s` | `8413a5de4685` | `PASS` |

@@ -1,12 +1,12 @@
 # Wave 20 Stage-B hostile conceptual and structural referee: `openai/math` Families 382 (core) and 383 (Diophantine/geometric) at `0a7d702b` against the 41 unmodified archive statements
 
-**Seat.** Fable 5.2 (max, Bedrock), independent hostile referee. **Date.** 2026-12-13. **Version.** Second, superseding a first version of the same day (§15). **Strict Gate C of the brief: 0/6, unchanged** (the ledger calls it Gate D since `4abe889`).
+**Seat.** Fable, independent hostile referee. **Date.** 2026-12-13. **Version.** Second, superseding a first version of the same day (§15). **Strict Gate C of the brief: 0/6, unchanged** (the ledger calls it Gate D since `4abe889`).
 
-**External pin.** `openai/math@0a7d702ba75db81ba09de7600adeefcd637588c1`, read-only on the AWS worker under `/home/ubuntu/ext_openai_math_0a7d702/src`. Line numbers are one-based lines of `preprints/<title>-December-11-2026/build/main.tex`. Abbreviations: **ATG** Arithmetic tensor geometry (8,156 lines), **ADC** Adelic comparison for tensors and Hodge filtrations (16,844), **ABC** The abc conjecture (7,129), **VOJ** Vojta's conjecture and strong Bombieri–Lang (9,427), **EZP** Effective Zilber–Pink for mixed Shimura varieties (13,307). `ADC:386` means line 386 of ADC. **MON** is Monodromy and algebraic relations among periods (10,231 lines, SHA-256 `b0c05095…5bfd`). It is not one of the five audited manuscripts. EZP adapts its arguments, and I read it only for its calls of the transport theorem.
+**External pin.** `openai/math@0a7d702ba75db81ba09de7600adeefcd637588c1`, read-only on the AWS worker under `external-math`. Line numbers are one-based lines of `preprints/<title>-December-11-2026/build/main.tex`. Abbreviations: **ATG** Arithmetic tensor geometry (8,156 lines), **ADC** Adelic comparison for tensors and Hodge filtrations (16,844), **ABC** The abc conjecture (7,129), **VOJ** Vojta's conjecture and strong Bombieri–Lang (9,427), **EZP** Effective Zilber–Pink for mixed Shimura varieties (13,307). `ADC:386` means line 386 of ADC. **MON** is Monodromy and algebraic relations among periods (10,231 lines, SHA-256 `b0c05095…5bfd`). It is not one of the five audited manuscripts. EZP adapts its arguments, and I read it only for its calls of the transport theorem.
 
 **Archive.** `attacks/wave-15r/statements_only.tar`, 346,624 bytes, SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8`, 41 `.lean` files, 7,424 lines. Not modified.
 
-**Side effects.** No tracked file was edited, nothing was committed or pushed, no Lean or `.lake` build ran, and no file was removed locally or on the worker. All checks ran on AWS in `/home/ubuntu/w20_fable_openai_382_383_audit`.
+**Side effects.** No tracked file was edited, nothing was committed or pushed, no Lean or `.lake` build ran, and no file was removed locally or on the worker. All checks ran on AWS in `local-replay`.
 
 **Internal base.** The task started at `7efd5b8`. While it ran the internal branch moved to `57c5dd7`, and the internal documents listed in §12 came to overlap this audit. They are credited there and I do not repeat their derivations.
 
@@ -515,7 +515,7 @@ What this does not show: that the files compile, that the compiled theorems are 
 
 ## 8. Stress tests run on AWS
 
-Verifier: `attacks/checks/fable52_bedrock_w20_openai_math_382_383_check.py` (Python 3.12.3, standard library only, exact integers and rationals, `Decimal` at 60 digits where logarithms are needed, floating point only in the 113 rows for V2). Run in `/home/ubuntu/w20_fable_openai_382_383_audit` against the staged repository and a copy of the archive. Result: **3,759 of 3,759 checks pass, 40 of 40 planted mutations are detected, no stage skipped, exit 0**, in 49 s.
+Verifier: `attacks/checks/fable52_bedrock_w20_openai_math_382_383_check.py` (Python 3.12.3, standard library only, exact integers and rationals, `Decimal` at 60 digits where logarithms are needed, floating point only in the 113 rows for V2). Run in `local-replay` against the staged repository and a copy of the archive. Result: **3,759 of 3,759 checks pass, 40 of 40 planted mutations are detected, no stage skipped, exit 0**, in 49 s.
 
 | Stage | Content | Rows |
 |---|---|---|

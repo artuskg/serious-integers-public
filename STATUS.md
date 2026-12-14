@@ -1,59 +1,80 @@
-# Investigation status
+<!-- Built automatically from the committed research register. -->
+# Research status
 
-**Pass v25 · 13 December 2026 · `7b75f51d37e1c7ebe15d09214b350894b2ca0278`** · [Wiki](wiki/INDEX.md) · [Curation receipt](wiki/pages/09-changelog.md#pass-v25--13-december-2026) · [Strength ledger](STRENGTH_LEDGER.md)
+[Try a question](QUESTIONS.md) · [Verify a result](VERIFY.md) · [Browse the evidence](CLAIMS.md) · [Methods](METHODS.md)
 
-[computed] This pass integrates **85/85** tracked submissions in rows **311–395**. B580–B664 follow the submissions in filename order. B665–B670 gather the final review and related comparisons. Later arrivals remain pending. [Evidence](wiki/pages/10-verified-building-blocks.md#pass-v25-evidence)
+## Whole statements
 
-## Archive status
+**Gate C** allows the project's Tier-1 external Lean inputs. The kernel-compiled count is **1/6** anchors and **1/41** files. The multi-family paper-closed count is **3/41** files, including the kernel-compiled results. **38/41** remain open.
 
-[read] **Gate C, Tier-1 Lean-checked imports only.** **1/6** canonical anchors kernel-compiled and **3/41** whole files paper-closed, with **38/41 open**. ABC, AXD, ARTIN, DED and GEOM remain open. [Gate table](wiki/pages/03-gate-c-and-benchmarks.md)
+**CONDITIONAL-PREPRINT** results earn **0** closure credit. **Gate D** allows no external imports. It stands at **0/6** anchors and **0/41** files.
 
-- [lean-direct] [trusted_external_import] **Row 20 · ANCHOR-ERH.** Lean 4.34.1 returned `defeq direct_erh ExtendedRiemannHypothesis.statement true` with `[propext, Classical.choice, Quot.sound]`. At `17f07df` the fresh replay covered 135,920 declarations across seven queries. [B649](wiki/pages/10-verified-building-blocks.md#b649-direct-erh-at-the-archive-type)
-- [derived] [Cross-Family Verified] [trusted_external_import] **Row 31 · SkolemPositivity** has all ten clauses under EV. **Row 27 · PolynomialValues** has all three leaves under EV or TV. Both archive adapters are paper-only. [B622](wiki/pages/10-verified-building-blocks.md#b622-the-two-paper-adapters)
-- [read] **[CONDITIONAL-PREPRINT] Zero credit at either gate.** The triple-audited Rows 22 and 23 deduction needs five internal V/W lemmas. The qualified all-field $g=1$ Lang–Silverman and actual-product deduction needs 16 internal W/VJ/AC statements. The [shelf](STRENGTH_LEDGER.md#L38-L47) preserves the exact exclusions. [B647](wiki/pages/10-verified-building-blocks.md#b647-the-odd-power-deduction-and-its-five-premises) · [B658](wiki/pages/10-verified-building-blocks.md#b658-all-field-elliptic-heights-remain-conditional)
+The [evidence ledger](STRENGTH_LEDGER.md) lists the external assumptions. A local Lean proof can establish an implication while leaving its hypotheses open. A paper result may depend on an external theorem even when the final argument is informal.
 
-[derived] **Gate D, no external imports.** **0/6 anchors and 0/41 whole files.** Verified unconditional paper results include all-CM heights and TorsionCM using Guo’s bound at `3b65a17`, simple positivity through $k=9$, odd-coordinate LandauFew $O_\varepsilon(X^{27/28+\varepsilon})$, ordinary $A_5$ and degree-37 central-pole exclusion over $\mathbf Q$, rational two-active FourTerm floor 35 and the Klein–Beltrami comparison $9m^4\le R\le36m^4$. [Hypotheses and normalization](wiki/pages/03-gate-c-and-benchmarks.md#unconditional-results)
+## Claim register
 
-## Remaining proof obligations
+**971 active entries** include smaller lemmas, implications, failed approaches and corrections. A claim may concern several statements. AI reviews are internal assessments. They do not count as independent human review.
 
-[derived] **Row 05 remains open.** Review 04 verifies the local node defect and rank-two step. The pullback over the good locus, effective algebraic collar comparison and all-field Vojta call still have to work on the compatible model. **Row 18** still needs the printed entrance height. With the three granted files its five-file reach is the largest in the specified implication graph. [B665](wiki/pages/10-verified-building-blocks.md#b665-the-two-unresolved-steps-in-the-bmy-argument) · [B603](wiki/pages/10-verified-building-blocks.md#b603-all-rank-descent-with-a-computable-cutoff) · [B662](wiki/pages/10-verified-building-blocks.md#b662-cyclic-profiles-and-the-implication-graph)
+| Recorded evidence or status | Entries | With direct source links |
+| --- | ---: | ---: |
+| Lean kernel check | 26 | 7 |
+| Three AI families | 22 | 20 |
+| Two AI families | 362 | 275 |
+| Qualified | 412 | 293 |
+| Conditional on a preprint | 7 | 2 |
+| Conditional argument | 17 | 3 |
+| Conjectural | 14 | 1 |
+| Refuted | 106 | 40 |
+| Approach set aside | 5 | 0 |
 
-[read] [Four pillars](wiki/pages/02-pillars.md) · [Next tests](wiki/pages/07-open-problems.md) · [Refutations and repairs](wiki/pages/08-negative-results.md) · [Active errata](attacks/wave-20/ACTIVE_ERRATA.md)
+The [public evidence index](CLAIMS.md) has **641** exact source matches. An exact match identifies the cited text. It says nothing about whether the proof is correct. Some sources are summaries. Unmatched entries count towards the research totals only.
 
-## Historical scope at Pass v24
+## All 41 statements
 
-[read] The following review queue records the earlier pin `7efd5b8`. For later judgments on the all-CM proof, the finite windows, the orbit comparison and the trusted declarations, use the [v25 register](wiki/pages/10-verified-building-blocks.md#pass-v25-evidence).
+Select a statement for the original Lean definition. The last column links to matching passages for that row. A dash means that no exact passage is indexed in this snapshot.
 
-### Confirmed at the v24 pin
+| # | Lean statement | Whole statement | Linked / tracked |
+| ---: | --- | --- | ---: |
+| 01 | [Abc Inequality Fields](statements_only/statements_only/AbcInequalityFields.lean) | Open | [4 / 6](CLAIMS.md#row-01) |
+| 02 | [Abc Inequality Rationals](statements_only/statements_only/AbcInequalityRationals.lean) | Open | [143 / 173](CLAIMS.md#row-02) |
+| 03 | [Abc Inequality Relative](statements_only/statements_only/AbcInequalityRelative.lean) | Open | [4 / 6](CLAIMS.md#row-03) |
+| 04 | [Artin Holomorphy](statements_only/statements_only/ArtinHolomorphy.lean) | Open | [216 / 312](CLAIMS.md#row-04) |
+| 05 | [Bogomolov Miyaoka Yau](statements_only/statements_only/BogomolovMiyaokaYau.lean) | Open | [9 / 26](CLAIMS.md#row-05) |
+| 06 | [Bombieri Lang Conjecture](statements_only/statements_only/BombieriLangConjecture.lean) | Open | [1 / 1](CLAIMS.md#row-06) |
+| 07 | [Bombieri Lang Heights](statements_only/statements_only/BombieriLangHeights.lean) | Open | [1 / 1](CLAIMS.md#row-07) |
+| 08 | [Bombieri Lang Hypersurface](statements_only/statements_only/BombieriLangHypersurface.lean) | Open | [1 / 1](CLAIMS.md#row-08) |
+| 09 | [Class Groups And Fields](statements_only/statements_only/ClassGroupsAndFields.lean) | Open | [41 / 61](CLAIMS.md#row-09) |
+| 10 | [Dedekind Conjecture](statements_only/statements_only/DedekindConjecture.lean) | Open | [217 / 306](CLAIMS.md#row-10) |
+| 11 | [Effective Faltings](statements_only/statements_only/EffectiveFaltings.lean) | Open | [1 / 1](CLAIMS.md#row-11) |
+| 12 | [Effective Faltings Cosets](statements_only/statements_only/EffectiveFaltingsCosets.lean) | Open | [1 / 1](CLAIMS.md#row-12) |
+| 13 | [Effective Mordell](statements_only/statements_only/EffectiveMordell.lean) | Open | [1 / 1](CLAIMS.md#row-13) |
+| 14 | [Effective Mordell Sharp](statements_only/statements_only/EffectiveMordellSharp.lean) | Open | [1 / 1](CLAIMS.md#row-14) |
+| 15 | [Effective Ridout](statements_only/statements_only/EffectiveRidout.lean) | Open | — / 1 |
+| 16 | [Effective Roth](statements_only/statements_only/EffectiveRoth.lean) | Open | [1 / 1](CLAIMS.md#row-16) |
+| 17 | [Effective Shafarevich](statements_only/statements_only/EffectiveShafarevich.lean) | Open | [2 / 2](CLAIMS.md#row-17) |
+| 18 | [Effective Subspace](statements_only/statements_only/EffectiveSubspace.lean) | Open | [104 / 162](CLAIMS.md#row-18) |
+| 19 | [Erdos Szemeredi](statements_only/statements_only/ErdosSzemeredi.lean) | Open | [23 / 62](CLAIMS.md#row-19) |
+| 20 | [Extended Riemann Hypothesis](statements_only/statements_only/ExtendedRiemannHypothesis.lean) | Lean with imports | [1 / 2](CLAIMS.md#row-20) |
+| 21 | [Four Term Equation](statements_only/statements_only/FourTermEquation.lean) | Open | [5 / 11](CLAIMS.md#row-21) |
+| 22 | [Fueter Polya Conjecture](statements_only/statements_only/FueterPolyaConjecture.lean) | Open · conditional | — / 1 |
+| 23 | [Fueter Polya Explicit](statements_only/statements_only/FueterPolyaExplicit.lean) | Open · conditional | — / 1 |
+| 24 | [Height Conjecture](statements_only/statements_only/HeightConjecture.lean) | Open | [1 / 18](CLAIMS.md#row-24) |
+| 25 | [Lang Silverman Conjecture](statements_only/statements_only/LangSilvermanConjecture.lean) | Open | [279 / 343](CLAIMS.md#row-25) |
+| 26 | [Mordell Plane Curves](statements_only/statements_only/MordellPlaneCurves.lean) | Open | [1 / 1](CLAIMS.md#row-26) |
+| 27 | [Polynomial Values](statements_only/statements_only/PolynomialValues.lean) | Paper with imports | — / 2 |
+| 28 | [Serre Uniformity Question](statements_only/statements_only/SerreUniformityQuestion.lean) | Open | [58 / 63](CLAIMS.md#row-28) |
+| 29 | [Shafarevich Varieties](statements_only/statements_only/ShafarevichVarieties.lean) | Open | [1 / 1](CLAIMS.md#row-29) |
+| 30 | [Sharp Mordell Conjecture](statements_only/statements_only/SharpMordellConjecture.lean) | Open | [1 / 1](CLAIMS.md#row-30) |
+| 31 | [Skolem Positivity](statements_only/statements_only/SkolemPositivity.lean) | Paper with imports | [6 / 42](CLAIMS.md#row-31) |
+| 32 | [Skolem Problem](statements_only/statements_only/SkolemProblem.lean) | Open | [1 / 4](CLAIMS.md#row-32) |
+| 33 | [Szpiro Conjecture](statements_only/statements_only/SzpiroConjecture.lean) | Open | [2 / 2](CLAIMS.md#row-33) |
+| 34 | [Szpiro Conjecture Sharp](statements_only/statements_only/SzpiroConjectureSharp.lean) | Open | [2 / 2](CLAIMS.md#row-34) |
+| 35 | [Torsion Conjecture](statements_only/statements_only/TorsionConjecture.lean) | Open | [2 / 3](CLAIMS.md#row-35) |
+| 36 | [Uniform Bombieri Lang](statements_only/statements_only/UniformBombieriLang.lean) | Open | [1 / 1](CLAIMS.md#row-36) |
+| 37 | [Uniform Mordell Count](statements_only/statements_only/UniformMordellCount.lean) | Open | [1 / 1](CLAIMS.md#row-37) |
+| 38 | [Uniform Mordell Count Sharp](statements_only/statements_only/UniformMordellCountSharp.lean) | Open | [1 / 1](CLAIMS.md#row-38) |
+| 39 | [Vojta Conjecture](statements_only/statements_only/VojtaConjecture.lean) | Open | [129 / 162](CLAIMS.md#row-39) |
+| 40 | [Zilber Pink Conjecture](statements_only/statements_only/ZilberPinkConjecture.lean) | Open | — / 1 |
+| 41 | [Zilber Pink Heights](statements_only/statements_only/ZilberPinkHeights.lean) | Open | — / 1 |
 
-**[Cross-Family Verified]** **Lang–Silverman.** All three literal clauses hold on paper for varying CM elliptic powers, mixed CM elliptic products and every mixture with simple CM surface factors, including $V_4,C_4,D_4$. The last bound is $(2D)^{1\,433\,600g^8}$ for total dimension $g$. [B541](wiki/pages/10-verified-building-blocks.md#b541-a-fixed-elliptic-isogeny-family) · [B546](wiki/pages/10-verified-building-blocks.md#b546-varying-cm-elliptic-factors) · [B563](wiki/pages/10-verified-building-blocks.md#b563-every-cm-surface-and-their-mixed-products)
-
-**[Cross-Family Verified]** **Reductions and obstructions.** C22 and C29 of B486 are verified at paper level. The implication from literal genus-two BMY has a free intercept. The adaptive real exponent is two, the octic slope is $1/31$ and the linear depth-three lower coefficient at power 16 is $1/3715$. The uniform integral lift remains open. [B551](wiki/pages/10-verified-building-blocks.md#b551-b486-promoted-at-paper-level) · [B528](wiki/pages/10-verified-building-blocks.md#b528-the-sparse-real-exponent-and-the-linear-vojta-argument) · [B552](wiki/pages/10-verified-building-blocks.md#b552-octic-sharpness-and-a-linear-depth-three-obstruction)
-
-**[Cross-Family Verified]** **Analytic tests.** Published inputs give escape above $0.83229751058563\ldots$. The 36-coefficient detector distinguishes individual poles. The split-prime closing step covers $(1/2,1)$ under its rank and support inputs. At each allowed powerful level, full reciprocity forces at least one primitive twist pole. These results leave the upper estimate open. [B557](wiki/pages/10-verified-building-blocks.md#b557-the-published-sieve-bound-and-paired-coefficients) · [B561](wiki/pages/10-verified-building-blocks.md#b561-primitive-poles-at-powerful-level) · [B562](wiki/pages/10-verified-building-blocks.md#b562-detecting-a-compensated-pole) · [B574](wiki/pages/10-verified-building-blocks.md#b574-audit-9-on-cm-surfaces-and-the-analytic-tests)
-
-### Awaiting independent review at the v24 pin
-
-**[Single-Family Paper Proof — Pending Independent Cross-Family Audit]** **CM.** The all-dimensional claim at `ee7233d` uses $(2D)^{2\,684\,354\,560g^{10}}$. Its 35/35 rejected mutations leave two independent reviews pending. The separate Run 8 review of the earlier cyclic proof remains pending. [B570](wiki/pages/10-verified-building-blocks.md#b570-the-proposed-extension-to-all-cm-dimensions) · [B560](wiki/pages/10-verified-building-blocks.md#b560-the-earlier-cyclic-quartic-route)
-
-**[Single-Family Paper Proof — Pending Independent Cross-Family Audit]** **Pole and height tests.** The conditional non-CM A4 bound, C1, C2 and the Green-charge strengthening, moving theta inversion and single-conductor pole multiplicity remain pending. The reported 166/166 controls do not decide whether a genuine order-five spectrum exists. [B567](wiki/pages/10-verified-building-blocks.md#b567-opposite-poles-and-conditional-non-cm-products) · [B572](wiki/pages/10-verified-building-blocks.md#b572-many-twists-at-one-conductor) · [B569](wiki/pages/10-verified-building-blocks.md#b569-moving-inversion-versus-reflected-jets)
-
-**[Single-Family Paper Proof — Pending Independent Cross-Family Audit]** **Integral and geometric tests.** The image ideal at level 53,130, the height-two basis at 330, the common contact-depth dictionary and the fixed-level Voronoï transfer await independent review. [B559](wiki/pages/10-verified-building-blocks.md#b559-formal-height-and-prime-nongaps) · [B564](wiki/pages/10-verified-building-blocks.md#b564-the-restricted-response-ideal-and-two-geometric-extensions) · [B566](wiki/pages/10-verified-building-blocks.md#b566-five-readings-of-the-same-contact-depth) · [B575](wiki/pages/10-verified-building-blocks.md#b575-fixed-level-involution-and-cusp-jumps)
-
-**[Single-Family Paper Proof — Pending Independent Cross-Family Audit]** **External work.** The orbit port passed `verify-all` 2/2 before eviction. A fresh AWS Lean replay remains pending. The 150 and 23 transfer decisions include failures, proposals and stopping tests. [B571](wiki/pages/10-verified-building-blocks.md#b571-orbit-port-and-the-external-fixture-audit) · [B576](wiki/pages/10-verified-building-blocks.md#b576-five-bin-transfer-decisions-and-the-sharp-spectral-floor) · [B577](wiki/pages/10-verified-building-blocks.md#b577-cinna-transfers-from-solved-conjectures)
-
-**[Qualified / Disputed / Repaired — Active Errata]** **Limits.** The curved Subspace step stays outside the graph. Li’s $0.832078115333\ldots$ stays in Bucket 2. BIG4 Turn 2 lacks its ZIP and final audit. The original six-row independence argument fails and clean concordance explains only 27 of 66 zeros. [B528](wiki/pages/10-verified-building-blocks.md#b528-the-sparse-real-exponent-and-the-linear-vojta-argument) · [B553](wiki/pages/10-verified-building-blocks.md#b553-excluding-central-order-seven) · [B559](wiki/pages/10-verified-building-blocks.md#b559-formal-height-and-prime-nongaps) · [B568](wiki/pages/10-verified-building-blocks.md#b568-the-torus-minimum-and-the-normalized-surplus)
-
-**[External Unaudited Claim — Under Active Hostile Audit]** **Unaudited external claims.** The 12 manuscripts released 12 December by `openai/math` at `0a7d702b` in Families 382–384 are under active triple-family hostile review. Family 383 would give a one-triple split-family estimate. Family 384 would exclude off-line orders while leaving signed critical-line multiplicities unresolved. Zero Gate C credit. [B573](wiki/pages/10-verified-building-blocks.md#b573-twelve-external-manuscripts-and-two-conditional-tests)
-
-## Certified baseline and holdout disclosures
-
-- [computed] **96/96 pinned Lean 4.34.1 modules certified**, 123,612 lines and 18,096 stored declarations through Gate-B Audits #32 (M95) and #33 (M96). [Gate-B inventory](wiki/pages/08-lean-inventory.md#lean-register-at-pass-v22). Each module and its consumer passed 23 mechanical conditions. All four specification blocks per module are PASS + QUALIFY. Consumers are outside the totals. [B438](wiki/pages/10-verified-building-blocks.md#b438-gate-b-32-and-the-precise-dyadic-witness) · [B476](wiki/pages/10-verified-building-blocks.md#b476-gate-b-33-closes-the-96-module-audit-census)
-- [computed] **Official blind H1.** The submission at `c995cb9` scored **2/2 EXACT PASS**, matching **17/17 fields on each curve**. Stage 1 covered the 26 additive dyadic classes and returned 15 VERIFIED, 1 QUALIFIED and 0 REFUTED. The qualification concerns the general quaternion stabilization criterion. The solver froze Stage 1 before unsealing. The solver author disclosed prior sight of the identities. [Scorecard, custody and audit scope](wiki/pages/10-verified-building-blocks.md#b422-the-official-blind-h1-score-and-the-complete-dyadic-audit)
-- [computed] **H4 · short integral Hecke frames (`0325d05`).** The custodian reports exit 0, `"ok": true`: masked Mode 1 **24/24** (16/16 real witnesses, 8/8 decoy rejections), isolated unmasked Mode 2 **16/16 primitive witnesses**. Ten minima are exact; six are intervals. In Window 1 the rounded ranges are $D_f/S_f\in[0.992,1.000]$ and $\|R\|_\infty\in[2.10,3.11]$. The custodian disclosed a Mode 2 exception to the no-network rule: remote computation with isolation preserved. [Custody](attacks/h4_blind/H4_FINAL_SCORING_REPORT.md#L27-L45) · [Scores and limits](attacks/h4_blind/H4_FINAL_SCORING_REPORT.md#L60-L124)
-
-[computed] H4’s Mode 1 support counts distinguish chain decoys from real matrices. This limits the blind comparison. The separate feasibility, dual and Mode 2 certificates retain their scopes. [H4 disclosure](wiki/pages/10-verified-building-blocks.md#b508-h4-mode-1-support-statistic-erratum)
-
-[computed] **`K_qual = 21`, `K_exact = 28`** for the [41-file Horn register](wiki/pages/01-dependency-graph.md#the-41-file-register-at-pass-v22). H2 stays frozen and H3’s genuine signed estimate remains open. [Holdout registry](STRENGTH_LEDGER.md)
-
-[computed] At `7efd5b8`, rows 1–254 occupy 186,059 bytes with SHA-256 `53e2953ee63c44ab0dbd753191f986a3985ccfd2558cd39375fa7920d527e067`. The unchanged prefix plus rows 255–310 occupies 215,131 bytes with SHA-256 `c36d66f405caeb77796cf20cb0dbfe53ed7073aa8b8cb241934a356e8290ede6`. [Archive and row digests](wiki/pages/09-changelog.md#files-moved-in-v24)
+[Research archive](wiki/INDEX.md) · [Original files](statements_only/statements_only/) · [Report a correction](CONTRIBUTING.md)

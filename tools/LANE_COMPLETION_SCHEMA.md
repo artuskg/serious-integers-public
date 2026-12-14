@@ -9,7 +9,7 @@ Every research, discovery, sparring, audit, or Web `6 Pro` deliverable must stri
 Use these five distinct sections (or explicit subsection labels within List B / List A) in every major report:
 
 1. **`LOAD-BEARING PROVED` (`PROVED-FULL | EXACT-COMPUTED | LEAN-CERTIFIED`):**
-   - Exact theorem statement, exact quantifiers and hypotheses, exact proof/certificate/script binding, and adversarial mutation **outcomes** alongside counts.
+   - Exact theorem statement, exact quantifiers and hypotheses, exact proof/certificate/script binding, explicit `exec: false` (proof independent of script) vs `exec: true` (proof depends on finite computation) declaration, and **anti-Goodhart** disclosure of targeted non-vacuity/excluded/boundary tests (NEVER parade raw check or mutation counts as proof strength or set numeric check/mutation targets).
    - **3-Axis Claim Tagging (recommended on every load-bearing entry):** record `[logical_type | verification_status | validity_scope]`, where:
      - `logical_type`: `theorem | implication | equivalence | conjecture | counterexample`
      - `verification_status`: `unchecked | independent_audit | kernel_verified | refuted`

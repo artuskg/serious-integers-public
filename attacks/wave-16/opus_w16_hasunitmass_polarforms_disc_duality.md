@@ -1,8 +1,8 @@
 # Opus W16-6P4 (Strand B / Axiom Z3): `(IsLogarithmic, HasUnitMass)` against `[2g, 4g]` `DiscLe`, coordinate-free `g = 2` discs, and the missing global axiom over $\mathbb Z$
 
-**Custody.** Prompt `attacks/wave-16/web_ui_prompts/prompt_w16_6p4_6pro_hasunitmass_polarforms_disc_duality.md` (introduced at `f7a8d9c`; 15,964 bytes, SHA-256 `88d1a79ef5041441b531288fc09e04297a21cd0e036136ee8510ebe5d9167aef`, unchanged at the freeze HEAD `4f3dced`). Statements TAR `attacks/wave-15r/statements_only.tar`: 346,624 bytes, SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8`; all 41 members are byte-identical to `statements_only/statements_only/`. The verifier also pins `calibration/ATLAS.md` (`03b68562…`), `tools/check_calibration_atlas.py` (`069afefe…`) and `attacks/wave-15r/private-response-archive/prompt_w15r_6p3_turn2_followup.md` (`20a0041c…`). Every archive reference is to `SharpMordellConjecture.lean`, cited by line number. No Lean was compiled. The only tools were local SymPy and mpmath, run with `uv run --offline --with sympy python3 -B`.
+**Custody.** Prompt `attacks/wave-16/private-prompt-archive/prompt_w16_6p4_6pro_hasunitmass_polarforms_disc_duality.md` (introduced at `f7a8d9c`; 15,964 bytes, SHA-256 `88d1a79ef5041441b531288fc09e04297a21cd0e036136ee8510ebe5d9167aef`, unchanged at the freeze HEAD `4f3dced`). Statements TAR `attacks/wave-15r/statements_only.tar`: 346,624 bytes, SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8`; all 41 members are byte-identical to `statements_only/statements_only/`. The verifier also pins `calibration/ATLAS.md` (`03b68562…`), `tools/check_calibration_atlas.py` (`069afefe…`) and `attacks/wave-15r/private-response-archive/prompt_w15r_6p3_turn2_followup.md` (`20a0041c…`). Every archive reference is to `SharpMordellConjecture.lean`, cited by line number. No Lean was compiled. The only tools were local SymPy and mpmath, run with `uv run --offline --with sympy python3 -B`.
 
-**Verifier.** `attacks/checks/opus_w16_hasunitmass_polarforms_disc_duality_check.py` has 11 stages, each under a 15 s alarm, plus a checkpoint/resume option and 20 `--selftest` mutation controls. Timings and digests are in §5.
+**Verifier.** the private checker (omitted from this export) has 11 stages, each under a 15 s alarm, plus a checkpoint/resume option and 20 `--selftest` mutation controls. Timings and digests are in §5.
 
 Labels: **PROVED** means a complete proof is given here (List A marks any step that leans on a standard external fact), **COMPUTED** means exact or numerical output of the verifier, **REFUTED** means a counterexample is exhibited, and **OPEN** means not settled.
 
@@ -279,7 +279,7 @@ On `SI-10`, Z5 is equivalent in strength to abc by Theorem 3.2(1). So it is the 
 
 ## 5. Verification record
 
-The command is `uv run --offline --with sympy python3 -B attacks/checks/opus_w16_hasunitmass_polarforms_disc_duality_check.py`.
+The command is the private checker (omitted from this export).
 
 | Stage | Seconds | Checks |
 |---|---:|---|

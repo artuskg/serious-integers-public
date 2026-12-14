@@ -19,7 +19,7 @@ Verdict semantics: **VERIFIED** means every load-bearing step was re-derived or 
 
 **Package replay.** `W20_BIG6_TURN2_verify.py --selftest --archive … --kernel-receipt …` was run from a fresh scratch directory and passed **25/25 sections** in 24.2 s. It reported provenance `VERIFIED`, `universal_archive_anchors_closed = 0` and kernel-receipt status `VERIFIED-SEPARATE-KERNEL-REPLAY`. The package verifier hard-requires SymPy. The worker has none and has no `pip`. SymPy 1.14.0 and mpmath 1.3.0 (pure Python, the version the package states it was tested with) were therefore staged into an isolated scratch path for this replay only. Nothing system-wide was installed. Replay log SHA-256: `6f28a4a67f391bde423d9be336cc30f1ea701493475e3d9a5114caf59d60455f`.
 
-**Independent verifier.** [opus55_w20_big6_turn2_hostile_audit_check.py](../checks/opus55_w20_big6_turn2_hostile_audit_check.py) uses the standard library plus optional `gp`; it does not use SymPy. On the remote worker it reports **72/72 checks pass and 28/28 adversarial mutations rejected**, exit 0, in 2.6 s, with `gp` used. Run-log SHA-256: `d4735da8ee5b1b88940c85b30a19bcb6e0aff5da0b222d95210df173a505bf8e`.
+**Independent verifier.** *private checker (omitted from this export)* uses the standard library plus optional `gp`; it does not use SymPy. On the remote worker it reports **72/72 checks pass and 28/28 adversarial mutations rejected**, exit 0, in 2.6 s, with `gp` used. Run-log SHA-256: `d4735da8ee5b1b88940c85b30a19bcb6e0aff5da0b222d95210df173a505bf8e`.
 
 ## 1. Verdict table
 
@@ -197,16 +197,16 @@ Highest-leverage next step: prove (F18) on one infinite subsequence of the t ≡
 
 ## 9. Independent verifier
 
-[opus55_w20_big6_turn2_hostile_audit_check.py](../checks/opus55_w20_big6_turn2_hostile_audit_check.py) has the following sections:
+*private checker (omitted from this export)* has the following sections:
 
-- [custody and quarantine](../checks/opus55_w20_big6_turn2_hostile_audit_check.py#L270-L360);
-- [Lean static audit](../checks/opus55_w20_big6_turn2_hostile_audit_check.py#L496-L596);
-- [cubic family and Hensel](../checks/opus55_w20_big6_turn2_hostile_audit_check.py#L597-L700);
-- [unit lattice](../checks/opus55_w20_big6_turn2_hostile_audit_check.py#L793-L888);
-- [529 field](../checks/opus55_w20_big6_turn2_hostile_audit_check.py#L889-L1020);
-- [elliptic heights](../checks/opus55_w20_big6_turn2_hostile_audit_check.py#L1021-L1127);
-- [Gaussian, affine, quadratic](../checks/opus55_w20_big6_turn2_hostile_audit_check.py#L1128-L1439);
-- [28 mutations](../checks/opus55_w20_big6_turn2_hostile_audit_check.py#L1440-L1524).
+- *custody and quarantine* *(private checker, omitted from this export)*;
+- *Lean static audit* *(private checker, omitted from this export)*;
+- *cubic family and Hensel* *(private checker, omitted from this export)*;
+- *unit lattice* *(private checker, omitted from this export)*;
+- *529 field* *(private checker, omitted from this export)*;
+- *elliptic heights* *(private checker, omitted from this export)*;
+- *Gaussian, affine, quadratic* *(private checker, omitted from this export)*;
+- *28 mutations* *(private checker, omitted from this export)*.
 
 Remote result: **72/72 checks, 28/28 mutations rejected**, exit 0, `gp` used.
 
@@ -260,6 +260,6 @@ completion_record:
   next_attack: "Prove sf(Q(t)) >> t^(6+12eta) on an infinite t=3 mod 7 subsequence (F18), giving infinite unbounded codifferent distortion"
   deliverables_sha256:
     report: "attacks/wave-20/opus55_w20_big6_turn2_hostile_audit.md 0000000000000000000000000000000000000000000000000000000000000000"
-    verifier: "attacks/checks/opus55_w20_big6_turn2_hostile_audit_check.py 8dbc1030b219d13ce83d346478ecaeab104cbbf1ae6dc56a7fd9eed9ac7d02cd"
+    verifier: "private checker (omitted) 8dbc1030b219d13ce83d346478ecaeab104cbbf1ae6dc56a7fd9eed9ac7d02cd"
     inbox: "wiki/inbox/20261212-210400_opus55-agy_big6-turn2-audit_b6e2.md 0000000000000000000000000000000000000000000000000000000000000000"
 ```

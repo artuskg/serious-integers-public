@@ -31,7 +31,7 @@ Both Wave 2B Sol `Extra High` verifiers (`verify_w2b_07_cubic_transverse_row.py`
 
 ## 0. Verification & Reproducibility Record
 
-`[read]` `[computed]` All raw outputs in the private response archive, canonical wiki pages in `wiki/pages/`, and the 41-file Lean archive in [statements_only](../../statements_only/statements_only/) were treated as strictly read-only. In both campaigns, the top-level response Markdown file and its session-subdirectory copy have identical SHA-256 digests, and offline execution under Python `3.12.12` and SymPy `1.14.0` (`PYTHONOPTIMIZE=0`, `-B`) reproduced both companion output files byte-for-byte.
+`[read]` `[computed]` All raw outputs in `attacks/wave-02/private-response-archive/`, canonical wiki pages in `wiki/pages/`, and the 41-file Lean archive in [statements_only](../../statements_only/statements_only/) were treated as strictly read-only. In both campaigns, the top-level response Markdown file and its session-subdirectory copy have identical SHA-256 digests, and offline execution under Python `3.12.12` and SymPy `1.14.0` (`PYTHONOPTIMIZE=0`, `-B`) reproduced both companion output files byte-for-byte.
 
 | Artifact | SHA-256 prefix | Exact verification replay (`PYTHONOPTIMIZE=0 -B`, Python 3.12.12, SymPy 1.14.0) |
 |---|---|---|

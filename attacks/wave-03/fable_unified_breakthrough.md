@@ -1,4 +1,4 @@
-# Stage-B Wave 3 — Unified breakthrough relay (Fable 5.2 max)
+# Stage-B Wave 3 — Unified breakthrough relay (Fable)
 
 Scope: the four Wave 2 walls (integral gluing, fixed lattice, Mahler control, `Target-3D`) and the constant spine of the 41 statement files.
 Evidence tags: `[read]` taken from a file in this repository, `[computed]` certified by [the checker](../checks/fable_unified_breakthrough_check.py), `[derived]` proved here, `[recalled]` literature quoted from memory and not re-derived, `[inferred]` forensic reading, `[conjecture]` open.

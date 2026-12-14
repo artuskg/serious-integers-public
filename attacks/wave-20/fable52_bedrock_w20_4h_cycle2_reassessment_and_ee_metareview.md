@@ -1,4 +1,4 @@
-# Cycle 2 reassessment · Fable 5.2 (Bedrock `max`) · board, W21-D13..D24 vet, steering audit, `.ee/` review
+# Cycle 2 reassessment · Fable · board, W21-D13..D24 vet, steering audit, `.ee/` review
 
 **Pin.** `cf19f9da05f7fb702980a83439315fafda72c129`, cut `2026-12-12T19:33:13Z` → `23:36Z`, plus the three untracked reports named in the brief (quant smasher R2, Closer 2 R3, dream seat), read as leads. Family recommendation only: nothing is promoted, steered or edited here.
 

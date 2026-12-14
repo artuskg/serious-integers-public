@@ -1,6 +1,6 @@
 # Gate-B Lean 4.34.1 Audit #31 · Modules #91, #92, #93 and #94 pass · 94 of 94 pinned modules certified
 
-**Auditor:** Opus 5.5 (max), an independent cross-family Gate-B Lean 4.34.1 and specification auditor. Astra (GPT family) wrote Modules #91–#94 and their consumer files. **Pin:** `7f5ff3cf0b8e8aed4f1418116b0a9c2639bf4206`. **Date:** 2026-12-11 to 2026-12-12 (Asia/Bangkok). **Scope:** the full Gate-B protocol on #91, #92, #93 and #94 and on their four author consumer files. Each theorem block is audited against the literal archive definitions, and every claim in the four author reports is checked against the stored signatures.
+**Auditor:** Opus, an independent cross-family Gate-B Lean 4.34.1 and specification auditor. Astra (GPT family) wrote Modules #91–#94 and their consumer files. **Pin:** `7f5ff3cf0b8e8aed4f1418116b0a9c2639bf4206`. **Date:** 2026-12-11 to 2026-12-12 (Asia/Bangkok). **Scope:** the full Gate-B protocol on #91, #92, #93 and #94 and on their four author consumer files. Each theorem block is audited against the literal archive definitions, and every claim in the four author reports is checked against the stored signatures.
 
 ## Verdicts
 

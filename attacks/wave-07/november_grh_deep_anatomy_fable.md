@@ -1,6 +1,6 @@
 # November `grh-lean` deep source anatomy against the December statements
 
-**Fable 5.2 (max) · research sub-agent · Stage-B Wave 7 · 10 December 2026.** Source: `lsernau/grh-lean`, readable edition `grh/`, pinned commit `72fead102f663d5c7a407964a13dc0cf9d977207`. This pass executes the Supporting Read table of the Wave 6 re-read ([table](../wave-06/alpoge_post_reread_fable.md#L295-L303)) and closes its blind spot B5 ([B5](../wave-06/alpoge_post_reread_fable.md#L270)) by reading the Lean source instead of directory names. The December side is `statements_only/statements_only/`.
+**Fable · research sub-agent · Stage-B Wave 7 · 10 December 2026.** Source: `lsernau/grh-lean`, readable edition `grh/`, pinned commit `72fead102f663d5c7a407964a13dc0cf9d977207`. This pass executes the Supporting Read table of the Wave 6 re-read ([table](../wave-06/alpoge_post_reread_fable.md#L295-L303)) and closes its blind spot B5 ([B5](../wave-06/alpoge_post_reread_fable.md#L270)) by reading the Lean source instead of directory names. The December side is `statements_only/statements_only/`.
 
 **Evidence labels.** [read] a declaration or docstring read at the pinned commit, or a workspace file, and linked. [derived] proved or computed here from read facts; these arguments are by hand and are not kernel-checked. [recalled] a published fact quoted from memory and not re-verified in this pass. [inferred] a reading the evidence favours but does not force. [conjecture] open.
 
@@ -576,16 +576,16 @@ So `R_q(x) ≤ x^(−1/2+ε)` is two things at once. It is an **upper** bound fo
 
 ### 7.4 The aggregate inequality for `11a1`
 
-The target is `∑_{p ≤ X} a_p log p ≥ −C_ε X^(1+ε)`. [W7-05](web_ui_prompts/prompt_w7_05_6pro_a5_5a5b_fnfield_control_and_11a1_landau.md#L17-L20)
+The target is `∑_{p ≤ X} a_p log p ≥ −C_ε X^(1+ε)`. *W7-05* *(private archive)*
 
 1. [derived] **The criterion transfers, and is simpler.** `L(E, s)` is entire by modularity, so the transform of the remainder has residues of one sign and no auxiliary twist is needed. `IsPolar.landau` applies as it stands once `IsPolar` is proved for that remainder. This agrees with the re-read's reduction.
 2. [derived] **The source of the inequality does not transfer.** November's local functional is `gain_p`, built from `γ_p`. It vanishes at split primes. Of the reduction of the curve at `p` it sees only the height of the formal group, through `γ_p` and the exponent set `I_p`. On a curve without complex multiplication it would be non-zero only at supersingular primes; [recalled] for `p ≥ 5` those have `a_p = 0`, and by Honda their formal groups are of the inert CM type. So the functional is supported exactly where `a_p log p` contributes nothing, and it is blind to `a_p` at ordinary primes.
 3. [inferred] **What a transfer would need.** A local functional at each good prime that depends on `a_p`, for instance through the unit root at ordinary primes, which amounts to a Frobenius structure at every prime. In November the dependence on the residue class of `p` has a specific origin: `p` permutes the infinite places of the abelian field `E = K(ζ)`, the weights differ from place to place, and the theta function couples a place with its partner. For `a_p` no finite permutation action of that kind is available.
-4. [read] **The premise in W7-02 is wrong.** The tree contains no `L`-function of an elliptic curve and no `EllipticCurve`. The CM curve is the carrier of the theta kernels in a proof about Dirichlet `L`-functions. The CM endomorphism is used, as the Frobenius congruence of §3.1 shows, but not on "ζ(s) and CM elliptic curves". This upholds the re-read's objection. [W7-02](web_ui_prompts/prompt_w7_02_6pro_wall3_11a1_stepanov_and_totreal_a5.md#L19) · [objection](../wave-06/alpoge_post_reread_fable.md#L39)
+4. [read] **The premise in W7-02 is wrong.** The tree contains no `L`-function of an elliptic curve and no `EllipticCurve`. The CM curve is the carrier of the theta kernels in a proof about Dirichlet `L`-functions. The CM endomorphism is used, as the Frobenius congruence of §3.1 shows, but not on "ζ(s) and CM elliptic curves". This upholds the re-read's objection. *W7-02* *(private archive)* · [objection](../wave-06/alpoge_post_reread_fable.md#L39)
 
 ### 7.5 The `A_5` series `D(s)`
 
-[derived] On `A_5`, `χ₃ − χ₃' = √5 (1_{5A} − 1_{5B})`. So with `D(s)` as in [W7-05](web_ui_prompts/prompt_w7_05_6pro_a5_5a5b_fnfield_control_and_11a1_landau.md#L16),
+[derived] On `A_5`, `χ₃ − χ₃' = √5 (1_{5A} − 1_{5B})`. So with `D(s)` as in *W7-05* *(private archive)*,
 
 `√5 · D(s) = −L'/L(s, χ₃) + L'/L(s, χ₃')`,
 
@@ -643,7 +643,7 @@ up to the Euler factors at ramified primes: the logarithmic derivative, with sig
 - Under [item 2](../../wiki/pages/09-open-problems-queue.md#priority-1--global-inputs-missing-from-both-branches), simultaneous prime legs: [inferred] in November every non-split prime below `x₁` acts on one determinant. Each gain is the automatic divisibility of a Taylor coefficient in the additive coordinate (§3.3), and `c_B` collects the gains (§2.4). No congruence is imposed prime by prime. I did not compare this with the `∑(p − 1)` width of that item.
 - Record the filter for any `11a1` engine: its local functional must depend on `a_p` at ordinary primes (§7.4).
 
-**Wave 7 prompts W7-01 and W7-04.** [read] Both quote the cancellation correctly: `C ≤ n(M − m R + L₀)` against `d_T(M − 3 L₀) ≤ C + 2δ`. [W7-01](web_ui_prompts/prompt_w7_01_6pro_wall1_star_ineq_isdisc_moving_quad.md#L10) · [W7-04](web_ui_prompts/prompt_w7_04_6pro_genus1_isdisc_wieferich_and_cm_lift.md#L30-L33) Four facts of this read qualify how they use it.
+**Wave 7 prompts W7-01 and W7-04.** [read] Both quote the cancellation correctly: `C ≤ n(M − m R + L₀)` against `d_T(M − 3 L₀) ≤ C + 2δ`. *W7-01* *(private archive)* · *W7-04* *(private archive)* Four facts of this read qualify how they use it.
 
 - `M` is `mainAmount`: a logarithmic size per vector, the archimedean size of the prescribed jets less their guaranteed divisibility (§2.4). The ambient rank is `d_T`. `L₀` is the error `f a log⁴ b`.
 - The lower bound is Theorem C. It holds for a lattice whose integrality is defined through every allowed twist, with one carrying matrix for all twists (§2.2). Its proof is the C-only third of the tree (§6.1).

@@ -4,9 +4,9 @@
 **Date:** 2026-12-12
 **Archive Custody:** *statements_only.tar* *(private archive)* (`346,624` bytes, `41` regular `.lean` files, SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8`). Citations `Name.lean:lo–hi` refer to 1-based line numbers inside `statements_only/Name.lean` in that archive.
 **Primary Sources Cross-Mined:**
-- **Twin A (Astra 6.3 max, Clean-Room, `b29ce42`):** [FINAL_REPORT.md](../persistent/twin_a_astra63_cleanroom/FINAL_REPORT.md), [MINING_INDEX.md](../persistent/twin_a_astra63_cleanroom/MINING_INDEX.md), [CHECKPOINT.md](../persistent/twin_a_astra63_cleanroom/CHECKPOINT.md), [LAB_NOTEBOOK.md](../persistent/twin_a_astra63_cleanroom/LAB_NOTEBOOK.md).
-- **Twin B (Fable 5.2 max, Frontier-Aware):** [FINAL_REPORT.md](../persistent/twin_b_fable52_frontier/FINAL_REPORT.md), [MINING_INDEX.md](../persistent/twin_b_fable52_frontier/MINING_INDEX.md), [CHECKPOINT.md](../persistent/twin_b_fable52_frontier/CHECKPOINT.md), [LAB_NOTEBOOK.md](../persistent/twin_b_fable52_frontier/LAB_NOTEBOOK.md).
-- **Wave 20 Breakthrough Context:** [H4_FINAL_SCORING_REPORT.md](../h4_blind/H4_FINAL_SCORING_REPORT.md) (`0325d05`), [astra63_w20_radical_census_rf_and_e12_langsilverman.md](astra63_w20_radical_census_rf_and_e12_langsilverman.md) (`284fe84`), [astra63_w20_spar3_nonhyperelliptic_and_marked_rw.md](astra63_w20_spar3_nonhyperelliptic_and_marked_rw.md) (`84e3290`), [astra63_w20_spar3_tilted_41959_weil_converse_and_rj_crossing.md](astra63_w20_spar3_tilted_41959_weil_converse_and_rj_crossing.md), [astra63_w20_spar3_df_m32_and_higher_weight_lifting.md](astra63_w20_spar3_df_m32_and_higher_weight_lifting.md) (`28c7f5e`), and [STRENGTH_LEDGER.md](../../STRENGTH_LEDGER.md).
+- **Twin A (Astra, Clean-Room, `b29ce42`):** *FINAL_REPORT.md* *(private archive)*, *MINING_INDEX.md* *(private archive)*, *CHECKPOINT.md* *(private archive)*, *LAB_NOTEBOOK.md* *(private archive)*.
+- **Twin B (Fable, Frontier-Aware):** [FINAL_REPORT.md](../persistent/twin_b_fable52_frontier/FINAL_REPORT.md), [MINING_INDEX.md](../persistent/twin_b_fable52_frontier/MINING_INDEX.md), [CHECKPOINT.md](../persistent/twin_b_fable52_frontier/CHECKPOINT.md), [LAB_NOTEBOOK.md](../persistent/twin_b_fable52_frontier/LAB_NOTEBOOK.md).
+- **Wave 20 Breakthrough Context:** *private-archive* *(private archive)* (`0325d05`), [astra63_w20_radical_census_rf_and_e12_langsilverman.md](astra63_w20_radical_census_rf_and_e12_langsilverman.md) (`284fe84`), [astra63_w20_spar3_nonhyperelliptic_and_marked_rw.md](astra63_w20_spar3_nonhyperelliptic_and_marked_rw.md) (`84e3290`), [astra63_w20_spar3_tilted_41959_weil_converse_and_rj_crossing.md](astra63_w20_spar3_tilted_41959_weil_converse_and_rj_crossing.md), [astra63_w20_spar3_df_m32_and_higher_weight_lifting.md](astra63_w20_spar3_df_m32_and_higher_weight_lifting.md) (`28c7f5e`), and [STRENGTH_LEDGER.md](../../STRENGTH_LEDGER.md).
 
 ---
 
@@ -151,7 +151,7 @@ Twin B's **`R-2.1`** asks whether the sup-norm covering radius of the weight-2 u
 
 ## 2. Objective 2 — Ruthless Adversarial Comparison: Twin A vs. Twin B (Wave 21 Promotion & Kill Table)
 
-Every single lead across **Twin A (`9` leads in [Twin A MINING_INDEX.md](../persistent/twin_a_astra63_cleanroom/MINING_INDEX.md))** and **Twin B (`10` leads in [Twin B MINING_INDEX.md](../persistent/twin_b_fable52_frontier/MINING_INDEX.md))** is evaluated below against the post-Wave-20 frontier (`0325d05`, `284fe84`, `84e3290`, `28c7f5e`, and `astra63_w20_spar3_tilted_41959_weil_converse_and_rj_crossing.md`).
+Every single lead across **Twin A (`9` leads in *Twin A MINING_INDEX.md* *(private archive)*)** and **Twin B (`10` leads in [Twin B MINING_INDEX.md](../persistent/twin_b_fable52_frontier/MINING_INDEX.md))** is evaluated below against the post-Wave-20 frontier (`0325d05`, `284fe84`, `84e3290`, `28c7f5e`, and `astra63_w20_spar3_tilted_41959_weil_converse_and_rj_crossing.md`).
 
 ### 2.1 Complete 19-Lead Side-by-Side Disposition Table
 

@@ -27,7 +27,7 @@ The cover predicate has two same-file controls on the rational parabola `Y=X²`.
 
 ## Graph calculation
 
-**31 generating SCCs with R9 omitted, 31 with R9 included.** R5 already reaches `UniformMordellCount` from `UniformMordellCountSharp`. Recomputing mutual unary reachability and joint-rule closure at the pin gives 41/41 reachable files in both cases. With R8 included, 30 vertices are outside all rule heads and one generator is required from the isolated two-cycle. Repeating with R8 omitted gives the same minimum. [R5 theorem](../lean_direct/DirectArrow_Szpiro_UnifMordell.lean#L244) · [Rule inputs](../checks/carbon_audit_w11_p07_p12_check.py#L1513-L1521) · [R10 and closure](../checks/carbon_audit_w11_p07_p12_check.py#L1549-L1567)
+**31 generating SCCs with R9 omitted, 31 with R9 included.** R5 already reaches `UniformMordellCount` from `UniformMordellCountSharp`. Recomputing mutual unary reachability and joint-rule closure at the pin gives 41/41 reachable files in both cases. With R8 included, 30 vertices are outside all rule heads and one generator is required from the isolated two-cycle. Repeating with R8 omitted gives the same minimum. [R5 theorem](../lean_direct/DirectArrow_Szpiro_UnifMordell.lean#L244) · *Rule inputs* *(private checker, omitted from this export)* · *R10 and closure* *(private checker, omitted from this export)*
 
 ## Verification
 

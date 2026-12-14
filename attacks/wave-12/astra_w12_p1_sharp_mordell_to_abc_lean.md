@@ -31,7 +31,7 @@ For every $s\ge3$, Sharp Mordell implies `NaturalInequalityAt (1/(s+1)) (Real.ex
 
 Under Sharp Mordell, the literal target is equivalent to one finite integer test per $n$. Set $U_n=3^{(4(n+1)+1)\,\mathrm{ack}\,16\,(2n+8)}$. Only $K_n<c\le U_n$ needs testing. For each primitive split $a+b=c$ in that interval the test is $c^{n+1}\le K_n^{n+1}\operatorname{rad}(abc)^{n+2}$. A sharper exponent absorbs the known intercept for large triples. The universal assertion that these tests pass remains unproved. [Large triples](../lean_direct/DirectArrow_W12_SharpMordell_To_AbcRationals_And_P1.lean#L4341-L4382) · [Integer equivalence](../lean_direct/DirectArrow_W12_SharpMordell_To_AbcRationals_And_P1.lean#L4407-L4462) · [Boolean tests](../lean_direct/DirectArrow_W12_SharpMordell_To_AbcRationals_And_P1.lean#L4469-L4493)
 
-**The 41-file graph still has 31 generators.** Recomputing closure with both joint rules and R10 gives 31 with or without the derived R8 edge. Adding the proposed Sharp Mordell → rational abc edge hypothetically gives 30 in both cases. Rational abc is currently a forced generator. [Pinned rules and closure](../checks/carbon_audit_w11_p07_p12_check.py#L1513-L1567) · [Generator list](../wave-11/gateb_lean_audit_w11_m77_m79_fable.md#L298-L307)
+**The 41-file graph still has 31 generators.** Recomputing closure with both joint rules and R10 gives 31 with or without the derived R8 edge. Adding the proposed Sharp Mordell → rational abc edge hypothetically gives 30 in both cases. Rational abc is currently a forced generator. *Pinned rules and closure* *(private checker, omitted from this export)* · [Generator list](../wave-11/gateb_lean_audit_w11_m77_m79_fable.md#L298-L307)
 
 ## Gate-B reproduction evidence
 

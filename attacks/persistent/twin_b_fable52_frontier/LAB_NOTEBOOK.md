@@ -1,4 +1,4 @@
-# LAB NOTEBOOK — Persistent Discovery Lab, Twin B (Fable 5.2 max, Frontier-Aware)
+# LAB NOTEBOOK — Persistent Discovery Lab, Twin B (Fable, Frontier-Aware)
 
 **Append-only.** Entries are never deleted or rewritten; corrections are appended as new dated entries that name the entry they correct.
 
@@ -6,7 +6,7 @@
 
 **Evidence tags.** `[P]` proved here with the argument written out. `[C]` computed by an exact script in `scripts/` (receipt = script name + printed digest line). `[R]` recalled literature, not source-checked in this run. `[H]` heuristic or conjecture. `[F]` taken from the frozen frontier (brief, Wave 19–20 reports, wiki).
 
-**Guardrails observed.** No read, grep or listing of the Twin A directory or of `attacks/wave-20/web_ui_*`. No short-frame matrix, kernel or rank at any squarefree level in `[120, 800]`; all modular-form matrix work is at `N < 120`. No `lean`, `lake` or `leanchecker`. No commit, push or shell delete. Wiki and ledger lines were displayed only through a filter dropping lines that match `h1\b|sealed|holdout|showdown` (the standing blind-holdout rule of this repository).
+**Guardrails observed.** No read, grep or listing of the Twin A directory or of `attacks/wave-20/private-archive`. No short-frame matrix, kernel or rank at any squarefree level in `[120, 800]`; all modular-form matrix work is at `N < 120`. No `lean`, `lake` or `leanchecker`. No commit, push or shell delete. Wiki and ledger lines were displayed only through a filter dropping lines that match `h1\b|sealed|holdout|showdown` (the standing blind-holdout rule of this repository).
 
 **Reads.** `STATUS.md`, `STRENGTH_LEDGER.md` (filtered), the four Wave 20 council memos, the Wave 20 short-frames crucible report, `wiki/pages/07-open-problems-and-chasms.md` (filtered), keyword counts over `wiki/pages` and the committed Wave 19 reports, and 13 of the 41 archive files in full (`ExtendedRiemannHypothesis`, `DedekindConjecture`, `ArtinHolomorphy`, `AbcInequalityRationals`, `AbcInequalityFields`, `AbcInequalityRelative`, `ErdosSzemeredi`, `ClassGroupsAndFields`, `EffectiveRoth`, `FourTermEquation`, `FueterPolyaExplicit`, `UniformMordellCount`, `LangSilvermanConjecture`).
 

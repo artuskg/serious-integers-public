@@ -166,11 +166,11 @@ The trace discriminants are $-16$ and $-4$, and the Arakelov degree drops by exa
 
 | # | Item | Why | Owner, priority |
 |---|---|---|---|
-| E1 | CB98/CB100 + CB41: prove or refute $\log I=o(h)$; record that an $\varepsilon$-free positivity is impossible (Stewart–Tijdeman) | §2.2 shows that positivity means the index stays below the abc slack; the size of $\log I$ is open | Fable 5.2 max, P0 (Lanes C and D) |
-| E2 | Can AKS28/AKS31's local nonvanishing relation differential be glued into a rational global section on the AKS18 root stack, losing $\varepsilon h$? | This is the exact gap. The function-field control shows what such a section would buy | Fable 5.2 max, P0 (Lane D) |
+| E1 | CB98/CB100 + CB41: prove or refute $\log I=o(h)$; record that an $\varepsilon$-free positivity is impossible (Stewart–Tijdeman) | §2.2 shows that positivity means the index stays below the abc slack; the size of $\log I$ is open | Fable, P0 (Lanes C and D) |
+| E2 | Can AKS28/AKS31's local nonvanishing relation differential be glued into a rational global section on the AKS18 root stack, losing $\varepsilon h$? | This is the exact gap. The function-field control shows what such a section would buy | Fable, P0 (Lane D) |
 | E3 | New Lane-D controls from FL20 at depths 2 and 3 ($\lambda=4u,8u$, $\mathrm{SL}_2(\mathbf F_3)$, $e=24$), e.g. $y^2=x(x-1)(x-4)$ and $y^2=x(x-1)(x-8)$ at 2 | Tests at $e=24$ whether L2's fit at $e=8$ was a coincidence | Fable or Carbon, P0 |
-| E4 | Independent replay of the AKS32 local groups $C_p$ and $C_p^0$ from the Kummer action matrices | We checked only the lengths and the exponent bookkeeping. "Exact exponent 8" rests on $C_8\subseteq C_{17}^0$ | Astra 6.2 max, P1 |
-| E5 | Port cghart's `orbit_subvariety_of_zilberPinkHeights`, `pureShimura_zilberPink_of_zilberPinkHeights_and_bailyBorel` and `mixedShimura_hull_eq_self_of_closed` to 4.34.1, against the unmodified archive | Would cut B170 from three clauses to two, and the five mixed foundations to four (§3.2) | Astra 6.2 max, P1 |
+| E4 | Independent replay of the AKS32 local groups $C_p$ and $C_p^0$ from the Kummer action matrices | We checked only the lengths and the exponent bookkeeping. "Exact exponent 8" rests on $C_8\subseteq C_{17}^0$ | Astra, P1 |
+| E5 | Port cghart's `orbit_subvariety_of_zilberPinkHeights`, `pureShimura_zilberPink_of_zilberPinkHeights_and_bailyBorel` and `mixedShimura_hull_eq_self_of_closed` to 4.34.1, against the unmodified archive | Would cut B170 from three clauses to two, and the five mixed foundations to four (§3.2) | Astra, P1 |
 | E6 | AbelianERH as a T-Anal positive control in 4.34.1, with the non-vacuity witnesses that PROTOCOL §5 requires | Gives non-vacuous instances of `ERHFor` (§3.1) | Astra, P2 |
 
 **Dead ends, not to be escalated:**

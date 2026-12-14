@@ -26,7 +26,7 @@
 
 **Foundational leverage.** The four-power argument uses the same finite label equations to control low-degree relations and arithmetic contact. The torsion argument uses an integral trace discriminant to encode the order of a fixed tuple and connect it to counts on fixed Siegel spaces.
 
-**Execution record [theorem | independent_audit | instance].** Four parallel research tasks, each configured with `reasoningEffort: max` and confirmed by the executed model field. B1 (powers) `gpt-6.3-astra`, max. B2 (Szpiro and height) `gpt-6.3-astra`, max. B3 (images and torsion) `gpt-6.3-astra`, max. B4 (Lean, recurrence and BMY) `gpt-6.3-astra`, max. The integration includes a separate CM commutator proof and the reduction to geometrically simple inputs. These are all within one research family.
+**Execution record [theorem | independent_audit | instance].** Four parallel research tasks. The integration includes a separate CM commutator proof and the reduction to geometrically simple inputs. These are all within one research family.
 
 **Rule 9 inputs.** The *local manifest* *(pinned Tier-1 external import)* and *freeze scope* *(pinned Tier-1 external import)* specify the statement interfaces. Throughout, short labels are bound as follows, with the extra manuscript grants separately itemized in §1.3. The proofs of the imported results have not been re-audited.
 

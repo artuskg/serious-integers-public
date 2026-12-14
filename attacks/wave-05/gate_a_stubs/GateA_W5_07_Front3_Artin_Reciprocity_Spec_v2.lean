@@ -9,14 +9,14 @@ set_option maxSynthPendingDepth 3
 /-!
 # Gate-A Hardened Specification v2: `W5-07` (Front 3 Beyond `(H1)-(H5)` & Absolute Twist Holomorphy on Even `A₅` Quintic)
 
-Author: Carbon (Gemini 4 Carbon) — Gate-A v2 Hardening after Astra `6.2 max` Red-Team Audit (`df16c9d`)
+Author: Carbon (Gemini 4 Carbon) — Gate-A v2 Hardening after Astra Red-Team Audit (`df16c9d`)
 Protocol: 4-Layer Specification Integrity Protocol (`tools/spec_integrity_checklist.md`)
 
 Directly imports unmodified:
 - `ArtinHolomorphy`
 - `ExtendedRiemannHypothesis`
 
-## Hardened Closures Against ALL FOUR of Astra `6.2 max`'s `W5-07` Red-Team Exploits
+## Hardened Closures Against ALL FOUR of Astra's `W5-07` Red-Team Exploits
 1. **Closes `Probe07.composite_mass` / `cancel_on_composite` (`w 4 = T`):**
    `AdmissiblePrimeWeight` now enforces `∀ n : ℕ, ¬ Nat.Prime n → w n = 0` (vanishing at EVERY
    non-prime `0, 1, 4, 6, 8, 9, ...`, NOT merely `w 0 = 0 ∧ w 1 = 0`), forcing `primeWeightedTwistSum`

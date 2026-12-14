@@ -149,7 +149,7 @@ Then $h(x)=4\log s+O(1)$ and the good radical weight is $6\log s+O(1)$. Each suc
 
 ### B4. A recursion for the entire pluriform test
 
-**Definitions.** For each finite extension of a 3-adic field use the lattice $L_k$ of rational $k$-canonical forms lying in the stable integral lattice after stable extension. Write $T_k=\operatorname{tors}\operatorname{coker}(\operatorname{Sym}^k L_1\to L_k)$, and keep elementary lengths in the uniformizer units of the field of the test. This is the operation of [Twin A §§08,17](../persistent/twin_a_astra63_cleanroom/LAB_NOTEBOOK.md#L478-L514) and [Lane 3, B1](astra63_w20_twofibre_cluster7_degree4_transport_and_rw.md#L15-L138), not the full canonical ring with its multiplication tensors. The geometric links are `BogomolovMiyaokaYau.lean:154–172,222–248`; `ArtinHolomorphy.lean:27–40` uses inertia invariants, not the following Swan formulas as definitions.
+**Definitions.** For each finite extension of a 3-adic field use the lattice $L_k$ of rational $k$-canonical forms lying in the stable integral lattice after stable extension. Write $T_k=\operatorname{tors}\operatorname{coker}(\operatorname{Sym}^k L_1\to L_k)$, and keep elementary lengths in the uniformizer units of the field of the test. This is the operation of *Twin A §§08,17* *(private archive)* and [Lane 3, B1](astra63_w20_twofibre_cluster7_degree4_transport_and_rw.md#L15-L138), not the full canonical ring with its multiplication tensors. The geometric links are `BogomolovMiyaokaYau.lean:154–172,222–248`; `ArtinHolomorphy.lean:27–40` uses inertia invariants, not the following Swan formulas as definitions.
 
 #### B4.1. The input trees and statement
 

@@ -6,21 +6,21 @@
 
 **Inputs Audited (Strictly Read-Only):**
 - **`W9-04` (`E09-Joint` `OverRationals` Bridge Audit & Literal `IsTateForm` Type-II Ceiling Refutations):**
-  - Prompt: [prompt_w9_04_6pro_e09_over_rationals_bridge.md](web_ui_prompts/prompt_w9_04_6pro_e09_over_rationals_bridge.md) (`72` lines, SHA-256 `b40a71b4d90c212006d73ba5e1d42875f272199721a50c335a826168093632dc`)
+  - Prompt: *prompt_w9_04_6pro_e09_over_rationals_bridge.md* *(private archive)* (`72` lines, SHA-256 `b40a71b4d90c212006d73ba5e1d42875f272199721a50c335a826168093632dc`)
   - Response: *prompt_w9_04_response.md* *(private archive)* (`500` lines, SHA-256 `c81be697c938d85ef03a7a4591f38da02e3e7e4e3589925f5b6d3423087eeaef`)
   - Committed Lean `4.34.1` Companion: [DirectArrow_W9_E09_OverRationals_Bridge.lean](../lean_direct/DirectArrow_W9_E09_OverRationals_Bridge.lean) (`374` lines, `33` public theorems, `4` private theorems, `33` `#print axioms`, `0` `sorry`/`admit`/`axiom`/`.statement`, SHA-256 `be13be5bdf985674e0d08cc99474ceef728271d1c5e130e9a09118628b72f829`)
 - **`W9-05` (`E09-Joint` `OverField` Bridge, Unified Wild/Tame Local Absorption, & Wave 10 Closure Pre-Flight):**
-  - Prompt: [prompt_w9_05_6pro_e09_over_field_abc_to_szpiro_sharp.md](web_ui_prompts/prompt_w9_05_6pro_e09_over_field_abc_to_szpiro_sharp.md) (`155` lines, SHA-256 `5a8dd8085532283d94c1ab131dc0707412b479caa66caca9e7488b679c85c1f7`)
+  - Prompt: *prompt_w9_05_6pro_e09_over_field_abc_to_szpiro_sharp.md* *(private archive)* (`155` lines, SHA-256 `5a8dd8085532283d94c1ab131dc0707412b479caa66caca9e7488b679c85c1f7`)
   - Response: *prompt_w9_05_response.md* *(private archive)* (`715` lines, SHA-256 `4feb1069e885235245d1149b42a1f22f80562ec27573b10ddb8f169a810c8846`)
   - Committed Lean `4.34.1` Companion: [DirectArrow_W9_E09_OverField_AbcToSzpiroSharp.lean](../lean_direct/DirectArrow_W9_E09_OverField_AbcToSzpiroSharp.lean) (`452` lines, `33` public theorems, `0` private theorems, `33` `#print axioms`, `0` `sorry`/`admit`/`axiom`/`.statement`, SHA-256 `68dad6bf454f0c54a5ea0ce206f876ab35764100b51ef8f099a9490aeb690858`)
 - **`W9-06` (Wall 2 Fermat Septic $X_7$ — Nonplanar Rational Sextics & Nonplanar Elliptic Quintics):**
-  - Prompt: [prompt_w9_06_6pro_wall2_x7_nonplanar_sextics_elliptic_quintics.md](web_ui_prompts/prompt_w9_06_6pro_wall2_x7_nonplanar_sextics_elliptic_quintics.md) (`71` lines, SHA-256 `2d916c2dc95b1d30fa3fc76b40afcb77a866483a740d44f619891cbab287079c`)
+  - Prompt: *prompt_w9_06_6pro_wall2_x7_nonplanar_sextics_elliptic_quintics.md* *(private archive)* (`71` lines, SHA-256 `2d916c2dc95b1d30fa3fc76b40afcb77a866483a740d44f619891cbab287079c`)
   - Response: *prompt_w9_06_response.md* *(private archive)* (`2,193` lines, SHA-256 `6a274b973f57616170f9a64c9d5247d232b7ef15a9a33c4529890e0b25fb592a`)
   - Committed Lean `4.34.1` Companion: [Wave9_Wall2_FermatSeptic_NonplanarSextics_And_EllipticQuintics.lean](../lean_direct/Wave9_Wall2_FermatSeptic_NonplanarSextics_And_EllipticQuintics.lean) (`1,709` lines, `99` public theorems, `1` private theorem, `99` `#print axioms`, `0` `sorry`/`admit`/`axiom`/`.statement`, SHA-256 `37814f2729ff4151b584c1c0953a2d92460bd71eebbeca1c39fbfb55b6e94408`)
 - **Cross-References & Unmodified Lean 4 Archive:** [webui_audit_w9_part1_carbon.md](webui_audit_w9_part1_carbon.md), [DirectArrow_W8_E09_Area_Tamagawa_WildBounds.lean](../lean_direct/DirectArrow_W8_E09_Area_Tamagawa_WildBounds.lean), [SzpiroConjectureSharp.lean](../../statements_only/statements_only/SzpiroConjectureSharp.lean), [AbcInequalityRationals.lean](../../statements_only/statements_only/AbcInequalityRationals.lean), [AbcInequalityFields.lean](../../statements_only/statements_only/AbcInequalityFields.lean), [FourTermEquation.lean](../../statements_only/statements_only/FourTermEquation.lean)
 
 **Standalone Resumable Checkpointed Verification Certificate:**
-- Verifier: [webui_audit_w9_part2_carbon_check.py](../checks/webui_audit_w9_part2_carbon_check.py) (`1,179` lines, SHA-256 `2bff59940f5bcad543b37022beea2967195c3050f2b0b6df5b201abb72a79a8d`; supports `--stage <w9_04|w9_05|w9_06|all>`, `--checkpoint <path>`, `--resume`, and per-stage `signal.alarm(15)`; exits `0` in **`2.62s`** under `flint` and **`2.32s`** (CPython 3.14) / **`2.60s`** (CPython 3.12) under `SYMPY_GROUND_TYPES=python` with `PYTHONOPTIMIZE=0 -B`, with staged `--checkpoint`/`--resume` roundtrip verified inside `tempfile.TemporaryDirectory()`).
+- Verifier: *private checker (omitted from this export)* (`1,179` lines, SHA-256 `2bff59940f5bcad543b37022beea2967195c3050f2b0b6df5b201abb72a79a8d`; supports `--stage <w9_04|w9_05|w9_06|all>`, `--checkpoint <path>`, `--resume`, and per-stage `signal.alarm(15)`; exits `0` in **`2.62s`** under `flint` and **`2.32s`** (CPython 3.14) / **`2.60s`** (CPython 3.12) under `SYMPY_GROUND_TYPES=python` with `PYTHONOPTIMIZE=0 -B`, with staged `--checkpoint`/`--resume` roundtrip verified inside `tempfile.TemporaryDirectory()`).
 
 ---
 
@@ -48,18 +48,18 @@ All protected paths (`statements_only/`, `attacks/wave-*/private-response-archiv
 - [DirectArrow_W9_E09_OverField_AbcToSzpiroSharp.lean](../lean_direct/DirectArrow_W9_E09_OverField_AbcToSzpiroSharp.lean#L1-L452) (`452` lines vs `450` inline lines, `+2` lines, `33` public theorems, `0` private theorems): `W9-05` authored its inline block without a Lean binary; the committed `452`-line module applies minor tactic/linter adjustments (`;` for `<;>`, underscore prefixes `_hD`/`_he2`/`_hA`/`_he3` on unused hypotheses, and `le_of_mul_le_mul_left hmul ht` at `L403-L406`), preserving all `33` public theorem signatures verbatim.
 - [Wave9_Wall2_FermatSeptic_NonplanarSextics_And_EllipticQuintics.lean](../lean_direct/Wave9_Wall2_FermatSeptic_NonplanarSextics_And_EllipticQuintics.lean#L1-L1709) (`1,709` lines vs `1,709` inline lines, **`0`-line byte-for-byte match**, `99` public theorems, `1` private theorem): `W9-06` compiled its module directly on Lean `4.34.1` inside its session and delivered the exact `1,709`-line compiled source.
 
-Executing [webui_audit_w9_part2_carbon_check.py](../checks/webui_audit_w9_part2_carbon_check.py) exits `0` in **`2.62s`** under `flint` and **`2.32s`** (CPython 3.14) / **`2.60s`** (CPython 3.12) under `SYMPY_GROUND_TYPES=python` (`PYTHONOPTIMIZE=0 -B`), more than `11×` faster than the `30s` ceiling and `6×` faster than the `15s` per-stage `signal.alarm`:
+Executing *private checker (omitted from this export)* exits `0` in **`2.62s`** under `flint` and **`2.32s`** (CPython 3.14) / **`2.60s`** (CPython 3.12) under `SYMPY_GROUND_TYPES=python` (`PYTHONOPTIMIZE=0 -B`), more than `11×` faster than the `30s` ceiling and `6×` faster than the `15s` per-stage `signal.alarm`:
 
 ```text
 [STAGE w9_04] OK stage_w9_04 | time=0.165s | maxRSS=89.53 MB
 [STAGE w9_05] OK stage_w9_05 | time=0.143s | maxRSS=90.97 MB
 [STAGE w9_06] OK stage_w9_06 | time=2.312s | maxRSS=95.02 MB
-PASS: webui_audit_w9_part2_carbon_check.py | stage=all | ground=flint | sha256=2bff59940f5bcad5 | runtime=2.62s | maxRSS=95.0MB
+PASS: private checker (omitted) | stage=all | ground=flint | sha256=2bff59940f5bcad5 | runtime=2.62s | maxRSS=95.0MB
 
 [STAGE w9_04] OK stage_w9_04 | time=0.119s | maxRSS=67.19 MB
 [STAGE w9_05] OK stage_w9_05 | time=0.130s | maxRSS=71.17 MB
 [STAGE w9_06] OK stage_w9_06 | time=2.069s | maxRSS=75.28 MB
-PASS: webui_audit_w9_part2_carbon_check.py | stage=all | ground=python | sha256=2bff59940f5bcad5 | runtime=2.32s | maxRSS=75.3MB
+PASS: private checker (omitted) | stage=all | ground=python | sha256=2bff59940f5bcad5 | runtime=2.32s | maxRSS=75.3MB
 ```
 
 Staged `--checkpoint`/`--resume` persistence was verified across `--stage w9_04`, `--stage w9_06 --resume`, and `--stage all --resume` (`[STAGE w9_04] RESUMED`, `[STAGE w9_05] OK`, `[STAGE w9_06] RESUMED`, `CHECKPOINT_RESUME_ROUNDTRIP_OK`) exclusively inside Python's `tempfile.TemporaryDirectory()`.
@@ -72,7 +72,7 @@ Staged `--checkpoint`/`--resume` persistence was verified across `--stage w9_04`
 In unmodified [SzpiroConjectureSharp.lean](../../statements_only/statements_only/SzpiroConjectureSharp.lean#L162-L180), `IsTateForm W .typeII` requires `HasCuspAtOrigin W ∧ ¬ (p : ℤ_[p]) ^ 2 ∣ W.a₆`, where `HasCuspAtOrigin W` is `p ∣ a₃ ∧ p ∣ a₄ ∧ p ∣ a₆ ∧ p ∣ b₂`. Prompt `W9-04` (`L39`) proposed naive ceilings `v₂(Δ) ≤ 4` and `v₃(Δ) ≤ 3`. Both are false for the archive's literal predicate:
 1. **$p = 2$ witness `typeIITwo = [0, 1, 0, 2, 2]`:** $b_2 = 4, b_4 = 4, b_6 = 8, b_8 = 4$, so $2 \mid a_3, a_4, a_6, b_2$ and $4 \nmid a_6 = 2$, while $\Delta = -16\cdot 4 - 8\cdot 64 - 27\cdot 64 + 9\cdot 4\cdot 4\cdot 8 = -1152 = -2^7 \cdot 9$ (`v₂(Δ) = 7 > 4`, `typeII_two_requested_ceiling_false`).
 2. **$p = 3$ witness `typeIIThree = [0, 0, 0, 0, 3]`:** $b_2 = 0, b_4 = 0, b_6 = 12, b_8 = 0$, so $3 \mid a_3, a_4, a_6, b_2$ and $9 \nmid a_6 = 3$, while $\Delta = -27 \cdot 12^2 = -3888 = -3^5 \cdot 16$ (`v₃(Δ) = 5 > 3`, `typeII_three_requested_ceiling_false`).
-3. **Consistency with W9 Part 1 Closed Ceilings:** Exhaustive modular sweeps in [webui_audit_w9_part2_carbon_check.py](../checks/webui_audit_w9_part2_carbon_check.py#L252-L287) reconfirm $\max_{\text{typeII}} v_2(\Delta) = 7$ ($2^8 \nmid \Delta$) and $\max_{\text{typeII}} v_3(\Delta) = 5$ ($3^6 \nmid \Delta$), matching `W9-02` / Carbon W9 Part 1 (`(7,9,4,10,8,15,14)` at $p = 2$, `(5,3,7,6,11,9,13)` at $p = 3$) and never threatening `IsTateForm W κ → W.Δ ≠ 0`.
+3. **Consistency with W9 Part 1 Closed Ceilings:** Exhaustive modular sweeps in *private checker (omitted from this export)* reconfirm $\max_{\text{typeII}} v_2(\Delta) = 7$ ($2^8 \nmid \Delta$) and $\max_{\text{typeII}} v_3(\Delta) = 5$ ($3^6 \nmid \Delta$), matching `W9-02` / Carbon W9 Part 1 (`(7,9,4,10,8,15,14)` at $p = 2$, `(5,3,7,6,11,9,13)` at $p = 3$) and never threatening `IsTateForm W κ → W.Δ ≠ 0`.
 
 ### 1.2 Universal Tame & Wild Exponent Arithmetic (`[VERIFIED]`)
 Writing $g = \min(3A, 2B)$ and $r \in \{0, 1\}$, the identity $g - (A + B) = \min(2A - B, B - A)$ satisfies both $2(g - A - B) \le (2A - B) + (B - A) = A$ and $3(g - A - B) \le (2A - B) + 2(B - A) = B$:

@@ -8,14 +8,14 @@
 
 All six parallel executions completed with the settings below. Rows refer to the [unaltered statement directory](../../statements_only/statements_only/). The rightmost column records the full-file increment at Gate D and Gate C, respectively.
 
-| Seat | Rows | Executed model | reasoningEffort | Without frozen results | With explicit extra premises | D / C |
-|---|---|---|---|---|---|---|
-| S1-R2 | 04, 10 | gpt-6.3-astra | max | Fourth-degree local discrepancy, symplectic block inequality | E gives both Dedekind tests for solvable order below 648, and Artin there away from multiples of 320 | 0 / 0 |
-| S2-R2 | 09 | gpt-6.3-astra | max | Cubic rank and quartic resolvent tests at $g=3$, quintic sieve | E gives the log-free $D_5$ endpoint $g=7$ and a cubic 3-torsion endpoint | 0 / 0 |
-| S3-R2 | 40, 41 | gpt-6.3-astra | max | Torus directions, integer corank three, full centre on polarized graded pieces | E enters the nonisotypic surface proposal in §2. Z alone has no numerical comparison | 0 / 0 |
-| S4-R2 | 06, 07, 08, 36 | gpt-6.3-astra | max | Smaller curve samples and explicit low-rank pencil separators | A0 gives pointwise curve heights for bounded rationalizations and both curve boxes at field degree one. The additional P48 premise extends them under (6) to all fields | 0 / 0 |
-| S5-R2 | 28, 35 | gpt-6.3-astra | max | Exact rational torsion implication, linear degree bound on products, stable-height criterion | G gives the all-CM estimate. TV and E restrict exceptional primes. Smaller counts from the concurrent proposal pass the rational comparison if established | 0 / 0 |
-| S6-R2 | 19 | gpt-6.3-astra | max | Almost all selections from coprime pools and a deterministic specialization test at the printed threshold | SH bounds simultaneous fibres and gives a qualitative logarithmic-ordering result | 0 / 0 |
+| Seat | Rows | Without frozen results | With explicit extra premises | D / C |
+|---|---|---|---|---|
+| S1-R2 | 04, 10 | Fourth-degree local discrepancy, symplectic block inequality | E gives both Dedekind tests for solvable order below 648, and Artin there away from multiples of 320 | 0 / 0 |
+| S2-R2 | 09 | Cubic rank and quartic resolvent tests at $g=3$, quintic sieve | E gives the log-free $D_5$ endpoint $g=7$ and a cubic 3-torsion endpoint | 0 / 0 |
+| S3-R2 | 40, 41 | Torus directions, integer corank three, full centre on polarized graded pieces | E enters the nonisotypic surface proposal in §2. Z alone has no numerical comparison | 0 / 0 |
+| S4-R2 | 06, 07, 08, 36 | Smaller curve samples and explicit low-rank pencil separators | A0 gives pointwise curve heights for bounded rationalizations and both curve boxes at field degree one. The additional P48 premise extends them under (6) to all fields | 0 / 0 |
+| S5-R2 | 28, 35 | Exact rational torsion implication, linear degree bound on products, stable-height criterion | G gives the all-CM estimate. TV and E restrict exceptional primes. Smaller counts from the concurrent proposal pass the rational comparison if established | 0 / 0 |
+| S6-R2 | 19 | Almost all selections from coprime pools and a deterministic specialization test at the printed threshold | SH bounds simultaneous fibres and gives a qualitative logarithmic-ordering result | 0 / 0 |
 
 **Foundational relevance.** The common question is how much global information survives projection to local measurements. The prime-side squared mass in S1 recovers an integer obstruction. The torus direction in S3 and the projective telescopes in S6 recover hidden parameters by elimination. S4 and S5 show precisely where a recovered object can still have too large a field or constant. These are specific arrows and counterexamples to reductions. They supply no implication between the six universal anchors.
 

@@ -159,30 +159,30 @@ def visible_files(directory):
 
 
 def math_checks(check_timeout=DEFAULT_CHECK_TIMEOUT):
-    if find_spec("sympy") is None:
-        raise ValueError("--math requires a Python environment with SymPy")
+    raise SystemExit("Source comparison unavailable in this export. It requires private inputs.")
 
-    def run(label, args):
-        result = run_check(label, [sys.executable, "-B", *args], check_timeout, cwd=ROOT.parent,
-                           env={**os.environ, "PYTHONOPTIMIZE": "0"})
-        if result.returncode:
-            raise ValueError(f"{label} failed:\n{result.stderr or result.stdout}")
-        return result.stdout.rstrip()
 
-    # Only the reviewed canonical page and the explicitly named fixtures run.
-    page = ROOT / "pages" / PAGES[-1]
-    source = page.read_text(encoding="utf-8")
-    blocks = list(re.finditer(r"^(?P<fence>~{3,}|`{3,})python[ \t]*\n(.*?)^(?P=fence)[ \t]*$",
-                              source, re.M | re.S))
-    if not blocks:
-        raise ValueError(f"no Python checks in {page.name}")
-    for block in blocks:
-        line = source.count("\n", 0, block.start()) + 1
-        run(f"{page.name}:{line}", ["-c", block[2]])
-    run("Wave 5 carbon check", ["attacks/checks/webui_audit_w5_05_07_08_carbon_check.py"])
-    run("arithmetic framework", ["history/external_drops/arithmetic_framework_checks.py"])
-    print(run("B13 elliptic quartics", [str(ROOT / "tools" / "check_elliptic_quartics.py")]))
-    print(f"OK: {len(blocks) + 1} attack checks (including Wave 5), arithmetic framework and B13 SymPy certificate passed")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 def validate(run_math=False, check_timeout=DEFAULT_CHECK_TIMEOUT):

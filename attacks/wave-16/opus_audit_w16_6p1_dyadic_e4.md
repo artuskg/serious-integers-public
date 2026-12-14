@@ -1,6 +1,6 @@
 # Opus audit of W16-6P1 (GPT-6 Pro): dyadic $E_4$, $E_{2^k}$ and the wild slope law
 
-**Date** 2026-12-11 · **Auditor** Claude Opus 5.5 (max), cross-family audit of GPT-6 Pro under the Dual-List Escalation Standard. Only local SymPy was used, with no LLM spend. · **HEAD** at start `0e67a41`, at freeze `c3a2a91`. The commits in between (`7e02f1e`, `6b532b5`, `f7a8d9c`, `b548ef6`, `c3a2a91`) change no audited input; every input is pinned by size and SHA-256. · **Verifier** [`opus_audit_w16_6p1_dyadic_e4_check.py`](../checks/opus_audit_w16_6p1_dyadic_e4_check.py) · **Audited** [prompt](web_ui_prompts/prompt_w16_6p1_6pro_dyadic_e4_and_wild_slope_law.md#L1-L98) and *response* *(private archive)*
+**Date** 2026-12-11 · **Auditor** Opus, cross-family audit of GPT-6 Pro under the Dual-List Escalation Standard. Only local SymPy was used, with no LLM spend. · **HEAD** at start `0e67a41`, at freeze `c3a2a91`. The commits in between (`7e02f1e`, `6b532b5`, `f7a8d9c`, `b548ef6`, `c3a2a91`) change no audited input; every input is pinned by size and SHA-256. · **Verifier** *private checker (omitted from this export)* · **Audited** *prompt* *(private archive)* and *response* *(private archive)*
 
 **Filter.** This audit applies the Pure-Mathematical Filter Rule. Only contradictions, explicit counterexamples and proved obstructions count. No archive statement is assumed. Each response claim gets one verdict: PROVED, REFUTED, QUALIFY or OPEN. Response line numbers are written `Lnn`.
 
@@ -64,7 +64,7 @@ This agrees with the [sibling report §2.3](opus_w16_adelic_witness_defect_and_e
 - The shifted chart proves $7/8$ for every curve of type III with $v_2(\Delta)=6$, that is, every curve with data (III, 6, 5, 3).
 - On this stratum, $\alpha$ is therefore a function of the Tate/Swan data. Neither the Class I/II split (2-torsion) nor $v_2(j-1728)\in\{8,10,\dots,\infty\}$ moves it.
 
-**Carbon's congruence warning** ([Carbon §3A-B](carbon_review_w16_attack_plan.md#L39-L50); [plan L19](w16_foundational_attack_plan.md#L19-L19)).
+**Carbon's congruence warning** ([Carbon §3A-B](carbon_review_w16_attack_plan.md#L39-L50); *plan L19* *(private archive)*).
 - The stratum is itself the mod-4 disc $\{A\equiv3,\ B\equiv0\pmod4\}$, so an out-of-disc (III, 6, 5, 3) control does not exist.
 - Carbon's two proposed controls are type II: $x^3+2x^2-x$ is (II, 7, 7, 5) and $x^3-3x+4$ is (II, 6, 6, 4).
 - These three points agree with the [sibling report C1-C3](opus_w16_adelic_witness_defect_and_ectrl.md#L21-L23).
@@ -301,7 +301,7 @@ Each candidate is screened by the literal command `uv run --offline --with sympy
 - "Same value for every $n$" (or every $(k,n)$) is decided by Mahler coefficients: the constant coefficient has the minimal valuation and every other coefficient a strictly larger one.
 - This gives $v(f(n))=m$ for every $n\in\mathbb Z_2$.
 - The 2-variable stratum case relies on the same lemma.
-- *Spot-check:* the minimising coefficients of the stratum norms in [stage_stratum](../checks/opus_audit_w16_6p1_dyadic_e4_check.py#L968-L1046).
+- *Spot-check:* the minimising coefficients of the stratum norms in *stage_stratum* *(private checker, omitted from this export)*.
 
 **A5. Mechanism of the $+1/8$ excess (§4.2).**
 - Stable $+\,\mathrm{Sw}/12$ fails only on the (III, 6) stratum, where $\Phi=Q_8$ and $\mathrm{Sw}=3$.
@@ -384,4 +384,4 @@ Each candidate is screened by the literal command `uv run --offline --with sympy
 | Shell `rm` | none; scratch stays outside the repository |
 | Commits | none |
 
-Command: `uv run --offline --with sympy python3 -B attacks/checks/opus_audit_w16_6p1_dyadic_e4_check.py [--stage S] [--checkpoint F] [--resume] [--selftest]`.
+Command: the private checker (omitted from this export).

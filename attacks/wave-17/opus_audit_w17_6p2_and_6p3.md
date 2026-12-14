@@ -1,6 +1,6 @@
 # Opus 5.5 cross-family audit of W17-6P2 and W17-6P3
 
-**Stage-B Wave 17 P0 combined dual-list audit** (Opus 5.5, max effort, 2026-12-12). Two Web 6 Pro returns are audited:
+**Stage-B Wave 17 P0 combined dual-list audit** (Opus, 2026-12-12). Two Web 6 Pro returns are audited:
 
 - **W17-6P2** (Z2): Wall 3A growth rigidity, the H3 envelope on \(F_{12}\), binary lifts, and the even \(\rho_4\) at \(P=41959\).
 - **W17-6P3** (Z5): exact Frey–Hecke congruences at coefficient 2, Eisenstein visibility, and the characteristic-blind H2 no-go.
@@ -12,7 +12,7 @@ Every mathematical claim was re-derived or recomputed with fresh self-contained 
 | W17-6P2 | 55 | 53 VERIFIED, 2 QUALIFIED, 0 REFUTED |
 | W17-6P3 | 56 | 50 VERIFIED, 6 QUALIFIED, 0 REFUTED |
 
-**Verifier.** `attacks/checks/opus_audit_w17_6p2_and_6p3_check.py`, 140,321 bytes, SHA-256 `801633ef0280113a30de87cb78bd04ec191183d387311da2c01bf9c1bcfb0b99`. All 12 stages pass in 26.58 s. `--selftest` passes every stage and rejects 46/46 mutation controls in 30.6 s. No claim is REFUTED. Eight claims are QUALIFIED:
+**Verifier.** the private checker (omitted from this export), 140,321 bytes, SHA-256 `801633ef0280113a30de87cb78bd04ec191183d387311da2c01bf9c1bcfb0b99`. All 12 stages pass in 26.58 s. `--selftest` passes every stage and rejects 46/46 mutation controls in 30.6 s. No claim is REFUTED. Eight claims are QUALIFIED:
 
 - two literature citations not re-derived (P3-15, P3-34);
 - two arrows that inherit the ARS citation beyond the computed suite (P3-35, and the Gate C arrow P3-55);
@@ -28,8 +28,8 @@ Every mathematical claim was re-derived or recomputed with fresh self-contained 
 | `attacks/wave-17/private-response-archive/prompt_w17_6p2_response.md` | disk (untracked) | 32,031 | `7848e50c97d66328b45ef2a25f275316086f8a9e57f6c464f197890f0df38350` |
 | `attacks/wave-17/private-response-archive/prompt_w17_6p3_response.md` | disk (untracked) | 30,530 | `926880d538bd98caf47d5cc967f0b6bd266a0c4c6bdff10adb38fb5b907d4f6b` |
 | `attacks/wave-15r/statements_only.tar` | disk (untracked) | 346,624 | `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8` |
-| `attacks/wave-17/web_ui_prompts/prompt_w17_6p2_6pro_z2_polygrowth_h3_envelope_and_rho4_41959.md` | blob at `0d71842` | 13,391 | `e85701eab878eeabe9a6c6aad97799ef2be6df37b7f3576527e926685dac479d` |
-| `attacks/wave-17/web_ui_prompts/prompt_w17_6p3_6pro_z5_frey_l2_hecke_and_h2_nogo.md` | blob at `0d71842` | 12,203 | `be66269288851c0e18e72576941d1ed557674757553258d002bb86c13324fd49` |
+| `attacks/wave-17/private-prompt-archive/prompt_w17_6p2_6pro_z2_polygrowth_h3_envelope_and_rho4_41959.md` | blob at `0d71842` | 13,391 | `e85701eab878eeabe9a6c6aad97799ef2be6df37b7f3576527e926685dac479d` |
+| `attacks/wave-17/private-prompt-archive/prompt_w17_6p3_6pro_z5_frey_l2_hecke_and_h2_nogo.md` | blob at `0d71842` | 12,203 | `be66269288851c0e18e72576941d1ed557674757553258d002bb86c13324fd49` |
 | `attacks/wave-17/astra_w17_z2_a5_lifts_cone_and_offline_obstruction.md` | blob at `0d71842` | 49,940 | `e4cc66022974e0257c69f839b47bac23bc563740fb1896189039abe644776637` |
 | `attacks/checks/astra_w17_z2_a5_lifts_cone_and_offline_obstruction_check.py` | blob at `0d71842` | 20,053 | `866333e763858a569b362e7a9e0850a25fbfc66c4bedde4369d4f980b7e2325a` |
 | `attacks/wave-17/astra_w17_z5_frey_vs_ramanujan_and_sym2_bridge.md` | blob at `0d71842` | 49,178 | `fc6bfe733ac0ab1856b0c906d79ae2203dff0ace80eea32685be875d9668b43e` |
@@ -39,7 +39,7 @@ Every mathematical claim was re-derived or recomputed with fresh self-contained 
 | `attacks/wave-17/fable_deliberation_w17_anchor_lemma_lambdaw_and_z5.md` | blob at `0d71842` | 25,271 | `a8801825cc70b5278d7563e2bf265cb8034a28142393105300253cb71faf2849` |
 | `attacks/wave-17/astra_w17_audit_carbon_and_tame_alpha.md` | blob at `0d71842` | 57,622 | `37942bc6e93d8bf77bff36ec379328a84adbf78d3239308a21171eb7db8e9167` |
 | `STRENGTH_LEDGER.md` | blob at `0d71842` | 10,761 | `8372b7a1576b517c37551d2f2f63213db348023d316ebf1f879ee668e6449b54` |
-| `attacks/checks/opus_audit_w17_6p1_check.py` | blob at `0d71842` | 90,271 | `582880221c00b37ce84313dbba887ea90c512fbdbb7abe5179f4b08e38aafe50` |
+| the private checker (omitted from this export) | blob at `0d71842` | 90,271 | `582880221c00b37ce84313dbba887ea90c512fbdbb7abe5179f4b08e38aafe50` |
 
 - **Pins.** Workspace pin `0d71842`. At the final run HEAD was `bb76e67`, 12 commits after the pin. Among the audited tracked inputs only `STRENGTH_LEDGER.md` changed, so every tracked input is read as its blob at the pin.
 - **Responses.** The two responses are untracked at the pin. Their sizes and SHA-256 values match the brief, and each has exactly one byte-identical web-UI mirror (mirror paths are not quoted).
@@ -342,8 +342,8 @@ n.r. = not recomputed for Astra's class; only \(m_f\), \(r_f\) and \(r_{\rm new}
 ## 9. Reproduction
 
 ```sh
-uv run --offline --with sympy python3 -B attacks/checks/opus_audit_w17_6p2_and_6p3_check.py
-uv run --offline --with sympy python3 -B attacks/checks/opus_audit_w17_6p2_and_6p3_check.py --selftest
+# The checker requires private inputs and is omitted from this export.
+
 ```
 
 The verifier writes nothing unless `--json` or `--checkpoint` names a file. A checkpoint is keyed by the SHA-256 of every input and of the verifier itself, so a resumed run reuses only stages computed on identical inputs. `custody` and `deliverables` always rerun.

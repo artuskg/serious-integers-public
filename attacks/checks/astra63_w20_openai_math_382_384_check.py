@@ -19,8 +19,8 @@ import re
 import subprocess
 
 PIN = "0a7d702ba75db81ba09de7600adeefcd637588c1"
-ROOT = Path("/home/ubuntu/ext_openai_math_0a7d702/src")
-WORK = Path("/home/ubuntu/w20_openai_math_382_384_audit_ckpt")
+ROOT = Path("external-math")
+WORK = Path("local-replay")
 KEYS = "HOTZMSUALEPV"  # lexicographic glob order
 EUCLID = "Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026"
 counts = Counter()

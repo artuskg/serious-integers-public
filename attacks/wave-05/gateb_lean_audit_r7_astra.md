@@ -92,7 +92,7 @@ The earlier cross-family proof identifies the same conjugate selection, weighted
 From the repository root, the following builds both archives and the candidate in fresh scratch and replays the resulting module.
 
 ```sh
-audit_dir=$(mktemp -d /tmp/gateb-r7-replay.XXXXXXXX)
+audit_dir=$(mktemp -d ./gateb-r7-replay.XXXXXXXX)
 export LEAN4341_WORK_DIR="$audit_dir/work" TMPDIR="$audit_dir"
 python3 tools/lean_4341_toolkit.py compile \
   attacks/lean_direct/DirectArrow_Subspace_Ridout_Complete.lean \
@@ -103,7 +103,7 @@ export LEAN_PATH="$audit_dir/build/lib:$audit_dir/work/lib:$audit_dir/work/pinne
 leanchecker -v DirectArrow_Subspace_Ridout_Complete
 ```
 
-This run’s scratch directory is `/tmp/gateb-r7-astra-0040f73.W8ESHjVL`. It contains `Exact.lean`, `Stored.lean` with its checked `Stored.final.log`, `PrintStored.lean`, `Edges.lean`, `Cubic.lean`, the replay log and `build/result.json`. The per-declaration results are preserved below.
+This run’s scratch directory is `local-replay`. It contains `Exact.lean`, `Stored.lean` with its checked `Stored.final.log`, `PrintStored.lean`, `Edges.lean`, `Cubic.lean`, the replay log and `build/result.json`. The per-declaration results are preserved below.
 
 ## Complete declaration inventory
 

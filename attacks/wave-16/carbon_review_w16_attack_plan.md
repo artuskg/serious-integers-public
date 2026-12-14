@@ -31,7 +31,7 @@ Global positivity (`(1+\varepsilon)c(P) - \widehat{\deg}(\overline{\psi}_P)` / `
 3. **Conservation Barrier on Global `dlog` Pullbacks:** For any global $u \in E^\times$, the product formula forces $\sum_v \log |u|_v = 0$. Any linear or determinant-line combination of global `dlog` witnesses nets to $\le 0$ (`SI-09`) unless coupled to an **archimedean curvature / Milnor–Wood / Hodge-index inequality** where second-variation positivity overrides first-order conservation.
 
 ### B. Decisive Experiment & 30% Allocation Critique
-- **Misallocation Warning:** Spending immediate `Astra 6.2 max` + `Opus 5.5` Gate-B bandwidth formalizing the *already-understood* local Unit-Witness equivalence in Lean `4.34.1` is **P1 consolidation disguised as P0 discovery**. As v2 itself admits (§1.B.1), unifying the 4 local predicates does *not* advance the global principle.
+- **Misallocation Warning:** Spending immediate `Astra` + `Opus 5.5` Gate-B bandwidth formalizing the *already-understood* local Unit-Witness equivalence in Lean `4.34.1` is **P1 consolidation disguised as P0 discovery**. As v2 itself admits (§1.B.1), unifying the 4 local predicates does *not* advance the global principle.
 - **Decisive Cheap Experiment (Python/SymPy before Lean):** On `SI-02` ($E_0: y^2 = x^3 - 2x$, $P=(-1,1)$, $f=x^2/2$) and `SI-10` ($\mathbb{P}^1$ cusp $(1, N-1, N)$), compute the **Adelic Witness Defect** $\Delta_{\mathrm{glob}}(m, E/F)$: compare $\sum_v \text{local optimal } I_m(O_v)$ against the infimum over *single-field global `dlog` witnesses* in $E/F$ of bounded degree ($[E:F] \le 8$, $m \in \{1, 4, 8\}$). Test whether the $I_1^{\otimes 8} \subsetneq I_8$ local gain (`1` bit at $p=2$) is strictly swallowed by $\frac{1}{[E:\mathbb{Q}]}\log |D_{E/\mathbb{Q}}|$ + archimedean suprema whenever one enforces a *single* global witness tuple across $\{2, \infty, \text{poles}(P)\}$.
 
 ---
@@ -54,7 +54,7 @@ chosen to preserve exact `(Kodaira III, f_2 = 5, Sw_2 = 3)` while moving $j \not
 ## 4. Ruthless 20% Portfolio Rebalance Proposal
 
 **Cut 20% from:**
-1. **$-15\%$ from Strand B's immediate Lean `4.34.1` formalization** (`30% → 15%`): Demote Lean kernel formalization of the local Unit-Witness Lemma + 4-predicate unification from `P0` to `P1` (Strand E). The math of `da = (1+a)dlog(1+a)` over a valuation ring is elementary and already verified on paper; burning `Astra 6.2 max` + `Opus 5.5` Gate-B slots on it yields **zero information gain** on the global integer definition. Keep Strand B's `15%` strictly on the **local-to-global adelic witness gap** (`DiscLe`/`WeilOfDiscs` vs base-field graded `dlog`-cone).
+1. **$-15\%$ from Strand B's immediate Lean `4.34.1` formalization** (`30% → 15%`): Demote Lean kernel formalization of the local Unit-Witness Lemma + 4-predicate unification from `P0` to `P1` (Strand E). The math of `da = (1+a)dlog(1+a)` over a valuation ring is elementary and already verified on paper; burning `Astra` + `Opus 5.5` Gate-B slots on it yields **zero information gain** on the global integer definition. Keep Strand B's `15%` strictly on the **local-to-global adelic witness gap** (`DiscLe`/`WeilOfDiscs` vs base-field graded `dlog`-cone).
 2. **$-5\%$ from Strand C** (`15% → 10%`): Computing exact base slopes on $E_4$, $E_{2^k}$ ($k=2..8$), and $E_{\mathrm{ctrl}}$ is a bounded finite valuation-chart script (`< 30s` exact SymPy/Python + 1 audit), not a `15%` deep-reasoning sink.
 
 **Redirect $+20\%$ into a New Explicit `P0` Sub-Strand (`Strand A2 / B2 Bridge — 20%`):**

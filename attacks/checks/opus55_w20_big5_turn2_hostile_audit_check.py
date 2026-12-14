@@ -9,7 +9,7 @@ recomputation.
 Usage:
     python3 -B opus55_w20_big5_turn2_hostile_audit_check.py [--input DIR] [--quick]
 
-`--input` defaults to the directory `w20_big5_turn2_input` in the home
+`--input` defaults to the directory `local-replay` in the home
 directory (or the environment variable W20T2_INPUT).  When the staged input is
 absent, archive checks are reported as SKIPPED and the purely mathematical
 checks still run.  `--quick` skips the prime sieve to 12e9.
@@ -878,7 +878,7 @@ def check_n17() -> None:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--input", default=os.environ.get("W20T2_INPUT", str(Path.home() / "w20_big5_turn2_input")))
+    ap.add_argument("--input", default=os.environ.get("W20T2_INPUT", str(Path("local-input"))))
     ap.add_argument("--quick", action="store_true")
     args = ap.parse_args()
     data = archive_checks(Path(args.input))

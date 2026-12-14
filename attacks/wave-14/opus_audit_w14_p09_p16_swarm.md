@@ -1,6 +1,6 @@
 # Wave 14 Swarm B (`5.6 Pro`): cross-family audit of W14-P09 and P11–P16
 
-Opus 5.5, cross-family auditor. Research pin `3cc066b`; grades are against the literal archive files in `statements_only/statements_only/`. Written at HEAD `42e905a` and rechecked at `0d8ea3e`; the eight post-pin commits change no input and no verdict (§8). Verifier: [opus_audit_w14_p09_p16_check.py](../checks/opus_audit_w14_p09_p16_check.py), all default stages pass in 7.9 s (§9).
+Opus 5.5, cross-family auditor. Research pin `3cc066b`; grades are against the literal archive files in `statements_only/statements_only/`. Written at HEAD `42e905a` and rechecked at `0d8ea3e`; the eight post-pin commits change no input and no verdict (§8). Verifier: *private checker (omitted from this export)*, all default stages pass in 7.9 s (§9).
 
 ## 1. Headline verdicts
 
@@ -24,7 +24,7 @@ Opus 5.5, cross-family auditor. Research pin `3cc066b`; grades are against the l
 
 ## 2. Custody
 
-All seven inputs match byte for byte. Each untracked flat copy is identical to its UUID copy under the private response archive. All seven responses cite the TAR `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8`.
+All seven inputs match byte for byte. Each untracked flat copy is identical to its UUID copy under `private-response-archive/`. All seven responses cite the TAR `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8`.
 
 | Input | Bytes | SHA-256 | Provider time |
 |---|---:|---|---|
@@ -156,11 +156,11 @@ How the rows were checked:
 | Rank | Conjunct | Status |
 |---|---|---|
 | 1 | BL-2 `LogFormsAreDivisorial` ([archive L412-L413](../../statements_only/statements_only/BombieriLangHeights.lean#L412-L413)) | Full named leaf. **Already Lean-proved** in [Module 82 L151](../lean_direct/Wave11_CoreEngine_SmoothCurve_DiscToForms_And_Genus0Abc.lean#L151) and certified at [Gate B 26](../wave-12/astra_gateb26_audit_fable_m82_smoothcurve.md#L7). Not new. |
-| 2 | ZP-2 first child: `∃ ξ, ProjectiveModel … (ackermannBound s) ξ` from the input model ([archive L320-L323](../../statements_only/statements_only/ZilberPinkHeights.lean#L320-L323)) | **Compiled by this audit:** `projectiveModel_mono` and `anyModel_model_component`, standard axioms only ([verifier L1581-L1601](../checks/opus_audit_w14_p09_p16_check.py#L1581-L1601)). The response's term calls an unshown lemma `projectiveModel_to_ackermannBound` (*P14 L164-L177* *(private archive)*). It is only a sub-conjunct: under the shared `∃ ξ`, `ModelBound` and `OptimalHeights` remain open. New in the repo. |
+| 2 | ZP-2 first child: `∃ ξ, ProjectiveModel … (ackermannBound s) ξ` from the input model ([archive L320-L323](../../statements_only/statements_only/ZilberPinkHeights.lean#L320-L323)) | **Compiled by this audit:** `projectiveModel_mono` and `anyModel_model_component`, standard axioms only (*verifier L1581-L1601* *(private checker, omitted from this export)*). The response's term calls an unshown lemma `projectiveModel_to_ackermannBound` (*P14 L164-L177* *(private archive)*). It is only a sub-conjunct: under the shared `∃ ξ`, `ModelBound` and `OptimalHeights` remain open. New in the repo. |
 | 3 | Mixed `Models.model_mono` and 20 further terms (*P14 L179-L190* *(private archive)*) | **Unverifiable.** They are in an artifact that was not collected, and the response says it ran no Lean. |
 | — | AH-1 GLB child `IsGLB (bounds m) (stableHeight m)` ([archive L291-L292](../../statements_only/statements_only/HeightConjecture.lean#L291-L292)) | **Conditional.** The lemma needs `Nonempty` and `BddBelow`, which only AH-3's paper argument supplies. The lemma itself is already in the repo as `stableHeight_has_glb` ([Wave 6 L426-L432](../lean_direct/Wave6_Septic_ZilberPink_HeightDim1.lean#L426-L432)). |
 
-**Lean 4.34.1 compile** (optional verifier stage `p14_lean`; file at [verifier L1536-L1608](../checks/opus_audit_w14_p09_p16_check.py#L1536-L1608)):
+**Lean 4.34.1 compile** (optional verifier stage `p14_lean`; file at *verifier L1536-L1608* *(private checker, omitted from this export)*):
 - Snippets 1–3 (*P14 L62-L130* *(private archive)*) compile with their text unchanged. The verifier adds only `namespace` and `open` lines.
 - Snippet 4 (*P14 L134-L141* *(private archive)*) **fails verbatim**. `have hs : s.Infinite := by simp [s]` leaves the unsolved goal `Set.univ.Infinite`, giving exactly one error, and its theorem depends on `sorryAx`.
 - Replacing that proof by `Set.infinite_univ` makes all five theorems compile on `propext`, `Classical.choice` and `Quot.sound` only.
@@ -271,11 +271,11 @@ How the rows were checked:
 
 ## 9. Verifier
 
-[`attacks/checks/opus_audit_w14_p09_p16_check.py`](../checks/opus_audit_w14_p09_p16_check.py): 90,229 B, SHA-256 `ae28ce9a96f2d82272dde8b190bf7e09cfa574d0d632eccbf40cf30ba9e63b7e`.
+*private checker (omitted from this export)*: 90,229 B, SHA-256 `ae28ce9a96f2d82272dde8b190bf7e09cfa574d0d632eccbf40cf30ba9e63b7e`.
 
 ```sh
 SYMPY_GROUND_TYPES=python uv run --offline --with sympy python3 -B \
-  attacks/checks/opus_audit_w14_p09_p16_check.py [--stage NAME] [--checkpoint FILE [--resume]] [--selftest] [--list]
+  private checker (omitted) [--stage NAME] [--checkpoint FILE [--resume]] [--selftest] [--list]
 ```
 
 How it runs:

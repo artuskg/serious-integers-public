@@ -12,7 +12,7 @@ Method:
 - Twin A's and the lanes' checkers were only replayed, never imported.
 - The R-W lattices come from an independent valuation engine, and the Lane 1 analytic values from independent PARI/GP 2.17.4 runs.
 - No `lean`, `lake` or `leanchecker` command was run, and nothing under `.lake` was read.
-- The H4 firewall held. The only modular forms built have level 1 or 2. No file under `attacks/h4_blind/` or the Twin B frontier was read, and neither were the files of the H4 commits `e529b90` and `0325d05` or of the Twin B commit `b1f980e`.
+- The H4 firewall held. The only modular forms built have level 1 or 2. No file under `private-archive` or the Twin B frontier was read, and neither were the files of the H4 commits `e529b90` and `0325d05` or of the Twin B commit `b1f980e`.
 - The sealed holdout H1 was neither evaluated nor written. A count-only denylist scan, loaded at run time, finds no H1 spelling in the three deliverables.
 
 | Block | Scope | Claims | VERIFIED | QUALIFIED | REFUTED |
@@ -35,11 +35,11 @@ The three QUALIFIED verdicts are the two general length theorems, which were rea
 
 ## 0. Custody, rules and HEAD drift
 
-[Custody stage](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L99-L158) checks every input against its pin's blob and the working tree. It also checks that no commit after the pin touches the input.
+*Custody stage* *(private checker, omitted from this export)* checks every input against its pin's blob and the working tree. It also checks that no commit after the pin touches the input.
 
 | Key | Commit | Files (SHA-256 of the audited bytes) |
 |---|---|---|
-| Twin A | `b29ce42` | `FINAL_REPORT.md` `1bc7bc06f7dfccabf9e66b2fff9d8e567fe3dbd55092e867f45e2a47be780d52`, `MINING_INDEX.md` `abe585eccd7bd379acbe46897a7aa7563091b17f3ea91d221ca55d6384b88b63`, 16 scripts whose source digests equal the [B0 table](../persistent/twin_a_astra63_cleanroom/FINAL_REPORT.md#L7-L30) |
+| Twin A | `b29ce42` | `FINAL_REPORT.md` `1bc7bc06f7dfccabf9e66b2fff9d8e567fe3dbd55092e867f45e2a47be780d52`, `MINING_INDEX.md` `abe585eccd7bd379acbe46897a7aa7563091b17f3ea91d221ca55d6384b88b63`, 16 scripts whose source digests equal the *B0 table* *(private archive)* |
 | Lane 3 | `16deeb9` | report `1ad8b81a900638b38fea3d0e0d5cc928ae799d31a82220c59f4bb517c64427b9`, checker `1be4e1e04b0ec982901b0c575e050915b252059a4ec898947c37e5d0d6646db0` |
 | Lane 1 | `030196b` | report `44882a4f86524500c30dc618fd392de0f33fe46deca85cccc9db2241a399850c`, checker `fdbba98361de696a225f646b801871cb7043b1ec0f27a5df3b38f685b82afe99` |
 | Lane 1 | `6665894` | report `b156b7755a86e7feb77f3e147aebe8a827aaa321e8741f1d74b9a66d35244ec6`, checker `38d7e6345c49587c68871db80385a55c67c8cdd2e1fc1cac545d39b1f7061a18` |
@@ -60,7 +60,7 @@ The three QUALIFIED verdicts are the two general length theorems, which were rea
 None touches an audited input. Three later documents bear on the audited claims, and all three agree with them:
 - **Lane 3 round 2** puts the quartic collision $(1,5)$ versus $(2,\,4)$ outside the congruence class, [as this audit also finds](astra63_w20_spar2_moduli_transport_and_rw_pluriforms.md#L264). It shows that [no tensor degree over the base separates 26 from 38](astra63_w20_spar2_moduli_transport_and_rw_pluriforms.md#L243).
 - **Lane 1 sparring 3** (`62723c5`) was read only to look for conflicts. [It narrows the virtual family further](astra63_w20_spar3_tilted_41959_weil_converse_and_rj_crossing.md#L3): the doublets pass meromorphic reciprocity but fail a single modular period and a single fourth-power endpoint test. That is consistent with `6665894`'s own scope statement.
-- **Lane 2 sparring 4** (`3a111eb`) was read only for the covering law. [It restates the law](astra63_w20_spar4_post_h4_projection_covrad_and_53130_w1.md#L247-L249) with $\rho_\infty=\operatorname{covrad}_\infty(\Lambda_0)$ taken in $K=(V+\mathbb Ra)^\perp$ ([definition](astra63_w20_spar4_post_h4_projection_covrad_and_53130_w1.md#L222)), the same span as in §1.7. Its new bound $M^{3/2}\min\{1,M^{1/2}/N^{3/4}\}$ is [a full-prefix theorem, not a delocalization claim](astra63_w20_spar4_post_h4_projection_covrad_and_53130_w1.md#L10) for Sol's residual.
+- **Lane 2 sparring 4** (`3a111eb`) was read only for the covering law. *It restates the law* *(private archive)* with $\rho_\infty=\operatorname{covrad}_\infty(\Lambda_0)$ taken in $K=(V+\mathbb Ra)^\perp$ (*definition* *(private archive)*), the same span as in §1.7. Its new bound $M^{3/2}\min\{1,M^{1/2}/N^{3/4}\}$ is *a full-prefix theorem, not a delocalization claim* *(private archive)* for Sol's residual.
 
 **Wiki state.** The curation pass `8d2fa7e` records the audited results in B466, B467, B471–B475, B477 and B478 of the building-blocks page. Where they overlap the audited claims they agree with this audit. B467's edge statement rests on complete zero counts, which this audit QUALIFIES (2-21): Lane 1's argument-principle certificate replays but was not independently recomputed. Parts of B467, B472, B477 and B478 lie outside the brief and were not audited.
 
@@ -75,10 +75,10 @@ None touches an audited input. Three later documents bear on the audited claims,
 
 ### 1.1 R-W: the same-field pair, its conductors and the quartic decoder (VERIFIED; general theorems QUALIFIED)
 
-The [engine](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L181-L842) builds each cubic tower over $\mathbb Q_3(\rho)$, $\rho^6=3$, from the explicit equations of [Lane 3 B1.5](astra63_w20_twofibre_cluster7_degree4_transport_and_rw.md#L102-L117). It does this with a valuation-adapted basis. From these it reads the centre and inner breaks $(C,J)$ off generator valuations, without using Lane 3's approximants. It then computes the stable intersection lattices and their Smith forms:
+The *engine* *(private checker, omitted from this export)* builds each cubic tower over $\mathbb Q_3(\rho)$, $\rho^6=3$, from the explicit equations of [Lane 3 B1.5](astra63_w20_twofibre_cluster7_degree4_transport_and_rw.md#L102-L117). It does this with a valuation-adapted basis. From these it reads the centre and inner breaks $(C,J)$ off generator valuations, without using Lane 3's approximants. It then computes the stable intersection lattices and their Smith forms:
 - the torsion of $\operatorname{coker}(\operatorname{Sym}^2L_1\to L_2)$ is computed directly from Gauss valuations of the branch polynomial on the component discs;
 - the result is compared with formula (2) of [B1.1](astra63_w20_twofibre_cluster7_degree4_transport_and_rw.md#L19-L37);
-- the [lattice stage](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L984-L1062) ran 68 towers and all 68 agree with (2).
+- the *lattice stage* *(private checker, omitted from this export)* ran 68 towers and all 68 agree with (2).
 
 | Tower | $(C,J)$ | $m=1$ | unramified quadratic | both ramified quadratics | tame quartic |
 |---|---|---|---|---|---|
@@ -96,7 +96,7 @@ At $m=4$ the ten families give ten distinct spectra.
 - the upper-numbering integral $8C+6(J-C)/3$;
 - the different $2(J+1)+6(C+1)$ minus the tame part 8.
 
-The results are as follows ([Swan stage](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L1065-L1135), [B1.7](astra63_w20_twofibre_cluster7_degree4_transport_and_rw.md#L133-L137)):
+The results are as follows (*Swan stage* *(private checker, omitted from this export)*, [B1.7](astra63_w20_twofibre_cluster7_degree4_transport_and_rw.md#L133-L137)):
 - Swan **26 versus 38**;
 - upper breaks $(1,4)$ versus $(4,5)$;
 - Artin $=$ Swan $+8$ gives **34 versus 46**;
@@ -104,19 +104,19 @@ The results are as follows ([Swan stage](../checks/opus55_audit_w20_twina_rw_deg
 
 Every cubic level has different $2(C+1)$, through the uniformizer $\beta^x\rho^y$ with $-Cx+3y=1$, for all $C<200$ with $3\nmid C$.
 
-**Decoders** (exhaustive, [arithmetic stage](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L845-L981)):
+**Decoders** (exhaustive, *arithmetic stage* *(private checker, omitted from this export)*):
 - **Fixed-centre quadratic decoder and degree-32 coarse inverse.** Both are exact on all 13,230 pairs of the full class for $e\le30$ (no congruence used).
 - **Quartic decoder** of [B1.6](astra63_w20_twofibre_cluster7_degree4_transport_and_rw.md#L119-L131). It returns exactly the input pair on all 7,875 pairs of the congruence class for $e\le30$. Indices 1 and 2 collide (2,886 and 541 collision classes).
 - **The congruence.** $J=3D-2C$ follows from the two different computations through $M$ and $L$, and the proof re-derives. It is necessary: without it $(1,5)$ and $(2,\,4)$ collide at index 4 for every $e\ge2$. The excluded smaller candidate $l=12k+7$ decodes to $(3k+1,9k+5)$, which violates it.
-- **Twin A's quadratic decoder** $k=\lceil l/2e\rceil$, $h=2ek-l$, $J=\lfloor(3h-1)/2\rfloor$ ([B1](../persistent/twin_a_astra63_cleanroom/FINAL_REPORT.md#L32-L47)). It is exact on all 272 cases with $e\le12$, $k\le4$ and $0\le J\le e$, $3\nmid J$, which is [Twin A's stated range](../persistent/twin_a_astra63_cleanroom/FINAL_REPORT.md#L43) (see N3).
+- **Twin A's quadratic decoder** $k=\lceil l/2e\rceil$, $h=2ek-l$, $J=\lfloor(3h-1)/2\rfloor$ (*B1* *(private archive)*). It is exact on all 272 cases with $e\le12$, $k\le4$ and $0\le J\le e$, $3\nmid J$, which is *Twin A's stated range* *(private archive)* (see N3).
 
-Twin A's 16 scripts, including `wild.py` and `multitail.py`, replay with source and stdout digests equal to the B0 table ([replay stage](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L161-L178)).
+Twin A's 16 scripts, including `wild.py` and `multitail.py`, replay with source and stdout digests equal to the B0 table (*replay stage* *(private checker, omitted from this export)*).
 
 **QUALIFIED.** The general proofs of Twin A B1 (arbitrary separated multi-tails, integral Hermite interpolation) and of Lane 3's (2) (B1.2–B1.4, the integral frame over the nonsplit base) were read, not re-derived. Every instance computed agrees, and the decoders, the pair and the conductors do not depend on the general statements.
 
 ### 1.2 Degree-4 transport and the conditional Mordell implication (VERIFIED)
 
-The [degree-4 stage](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L1138-L1238) re-derives [B2.1](astra63_w20_twofibre_cluster7_degree4_transport_and_rw.md#L143-L163):
+The *degree-4 stage* *(private checker, omitted from this export)* re-derives [B2.1](astra63_w20_twofibre_cluster7_degree4_transport_and_rw.md#L143-L163):
 - the discriminant $144\prod_{i=0}^3(a-i)^2$;
 - the Riemann–Hurwitz triples $(3,2,2),(4,2,2),(4,3,2)$ for $n\le4$;
 - the defect bounds $6<8$ and $8<10$;
@@ -137,7 +137,7 @@ The fixed receiver $G=(u^2-1)w^2-3(2u^2+1)(u^2+2)$ has total degree 4 and maxima
 
 ### 1.3 Cluster 7 and the Twin A leads (VERIFIED)
 
-The [Cluster 7 stage](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L1241-L1289) confirms the algebra of [B3.1](astra63_w20_twofibre_cluster7_degree4_transport_and_rw.md#L247-L276):
+The *Cluster 7 stage* *(private checker, omitted from this export)* confirms the algebra of [B3.1](astra63_w20_twofibre_cluster7_degree4_transport_and_rw.md#L247-L276):
 - $w^2=xQ(x)$ and the ordered inverse;
 - $\operatorname{disc}Q=+16p(s^3-27p)$, so Carbon's sign is reversed;
 - $j=s^3(s^3-24p)^3/(p^3(s^3-27p))$;
@@ -149,9 +149,9 @@ The exponents of [B3.3](astra63_w20_twofibre_cluster7_degree4_transport_and_rw.m
 - Carbon's proposed upgrade is rejected because $9/8<5/4$ (Elekes) and $9/10>3/4$.
 - The unconditional (23) holds: lines $p=v(s-u)$ carry $n$ points each. Complex Szemerédi–Trotter gives $M_h\gg n^{3/2}M_{h-1}^{1/2}$, and the recursion gives $3-2^{2-h}$ ($5/2$ at $h=3$).
 
-The Twin A leads are checked in the [Twin A stage](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L1292-L1389):
-- **Frey** ([B5](../persistent/twin_a_astra63_cleanroom/FINAL_REPORT.md#L77-L89)). $27b^2+c^2=4q^3$, and the 2-isogeny quotient has $\Delta^*=-256UVW^4$ and $c_4^*=16(U^2-14UV+V^2)$. The product of the three resultants of the $c_4$-part against $U,V,W^4$ is $2^{232}3^{216}$ up to sign. The margin is $36-11s/2=1/4$ at $s=13/2$, positive iff $s<72/11$.
-- **Bolza** ([B2](../persistent/twin_a_astra63_cleanroom/FINAL_REPORT.md#L49-L55)):
+The Twin A leads are checked in the *Twin A stage* *(private checker, omitted from this export)*:
+- **Frey** (*B5* *(private archive)*). $27b^2+c^2=4q^3$, and the 2-isogeny quotient has $\Delta^*=-256UVW^4$ and $c_4^*=16(U^2-14UV+V^2)$. The product of the three resultants of the $c_4$-part against $U,V,W^4$ is $2^{232}3^{216}$ up to sign. The margin is $36-11s/2=1/4$ at $s=13/2$, positive iff $s<72/11$.
+- **Bolza** (*B2* *(private archive)*):
   - Each leg $V^2=(U+2)(U+3)(U\pm2\sqrt2)$ is the image of $U=t+2/t$ and pulls $dU/2V$ back to $(t\mp\sqrt2)\eta$.
   - Each leg has $j=8000$ and $\Delta=16(3-2a)^2(2-2a)^2$ with $v_2(\Delta)=6$.
   - The swap and shear generate $\mathrm{GL}_2(\mathbb F_2)$ with no invariant line, and $1+\text{swap}$ has rank one mod 2.
@@ -161,13 +161,13 @@ The Twin A leads are checked in the [Twin A stage](../checks/opus55_audit_w20_tw
 
 ### 1.4 The order-20 inductions and the virtual counterfamily (VERIFIED)
 
-[Lane 1 B1](astra63_w20_spar2_voronoi_rj_bezout_and_41959_frontier.md#L9-L26) is confirmed by the [binary icosahedral stage](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L1392-L1479), working by enumeration in $\mathrm{SL}_2(\mathbb F_5)$:
+[Lane 1 B1](astra63_w20_spar2_voronoi_rj_bezout_and_41959_frontier.md#L9-L26) is confirmed by the *binary icosahedral stage* *(private checker, omitted from this export)*, working by enumeration in $\mathrm{SL}_2(\mathbb F_5)$:
 - The Borel $H$ has order 20, is nonabelian, and has $H'=C_5$ (the unipotents) and $H/H'=C_4$.
 - Both order-4 characters induce the same class function: degree 6, norm 1, value $-6$ at $-I$, with no $a$, $b$ or $c$ constituent. That is the faithful irreducible $6$, not $2a\oplus4_s$.
 - $a\cdot3_b=a+c$ with $c=\mathrm{Sym}^3a$.
 - The $C_{10}$ lines induce $a+c+d$ or $b+c+d$, never $a+c$.
 
-The [virtual stage](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L1482-L1637) checks [the counterfamily](astra63_w20_spar2_voronoi_rj_bezout_and_41959_frontier.md#L28-L57):
+The *virtual stage* *(private checker, omitted from this export)* checks [the counterfamily](astra63_w20_spar2_voronoi_rj_bezout_and_41959_frontier.md#L28-L57):
 - **Additive series.** For $q=5$, $A_l=c_qL+(q-1)^{-1}\sum\tau(\bar\eta)\eta(l)L(s,\eta)$ holds coefficientwise for $n\le400$. Also $q^sc_q(s)=(q\lambda_q-q^s-q^{1-s})/(q-1)$ exactly and is $s\mapsto1-s$ invariant, so a common principal part survives the additive FE.
 - **Local data.** For $V=\chi_{-3}+\chi_{13}+\chi_{-39}-1$, $(13/3)=(-3/13)=1$; the good factors are $(1-\sigma_pX)^2$ for $p<400$; the factor is 1 at 3 and 13.
 - **Twisted FEs.** For $q=5,7$ and every nontrivial $\eta$, the product of the three primitive root numbers over that of $\eta$ equals $\eta(39^2)\tau(\eta)^2/((-1)^eq)$, with both shifts $1+e\bmod2$.
@@ -178,7 +178,7 @@ Brauer meromorphy, every primitive twisted FE, Ramanujan bounds and an entire de
 
 ### 1.5 R-J (VERIFIED, one nit)
 
-The [R-J stage](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L1640-L1680) checks [B2](astra63_w20_spar2_voronoi_rj_bezout_and_41959_frontier.md#L80-L101) on exact data:
+The *R-J stage* *(private checker, omitted from this export)* checks [B2](astra63_w20_spar2_voronoi_rj_bezout_and_41959_frontier.md#L80-L101) on exact data:
 - **Determinant lemma.** $\beta_n^2=b^*(MM^*)^{-1}b=\det(MM^*+bb^*)/\det(MM^*)-1$ holds on 12 random exact jets, together with the minimal-norm solution.
 - **Closed forms.** Take $f=1-z/\rho$. The shared-zero data $(f,g,h)=(f,2f,1)$ give exactly $\beta_n^2=\sum_{i<n}(R_n/\rho)^{2i}/5$, for $\rho=2$ at $n=2,4,8,12,16$ and for $\rho=3$ at $n=3,5,7,9$. Without a shared zero, $(1-z/2,1+z/2,1)$ gives $\beta_n^2=1/2$ at the same $n$ as $\rho=2$. For $f=F$, $g=1+F$, $h=1$ the constant lift $A_n=-1$, $B_n=1$ gives $\beta_n^2\le2$.
 - **Numerics.** The normalized limit is $1/\rho$ for $\rho=3$ up to $n=4^{14}$, with decreasing error.
@@ -194,7 +194,7 @@ Nit N2 is in §8.
 
 ### 1.6 41959, the 15 exclusions and the edge theorem (VERIFIED; count completeness QUALIFIED)
 
-The [41959 stage](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L1683-L1780) confirms the field data:
+The *41959 stage* *(private checker, omitted from this export)* confirms the field data:
 - $h=x^5-x^4-18x^3-15x^2+13x+3$ is irreducible, with five real roots and $\operatorname{disc}h=41959^2$.
 - Frobenius types $(5)$ and $(1,1,3)$ occur, so the group is $A_5$.
 - $h\bmod41959$ is a cube times two simple linears, so inertia is $C_3$.
@@ -223,7 +223,7 @@ The [edge theorem](astra63_w20_artin_joint_zeros_zeta_vs_l5.md#L299-L325) re-der
 
 ### 1.7 Sol's two deductions (VERIFIED, one nit)
 
-**Covering law** ([spar3 §3](astra63_w20_spar3_df_m32_and_higher_weight_lifting.md#L169-L176), [Sol stage](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L1783-L2055)):
+**Covering law** ([spar3 §3](astra63_w20_spar3_df_m32_and_higher_weight_lifting.md#L169-L176), *Sol stage* *(private checker, omitted from this export)*):
 - **Lower side.** It is real duality ([§1](astra63_w20_spar3_df_m32_and_higher_weight_lifting.md#L11-L17)). Any $u\in\Lambda$ with $au=jr$ rescales to a feasible point, so $\Vert u\Vert_\infty\ge jh$, and integrality gives $\lceil h\rceil\le t$.
 - **Upper side.** For a real maximizer $x$ and $u_0\in\Lambda$ with $au_0=r$, the vector $y=ju_0-jhx$ satisfies $Cy=0$ and $ay=jr-jhD_f=0$. Because $C$ and $a$ are rational, $\ker C\cap\ker a=\operatorname{span}_{\mathbb R}\Lambda_0$. So subtracting a nearest point of $\Lambda_0$ costs at most $\rho=\operatorname{covrad}_\infty(\Lambda_0)$ **in that span**, and $\kappa_j\le jh+\rho$. Rank zero gives $\rho=0$ and $\kappa_j=jh$.
 - **Bounds on $\rho$.** The [gcd, determinant and rounding bounds](astra63_w20_spar3_df_m32_and_higher_weight_lifting.md#L178-L183) re-derive.
@@ -248,10 +248,10 @@ Evidence codes: E exact recomputation in the verifier, R replay of the authors' 
 
 | # | Claim | Source | Verdict | Evidence |
 |---|---|---|---|---|
-| 1-01 | All 16 Twin A scripts exit 0 with source and stdout SHA-256 equal to B0 | [B0](../persistent/twin_a_astra63_cleanroom/FINAL_REPORT.md#L7-L30) | VERIFIED | R |
-| 1-02 | Twin A quadratic decoder inverts lengths $2ek-\lceil2J/3\rceil$ on $0\le J\le e$, $3\nmid J$ | [B1](../persistent/twin_a_astra63_cleanroom/FINAL_REPORT.md#L32-L47) | VERIFIED | E (272 cases) |
-| 1-03 | Sharpness over $\pi^3=3$: lengths $2,2$ become $5$ versus $4$ | [B1](../persistent/twin_a_astra63_cleanroom/FINAL_REPORT.md#L32-L47) | VERIFIED | E (engine) |
-| 1-04 | Length theorem for arbitrary separated multi-tails | [B1](../persistent/twin_a_astra63_cleanroom/FINAL_REPORT.md#L32-L47) | QUALIFIED | read; R; single-orbit E |
+| 1-01 | All 16 Twin A scripts exit 0 with source and stdout SHA-256 equal to B0 | *B0* *(private archive)* | VERIFIED | R |
+| 1-02 | Twin A quadratic decoder inverts lengths $2ek-\lceil2J/3\rceil$ on $0\le J\le e$, $3\nmid J$ | *B1* *(private archive)* | VERIFIED | E (272 cases) |
+| 1-03 | Sharpness over $\pi^3=3$: lengths $2,2$ become $5$ versus $4$ | *B1* *(private archive)* | VERIFIED | E (engine) |
+| 1-04 | Length theorem for arbitrary separated multi-tails | *B1* *(private archive)* | QUALIFIED | read; R; single-orbit E |
 | 1-05 | Spectrum theorem (2) on the whole one-orbit class | [B1.1](astra63_w20_twofibre_cluster7_degree4_transport_and_rw.md#L19-L37) | QUALIFIED | read; E on 68/68 towers |
 | 1-06 | Fixed-centre quadratic decoder and degree-32 coarse inverse | [B1.1](astra63_w20_twofibre_cluster7_degree4_transport_and_rw.md#L19-L37) | VERIFIED | E (13,230 pairs each) |
 | 1-07 | Same-field pair: breaks $(1,10)$ and $(4,7)$ over $\mathbb Q_3(\rho)$ | [B1.5](astra63_w20_twofibre_cluster7_degree4_transport_and_rw.md#L102-L117) | VERIFIED | E (generator valuations) |
@@ -268,9 +268,9 @@ Evidence codes: E exact recomputation in the verifier, R replay of the authors' 
 | 1-18 | Transfer exponents $9/8,13/12,11/12,10/11,9/10,3/5$; ceilings $5/4$, $5/6$; $h$-fold bounds | [B3.3](astra63_w20_twofibre_cluster7_degree4_transport_and_rw.md#L302-L347) | VERIFIED | E |
 | 1-19 | Carbon's upgrade rejected: $9/8<5/4$ and $9/10>3/4$ | [B3.3](astra63_w20_twofibre_cluster7_degree4_transport_and_rw.md#L302-L347) | VERIFIED | E |
 | 1-20 | (23): $M_h\gg n^{3-2^{2-h}}$, joint $5/2$ unconditional | [B3.3](astra63_w20_twofibre_cluster7_degree4_transport_and_rw.md#L302-L347) | VERIFIED | E, P |
-| 1-21 | Frey: Eisenstein cube, $\Delta^*$, $c_4^*$, resultant $2^{232}3^{216}$, margin $1/4$ | [B5](../persistent/twin_a_astra63_cleanroom/FINAL_REPORT.md#L77-L89) | VERIFIED | E, R |
-| 1-22 | Bolza lattice $\mathcal O\cdot2\eta\oplus\mathcal O\cdot\sqrt2(x-1)\eta$ | [B2](../persistent/twin_a_astra63_cleanroom/FINAL_REPORT.md#L49-L55) | VERIFIED | E, P, R |
-| 1-23 | Scalar boundary obstruction: equal moduli, unequal energies | [B6](../persistent/twin_a_astra63_cleanroom/FINAL_REPORT.md#L105) | VERIFIED | E, R |
+| 1-21 | Frey: Eisenstein cube, $\Delta^*$, $c_4^*$, resultant $2^{232}3^{216}$, margin $1/4$ | *B5* *(private archive)* | VERIFIED | E, R |
+| 1-22 | Bolza lattice $\mathcal O\cdot2\eta\oplus\mathcal O\cdot\sqrt2(x-1)\eta$ | *B2* *(private archive)* | VERIFIED | E, P, R |
+| 1-23 | Scalar boundary obstruction: equal moduli, unequal energies | *B6* *(private archive)* | VERIFIED | E, R |
 
 ## 3. Block 2 ledger: Lane 1 `030196b` and `6665894` (21 claims)
 
@@ -313,7 +313,7 @@ Evidence codes: E exact recomputation in the verifier, R replay of the authors' 
 
 ## 5. Gate C strength ledger (six anchors)
 
-[Rules](../../STRENGTH_LEDGER.md#L5-L8) and [anchors](../../STRENGTH_LEDGER.md#L16-L23). **Zero of six anchors are closed.** The ledger itself marks all six OPEN as of `8d2fa7e`, and this agrees with the lanes' own verdicts ([Lane 3](astra63_w20_twofibre_cluster7_degree4_transport_and_rw.md#L397-L405), [Lane 1 `030196b`](astra63_w20_artin_joint_zeros_zeta_vs_l5.md#L345-L358), [Lane 1 `6665894`](astra63_w20_spar2_voronoi_rj_bezout_and_41959_frontier.md#L336-L341), [Twin A](../persistent/twin_a_astra63_cleanroom/FINAL_REPORT.md#L122-L133), [Sol](astra63_w20_spar3_df_m32_and_higher_weight_lifting.md#L433)).
+[Rules](../../STRENGTH_LEDGER.md#L5-L8) and [anchors](../../STRENGTH_LEDGER.md#L16-L23). **Zero of six anchors are closed.** The ledger itself marks all six OPEN as of `8d2fa7e`, and this agrees with the lanes' own verdicts ([Lane 3](astra63_w20_twofibre_cluster7_degree4_transport_and_rw.md#L397-L405), [Lane 1 `030196b`](astra63_w20_artin_joint_zeros_zeta_vs_l5.md#L345-L358), [Lane 1 `6665894`](astra63_w20_spar2_voronoi_rj_bezout_and_41959_frontier.md#L336-L341), *Twin A* *(private archive)*, [Sol](astra63_w20_spar3_df_m32_and_higher_weight_lifting.md#L433)).
 
 | Anchor | What the audited work gives (arrow) | Verdict |
 |---|---|---|
@@ -326,8 +326,8 @@ Evidence codes: E exact recomputation in the verifier, R replay of the authors' 
 
 ## 6. List A: uncertainties, scope limits and follow-ups
 
-1. **General length theorems (QUALIFIED 1-04, 1-05).** Twin A B1 for arbitrary separated tails and Lane 3's (2) on the whole one-orbit class were read, not re-derived. They agree with 68/68 engine towers. An engine run on random one-orbit towers with $e\ge12$ would strengthen this; [lattice stage](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L984-L1062).
-2. **Completeness of the zero counts (QUALIFIED 2-21).** The edge theorem needs it. Only Lane 1's argument-principle certificate establishes it; PARI confirms the on-line counts. An independent $N(T)$ computation would close it; [edge stage](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L1683-L1780).
+1. **General length theorems (QUALIFIED 1-04, 1-05).** Twin A B1 for arbitrary separated tails and Lane 3's (2) on the whole one-orbit class were read, not re-derived. They agree with 68/68 engine towers. An engine run on random one-orbit towers with $e\ge12$ would strengthen this; *lattice stage* *(private checker, omitted from this export)*.
+2. **Completeness of the zero counts (QUALIFIED 2-21).** The edge theorem needs it. Only Lane 1's argument-principle certificate establishes it; PARI confirms the on-line counts. An independent $N(T)$ computation would close it; *edge stage* *(private checker, omitted from this export)*.
 3. **Not audited here (outside the brief):**
    - the constants $C_0$, $C_1$ and the radical bound $(11/2)h(x)$ in Twin A B5 (only the degree count was checked);
    - the abc and Vojta budgets of Lane 3 B2.4;
@@ -335,7 +335,7 @@ Evidence codes: E exact recomputation in the verifier, R replay of the authors' 
    - spar3's analytic estimates (1)–(2) and its census.
 
    [Replay receipts](#9-verifier-replays-and-pari-cross-check)
-4. **Post-pin follow-ups.** These are Lane 3 rounds 2 and 3 (`28f9bbd`, `84e3290`), [Lane 1 sparring 3](astra63_w20_spar3_tilted_41959_weil_converse_and_rj_crossing.md#L3) (`62723c5`) and [Lane 2 sparring 4](astra63_w20_spar4_post_h4_projection_covrad_and_53130_w1.md#L247-L249) (`3a111eb`). They agree with this audit; none was audited. [Round 2 compatibility](astra63_w20_spar2_moduli_transport_and_rw_pluriforms.md#L264)
+4. **Post-pin follow-ups.** These are Lane 3 rounds 2 and 3 (`28f9bbd`, `84e3290`), [Lane 1 sparring 3](astra63_w20_spar3_tilted_41959_weil_converse_and_rj_crossing.md#L3) (`62723c5`) and *Lane 2 sparring 4* *(private archive)* (`3a111eb`). They agree with this audit; none was audited. [Round 2 compatibility](astra63_w20_spar2_moduli_transport_and_rw_pluriforms.md#L264)
 5. **Open global obstructions (unchanged):**
    - R-J at zero shift for the arithmetic pair;
    - Artin pair holomorphy;
@@ -347,29 +347,29 @@ Evidence codes: E exact recomputation in the verifier, R replay of the authors' 
 
 ## 7. List B: load-bearing claims certified by the second family
 
-1. **R-W pair.** Same field, breaks $(1,10)$ and $(4,7)$. The spectra agree at indices 1 and 2 and differ at 4, with Swan 26/38 and Artin 34/46. [Lattice stage](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L984-L1062)
-2. **Quartic decoder.** It is unique on the congruence class, the congruence is necessary, and degree 4 is minimal; Twin A's quadratic decoder is exact on its range. [Arithmetic stage](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L845-L981)
-3. **Degree-4 transport.** Minimal degree 4; the receiver (10) with $J(D)\sim E_1^2$; the increment bound independent of $h(P)$; the fixed-quartic ⇒ quintic absorption. [Degree-4 stage](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L1138-L1238)
-4. **Cluster 7.** The algebra and the exponents $9/8$, $9/10$ re-derive, so Carbon's upgrade is rejected; (23) holds unconditionally. [Cluster 7 stage](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L1241-L1289)
-5. **Twin A identities.** The Frey identity and resultant, the Bolza lattice and the boundary obstruction are exact. [Twin A stage](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L1292-L1389)
-6. **Order-20 inductions.** Both order-4 characters induce the irreducible faithful six. [Binary icosahedral stage](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L1392-L1479)
-7. **Virtual family.** All 30 printed bounds (15 at $\rho_1$, 15 at the endpoint) are exact floors, and the narrow FE-only rule is refuted. [Virtual stage](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L1482-L1637)
-8. **R-J.** The radius law, threshold, separation equivalence, generic shifts and Stirling neutrality re-derive. [R-J stage](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L1640-L1680)
-9. **41959 and the triplets.** The conductors and seven rows are exact, and independent PARI reproduces the 15 exclusions; the edge theorem holds given complete counts. [Edge stage](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L1683-L1780)
-10. **Sol.** The covering law, with covrad in the correct subspace, and the delocalization certificate with its two corollaries. [Sol stage](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L1783-L2055)
+1. **R-W pair.** Same field, breaks $(1,10)$ and $(4,7)$. The spectra agree at indices 1 and 2 and differ at 4, with Swan 26/38 and Artin 34/46. *Lattice stage* *(private checker, omitted from this export)*
+2. **Quartic decoder.** It is unique on the congruence class, the congruence is necessary, and degree 4 is minimal; Twin A's quadratic decoder is exact on its range. *Arithmetic stage* *(private checker, omitted from this export)*
+3. **Degree-4 transport.** Minimal degree 4; the receiver (10) with $J(D)\sim E_1^2$; the increment bound independent of $h(P)$; the fixed-quartic ⇒ quintic absorption. *Degree-4 stage* *(private checker, omitted from this export)*
+4. **Cluster 7.** The algebra and the exponents $9/8$, $9/10$ re-derive, so Carbon's upgrade is rejected; (23) holds unconditionally. *Cluster 7 stage* *(private checker, omitted from this export)*
+5. **Twin A identities.** The Frey identity and resultant, the Bolza lattice and the boundary obstruction are exact. *Twin A stage* *(private checker, omitted from this export)*
+6. **Order-20 inductions.** Both order-4 characters induce the irreducible faithful six. *Binary icosahedral stage* *(private checker, omitted from this export)*
+7. **Virtual family.** All 30 printed bounds (15 at $\rho_1$, 15 at the endpoint) are exact floors, and the narrow FE-only rule is refuted. *Virtual stage* *(private checker, omitted from this export)*
+8. **R-J.** The radius law, threshold, separation equivalence, generic shifts and Stirling neutrality re-derive. *R-J stage* *(private checker, omitted from this export)*
+9. **41959 and the triplets.** The conductors and seven rows are exact, and independent PARI reproduces the 15 exclusions; the edge theorem holds given complete counts. *Edge stage* *(private checker, omitted from this export)*
+10. **Sol.** The covering law, with covrad in the correct subspace, and the delocalization certificate with its two corollaries. *Sol stage* *(private checker, omitted from this export)*
 
 ## 8. Errata and nits
 
 No audited claim is false, so there are no errata. The nits below are non-blocking.
 - **N1 (Sol, [residual](astra63_w20_spar3_df_m32_and_higher_weight_lifting.md#L19-L24)).** For odd $M$ the support starts at $\lceil M/2\rceil=(M+1)/2$, so the factor $\sqrt{M/2}$ can be sharpened to $\sqrt{\lceil M/2\rceil}$. The stated bound remains correct, and §5's $L^2=(M/2)^{k-1}E^2/p^2$ is consistent with it.
 - **N2 (Lane 1, [necessity](astra63_w20_spar2_voronoi_rj_bezout_and_41959_frontier.md#L103-L113)).** The constant $1/(4\beta_n)$ silently uses $\vert z\vert/R_n\le\sqrt3/2$, so that $\sum_k\vert z/R_n\vert^{2k}\le4$. This holds for large $n$ because $r=n^{\epsilon/2}=o(R_n)$.
-- **N3 (Twin A, [B1](../persistent/twin_a_astra63_cleanroom/FINAL_REPORT.md#L43)).** Twin A states its decoder for $0\le J\le e$, and this audit checks exactly that range. Lane 3's class allows $J\le3e$, and there the range matters. At $J=3e-1$ the quadratic loss $\lceil2J/3\rceil$ reaches $2e$, so for $k\ge2$ the inputs $k,J=3e-1$ and $k-1,J=0$ give the same length $2e(k-1)$. This is a scope reminder, not an error.
+- **N3 (Twin A, *B1* *(private archive)*).** Twin A states its decoder for $0\le J\le e$, and this audit checks exactly that range. Lane 3's class allows $J\le3e$, and there the range matters. At $J=3e-1$ the quadratic loss $\lceil2J/3\rceil$ reaches $2e$, so for $k\ge2$ the inputs $k,J=3e-1$ and $k-1,J=0$ give the same length $2e(k-1)$. This is a scope reminder, not an error.
 
 ## 9. Verifier, replays and PARI cross-check
 
-Verifier [`opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py`](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py), SHA-256 `ef4aade19a3e315ae9a691eb3ae03ebdaafb5ed75f15739d9acbc35b74319643`, 2,186 lines.
+Verifier *private checker (omitted from this export)*, SHA-256 `ef4aade19a3e315ae9a691eb3ae03ebdaafb5ed75f15739d9acbc35b74319643`, 2,186 lines.
 - It passes all 13 stages with 56,146 checks in 36.7 s.
-- The same `--selftest` run then rejects 30/30 [mutation controls](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L2058-L2146). The whole run takes 39.9 s wall time with peak RSS about 99 MB.
+- The same `--selftest` run then rejects 30/30 *mutation controls* *(private checker, omitted from this export)*. The whole run takes 39.9 s wall time with peak RSS about 99 MB.
 
 | Stage | Checks | Seconds | Content |
 |---|---:|---:|---|
@@ -404,12 +404,12 @@ zp  = vector(5, j, lfun(1, rhos[j], 1));
 \\ counts: #lfunzeros(lfuncreate(f), 35)
 ```
 
-The fixtures enter the verifier as [`PARI_T`, `PARI_BPRIME_ABS`, `PARI_ZEROS` and `PARI_DISC`](../checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L1686-L1695).
+The fixtures enter the verifier as *`PARI_T`, `PARI_BPRIME_ABS`, `PARI_ZEROS` and `PARI_DISC`* *(private checker, omitted from this export)*.
 
 ## 10. Reproduction and deliverables
 
 ```sh
-uv run --offline --with sympy python3 -B attacks/checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py --selftest
+# The checker requires private inputs and is omitted from this export.
 ```
 
 `--json PATH` writes the receipt. `--no-replay` skips the 16 Twin A script replays.

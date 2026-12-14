@@ -6,9 +6,9 @@ Three P0 first messages are ready at research pin `9854b62144bcb2d032233ff0bdd33
 
 | Prompt and lane | UTF-8 bytes | Lines | SHA-256 of complete message |
 |---|---:|---:|---|
-| [W15R-6P1 · D · positivity and wild 7/8](web_ui_prompts/prompt_w15r_6p1_6pro_lane_d_positivity_and_wild78.md) | 10,833 | 79 | `7f680f45ef846db4799a4f1f6e8e720f39bdcc4dc9411a6380f68fba2247eada` |
-| [W15R-6P2 · C · class conservation and global Stepanov](web_ui_prompts/prompt_w15r_6p2_6pro_lane_c_class_conservation_and_global_stepanov.md) | 11,222 | 87 | `d96191f35cf196ef3b40374c3ce43f6d8d59b2b205efd34d7e5757f0a3e35c07` |
-| [W15R-6P3 · A · adelic valuation and elliptic benchmark](web_ui_prompts/prompt_w15r_6p3_6pro_lane_a_unified_adelic_pseudonorm_lean.md) | 22,179 | 260 | `d1cea47ae092ffe06cb55ca4b57377b00bdb39f914931c25354770d57a1e789f` |
+| *W15R-6P1 · D · positivity and wild 7/8* *(private archive)* | 10,833 | 79 | `7f680f45ef846db4799a4f1f6e8e720f39bdcc4dc9411a6380f68fba2247eada` |
+| *W15R-6P2 · C · class conservation and global Stepanov* *(private archive)* | 11,222 | 87 | `d96191f35cf196ef3b40374c3ce43f6d8d59b2b205efd34d7e5757f0a3e35c07` |
+| *W15R-6P3 · A · adelic valuation and elliptic benchmark* *(private archive)* | 22,179 | 260 | `d1cea47ae092ffe06cb55ca4b57377b00bdb39f914931c25354770d57a1e789f` |
 
 ## Source and mathematical scope
 

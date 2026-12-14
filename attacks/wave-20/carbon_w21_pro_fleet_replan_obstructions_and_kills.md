@@ -351,7 +351,7 @@ completion_record:
   do_not_redo: "IF a Wave-21 packet targets any KL-01..KL-12 item or omits its Cluster 1-11 inline anti-decoy paste-block THEN veto pre-dispatch; apply the 36 atomic <15 min IF -> THEN kill criteria on Astra first-pass triage."
   gate_c_delta: "0/6"
   research_leverage: "HIGH — eliminates >45% obsolete Wave-21 draft burn, unlocks immediate T+0h launch of 24 branch-invariant web slots without waiting on external Lean builds, and armors all 36 Branch-alpha/beta slots with inline decoy traps and <15m kill gates."
-  audit_needed: "Cross-check tri-family convergence with Fable 5.2 (conceptual architecture) and Astra 6.3 max (exact prompt packets and AWS OA-08 / OA-34 gate outcomes) before firing Wave-1 and Wave-2 salvos."
+  audit_needed: "Cross-check tri-family convergence with Fable 5.2 (conceptual architecture) and Astra (exact prompt packets and AWS OA-08 / OA-34 gate outcomes) before firing Wave-1 and Wave-2 salvos."
   next_attack: "Immediately gate and launch the 12 branch-invariant 5.6-Pro scouts (W21-56P-01..12) and 12 branch-invariant Wave-1 6 Pro slots (W21-6P-01..12) while AWS executes OA-34 ERHBridge.lean kernel verification and OA-08 degree-154 prescribed-cut computation to flip the Wave-2 alpha/beta switch."
   deliverables_sha256:
     report: "attacks/wave-20/carbon_w21_pro_fleet_replan_obstructions_and_kills.md 18ecd3eb784aa45daa111e81f039d15005b63dafc6c5c28ae9c6b938e054388c"

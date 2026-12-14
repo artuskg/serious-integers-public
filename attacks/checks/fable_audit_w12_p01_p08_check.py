@@ -196,8 +196,8 @@ def fr(q):
 # Stage custody
 # --------------------------------------------------------------------------
 ARCHIVE_SHA256 = "fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8"
-OUT_DIR = "attacks/wave-12/web_ui_outputs"
-PROMPT_DIR = "attacks/wave-12/web_ui_prompts"
+OUT_DIR = "attacks/wave-12/private-response-archive"
+PROMPT_DIR = "attacks/wave-12/private-prompt-archive"
 LEAN_DIR = "statements_only/statements_only"
 AUDITED = {
     "p01": ("prompt_w12_p01_response.md", 53209, "ca943bdbf34ba2c482e270c981758a3407a4c2058cbd90e0c9e7189c943520e9",

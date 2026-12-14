@@ -88,7 +88,7 @@ The following commands use the repository root, the pinned toolchain available t
 
 ```sh
 set -eu
-audit_root=$(mktemp -d /tmp/gateb5-replay.XXXXXXXX)
+audit_root=$(mktemp -d ./gateb5-replay.XXXXXXXX)
 report=attacks/wave-05/gateb_lean_audit_abc_classgroups_serre_astra.md
 module=DirectArrow_AbcFullChain_ClassGroups_Serre_PolyValues
 target=attacks/lean_direct/$module.lean

@@ -1,6 +1,6 @@
 # Gate-B Audit #32 · Module #95 passes · 95 of 95 pinned modules certified
 
-This is an independent cross-family audit by Opus 5.5 (max). It covers Astra's Wave 17 Module #95 and its author consumer at pin `a345d3fdd84c76b0f6ec8ef6885ffab22a9cb57a`, using Lean `4.34.1` and Mathlib `v4.34.1`. The audit made no commit. It modified, staged or removed no tracked file. It wrote three untracked files: this report, the check script [`opus55_gateb_audit32_m95_check.py`](../checks/opus55_gateb_audit32_m95_check.py) (SHA-256 `7c58e60c1baf7073f75b93058953ac3ec2575d37d222f474160e87d24be290d1`, 139,009 bytes, 2,365 lines) and one wiki inbox entry. All Lean work ran in temporary directories created by Python's `tempfile.TemporaryDirectory()` and in a scratch area outside the repository. Receipts were kept there.
+This is an independent cross-family audit by Opus. It covers Astra's Wave 17 Module #95 and its author consumer at pin `a345d3fdd84c76b0f6ec8ef6885ffab22a9cb57a`, using Lean `4.34.1` and Mathlib `v4.34.1`. The audit made no commit. It modified, staged or removed no tracked file. It wrote three untracked files: this report, the check script *private checker (omitted from this export)* (SHA-256 `7c58e60c1baf7073f75b93058953ac3ec2575d37d222f474160e87d24be290d1`, 139,009 bytes, 2,365 lines) and one wiki inbox entry. All Lean work ran in temporary directories created by Python's `tempfile.TemporaryDirectory()` and in a scratch area outside the repository. Receipts were kept there.
 
 ## 0. Verdicts
 
@@ -57,7 +57,7 @@ Passing #95 takes the certified inventory from 94/94 to **95/95** pinned modules
 
 ## 3. Gate A — custody
 
-Four snapshots were taken: `c1_before_lean` before the Lean work, `c2_before_write` before the deliverables were written, `c3_before_publish` before the inbox entry was drafted and `c4_before_submit` immediately before it was submitted. Two more were taken by the repository copy of the script: `c2r_repo_copy`, and `c3r_default_run` in the final default run, which also wrote the SymPy and spec receipts quoted in §16. Each one checked the same items, and each passed. A first `c3` attempt failed on the reference ledger, as explained below. [Custody stage](../checks/opus55_gateb_audit32_m95_check.py#L260)
+Four snapshots were taken: `c1_before_lean` before the Lean work, `c2_before_write` before the deliverables were written, `c3_before_publish` before the inbox entry was drafted and `c4_before_submit` immediately before it was submitted. Two more were taken by the repository copy of the script: `c2r_repo_copy`, and `c3r_default_run` in the final default run, which also wrote the SymPy and spec receipts quoted in §16. Each one checked the same items, and each passed. A first `c3` attempt failed on the reference ledger, as explained below. *Custody stage* *(private checker, omitted from this export)*
 
 - **TAR.** 346,624 bytes, SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8`. It has 41 regular members, all `.lean`, plus one directory entry. All 41 members equal their pinned blobs and their working-tree files (41/41 each). They total 314,896 bytes and 7,424 lines, with inventory digest `1ebeaff7def9bf84b9a34c2c96b91c24495a208fdb82042fd36c6a631174c336`.
 - **Brief digests.** Module #95, the consumer and the author report match the brief's byte counts and SHA-256 values and equal their pinned blobs. The toolkit (`ae19818b64fe91a69297708db2cb2073e14c59458e957aeb350b76271a923cc9`), `wiki/tools/validate_wiki.py`, `wiki/tools/submit_inbox.py` and the Audit #31 report also equal the pin.
@@ -67,7 +67,7 @@ Four snapshots were taken: `c1_before_lean` before the Lean work, `c2_before_wri
 
 ## 4. Gate B — the pinned toolkit, byte for byte
 
-The toolkit was taken from a `git archive` export of the pin and run unmodified: `init-statements` (12.13 s), then `verify-all` (642.635 s) on a staging copy of the pinned `attacks/lean_direct` blobs plus the consumer. Each row compiles the module, replays it with `leanchecker -v` and audits every stored declaration with `Lean.collectAxioms`. Each row also requires every imported archive placeholder to reach `sorryAx`. The toolkit's generated audit command uses `maxHeartbeats 0`; the template digest is `1de5019b960ac2e4410a22778d05ca1f01ca66d9203a34679e46c0c0a1f7621c`. The independent walker of §6 reran the same closures under a finite cap of 1,600,000. All 10 rows pass. [Toolkit stage](../checks/opus55_gateb_audit32_m95_check.py#L381)
+The toolkit was taken from a `git archive` export of the pin and run unmodified: `init-statements` (12.13 s), then `verify-all` (642.635 s) on a staging copy of the pinned `attacks/lean_direct` blobs plus the consumer. Each row compiles the module, replays it with `leanchecker -v` and audits every stored declaration with `Lean.collectAxioms`. Each row also requires every imported archive placeholder to reach `sorryAx`. The toolkit's generated audit command uses `maxHeartbeats 0`; the template digest is `1de5019b960ac2e4410a22778d05ca1f01ca66d9203a34679e46c0c0a1f7621c`. The independent walker of §6 reran the same closures under a finite cap of 1,600,000. All 10 rows pass. *Toolkit stage* *(private checker, omitted from this export)*
 
 | Module | Compile s | Replay s | Audit s | Stored declarations | Theorems | Controls | `.olean` SHA-256 (prefix) |
 |---|---:|---:|---:|---:|---:|---:|---|
@@ -86,7 +86,7 @@ All ten objects are byte-identical to the fresh rebuild of §5. The eight prereq
 
 ## 5. Gate B — independent clean-room rebuild
 
-The script rebuilds everything inside `tempfile.TemporaryDirectory()`. It unpacks the archive files from the TAR bytes and takes the local modules from the pinned blobs. It links only the eight official packages (Mathlib and its dependencies) from the toolchain cache; nothing local or archive-derived comes from the cache. [Fresh stage](../checks/opus55_gateb_audit32_m95_check.py#L494) · [Official packages](../checks/opus55_gateb_audit32_m95_check.py#L246)
+The script rebuilds everything inside `tempfile.TemporaryDirectory()`. It unpacks the archive files from the TAR bytes and takes the local modules from the pinned blobs. It links only the eight official packages (Mathlib and its dependencies) from the toolchain cache; nothing local or archive-derived comes from the cache. *Fresh stage* *(private checker, omitted from this export)* · *Official packages* *(private checker, omitted from this export)*
 
 - **Warning control.** A one-line file with an unused variable compiles with exit 0 and one warning plainly, and with exit 1 and one error under `-DwarningAsError=true`. The strict flag is therefore effective.
 - **Archives.** The eight archive files compile plainly with exit 0, each emitting exactly its one `sorry` warning.
@@ -96,7 +96,7 @@ The script rebuilds everything inside `tempfile.TemporaryDirectory()`. It unpack
 
 ## 6. Gate B — independent kernel walker
 
-The walker is a Lean program embedded in the script and written for this audit. It runs on the fresh objects and checks 23 conditions; an empty problem list is a pass. [Walker source](../checks/opus55_gateb_audit32_m95_check.py#L1529) · [Closure A edges](../checks/opus55_gateb_audit32_m95_check.py#L1564) · [Closure B edges](../checks/opus55_gateb_audit32_m95_check.py#L1567) · [The 23 conditions](../checks/opus55_gateb_audit32_m95_check.py#L675)
+The walker is a Lean program embedded in the script and written for this audit. It runs on the fresh objects and checks 23 conditions; an empty problem list is a pass. *Walker source* *(private checker, omitted from this export)* · *Closure A edges* *(private checker, omitted from this export)* · *Closure B edges* *(private checker, omitted from this export)* · *The 23 conditions* *(private checker, omitted from this export)*
 
 1. **Ownership.** The owned constants are read from the kernel map and must equal the module's header table, which must be self-consistent. #95 has 934 and the consumer 237, as the author reported.
 2. **Closures.** Closure A follows exactly `ConstantInfo.getUsedConstantsAsSet`, as the brief requires. Closure B is a superset: it also follows constructors, recursor rules and inductive families. Both are computed to a fixed point and must resolve every name. Both have 64,386 constants for #95 and 64,635 for the consumer.
@@ -111,13 +111,13 @@ The walker is a Lean program embedded in the script and written for this audit. 
 
 ### 6.1 Consumer restatements and coverage
 
-In consumer mode the walker matches each consumer theorem's type against the reference module's theorems. It finds 219 restatements of 218 distinct #95 theorems: 216 are alpha-equivalent and 3 are reducible-definitionally equal (`Frame.check_full_good_minor`, `Frame.check_tail_determinant` and `Frame.check_tail_valuation_bound`, stated in unfolded form). `Arch.arbitrary_measure_counterexample` is restated twice: by `check_arbitrary_measure_counterexample` and by the boundary theorem `unrestricted_product_fails`. [Coverage classifier](../checks/opus55_gateb_audit32_m95_check.py#L740)
+In consumer mode the walker matches each consumer theorem's type against the reference module's theorems. It finds 219 restatements of 218 distinct #95 theorems: 216 are alpha-equivalent and 3 are reducible-definitionally equal (`Frame.check_full_good_minor`, `Frame.check_tail_determinant` and `Frame.check_tail_valuation_bound`, stated in unfolded form). `Arch.arbitrary_measure_counterexample` is restated twice: by `check_arbitrary_measure_counterexample` and by the boundary theorem `unrestricted_product_fails`. *Coverage classifier* *(private checker, omitted from this export)*
 
 #95 has 263 kernel-public theorem constants. The source census has 218 public `theorem` declarations, and the consumer restates exactly those 218. The other 45 = 20 Prop structure fields + 23 generated lemmas (`mk.inj`, `mk.injEq`, `mk.sizeOf_spec`, `eq_def`, `congr_simp`) + 2 instances (`Arch.power_sfinite` and an anonymous local `CharZero` instance on Laurent series). The consumer's 232 public theorems are the 218 restatements plus the 14 boundary theorems. All of the author's figures (934/700/64,386; 237/235/64,635; 218 + 14) agree.
 
 ## 7. Positive and negative controls of the walker
 
-The same embedded walker ran on six modules written by the auditor. The clean module must pass, and every violation planted in a bad module must be detected. [Control modules](../checks/opus55_gateb_audit32_m95_check.py#L800) · [Controls stage](../checks/opus55_gateb_audit32_m95_check.py#L836)
+The same embedded walker ran on six modules written by the auditor. The clean module must pass, and every violation planted in a bad module must be detected. *Control modules* *(private checker, omitted from this export)* · *Controls stage* *(private checker, omitted from this export)*
 
 | Control | Planted | Detected |
 |---|---|---|
@@ -137,29 +137,29 @@ The first two control runs exposed these behaviours, and their receipts are kept
 
 ## 8. Auditor consumer `GateB32FreshM95`
 
-This consumer was written for this audit and is embedded in the script; its source SHA-256 is `53bb3f6bb755ea6b12a6b3825f0ec71901ab215d40f65adc5a15bd7d724b0344`. It imports #95, the author consumer and `Lean`. It compiled with `-DwarningAsError=true` against the fresh objects in 5.998 s, with exit 0, 0 warnings and 0 errors. Its object `4386177136ed6b06cf84c836bc466ea378f935d87818e1638b1379c58f0f650e` replays with `leanchecker -v` (3.885 s, exit 0). [Embedded source](../checks/opus55_gateb_audit32_m95_check.py#L1919)
+This consumer was written for this audit and is embedded in the script; its source SHA-256 is `53bb3f6bb755ea6b12a6b3825f0ec71901ab215d40f65adc5a15bd7d724b0344`. It imports #95, the author consumer and `Lean`. It compiled with `-DwarningAsError=true` against the fresh objects in 5.998 s, with exit 0, 0 warnings and 0 errors. Its object `4386177136ed6b06cf84c836bc466ea378f935d87818e1638b1379c58f0f650e` replays with `leanchecker -v` (3.885 s, exit 0). *Embedded source* *(private checker, omitted from this export)*
 
-- **30 literal-type gates.** Each gate prints `GATEB32-LITERAL-OK`. It succeeds only if the stored type of a #95 theorem equals the auditor's handwritten statement up to binder names, or failing that up to reducible-and-instance unfolding; the level reached is printed. All 30 match syntactically: 7 identical and 23 identical up to binder names, so none needs the fallback. The gated theorems are: `ordinary_le_logarithmic`, `canonicalValueMap_surjective`, `tame_equality`, `uniformizer_sandwich`, `archive_wedge`, `top_wedge_one_bit`, `Frame.determinant`, `Frame.ramp`, `Frame.defect_ramp`, `tensor_one_archive`, `sharp_divisor`, `power_scalar_exact`, `one_cost`, `power_cost`, `sharp_profile`, `exact_defect_ramp`, `stabilization_is_least`, `fivefold_integral_cut`, `sixfold_all_valuations`, `stabilized_exact`, `Arch.tensorization`, `iterated_tensorization`, `real_bounds`, `real_power_eq`, `arbitrary_measure_counterexample`, `Node.split_derivation`, `split_length`, `dualising_cokernel_length`, `nodeSum_single` and `four_lattice_exact`. [Gate on `stabilization_is_least`](../checks/opus55_gateb_audit32_m95_check.py#L2128)
+- **30 literal-type gates.** Each gate prints `GATEB32-LITERAL-OK`. It succeeds only if the stored type of a #95 theorem equals the auditor's handwritten statement up to binder names, or failing that up to reducible-and-instance unfolding; the level reached is printed. All 30 match syntactically: 7 identical and 23 identical up to binder names, so none needs the fallback. The gated theorems are: `ordinary_le_logarithmic`, `canonicalValueMap_surjective`, `tame_equality`, `uniformizer_sandwich`, `archive_wedge`, `top_wedge_one_bit`, `Frame.determinant`, `Frame.ramp`, `Frame.defect_ramp`, `tensor_one_archive`, `sharp_divisor`, `power_scalar_exact`, `one_cost`, `power_cost`, `sharp_profile`, `exact_defect_ramp`, `stabilization_is_least`, `fivefold_integral_cut`, `sixfold_all_valuations`, `stabilized_exact`, `Arch.tensorization`, `iterated_tensorization`, `real_bounds`, `real_power_eq`, `arbitrary_measure_counterexample`, `Node.split_derivation`, `split_length`, `dualising_cokernel_length`, `nodeSum_single` and `four_lattice_exact`. *Gate on `stabilization_is_least`* *(private checker, omitted from this export)*
 - **5 rejections** (`GATEB32-LITERAL-REJECT-OK`) show that the gate is not vacuous. It refuses each of these altered statements:
   - stabilization at 5 instead of 6;
   - the cut `15*k` instead of `16*k`;
   - `tensorization` without `[SFinite S.μ]`;
   - `nodeSum_single` without the uniqueness hypothesis `one`;
-  - `real_bounds` without the factor $2^{\max(1-q,0)}$. [Rejections](../checks/opus55_gateb_audit32_m95_check.py#L2321)
-- **Stored-proof scans.** 20 scans (`GATEB32-NO-STORED-PROOF-OK`) use `isDefEq` under `tryCatchRuntimeEx`. They find no stored declaration whose type is any archive `Statement` or its negation: 16 scans over all 934 declarations of #95, and 4 over all 237 of the consumer for `LangSilvermanConjecture` and `BogomolovMiyaokaYau`. Two positive scans (`GATEB32-STORED-PROOF-FOUND-OK`) find `stabilization_is_least` and `arbitrary_measure_counterexample` by type, so the scanner can see what it is looking for. [Scans](../checks/opus55_gateb_audit32_m95_check.py#L2296)
+  - `real_bounds` without the factor $2^{\max(1-q,0)}$. *Rejections* *(private checker, omitted from this export)*
+- **Stored-proof scans.** 20 scans (`GATEB32-NO-STORED-PROOF-OK`) use `isDefEq` under `tryCatchRuntimeEx`. They find no stored declaration whose type is any archive `Statement` or its negation: 16 scans over all 934 declarations of #95, and 4 over all 237 of the consumer for `LangSilvermanConjecture` and `BogomolovMiyaokaYau`. Two positive scans (`GATEB32-STORED-PROOF-FOUND-OK`) find `stabilization_is_least` and `arbitrary_measure_counterexample` by type, so the scanner can see what it is looking for. *Scans* *(private checker, omitted from this export)*
 - **Definitional checks (`rfl`).** These confirm the following definitions:
   - `Gamma`, `logarithmic`, `ordinary`, `Frame.jacobian`, `tensorLattice` and `fixedFieldCost`;
   - `dyadicTest (n+2)` and `dyadicTest 0 = False`, `costSet` and `defect`;
   - `curve = ⟨0,0,0,-1,0⟩`, `Arch.mass`, `Arch.J` and `(prod S T).μ = S.μ.prod T.μ`;
   - `Node.Ring = NodeRing` and `Node.relation`, together with `jacobianWith`.
-- **Threshold examples.** These are kernel-checked on both sides of each cut $(d,m,k)$: $(2,4,5)$, $(3,16,27)$, $(4,8,17)$, $(5,16,41)$, $(6,1,3)$ and $(9,2,9)$. Each $k-1$ is rejected. [Fivefold cut at degree 16](../checks/opus55_gateb_audit32_m95_check.py#L2174)
-- **Tensor degree one alone.** The new example `dyadicTest 5 1 3 ∧ ¬dyadicTest 5 1 2 ∧ dyadicTest 7 1 4 ∧ ¬dyadicTest 7 1 3` shows that tensor degree one sees only the integral cost; see §9.2. [Degree-one example](../checks/opus55_gateb_audit32_m95_check.py#L2183)
+- **Threshold examples.** These are kernel-checked on both sides of each cut $(d,m,k)$: $(2,4,5)$, $(3,16,27)$, $(4,8,17)$, $(5,16,41)$, $(6,1,3)$ and $(9,2,9)$. Each $k-1$ is rejected. *Fivefold cut at degree 16* *(private checker, omitted from this export)*
+- **Tensor degree one alone.** The new example `dyadicTest 5 1 3 ∧ ¬dyadicTest 5 1 2 ∧ dyadicTest 7 1 4 ∧ ¬dyadicTest 7 1 3` shows that tensor degree one sees only the integral cost; see §9.2. *Degree-one example* *(private checker, omitted from this export)*
 - **Further cost checks.** These cover:
   - $\mathrm{cost}(5)=41/16>5/2$ with $\mathrm{defect}(5)\ne0$;
   - $\mathrm{cost}(d)=d/2$ for $d\ge6$;
   - the sixfold place, which accepts $8\Omega_6$ and rejects $4\Omega_6$.
 - **Non-vacuity at $\mathbb Z_2$.** A dualising derivation on $uv=2^3$ has cokernel length 3, and `Coker (2^3)` has length 3.
-- **A concrete real form.** Neither #95 nor its consumer constructs any `RealForm`. The auditor's `gateb32RealForm` builds one on `atomSystem (Measure.dirac 0)`, using complex conjugation, the identity base map and `MeasurePreserving.id`, and applies `real_bounds` to it. The hypotheses of the real bound are therefore satisfiable. [Real form](../checks/opus55_gateb_audit32_m95_check.py#L2349)
+- **A concrete real form.** Neither #95 nor its consumer constructs any `RealForm`. The auditor's `gateb32RealForm` builds one on `atomSystem (Measure.dirac 0)`, using complex conjugation, the identity base map and `MeasurePreserving.id`, and applies `real_bounds` to it. The hypotheses of the real bound are therefore satisfiable. *Real form* *(private checker, omitted from this export)*
 
 ## 9. Specification audit
 
@@ -305,7 +305,7 @@ The relative slope assertion uses a component whose uniformizer comes from the b
 
 - **Counts.** The author's 934/700/64,386 for #95 and 237/235/64,635 for the consumer agree with the toolkit and with the independent walker. Both objects are byte-identical to the author's (`d57a1ebb…`, `00669063…`). The author's timings (52.075 s and 11.484 s compile) agree with the fresh strict compile to within 2%.
 - **Coverage.** "Restates all 218 named public theorems" holds at the source level. The kernel has 263 public theorem constants, and the 45 extra ones are explained in §6.1.
-- **Anchors.** The report has 57 relative links, 51 of them with line anchors. 49 land on Lean declarations; one lands on a Python `def` in the toolkit (L537, `audit_source`). One lands on a blank line: `STRENGTH_LEDGER.md#L13`, between the anchor heading (L12) and the anchor table (L14). That last one is a minor nit. [Spec stage](../checks/opus55_gateb_audit32_m95_check.py#L1162)
+- **Anchors.** The report has 57 relative links, 51 of them with line anchors. 49 land on Lean declarations; one lands on a Python `def` in the toolkit (L537, `audit_source`). One lands on a blank line: `STRENGTH_LEDGER.md#L13`, between the anchor heading (L12) and the anchor table (L14). That last one is a minor nit. *Spec stage* *(private checker, omitted from this export)*
 - **Lists.** List B's seven items and List A's five items are accurate descriptions of the stored theorems. §9 adds the sharpenings: List A #2 points 1–6, List A #5 points 1–3, and the Mathlib reading of List A #1.
 - **Protocol witnesses.** #93–#95 carry none of the protocol-named witnesses `exists_nontrivial_satisfier` and `exists_counterexample_without_key_hyp`; 14 of the 95 modules have them. Substantive non-vacuity witnesses exist instead:
   - `fivefold_scalar_cut` and `actual_sixfold_cut`;
@@ -393,21 +393,21 @@ The brief names `wiki/tools/publish_inbox.py` as the publisher. That file does n
 | `spec.json` | `62adea1b332f6ccc90f01e385df2c531fb95e924554df43c00c1434e3a520e0d` |
 | `sympy.json` | `3a69a614b8bfde9c74f9a26f0a856e3c4a4d2393090d2657d0ee46b883dfb5f9` |
 
-The embedded walker sources have SHA-256 `5b959598ec678b80863f19e394d43cd60c1da66e66f2880424e423fdf9a1ad38` for #95 and `38a99662fea3fd32d8411909f89efdc8a2f2a96357b7932880040a9788c949aa` for the consumer. The `receipts` stage re-reads every receipt and compares it with the figures quoted here. [Expected figures](../checks/opus55_gateb_audit32_m95_check.py#L1506) · [Receipts stage](../checks/opus55_gateb_audit32_m95_check.py#L1277)
+The embedded walker sources have SHA-256 `5b959598ec678b80863f19e394d43cd60c1da66e66f2880424e423fdf9a1ad38` for #95 and `38a99662fea3fd32d8411909f89efdc8a2f2a96357b7932880040a9788c949aa` for the consumer. The `receipts` stage re-reads every receipt and compares it with the figures quoted here. *Expected figures* *(private checker, omitted from this export)* · *Receipts stage* *(private checker, omitted from this export)*
 
-- **Privacy.** The brief's case-insensitive privacy grep returns 0 hits over this report, the script and the inbox entry. The script assembles its own pattern from fragments, so it does not match itself. [Deliverables stage](../checks/opus55_gateb_audit32_m95_check.py#L1350)
-- **H1.** No H1 holdout curve was evaluated, compared or written. The guard builds its spellings at run time from the pinned source line, prints only counts and finds 0 hits in every deliverable. Its positive control on the pinned source is non-zero. No H1 curve was displayed during this audit. Commit subjects and wiki lines that were displayed mention only the H1 score, not any curve. [H1 guard](../checks/opus55_gateb_audit32_m95_check.py#L1298)
+- **Privacy.** The brief's case-insensitive privacy grep returns 0 hits over this report, the script and the inbox entry. The script assembles its own pattern from fragments, so it does not match itself. *Deliverables stage* *(private checker, omitted from this export)*
+- **H1.** No H1 holdout curve was evaluated, compared or written. The guard builds its spellings at run time from the pinned source line, prints only counts and finds 0 hits in every deliverable. Its positive control on the pinned source is non-zero. No H1 curve was displayed during this audit. Commit subjects and wiki lines that were displayed mention only the H1 score, not any curve. *H1 guard* *(private checker, omitted from this export)*
 - **Repository state.** HEAD moved from the pin to `39e59bb3dd4b` (11 commits; 34 files added, 28 modified and 15 renamed, as in §3; none touches an audited input). The deliverables are untracked. No command named `rm` was used.
 
 ## 17. Reproduction
 
-From the repository root (`--work` names any empty scratch directory outside the repository):
+Original run (private inputs)
 
 ```sh
-python3 -B attacks/checks/opus55_gateb_audit32_m95_check.py --selftest
-python3 -B attacks/checks/opus55_gateb_audit32_m95_check.py --work "$WORK" --stage custody --stage toolkit --stage fresh
-python3 -B attacks/checks/opus55_gateb_audit32_m95_check.py --work "$WORK" --stage walker --stage controls --stage consumer
-uv run --offline --with sympy python3 -B attacks/checks/opus55_gateb_audit32_m95_check.py --work "$WORK"
+# The checker requires private inputs and is omitted from this export.
+
+
+
 ```
 
 With `--work`, `--selftest` also compiles and walks the six control modules; the audit ran it in a separate work directory (receipt `90353d53212e3dd3f20b1cfa03394f455f05e67d14a9c2c794a1ebc68a70fcd5`), so the quoted controls receipt was not overwritten. The last command runs the default stages: custody, SymPy, spec, receipts and deliverables. The `receipts` stage only passes on the auditor's receipts or on a run that reproduces their figures; timings will differ on another run.

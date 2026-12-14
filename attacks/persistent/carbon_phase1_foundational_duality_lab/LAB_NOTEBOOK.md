@@ -10,7 +10,7 @@
 - `[F]` Input theorem or verified datum from the Wave 20 tracked frontier (`d118193`, `5c23abe`, `b5a2279`, `2373279`, `e2d2144`, `54988fc`, `365199d`).
 - `[H]` Heuristic or Round 2 conjecture.
 
-**Operational guardrails observed.** Zero reads of `attacks/*/private-response-archive/`, `session_ledger*`, `attacks/h4_blind/`, `*.secret`, or blind clean-room directories. Zero `lean`/`lake`/`rm`/commit invocations. Zero local heavy CPU; all SymPy, PARI/GP, NumPy, SciPy, and `mpmath` runs executed exclusively on the authorized remote compute worker.
+**Operational guardrails observed.** Zero reads of `attacks/*/private-response-archive/`, `session_ledger*`, `private-archive`, `*.secret`, or blind clean-room directories. Zero `lean`/`lake`/`rm`/commit invocations. Zero local heavy CPU; all SymPy, PARI/GP, NumPy, SciPy, and `mpmath` runs executed exclusively on the authorized remote compute worker.
 
 ---
 

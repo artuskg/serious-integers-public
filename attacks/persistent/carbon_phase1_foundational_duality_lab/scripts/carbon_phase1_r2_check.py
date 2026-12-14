@@ -68,7 +68,7 @@ def locate_archive_tar(explicit_repo: str | None) -> Path:
     env_tar = os.environ.get("SI_STATEMENTS_TAR")
     if env_tar:
         candidates.append(Path(env_tar))
-    candidates.append(Path.home() / "si_repo" / "attacks" / "wave-15r" / "statements_only.tar")
+    candidates.append(Path.cwd() / "attacks" / "wave-15r" / "statements_only.tar")
     for cand in candidates:
         if cand.is_file():
             return cand

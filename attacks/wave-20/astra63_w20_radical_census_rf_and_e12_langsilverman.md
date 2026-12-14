@@ -14,7 +14,7 @@ Wave 20 · Lane 2 · 12 December 2026 · paper arguments and integer certificate
 | `0d94629e85b393e7431e94fbc30f856ea9bf2246` | [Ground height, 11–50 and 71–89](../wave-19/astra_w19_global_e6_faltings_and_nonlinear_artin.md#L11-L89) | `94196964efa0113e1f7323f27aac3d6be3d10bd9` |
 | `9e966fe6d35728efbdbe1f07b2d92709b70ebce7` | [Singleton reduction, 105–144](../wave-19/astra_w19_frontier15_mordell_langsilverman_and_d2.md#L105-L144) | `029ba05e7d69738428677d112d08a5f448345c8c` |
 
-[Strength ledger](../../STRENGTH_LEDGER.md#L1-L35) SHA-256 `36420b3d24bcfd028ea50267e024f90ef37bdf5857520259879ae7983a60eb3b`; [Twin A index, 23–25](../persistent/twin_a_astra63_cleanroom/MINING_INDEX.md#L23-L25) `abe585eccd7bd379acbe46897a7aa7563091b17f3ea91d221ca55d6384b88b63`. [Verifier](astra63_w20_radical_census_rf_and_e12_langsilverman_check.py).
+[Strength ledger](../../STRENGTH_LEDGER.md#L1-L35) SHA-256 `36420b3d24bcfd028ea50267e024f90ef37bdf5857520259879ae7983a60eb3b`; *Twin A index, 23–25* *(private archive)* `abe585eccd7bd379acbe46897a7aa7563091b17f3ea91d221ca55d6384b88b63`. [Verifier](astra63_w20_radical_census_rf_and_e12_langsilverman_check.py).
 
 ## 1. List B — radical order
 
@@ -198,7 +198,7 @@ Largest $c$: $121+255879=256000$, $R=4290$. The 1,350 sorted unordered `R,a,b,c`
 
 ### 2.1 Local and real audit
 
-Compare [Twin A B5](../persistent/twin_a_astra63_cleanroom/FINAL_REPORT.md#L77-L89), [residual as actually stated](../persistent/twin_a_astra63_cleanroom/FINAL_REPORT.md#L117-L120), [notebook 159–171](../persistent/twin_a_astra63_cleanroom/LAB_NOTEBOOK.md#L159-L171), [frey.py](../persistent/twin_a_astra63_cleanroom/scripts/frey.py#L7-L63), [anchors.py](../persistent/twin_a_astra63_cleanroom/scripts/anchors.py#L27-L38) and [collision.py](../persistent/twin_a_astra63_cleanroom/scripts/collision.py#L10-L30). Put
+Compare *Twin A B5* *(private archive)*, *residual as actually stated* *(private archive)*, *notebook 159–171* *(private archive)*, *frey.py* *(private archive)*, *anchors.py* *(private archive)* and *collision.py* *(private archive)*. Put
 
 $$
  b=v(u-v)(u-2v),\quad c_0=u(u-3v)(2u-3v),\quad Q=u^2-3uv+3v^2,

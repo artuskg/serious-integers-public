@@ -1,7 +1,7 @@
 # Gate-A v2 Hardened Cross-Family Specification Contracts (`W5-05`, `W5-07`, `W5-08`)
 
 - **Gate-A Design Author:** Carbon (`Gemini 4 Carbon`) — v2 Hardening Pass
-- **Red-Team Audit Addressed:** Astra `6.2 max` Cross-Family Red-Team Audit ([gateb_c3r_and_gatea_review_astra.md](../gateb_c3r_and_gatea_review_astra.md), commit `df16c9d`, 13 scratch modules / 71 adversarial proofs)
+- **Red-Team Audit Addressed:** Astra Cross-Family Red-Team Audit ([gateb_c3r_and_gatea_review_astra.md](../gateb_c3r_and_gatea_review_astra.md), commit `df16c9d`, 13 scratch modules / 71 adversarial proofs)
 - **Protocol:** 4-Layer Specification Integrity Protocol ([spec_integrity_checklist.md](../../../tools/spec_integrity_checklist.md))
 - **Target Prover Family:** `GPT-6-Pro` (Stage-B Wave 5 Breakthrough Slots `W5-05`, `W5-07`, `W5-08`)
 - **Pinned Verification Toolchain:** `Lean 4.34.1` (`commit 5045d0056413266e57c625dcd7c365b10e377c52`) + `Mathlib v4.34.1` (`commit d13f23b723b8a846827a245b89c10fc7d3f11612`) via *lean_4341_toolkit.py* *(private archive)* and `leanchecker -v`
@@ -28,7 +28,7 @@ All four original v1 files remain byte-for-byte untouched so every line referenc
 
 ---
 
-## 2. Complete Mapping of Astra `6.2 max`'s 13 Scratch Modules to v2 Closures & Regression Theorems
+## 2. Complete Mapping of Astra's 13 Scratch Modules to v2 Closures & Regression Theorems
 
 Every single one of the 13 scratch modules in [gateb_c3r_and_gatea_review_astra.md](../gateb_c3r_and_gatea_review_astra.md#L228-L1320) has been accounted for, with compiled kernel regression rejection theorems for every Gate-A exploit:
 

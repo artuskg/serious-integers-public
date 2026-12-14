@@ -50,7 +50,7 @@ The source base is `afb9997e9d7ec52b17a0af1fbd5b48b4b15a0e0d`. The TAR has 346,6
 | [kummer k3 curve floor and sharp abelian d0](astra_w19_kummer_k3_curve_floor_and_sharp_abelian_d0.md) | `51183642269829a3ff091903960215b356eda94b4d13299179fe74ba02bb56c2` |
 | [weil chatelet torsors and open endpoints](astra_w19_weil_chatelet_torsors_and_open_endpoints.md) | `03b6b33c0abd12c2fb0c932ba6da7381c1fd9382cc067fa0d8407d678ce3ea57` |
 | [z5 high quality abc congruence anatomy](astra_w19_z5_high_quality_abc_congruence_anatomy.md) | `be4bef5a1572669a133156b2726969a4952ec2fe0592179b8e7548e7788d1156` |
-| [blind four chasm benchmark](astra_w19_blind_four_chasm_benchmark.md) | `9b2c02a2d96582b4406372b0019290be701fff9ddf6e291488c2aef2ccef48a7` |
+| *blind four chasm benchmark* *(private archive)* | `9b2c02a2d96582b4406372b0019290be701fff9ddf6e291488c2aef2ccef48a7` |
 
 The earlier module source has SHA-256 `2cf347278db0342e8b327510b34f1fe1885f23e5b79427fff30b25fc0692879d`. Its imported object matches the replayed Module 95 digest `d57a1ebbc14c2b62e3b250de2b94101e52138710d6aaff2fc96ee7e6f71b109d`. The finite-group checker reproduced the complete subgroup tables, induction and infinite-tail checks in separate $A_5$ and binary-group runs. [Module 95 audit](../wave-17/astra_w17_m95_stabilization_valuegroup_archimedean_bmy_lean.md) · [Audit 32](../wave-17/opus55_gateb_audit32_m95.md)
 

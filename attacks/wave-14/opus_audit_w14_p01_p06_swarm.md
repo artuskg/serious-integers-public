@@ -2,7 +2,7 @@
 
 **Auditor:** Opus 5.5, independent cross-family mathematical, specification and computational auditor (`opus-w14-swarm-a`).
 **Audit pin:** `3cc066b08552bf5cc4bbd45bd9e70845c0efff7f`. At the last check HEAD was `9870f9a`, twelve commits later. Among the files this audit cites, those commits add one file, `attacks/wave-12/astra_w12_p1_sharp_mordell_to_abc_lean.md`, and edit `wiki/pages/10-verified-building-blocks.md`; the edits leave its B180 section unchanged. No input of the audit changed. The verifier binds by SHA-256 the seven archive files, the six prompts, the manifest and the eight pinned controls. All of them are byte-identical at the pin and in the working tree. The six responses are untracked files, bound in section 6.
-**Verifier:** [opus_audit_w14_p01_p06_check.py](../checks/opus_audit_w14_p01_p06_check.py)
+**Verifier:** *private checker (omitted from this export)*
 - SHA-256 `11a91daedbbe36e9b2105573797f68e503aabffd99656075a43340421a7a79e7`.
 - `111,780` B and `2,097` lines.
 - `176` `require` call sites, and no `assert`.
@@ -63,7 +63,7 @@ None of these covers P01–P06. The prompts already supply the curve and the odd
 - **The point $P=(-1,1)$.** $2P=(9/4,-21/8)$ and $4P=(12769/7056,900271/592704)$.
 - **Doubling bounds.** For $x\mapsto(X^2+2Z^2)^2/4XZ(X^2-2Z^2)$, both resultants are powers of 2 times $Z^{16}$ or $X^{16}$. A brute-force check over $|X|,Z\le40$ gives $\gcd\mid4$ and $M^4\le\max\le12M^4$.
 - **Canonical height.** $\hat h(P)\in[0.84306351722356727477,\ 0.96403854881443886631]$, and $(3/2)\,h_x(2^8P)/4^8=0.913056$ lies inside. *Witness* *(private archive)*
-- **Novelty.** The multiples of $P$ are pinned in a Wave 7 prompt ([line 22](../wave-07/web_ui_prompts/prompt_w7_04_6pro_genus1_isdisc_wieferich_and_cm_lift.md#L22)). The height interval and the $E_{11}$ height are not pinned.
+- **Novelty.** The multiples of $P$ are pinned in a Wave 7 prompt (*line 22* *(private archive)*). The height interval and the $E_{11}$ height are not pinned.
 
 **N4 · $\det G$ for the genus-two Jacobian $J$ of `277.a`.** **numerical**.
 - **The formula.** P02 proves $\operatorname{archSqNorm}(J)=M_0M_2-|M_1|^2$ and leaves the value `OPEN` (*formula* *(private archive)*).
@@ -220,7 +220,7 @@ Not new: P04 Part 1 is Module #88 (section 5). The virtual multiplicities $(2+8m
 
 ## 6. Verifier execution and receipts
 
-**Custody.** Every response, prompt, archive file, the manifest and every control below matches byte for byte. Each prompt digest appears in the [manifest](w14_56pro_swarm_manifest_astra.md). The [verifier](../checks/opus_audit_w14_p01_p06_check.py#L299-L330) also checks 67 archive anchors and 248 response anchors, one for each transcribed claim. P01–P04 record TAR SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8`; P05 and P06 do not state a TAR digest.
+**Custody.** Every response, prompt, archive file, the manifest and every control below matches byte for byte. Each prompt digest appears in the [manifest](w14_56pro_swarm_manifest_astra.md). The *verifier* *(private checker, omitted from this export)* also checks 67 archive anchors and 248 response anchors, one for each transcribed claim. P01–P04 record TAR SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8`; P05 and P06 do not state a TAR digest.
 
 | Input | Bytes | SHA-256 |
 |---|---:|---|
@@ -230,12 +230,12 @@ Not new: P04 Part 1 is Module #88 (section 5). The virtual multiplicities $(2+8m
 | *P04 response* *(private archive)* | 28,167 | `356e5fd8d0bd35840c5efcb2d6d580bebb05ca50269690c40902ad7c4e4ed4bf` |
 | *P05 response* *(private archive)* | 21,561 | `10d39c318d87960a30faf91dd88f749c1ed9b9cb1e7a2e181dcd93289c0ed35d` |
 | *P06 response* *(private archive)* | 27,872 | `055e8d99e6e282c1c0fb139f6eca8a8c1c0473767ceea88c8aaaef64e4e1e738` |
-| [P01 prompt](web_ui_prompts/prompt_w14_p01_56pro_genus_three_stable_model_and_pointed_forms.md) | 5,054 | `211a3c242470392f20c33a80a3dd27a6b4d059750081f815a0fe875c0deed23b` |
-| [P02 prompt](web_ui_prompts/prompt_w14_p02_56pro_top_form_multipliers_and_abelian_periods.md) | 5,107 | `c45b4476873141d88e63580fe33d61b66e6e29d715fe8d5d9b8e095e77263f05` |
-| [P03 prompt](web_ui_prompts/prompt_w14_p03_56pro_familywise_disc_psi_slopes_at_nodes.md) | 5,091 | `a13616f520b8cd99e9ebfc35a132f2d2f0a4bdc43dbab1a6099bc59e4afdb209` |
-| [P04 prompt](web_ui_prompts/prompt_w14_p04_56pro_common_denominator_log_forms_and_node_necks.md) | 5,022 | `024d8c38c0c3a4e53d31b095c8f0fe1fa44974d35c4d08fdbc03dfcc2930a87f` |
-| [P05 prompt](web_ui_prompts/prompt_w14_p05_56pro_artin_s4_and_two_icosahedral_fields.md) | 6,122 | `da2e73ae3ff103efd218b73d9c622795084a96705594e9726875cb2f0c8562cd` |
-| [P06 prompt](web_ui_prompts/prompt_w14_p06_56pro_dedekind_compositum_virtual_characters_and_zeros.md) | 4,152 | `bd1a9f0b01ed06f1e35d312ec9b69a885847e36e23bef255abca7cf025264a2a` |
+| *P01 prompt* *(private archive)* | 5,054 | `211a3c242470392f20c33a80a3dd27a6b4d059750081f815a0fe875c0deed23b` |
+| *P02 prompt* *(private archive)* | 5,107 | `c45b4476873141d88e63580fe33d61b66e6e29d715fe8d5d9b8e095e77263f05` |
+| *P03 prompt* *(private archive)* | 5,091 | `a13616f520b8cd99e9ebfc35a132f2d2f0a4bdc43dbab1a6099bc59e4afdb209` |
+| *P04 prompt* *(private archive)* | 5,022 | `024d8c38c0c3a4e53d31b095c8f0fe1fa44974d35c4d08fdbc03dfcc2930a87f` |
+| *P05 prompt* *(private archive)* | 6,122 | `da2e73ae3ff103efd218b73d9c622795084a96705594e9726875cb2f0c8562cd` |
+| *P06 prompt* *(private archive)* | 4,152 | `bd1a9f0b01ed06f1e35d312ec9b69a885847e36e23bef255abca7cf025264a2a` |
 | [Manifest](w14_56pro_swarm_manifest_astra.md) | 25,275 | `1e5f1e8c96c024312fea99bc49fdf1179b4c078e596dfb9b2a8a8e0132c06e93` |
 | `BogomolovMiyaokaYau.lean` | 15,849 | `260297afd961e25a20b88d8ee1854883ba8a14603b644ff5f20339c8d7ba1f70` |
 | `SharpMordellConjecture.lean` | 38,340 | `2b81a4347503fd0e9083b6356b85c414acc34b54995a08212b87ced7f29d9283` |
@@ -245,7 +245,7 @@ Not new: P04 Part 1 is Module #88 (section 5). The virtual multiplicities $(2+8m
 | `DedekindConjecture.lean` | 848 | `80db17aecf9496427e1672ecf6c01e87902702bce0fa041bde4010b33d59dfd4` |
 | `BombieriLangHeights.lean` | 19,290 | `4d776d2ffe2acb5f7814491a84ed637f51b184c8d282365ca35504c0d821d61d` |
 
-The eight pinned controls are listed with sizes and SHA-256 at [`CONTROLS`](../checks/opus_audit_w14_p01_p06_check.py#L118-L127).
+The eight pinned controls are listed with sizes and SHA-256 at *`CONTROLS`* *(private checker, omitted from this export)*.
 
 **Session ledger (UTC, 2026-12-11).** The ledger records when each probe was sent and collected. The duration column is the recorded response time. Account identifiers and conversation identifiers are omitted.
 
@@ -262,7 +262,7 @@ The eight pinned controls are listed with sizes and SHA-256 at [`CONTROLS`](../c
 
 | Command | Result | Wall |
 |---|---|---:|
-| `attacks/checks/opus_audit_w14_p01_p06_check.py` | 8 stages PASS, 669 checks. Stage times: custody 0.01 s, P01 0.89 s, P02 1.57 s, P03 0.18 s, P04 0.13 s, P05 0.03 s, P06 0.02 s, hygiene 0.00 s | 2.83 s |
+| the private checker (omitted from this export) | 8 stages PASS, 669 checks. Stage times: custody 0.01 s, P01 0.89 s, P02 1.57 s, P03 0.18 s, P04 0.13 s, P05 0.03 s, P06 0.02 s, hygiene 0.00 s | 2.83 s |
 | `… --selftest` | PASS; 27 of 27 mutation controls detected | 3.02 s |
 | `… --stage p05 --stage p06 --checkpoint <temp>` then `--resume` with `p04` added | P05 and P06 resumed, P04 executed | 0.25 s + 0.17 s |
 

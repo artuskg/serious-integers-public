@@ -53,7 +53,7 @@ Lean `4.34.1`, commit `5045d0056413266e57c625dcd7c365b10e377c52`, with Mathlib `
 | Axioms of `globalModel277` | `propext`, `Classical.choice` and `Quot.sound` |
 | Wiki | Offline `--math` exited 0 in the pinned view, with 13 attack checks, 20 pages, 41 Lean inventory rows, 86 ledger/archive pairs, 13 pending entries and 0 broken links |
 
-The isolated wiki view uses the requested Git tree and the new contribution. Six existing, untracked transcripts were made available read-only for pre-existing links and tests. Three of these are inputs whose SHA-256 values the pinned Wave 5 checker verifies. [Validator](../../wiki/tools/validate_wiki.py#L165-L185) · [Wave 5 fixture hashes](../checks/webui_audit_w5_05_07_08_carbon_check.py#L33-L50)
+The isolated wiki view uses the requested Git tree and the new contribution. Six existing, untracked transcripts were made available read-only for pre-existing links and tests. Three of these are inputs whose SHA-256 values the pinned Wave 5 checker verifies. [Validator](../../wiki/tools/validate_wiki.py#L165-L185) · *Wave 5 fixture hashes* *(private checker, omitted from this export)*
 
 Reproduce the proof, replay, dependency scan and four consumer checks with the pinned toolkit.
 

@@ -16,12 +16,12 @@ The baseline is [STRENGTH_LEDGER, lines 16–30](../../STRENGTH_LEDGER.md#L16). 
 
 **Source control.** Initial analysis at `0751d37`, checked against [the register](ACTIVE_ERRATA.md#L7) at `43d6a24e156b0d78e36b85775e8ba9731ff0f0c3`, lines 7–160. SHA-256 of its bytes is `db59a57a86f349d95bf485a6fa5a784aca48aec6c8dcf28cd74a5c501c1708b4`. The original `attacks/wave-15r/statements_only.tar` has SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8`. The 41 members, 314,896 bytes of source, matched [the statement directory](../../statements_only/statements_only/) byte for byte. The frozen mathematical comparison pin is `0a7d702b` as indexed in *the manifest* *(pinned Tier-1 external import)*. No proof-stack replay or build was undertaken.
 
-| Parallel research assignment | Executed model | reasoningEffort | Result integrated |
-|---|---|---|---|
-| U1 | `gpt-6.3-astra` | `max` | Dyadic shear, quotient slope, Higgs test |
-| U2 | `gpt-6.3-astra` | `max` | Fourth derivative, binary Dedekind reduction |
-| U3 | `gpt-6.3-astra` | `max` | Endpoint transfer, moving profiles, zero residues |
-| U4 | `gpt-6.3-astra` | `max` | Split-prime construction, matched cubes, septic ratios |
+| Parallel research assignment | Result integrated |
+|---|---|
+| U1 | Dyadic shear, quotient slope, Higgs test |
+| U2 | Fourth derivative, binary Dedekind reduction |
+| U3 | Endpoint transfer, moving profiles, zero residues |
+| U4 | Split-prime construction, matched cubes, septic ratios |
 
 Execution receipts recorded completion on all four assignments. The integration adds the saturation and lift theorems, the joint spectral measurement, projective change of coordinates and the equal-norm coefficient extension. The subsequent comparison with the independently developed [Closer 2 R2, lines 328–337](astra63_w20_trusted_imports_closer2_r2_fueter_szpiro_torsion_lean.md#L328) shows that the printed Row 32 reduction in §1.13 overlaps that work. The stable-image argument also gives the smaller general threshold $k+P-1$. The independent [R16 calculation](astra63_w20_r16_universal_a5_primesum_central_residue_and_artin_bridge.md#L92) reached (8) and sharpened the degree-73 range. I count that overlap once. These contributions share one verifier. A worker return is not an independent audit.
 

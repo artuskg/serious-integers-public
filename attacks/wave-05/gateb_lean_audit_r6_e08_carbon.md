@@ -1,6 +1,6 @@
 # Cross-Family Gate-B Lean `4.34.1` Audit #7: `R6` (`ArtinHolomorphy → DedekindConjecture`) and `E08-Joint` (`BombieriLangHeights ∧ BombieriLangConjecture → BombieriLangHypersurface`)
 
-**Both `R6` and `E08-Joint` PASS Gate-B verification and qualify for `[lean-direct]` at pinned commit `ee5d076` (`ee5d076679966c39a0e942ae2dcc69b816515306`).** Across all three compiled modules (`DirectArrow_Artin_Dedekind`, `DirectArrow_BombieriLang_Hyperedge_v2`, and `DirectArrow_BombieriLang_Hyperedge_Complete`), unchanged Lean `4.34.1` compilation exited `0` with `0` errors, independent kernel replay via `leanchecker -v` exited `0` on every `.olean`, and an exhaustive `Lean.collectAxioms` + transitive `ConstantInfo.getUsedConstantsAsSet` scan across all **409** stored declarations (`165` authored theorems, `177` generated theorem constants, `64` definitions, `3` inductive/constructor/recursor constants) found **`0` `sorryAx`, `0` custom axioms, and `0` dependencies on archived `*.statement` placeholders**, while all **5** archived `*.statement` positive controls and **5** contaminated scratch positive controls reported `sorryAx`. [Specification protocol](../../tools/spec_integrity_checklist.md#L20-L40) · [R6 Turn-2 lock](web_ui_prompts/prompt_w5_01_turn2_offline_lean.md#L22-L26) · [E08-Joint lock](web_ui_prompts/prompt_w5_04_6pro_bombieri_hyperedge_direct_lean.md#L14-L26)
+**Both `R6` and `E08-Joint` PASS Gate-B verification and qualify for `[lean-direct]` at pinned commit `ee5d076` (`ee5d076679966c39a0e942ae2dcc69b816515306`).** Across all three compiled modules (`DirectArrow_Artin_Dedekind`, `DirectArrow_BombieriLang_Hyperedge_v2`, and `DirectArrow_BombieriLang_Hyperedge_Complete`), unchanged Lean `4.34.1` compilation exited `0` with `0` errors, independent kernel replay via `leanchecker -v` exited `0` on every `.olean`, and an exhaustive `Lean.collectAxioms` + transitive `ConstantInfo.getUsedConstantsAsSet` scan across all **409** stored declarations (`165` authored theorems, `177` generated theorem constants, `64` definitions, `3` inductive/constructor/recursor constants) found **`0` `sorryAx`, `0` custom axioms, and `0` dependencies on archived `*.statement` placeholders**, while all **5** archived `*.statement` positive controls and **5** contaminated scratch positive controls reported `sorryAx`. [Specification protocol](../../tools/spec_integrity_checklist.md#L20-L40) · *R6 Turn-2 lock* *(private archive)* · *E08-Joint lock* *(private archive)*
 
 | Target | Audited module(s) | Gate-B verdict | `[lean-direct]` eligibility & exact scope |
 | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ Pre-audit and post-audit SHA-256 digests matched byte-for-byte across all target
 
 ## 2. Full Stored-Declaration `Lean.collectAxioms` Audit & Positive Controls
 
-An independent Lean metaprogramming probe (`/tmp/gateb_audit7_probes/FullEnvAxiomAudit.lean`, SHA-256 `2f395d4cf6ad764f03e1de0b5f142084e32359473998a46e3ae5b9aca14a8d8d`) loaded the compiled environment, enumerated `env.header.moduleData[idx].constNames` and `env.header.moduleData[idx].constants` for all three modules, verified `constNames == constants.map (·.name)` (`extraCodegenNames = []`), ran `Lean.collectAxioms` on **every** stored declaration (public, `private`, and compiler-generated internal helpers), checked for any `.axiomInfo` declarations, and traversed the full `ConstantInfo.getUsedConstantsAsSet` dependency graph across all candidate and `statements_only` modules against the five forbidden `*.statement` endpoints.
+An independent Lean metaprogramming probe (`./gateb_audit7_probes/FullEnvAxiomAudit.lean`, SHA-256 `2f395d4cf6ad764f03e1de0b5f142084e32359473998a46e3ae5b9aca14a8d8d`) loaded the compiled environment, enumerated `env.header.moduleData[idx].constNames` and `env.header.moduleData[idx].constants` for all three modules, verified `constNames == constants.map (·.name)` (`extraCodegenNames = []`), ran `Lean.collectAxioms` on **every** stored declaration (public, `private`, and compiler-generated internal helpers), checked for any `.axiomInfo` declarations, and traversed the full `ConstantInfo.getUsedConstantsAsSet` dependency graph across all candidate and `statements_only` modules against the five forbidden `*.statement` endpoints.
 
 | Module | Authored theorems (public + private) | Generated `thmInfo` constants | Total stored `thmInfo` | Stored `defnInfo` | Other stored (`induct`/`ctor`/`rec`) | Total stored constants audited | Nonstandard axioms / `sorryAx` / `*.statement` deps |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
@@ -81,7 +81,7 @@ An independent Lean metaprogramming probe (`/tmp/gateb_audit7_probes/FullEnvAxio
 
 ### 3.1 Independent Exact-Type Verification
 
-An isolated probe (`/tmp/gateb_audit7_probes/Probe_R6_ExactType_And_Vacuity.lean`, SHA-256 `0a40b5e2def944badcc3c276bf311f06209fe009f4029b956eef432b02029511`) importing only `ArtinHolomorphy`, `DedekindConjecture`, and `DirectArrow_Artin_Dedekind` (plus `Lean` for kernel `Expr` inspection) verified both definitional type-checking and exact syntactic kernel `Expr == Expr` equality with `levelParams = []` on all three locked theorems, and unfolded `ArtinHolomorphy.Statement` and `DedekindConjecture.Statement` to their full quantified definitions by `rfl`.
+An isolated probe (`./gateb_audit7_probes/Probe_R6_ExactType_And_Vacuity.lean`, SHA-256 `0a40b5e2def944badcc3c276bf311f06209fe009f4029b956eef432b02029511`) importing only `ArtinHolomorphy`, `DedekindConjecture`, and `DirectArrow_Artin_Dedekind` (plus `Lean` for kernel `Expr` inspection) verified both definitional type-checking and exact syntactic kernel `Expr == Expr` equality with `levelParams = []` on all three locked theorems, and unfolded `ArtinHolomorphy.Statement` and `DedekindConjecture.Statement` to their full quantified definitions by `rfl`.
 
 | Locked theorem | Exact kernel type (`levelParams = []`, `syntacticExprEq = true`) | Source lines |
 | --- | --- | --- |
@@ -89,7 +89,7 @@ An isolated probe (`/tmp/gateb_audit7_probes/Probe_R6_ExactType_And_Vacuity.lean
 | `artinHolomorphy_implies_dedekindCompositum` | `ArtinHolomorphy.Statement → DedekindConjecture.Compositum` | [L1168–L1213](../lean_direct/DirectArrow_Artin_Dedekind.lean#L1168-L1213) |
 | `artinHolomorphy_implies_dedekindConjecture` | `ArtinHolomorphy.Statement → DedekindConjecture.Statement` | [L1215–L1217](../lean_direct/DirectArrow_Artin_Dedekind.lean#L1215-L1217) |
 
-- **Identifier check:** Turn 1's draft prompt wrote `artinHolomorphy_implies_dedekind`, which Turn 2's locked offline prompt updated to `artinHolomorphy_implies_dedekindConjecture` ([prompt_w5_01_turn2_offline_lean.md](web_ui_prompts/prompt_w5_01_turn2_offline_lean.md#L23-L25)). The file implements the exact Turn-2 locked identifier and exact archive type `ArtinHolomorphy.Statement → DedekindConjecture.Statement`.
+- **Identifier check:** Turn 1's draft prompt wrote `artinHolomorphy_implies_dedekind`, which Turn 2's locked offline prompt updated to `artinHolomorphy_implies_dedekindConjecture` (*prompt_w5_01_turn2_offline_lean.md* *(private archive)*). The file implements the exact Turn-2 locked identifier and exact archive type `ArtinHolomorphy.Statement → DedekindConjecture.Statement`.
 - **Module-system compatibility:** `ArtinHolomorphy.lean` uses Lean 4's `module` / `public import` / `@[expose] public section` header ([ArtinHolomorphy.lean](../../statements_only/statements_only/ArtinHolomorphy.lean#L1-L15)), while `DedekindConjecture.lean` uses `import Mathlib`. Importing both directly in `DirectArrow_Artin_Dedekind.lean` elaborates and replays cleanly in `leanchecker -v` with zero visibility leakage or `sorryAx` contamination.
 
 ### 3.2 Line-by-Line Mathematical & Anti-Vacuity Audit
@@ -134,7 +134,7 @@ An isolated probe (`/tmp/gateb_audit7_probes/Probe_R6_ExactType_And_Vacuity.lean
 
 ### 4.1 Independent Exact-Type Verification (All 5 Locked W5-04 Signatures)
 
-An isolated probe (`/tmp/gateb_audit7_probes/Probe_E08_ExactType_And_Vacuity.lean`, SHA-256 `43afff0dee7f2f5e435d4aa40b9741ccc3722082057b6f9b60c0a9715e6fccfc`) importing only `BombieriLangHeights`, `BombieriLangConjecture`, `BombieriLangHypersurface`, and `DirectArrow_BombieriLang_Hyperedge_Complete` (plus `Lean` for kernel `Expr` inspection) verified both definitional type-checking and exact syntactic `ConstantInfo.type == expectedExpr` equality (`levelParams = []`) on all five locked W5-04 target theorems.
+An isolated probe (`./gateb_audit7_probes/Probe_E08_ExactType_And_Vacuity.lean`, SHA-256 `43afff0dee7f2f5e435d4aa40b9741ccc3722082057b6f9b60c0a9715e6fccfc`) importing only `BombieriLangHeights`, `BombieriLangConjecture`, `BombieriLangHypersurface`, and `DirectArrow_BombieriLang_Hyperedge_Complete` (plus `Lean` for kernel `Expr` inspection) verified both definitional type-checking and exact syntactic `ConstantInfo.type == expectedExpr` equality (`levelParams = []`) on all five locked W5-04 target theorems.
 
 | # | Locked exported theorem | Exact kernel type (`levelParams = []`, `syntacticExprEq = true`) | Source lines |
 | --- | --- | --- | --- |
@@ -144,7 +144,7 @@ An isolated probe (`/tmp/gateb_audit7_probes/Probe_E08_ExactType_And_Vacuity.lea
 | 4 | `bombieriLangConjecture_implies_withForms` | `BombieriLangConjecture.Statement → BombieriLangHypersurface.WithForms` | [L899–L917](../lean_direct/DirectArrow_BombieriLang_Hyperedge_Complete.lean#L899-L917) |
 | 5 | `bombieriLang_joint_implies_hypersurface` | `BombieriLangHeights.Statement → BombieriLangConjecture.Statement → BombieriLangHypersurface.Statement` | [L931–L938](../lean_direct/DirectArrow_BombieriLang_Hyperedge_Complete.lean#L931-L938) |
 
-- **Clarification of the audit brief's single-arrow phrasing:** As documented in [prompt_w5_04_6pro_bombieri_hyperedge_direct_lean.md](web_ui_prompts/prompt_w5_04_6pro_bombieri_hyperedge_direct_lean.md#L14-L26) and [prompt_w5_04_turn2_offline_lean.md](web_ui_prompts/prompt_w5_04_turn2_offline_lean.md#L15-L20), `E08-Joint` (`B72`) is the **two-source hyperedge** `(BombieriLangHeights.Statement ∧ BombieriLangConjecture.Statement) → BombieriLangHypersurface.Statement` (curried in Signature #5 as `BombieriLangHeights.Statement → BombieriLangConjecture.Statement → BombieriLangHypersurface.Statement`). Neither `BombieriLangHeights.Statement → BombieriLangConjecture.Statement` nor `BombieriLangConjecture.Statement → BombieriLangHypersurface.Statement` is a single-source theorem of this module: `BombieriLangHypersurface.Statement` splits as `WithForms ∧ FromEquations ∧ SizedDataExist` ([BombieriLangHypersurface.lean](../../statements_only/statements_only/BombieriLangHypersurface.lean#L184-L190)), where `WithForms` (`OneHypersurface (ack 17 (· + 5))`) comes from `BombieriLangConjecture.Statement` (Signature #4), `FromEquations` (`GeneralOver (ack 19 (· + 6)) ∧ OneHypersurfaceOver (ack 19 (· + 6))`) comes from `BombieriLangHeights.Statement` (Signatures #2 & #3), and `SizedDataExist` is proved unconditionally in ZFC (Signature #1).
+- **Clarification of the audit brief's single-arrow phrasing:** As documented in *prompt_w5_04_6pro_bombieri_hyperedge_direct_lean.md* *(private archive)* and *prompt_w5_04_turn2_offline_lean.md* *(private archive)*, `E08-Joint` (`B72`) is the **two-source hyperedge** `(BombieriLangHeights.Statement ∧ BombieriLangConjecture.Statement) → BombieriLangHypersurface.Statement` (curried in Signature #5 as `BombieriLangHeights.Statement → BombieriLangConjecture.Statement → BombieriLangHypersurface.Statement`). Neither `BombieriLangHeights.Statement → BombieriLangConjecture.Statement` nor `BombieriLangConjecture.Statement → BombieriLangHypersurface.Statement` is a single-source theorem of this module: `BombieriLangHypersurface.Statement` splits as `WithForms ∧ FromEquations ∧ SizedDataExist` ([BombieriLangHypersurface.lean](../../statements_only/statements_only/BombieriLangHypersurface.lean#L184-L190)), where `WithForms` (`OneHypersurface (ack 17 (· + 5))`) comes from `BombieriLangConjecture.Statement` (Signature #4), `FromEquations` (`GeneralOver (ack 19 (· + 6)) ∧ OneHypersurfaceOver (ack 19 (· + 6))`) comes from `BombieriLangHeights.Statement` (Signatures #2 & #3), and `SizedDataExist` is proved unconditionally in ZFC (Signature #1).
 
 ### 4.2 Line-by-Line Mathematical & Anti-Vacuity Audit
 
@@ -199,24 +199,24 @@ export PATH="$(dirname "$LEAN4341_BIN"):$PATH"
 
 # 1. Compile R6 unchanged and replay in leanchecker -v
 python3 tools/lean_4341_toolkit.py compile attacks/lean_direct/DirectArrow_Artin_Dedekind.lean \
-  --out-dir /tmp/gateb_audit7_r6 --timeout 240
-LEAN_PATH="/tmp/gateb_audit7_r6/lib:$LEAN4341_WORK_DIR/lib:$LEAN4341_WORK_DIR/pinned-deps" \
+  --out-dir ./gateb_audit7_r6 --timeout 240
+LEAN_PATH="./gateb_audit7_r6/lib:$LEAN4341_WORK_DIR/lib:$LEAN4341_WORK_DIR/pinned-deps" \
   leanchecker -v DirectArrow_Artin_Dedekind
 
 # 2. Compile E08-Joint two-file DAG (v2 -> Complete) unchanged and replay both in leanchecker -v
 python3 tools/lean_4341_toolkit.py compile attacks/lean_direct/DirectArrow_BombieriLang_Hyperedge_v2.lean \
-  --out-dir /tmp/gateb_audit7_e08 --timeout 240
+  --out-dir ./gateb_audit7_e08 --timeout 240
 python3 tools/lean_4341_toolkit.py compile attacks/lean_direct/DirectArrow_BombieriLang_Hyperedge_Complete.lean \
-  --out-dir /tmp/gateb_audit7_e08 --timeout 240
-LEAN_PATH="/tmp/gateb_audit7_e08/lib:$LEAN4341_WORK_DIR/lib:$LEAN4341_WORK_DIR/pinned-deps" \
+  --out-dir ./gateb_audit7_e08 --timeout 240
+LEAN_PATH="./gateb_audit7_e08/lib:$LEAN4341_WORK_DIR/lib:$LEAN4341_WORK_DIR/pinned-deps" \
   leanchecker -v DirectArrow_BombieriLang_Hyperedge_v2
-LEAN_PATH="/tmp/gateb_audit7_e08/lib:$LEAN4341_WORK_DIR/lib:$LEAN4341_WORK_DIR/pinned-deps" \
+LEAN_PATH="./gateb_audit7_e08/lib:$LEAN4341_WORK_DIR/lib:$LEAN4341_WORK_DIR/pinned-deps" \
   leanchecker -v DirectArrow_BombieriLang_Hyperedge_Complete
 ```
 
-- `/tmp/gateb_audit7_r6/axioms.log` (`46` public theorems, all `[propext, Classical.choice, Quot.sound]`): SHA-256 `604edc4673508f6c72ccbfab1f9251a25818eddae48a3f5e5d194330caefabc8`
-- `/tmp/gateb_audit7_e08/axioms_v2.log` (`68` public theorems, all `⊆ [propext, Classical.choice, Quot.sound]`): SHA-256 `1cd1d796925dc9c570c17d3b33420de54f032e636f0fc5605f80478d48b7d382`
-- `/tmp/gateb_audit7_e08/axioms.log` (`50` public theorems, all `[propext, Classical.choice, Quot.sound]`): SHA-256 `3492391a67344e529b333b8b125897dd95adecf233b1eac1a9548369c202b7bc`
+- `./gateb_audit7_r6/axioms.log` (`46` public theorems, all `[propext, Classical.choice, Quot.sound]`): SHA-256 `604edc4673508f6c72ccbfab1f9251a25818eddae48a3f5e5d194330caefabc8`
+- `./gateb_audit7_e08/axioms_v2.log` (`68` public theorems, all `⊆ [propext, Classical.choice, Quot.sound]`): SHA-256 `1cd1d796925dc9c570c17d3b33420de54f032e636f0fc5605f80478d48b7d382`
+- `./gateb_audit7_e08/axioms.log` (`50` public theorems, all `[propext, Classical.choice, Quot.sound]`): SHA-256 `3492391a67344e529b333b8b125897dd95adecf233b1eac1a9548369c202b7bc`
 
 ### Locked Exported Theorem `#print axioms` Summary
 

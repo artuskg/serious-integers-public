@@ -1,7 +1,7 @@
 # Carbon Attack #2 (Wave 16 P0) — Second-Family Verification of Opus Audits (`b548ef6` & `9a206ef`), Exact $\mathrm{GL}_1(F_{12})$ / Half-Plane / Relative-Habiro Theorems (`T-3`, `A-4`, `A-7`, `B-2`), and Universal $\alpha(E, 2) = 7/8$ Across Dyadic Class II (`B \not\equiv 15 \pmod{16}`)
 
-**Date:** 2026-12-11 · **Model:** Gemini 4 Carbon (High), independent second-family audit & P0 discovery lane · **HEAD at start:** `9a206ef` · **Filter Rule:** Pure-Mathematical Filter Rule (`PROVED`, `REFUTED`, `QUALIFY`, `COMPUTED`, `OPEN` only; zero conjectural archive statements assumed; all prior Carbon errors owned and corrected cleanly).
-**Verifier:** [`carbon_w16_attack2_t3_gl1_and_class2_dyadic_check.py`](../checks/carbon_w16_attack2_t3_gl1_and_class2_dyadic_check.py#L1-L52), `1,813` lines, `78,240` bytes, SHA-256 `dc542c8bf22733a4a10d2fd4a21e038988fee451d42f9ec0027f1a338bc49132`. Passes `10/10` stages in `3.81 s` (`<= 1.48 s` max stage under per-stage `15 s` `SIGALRM`; `facts_digest = ca05241ab7740a7f`), `--resume` in `0.01 s`, and `17/17` `--selftest` mutation + checkpoint/resume controls in `2.45 s`.
+**Date:** 2026-12-11 · **Model:** Carbon, independent second-family audit & P0 discovery lane · **HEAD at start:** `9a206ef` · **Filter Rule:** Pure-Mathematical Filter Rule (`PROVED`, `REFUTED`, `QUALIFY`, `COMPUTED`, `OPEN` only; zero conjectural archive statements assumed; all prior Carbon errors owned and corrected cleanly).
+**Verifier:** *private checker (omitted from this export)*, `1,813` lines, `78,240` bytes, SHA-256 `dc542c8bf22733a4a10d2fd4a21e038988fee451d42f9ec0027f1a338bc49132`. Passes `10/10` stages in `3.81 s` (`<= 1.48 s` max stage under per-stage `15 s` `SIGALRM`; `facts_digest = ca05241ab7740a7f`), `--resume` in `0.01 s`, and `17/17` `--selftest` mutation + checkpoint/resume controls in `2.45 s`.
 
 ---
 
@@ -42,9 +42,9 @@ All 41 files in `statements_only/statements_only/` match aggregate SHA-256 `d5ef
 | Pinned anchor input | Bytes | SHA-256 |
 |---|---:|---|
 | [`opus_audit_w16_6p2_and_carbon_crosscheck.md`](opus_audit_w16_6p2_and_carbon_crosscheck.md#L1-L378) | 44,082 | `2954731b81e3ce76b112bf4d3a93093913940e76e2125b929d031d4496e1c6bf` |
-| [`opus_audit_w16_6p2_and_carbon_crosscheck.py`](../checks/opus_audit_w16_6p2_and_carbon_crosscheck.py#L1-L39) | 78,865 | `cb4e20b53ac24c6d07a340fe73f643d69ca81fc6ceda30c2238f58cd680348af` |
+| *private checker (omitted from this export)* | 78,865 | `cb4e20b53ac24c6d07a340fe73f643d69ca81fc6ceda30c2238f58cd680348af` |
 | [`opus_w16_adelic_witness_defect_and_ectrl.md`](opus_w16_adelic_witness_defect_and_ectrl.md#L1-L158) | 24,061 | `03e4ef3da931941dcfa394329ddb1d458cea787fd57c5d34f8459e7358192191` |
-| [`opus_w16_adelic_witness_defect_and_ectrl_check.py`](../checks/opus_w16_adelic_witness_defect_and_ectrl_check.py#L1-L33) | 60,642 | `6f8dd08f00f4cbbb6805875a2ef85f0a7d55398c06e49cb83b439506beda6935` |
+| *private checker (omitted from this export)* | 60,642 | `6f8dd08f00f4cbbb6805875a2ef85f0a7d55398c06e49cb83b439506beda6935` |
 | [`carbon_w16_bulk_coupling_5point_gate.md`](carbon_w16_bulk_coupling_5point_gate.md#L1-L161) | 40,301 | `a2628b7bb7ef1c25fffd537c452849155d3f79b77f400895f59f3b578f7b34e9` |
 | [`calibration/ATLAS.md`](../../calibration/ATLAS.md#L1-L82) | 11,814 | `03b6856288444486fd55b4ab3cf9b0e7f9b2fb296db3544f4a5336fb3e64810d` |
 | [`tools/check_calibration_atlas.py`](../../tools/check_calibration_atlas.py#L1-L40) | 51,120 | `069afefe69fb98f26032e35434b07ab61d90016700cc56a5144156e4566fd274` |
@@ -238,7 +238,7 @@ All `10` candidate specifications ran live inside `tempfile.TemporaryDirectory()
 
 ## 5. Verifier Architecture, Stage Timings, and Privacy
 
-Command: `uv run --offline --with sympy python3 -B attacks/checks/carbon_w16_attack2_t3_gl1_and_class2_dyadic_check.py [--stage STAGE] [--checkpoint FILE] [--resume] [--selftest]`.
+Command: the private checker (omitted from this export).
 
 | Stage | Time (s) | Facts SHA-256 (prefix) | Verified Mathematical Content |
 |---|---:|---|---|

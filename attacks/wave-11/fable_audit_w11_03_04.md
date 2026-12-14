@@ -1,6 +1,6 @@
 # Wave 11 Core Engine Hybrid · Cross-Family Audit and Adjudication of `W11-03` (BUILD) against `W11-04` (BREAK)
 
-**Agent:** Fable 5.2 (max), independent cross-family pure-mathematics and computational auditor (`fable-w11-audit-03-04`)
+**Agent:** Fable, independent cross-family pure-mathematics and computational auditor (`fable-w11-audit-03-04`)
 **Pinned baseline:** `c5e8720741a91cfa4da097db696bc24f65e31cef`
 **Filter rule:** every claim is judged only on mathematical validity, fidelity to the unmodified archive predicates, and independent exact recomputation. Neither response's script, log or packet was collected, so nothing below relies on them.
 **Independence:** the concurrent Fable analysis of the same hybrid (`fable_w11_core_hybrid*` and its check script) was not read.
@@ -11,8 +11,8 @@
 |---|---|---:|---|
 | `W11-03` response (BUILD) | *prompt_w11_03_response.md* *(private archive)* | `25,754` B, `759` lines | `44a1373f50ad9f3058473ea3ac70252ac530844e5d6e1659ba070b887f3f07f7` |
 | `W11-04` response (BREAK) | *prompt_w11_04_response.md* *(private archive)* | `30,035` B, `785` lines | `68b08f0b1938d70ba76e5616550419daaae105dc8b4ce8c071bedab846153969` |
-| `W11-03` prompt | [prompt_w11_03_6pro_core_hybrid_build.md](web_ui_prompts/prompt_w11_03_6pro_core_hybrid_build.md) | `11,699` B | `6fa59cd8e59b8d6191bf341a148010e5923880e22c1da94ff08abec3b263a3c1` |
-| `W11-04` prompt | [prompt_w11_04_6pro_core_hybrid_break.md](web_ui_prompts/prompt_w11_04_6pro_core_hybrid_break.md) | `11,052` B | `8eae04dd5adcbaaf4838d1bf0d4baa79d7ee88afed6ef0d0d4742c08da05535e` |
+| `W11-03` prompt | *prompt_w11_03_6pro_core_hybrid_build.md* *(private archive)* | `11,699` B | `6fa59cd8e59b8d6191bf341a148010e5923880e22c1da94ff08abec3b263a3c1` |
+| `W11-04` prompt | *prompt_w11_04_6pro_core_hybrid_break.md* *(private archive)* | `11,052` B | `8eae04dd5adcbaaf4838d1bf0d4baa79d7ee88afed6ef0d0d4742c08da05535e` |
 | Archive predicates | [SharpMordellConjecture.lean](../../statements_only/statements_only/SharpMordellConjecture.lean#L44-L105) | `38,340` B | `2b81a4347503fd0e9083b6356b85c414acc34b54995a08212b87ced7f29d9283` |
 | Source TAR, 41 Lean members | `statements_only.tar` | | `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8` |
 
@@ -270,12 +270,12 @@ $ SYMPY_GROUND_TYPES=python uv run --offline --with sympy python3 -B attacks/che
 CHECKPOINT_RESUME_ROUNDTRIP_OK
 ```
 
-All three exit `0`. Single stages take `0.79 s` (`w11_03`), `1.26 s` (`w11_04`) and `0.78 s` (`clash`, which recomputes what it shares with the other two). The run also passes with `PYTHONOPTIMIZE=1`. Options: `--stage <w11_03|w11_04|clash|all>`, `--checkpoint <path>`, `--resume`, `--selftest`, and a per-stage `signal.alarm` of 15 seconds. The checkpoint is bound to the script digest and the ground types, is written atomically, and the self-test runs entirely inside `tempfile.TemporaryDirectory()`.
+All three exit `0`. Single stages take `0.79 s` (`local-replay`), `1.26 s` (`local-replay`) and `0.78 s` (`clash`, which recomputes what it shares with the other two). The run also passes with `PYTHONOPTIMIZE=1`. Options: `--stage <w11_03|w11_04|clash|all>`, `--checkpoint <path>`, `--resume`, `--selftest`, and a per-stage `signal.alarm` of 15 seconds. The checkpoint is bound to the script digest and the ground types, is written atomically, and the self-test runs entirely inside `tempfile.TemporaryDirectory()`.
 
 | Stage | What it establishes |
 |---|---|
-| `w11_03` | custody and 40 literals tied to the BUILD text; B1 to B15 |
-| `w11_04` | custody and 32 literals tied to the BREAK text, including the printed list of 100 primes; K1 to K15 and the reproduced line of K16 |
+| `local-replay` | custody and 40 literals tied to the BUILD text; B1 to B15 |
+| `local-replay` | custody and 32 literals tied to the BREAK text, including the printed list of 100 primes; K1 to K15 and the reproduced line of K16 |
 | `clash` | the radius ladders on both curves, the T1 decision, agreement of the two Frobenius tables, the rank-loss controls of 4.3, and F1 to F3 |
 
 **Mutation test.** Fourteen single changes to the audited data were injected one at a time: $\mu^4$, chart coefficients, witness constants, the radius, the discriminant factor, the quintic and its discriminant root, and BREAK's chart and constants. All fourteen are rejected.

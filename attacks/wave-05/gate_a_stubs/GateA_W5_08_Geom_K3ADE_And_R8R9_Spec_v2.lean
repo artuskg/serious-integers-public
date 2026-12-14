@@ -12,7 +12,7 @@ set_option maxSynthPendingDepth 3
 /-!
 # Gate-A Hardened Specification v2: `W5-08` (Non-Affine K3/Enriques ADE Complements + Direct `R8` / `R9` Archive Arrows)
 
-Author: Carbon (Gemini 4 Carbon) — Gate-A v2 Hardening after Astra `6.2 max` Red-Team Audit (`df16c9d`)
+Author: Carbon (Gemini 4 Carbon) — Gate-A v2 Hardening after Astra Red-Team Audit (`df16c9d`)
 Protocol: 4-Layer Specification Integrity Protocol (`tools/spec_integrity_checklist.md`)
 
 Directly imports unmodified:
@@ -22,7 +22,7 @@ Directly imports unmodified:
 - `UniformMordellCount`
 - `BombieriLangHeights`
 
-## Hardened Closures Against ALL of Astra `6.2 max`'s `W5-08` Red-Team Exploits
+## Hardened Closures Against ALL of Astra's `W5-08` Red-Team Exploits
 1. **Closes `Probe08.boolModel` / `same_lattice_opposite_answers` (2-point discrete metric exploit):**
    - Replaces arbitrary unconstrained metric fields `d_U : X → X → ℝ` on abstract sets `X` with the
      **actual holomorphic-disc-chain Kobayashi pseudodistance** `kobayashiDiscPseudodist U` defined via

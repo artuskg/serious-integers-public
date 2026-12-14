@@ -5,7 +5,7 @@ Self-contained reference extract from committed and cross-family-audited Wave 20
 - `attacks/wave-20/astra63_w20_spar2_voronoi_rj_bezout_and_41959_frontier.md` (`6665894`)
 - `attacks/wave-20/astra63_w20_spar3_tilted_41959_weil_converse_and_rj_crossing.md` (`62723c5`)
 - `attacks/persistent/twin_b_fable52_frontier/FINAL_REPORT.md` (`b1f980e`)
-- `attacks/wave-20/astra63_w20_spar4_post_h4_projection_covrad_and_53130_w1.md` (`3a111eb`)
+- `private-archive` (`3a111eb`)
 - Cross-family audited (`0` refutations across `154` claims): `attacks/wave-20/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee.md` and `attacks/wave-20/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol.md`.
 
 ---

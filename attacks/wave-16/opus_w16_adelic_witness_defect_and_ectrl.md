@@ -1,6 +1,6 @@
 # Opus W16 P0 probe: Adelic Witness Defect (Strand B) and the dyadic `E_ctrl` (Strand C)
 
-**Date** 2026-12-11 · **Model** Opus 5.5, local SymPy and mpmath only (`$0` LLM spend) · **HEAD at freeze is `6b532b5`**. The probe started at `2ad7dc8`. Later commits add the atlas refresh, Lane A, the W16-6P2 and W16-6P3 prompts, Gate-B #30, Wiki v17, the W15R-B audit and Carbon Attack #1. The verifier pins each cited input by size and SHA-256. · **Verifier** [`opus_w16_adelic_witness_defect_and_ectrl_check.py`](../checks/opus_w16_adelic_witness_defect_and_ectrl_check.py) · **Anchors** [plan, Strands B and C](w16_foundational_attack_plan.md#L49-L50) · [Carbon §2B](carbon_review_w16_attack_plan.md#L33-L35) · [Carbon §3B](carbon_review_w16_attack_plan.md#L46-L50) · [atlas SI-01 to SI-03](../../calibration/ATLAS.md#L13-L15) · [SI-10](../../calibration/ATLAS.md#L27-L27) · [W15R audit §3.1 and §3.2](../wave-15r/opus_audit_w15r_01_05_p0_reset.md#L126-L154)
+**Date** 2026-12-11 · **Model** Opus 5.5, local SymPy and mpmath only (`$0` LLM spend) · **HEAD at freeze is `6b532b5`**. The probe started at `2ad7dc8`. Later commits add the atlas refresh, Lane A, the W16-6P2 and W16-6P3 prompts, Gate-B #30, Wiki v17, the W15R-B audit and Carbon Attack #1. The verifier pins each cited input by size and SHA-256. · **Verifier** *private checker (omitted from this export)* · **Anchors** *plan, Strands B and C* *(private archive)* · [Carbon §2B](carbon_review_w16_attack_plan.md#L33-L35) · [Carbon §3B](carbon_review_w16_attack_plan.md#L46-L50) · [atlas SI-01 to SI-03](../../calibration/ATLAS.md#L13-L15) · [SI-10](../../calibration/ATLAS.md#L27-L27) · [W15R audit §3.1 and §3.2](../wave-15r/opus_audit_w15r_01_05_p0_reset.md#L126-L154)
 
 **Filter.** This report applies the Pure-Mathematical Filter Rule. Every row below is labelled PROVED, REFUTED, COMPUTED or OPEN. No archive statement is assumed. Archive line numbers refer to the files read in memory from the pinned TAR, `fc095790…f4a8`.
 
@@ -144,7 +144,7 @@ Each spec is screened by `uv run --offline --with sympy python3 -B tools/check_c
 
 ## 5. Custody, timings, privacy
 
-The verifier pins 15 inputs and the TAR by size and SHA-256 and checks 41/41 archive files byte-identical to the TAR, read only. It writes nothing except an explicitly requested checkpoint. Command: `uv run --offline --with sympy python3 -B attacks/checks/opus_w16_adelic_witness_defect_and_ectrl_check.py [--stage S] [--checkpoint F] [--resume] [--selftest]`.
+The verifier pins 15 inputs and the TAR by size and SHA-256 and checks 41/41 archive files byte-identical to the TAR, read only. It writes nothing except an explicitly requested checkpoint. Command: the private checker (omitted from this export).
 
 | Item | Value |
 |---|---|

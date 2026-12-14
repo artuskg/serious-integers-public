@@ -8,16 +8,16 @@
 
 ### 1.0 Evidence and reproducibility [theorem | independent_audit | finite_test]
 
-**EXACT-COMPUTED.** Six parallel assignments completed. The executed model and recorded effort option for each were as follows. The last columns count passing assertions including positive controls, then rejected mutations. Each mutant had to fail the same predicate its control passed. All 74 mutations were rejected.
+**EXACT-COMPUTED.** Six parallel assignments completed. The last columns count passing assertions including positive controls, then rejected mutations. Each mutant had to fail the same predicate its control passed. All 74 mutations were rejected.
 
-| Seat | Scope | Executed model | reasoningEffort | Verifier function | Checks | Rejected |
-|---|---|---|---|---|---:|---:|
-| 1 | F15 | `gpt-6.3-astra` | `max` | `quartic` | 146 | 13/13 |
-| 2 | F3 | `gpt-6.3-astra` | `max` | `siegel` | 71 | 12/12 |
-| 3 | F16 | `gpt-6.3-astra` | `max` | `heights` | 512 | 11/11 |
-| 4 | F20 | `gpt-6.3-astra` | `max` | `powerfree` | 75 | 12/12 |
-| 5 | F182 | `gpt-6.3-astra` | `max` | `folding` and `a5` | 2,000 | 16/16 |
-| 6 | F382, F153, F32 guard | `gpt-6.3-astra` | `max` | `logs` | 330 | 10/10 |
+| Seat | Scope | Verifier function | Checks | Rejected |
+|---|---|---|---:|---:|
+| 1 | F15 | `quartic` | 146 | 13/13 |
+| 2 | F3 | `siegel` | 71 | 12/12 |
+| 3 | F16 | `heights` | 512 | 11/11 |
+| 4 | F20 | `powerfree` | 75 | 12/12 |
+| 5 | F182 | `folding` and `a5` | 2,000 | 16/16 |
+| 6 | F382, F153, F32 guard | `logs` | 330 | 10/10 |
 
 * Public [openai/math](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1) commit `0a7d702ba75db81ba09de7600adeefcd637588c1` has tree `af2469e86b22f8630945633eb306d60c2b5c0575`. A bare shallow fetch in the assigned fresh AWS directory supplied the objects. The checker hashes the commit, 91 trees and 3,330 distinct file paths including the 112 explicit pins and both complete F3 solution directories. `PUBLIC` gives full Git SHA-1s for every short public citation below. Names and line numbers refer to that exact revision. Comparator templates contain `sorry`. Their JSON files name separate solution modules. The checks are on bytes, declarations, formulas and examples. No Lean kernel replay, no `.lake` build, no execution of upstream programs.
 * Local comparison uses `b3ee1a5dca0e0d38dbe7b5efe60a4c5149b4b740`, the six `NOTES` pins, and the *original tar* *(private archive)* SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8`. Its 41 regular members total 314,896 bytes. Reconstructed tree `8c3d5478ea29beb686fda26c93088e09b2f1e045` matches the commit and all working copies byte for byte. Comparisons use this snapshot even as the shared branch advances.

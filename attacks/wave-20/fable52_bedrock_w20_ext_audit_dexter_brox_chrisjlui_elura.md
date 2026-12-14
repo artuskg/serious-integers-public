@@ -1,4 +1,4 @@
-# Wave 20 external-research audit (Fable 5.2 max): Dexter's jet transfer, the Brox delta since `a8adec0`, Lui's q-integer sandbox and Elura's Z3 scripts
+# Wave 20 external-research audit (Fable): Dexter's jet transfer, the Brox delta since `a8adec0`, Lui's q-integer sandbox and Elura's Z3 scripts
 
 **Date:** 2026-12-12. **Role:** independent hostile audit of four public repositories at pinned commits, for Stage B, Wave 20. Dispatched at our commit `0ff3957`; frozen at head `e359abf`.
 

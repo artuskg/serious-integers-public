@@ -8,14 +8,14 @@
 
 **EXACT-COMPUTED [theorem | independent_audit | finite_test].** The [verifier](../checks/astra63_w20_closer1_r3_mordell_audits_and_lean_bridges_check.py) compares every regular member of the *archive* *(private archive)* to its extracted namesake and reconstructs the 41-file Git tree `8c3d5478ea29beb686fda26c93088e09b2f1e045`. Archive SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8`. All 106 files in the *manifest* *(pinned Tier-1 external import)* match, 922,189 bytes in total. We use *Rule 9* *(private archive)* for the pins. No upstream proof was audited.
 
-| Seat | Executed model | reasoningEffort | Assignment | Evidence used here |
-|---|---|---|---|---|
-| A1 | `gpt-6.3-astra` | `max` | 13, 14, 26 | Moving binary forms and cubic heights |
-| A2 | `gpt-6.3-astra` | `max` | 21, 32 | Independent audit of Q3 and Q4 |
-| A3 | `gpt-6.3-astra` | `max` | 04, 09, 10, 19, 25 | Hostile checks on the two landed papers |
-| A4 | `gpt-6.3-astra` | `max` | 31, 27 | Static statement and solver interfaces |
+| Seat | Assignment | Evidence used here |
+|---|---|---|
+| A1 | 13, 14, 26 | Moving binary forms and cubic heights |
+| A2 | 21, 32 | Independent audit of Q3 and Q4 |
+| A3 | 04, 09, 10, 19, 25 | Hostile checks on the two landed papers |
+| A4 | 31, 27 | Static statement and solver interfaces |
 
-Use [Q](astra63_w20_6subagent_quant_threshold_smasher.md), [C3](astra63_w20_trusted_imports_closer3_analytic_ls_es_cg_zp.md) and [S](astra63_w20_6subagent_closure_pusher_s1_s6.md) at `2e36c68`, [R2](astra63_w20_trusted_imports_closer1_r2_row39_domino_and_gaps.md) at `5dea861`, and the *discrete correction* *(private archive)* at `5691b9c`. The checks bind the four paper bytes. Earlier governance lines in those papers have historical scope. The reported model and effort come from the completed execution receipts. This is a same-model independent check, with no extra cross-family attribution.
+Use [Q](astra63_w20_6subagent_quant_threshold_smasher.md), [C3](astra63_w20_trusted_imports_closer3_analytic_ls_es_cg_zp.md) and [S](astra63_w20_6subagent_closure_pusher_s1_s6.md) at `2e36c68`, [R2](astra63_w20_trusted_imports_closer1_r2_row39_domino_and_gaps.md) at `5dea861`, and the *discrete correction* *(private archive)* at `5691b9c`. The checks bind the four paper bytes. Earlier governance lines in those papers have historical scope. This is a same-model independent check, with no extra cross-family attribution.
 
 **Import dictionary [implication | independent_audit | class].** Short names below retain these assumptions wherever they occur. The labels identify statements. They grant no bound absent from the statement.
 

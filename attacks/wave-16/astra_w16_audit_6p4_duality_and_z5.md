@@ -254,7 +254,7 @@ $$
       \boxed{h_3=M_\infty(3)=\log|abc|-\tfrac32\log B_3,\qquad
       \log\operatorname{rad}|abc|=\log\operatorname{rad}\!\left(B_3^{3/2}e^{h_3}\right).}
 $$
-The radical is applied to an exact positive integer. The extraction also uses only the global, frame-invariant height. Hence a functional of the exact local profile reproduces the conductor *with zero error*. It need not be continuous. The two raw profiles at $N=9$ and $p=17$ already differ at $m=3$ by $\log(272/72)>\log2$, refuting Opus's literal raw-distance assertion. The upstream checker compares $\log p-\log N$, which omits the extremal integral. [Upstream argument](opus_w16_hasunitmass_polarforms_disc_duality.md#L240-L258) · [Upstream test](../checks/opus_w16_hasunitmass_polarforms_disc_duality_check.py#L748-L776)
+The radical is applied to an exact positive integer. The extraction also uses only the global, frame-invariant height. Hence a functional of the exact local profile reproduces the conductor *with zero error*. It need not be continuous. The two raw profiles at $N=9$ and $p=17$ already differ at $m=3$ by $\log(272/72)>\log2$, refuting Opus's literal raw-distance assertion. The upstream checker compares $\log p-\log N$, which omits the extremal integral. [Upstream argument](opus_w16_hasunitmass_polarforms_disc_duality.md#L240-L258) · *Upstream test* *(private checker, omitted from this export)*
 
 **A valid restricted obstruction.** Put the sup metric on the finite normalized coordinates $h_m/m,\ m\ge3$ on the cusp sequence. For $N\le p\le2N$, the profiles differ by $O(1)$ in this metric, uniformly. Indeed write $t=2/m\le2/3$, $\Phi(N)=1+(N^t-1)/t$. Then $\Phi(p)\le2^t\Phi(N)+(2^t-1)(1/t-1)$, and $(2^t-1)/t$ is bounded on $0<t\le2/3$. Now use §2. On the other hand let $N=3^{2^k}$, $k\ge1$, and choose a Bertrand prime $N<p<2N$. Factoring successive differences of squares gives $v_2(N-1)=k+2$. Thus $\operatorname{rad}(N(N-1))\le3(N-1)/2^{k+1}$, whereas $\operatorname{rad}(p(p-1))\ge p$. The log radicals differ by at least $(k+1)\log2-\log3$. No functional with uniformly bounded oscillation on bounded-distance pairs (in particular no Lipschitz functional in this metric) approximates the log conductor to $O(1)$. This regularity hypothesis is essential.
 
@@ -262,7 +262,7 @@ The radical is applied to an exact positive integer. The extraction also uses on
 
 ## 9. Verification record
 
-The verifier is 21,605 bytes, SHA-256 `93dbb0bd3049c2346126ab50c117ddb51fb8d5802afbf08736a82b6df592b71e`. Run `uv run --offline --with sympy python3 -B attacks/checks/astra_w16_audit_6p4_duality_and_z5_check.py`. Add `--checkpoint FILE` to save after each successful stage and `--resume` to reuse matching sealed receipts. `--stage NAME` selects individual stages. Mathlib is read from the pinned local checkout; `--mathlib ROOT` selects it explicitly. [Independent verifier](../checks/astra_w16_audit_6p4_duality_and_z5_check.py)
+The verifier is 21,605 bytes, SHA-256 `93dbb0bd3049c2346126ab50c117ddb51fb8d5802afbf08736a82b6df592b71e`. the private checker (omitted from this export). Add `--checkpoint FILE` to save after each successful stage and `--resume` to reuse matching sealed receipts. `--stage NAME` selects individual stages. Mathlib is read from the pinned local checkout; `--mathlib ROOT` selects it explicitly. *Independent verifier* *(private checker, omitted from this export)*
 
 | Run | Verified result | Seconds |
 |---|---|---:|

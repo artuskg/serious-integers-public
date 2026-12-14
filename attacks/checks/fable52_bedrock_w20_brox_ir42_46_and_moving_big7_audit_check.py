@@ -1740,8 +1740,8 @@ STAGES = [("A0", stage_A0), ("A1", stage_A1), ("A2", stage_A2), ("A3", stage_A3)
 
 def main():
     ap = argparse.ArgumentParser(description="Brox IR42-IR46 and moving BIG7 audit verifier")
-    ap.add_argument("--ckpt", default=os.path.join(os.path.expanduser("~"),
-                                                   "w20_fable_bedrock_brox_ir42_46_verify"))
+    ap.add_argument("--ckpt", default=os.path.join(".",
+                                                   "local-replay"))
     ap.add_argument("--stage", nargs="*")
     ap.add_argument("--list", action="store_true")
     ap.add_argument("--selftest", action="store_true")

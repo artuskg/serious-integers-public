@@ -261,7 +261,7 @@ This one structure accounts for both phenomena. The shadow without equivariance 
 
 - **Briefed reads.** `STATUS.md`, `STRENGTH_LEDGER.md`, the two named wiki pages, and the top 45 lines of the seven named Wave 19 reports.
 - **Reads beyond that scope**, each targeted at one question. The primitives section of the blind-twin benchmark (L187–L256), so as not to duplicate its census. The register table of the Frontier-14 report (L174–L223), for §3.2. Three grep-selected lines of the cluster-7 report, to confirm that the unit-equation route is already in the record. During the novelty check, a keyword search displayed up to two matching lines from each of six further record files; the two from the Wave 19 report on nonlinear Artin (L308, L318) are the ones used in §2.1. Of the archive itself: a declared-name census of all 41 files by script, the `tower` call sites, and the definitions block of `ErdosSzemeredi.lean`.
-- **Not read.** Anything under a `web_ui_outputs` directory, and the sibling council memos.
+- **Not read.** Anything under a `private-response-archive` directory, and the sibling council memos.
 - **Not run.** No Lean toolchain command of any kind.
 - **Sealed holdout.** Record files were displayed only through a filter that masks Weierstrass-type equation spans and integer tuples, and also labels and pairs on lines matching `h1\b|sealed|holdout|showdown`. No `H1` equation was displayed or written. Before the filter was made case-insensitive, it let through one genus-2 equation from the cluster-7 report, which is not a holdout curve.
 - **Repository.** No tracked file was edited. Nothing was committed, pushed or deleted. This memo and one wiki inbox entry are the only files created.

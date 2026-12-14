@@ -12,7 +12,7 @@
 
 ## From 33 to 32 generating SCCs
 
-[computed] The nine unary arrows R1–R9 condense the 41 files into 40 strongly connected components (SCCs). The only two-file component is `EffectiveMordell ⇔ MordellPlaneCurves`. Seven arrows between components have six distinct target components. This leaves 34 generators before joint implications. [Graph and edge counts](../../attacks/wave-10/gateb_lean_audit_w10_e09joint_carbon.md#L116-L124) · [Nine unary arrows](../../attacks/checks/webui_audit_w4_08_carbon_check.py#L376-L426)
+[computed] The nine unary arrows R1–R9 condense the 41 files into 40 strongly connected components (SCCs). The only two-file component is `EffectiveMordell ⇔ MordellPlaneCurves`. Seven arrows between components have six distinct target components. This leaves 34 generators before joint implications. [Graph and edge counts](../../attacks/wave-10/gateb_lean_audit_w10_e09joint_carbon.md#L116-L124) · *Nine unary arrows* *(private checker, omitted from this export)*
 
 | Topic | Premises and effect on the generator set |
 |---|---|

@@ -100,7 +100,7 @@ none
 
 ## Verification record
 
-- AWS worker, fresh directory `w20_opus55_audit_c1_a4_l2r11_seat3`, staged by tarball. The SHA-256 of every staged file matched the local pins.
+- AWS worker, fresh directory `local-replay`, staged by tarball. The SHA-256 of every staged file matched the local pins.
 - Seat 3 verifier, `--selftest` under `python3 -B` and `python3 -B -O`: `PASS: 1133 exact checks verified, 34/34 mutations rejected, hygiene OK.`
 - Astra R11 verifier, `--selftest` (venv with `python-flint 0.9.0`, `numpy 2.5.5`): `rejected 166 of 166`, `PASS`, exit 0, 37 s.
 - Coach 3 embedded verifier V (extracted from lines 403–607, SHA-256 `ed9144ea6e8c0907f336fea8d91136407961e0feb3d39ed5f7ef1f029cca1781`; the `git show 16af57a:` blob was served from a staged copy with SHA-256 `9c6ddc621a81d43cb6227a6870491b9c926315bcdbac9ff933421bb07b4dac7a`): all printed lines reproduced, including `zero and nonzero [(27, 0), (8, 5), (9, 7), (21, 11), (1, 1)]` and `5 j models and 5 wrong models rejected`.

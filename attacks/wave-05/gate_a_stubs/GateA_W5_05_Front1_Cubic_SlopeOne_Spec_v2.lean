@@ -10,7 +10,7 @@ set_option maxSynthPendingDepth 3
 /-!
 # Gate-A Hardened Specification v2: `W5-05` (Front 1 Multi-Scale Cubic & Slope-One Beyond Tame Conservation)
 
-Author: Carbon (Gemini 4 Carbon) — Gate-A v2 Hardening after Astra `6.2 max` Red-Team Audit (`df16c9d`)
+Author: Carbon (Gemini 4 Carbon) — Gate-A v2 Hardening after Astra Red-Team Audit (`df16c9d`)
 Protocol: 4-Layer Specification Integrity Protocol (`tools/spec_integrity_checklist.md`)
 
 Directly imports unmodified:
@@ -18,7 +18,7 @@ Directly imports unmodified:
 - `EffectiveMordellSharp`
 - `EffectiveRoth`
 
-## Hardened Closures Against Astra `6.2 max` v1 Red-Team Exploits
+## Hardened Closures Against Astra v1 Red-Team Exploits
 1. **Closes `ProbeSingle.fake_rational_map` (`den = 0`):** `IsSingleRationalOrbitPullback` now requires
    `1 ≤ m` and `∀ i, den i ≠ 0` (`rejects_astra_zero_denom_rational_map`).
 2. **Closes `CubicCheat` & `ProbeRothReuse` (`t ↦ (t, t + 1)` single-orbit repackaging & `A_lead = |γ - p/q|⁻¹`):**

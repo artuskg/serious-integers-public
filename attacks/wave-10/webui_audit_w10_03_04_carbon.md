@@ -6,15 +6,15 @@
 
 **Inputs Audited (Strictly Read-Only):**
 - **`W10-03` (Core Engine / "The Right Definition" — Moving-Height Carrying Ledger, Adelic `IsDisc` & Quantified `FormsLe` on $y^2 = x^3 - 2x$, Signed `11a1` Traces, & Oriented $A_5$ `5A`/`5B` Separator):**
-  - Prompt: [prompt_w10_03_6pro_core_engine_right_definition.md](web_ui_prompts/prompt_w10_03_6pro_core_engine_right_definition.md) (`73` lines, `11,763` B, SHA-256 `b1d403a31160e06f5e4d3754e463fcc68c0176d399b5b7b857be5c7c5d200c05`)
+  - Prompt: *prompt_w10_03_6pro_core_engine_right_definition.md* *(private archive)* (`73` lines, `11,763` B, SHA-256 `b1d403a31160e06f5e4d3754e463fcc68c0176d399b5b7b857be5c7c5d200c05`)
   - Response: *prompt_w10_03_response.md* *(private archive)* (`1,151` lines, `33,060` B, SHA-256 `2750b2f1640fc1f3160ae821ec914fb9b8a09718c07de8e7ec00a0a6e196ab07`)
 - **`W10-04` (Wall 2 Fermat Septic $X_7$ — Rigid 3rd-Order Fuchsian ODE, Equivalent `57`-Quartic Sextic System, Symmetry & Quadric Exclusions, & Nonplanar Elliptic Quintics):**
-  - Prompt: [prompt_w10_04_6pro_wall2_x7_fuchsian_sextics_and_elliptic_quintics.md](web_ui_prompts/prompt_w10_04_6pro_wall2_x7_fuchsian_sextics_and_elliptic_quintics.md) (`109` lines, `15,990` B, SHA-256 `d1a9d22920ccf11f97bd71ff43890cbd1491ea9b706b94e33b0a6fcd7380ad63`)
+  - Prompt: *prompt_w10_04_6pro_wall2_x7_fuchsian_sextics_and_elliptic_quintics.md* *(private archive)* (`109` lines, `15,990` B, SHA-256 `d1a9d22920ccf11f97bd71ff43890cbd1491ea9b706b94e33b0a6fcd7380ad63`)
   - Response: *prompt_w10_04_response.md* *(private archive)* (`851` lines, `28,062` B, SHA-256 `610bfa32872ff564d830281c69aae2c641cb2bda4aca8e24b8c5634e67c4545c`)
 - **Unmodified Lean `4.34.1` Archive & Cross-Wave References:** [SharpMordellConjecture.lean](../../statements_only/statements_only/SharpMordellConjecture.lean), [BombieriLangHeights.lean](../../statements_only/statements_only/BombieriLangHeights.lean), [BogomolovMiyaokaYau.lean](../../statements_only/statements_only/BogomolovMiyaokaYau.lean), [EffectiveFaltingsCosets.lean](../../statements_only/statements_only/EffectiveFaltingsCosets.lean), [FueterPolyaConjecture.lean](../../statements_only/statements_only/FueterPolyaConjecture.lean), [AbcInequalityRelative.lean](../../statements_only/statements_only/AbcInequalityRelative.lean), [EffectiveSubspace.lean](../../statements_only/statements_only/EffectiveSubspace.lean), [ExtendedRiemannHypothesis.lean](../../statements_only/statements_only/ExtendedRiemannHypothesis.lean), [ArtinHolomorphy.lean](../../statements_only/statements_only/ArtinHolomorphy.lean), [FourTermEquation.lean](../../statements_only/statements_only/FourTermEquation.lean), [webui_audit_w9_part2_carbon.md](../wave-09/webui_audit_w9_part2_carbon.md), [Wave9_Wall2_FermatSeptic_NonplanarSextics_And_EllipticQuintics.lean](../lean_direct/Wave9_Wall2_FermatSeptic_NonplanarSextics_And_EllipticQuintics.lean)
 
 **Standalone Resumable Checkpointed Verification Certificate:**
-- Verifier: [webui_audit_w10_03_04_carbon_check.py](../checks/webui_audit_w10_03_04_carbon_check.py) (SHA-256 `1531a4484adc4a2acc515ddf5da3f7f13a442a266522a370382cc69941c8a147`; supports `--stage <w10_03|w10_04|all>`, `--checkpoint <path>`, `--resume`, and per-stage `signal.alarm(15)`; exits `0` in **`10.99s`** under `flint` and **`10.57s`** (CPython 3.14) / **`11.00s`** (CPython 3.12) under `SYMPY_GROUND_TYPES=python` with `PYTHONOPTIMIZE=0 -B`, with staged `--checkpoint`/`--resume` roundtrip verified exclusively inside Python's `tempfile.TemporaryDirectory()`).
+- Verifier: *private checker (omitted from this export)* (SHA-256 `1531a4484adc4a2acc515ddf5da3f7f13a442a266522a370382cc69941c8a147`; supports `--stage <w10_03|w10_04|all>`, `--checkpoint <path>`, `--resume`, and per-stage `signal.alarm(15)`; exits `0` in **`10.99s`** under `flint` and **`10.57s`** (CPython 3.14) / **`11.00s`** (CPython 3.12) under `SYMPY_GROUND_TYPES=python` with `PYTHONOPTIMIZE=0 -B`, with staged `--checkpoint`/`--resume` roundtrip verified exclusively inside Python's `tempfile.TemporaryDirectory()`).
 
 ---
 
@@ -39,16 +39,16 @@
 
 All protected repository paths (`statements_only/`, `attacks/wave-*/private-response-archive/`, `attacks/lean_direct/`, `wiki/pages/`, `wiki/ledger/`, and all tracked files) were audited strictly read-only at pinned HEAD `eecd64b378064504a3602b481343877da99bbb66`. Neither `W10-03` nor `W10-04` delivered Lean code (as instructed by their pure-mathematics prompts); both verified all 41 archive files against TAR SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8`.
 
-Executing [webui_audit_w10_03_04_carbon_check.py](../checks/webui_audit_w10_03_04_carbon_check.py) exits `0` in **`10.99s`** under `flint` and **`10.57s`** (CPython 3.14) / **`11.00s`** (CPython 3.12) under `SYMPY_GROUND_TYPES=python` (`PYTHONOPTIMIZE=0 -B`), safely inside both the `15s` per-stage `signal.alarm` and the `30s` total budget:
+Executing *private checker (omitted from this export)* exits `0` in **`10.99s`** under `flint` and **`10.57s`** (CPython 3.14) / **`11.00s`** (CPython 3.12) under `SYMPY_GROUND_TYPES=python` (`PYTHONOPTIMIZE=0 -B`), safely inside both the `15s` per-stage `signal.alarm` and the `30s` total budget:
 
 ```text
 [STAGE w10_03] OK stage_w10_03 | time=0.309s | maxRSS=96.91 MB
 [STAGE w10_04] OK stage_w10_04 | time=10.677s | maxRSS=149.59 MB
-PASS: webui_audit_w10_03_04_carbon_check.py | stage=all | ground=flint | sha256=1531a4484adc4a2a | runtime=10.99s | maxRSS=149.6MB
+PASS: private checker (omitted) | stage=all | ground=flint | sha256=1531a4484adc4a2a | runtime=10.99s | maxRSS=149.6MB
 
 [STAGE w10_03] OK stage_w10_03 | time=0.236s | maxRSS=74.81 MB
 [STAGE w10_04] OK stage_w10_04 | time=10.337s | maxRSS=129.16 MB
-PASS: webui_audit_w10_03_04_carbon_check.py | stage=all | ground=python | sha256=1531a4484adc4a2a | runtime=10.57s | maxRSS=129.2MB
+PASS: private checker (omitted) | stage=all | ground=python | sha256=1531a4484adc4a2a | runtime=10.57s | maxRSS=129.2MB
 ```
 
 *(Implementation note: testing under `python-flint` exposed SymPy's `flint.nmod` ordering bug inside `sp.factor_list(..., modulus=p)`, which Carbon replaced with `sympy.polys.galoistools.gf_factor` over `ZZ` so both `flint` and `python` ground domains execute cleanly.)* Staged `--checkpoint`/`--resume` roundtrip persistence (`--stage w10_03` $\to$ `--stage all --resume` $\to$ `--stage all --resume`, `CHECKPOINT_RESUME_ROUNDTRIP_OK`) was verified exclusively inside Python's `tempfile.TemporaryDirectory()`.

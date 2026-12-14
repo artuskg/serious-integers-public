@@ -1,6 +1,6 @@
 # Stage-B Gate-B Audit #24 · Modules #77, #78, #79 · `32 → 31` generating SCCs
 
-**Auditor:** Fable 5.2 (max), independent cross-family Gate-B Lean 4.34.1 and specification auditor. All three candidates were written by the GPT family (Astra; `6 Pro`). **Pin:** `c5e8720741a91cfa4da097db696bc24f65e31cef`. **Date:** 2026-12-11 (Asia/Bangkok).
+**Auditor:** Fable, independent cross-family Gate-B Lean 4.34.1 and specification auditor. All three candidates were written by the GPT family (Astra; `6 Pro`). **Pin:** `c5e8720741a91cfa4da097db696bc24f65e31cef`. **Date:** 2026-12-11 (Asia/Bangkok).
 
 ## Verdicts
 
@@ -46,8 +46,8 @@ All working files, objects and logs were written outside the repository. This au
 | Module #78 [source](../lean_direct/DirectArrow_W11_EffectiveSubspace_FueterPolyaExplicit.lean) | `2,025` / `91,793` B | `e4860b77efce8feb016bc4602b5958227972e284` | `ef17c856da1d1fe8fbf499bb4c32f1873aea2df85557fdd44ee5b6aaf2215b90` |
 | Module #79 [source](../lean_direct/DirectArrow_W11_Dedekind_ERH_SplittingFields.lean) | `387` / `16,334` B | `4c2dff8bd5239beb53723fa93c67e3f288686cb4` | `e3bca13e51405189a98e3c6bf849385b0c30ac1a0e932e9a504935af486f28d9` |
 | Astra's report for #77, [astra_w10_fable_isdisc_t3_reconciliation.md](../wave-10/astra_w10_fable_isdisc_t3_reconciliation.md) | `98` / `19,234` B | `cdc4842c97051cf6d68b410a7cf2d0a4f8a2545d` | `703d021ae760658ec21e31e4550f80c84f6b18621e4670c0f0b2f49c85894373` |
-| Prompt W11-01, [prompt_w11_01_6pro_graph_collapse_1_lean.md](web_ui_prompts/prompt_w11_01_6pro_graph_collapse_1_lean.md) | `163` / `13,284` B | `f7d457f8e978b5e2642a8e8969f3e6073f3d5ef5` | `3f1f6acc87cd1b3f9be1a47705798766c481c7d2f282a3fb0cbefc94479082cf` |
-| Prompt W11-02, [prompt_w11_02_6pro_graph_collapse_2_lean.md](web_ui_prompts/prompt_w11_02_6pro_graph_collapse_2_lean.md) | `199` / `11,982` B | `c10af350b456b7a0d35d2dc948e6a78efdbdae92` | `10fc33cb349b43143fc7d6da0a792eee186a27b7549ea7477e74b0d52b3c238d` |
+| Prompt W11-01, *prompt_w11_01_6pro_graph_collapse_1_lean.md* *(private archive)* | `163` / `13,284` B | `f7d457f8e978b5e2642a8e8969f3e6073f3d5ef5` | `3f1f6acc87cd1b3f9be1a47705798766c481c7d2f282a3fb0cbefc94479082cf` |
+| Prompt W11-02, *prompt_w11_02_6pro_graph_collapse_2_lean.md* *(private archive)* | `199` / `11,982` B | `c10af350b456b7a0d35d2dc948e6a78efdbdae92` | `10fc33cb349b43143fc7d6da0a792eee186a27b7549ea7477e74b0d52b3c238d` |
 | Toolkit *lean_4341_toolkit.py* *(private archive)* | `943` / `44,486` B | `41455dba55010d3e1eada55031b4af26b6d72a8f` | `ae19818b64fe91a69297708db2cb2073e14c59458e957aeb350b76271a923cc9` |
 
 The three candidate digests equal the digests in the audit brief. The before and after snapshots of all rows above are identical.
@@ -148,7 +148,7 @@ The stored type of `W11Power.subspace_to_power` ([L1913-L1916](../lean_direct/Di
 .forallE _ (.const `EffectiveSubspace.Statement []) (.const `FueterPolyaExplicit.Statement []) .default
 ```
 
-It has no universe parameters, no other binder and no module-local constant. The checker itself was tested: it refuses the reversed arrow, a wrong premise, a wrong conclusion and the placeholder `EffectiveSubspace.statement`. This is the target locked in the prompt. [Locked target](web_ui_prompts/prompt_w11_01_6pro_graph_collapse_1_lean.md#L5-L6)
+It has no universe parameters, no other binder and no module-local constant. The checker itself was tested: it refuses the reversed arrow, a wrong premise, a wrong conclusion and the placeholder `EffectiveSubspace.statement`. This is the target locked in the prompt. *Locked target* *(private archive)*
 
 - **Conclusion, literal.** The stored value of the archive's `InjectiveFrom` equals the kernel expression elaborated from an independent restatement, and the stored value of `FueterPolyaExplicit.Statement` equals `InjectiveFrom 421`. [Archive definition](../../statements_only/statements_only/FueterPolyaExplicit.lean#L11-L17) The restatement is:
 
@@ -181,7 +181,7 @@ The stored type of `W11Zeta.unbounded_zero_box_reduction` ([L311-L327](../lean_d
       ∃ z, W11Zeta.Regularizes (W11Zeta.boxPoly m).SplittingField z ∧ W11Zeta.Critical z)
 ```
 
-Both match the results locked in the prompt, including the optional strengthening. [Locked results](web_ui_prompts/prompt_w11_02_6pro_graph_collapse_2_lean.md#L5-L25)
+Both match the results locked in the prompt, including the optional strengthening. *Locked results* *(private archive)*
 
 - **Archive definitions, literal.** The stored values of `ExtendedRiemannHypothesis.Statement` and `DedekindConjecture.Quotient` equal independent restatements of the published source, and `DedekindConjecture.Statement` is literally `And Quotient Compositum`. [ERH](../../statements_only/statements_only/ExtendedRiemannHypothesis.lean#L8-L12) · [Quotient and Statement](../../statements_only/statements_only/DedekindConjecture.lean#L10-L22) The comparison is up to alpha-equivalence and re-inlining of the auxiliary `_proof_n` constants into which Lean abstracts proof terms embedded in a stored definition (here the `Nat.AtLeastTwo` instance of the numeral `2`).
 - **Module-local definitions, literal.** `Regularizes`, `Critical` and `CriticalBoxes` equal independent restatements. `boxPoly` equals the explicit product syntactically and by `rfl`. [Definitions](../lean_direct/DirectArrow_W11_Dedekind_ERH_SplittingFields.lean#L30-L74) · [`CriticalBoxes`](../lean_direct/DirectArrow_W11_Dedekind_ERH_SplittingFields.lean#L137-L138)
@@ -443,7 +443,7 @@ attacks/lean_direct/Wave7_Wall3_A5_5A5B_And_Landau_Formal.lean	391	119	4ec32f50a
 attacks/lean_direct/Wave8_E09_WildAndTamagawa_Obstructions.lean	90	10	4927507a9e4a951a8fd6fcdcc8f3bc1dc975b55833807e6be0903b6daef8ea86
 attacks/lean_direct/Wave8_FermatSeptic_NodalSextic_And_FourTermN7.lean	798	95	ebb38e371a919a25972a7e7f429c2528d2e7a5b7e10051a92938679dfa6a8e6b
 attacks/lean_direct/Wave8_ReadingKPrime_TwistedLattice_And_InertCM.lean	450	77	fff15feafc80802bf83891ee0c53c0162c2e83281a5467ac52452b0b6db03e40
-attacks/lean_direct/Wave8_Wall3_11a1_Height1Blindness_And_SqrtBarrier.lean	322	68	9418b9e459f909d691a1db7c6b14aa0bf78173f8abb3fe7e971fe99cb8dd1eef
+private-archive	322	68	9418b9e459f909d691a1db7c6b14aa0bf78173f8abb3fe7e971fe99cb8dd1eef
 attacks/lean_direct/Wave8_Wall3_A5_CartierManin_And_NonAbelianObstruction.lean	1105	277	585441184509fdc7726c8e542c1c7f3851181aaae5b91b90a852e6d701583df5
 attacks/lean_direct/Wave9_CompactIndexLe_And_Genus2Pluriforms.lean	700	84	788fab43e22e4cbf326468821db7b57fec0fb3de850e10274a89be0abcbd4e9e
 attacks/lean_direct/Wave9_Wall2_FermatSeptic_NonplanarSextics_And_EllipticQuintics.lean	1709	200	37814f2729ff4151b584c1c0953a2d92460bd71eebbeca1c39fbfb55b6e94408

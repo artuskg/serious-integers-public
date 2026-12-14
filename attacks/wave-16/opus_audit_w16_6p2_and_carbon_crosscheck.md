@@ -1,7 +1,7 @@
 # Opus 5.5 Triple-Family Cross-Check: `W16-6P2` (GPT-6 Pro) and `Carbon Attack #1` (`6b532b5`)
 
-**Date:** 2026-12-11 · **Auditor:** Claude Opus 5.5 (max effort), third model family · **Filter:** Pure-Mathematical Filter Rule. Only contradictions, explicit counterexamples and proved obstructions count. Verdicts are PROVED, REFUTED, QUALIFY and OPEN, with COMPUTED for finite recomputations and UNVERIFIABLE for material outside the repository.
-**Verifier:** [`opus_audit_w16_6p2_and_carbon_crosscheck.py`](../checks/opus_audit_w16_6p2_and_carbon_crosscheck.py#L1-L39), 1674 lines, 78,865 bytes, SHA-256 `cb4e20b53ac24c6d07a340fe73f643d69ca81fc6ceda30c2238f58cd680348af`. It passes 10 of 10 mathematical stages in 1.81 s (1.81 s wall) and 16 of 16 `--selftest` controls in 0.64 s. The privacy stage runs again after the inbox submission.
+**Date:** 2026-12-11 · **Auditor:** Opus, third model family · **Filter:** Pure-Mathematical Filter Rule. Only contradictions, explicit counterexamples and proved obstructions count. Verdicts are PROVED, REFUTED, QUALIFY and OPEN, with COMPUTED for finite recomputations and UNVERIFIABLE for material outside the repository.
+**Verifier:** *private checker (omitted from this export)*, 1674 lines, 78,865 bytes, SHA-256 `cb4e20b53ac24c6d07a340fe73f643d69ca81fc6ceda30c2238f58cd680348af`. It passes 10 of 10 mathematical stages in 1.81 s (1.81 s wall) and 16 of 16 `--selftest` controls in 0.64 s. The privacy stage runs again after the inbox submission.
 **HEAD at freeze is `c3a2a91`.** The audited inputs were committed at `6b532b5`. The later commits add Wave 16 files (a prompt and another agent's Strand-B probe) and upgrade a timestamp proof. None changes a pinned input, and all 11 digests were re-verified at freeze.
 
 ## 0. Headline verdicts
@@ -35,7 +35,7 @@
 
 | Pinned input | Bytes | SHA-256 |
 |---|---:|---|
-| `attacks/wave-16/web_ui_prompts/prompt_w16_6p2_6pro_cross_prime_coupling_5point_gate.md` | 13,410 | `5be01e914c77b6bebf1cd18f23a89d567b3d7a7e64286f1091161a539999020c` |
+| `attacks/wave-16/private-prompt-archive/prompt_w16_6p2_6pro_cross_prime_coupling_5point_gate.md` | 13,410 | `5be01e914c77b6bebf1cd18f23a89d567b3d7a7e64286f1091161a539999020c` |
 | `attacks/wave-16/private-response-archive/prompt_w16_6p2_response.md` | 22,862 | `ce04b4c2b5c7c3da27287863b2856ba5df6738488d9554140990f0f0d1e0f6f9` |
 | `attacks/wave-16/carbon_w16_bulk_coupling_5point_gate.md` | 40,301 | `a2628b7bb7ef1c25fffd537c452849155d3f79b77f400895f59f3b578f7b34e9` |
 | `attacks/checks/carbon_w16_bulk_coupling_5point_gate_check.py` | 55,933 | `993c9921543448630bacae388f3c07b2053bb0da798bb401722bd83230ff024c` |
@@ -161,7 +161,7 @@ Line numbers refer to [`carbon_w16_bulk_coupling_5point_gate.md`](carbon_w16_bul
   - The decomposition group lies in $N(C_3)\simeq S_3$, so the ramified factors agree. $W_\infty$ and $\log\mathfrak f$ therefore cancel identically, as claimed at L79.
   - This is elementary: $\chi_3$ and $\chi_{3'}$ agree off the five-cycles. The equality of fixed-space dimensions is already in the record (same Fable passage as T-3).
 - **QUALIFY (gate bookkeeping, L47).** The Weil row awards **Gate 4 PASS** because "$\Gamma_{\mathbb R}(s)$ replaces compact geometric $\mathbb P^1_{\mathbb F_q}$".
-  - Gate 4 ([plan](w16_foundational_attack_plan.md#L31-L38)) requires a proof that the $\mathbb Z$ mechanism relies on archimedean or characteristic-zero structure.
+  - Gate 4 (*plan* *(private archive)*) requires a proof that the $\mathbb Z$ mechanism relies on archimedean or characteristic-zero structure.
   - By C-06 the archimedean factors contribute exactly zero to the oriented functional. The PASS rests on an ingredient Carbon itself proves inert, so it is downgraded to OPEN, as in response L437–L441.
 - **CONFIRMED beyond Carbon's checker (L80).** The $S_5$ parenthetical holds:
   - $S_5$ has 156 subgroups, 515 pairs $(H,\xi)$ and 43 distinct monomial characters.
@@ -261,11 +261,11 @@ All 12 specs use the 13-key, 15-line schema except the INVALID control. They run
   - Under GRH for $\zeta_{L_h}$ the Chebotarev error is $O(x^{1/2}\log x)$, and $L(s,\theta)$ has no zeros on $\Re s>\tfrac12$. The error terms should then continue to $\Re s>\tfrac12$, making $L_\sigma$ meromorphic there while $B_X=\Omega(X^{2\beta})$.
   - Check the continuation of the $dE$ terms and the residue bookkeeping. If the sketch holds, only zero-free input can supply Gate 3, as T-3 suggests.
 - **A-5 · Habiro jets for genuine completions.**
-  - The jet law and its off-by-one (Carbon L61) were checked only on polynomial representatives $\sum_{n<7}a_n(q)(q)_n$ ([verifier](../checks/opus_audit_w16_6p2_and_carbon_crosscheck.py#L951-L1043)).
+  - The jet law and its off-by-one (Carbon L61) were checked only on polynomial representatives $\sum_{n<7}a_n(q)(q)_n$ (*verifier* *(private checker, omitted from this export)*).
   - Check the extension to infinite Habiro series: continuity of $\widehat{\mathbb Z[q]}\to\mathbb Z[\zeta_p]^\wedge$ and convergence of the Taylor expansion at $\zeta_p$.
 - **A-6 · Carbon's other Gate-4 PASS rows.**
   - Arakelov (L45: "Green's currents replace missing ∞ curve fibre") and Hecke (L46: "Lafforgue over $\mathbb F_q(t)$ vs Maass analytic wall") were not adjudicated here.
-  - Test each against the plan's Gate-4 disjunction ([plan](w16_foundational_attack_plan.md#L31-L38)) as was done for the Weil row in §4.2.
+  - Test each against the plan's Gate-4 disjunction (*plan* *(private archive)*) as was done for the Weil row in §4.2.
 - **A-7 · Exact relative Habiro sections.**
   - §4.1's decoder is a residue-level statement.
   - Check whether the record's relative order $\mathcal W_p(C)$ (*Sol* *(private archive)*) has global sections whose $\zeta_p$-values equal $\varepsilon_p$ exactly, or whether its residue-Frobenius gluing forces a collapse like $F(\zeta_p)\equiv F(1)$.
@@ -278,7 +278,7 @@ All 12 specs use the 13-key, 15-line schema except the INVALID control. They run
   - It is sharpened by T-1 ($\mathcal A_{\rm mer}$ iff $P_\sigma$ is holomorphic near 1) and bounded by T-2 (no power saving).
   - Surgical Fable 5.2 check: T-1 and T-2, which are now the load-bearing statements.
 - **B-2 · Integral torsion-freeness (response L79). Verdict: PROVED.**
-  - Proved by graph $H^1$ and by unit-pivot elimination on all 49 incomparable orbits, with planted torsion detected ([verifier](../checks/opus_audit_w16_6p2_and_carbon_crosscheck.py#L460-L570)).
+  - Proved by graph $H^1$ and by unit-pivot elimination on all 49 incomparable orbits, with planted torsion detected (*verifier* *(private checker, omitted from this export)*).
   - Integral Compositum cokernels and any later Lean formalization depend on it.
   - Check: an independent Smith normal form of the 60 × 60 cases.
 - **B-3 · Disagreement: "`11a1` ↦ 0 ∈ $\widehat{\mathbb Z[q]}$" (Carbon L62, C-03 at L32). This audit: REFUTED as stated.**
@@ -299,7 +299,7 @@ All 12 specs use the 13-key, 15-line schema except the INVALID control. They run
 - **B-8 · W16-6P2's class-$\mathcal C$ Gate-5 credit (L12, L445–L537). Verdict: QUALIFY.**
   - Orientation erasure is near-definitional.
   - The credit should rest on the scaling countermodel and T-2.
-  - Fable third check: does a definitional invariance theorem satisfy the plan's demand for a "formal impossibility theorem against a named class" ([plan](w16_foundational_attack_plan.md#L31-L38))?
+  - Fable third check: does a definitional invariance theorem satisfy the plan's demand for a "formal impossibility theorem against a named class" (*plan* *(private archive)*)?
 
 ## 7. Scope limitations and surviving open axioms for a theory of $\mathbb Z$
 
@@ -345,7 +345,7 @@ None of these were used. Every checkable mathematical statement they support was
 | `euler_factors` | 39.2 | `carbon_side` | 69.6 |
 | `meromorphy` | 295.8 | `atlas_screens` | 392.6 |
 
-- **Runs.** `uv run --offline --with sympy python3 -B attacks/checks/opus_audit_w16_6p2_and_carbon_crosscheck.py`. Options: `--stage`, `--checkpoint`, `--resume`, `--selftest`. Every stage runs under `signal.alarm(15)`. The overall facts digest is `619f5faeb12efd75`.
+- **Runs.** the private checker (omitted from this export). Options: `--stage`, `--checkpoint`, `--resume`, `--selftest`. Every stage runs under `signal.alarm(15)`. The overall facts digest is `619f5faeb12efd75`.
 - **Selftest (16/16).** It includes:
   - 11 targeted mutants, each required to fail at the invariant it targets (custody, lattice counts, discriminant, residue, CRT, induction, cone split, ghost bits, Atlas expectation and privacy);
   - planted-torsion controls;
@@ -372,7 +372,7 @@ None of these were used. Every checkable mathematical statement they support was
 - **Already in the record.**
   - 59 / 159 / 17 ([W6-07](../wave-06/webui_audit_w6_05_07_carbon.md#L161-L165)), and $\psi_4=\Theta$ with the witness $(1,1,1,-1,0)$ ([Fable, wave 6](../wave-06/alpoge_post_reread_fable.md#L213-L215));
   - $D(s)$, equal fixed-space dimensions and the reduction to $\zeta_{F_5}/\zeta$ ([Fable, wave 6](../wave-06/alpoge_post_reread_fable.md#L208-L221));
-  - the Brauer identity for $\chi_3$ through $\mathrm{Ind}_{C_5}\lambda$ ([W10-03/04 check](../checks/webui_audit_w10_03_04_carbon_check.py#L721-L721));
+  - the Brauer identity for $\chi_3$ through $\mathrm{Ind}_{C_5}\lambda$ (*W10-03/04 check* *(private checker, omitted from this export)*);
   - the relative Habiro model (*Sol* *(private archive)*);
   - the oriented census below 20,000 with $\varepsilon_2=-1$ ([Fable, wave 13](../checks/fable_audit_w13_p01_p06_check.py#L1788-L1815)), $J_\pm$, the jet colength and the Hermite determinant $2^{16}$;
   - the bounded-discrepancy rounding behind T-2 and the log-divergence mechanism behind the corollary (wiki B62; [Fable, wave 3](../wave-03/fable_unified_breakthrough.md#L342-L361) and [Astra, wave 3](../wave-03/audit_fable_unified_astra.md#L62-L66)).

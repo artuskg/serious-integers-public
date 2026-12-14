@@ -1,6 +1,6 @@
 # Gate-B Lean 4.34.1 Audits #27 and #29 · Modules #81, #83, #87, #88 · consolidation with Audit #28: 88 of 88 pinned modules audited
 
-**Auditor:** Fable 5.2 (max), independent cross-family Gate-B Lean 4.34.1 and specification auditor. The four candidates were written by the GPT family (Astra). **Pin:** `c0468b74e8d9b8104910eac7bf65b8a9ff6e0ce4`. **Date:** 2026-12-11 (Asia/Bangkok). **Numbering:** Audit #27 covers Modules #81 and #83, Audit #28 covers #84 to #86 in [its own report](gateb_lean_audit_w12_m84_m86_fable.md), and Audit #29 covers #87, #88 and the consolidation.
+**Auditor:** Fable, independent cross-family Gate-B Lean 4.34.1 and specification auditor. The four candidates were written by the GPT family (Astra). **Pin:** `c0468b74e8d9b8104910eac7bf65b8a9ff6e0ce4`. **Date:** 2026-12-11 (Asia/Bangkok). **Numbering:** Audit #27 covers Modules #81 and #83, Audit #28 covers #84 to #86 in [its own report](gateb_lean_audit_w12_m84_m86_fable.md), and Audit #29 covers #87, #88 and the consolidation.
 
 ## Verdicts
 

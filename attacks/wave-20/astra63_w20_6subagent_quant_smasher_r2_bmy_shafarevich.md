@@ -11,16 +11,16 @@ The ledger at `17f07df` records Row 20 as kernel-compiled. This round performed 
 
 **STEER-EPOCH 4H-C1-BRIDGE-A-O1-O5-KILL | APPLIED** in §§1.3, 2.0–2.4 and 4.1–4.2. **STEER-EPOCH 4H-C1-SKOLEM-L132-KILL | APPLIED** in §1.2. The [Round 1 results](astra63_w20_6subagent_quant_threshold_smasher.md) at `2e36c68` are the starting point. Integration began at `e706a4ef6c246db05be358d6f58e0370cbcc4f5f` and incorporates the [subsequent errata](ACTIVE_ERRATA.md#L145-L157), including the five objections at `c7dc195` and the additional order-nine and cyclic evidence at `35ba8cc`.
 
-All six parallel assignments used the following executed model and explicit `reasoningEffort`. The two mathematical columns separate work independent of the imports from applications or limits of the imports.
+The six assignments follow. The two mathematical columns separate work independent of the imports from applications or limits of the imports.
 
-| Seat | Executed model | Effort | Unconditional result or paper proposal | Trusted-import-conditional conclusion and open comparison |
-|---|---|---|---|---|
-| Q1-R2 | gpt-6.3-astra | max | Proposed rational floor 36 and elliptic floor 21. Cyclic divisor degree 2892 and eight smooth full-level support points at the test prime | The full septic and printed height budgets remain open |
-| Q2-R2 | gpt-6.3-astra | max | Checked the repaired order-nine argument. At ten only the unequal four-term square with small tail gap remains in this reduction | The quintic zero test needs only fixed cuts. The last sign test still has varying precision |
-| Q3-R2 | gpt-6.3-astra | max | Local thickness optimization, finite correction fan, determinant upper comparison, genus-two obstruction | Proposed all-genus Row 05 via EV. Free intercept for Row 24, with the Ackermann comparison open |
-| Q4-R2 | gpt-6.3-astra | max | Padé family in every degree at every supplied index. Sharp weight depending on image dimension | EV leaves scalar heights. Explicit abc leaves finite cubic windows at every fixed index |
-| Q5-R2 | gpt-6.3-astra | max | Hodge and general Griffiths slopes, integral splitting and one extension-field decision | Szpiro and Count for split blocks of unbounded total size. Conditional Row 17 finite search. Uniform Row 29 remains open |
-| Q6-R2 | gpt-6.3-astra | max | Proposed power saving for the bounded census, three-leg digit identity and CM criterion | Both smaller OA-08 cuts have forced roots. The last band and the full field comparison remain |
+| Seat | Unconditional result or paper proposal | Trusted-import-conditional conclusion and open comparison |
+|---|---|---|
+| Q1-R2 | Proposed rational floor 36 and elliptic floor 21. Cyclic divisor degree 2892 and eight smooth full-level support points at the test prime | The full septic and printed height budgets remain open |
+| Q2-R2 | Checked the repaired order-nine argument. At ten only the unequal four-term square with small tail gap remains in this reduction | The quintic zero test needs only fixed cuts. The last sign test still has varying precision |
+| Q3-R2 | Local thickness optimization, finite correction fan, determinant upper comparison, genus-two obstruction | Proposed all-genus Row 05 via EV. Free intercept for Row 24, with the Ackermann comparison open |
+| Q4-R2 | Padé family in every degree at every supplied index. Sharp weight depending on image dimension | EV leaves scalar heights. Explicit abc leaves finite cubic windows at every fixed index |
+| Q5-R2 | Hodge and general Griffiths slopes, integral splitting and one extension-field decision | Szpiro and Count for split blocks of unbounded total size. Conditional Row 17 finite search. Uniform Row 29 remains open |
+| Q6-R2 | Proposed power saving for the bounded census, three-leg digit identity and CM criterion | Both smaller OA-08 cuts have forced roots. The last band and the full field comparison remain |
 
 **Foundational leverage.** The same conormal inequalities on resolved subvarieties charge field discriminants in Rows 05 and 18. In Row 05 the proposed extra input is a local length $q^2/M$ at a stack node. It produces the reciprocal weight after minimizing a quadratic. In Row 18 the input is the weight of a jet determinant, leaving the heights of actual scalar images. In Row 29 even a fixed-format conductor estimate with this field dependence still needs one recursive bound across formats.
 

@@ -1,6 +1,6 @@
 # Wave 21 | Quantitative design for a 48-hour proof sprint
 
-Astra 6.3 max · 13 December 2026 Bangkok · Stage B · **Gate C: 0/6** · Research leverage HIGH for allocation · No dispatch or theorem promotion.
+Astra · 13 December 2026 Bangkok · Stage B · **Gate C: 0/6** · Research leverage HIGH for allocation · No dispatch or theorem promotion.
 
 **Decision.** Once the lead releases the existing launch hold after synthesis, use **I01–I12 and S01–S12** without waiting for a kernel result. Keep exactly twelve deep seats unspent. The first two pursue signed prime sums with different arithmetic inputs. Four pursue the missing non-CM height estimates. The other six cover the rational constant, stable height, recurrence signs, coefficient heights, integer pairing and sum-product. All twelve retain their targets under an external pass because none follows merely from zero location, degree bounds, decidability or a qualitative height inequality. The most useful negative return would locate the precise cost preventing a proof at the printed bound.
 

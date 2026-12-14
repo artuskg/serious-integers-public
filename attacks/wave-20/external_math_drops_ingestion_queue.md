@@ -33,7 +33,7 @@ The first December review recorded all twelve endpoints as dependency-unaudited,
 
 ### Ready-to-launch batches
 
-Each row is one six-subagent assignment. Use six native **gpt-6.3-astra, max** seats per batch on the pinned sources. Return one exact statement comparison, a proof or smallest missing lemma, a falsifiable control and the applicable stop rule per seat. Use the same AWS, archive-preservation, quarantine and no-build constraints as this intake. These are proposed assignments. They have not been launched. B1 is the next P0 seat if only batch A fits.
+Each row is one six-subagent assignment. Use six native **same-family AI** seats per batch on the pinned sources. Return one exact statement comparison, a proof or smallest missing lemma, a falsifiable control and the applicable stop rule per seat. Use the same AWS, archive-preservation, quarantine and no-build constraints as this intake. These are proposed assignments. They have not been launched. B1 is the next P0 seat if only batch A fits.
 
 | Batch | Seat 1 | Seat 2 | Seat 3 | Seat 4 | Seat 5 | Seat 6 |
 |---|---|---|---|---|---|---|

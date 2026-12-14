@@ -1,4 +1,4 @@
-# FINAL REPORT — Persistent Discovery Lab, Twin B (Fable 5.2 max, Frontier-Aware)
+# FINAL REPORT — Persistent Discovery Lab, Twin B (Fable, Frontier-Aware)
 
 12 December 2026. Start `HEAD` `84a18fd`; `HEAD` at the Phase-3 novelty check `28f9bbd` (other agents committed during the run). Archive `attacks/wave-15r/statements_only.tar`: 346,624 bytes, SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8`.
 
@@ -120,4 +120,4 @@ Checks made against my own results:
 
 ## 5. Guardrails
 
-Outputs are confined to this directory; scratch output went to a scratch volume outside the repository. No read, grep or listing of the Twin A directory or of `attacks/wave-20/web_ui_*`. Modular-form matrices only at `N < 120` (the engine refuses other levels); `N = 53,130`, `2534` appear only in integer arithmetic; Lemma D was checked on geometry alone. No `lean`, `lake`, `leanchecker`. No commit, push or shell delete. Wiki, ledger and report lines were displayed only through the filter dropping lines that match `h1\b|sealed|holdout|showdown`; nothing matching was displayed.
+Outputs are confined to this directory; scratch output went to a scratch volume outside the repository. No read, grep or listing of the Twin A directory or of `attacks/wave-20/private-archive`. Modular-form matrices only at `N < 120` (the engine refuses other levels); `N = 53,130`, `2534` appear only in integer arithmetic; Lemma D was checked on geometry alone. No `lean`, `lake`, `leanchecker`. No commit, push or shell delete. Wiki, ledger and report lines were displayed only through the filter dropping lines that match `h1\b|sealed|holdout|showdown`; nothing matching was displayed.

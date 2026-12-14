@@ -265,7 +265,7 @@ def update_index(base_dir: Path) -> None:
     lines = [
         "# Public Cryptographic Timestamps (`serious-integers-public`)",
         "",
-        "Each directory below holds an independent 3-layer timestamp bundle proving the exact Git commit SHA, tree SHA, and file-by-file SHA-256 manifest of `artuskg/serious-integers-public` existed no later than the recorded UTC time:",
+        "Each directory below holds an independent 3-layer timestamp bundle proving the exact Git commit SHA, tree SHA, and file-by-file SHA-256 manifest of `https://github.com/artuskg/serious-integers-public` existed no later than the recorded UTC time:",
         "",
         "1. **OpenTimestamps (`.ots`):** Bitcoin blockchain Merkle proof (zero-trust; verify offline with `ots verify manifest.txt.ots` after upgrading once Bitcoin confirms).",
         "2. **RFC 3161 (`.tsr`):** Signed X.509 timestamp tokens from DigiCert and FreeTSA (inspect with `openssl ts -reply -in manifest.txt.digicert.tsr -text`).",

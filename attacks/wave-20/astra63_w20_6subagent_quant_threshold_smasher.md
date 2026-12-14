@@ -4,16 +4,16 @@
 
 I worked backwards from the literal predicates in [the 41 files](../../statements_only/statements_only/) and their *frozen tar* *(private archive)*. Source baseline `b9a31e3cace8cdea99f9791e396b4ab05f3cb1f0`. The *manifest* *(pinned Tier-1 external import)* and *Rule 9* *(private archive)* determine the scope of **[trusted_external_import]**. The pins are `openai/math@0a7d702b`, `formal-papers@6fbdced1` and `symmetric-q-stability-lean@d891d0d7`. Only the first supplies premises used here. The comparator declarations identify interfaces. I did no upstream proof audit.
 
-Six parallel research assignments completed. Each result record confirmed the executed model and the explicit `reasoningEffort` shown below. The two mathematical columns separate paper deductions from consequences requiring an import. New proofs tagged `unchecked` await independent scrutiny. Only independently audited premises may be reused as such.
+Six parallel research assignments completed. The two mathematical columns separate paper deductions from consequences requiring an import. New proofs tagged `unchecked` await independent scrutiny. Only independently audited premises may be reused as such.
 
-| Seat | Executed model | Effort | Unconditional paper result | Trusted-import-conditional result and remaining cost |
-|---|---|---|---|---|
-| Q1 | gpt-6.3-astra | max | Exact joint abc windows, intrinsic field height ranges | Fixed-index decision, rational-power F1 and narrower OA-08 estimates. No uniform T3 multiplier |
-| Q2 | gpt-6.3-astra | max | Sharp total determinant weight, fibre dimension budget | Row 18 finite test per integer tuple. Additive costs still unbounded numerically |
-| Q3 | gpt-6.3-astra | max | Proposed rational floor 35 by mixed root counts. Finite elliptic moduli at 14 with four distinct bundles | Positive-defect route still needs the septic list and both Ackermann comparisons |
-| Q4 | gpt-6.3-astra | max | Proposed simple positivity through order 9 and an all-order zero class | Quintic graph reduces to one edge of one cut. No uniform last-index bounds |
-| Q5 | gpt-6.3-astra | max | Cubic slices, plane and component slices, low-rank counts | Moving incidence slopes and a pole-order test. Exceptional heights remain |
-| Q6 | gpt-6.3-astra | max | Genus-two correction and exact implication from full HC | All four inequalities on a family in every genus. Universal comparison still missing |
+| Seat | Unconditional paper result | Trusted-import-conditional result and remaining cost |
+|---|---|---|
+| Q1 | Exact joint abc windows, intrinsic field height ranges | Fixed-index decision, rational-power F1 and narrower OA-08 estimates. No uniform T3 multiplier |
+| Q2 | Sharp total determinant weight, fibre dimension budget | Row 18 finite test per integer tuple. Additive costs still unbounded numerically |
+| Q3 | Proposed rational floor 35 by mixed root counts. Finite elliptic moduli at 14 with four distinct bundles | Positive-defect route still needs the septic list and both Ackermann comparisons |
+| Q4 | Proposed simple positivity through order 9 and an all-order zero class | Quintic graph reduces to one edge of one cut. No uniform last-index bounds |
+| Q5 | Cubic slices, plane and component slices, low-rank counts | Moving incidence slopes and a pole-order test. Exceptional heights remain |
+| Q6 | Genus-two correction and exact implication from full HC | All four inequalities on a family in every genus. Universal comparison still missing |
 
 Notation is local to each seat. $T_0(x)=x$, $T_{j+1}(x)=2^{T_j(x)}$. Logs are natural unless marked. EV denotes **[trusted_external_import | openai/math@0a7d702b | EffectiveVojta.Solvers.coverage, solve_correct, prescribed_correct]** at *383.02* *(pinned Tier-1 external import)*. We use its smooth proper bounded-degree formulation with presented heights and truncated support. A prescribed intercept fixes the inequality off a proper exceptional set. No numerical size for this set is implicit.
 

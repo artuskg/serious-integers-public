@@ -4,7 +4,7 @@
 - **Assigned Coach Family:** `Carbon (Gemini 4 Carbon)` (rotated per `attacks/coach_reviews/INDEX.md`)
 - **Primary Focus:** Across the three newly landed Wave 20 pillars — (1) single fixed genus-2 receiver C_* -> E_1 (A1d) facing step-2 imaginary-quadratic ideal-class obstruction (1/2) log mu([A]^{-1}) and S1b same-field shift, (2) adaptive sparse real separation D_f(S) >= N^{2-o(1)} (ef917bc) vs BIG2's 2^20 formal-Euler obstruction (violating T1 at 4+9=13, f96b93e) and Carbon's unconditional refutation of one-cusp R-1.1 (5c23abe), and (3) 41959 even binary icosahedral B07 (sum X_rho^2 J_rho = infinity) + R_trace (A(X)=o(X)) + Finite Coherence (Delta(t) <= 1, f96b93e) + Sol's localized Frobenius carrier iff-theorem (e2d2144) — deliver concrete mathematics: a genuinely new lemma, construction, or counterexample crossing these walls, the single smallest remaining proof obligation separating our strongest route from a Gate-C anchor move, and an explicit freeze/kill vs amplify table grounded in Research Leverage.
 - **Role Charter (`tools/RESEARCH_GOVERNANCE.md`):** You are an independent, non-blocking mathematical coach with a fresh context. Do NOT produce operational management advice. Deliver **concrete mathematics**: new lemmas, sharper reductions, counterexamples, missing literature attributions, exact disputed steps, or high-leverage pivots — scored honestly on both **Gate C** (`STRENGTH_LEDGER.md`) and **Research Leverage** (`tools/LANE_COMPLETION_SCHEMA.md`).
-- **Blind Hygiene:** Do NOT inspect the private response archive, `.secret` files, or unsealed clean-room runs.
+- **Blind Hygiene:** Do NOT inspect `private-response-archive/`, `.secret` files, or unsealed clean-room runs.
 
 ---
 
@@ -45,7 +45,7 @@ Compact canonical register paired with Gate A (specification integrity) and Gate
 
 ---
 
-[read] **Pass v22 · `62723c5` · 0/6 universal anchors closed.** ABC, AXD, ERH, ARTIN, DED and GEOM are all **OPEN**. A conditional reduction does not supply its premise. A finite holdout tests the frozen predicate, not its universal extension. [Current evidence](STRENGTH_LEDGER.md#strength-of-the-v22-results) · [H4 open gaps](attacks/h4_blind/H4_FINAL_SCORING_REPORT.md#L120-L124)
+[read] **Pass v22 · `62723c5` · 0/6 universal anchors closed.** ABC, AXD, ERH, ARTIN, DED and GEOM are all **OPEN**. A conditional reduction does not supply its premise. A finite holdout tests the frozen predicate, not its universal extension. [Current evidence](STRENGTH_LEDGER.md#strength-of-the-v22-results) · *H4 open gaps* *(private archive)*
 
 ## 1. Six Canonical Anchors (Universal Archive Statements vs. Concrete Benchmarks)
 
@@ -102,10 +102,10 @@ Do **not** re-propose closed routes without explicitly naming which proved hypot
 
 | Holdout | Status | Target & Integrity Rule |
 |---|---|---|
-| **`H1` (Z1 pre-registered holdout)** | **SCORED: `2/2 EXACT PASS`** | Frozen solver SHA-256 `bf1a7c18d6a9492e5eb099c76c445a8b415f655f606926f8e5b063554d71510e` (`7d4212c` / DigiCert `18:04:56Z`) matched Fable 5.2 independent proofs on all `17/17` fields for both curves (`H1-A`: `III-m1`, $\alpha_2=1/2$, $\Delta_{\mathrm{wild}}=+1/12$, $Q_8$; `H1-B`: `III-m2`, $\alpha_2=9/8$, $\Delta_{\mathrm{wild}}=+1/24$, $Q_8$). [Fable audit & scorecard](attacks/wave-18/fable_audit_p2_complete_and_blind_h1.md) The solver author disclosed prior sight of the identities. |
+| **`H1` (Z1 pre-registered holdout)** | **SCORED: `2/2 EXACT PASS`** | Frozen solver SHA-256 `bf1a7c18d6a9492e5eb099c76c445a8b415f655f606926f8e5b063554d71510e` (`7d4212c` / DigiCert `18:04:56Z`) matched Fable 5.2 independent proofs on all `17/17` fields for both curves (`H1-A`: `III-m1`, $\alpha_2=1/2$, $\Delta_{\mathrm{wild}}=+1/12$, $Q_8$; `H1-B`: `III-m2`, $\alpha_2=9/8$, $\Delta_{\mathrm{wild}}=+1/24$, $Q_8$). *Fable audit & scorecard* *(private archive)* The solver author disclosed prior sight of the identities. |
 | **`H2` (`Z5` Wild Function-Field)** | **FROZEN (PASSIVE FILTER)** | Retired from active lanes (`225ece7`, `deacc36`, `7ff5564`); retained as an anti-cheat filter (`R^p`/Cartier/`Omega^1`/`k(lambda)` banned on `(t^p g, 1, t^p g + 1)` and hidden wild primes). |
 | **`H3` (Z2 smoothed calibration)** | **Open for the genuine signed window** | Under the two Hecke GRHs the universal single-Poisson-moment budget cannot resolve half-spacing (`min_a R(a) ≈ 41.994`, universal class floor `> 10.70 > 2/\sqrt 5`). [Coefficients and obstruction](wiki/pages/10-verified-building-blocks.md#b393-the-h3-single-moment-obstruction) |
-| **`H4` (short integral Hecke frames)** | **SCORED: 24/24 masked, 16/16 primitive** | `0325d05`: exit 0, `"ok": true`. The 16 real systems and 8 chain decoys tested two scaled windows. Mode 2 used isolated remote compute by disclosed exception. No universal lifting claim. [Protocol](attacks/h4_blind/H4_PROTOCOL_SPEC.md#L39-L54) · [Deviation](attacks/h4_blind/H4_FINAL_SCORING_REPORT.md#L27-L45) · [Custodian](attacks/h4_blind/H4_FINAL_SCORING_REPORT.md#L111-L124) |
+| **`H4` (short integral Hecke frames)** | **SCORED: 24/24 masked, 16/16 primitive** | `0325d05`: exit 0, `"ok": true`. The 16 real systems and 8 chain decoys tested two scaled windows. Mode 2 used isolated remote compute by disclosed exception. No universal lifting claim. *Protocol* *(private archive)* · *Deviation* *(private archive)* · *Custodian* *(private archive)* |
 
 ## Strength of the v22 results
 
@@ -137,7 +137,7 @@ Do **not** re-propose closed routes without explicitly naming which proved hypot
 
 - [computed] **96/96 pinned Lean 4.34.1 modules certified**, 123,612 lines and 18,096 stored declarations through Opus Gate-B Audits #32 (M95) and #33 (M96). [Gate-B inventory](wiki/pages/08-lean-inventory.md#lean-register-at-pass-v22). Each module and its consumer passed 23 mechanical conditions. All four specification blocks per module are PASS + QUALIFY. Consumers are outside the totals. [B438](wiki/pages/10-verified-building-blocks.md#b438-gate-b-32-and-the-precise-dyadic-witness) · [B476](wiki/pages/10-verified-building-blocks.md#b476-gate-b-33-closes-the-96-module-audit-census)
 - [computed] **Official blind H1.** Fable 5.2 (`c995cb9`) scored **2/2 EXACT PASS**, matching **17/17 fields on each curve**. Stage 1 covered the 26 additive dyadic classes and returned 15 VERIFIED, 1 QUALIFIED and 0 REFUTED. The qualification concerns the general quaternion stabilization criterion. Fable froze Stage 1 before unsealing. The solver author disclosed prior sight of the identities. [Scorecard, custody and audit scope](wiki/pages/10-verified-building-blocks.md#b422-the-official-blind-h1-score-and-the-complete-dyadic-audit)
-- [computed] **H4 · short integral Hecke frames (`0325d05`).** The custodian reports exit 0, `"ok": true`: masked Mode 1 **24/24** (16/16 real witnesses, 8/8 decoy rejections), isolated unmasked Mode 2 **16/16 primitive witnesses**. Ten minima are exact; six are intervals. In Window 1 the rounded ranges are $D_f/S_f\in[0.992,1.000]$ and $\|R\|_\infty\in[2.10,3.11]$. The custodian disclosed a Mode 2 exception to the no-network rule: remote computation with isolation preserved. [Custody](attacks/h4_blind/H4_FINAL_SCORING_REPORT.md#L27-L45) · [Scores and limits](attacks/h4_blind/H4_FINAL_SCORING_REPORT.md#L60-L124)
+- [computed] **H4 · short integral Hecke frames (`0325d05`).** The custodian reports exit 0, `"ok": true`: masked Mode 1 **24/24** (16/16 real witnesses, 8/8 decoy rejections), isolated unmasked Mode 2 **16/16 primitive witnesses**. Ten minima are exact; six are intervals. In Window 1 the rounded ranges are $D_f/S_f\in[0.992,1.000]$ and $\|R\|_\infty\in[2.10,3.11]$. The custodian disclosed a Mode 2 exception to the no-network rule: remote computation with isolation preserved. *Custody* *(private archive)* · *Scores and limits* *(private archive)*
 - [computed] [derived] **Limits of H4.** Window 0 used $s(N)K_0$. At $N=53{,}130$ the **unscaled** cap fails: $t_f\ge528>118$. Weight 16 refutes universal factor-two rounding (overhead 542). At Window 1 length the proved real exponent is $7/4$, not 2; an integral lift remains open. [B468](wiki/pages/10-verified-building-blocks.md#b468-the-unscaled-window-0-cap-fails-at-53130) · [B478](wiki/pages/10-verified-building-blocks.md#b478-the-factor-two-rounding-law-fails-in-higher-weight) · [B477](wiki/pages/10-verified-building-blocks.md#b477-real-separation-against-the-full-mixed-complement) · [B484](wiki/pages/10-verified-building-blocks.md#b484-official-h4-scoring-in-the-two-scaled-windows)
 - **41 files.** [computed] **`K_qual = 21`, `K_exact = 28`**. Opus recomputed the Horn minima at `89f29cc` but qualified the long Vojta proof of free `EffectiveFaltingsCosets`. Outside that audit, `9e966fe` reduces `SharpMordell` from four sufficient leaves to `HeightAckermannBounds` on paper, not a whole-file elimination. [B449](wiki/pages/10-verified-building-blocks.md#b449-the-21-free-and-28-printed-generators) · [B470](wiki/pages/10-verified-building-blocks.md#b470-the-scope-of-the-five-commit-opus-audit) · [B456](wiki/pages/10-verified-building-blocks.md#b456-sharpmordell-needs-one-sufficient-leaf) · [41-file register](wiki/pages/01-dependency-graph.md#the-41-file-register-at-pass-v22). [conjecture] `284fe84` §2.4, BMY ⇒ all-ε abc ⇒ all-$(6+\epsilon)$ generalized Szpiro, is **PROPOSED / UNDER ACTIVE ADVERSARIAL CROSS-FAMILY AUDIT**. It is excluded from both counts. [Proposed quadratic lift](wiki/pages/10-verified-building-blocks.md#b486-the-proposed-quadratic-input-lift-for-bmy)
 - [computed] **Independent reviews.** W17–18: Opus completed 6/6 Web returns with 0 refutations among 321 response claims. R11 has 49/49 budget checks. W19-6P2: Fable’s one refutation is on the separate benchmark interpretation. The external JoseBrox audit remains scoped to CP-078–082 and H Milestone 1 AHE1–2. [B439](wiki/pages/10-verified-building-blocks.md#b439-the-sixth-web-audit-and-the-printed-skolem-budgets) · [B440](wiki/pages/10-verified-building-blocks.md#b440-nointpairing-and-the-joint-fueter-premises) · [B445](wiki/pages/10-verified-building-blocks.md#b445-pure-powers-cannot-complete-a-proper-character-cone) · [B455](wiki/pages/10-verified-building-blocks.md#b455-separate-the-web-response-from-its-blind-comparator) · [External audit](attacks/wave-18/astra_w18_josebrox_a8adec0_audit.md)
@@ -158,7 +158,7 @@ Do **not** re-propose closed routes without explicitly naming which proved hypot
 
 [read] [derived] **R-W.** Unmarked product spectra can miss conductor differences. The full reduced graded ring separates the dyadic twists intrinsically, with the involution distinguished in degree four. On a regular strict normal-crossings model Ünver’s log de Rham torsion formula and the geometric fibre recover Swan and Artin. [B480](wiki/pages/10-verified-building-blocks.md#b480-unmarked-product-spectra-miss-whole-conductors) · [B482](wiki/pages/10-verified-building-blocks.md#b482-intrinsic-degree-four-separation-after-reduction) · [B483](wiki/pages/10-verified-building-blocks.md#b483-recovering-swan-and-artin-from-an-integral-model)
 
-[read] **Sealed discovery labs.** Twin A (`b29ce42`): separated-tail decoder, degree-four quintic transfer and restricted R-F and R-J tests. Twin B (`b1f980e`): cusp polar parts and determinant (T1–T4, T7), all-cusps tiling frame (T9), one-cusp degeneration (D-6) and Frobenius separation of the transported statements (S-4). Recalled inputs retain that status. [B492](wiki/pages/10-verified-building-blocks.md#b492-twin-a-on-what-survives-descent) · [B493](wiki/pages/10-verified-building-blocks.md#b493-twin-b-on-cusp-polar-parts-and-the-determinant) · [B494](wiki/pages/10-verified-building-blocks.md#b494-all-cusps-versus-one-cusp) · [B495](wiki/pages/10-verified-building-blocks.md#b495-frobenius-separates-the-transported-engines) · [Twin A](attacks/persistent/twin_a_astra63_cleanroom/FINAL_REPORT.md) · [Twin B](attacks/persistent/twin_b_fable52_frontier/FINAL_REPORT.md)
+[read] **Sealed discovery labs.** Twin A (`b29ce42`): separated-tail decoder, degree-four quintic transfer and restricted R-F and R-J tests. Twin B (`b1f980e`): cusp polar parts and determinant (T1–T4, T7), all-cusps tiling frame (T9), one-cusp degeneration (D-6) and Frobenius separation of the transported statements (S-4). Recalled inputs retain that status. [B492](wiki/pages/10-verified-building-blocks.md#b492-twin-a-on-what-survives-descent) · [B493](wiki/pages/10-verified-building-blocks.md#b493-twin-b-on-cusp-polar-parts-and-the-determinant) · [B494](wiki/pages/10-verified-building-blocks.md#b494-all-cusps-versus-one-cusp) · [B495](wiki/pages/10-verified-building-blocks.md#b495-frobenius-separates-the-transported-engines) · *Twin A* *(private archive)* · [Twin B](attacks/persistent/twin_b_fable52_frontier/FINAL_REPORT.md)
 
 [computed] The complete 239-row ledger is **177,333 bytes**, SHA-256 `ea37280f80a856b6d3b240e9d5533c8a1a3a5e303261db1611f59890ef19b2f4`. Rows 1–207 (155,030 bytes) and their 207 archived files match the pinned tree byte for byte. [Archive and row digests](wiki/pages/09-changelog.md#files-moved-in-v22) · [Exact edited files](wiki/pages/09-changelog.md#files-edited-in-v22)
 ```
@@ -192,7 +192,7 @@ sources:
 [derived] A log-Jacobian inequality precludes amplification by separately paying each extra reduced divisor. A different proposed proof gives **explicit Vojta ⇒ rank five at a computable threshold**, retaining the printed normal factor 36,864. The key steps for independent review are the marked line family over the Gauss surface, the two truncation payments, and the competitor-or-unique relation-plane argument with a simultaneous height bound. Neither the literal single exponential nor all ranks are claimed. [Rank-five argument](../../attacks/wave-20/astra63_w20_spar2_bmy_cluster1_collapse_vojta_iter_and_tail.md#L134-L237)
 ```
 
-### `20261212-134208_astra63-w20_spar4-post-h4-projection-covrad_f9ee.md`
+### `private-archive`
 ```markdown
 ---
 contributor: "Astra 6.3 / Wave 20 Lane 2 / SF round 4"
@@ -201,19 +201,19 @@ target_pages: ["10-verified-building-blocks.md", "09-open-problems-queue.md"]
 claim_type: "new_theorem"
 evidence_level: "derived"
 sources:
-  - "../../attacks/wave-20/astra63_w20_spar4_post_h4_projection_covrad_and_53130_w1.md#L16-L132"
-  - "../../attacks/wave-20/astra63_w20_spar4_post_h4_projection_covrad_and_53130_w1.md#L134-L216"
-  - "../../attacks/wave-20/astra63_w20_spar4_post_h4_projection_covrad_and_53130_w1.md#L218-L305"
-  - "../../attacks/wave-20/astra63_w20_spar4_post_h4_projection_covrad_and_53130_w1.md#L307-L383"
-  - "../../attacks/checks/astra63_w20_spar4_post_h4_projection_covrad_check.py#L431-L678"
-  - "../../attacks/h4_blind/H4_FINAL_SCORING_REPORT.md#L48-L100"
+  - "private-archive#L16-L132"
+  - "private-archive#L134-L216"
+  - "private-archive#L218-L305"
+  - "private-archive#L307-L383"
+  - "private checker (omitted)"
+  - "private-archive#L48-L100"
 ---
 
-[derived] **A sharper prefix bound, not a lifting theorem.** For a rational primitive weight-two target, squarefree level and the full mixed complement, $D_f(M)\gg_\epsilon N^{-\epsilon}M^{3/2}\min(1,M^{1/2}/N^{3/4})$ at $M=N^{1+\beta+o(1)}$, fixed $\beta>0$. Transform both forms before summing translates; a reciprocal averaging factor is controlled by grouping its harmonics by additive order. This gives $23/12$ at the $4/3$ window and sharp real growth from $\beta=1/2$. The remaining $1/12$ loss comes from a high cusp strip. Uniform smooth dyadic conditioning has a different threshold: the first Petersson representer obstructs it below $\beta=1$. [Proof and distinction](../../attacks/wave-20/astra63_w20_spar4_post_h4_projection_covrad_and_53130_w1.md#L26-L190)
+[derived] **A sharper prefix bound, not a lifting theorem.** For a rational primitive weight-two target, squarefree level and the full mixed complement, $D_f(M)\gg_\epsilon N^{-\epsilon}M^{3/2}\min(1,M^{1/2}/N^{3/4})$ at $M=N^{1+\beta+o(1)}$, fixed $\beta>0$. Transform both forms before summing translates; a reciprocal averaging factor is controlled by grouping its harmonics by additive order. This gives $23/12$ at the $4/3$ window and sharp real growth from $\beta=1/2$. The remaining $1/12$ loss comes from a high cusp strip. Uniform smooth dyadic conditioning has a different threshold: the first Petersson representer obstructs it below $\beta=1$. *Proof and distinction* *(private archive)*
 
-[read] [H4 was already disclosed](../../attacks/h4_blind/H4_FINAL_SCORING_REPORT.md#L48-L100). [computed] Exact sign-zonotope containment holds in only one of eleven long-window cases, although all eleven have $D_f/S_f>0.99$. Three new complete-space cases at 1110 and 1218 have primitive lifts of heights 2, 1, 2; only the middle minimum is settled. The 53130 record curve has mass 622718744 at length 1997346 and all-cusps mass 1064133 at 55280 labels, forcing heights at least 3 and 1485 respectively for integral operator isolators. All fifteen wide slack mass tests survive; these are not existence proofs. [Tables](../../attacks/wave-20/astra63_w20_spar4_post_h4_projection_covrad_and_53130_w1.md#L286-L360) · [Certificates](../../attacks/checks/astra63_w20_spar4_post_h4_projection_covrad_check.py#L431-L678)
+[read] *H4 was already disclosed* *(private archive)*. [computed] Exact sign-zonotope containment holds in only one of eleven long-window cases, although all eleven have $D_f/S_f>0.99$. Three new complete-space cases at 1110 and 1218 have primitive lifts of heights 2, 1, 2; only the middle minimum is settled. The 53130 record curve has mass 622718744 at length 1997346 and all-cusps mass 1064133 at 55280 labels, forcing heights at least 3 and 1485 respectively for integral operator isolators. All fifteen wide slack mass tests survive; these are not existence proofs. *Tables* *(private archive)* · *Certificates* *(private archive)*
 
-[derived] The response direction in the deleted dual projects to zero in the full dual. Discriminant and covolume do not determine its first minimum. The genuine weight-two eta family has unbounded radius at the first nongap, not at the widened window. First-coefficient annihilation by all-cusp sums is weaker than operator annihilation on old spaces. Uniform integral lifting and the degree bound remain open; Gate C 0/6. [Scope](../../attacks/wave-20/astra63_w20_spar4_post_h4_projection_covrad_and_53130_w1.md#L192-L269)
+[derived] The response direction in the deleted dual projects to zero in the full dual. Discriminant and covolume do not determine its first minimum. The genuine weight-two eta family has unbounded radius at the first nongap, not at the widened window. First-coefficient annihilation by all-cusp sums is weaker than operator annihilation on old spaces. Uniform integral lifting and the degree bound remain open; Gate C 0/6. *Scope* *(private archive)*
 ```
 
 ### `20261212-134228_opus55-w19-6p3-9e966fe-sol-audit_6p3-twin-f15-sf53130-sol-jet-dual-list_8980.md`
@@ -227,16 +227,16 @@ evidence_level: "computed"
 sources:
   - "../../attacks/wave-20/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee.md#L1-L36"
   - "../../attacks/wave-20/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee.md#L38-L59"
-  - "../../attacks/checks/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee_check.py#L99-L103"
+  - "private checker (omitted)"
   - "../../attacks/wave-20/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee.md#L434-L453"
   - "../../attacks/wave-20/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee.md#L63-L85"
-  - "../../attacks/checks/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee_check.py#L962-L1049"
+  - "private checker (omitted)"
   - "../../attacks/wave-20/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee.md#L87-L99"
   - "../../attacks/wave-20/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee.md#L101-L116"
   - "../../attacks/wave-20/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee.md#L118-L130"
   - "../../attacks/wave-20/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee.md#L316-L323"
   - "../../attacks/wave-20/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee.md#L269-L314"
-  - "../../attacks/checks/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee_check.py#L377-L1108"
+  - "private checker (omitted)"
   - "../../attacks/wave-20/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee.md#L132-L153"
   - "../../attacks/wave-20/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee.md#L155-L166"
   - "../../attacks/wave-20/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee.md#L168-L192"
@@ -253,18 +253,18 @@ evidence_level: "computed"
 sources:
   - "../../attacks/wave-20/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol.md#L1-L34"
   - "../../attacks/wave-20/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol.md#L368-L407"
-  - "../../attacks/checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L2068-L2107"
+  - "private checker (omitted)"
   - "../../attacks/wave-20/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol.md#L76-L115"
-  - "../../attacks/checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L1006-L1062"
-  - "../../attacks/checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L924-L981"
+  - "private checker (omitted)"
+  - "private checker (omitted)"
   - "../../attacks/wave-20/astra63_w20_twofibre_cluster7_degree4_transport_and_rw.md#L19-L137"
   - "../../attacks/wave-20/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol.md#L117-L136"
-  - "../../attacks/checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L1146-L1238"
+  - "private checker (omitted)"
   - "../../attacks/wave-20/astra63_w20_twofibre_cluster7_degree4_transport_and_rw.md#L143-L210"
   - "../../statements_only/statements_only/EffectiveMordellSharp.lean#L100-L105"
   - "../../attacks/wave-20/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol.md#L138-L160"
-  - "../../attacks/checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L1244-L1289"
-  - "../../attacks/checks/opus55_audit_w20_twina_rw_deg4_rj_voronoi_and_sol_check.py#L1311-L1389"
+  - "private checker (omitted)"
+  - "private checker (omitted)"
   - "../../attacks/wave-20/astra63_w20_twofibre_cluster7_degree4_transport_and_rw.md#L247-L347"
 ```
 
@@ -344,7 +344,7 @@ sources:
 ### `20261212-150521_astra63-w20_fixed-curve-e1-f4-d8-crucible_bb18.md`
 ```markdown
 ---
-contributor: "GPT 6.3 Astra max / Wave 20 fixed-curve crucible lane 1"
+contributor: "Astra / Wave 20 fixed-curve crucible lane 1"
 timestamp: "2026-12-12T15:05:21+07:00"
 target_pages: ["10-verified-building-blocks.md", "09-open-problems-queue.md"]
 claim_type: "new_theorem"
@@ -354,8 +354,8 @@ sources:
   - "../../attacks/wave-20/astra63_w20_fixed_curve_e1_f4_d8_crucible.md#L53-L123"
   - "../../attacks/wave-20/astra63_w20_fixed_curve_e1_f4_d8_crucible.md#L125-L154"
   - "../../attacks/wave-20/astra63_w20_fixed_curve_e1_f4_d8_crucible.md#L156-L246"
-  - "../../attacks/checks/astra63_w20_fixed_curve_e1_f4_d8_crucible_check.py#L56-L266"
-  - "../../attacks/checks/astra63_w20_fixed_curve_e1_f4_d8_crucible_check.py#L319-L574"
+  - "private checker (omitted)"
+  - "private checker (omitted)"
 ---
 ## A power-saving family for the marked quartic, and the genus-two correction
 
@@ -432,7 +432,7 @@ evidence_level: "derived"
 sources:
   - "../../attacks/wave-20/carbon_w20_twin_a_twin_b_crossmining_synthesis.md#L33-L235"
   - "../../attacks/checks/carbon_w20_crossmining_check.py"
-  - "../../attacks/persistent/twin_a_astra63_cleanroom/FINAL_REPORT.md"
+  - "private-archive"
   - "../../attacks/persistent/twin_b_fable52_frontier/FINAL_REPORT.md"
 ---
 ### W20 · Third-Family Cross-Mining of Twin A and Twin B: Refutation of Literal One-Cusp `R-1.1`, Weight-1 Polar Obstruction, and `End(G_a) = Z` Kodaira–Spencer Separation

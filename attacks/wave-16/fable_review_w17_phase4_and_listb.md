@@ -1,6 +1,6 @@
 # Fable 5.2 review: the Phase IV / Wave 17 pivot, and adjudication of four Wave 16 List-B items
 
-**Date** 2026-12-11 · **Reviewer** Claude Fable 5.2 (max), bounded review · **HEAD** `b603c9f` at start, `af729ca` at freeze. The commits in between publish Wave 16 audits, Lean module #92 and Wiki v18; I used them only for the novelty check (§C) and two status notes (§A5, §B4). · **Filter** Pure-Mathematical Filter Rule.
+**Date** 2026-12-11 · **Reviewer** Fable, bounded review · **HEAD** `b603c9f` at start, `af729ca` at freeze. The commits in between publish Wave 16 audits, Lean module #92 and Wiki v18; I used them only for the novelty check (§C) and two status notes (§A5, §B4). · **Filter** Pure-Mathematical Filter Rule.
 **Read set.** `PLAN.md`, and the executive sections and dual lists of [W16-6P4](opus_w16_hasunitmass_polarforms_disc_duality.md#L11-L34), [the 6P2 cross-check](opus_audit_w16_6p2_and_carbon_crosscheck.md#L7-L32), [the 6P1 audit](opus_audit_w16_6p1_dyadic_e4.md#L7-L18) and [Carbon Attack #2](carbon_w16_attack2_t3_gl1_and_class2_dyadic.md#L10-L34). No Lean was compiled and no verifier script was written.
 **Labels.** PROVED: complete argument here or in the cited record. COMPUTED: inline exact or numerical spot-check (§C). LIT: standard literature, quoted from memory and not re-read. REC: recommendation. OPEN: not settled.
 
@@ -106,7 +106,7 @@ Write $P=L(s,\theta,F_6)=L(\chi_3)L(\chi_{3'})$ and $Q=L(\xi_1)/L(\xi_2)=L(\chi_
 
 ### B3. `9a206ef` B-8: the class-$\mathcal C$ Gate-5 theorem ([audit row](opus_audit_w16_6p2_and_carbon_crosscheck.md#L88))
 
-**Verdict: essentially tautological; QUALIFY upheld.** The theorem says that a function factoring through $\iota$-invariant primitives is $\iota$-invariant, while $\varepsilon_p$ is anti-invariant. The class is *defined* by excluding the oriented data, so the statement is "functions on $X/\iota$ do not separate $\iota$-orbits". Its theorem-level content is two membership lemmas. The Galois-character lemma, $m_{\chi_3}(W)=m_{\chi_{3'}}(W)$ for rational modules, is genuine and independently characterised, though standard. The $J_\pm$ witness is an example. The theorem meets the letter of [Gate 5(ii)](w16_foundational_attack_plan.md#L38) and not its purpose. Credit the rational-module lemma as a narrow impossibility result, and the scaling obstruction (T-2, T-4, T-4⁺) for the size half. Do not credit orientation erasure itself.
+**Verdict: essentially tautological; QUALIFY upheld.** The theorem says that a function factoring through $\iota$-invariant primitives is $\iota$-invariant, while $\varepsilon_p$ is anti-invariant. The class is *defined* by excluding the oriented data, so the statement is "functions on $X/\iota$ do not separate $\iota$-orbits". Its theorem-level content is two membership lemmas. The Galois-character lemma, $m_{\chi_3}(W)=m_{\chi_{3'}}(W)$ for rational modules, is genuine and independently characterised, though standard. The $J_\pm$ witness is an example. The theorem meets the letter of *Gate 5(ii)* *(private archive)* and not its purpose. Credit the rational-module lemma as a narrow impossibility result, and the scaling obstruction (T-2, T-4, T-4⁺) for the size half. Do not credit orientation erasure itself.
 
 ### B4. `0e1c084` B2 and B6: `DivisorFormsAt 0 3` $\Leftrightarrow$ abc, and conductor blindness
 

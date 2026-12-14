@@ -1,6 +1,6 @@
 # Gate-B Audit #33 · Module #96 passes · 96 of 96 pinned modules certified
 
-This is an independent cross-family audit by Opus 5.5 (max). It covers Astra's Wave 19 Module #96 and its author consumer at pin `b3b45605bab5ad8cdb3af3a6818b7d3318ea8951`, using Lean `4.34.1` and Mathlib `v4.34.1`. The audit made no commit. It modified, staged or removed no tracked file. It wrote three untracked files: this report, the check script [`opus55_gateb_audit33_m96_check.py`](../checks/opus55_gateb_audit33_m96_check.py) (SHA-256 `cf60bc84d733c021810cbc1efc7666caff30250339e1fbb3ea590e7d4f9ff490`, 193,643 bytes, 3,250 lines) and one wiki inbox entry. All Lean work ran in a scratch area outside the repository, mostly in temporary directories created by Python's `tempfile.TemporaryDirectory()`. Receipts and the kept fresh objects stayed there.
+This is an independent cross-family audit by Opus. It covers Astra's Wave 19 Module #96 and its author consumer at pin `b3b45605bab5ad8cdb3af3a6818b7d3318ea8951`, using Lean `4.34.1` and Mathlib `v4.34.1`. The audit made no commit. It modified, staged or removed no tracked file. It wrote three untracked files: this report, the check script *private checker (omitted from this export)* (SHA-256 `cf60bc84d733c021810cbc1efc7666caff30250339e1fbb3ea590e7d4f9ff490`, 193,643 bytes, 3,250 lines) and one wiki inbox entry. All Lean work ran in a scratch area outside the repository, mostly in temporary directories created by Python's `tempfile.TemporaryDirectory()`. Receipts and the kept fresh objects stayed there.
 
 ## 0. Verdicts
 
@@ -72,7 +72,7 @@ Five snapshots were taken:
 - `c3_before_publish` before the inbox entry was drafted;
 - `c4_before_submit` immediately before the entry was submitted, in the run that also wrote the SymPy and spec receipts quoted in §16.
 
-Each one checked the same items, and each passed. [Custody stage](../checks/opus55_gateb_audit33_m96_check.py#L283)
+Each one checked the same items, and each passed. *Custody stage* *(private checker, omitted from this export)*
 
 - **TAR.** 346,624 bytes, SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8`. It has 41 regular members, all `.lean`, plus one directory entry. All 41 members equal their pinned blobs and their working-tree files (41/41 each). They total 314,896 bytes and 7,424 lines, with inventory digest `1ebeaff7def9bf84b9a34c2c96b91c24495a208fdb82042fd36c6a631174c336`.
 - **Brief digests.** Module #96 (279,556 bytes), the consumer (1,144,167 bytes) and the author report (30,109 bytes, `6651b1339e9213fc7cd3bd80c52e5735a337fdd27b90be5a040f40080b7cd5f0`) match the brief's byte counts and SHA-256 values and equal their pinned blobs. These files also equal the pin:
@@ -93,17 +93,17 @@ Each one checked the same items, and each passed. [Custody stage](../checks/opus
   - `030196b1062b`, eight commits after the pin, at `c3_before_publish`;
   - `16deeb9cff65`, 13 commits after the pin, at `c4_before_submit`.
 
-  The 13 commits since the pin add 45 files (20 under `attacks/persistent`, 12 under `attacks/wave-20`, 8 under `wiki/inbox`, 3 under `attacks/checks`, 1 under `attacks/h4_blind` and 1 under `attacks/wave-19`), modify `timestamps/20261211T230811Z_1a13809/manifest.txt.ots`, and rename none. No commit touches an audited input: the module, the consumer, the author report, the archive, the TAR, the toolkit, the wiki tools or `attacks/lean_direct`, which holds 96 modules at the pin and at HEAD.
+  The 13 commits since the pin add 45 files (20 under `attacks/persistent`, 12 under `attacks/wave-20`, 8 under `wiki/inbox`, 3 under `attacks/checks`, 1 under `private-archive` and 1 under `attacks/wave-19`), modify `timestamps/20261211T230811Z_1a13809/manifest.txt.ots`, and rename none. No commit touches an audited input: the module, the consumer, the author report, the archive, the TAR, the toolkit, the wiki tools or `attacks/lean_direct`, which holds 96 modules at the pin and at HEAD.
 - **Working tree.** `git status` lists no modification to any audited input. It lists exactly one tracked modification, ` M private-session-ledger` (SHA-256 `a481c92960844bfaee2385bc786d08a8944a141125812a209dfa73331a415211`). That modification predates the audit and is unrelated to it, and every snapshot confirms it is unchanged.
 
 ## 4. Gate B — the pinned toolkit, byte for byte
 
-The toolkit was taken from a `git archive` export of the pin and run unmodified. [Toolkit stage](../checks/opus55_gateb_audit33_m96_check.py#L420)
+The toolkit was taken from a `git archive` export of the pin and run unmodified. *Toolkit stage* *(private checker, omitted from this export)*
 
 - **Archives.** `init-statements` built the 11 archive files of the closure (35.53 s).
 - **Verification.** `verify-all` (767.007 s) ran on a staging copy of all pinned `attacks/lean_direct` blobs plus the consumer. It selected the consumer together with its local closure.
 - **Each row.** A row compiles the module, replays it with `leanchecker -v` and audits every stored declaration with `Lean.collectAxioms`. It also requires every imported archive placeholder to reach `sorryAx`.
-- **Heartbeats.** The toolkit's generated audit command uses `maxHeartbeats 0`; the template digest is `1de5019b960ac2e4410a22778d05ca1f01ca66d9203a34679e46c0c0a1f7621c`. The independent walker of §6 reran the same closures under a finite cap of 1,600,000. [Walker cap](../checks/opus55_gateb_audit33_m96_check.py#L148)
+- **Heartbeats.** The toolkit's generated audit command uses `maxHeartbeats 0`; the template digest is `1de5019b960ac2e4410a22778d05ca1f01ca66d9203a34679e46c0c0a1f7621c`. The independent walker of §6 reran the same closures under a finite cap of 1,600,000. *Walker cap* *(private checker, omitted from this export)*
 
 All 11 rows pass.
 
@@ -123,11 +123,11 @@ All 11 rows pass.
 
 All 11 objects are byte-identical to the fresh rebuild of §5, and so are the 11 archive objects the toolkit built. The nine prerequisite objects equal the digests certified by Audit #32.
 
-**Strict pass in the toolkit environment.** The toolkit's `verify-all` compiles with `-j2` and without `-DwarningAsError`. The `kitstrict` stage therefore compiled #96 and the consumer again with `-j4 -DwarningAsError=true` and replayed both with `leanchecker -v`. It used the toolkit's own archive objects and its `verify-all` build of the prerequisites. Both compiles had exit 0, 0 warnings, 0 errors and empty logs. #96 compiled in 55.25 s and replayed in 31.303 s; the consumer took 10.204 s and 4.623 s. Both objects equal the `verify-all` objects. [Strict pass](../checks/opus55_gateb_audit33_m96_check.py#L487)
+**Strict pass in the toolkit environment.** The toolkit's `verify-all` compiles with `-j2` and without `-DwarningAsError`. The `kitstrict` stage therefore compiled #96 and the consumer again with `-j4 -DwarningAsError=true` and replayed both with `leanchecker -v`. It used the toolkit's own archive objects and its `verify-all` build of the prerequisites. Both compiles had exit 0, 0 warnings, 0 errors and empty logs. #96 compiled in 55.25 s and replayed in 31.303 s; the consumer took 10.204 s and 4.623 s. Both objects equal the `verify-all` objects. *Strict pass* *(private checker, omitted from this export)*
 
 ## 5. Gate B — independent clean-room rebuild
 
-The script rebuilt everything inside one `tempfile.TemporaryDirectory()`. [Fresh stage](../checks/opus55_gateb_audit33_m96_check.py#L589) · [Official packages](../checks/opus55_gateb_audit33_m96_check.py#L269)
+The script rebuilt everything inside one `tempfile.TemporaryDirectory()`. *Fresh stage* *(private checker, omitted from this export)* · *Official packages* *(private checker, omitted from this export)*
 
 - **Sources.** It unpacked the archive files from the TAR bytes and took the local modules from the pinned blobs.
 - **Packages.** It linked only the eight official packages (Mathlib and its dependencies, 38 cache entries) from the toolchain cache. Nothing local or archive-derived came from the cache.
@@ -147,7 +147,7 @@ The results:
 
 ## 6. Gate B — independent kernel walker
 
-The walker is a Lean program embedded in the script and written for this audit. It runs on the fresh objects and checks 23 conditions; an empty problem list is a pass. [Walker source](../checks/opus55_gateb_audit33_m96_check.py#L2309) · [Closure A edges](../checks/opus55_gateb_audit33_m96_check.py#L2344) · [Closure B edges](../checks/opus55_gateb_audit33_m96_check.py#L2347) · [The 23 conditions](../checks/opus55_gateb_audit33_m96_check.py#L770)
+The walker is a Lean program embedded in the script and written for this audit. It runs on the fresh objects and checks 23 conditions; an empty problem list is a pass. *Walker source* *(private checker, omitted from this export)* · *Closure A edges* *(private checker, omitted from this export)* · *Closure B edges* *(private checker, omitted from this export)* · *The 23 conditions* *(private checker, omitted from this export)*
 
 1. **Ownership.** The owned constants are read from the kernel map. They must equal the module's header table, which must be self-consistent. #96 has 1,025 and the consumer 780, as the author reported.
 2. **Closures.** Closure A follows exactly `ConstantInfo.getUsedConstantsAsSet`, as the brief requires. Closure B is a superset: it also follows constructors, recursor rules and inductive families. Both are computed to a fixed point and must resolve every name. Both have 87,145 constants for #96 and 87,881 for the consumer.
@@ -166,7 +166,7 @@ The walker is a Lean program embedded in the script and written for this audit. 
    - four equation lemmas: `normalizedLogAbs.eq_1`, `placeOrder.eq_1`, `TopFormModel.finLogNormSum.eq_1` and `TopFormModel.relFaltingsHeight.eq_1`;
    - three congruence lemmas: `normalizedLogAbs.congr_simp`, `placeOrder.congr_simp` and `TopFormModel.finLogNorm.congr_simp`.
 
-   The walker checks that each name is generated and that its base is an archive definition. Each equation lemma must be proved by unfolding: `forallTelescope`, then `isDefEq lhs rhs`. Each congruence lemma is regenerated with Lean's own `mkCongrSimpCore?` and compared with the stored type and universes; the regenerated lemma of every other base must differ. All seven are harmless. [Realized-lemma check](../checks/opus55_gateb_audit33_m96_check.py#L2473)
+   The walker checks that each name is generated and that its base is an archive definition. Each equation lemma must be proved by unfolding: `forallTelescope`, then `isDefEq lhs rhs`. Each congruence lemma is regenerated with Lean's own `mkCongrSimpCore?` and compared with the stored type and universes; the regenerated lemma of every other base must differ. All seven are harmless. *Realized-lemma check* *(private checker, omitted from this export)*
 8. **Positive controls.** The archive placeholders `AbcInequalityRationals.statement` … `UniformMordellCount.statement` of all 11 imported archives must reach `sorryAx` in closures A and B and in `collectAxioms`. They must also lie outside the module's closure. The result is 11/11 for both targets.
 9. **Arrow scan.** Every stored theorem's type is compared with 2,112 patterns built from the 11 archive `Statement`s. The patterns are $S$, $\lnot S$, $S\to T$, $S\to T\to U$ and $S\wedge T\to U$ with distinct names: 11 + 11 + 110 + 990 + 990.
    - The comparison is syntactic first, then `isDefEq` under `tryCatchRuntimeEx`.
@@ -180,7 +180,7 @@ The walker is a Lean program embedded in the script and written for this audit. 
 
 ### 6.1 Consumer restatements and coverage
 
-In consumer mode the walker matches each consumer theorem's type against the reference module's theorems. It finds 755 restatements of 551 distinct #96 theorem constants. [Coverage classifier](../checks/opus55_gateb_audit33_m96_check.py#L830)
+In consumer mode the walker matches each consumer theorem's type against the reference module's theorems. It finds 755 restatements of 551 distinct #96 theorem constants. *Coverage classifier* *(private checker, omitted from this export)*
 
 - **Named restatements.** The 203 named `check_…` theorems restate the 203 source-level public theorems. 199 are alpha-equivalent. Four are reducible-definitionally equal: `check_cyclic_inversion`, `CyclicDual.check_cyclic_mass`, `CyclicDual.check_fourier_deficit` and `CyclicDual.check_identity_expansion`. Their types use the consumer's own local `CommGroup` instances on `Subgroup.zpowers x`; those instances are the consumer's five definitions. [Local instance](Wave19_M96_Consumer.lean#L14)
 - **Signature table.** The consumer's `run_cmd` block checks a structural signature table and stores one theorem per row as `Wave19.M96.Consumer.CheckedSignature.*`. Its 551 rows restate every non-private theorem constant of #96, all alpha-equivalent. The block also requires exactly 203 named restatements. [Signature table](Wave19_M96_Consumer.lean#L1640-L1648) · [Stored rows](Wave19_M96_Consumer.lean#L49987-L49994)
@@ -206,7 +206,7 @@ All of the author's figures (1,025/721/87,145; 780/775/87,881; 203, 551 and 20) 
 
 ## 7. Positive and negative controls of the walker
 
-The same embedded walker ran on seven modules written by the auditor. The clean module must pass, and every violation planted in a bad module must be detected. [Control modules](../checks/opus55_gateb_audit33_m96_check.py#L892) · [Controls stage](../checks/opus55_gateb_audit33_m96_check.py#L940)
+The same embedded walker ran on seven modules written by the auditor. The clean module must pass, and every violation planted in a bad module must be detected. *Control modules* *(private checker, omitted from this export)* · *Controls stage* *(private checker, omitted from this export)*
 
 | Control | Planted | Detected |
 |---|---|---|
@@ -234,7 +234,7 @@ The controls ran three times, and all three receipts are accounted for:
 
 ## 8. Auditor consumer `GateB33FreshM96`
 
-This consumer was written for this audit and is embedded in the script; its source SHA-256 is `9af5a434ae8e296175f93b8ff893160e329359f1b04071be5a702a98f0e40a93`. It imports #96, the author consumer and `Lean`. It compiled with `-DwarningAsError=true` against the fresh objects in 4.752 s, with exit 0, 0 warnings and 0 errors. Its object `b0809c805629d4d75ab90d49bb83253e340c52521c8b1618de61a98c970c58ca` replays with `leanchecker -v` (3.891 s, exit 0). [Embedded source](../checks/opus55_gateb_audit33_m96_check.py#L2724)
+This consumer was written for this audit and is embedded in the script; its source SHA-256 is `9af5a434ae8e296175f93b8ff893160e329359f1b04071be5a702a98f0e40a93`. It imports #96, the author consumer and `Lean`. It compiled with `-DwarningAsError=true` against the fresh objects in 4.752 s, with exit 0, 0 warnings and 0 errors. Its object `b0809c805629d4d75ab90d49bb83253e340c52521c8b1618de61a98c970c58ca` replays with `leanchecker -v` (3.891 s, exit 0). *Embedded source* *(private checker, omitted from this export)*
 
 - **39 literal-type gates.** Each gate prints `GATEB33-LITERAL-OK`. A gate succeeds only if the stored type of a #96 theorem equals the auditor's handwritten statement up to binder names, or failing that up to reducible-and-instance unfolding. All 39 match syntactically: 18 are identical and 21 identical up to binder names, so none needs the fallback. The gated theorems, by block:
   - Block 1: `strict_interior_coordinates`, `regular_mem_interior`, `faithful_image_threshold`, `four_eq_induced_minus_one`, `sharp_entire_and_projected`, `sharp_spin_threshold`, `spin_eleven`, `a5_raw_simple_pole`, `binary_raw_simple_pole`, `critical_self_squares`, `cyclic_three_counterexample`, `all_reducible_squares`, `a5_orthogonal`, `sl_orthogonal`, `actual_power_threshold` and `actual_pole_coordinates`;
@@ -242,7 +242,7 @@ This consumer was written for this audit and is embedded in the script; its sour
   - Block 3: `jacobian_one`, `shear_log_lattice`, `torsor_wedge_cost`, `mixed_raynaud_index` and `mixed_dyadic_examples`;
   - Block 4: `integral_short_exact`, `quotient_card`, `abc_localization`, `asymmetric`, `balanced`, `quartic_bound_of_uniform`, `uniform_from_quartic_charts`, `uniform_twofold_archive` and `manyfold_growth`.
 
-  [Gate on `least_universal_exponent`](../checks/opus55_gateb_audit33_m96_check.py#L2929)
+  *Gate on `least_universal_exponent`* *(private checker, omitted from this export)*
 - **5 rejections.** Each prints `GATEB33-LITERAL-REJECT-OK`, and together they show that the gate is not vacuous. It refuses these altered statements:
   - least exponent 6 instead of 12;
   - $\lceil6\cdot3/4\rceil=4$ instead of 5;
@@ -250,18 +250,18 @@ This consumer was written for this audit and is embedded in the script; its sour
   - spin threshold 11 instead of 12;
   - `twelvefold_fixed_relative_height` without its hypothesis `lower`.
 
-  [Rejections](../checks/opus55_gateb_audit33_m96_check.py#L3224)
+  *Rejections* *(private checker, omitted from this export)*
 - **Stored-proof scans.** 44 scans (`GATEB33-NO-STORED-PROOF-OK`) use `isDefEq` under `tryCatchRuntimeEx`. Over all 1,025 declarations of #96 and over all 780 of the consumer, they find no stored declaration whose type is any of the 11 archive `Statement`s or its negation. Four positive scans (`GATEB33-STORED-PROOF-FOUND-OK`) show that the scanner can see what it is looking for. They find, by type:
   - `mixed_dyadic_examples` and `spin_eleven` in #96;
   - `check_e0_at_two` and its signature-table row in the consumer;
   - the archive's own `ErdosSzemeredi.statement` placeholder.
 
-  [Scans](../checks/opus55_gateb_audit33_m96_check.py#L3165)
+  *Scans* *(private checker, omitted from this export)*
 - **Height definitions (`rfl`).** These confirm three definitions:
   - the archive's `relFaltingsHeight` is $-(\texttt{signedFiniteSum}\ \texttt{finLogNorm}+\sum_s\tfrac12\log\texttt{archSqNorm}_s)$, so `signedFiniteSum` is the archive's own finite term;
   - the module's `fixedRelativeHeight` is the same expression with `cost` in place of `finLogNorm`;
   - `IntegralAfterFieldChange` is as stated in §9.2.
-- **Auditor corollary.** Under the hypotheses of `twelvefold_fixed_relative_height`, the archive's own `relFaltingsHeight` of the twelvefold is also $12\cdot$`one.relFaltingsHeight`. The proof rewrites with the module's theorem. It then uses `fixed_twelve_at_place` to replace `finLogNorm` by `cost` at every place; this applies because `UpperDeterminantCover` and `ProlongedFrames` are given at every place. [Corollary](../checks/opus55_gateb_audit33_m96_check.py#L3076)
+- **Auditor corollary.** Under the hypotheses of `twelvefold_fixed_relative_height`, the archive's own `relFaltingsHeight` of the twelvefold is also $12\cdot$`one.relFaltingsHeight`. The proof rewrites with the module's theorem. It then uses `fixed_twelve_at_place` to replace `finLogNorm` by `cost` at every place; this applies because `UpperDeterminantCover` and `ProlongedFrames` are given at every place. *Corollary* *(private checker, omitted from this export)*
 - **Both sides of each cut.**
   - `exact_twelfths` fails at 6 and 18 and holds at 24.
   - The sixfold defect is $1/2$ at $n=3$.
@@ -274,7 +274,7 @@ This consumer was written for this audit and is embedded in the script; its sour
   - `raynaudBudget` unfolds to its definition, with fresh values 20 and 9.
   - `abelianShear ℤ ℤ 2` sends $(5,7,11)$ to $(5,(2,6))$, and its inverse sends it back.
   - $\#\bigl(2\mathbb Z/(2\mathbb Z\cap12\mathbb Z)\bigr)=6$.
-- **Sum–product non-vacuity.** `lossConstant` and `QuarticBound` unfold to their definitions. The auditor proves `gateb33_quartic_bound_zmod5 : QuarticBound (ZMod 5) 25`: every subset of the 25-point plane has at most 25 points. It then applies `asymmetric` over `ZMod 5`, so the hypothesis of the sum–product theorems is satisfiable. Over a finite field the bound is trivial, so this shows only that the hypothesis is consistent. [Finite-field bound](../checks/opus55_gateb_audit33_m96_check.py#L3153)
+- **Sum–product non-vacuity.** `lossConstant` and `QuarticBound` unfold to their definitions. The auditor proves `gateb33_quartic_bound_zmod5 : QuarticBound (ZMod 5) 25`: every subset of the 25-point plane has at most 25 points. It then applies `asymmetric` over `ZMod 5`, so the hypothesis of the sum–product theorems is satisfiable. Over a finite field the bound is trivial, so this shows only that the hypothesis is consistent. *Finite-field bound* *(private checker, omitted from this export)*
 
 ## 9. Specification audit
 
@@ -369,7 +369,7 @@ This consumer was written for this audit and is embedded in the script; its sour
    - the least tail thresholds, recomputed for $d\le30$, are $[4,4,2,1]$, $[4,4,1,1]$ and 12 for both doublets, with 11 outside;
    - the compensation minima, recomputed over a bounded box of orders, are 2 and 1.
 
-   The `--selftest` mutation tests show that the recomputation rejects an altered table entry, cut-off, raw inequality and spin entry. The identification of the tables with the groups is therefore computed evidence, not kernel-checked. [Finite-group checks](../checks/opus55_gateb_audit33_m96_check.py#L1280)
+   The `--selftest` mutation tests show that the recomputation rejects an altered table entry, cut-off, raw inequality and spin entry. The identification of the tables with the groups is therefore computed evidence, not kernel-checked. *Finite-group checks* *(private checker, omitted from this export)*
 4. **Thresholds, not values.** For actual representations the module proves only that some $\gamma<1$ exists; it does not compute $\gamma$. The thresholds concern pairings in a finite cone model. They do not realize an order vector as an Artin divisor, and they do not continue an Euler product. The author's List A says so. [Author List A](astra_w19_m96_analytic_e12_torsors_z5_sumproduct_lean.md#L23)
 5. **Non-self-dual pairs.** The square test sees only $b(\rho)+b(\bar\rho)$, so a non-self-dual pair escapes it, as the $C_3$ counterexample shows. `no_self_dual_pole` needs self-duality. This is sound and recorded by the author.
 
@@ -539,7 +539,7 @@ SymPy confirms every figure above: the twelfths for $d\le240$, the invariants, t
   - Two land on appropriate places in Fable's report: the heading of its §2.1 (L106) and the incidence paragraph (L112).
   - Three are minor nits. Fable L119 is the separator row of a table whose header is L118. `STRENGTH_LEDGER.md#L13` is the blank line between the anchor heading (L12) and the anchor table (L14), the same nit as in Audit #32. Module L1938 is the first body line of `a5Raw`, whose header is L1937.
 
-  [Spec stage](../checks/opus55_gateb_audit33_m96_check.py#L1849)
+  *Spec stage* *(private checker, omitted from this export)*
 - **Historical sentences.** Two sentences describe the author's validation checkout, the pin's parent, rather than the pin:
   - L3 says that "the mathematical pin contains 95 tracked Lean modules" and that the module is an "untracked … candidate";
   - L94 says that "At delivery Git lists all four files as untracked".
@@ -591,8 +591,8 @@ No result of #96 is an arrow to or from ABC, Axiom D, ERH, Artin, Dedekind or th
     - `maxRecDepth 4096` and `maxHeartbeats 1400000` (L2460–L2461), with the heartbeat value below the walker's cap of 1,600,000;
     - `backward.isDefEq.respectTransparency false in` (L2715).
 
-    The 12 `decide +kernel` proofs are kernel-checked. [Census](../checks/opus55_gateb_audit33_m96_check.py#L1727)
-12. **`autoImplicit`.** #96 does not set `autoImplicit false`. A strict compile with the option inserted after the imports succeeds (82.101 s, exit 0, 0 warnings, 0 errors), so no declaration relies on an auto-bound implicit. The consumer sets the option itself. [Auto-implicit stage](../checks/opus55_gateb_audit33_m96_check.py#L1932) · [Consumer option](Wave19_M96_Consumer.lean#L5)
+    The 12 `decide +kernel` proofs are kernel-checked. *Census* *(private checker, omitted from this export)*
+12. **`autoImplicit`.** #96 does not set `autoImplicit false`. A strict compile with the option inserted after the imports succeeds (82.101 s, exit 0, 0 warnings, 0 errors), so no declaration relies on an auto-bound implicit. The consumer sets the option itself. *Auto-implicit stage* *(private checker, omitted from this export)* · [Consumer option](Wave19_M96_Consumer.lean#L5)
 13. **Four partial `_unsafe_rec` twins.** They have no referrers and lie outside every theorem closure.
 14. **Realized lemmas outside the module's namespace.** Seven lie in an archive namespace: three regenerated `congr_simp` lemmas and four definitional `eq_1` lemmas. One, `Finset.addEnergy.congr_simp`, lies in a Mathlib namespace. All are generated and harmless.
 15. **Consumer restatements.** Four are reducible-defeq through the consumer's local instances, and one boundary restatement drops universe parameters.
@@ -655,28 +655,28 @@ The Audit #32 entry and Astra's #96 entry are pending in `wiki/inbox`. Older cur
 | `spec.json` | `568c134b6a89a058d07859ebf82dd1d7a9531989dccdaeac9a5d2a411d6e5d8a` |
 | `sympy.json` | `d6ada1fb9aaceeb729f097e925d25f90cb7b845312ce817d107ec4cfcaae937e` |
 
-The embedded walker sources have SHA-256 `b9b4e713494bc1d3c9992095e0c711f371612652ed23cdc729cfecda39f8dd03` for #96 and `cfa773939192426bc509afad416c159dcfad7cb92f31d277adbeee0c9ba16fc1` for the consumer. The `receipts` stage re-reads every receipt and compares it with the figures quoted here. [Expected figures](../checks/opus55_gateb_audit33_m96_check.py#L2283) · [Receipts stage](../checks/opus55_gateb_audit33_m96_check.py#L2015)
+The embedded walker sources have SHA-256 `b9b4e713494bc1d3c9992095e0c711f371612652ed23cdc729cfecda39f8dd03` for #96 and `cfa773939192426bc509afad416c159dcfad7cb92f31d277adbeee0c9ba16fc1` for the consumer. The `receipts` stage re-reads every receipt and compares it with the figures quoted here. *Expected figures* *(private checker, omitted from this export)* · *Receipts stage* *(private checker, omitted from this export)*
 
-- **Privacy.** The brief's case-insensitive privacy grep returns 0 hits over this report, the script and the inbox entry. The script assembles its own pattern from fragments, so it does not match itself. [Deliverables stage](../checks/opus55_gateb_audit33_m96_check.py#L2088)
+- **Privacy.** The brief's case-insensitive privacy grep returns 0 hits over this report, the script and the inbox entry. The script assembles its own pattern from fragments, so it does not match itself. *Deliverables stage* *(private checker, omitted from this export)*
 - **H1.** No H1 holdout curve was evaluated, compared, written or displayed.
   - The guard builds its 14 spellings at run time from the pinned source line and reports only counts. It finds 0 hits in every deliverable, and its positive control on the pinned source is non-zero.
   - The same guard finds 0 hits in every tool output of the audit session.
   - Some displayed lines name H1 or the holdout without giving any curve: ledger status rows, a changelog line, lines of the Fable and author reports, commit subjects and wiki inbox file names. They came from unfiltered file reads and `git log` queries. Some of them state the official H1 score, among them a ledger status row, the changelog line and the subject of the curator's v21 commit.
   - After the word filter was added to the print helpers, lines printed from the wiki, the ledger and the author's files passed through the guard and the filter, which suppressed matching lines unseen. `git log` subjects were not filtered.
 
-  [H1 guard](../checks/opus55_gateb_audit33_m96_check.py#L2036)
+  *H1 guard* *(private checker, omitted from this export)*
 - **Script revision.** The toolkit, strict, fresh, walker, controls, consumer and auto-implicit stages ran with an earlier revision of the script, SHA-256 `3cd7d1c0e03d3d84729c33c3d584d1357846d0dd896fd35b4177b5e0fb98c5c4`, kept outside the repository with the receipts. The final revision differs from it only in two lines of the SymPy stage. The first four custody snapshots also used the earlier revision. The `c4_before_submit` snapshot and the SymPy, spec, receipts, self-test and deliverables runs quoted here used the final revision.
 - **Repository state.** HEAD moved from the pin to `16deeb9cff65` (13 commits; see §3). None of those commits touches an audited input. The deliverables are untracked. The one tracked modification in the working tree predates the audit and is unchanged. No command named `rm` was used, and nothing was committed or pushed.
 
 ## 17. Reproduction
 
-From the repository root (`--work` names any empty scratch directory outside the repository):
+Original run (private inputs)
 
 ```sh
-uv run --offline --with sympy python3 -B attacks/checks/opus55_gateb_audit33_m96_check.py --selftest
-python3 -B attacks/checks/opus55_gateb_audit33_m96_check.py --work "$WORK" --stage custody --stage toolkit --stage kitstrict --stage fresh
-python3 -B attacks/checks/opus55_gateb_audit33_m96_check.py --work "$WORK" --stage walker --stage controls --stage consumer --stage autoimplicit
-uv run --offline --with sympy python3 -B attacks/checks/opus55_gateb_audit33_m96_check.py --work "$WORK"
+# The checker requires private inputs and is omitted from this export.
+
+
+
 ```
 
-Without SymPy, `--selftest` skips its five finite-group tests: the check of the pinned text and four mutations. With `--work`, it also compiles and walks the seven control modules in that directory (§7). The last command runs the default stages: custody, SymPy, spec, receipts and deliverables. The `receipts` stage passes only on the auditor's receipts or on a run that reproduces their figures. Timings will differ on another run. [Self-test](../checks/opus55_gateb_audit33_m96_check.py#L2127)
+Without SymPy, `--selftest` skips its five finite-group tests: the check of the pinned text and four mutations. With `--work`, it also compiles and walks the seven control modules in that directory (§7). The last command runs the default stages: custody, SymPy, spec, receipts and deliverables. The `receipts` stage passes only on the auditor's receipts or on a run that reproduces their figures. Timings will differ on another run. *Self-test* *(private checker, omitted from this export)*

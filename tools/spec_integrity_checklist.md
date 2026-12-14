@@ -26,16 +26,16 @@ Include verbatim in every Pro (`GPT-6-Pro` / `GPT-5.6-Pro`) prompt proving conse
   - Abstract records are permitted **ONLY** as **`[lean-helper]` modular transfer lemmas**, MUST carry Layer-2 concrete positive + negative witnesses in the same file (and instantiate on a genuine Mathlib object whenever possible), and MUST never be advertised as a whole-method `[lean-direct]` proof.
 - **Author separation:** Never have the same model family both author a new custom Lean specification and prove it.
   - When `GPT-6-Pro` / `GPT-5.6-Pro` will prove a new formal target, **Carbon** or **Fable** authors/reviews the concrete target signatures (`def`s + exact `theorem` type + falsifiability checks, zero proof).
-  - When **Carbon** or **Fable** designs a new formal target, **Astra 6.2 max** reviews/locks the concrete target signatures.
+  - When **Carbon** or **Fable** designs a new formal target, **Astra** reviews/locks the concrete target signatures.
 - **Mandatory Inline Delivery:** Every offline-sandbox Pro prompt (`6 Pro` and `5.6 Pro`) MUST require the complete Lean file verbatim inside ONE single ```` ```lean ```` fenced code block (never relying solely on file download links, zero `.zip`, zero external connectors).
 
 ### Gate B — Post-Compile Adversarial Spec Attack
-1. **Astra 6.2 max (Compile + Axiom + Adversarial Vacuity Attack):**
+1. **Astra (Compile + Axiom + Adversarial Vacuity Attack):**
    - Compile the returned `.lean` file **unchanged** on pinned Lean 4.34.1 + Mathlib (`0` errors, `#print axioms` transcript across 100% of theorems).
    - Actively try to break the formalization via scratch Lean proofs: check whether a zero/trivial witness satisfies the predicate, whether a hypothesis is tautologically equivalent to the conclusion, or whether a quantifier accidentally permits degenerate/nonsmooth witnesses.
 2. **Carbon (Math-to-Lean Specification Alignment Audit):**
    - Compare every typed Lean statement line-by-line against the prose theorem, Python verifier, and mathematical intent; flag any dropped hypothesis (e.g., Hecke-ratio, ramified prime, regular locus, positivity/normalization) or gap between what Lean proved and what prose claims.
-3. **Fable 5.2 max (Core-Wall Circularity Audit):**
+3. **Fable (Core-Wall Circularity Audit):**
    - Audit the highest-stakes front-wide specifications to ensure no hidden circularity or missed structural escape invalidates the target statement.
 
 ## 3. Wiki Promotion Tagging Criteria (`wiki/PROTOCOL.md`)

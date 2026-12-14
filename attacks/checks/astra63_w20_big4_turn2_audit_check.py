@@ -21,8 +21,8 @@ for var in ('OPENBLAS_NUM_THREADS', 'OMP_NUM_THREADS', 'MKL_NUM_THREADS'):
     os.environ[var] = '1'
 os.environ.update(PYTHONDONTWRITEBYTECODE='1', PYTHONHASHSEED='0')
 HOME = Path.home()
-I = HOME / 'w20_big4_turn2_input'
-C = HOME / 'w20_big4_turn2_audit_ckpt'
+I = Path('local-input')
+C = Path('local-ckpt')
 BASE = 'W20-BIG4-6PRO'
 T = 'W20-BIG4-TURN2'
 MUT = []

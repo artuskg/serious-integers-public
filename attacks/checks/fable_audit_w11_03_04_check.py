@@ -82,12 +82,12 @@ RECEIPTS = {
         "68b08f0b1938d70ba76e5616550419daaae105dc8b4ce8c071bedab846153969",
     ),
     "w11_03_prompt": (
-        "attacks/wave-11/web_ui_prompts/prompt_w11_03_6pro_core_hybrid_build.md",
+        "attacks/wave-11/private-prompt-archive/prompt_w11_03_6pro_core_hybrid_build.md",
         11699,
         "6fa59cd8e59b8d6191bf341a148010e5923880e22c1da94ff08abec3b263a3c1",
     ),
     "w11_04_prompt": (
-        "attacks/wave-11/web_ui_prompts/prompt_w11_04_6pro_core_hybrid_break.md",
+        "attacks/wave-11/private-prompt-archive/prompt_w11_04_6pro_core_hybrid_break.md",
         11052,
         "8eae04dd5adcbaaf4838d1bf0d4baa79d7ee88afed6ef0d0d4742c08da05535e",
     ),

@@ -1,6 +1,6 @@
 # Hostile audit of Brox PR #21 IR42–IR46 and of the moving BIG7 family
 
-Wave 20, 13 December 2026 (UTC+7). Auditor: Fable 5.2 on Bedrock (`claude_bedrock_fable`, effort max). This report completes the audit that an interrupted earlier session of the same model started. Gate C: `0/6` as in the brief, which is the strict unconditional counter (Gate D in the ledger since `4abe889`). This audit moves no anchor on either counter.
+Wave 20, 13 December 2026 (UTC+7). Auditor: Fable. This report completes the audit that an interrupted earlier session of the same model started. Gate C: `0/6` as in the brief, which is the strict unconditional counter (Gate D in the ledger since `4abe889`). This audit moves no anchor on either counter.
 
 Audited objects
 
@@ -231,7 +231,7 @@ python3 -B attacks/checks/fable52_bedrock_w20_brox_ir42_46_and_moving_big7_audit
     --brox-head refs/remotes/origin/research/independent-all-bottlenecks
 ```
 
-Final run: AWS verification host (Linux x86_64, Python 3.12.3, GP 2.15.4), fresh directory `w20_fable_bedrock_brox_ir42_46_verify`, checkpoint `run_full5`, finished 2026-12-12T21:48:25Z. Output: `TOTAL PASS: 15 stages, checks 338/338, mutations rejected 46/46`, script digest `5469aaa8…`, `EXIT 0`. The summary receipt `SUMMARY_full.json` has SHA-256 `6edc706256ffc3d75c94b8ba786996545e27215014c488cdb41507c2ad273ab4`.
+Final run: AWS verification host (Linux x86_64, Python 3.12.3, GP 2.15.4), fresh directory `local-replay`, checkpoint `run_full5`, finished 2026-12-12T21:48:25Z. Output: `TOTAL PASS: 15 stages, checks 338/338, mutations rejected 46/46`, script digest `5469aaa8…`, `EXIT 0`. The summary receipt `SUMMARY_full.json` has SHA-256 `6edc706256ffc3d75c94b8ba786996545e27215014c488cdb41507c2ad273ab4`.
 
 | Stage | Subject | Checks | Mutants rejected | Seconds |
 |---|---|---:|---:|---:|

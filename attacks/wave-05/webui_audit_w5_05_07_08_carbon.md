@@ -5,18 +5,18 @@
 
 **Inputs Audited (Strictly Read-Only):**
 - **`W5-05` (`6 Pro`, `17m 42s`, Front 1 — Cubic Padé & Cover Slope):**
-  - Prompt: [prompt_w5_05_6pro_front1_breakthrough_v2.md](web_ui_prompts/prompt_w5_05_6pro_front1_breakthrough_v2.md) (`55` lines)
+  - Prompt: *prompt_w5_05_6pro_front1_breakthrough_v2.md* *(private archive)* (`55` lines)
   - Response: *prompt_w5_05_response.md* *(private archive)* (`1,567` lines, SHA-256 `51da7325f3b75d06f642c59a69b65ca4d2653e526b4a53485d8960e29c3dbd4d`)
 - **`W5-07` (`6 Pro`, `26m 56s`, Front 3 — Artin `A₅` Quintics, `-L'/L` Poles, `GL₃` Converse & Reciprocity):**
-  - Prompt: [prompt_w5_07_6pro_front3_breakthrough_v2.md](web_ui_prompts/prompt_w5_07_6pro_front3_breakthrough_v2.md) (`57` lines)
+  - Prompt: *prompt_w5_07_6pro_front3_breakthrough_v2.md* *(private archive)* (`57` lines)
   - Response: *prompt_w5_07_response.md* *(private archive)* (`1,109` lines, SHA-256 `06ee3a1d976f7e62fa0c8083cb1b6c80417c60fc72608955fb3eefad1dea77f2`)
 - **`W5-08` (`6 Pro`, `20m 37s`, Geometry — Compact K3/ADE, $E_8$ del Pezzo, Kummer Deletions, `R8`/`R9`, `Brody.cone`):**
-  - Prompt: [prompt_w5_08_6pro_geom_r8r9_breakthrough_v2.md](web_ui_prompts/prompt_w5_08_6pro_geom_r8r9_breakthrough_v2.md) (`66` lines)
+  - Prompt: *prompt_w5_08_6pro_geom_r8r9_breakthrough_v2.md* *(private archive)* (`66` lines)
   - Response: *prompt_w5_08_response.md* *(private archive)* (`1,312` lines, SHA-256 `425643e0207c9327560766e959f2c44062bc65ba72bfe411642a6d3bf141dccb`)
 - **Unmodified Lean 4 Archive:** [statements_only](../../statements_only/statements_only/) (`41` files)
 
 **Standalone Reproducible Verification Certificate:**
-- Verifier: [webui_audit_w5_05_07_08_carbon_check.py](../checks/webui_audit_w5_05_07_08_carbon_check.py) (`610` lines, SHA-256 `cc7c7c98ad1566d75b373b48b635676cf4593ca4f615d8f1bdc50a3741d047c1`, exits `0` in **`1.68s`** under both `flint` and `SYMPY_GROUND_TYPES=python` with `PYTHONOPTIMIZE=0 -B`).
+- Verifier: *private checker (omitted from this export)* (`610` lines, SHA-256 `cc7c7c98ad1566d75b373b48b635676cf4593ca4f615d8f1bdc50a3741d047c1`, exits `0` in **`1.68s`** under both `flint` and `SYMPY_GROUND_TYPES=python` with `PYTHONOPTIMIZE=0 -B`).
 
 ---
 
@@ -46,7 +46,7 @@ Adversarial verification in SymPy, `mpmath` (at `90`–`220` decimal digits), fi
 
 ## 0. Verification & Reproducibility Record
 
-All protected directories (`statements_only/`, the private response archive, sibling scripts, and `wiki/pages/`) were treated as strictly read-only. Executing our standalone verifier [webui_audit_w5_05_07_08_carbon_check.py](../checks/webui_audit_w5_05_07_08_carbon_check.py) under `PYTHONOPTIMIZE=0 uv run --offline --with sympy --with mpmath python3 -B` exits `0` in `1.68s` (under both default `flint` and `SYMPY_GROUND_TYPES=python`) with the following exact output:
+All protected directories (`statements_only/`, `attacks/wave-05/private-response-archive/`, sibling scripts, and `wiki/pages/`) were treated as strictly read-only. Executing our standalone verifier *private checker (omitted from this export)* under `PYTHONOPTIMIZE=0 uv run --offline --with sympy --with mpmath python3 -B` exits `0` in `1.68s` (under both default `flint` and `SYMPY_GROUND_TYPES=python`) with the following exact output:
 
 ```text
 ======================================================================

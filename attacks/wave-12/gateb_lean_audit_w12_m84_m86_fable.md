@@ -1,6 +1,6 @@
 # Gate-B Lean 4.34.1 Audit #28 · Modules #84, #85 and #86 (R9 reduction, W12-L1, W12-L2)
 
-**Auditor:** Fable 5.2 (max), cross-family review sub-agent.
+**Auditor:** Fable, cross-family review sub-agent.
 **Pin:** `6ec3ed8f6e57201985d6e0e649d5ac6499837d4d`.
 **Date:** 2026-12-11 (Asia/Bangkok).
 **Toolchain:** Lean 4.34.1 (`5045d0056413266e57c625dcd7c365b10e377c52`), Mathlib v4.34.1 (`d13f23b723b8a846827a245b89c10fc7d3f11612`).
@@ -49,7 +49,7 @@ The source archive was read as bytes and compared member by member with the work
 
 The four archive files that the candidates' headlines use have these digests: `UniformBombieriLang.lean` `67d4daeeba9253703487c9841615dcdecb04a47f4baf911fb9728593e371ede4`, `UniformMordellCount.lean` `9bc7b753e1190f9dcc3cfccf39de4b6b8d20393c76bd3db34edeb5b2646d1166`, `SharpMordellConjecture.lean` `2b81a4347503fd0e9083b6356b85c414acc34b54995a08212b87ced7f29d9283`, `FueterPolyaConjecture.lean` `6263827cc42b657f75d30de92c543551b585b21736f2eed80823429467f42a92`. The last two equal the digests printed in the two prompts.
 
-[Module #84](../lean_direct/DirectArrow_W12_R9_UniformBombieriLang_UniformMordellCount.lean) · [Module #85](../lean_direct/DirectArrow_W12_L1_SharpMordell_DiscToForms_Partial.lean) · [Module #86](../lean_direct/DirectArrow_W12_L2_FueterPolya_NoIntPairing_ShearReduction.lean) · [Helper](../lean_direct/Wave6_R9_AlgebraicCore_And_W5_Hardening.lean) · [Author report](astra_w12_r9_unconditional_lean.md) · [Pre-flight](w12_lean_6pro_preflight_astra.md) · [W12-L1 prompt](web_ui_prompts/prompt_w12_l1_6pro_graph_collapse_1_lean.md) · [W12-L2 prompt](web_ui_prompts/prompt_w12_l2_6pro_graph_collapse_2_lean.md)
+[Module #84](../lean_direct/DirectArrow_W12_R9_UniformBombieriLang_UniformMordellCount.lean) · [Module #85](../lean_direct/DirectArrow_W12_L1_SharpMordell_DiscToForms_Partial.lean) · [Module #86](../lean_direct/DirectArrow_W12_L2_FueterPolya_NoIntPairing_ShearReduction.lean) · [Helper](../lean_direct/Wave6_R9_AlgebraicCore_And_W5_Hardening.lean) · [Author report](astra_w12_r9_unconditional_lean.md) · [Pre-flight](w12_lean_6pro_preflight_astra.md) · *W12-L1 prompt* *(private archive)* · *W12-L2 prompt* *(private archive)*
 
 ## 2. Mandated toolkit run
 
@@ -167,7 +167,7 @@ The prompt locks three fresh-consumer gates. All three fail, because the named t
 | `example : W12Marked.TargetLine := W12Marked.line_height_to_divisor_forms` | fails; the constant is absent |
 | `example : W12Marked.TargetSix := W12Marked.six_marked_receivers` | fails; the constant is absent |
 
-The absence is not a naming matter. No constant with one of those last name components is stored by the module, and none of its 86 stored declarations has a type definitionally equal to `TargetPositive`, `TargetLine`, `TargetSix`, `TargetLine → TargetSix` or `TargetPositive → TargetSix`, or to the archive leaves `DivisorForms`, `DivisorAckermannBounds` or `CanonicalAckermannBounds`. [Locked gates](web_ui_prompts/prompt_w12_l1_6pro_graph_collapse_1_lean.md#L9-L11) · [Module header](../lean_direct/DirectArrow_W12_L1_SharpMordell_DiscToForms_Partial.lean#L1-L29)
+The absence is not a naming matter. No constant with one of those last name components is stored by the module, and none of its 86 stored declarations has a type definitionally equal to `TargetPositive`, `TargetLine`, `TargetSix`, `TargetLine → TargetSix` or `TargetPositive → TargetSix`, or to the archive leaves `DivisorForms`, `DivisorAckermannBounds` or `CanonicalAckermannBounds`. *Locked gates* *(private archive)* · [Module header](../lean_direct/DirectArrow_W12_L1_SharpMordell_DiscToForms_Partial.lean#L1-L29)
 
 ### The three target specifications are intact
 
@@ -226,7 +226,7 @@ Mechanical `PASS`: the file compiles, replays and audits cleanly as it stands. S
 | `example : W12Signed.TargetShears := W12Signed.all_shears_of_bijOn` | compiles; type gate syntactic |
 | `example : W12Signed.TargetFile := W12Signed.statement_iff_shear_restricted` | compiles; type gate syntactic |
 
-The seed fence has the recorded SHA-256 `c393095c4f11f481f9af5f23ab18d504a73e91d70a9ac45ca1c1c89537d65b4c`, and all 16 of its blocks, including `shear` and the three abbreviations, occur unchanged in the module. Each abbreviation equals an independent transcription by `rfl`. The transcription of `TargetFile` unfolds the archive statement to its leaves, so the equivalence is checked against the literal archive text. [Locked gates](web_ui_prompts/prompt_w12_l2_6pro_graph_collapse_2_lean.md#L9-L11) · [Targets](../lean_direct/DirectArrow_W12_L2_FueterPolya_NoIntPairing_ShearReduction.lean#L32-L52) · [Exports](../lean_direct/DirectArrow_W12_L2_FueterPolya_NoIntPairing_ShearReduction.lean#L267-L295) · [Archive leaves](../../statements_only/statements_only/FueterPolyaConjecture.lean#L15-L27) · [Archive statement](../../statements_only/statements_only/FueterPolyaConjecture.lean#L267-L280)
+The seed fence has the recorded SHA-256 `c393095c4f11f481f9af5f23ab18d504a73e91d70a9ac45ca1c1c89537d65b4c`, and all 16 of its blocks, including `shear` and the three abbreviations, occur unchanged in the module. Each abbreviation equals an independent transcription by `rfl`. The transcription of `TargetFile` unfolds the archive statement to its leaves, so the equivalence is checked against the literal archive text. *Locked gates* *(private archive)* · [Targets](../lean_direct/DirectArrow_W12_L2_FueterPolya_NoIntPairing_ShearReduction.lean#L32-L52) · [Exports](../lean_direct/DirectArrow_W12_L2_FueterPolya_NoIntPairing_ShearReduction.lean#L267-L295) · [Archive leaves](../../statements_only/statements_only/FueterPolyaConjecture.lean#L15-L27) · [Archive statement](../../statements_only/statements_only/FueterPolyaConjecture.lean#L267-L280)
 
 Write `f_t(x, y) = f(x + t y, y)` for the integer shear, and call `f` *thresholded* when `deg_x ≥ 2`, `deg_y ≥ 2` and total degree `≥ 3`.
 

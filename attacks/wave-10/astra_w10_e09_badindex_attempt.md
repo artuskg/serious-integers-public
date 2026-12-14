@@ -24,7 +24,7 @@ The input pin was `408d4d95c7391ab02052bcd0db65d4b8474fbd0f`. All 41 archive mem
 
 Two checked witnesses over the 5-adics exercise the chord construction and the exact-order hypothesis in II*. Exact rational arithmetic embedded at $p=2,3,5,7$ separately checked 7,951 ordered pairs on nodal examples and 7,830 ordered pairs of singular sections on starred examples. The kernel proofs quantify over all primes and sections. [Concrete witnesses](../lean_direct/DirectArrow_E09Joint_Complete.lean#L1150-L1214)
 
-The pinned graph has 41 statements and 40 unary SCCs. Closing the nine unary arrows and E08-Joint required 33 generating SCCs. Adding the proved E09-Joint gives **32**, whose closure reaches all 41 statements. Each of these 32 SCCs has no incoming rule from outside it. Removing any one of the 32 generators lost coverage in the recomputation. The new wiki submission records the change for curation. [Pinned edge inventory](../checks/webui_audit_w4_08_carbon_check.py#L376-L426) · [New hyperedge](../lean_direct/DirectArrow_E09Joint_Complete.lean#L1269-L1277)
+The pinned graph has 41 statements and 40 unary SCCs. Closing the nine unary arrows and E08-Joint required 33 generating SCCs. Adding the proved E09-Joint gives **32**, whose closure reaches all 41 statements. Each of these 32 SCCs has no incoming rule from outside it. Removing any one of the 32 generators lost coverage in the recomputation. The new wiki submission records the change for curation. *Pinned edge inventory* *(private checker, omitted from this export)* · [New hyperedge](../lean_direct/DirectArrow_E09Joint_Complete.lean#L1269-L1277)
 
 | SHA-256 | Object |
 |---|---|

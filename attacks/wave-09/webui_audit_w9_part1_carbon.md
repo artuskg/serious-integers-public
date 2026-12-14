@@ -6,21 +6,21 @@
 
 **Inputs Audited (Strictly Read-Only):**
 - **`W9-01` (`grh-compact` Twist-Dependent `IndexLe` vs `TwistedLattice` & Genus-2 Pluriform Scaling):**
-  - Prompt: [prompt_w9_01_6pro_compact_indexle_and_genus2_pluriforms.md](web_ui_prompts/prompt_w9_01_6pro_compact_indexle_and_genus2_pluriforms.md) (`60` lines, SHA-256 `b232f9b7b59a8cc40d703defe55db40a892507cfb63621345c4bad545040603b`)
+  - Prompt: *prompt_w9_01_6pro_compact_indexle_and_genus2_pluriforms.md* *(private archive)* (`60` lines, SHA-256 `b232f9b7b59a8cc40d703defe55db40a892507cfb63621345c4bad545040603b`)
   - Response: *prompt_w9_01_response.md* *(private archive)* (`1,263` lines, SHA-256 `03032da5a0501b18958423acbb108fadfd9c7db78aeb306bfc23c89a425e88fa`)
   - Committed Lean `4.34.1` Companion: [Wave9_CompactIndexLe_And_Genus2Pluriforms.lean](../lean_direct/Wave9_CompactIndexLe_And_Genus2Pluriforms.lean) (`700` lines, `40` public theorems, `8` private theorems, `40` `#print axioms`, `0` `sorry`/`admit`/`axiom`/`.statement`, SHA-256 `788fab43e22e4cbf326468821db7b57fec0fb3de850e10274a89be0abcbd4e9e`)
 - **`W9-02` (Unconditional Tate Audit, Semistable GCD Corrections, & Rational `E09-Joint` Master Theorem):**
-  - Prompt: [prompt_w9_02_6pro_direct_uncond_tate_and_rational_e09_lean.md](web_ui_prompts/prompt_w9_02_6pro_direct_uncond_tate_and_rational_e09_lean.md) (`122` lines, SHA-256 `f558254364d4e9d206bb1c9d442880d1f9e94a520be6778913a8df85af12a9b5`)
+  - Prompt: *prompt_w9_02_6pro_direct_uncond_tate_and_rational_e09_lean.md* *(private archive)* (`122` lines, SHA-256 `f558254364d4e9d206bb1c9d442880d1f9e94a520be6778913a8df85af12a9b5`)
   - Response: *prompt_w9_02_response.md* *(private archive)* (`1,048` lines, SHA-256 `112863ce2828ece57b4be1d97ee02579011d25ee2b53e4f09446d66c7858a000`)
   - Committed Lean `4.34.1` Companion: [DirectArrow_W9_UncondTate_And_RationalE09.lean](../lean_direct/DirectArrow_W9_UncondTate_And_RationalE09.lean) (`935` lines, `58` public theorems, `1` private theorem, `58` `#print axioms`, `0` `sorry`/`admit`/`axiom`/`.statement`, SHA-256 `dc400f02c78b6c6cf35611a397a09cdb5be206512106e8d72e91e8d9ed3cbb6d`)
 - **`W9-03` (`BogomolovMiyaokaYau.lean` Deep Mathematical, Forensic & `[lean-direct]` Audit):**
-  - Prompt: [prompt_w9_03_6pro_bogomolov_miyaoka_yau_audit_and_lean.md](web_ui_prompts/prompt_w9_03_6pro_bogomolov_miyaoka_yau_audit_and_lean.md) (`73` lines, SHA-256 `ac8a95866d776805f58fcee415100f6126962612b29f4e28f3552b813d792f61`)
+  - Prompt: *prompt_w9_03_6pro_bogomolov_miyaoka_yau_audit_and_lean.md* *(private archive)* (`73` lines, SHA-256 `ac8a95866d776805f58fcee415100f6126962612b29f4e28f3552b813d792f61`)
   - Response: *prompt_w9_03_response.md* *(private archive)* (`1,782` lines, SHA-256 `b0ae4fc39466a7fb3efd9073cc1e901ded3d3adb179fc8a5b8530a049c69d206`)
   - Committed Lean `4.34.1` Companion: [DirectArrow_W9_BogomolovMiyaokaYau_Audit.lean](../lean_direct/DirectArrow_W9_BogomolovMiyaokaYau_Audit.lean) (`1,181` lines, `81` public theorems, `11` private theorems, `81` `#print axioms`, `0` `sorry`/`admit`/`axiom`/`.statement`, SHA-256 `f5d8fc86553db04ef5b98990654b87e75bd7b55930e91e360df34f43ea1513e7`)
 - **Cross-References & Unmodified Lean 4 Archive:** [webui_audit_w8_part1_carbon.md](../wave-08/webui_audit_w8_part1_carbon.md), [webui_audit_w8_part2_carbon.md](../wave-08/webui_audit_w8_part2_carbon.md), [november_grh_sqrt_barrier_and_compact_fable.md](../wave-08/november_grh_sqrt_barrier_and_compact_fable.md), [SharpMordellConjecture.lean](../../statements_only/statements_only/SharpMordellConjecture.lean), [AbcInequalityRationals.lean](../../statements_only/statements_only/AbcInequalityRationals.lean), [SzpiroConjectureSharp.lean](../../statements_only/statements_only/SzpiroConjectureSharp.lean), [BogomolovMiyaokaYau.lean](../../statements_only/statements_only/BogomolovMiyaokaYau.lean)
 
 **Standalone Resumable Checkpointed Verification Certificate:**
-- Verifier: [webui_audit_w9_part1_carbon_check.py](../checks/webui_audit_w9_part1_carbon_check.py) (`1,723` lines, SHA-256 `44182627aa01d10ec2347fb9b1eef2e4197a11de0208c5f10e6f060fec5d2e70`; supports `--stage <w9_01|w9_02|w9_03|all>`, `--checkpoint <path>`, `--resume`, and per-stage `signal.alarm(15)`; exits `0` in **`0.57s`** under `flint` and **`0.49s`** / **`0.57s`** under `SYMPY_GROUND_TYPES=python` with `PYTHONOPTIMIZE=0 -B`, with staged `--checkpoint`/`--resume` roundtrip verified inside `tempfile.TemporaryDirectory()`).
+- Verifier: *private checker (omitted from this export)* (`1,723` lines, SHA-256 `44182627aa01d10ec2347fb9b1eef2e4197a11de0208c5f10e6f060fec5d2e70`; supports `--stage <w9_01|w9_02|w9_03|all>`, `--checkpoint <path>`, `--resume`, and per-stage `signal.alarm(15)`; exits `0` in **`0.57s`** under `flint` and **`0.49s`** / **`0.57s`** under `SYMPY_GROUND_TYPES=python` with `PYTHONOPTIMIZE=0 -B`, with staged `--checkpoint`/`--resume` roundtrip verified inside `tempfile.TemporaryDirectory()`).
 
 ---
 
@@ -48,18 +48,18 @@ All protected paths (`statements_only/`, `attacks/wave-*/private-response-archiv
 - [DirectArrow_W9_UncondTate_And_RationalE09.lean](../lean_direct/DirectArrow_W9_UncondTate_And_RationalE09.lean#L1-L935) (`935` lines vs `934` inline lines, `+1` line, `58` public theorems, `1` private theorem): `W9-02` authored its inline block without a Lean binary; the committed `935`-line module makes `4` minor tactic/linter adjustments (`field_simp; ring`, `rw [mul_one_div]; linarith`, `let` for `letI`, and removing one redundant `norm_num`), preserving all `58` public theorem signatures verbatim.
 - [DirectArrow_W9_BogomolovMiyaokaYau_Audit.lean](../lean_direct/DirectArrow_W9_BogomolovMiyaokaYau_Audit.lean#L1-L1181) (`1,181` lines vs `1,178` inline lines, `+3` lines, `81` public theorems, `11` private theorems): `W9-03` compiled its module inside its session on Lean `4.34.1`; the committed `1,181`-line module cleans up linter notices (`_hs`, `let`/`have`, `Set.mem_ofPred_eq`, and explicit `convert` subgoals in `rho_right_hasDerivAt`), preserving all `81` public theorem signatures verbatim.
 
-Executing [webui_audit_w9_part1_carbon_check.py](../checks/webui_audit_w9_part1_carbon_check.py) exits `0` in **`0.57s`** under `flint` and **`0.49s`** (CPython 3.14) / **`0.57s`** (CPython 3.12) under `SYMPY_GROUND_TYPES=python` (`PYTHONOPTIMIZE=0 -B`), more than `50×` faster than the `30s` ceiling and `25×` faster than the `15s` per-stage `signal.alarm`:
+Executing *private checker (omitted from this export)* exits `0` in **`0.57s`** under `flint` and **`0.49s`** (CPython 3.14) / **`0.57s`** (CPython 3.12) under `SYMPY_GROUND_TYPES=python` (`PYTHONOPTIMIZE=0 -B`), more than `50×` faster than the `30s` ceiling and `25×` faster than the `15s` per-stage `signal.alarm`:
 
 ```text
 [STAGE w9_01] OK stage_w9_01 | time=0.128s | maxRSS=92.73 MB
 [STAGE w9_02] OK stage_w9_02 | time=0.398s | maxRSS=96.86 MB
 [STAGE w9_03] OK stage_w9_03 | time=0.046s | maxRSS=96.86 MB
-PASS: webui_audit_w9_part1_carbon_check.py | stage=all | ground=flint | sha256=44182627aa01d10e | runtime=0.57s | maxRSS=96.9MB
+PASS: private checker (omitted) | stage=all | ground=flint | sha256=44182627aa01d10e | runtime=0.57s | maxRSS=96.9MB
 
 [STAGE w9_01] OK stage_w9_01 | time=0.069s | maxRSS=72.12 MB
 [STAGE w9_02] OK stage_w9_02 | time=0.379s | maxRSS=78.30 MB
 [STAGE w9_03] OK stage_w9_03 | time=0.044s | maxRSS=78.34 MB
-PASS: webui_audit_w9_part1_carbon_check.py | stage=all | ground=python | sha256=44182627aa01d10e | runtime=0.49s | maxRSS=78.3MB
+PASS: private checker (omitted) | stage=all | ground=python | sha256=44182627aa01d10e | runtime=0.49s | maxRSS=78.3MB
 ```
 
 Staged `--checkpoint`/`--resume` persistence was verified across `--stage w9_01`, `--stage w9_03 --resume`, and `--stage all --resume` (`[STAGE w9_01] RESUMED`, `[STAGE w9_02] OK`, `[STAGE w9_03] RESUMED`, `CHECKPOINT_RESUME_ROUNDTRIP_OK`) exclusively inside Python's `tempfile.TemporaryDirectory()`.
@@ -112,7 +112,7 @@ Checking [SharpMordellConjecture.lean](../../statements_only/statements_only/Sha
    - `W9-02` also catches an arithmetic slip in Prompt `W9-02` line 41: under $\min(3A, 2B) \le 16$, $(A, B) = (5, 8)$ gives $\min(15, 16) + 1 - 5 - 8 = \mathbf{3} > 2$ (`wild_three_cap_raw_sharp`, `cap16_does_not_imply_raw_two`). Nevertheless, across all three reduction regimes (good: $v_2(1728\Delta)=6, v_3(1728\Delta)=3 \implies$ surplus $\le 1$; multiplicative: $A=B=v_p(g)=0, f_p=1 \implies$ surplus $0$; additive: $f_p \ge 2 \implies$ surplus $\le 4-2=2$ at $p=2$ and $\le 3-2=1$ at $p=3$), the combined wild factor is at most $2^2 \cdot 3^1 = 12 \le 36$.
 
 ### 2.2 Complete Audit of Closed & Positive-Star Tate Ceilings at $p = 2, 3, \ge 5$ (`[VERIFIED]`)
-Using the universal ring identity $4\Delta = -b_2^3 b_6 + b_2^2 b_4^2 - 32 b_4^3 - 108 b_6^2 + 36 b_2 b_4 b_6$ ($4 b_8 = b_2 b_6 - b_4^2$), $\Delta \equiv 16\,\mathrm{cubicDisc} \pmod{p^7}$ on `I_0*`, the $\mathbb{Z}_p$-bijection $(a_1,a_2,a_3,a_4,a_6) \leftrightarrow (a_1,b_2,a_3,b_4,b_6)$ for odd $p \ge 3$, and 4-layer state reduction over $\mathbb{Z}_2$, Carbon independently verified every ceiling in [webui_audit_w9_part1_carbon_check.py](../checks/webui_audit_w9_part1_carbon_check.py#L896-L1168):
+Using the universal ring identity $4\Delta = -b_2^3 b_6 + b_2^2 b_4^2 - 32 b_4^3 - 108 b_6^2 + 36 b_2 b_4 b_6$ ($4 b_8 = b_2 b_6 - b_4^2$), $\Delta \equiv 16\,\mathrm{cubicDisc} \pmod{p^7}$ on `I_0*`, the $\mathbb{Z}_p$-bijection $(a_1,a_2,a_3,a_4,a_6) \leftrightarrow (a_1,b_2,a_3,b_4,b_6)$ for odd $p \ge 3$, and 4-layer state reduction over $\mathbb{Z}_2$, Carbon independently verified every ceiling in *private checker (omitted from this export)*:
 1. **Closed Kodaira Symbols `(II, III, IV, I₀*, IV*, III*, II*)`:**
    Sharp maximum valuations $\max v_p(\Delta)$ over **all** `IsTateForm` models in $\mathbb{Z}_p$ are $(7, 9, 4, 10, 8, 15, 14)$ at $p = 2$, $(5, 3, 7, 6, 11, 9, 13)$ at $p = 3$, and $(2, 3, 4, 6, 8, 9, 10)$ at $p \ge 5$, each attained by an explicit integral Weierstrass curve and never exceeded.
 2. **Positive-Star Symbols `Iₙ*` ($n \ge 1$) at $p = 3$ and All Odd Primes $p \ge 3$ (Zero Wild Exception at $p = 3$!):**

@@ -4,7 +4,7 @@
 
 **Read.** The brief [`brief_02_fable_20261212.md`](brief_02_fable_20261212.md); `tools/RESEARCH_GOVERNANCE.md`, `tools/LANE_COMPLETION_SCHEMA.md`; reports `0ff3957`, `3d5fa8d`, `594a818`, `5c23abe` and Coach #1 `d118193` in full; the attack-plan technical notes in full; the two hindsight files and the fixed-curve crucible report in part; of the 41 archive files, the three analytic files in full, line ranges of seven others, and grep censuses over all 41. For novelty control only: excerpts of the [Carbon KS matrix](../wave-20/carbon_w20_ext_november_unused_ast_scholze_ks_and_ruachtov.md#L156-L166) and of [Fable arithmetic RH B5–B6](../wave-20/fable52_w20_discovery_cstar_e1_arithmetic_rh.md#L123-L156).
 
-**Not read:** any the private response archive, `.secret` file, clean-room lane or session ledger. **Compute:** none, local or remote; every check below is carried out by hand in the text. **Writes:** this file only; no commit.
+**Not read:** any `private-response-archive/`, `.secret` file, clean-room lane or session ledger. **Compute:** none, local or remote; every check below is carried out by hand in the text. **Writes:** this file only; no commit.
 
 **Tags.** `[read]` quoted from a file at the cited lines · `[derived]` proved in this text · `[recalled]` standard theorem cited from memory and not re-read (each is listed under `audit_needed`) · `[inferred]` hypothesis, not a result.
 

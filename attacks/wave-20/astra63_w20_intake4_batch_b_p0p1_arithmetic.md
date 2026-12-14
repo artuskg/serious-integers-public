@@ -8,16 +8,16 @@
 
 ### 1.0 Evidence, assignments and replay [theorem | independent_audit | finite_test]
 
-**EXACT-COMPUTED.** All six parallel seats finished. Each had the explicit model and effort below. The verdicts separate the part checked here from the further paper results in §2. The count is of distinct adversarial changes rejected after the corresponding positive controls passed, one predicate per pair. Neither a successful script nor a role assignment certifies an imported proof.
+**EXACT-COMPUTED.** All six parallel seats finished. The verdicts separate the part checked here from the further paper results in §2. The count is of distinct adversarial changes rejected after the corresponding positive controls passed, one predicate per pair. Neither a successful script nor a role assignment certifies an imported proof.
 
-| Seat | Assignment | Model | reasoningEffort | Outcome and verifier | Rejected |
-|---|---|---|---|---|---:|
-| B1 | G05 × 015, 021 · torsion tails, CRT, rows 09 and 18 | `gpt-6.3-astra` | `max` | `b1` passes. Sharp moment-only gaps and one-class selection. Support-free normal missing. | 13/13 |
-| B2 | AD05 × G06 · golden-ratio residue, fixed-degree weights, ERH, Dedekind, Artin | `gpt-6.3-astra` | `max` | `b2` passes. Sharp height projection. Moving test conditional on observations. | 18/18 |
-| B3 | AD06 × G07, 012 · radicals, consecutive triples, tower, both Szpiro files | `gpt-6.3-astra` | `max` | `b3` passes. Rational-$j$ implication. Both `h312` and intercept remain. | 12/12 |
-| B4 | G11 × AD07 · Ogg at 37 and additive 2, both Szpiro files | `gpt-6.3-astra` | `max` | `b4` passes. Singleton sets and ideal comparison. | 13/13 |
-| B5 | AD08, AD09, AD14 · inertia, Frey, good fibres, Serre, Height, Sharp Mordell | `gpt-6.3-astra` | `max` | `b5` passes. Genuine triple, determinant and marked obstruction. Odd-level proof in §2. | 16/16 |
-| B6 | 020 · $r^{16}+16$, weighted exceptions, row 27 maximal prefixes, shears and congruences | `gpt-6.3-astra` | `max` | `b6` passes. Exact 14-free range, nonlinear counterexample, proposed power saving. | 21/21 |
+| Seat | Assignment | Outcome and verifier | Rejected |
+|---|---|---|---:|
+| B1 | G05 × 015, 021 · torsion tails, CRT, rows 09 and 18 | `b1` passes. Sharp moment-only gaps and one-class selection. Support-free normal missing. | 13/13 |
+| B2 | AD05 × G06 · golden-ratio residue, fixed-degree weights, ERH, Dedekind, Artin | `b2` passes. Sharp height projection. Moving test conditional on observations. | 18/18 |
+| B3 | AD06 × G07, 012 · radicals, consecutive triples, tower, both Szpiro files | `b3` passes. Rational-$j$ implication. Both `h312` and intercept remain. | 12/12 |
+| B4 | G11 × AD07 · Ogg at 37 and additive 2, both Szpiro files | `b4` passes. Singleton sets and ideal comparison. | 13/13 |
+| B5 | AD08, AD09, AD14 · inertia, Frey, good fibres, Serre, Height, Sharp Mordell | `b5` passes. Genuine triple, determinant and marked obstruction. Odd-level proof in §2. | 16/16 |
+| B6 | 020 · $r^{16}+16$, weighted exceptions, row 27 maximal prefixes, shears and congruences | `b6` passes. Exact 14-free range, nonlinear counterexample, proposed power saving. | 21/21 |
 
 **Scope.** I checked the arithmetic, hypotheses, examples and deductions in §1 against the named sources or independent derivations. Imported theorem statements are explicit premises where used. No claim of new literature priority, Lean execution, dependency closure, cross-version import or kernel verification. Only public frontier material and the statement archive were used. Clean-room quarantine stayed in force. No upstream program was run. Only the three requested untracked files are for landing. The tracked errata register stays with the operator.
 
@@ -43,7 +43,7 @@
 | OAI | [openai/math](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1) `0a7d702ba75db81ba09de7600adeefcd637588c1` |
 | TC · G11 dependency | [TauCetiProject/TauCeti](https://github.com/TauCetiProject/TauCeti/tree/d91980bdc255e6e50506be147ad9bcb88eb9fcc0) `d91980bdc255e6e50506be147ad9bcb88eb9fcc0` |
 
-The assigned worker already held OAI, tree `af2469e86b22f8630945633eb306d60c2b5c0575`. The other revisions and versioned downloads are in fresh worker space `w20_intake4_batch_b`. For arXiv the queue specifies versions. The following SHA-256 values were measured and matched across the two public arXiv endpoints. The sheaf reference is additional. The [full document list](../checks/astra63_w20_intake4_batch_b_p0p1_arithmetic_check.py#L148-L169) includes the repository PDFs and compressed sources.
+The assigned worker already held OAI, tree `af2469e86b22f8630945633eb306d60c2b5c0575`. The other revisions and versioned downloads are in fresh working directory. For arXiv the queue specifies versions. The following SHA-256 values were measured and matched across the two public arXiv endpoints. The sheaf reference is additional. The [full document list](../checks/astra63_w20_intake4_batch_b_p0p1_arithmetic_check.py#L148-L169) includes the repository PDFs and compressed sources.
 
 | Version | PDF SHA-256 |
 |---|---|
@@ -55,7 +55,7 @@ The assigned worker already held OAI, tree `af2469e86b22f8630945633eb306d60c2b5c
 | [2611.30820v1](https://arxiv.org/pdf/2611.30820v1) | `9c3c974853f640fd0340eaca32af3452e613f764f9dc6c29fb697d33e322c580` |
 | [2611.39117v1](https://arxiv.org/pdf/2611.39117v1) | `b12001761ac163183de0bd2cee88d513f1be2c6749ea561dd8e774b6cbd884f5` |
 
-**Replay.** From that worker directory create a fresh `RUN` directory and point `V` to the delivered checker. The retained final run is `core/v3`. Both the second run and a separate interrupted-state test with B3 and B5 absent returned exactly the fresh bytes. A separate corrupt B1 receipt failed with `changed receipt b1`. Results bind code, source digest and per-suite expected receipt digests. In source mode the verifier reads the pinned objects on every run, even for a resume. No source fetch is needed for the retained mirrors.
+**Replay.** From that working directory create a fresh `RUN` directory and point `V` to the delivered checker. The retained final run is `core/v3`. Both the second run and a separate interrupted-state test with B3 and B5 absent returned exactly the fresh bytes. A separate corrupt B1 receipt failed with `changed receipt b1`. Results bind code, source digest and per-suite expected receipt digests. In source mode the verifier reads the pinned objects on every run, even for a resume. No source fetch is needed for the retained mirrors.
 
 ```sh
 python3 -B "$V" --root . --openai ../ext_openai_math_0a7d702/src --archive core/statements_only.tar --checkpoint "$RUN/receipts" > "$RUN/fresh.log"

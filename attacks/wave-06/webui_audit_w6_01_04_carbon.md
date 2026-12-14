@@ -5,26 +5,26 @@
 
 **Inputs Audited (Strictly Read-Only):**
 - **`W6-01` (Wall 1 — Plastic Cardan over $\mathbb{Q}(\sqrt{69})$, Non-Binomial Hermite–Padé at $\mu=3$, Cyclotomic Width-Bound Escape, Mahler Determinant Conservation):**
-  - Prompt: [prompt_w6_01_6pro_wall1_multiprime_jets_plastic.md](web_ui_prompts/prompt_w6_01_6pro_wall1_multiprime_jets_plastic.md) (`46` lines, SHA-256 `313fda5d9145a3d2630be7222944e847b31973b6458d75aa5b0813dc0cfeee60`)
+  - Prompt: *prompt_w6_01_6pro_wall1_multiprime_jets_plastic.md* *(private archive)* (`46` lines, SHA-256 `313fda5d9145a3d2630be7222944e847b31973b6458d75aa5b0813dc0cfeee60`)
   - Response: *prompt_w6_01_response.md* *(private archive)* (`1,233` lines, SHA-256 `349ab1cb41160260f79d97adde8e489a408d7034040963b78e70521b1c141503`)
   - Lean `4.34.1` Companion: [Wave6_Wall1_PlasticCardan_And_MultiPrimeJets.lean](../lean_direct/Wave6_Wall1_PlasticCardan_And_MultiPrimeJets.lean) (`424` lines, `56` theorems, `17` defs, `0` `sorry`/`axiom`, SHA-256 `daf42fe47e220aa674635b4bd9694b93d2d51558ac07f3e47502d406b4b92263`)
 - **`W6-02` (Wall 2 — Symmetry-Orbit Polynomial Spread Bound, Delayed Selector Obstructions, Dyadic Frey 2-Isogeny Tree & Brandt Projector Denominators):**
-  - Prompt: [prompt_w6_02_6pro_wall2_sturm_brandt_gluing.md](web_ui_prompts/prompt_w6_02_6pro_wall2_sturm_brandt_gluing.md) (`61` lines, SHA-256 `cffc52e4d8bf1caf30832bc7af325c1654064d7166a357ffd5ce43f886345818`)
+  - Prompt: *prompt_w6_02_6pro_wall2_sturm_brandt_gluing.md* *(private archive)* (`61` lines, SHA-256 `cffc52e4d8bf1caf30832bc7af325c1654064d7166a357ffd5ce43f886345818`)
   - Response: *prompt_w6_02_response.md* *(private archive)* (`1,281` lines, SHA-256 `0fcdd095ac7fbdfefefd940808aa5603c8070b367f46c748984a74450ac34611`)
   - Lean `4.34.1` Companion: [Wave6_Wall2_DyadicFreyTree_And_BrandtGluing.lean](../lean_direct/Wave6_Wall2_DyadicFreyTree_And_BrandtGluing.lean) (`871` lines, `100` theorems, `27` defs, `0` `sorry`/`axiom`, SHA-256 `abc9d5fe6dc331421c4a7e892755f1565da2d690a8fc9ec37a702ab6d2015127`)
 - **`W6-03` (Wall 3 — Exhaustive $A_5$ Brauer Negative-Mass LP, Rankin–Selberg $b(529)=5\neq 4$ Falsification, 12-Twist Uniform Gram Spectral Floor, & Odd-Icosahedral Benchmark Cross-Check):**
-  - Prompt: [prompt_w6_03_6pro_wall3_a5_gram_stepanov.md](web_ui_prompts/prompt_w6_03_6pro_wall3_a5_gram_stepanov.md) (`52` lines, SHA-256 `08025c1e36e430d27ec17586b10a64ad4c245e290c9cc8496111a6a443093afa`)
+  - Prompt: *prompt_w6_03_6pro_wall3_a5_gram_stepanov.md* *(private archive)* (`52` lines, SHA-256 `08025c1e36e430d27ec17586b10a64ad4c245e290c9cc8496111a6a443093afa`)
   - Response: *prompt_w6_03_response.md* *(private archive)* (`1,359` lines, SHA-256 `c49be6b298dfebfef73008fd994296f5a2a06bbd2748bd13aea8c68176cefaf2`)
   - Lean `4.34.1` Companion: [Wave6_Wall3_A5_BrauerMass_And_RankinSelberg.lean](../lean_direct/Wave6_Wall3_A5_BrauerMass_And_RankinSelberg.lean) (`793` lines, `64` theorems, `43` defs, `0` `sorry`/`axiom`, SHA-256 `7d409f2dd3abd4fa95755acfdd8edb441388e09ad05c42a87a4dc88bd873110e`)
   - Cross-Reference Literature Audit: [alpoge_post_reread_astra.md](alpoge_post_reread_astra.md) (`136` lines, SHA-256 `a144be04e998e127c48c2e3d58be079dc95a7fea41cb241ca5604a23d81726e1`)
 - **`W6-04` (Geometry — Literal `PlaneGenus` Soundness on Singular Curves & Rank-19 K3 Double Sextics $2E_8+A_3$ and $4D_4+3A_1$):**
-  - Prompt: [prompt_w6_04_6pro_geom_planegenus_rank19k3.md](web_ui_prompts/prompt_w6_04_6pro_geom_planegenus_rank19k3.md) (`56` lines, SHA-256 `9fbb62586337df1ca4567b77d2f30cfce4f540a5e08d8bdad65567064d7171bc`)
+  - Prompt: *prompt_w6_04_6pro_geom_planegenus_rank19k3.md* *(private archive)* (`56` lines, SHA-256 `9fbb62586337df1ca4567b77d2f30cfce4f540a5e08d8bdad65567064d7171bc`)
   - Response: *prompt_w6_04_response.md* *(private archive)* (`1,218` lines, SHA-256 `ac77d27e183fb61bcdc75b07014b5eac639018495ff61b5275f48b8c218c0484`)
   - Lean `4.34.1` Companion: [Wave6_Geom_PlaneGenus_And_Rank19K3.lean](../lean_direct/Wave6_Geom_PlaneGenus_And_Rank19K3.lean) (`500` lines, `49` theorems, `28` defs, `0` `sorry`/`axiom`, SHA-256 `8ca397500c19f49564669d5e43200cb158db9209a1bf0b680de81bbf3f5b1577`)
 - **Unmodified Lean 4 Archive:** [EffectiveMordell.lean](../../statements_only/statements_only/EffectiveMordell.lean), [EffectiveSubspace.lean](../../statements_only/statements_only/EffectiveSubspace.lean), [ArtinHolomorphy.lean](../../statements_only/statements_only/ArtinHolomorphy.lean), [VojtaConjecture.lean](../../statements_only/statements_only/VojtaConjecture.lean)
 
 **Standalone Reproducible Checkpointed Verifier:**
-- Verifier: [webui_audit_w6_01_04_carbon_check.py](../checks/webui_audit_w6_01_04_carbon_check.py) (`2,813` lines, SHA-256 `2f21da390815af502ffb99a741baa052df17af5d577f880a92aca520d07de45c`; supports `--stage <name|all>`, `--checkpoint <path>`, `--resume`, and per-stage `signal.alarm(15)`; exits `0` in **`11.15s`** under `flint` and **`20.20s`** under `SYMPY_GROUND_TYPES=python` with `PYTHONOPTIMIZE=0 -B`, with `--checkpoint`/`--resume` verified).
+- Verifier: *private checker (omitted from this export)* (`2,813` lines, SHA-256 `2f21da390815af502ffb99a741baa052df17af5d577f880a92aca520d07de45c`; supports `--stage <name|all>`, `--checkpoint <path>`, `--resume`, and per-stage `signal.alarm(15)`; exits `0` in **`11.15s`** under `flint` and **`20.20s`** under `SYMPY_GROUND_TYPES=python` with `PYTHONOPTIMIZE=0 -B`, with `--checkpoint`/`--resume` verified).
 
 ---
 
@@ -53,15 +53,15 @@ Independent verification across exact quadratic/cubic number-field arithmetic, H
 
 ## 0. Reproducibility & Verification Certificate
 
-All existing repository files (`statements_only/`, the private response archive, `attacks/lean_direct/`, and `wiki/pages/`) were audited strictly read-only. Executing [webui_audit_w6_01_04_carbon_check.py](../checks/webui_audit_w6_01_04_carbon_check.py) passes all 4 stages in `< 30s` under both `flint` and `SYMPY_GROUND_TYPES=python`, and supports checkpointed resumption (`--stage`, `--checkpoint`, `--resume`):
+All existing repository files (`statements_only/`, `attacks/wave-06/private-response-archive/`, `attacks/lean_direct/`, and `wiki/pages/`) were audited strictly read-only. Executing *private checker (omitted from this export)* passes all 4 stages in `< 30s` under both `flint` and `SYMPY_GROUND_TYPES=python`, and supports checkpointed resumption (`--stage`, `--checkpoint`, `--resume`):
 
 ```text
 [STAGE 1:w6_01] OK | ground=flint | time=0.784s | maxRSS=100.91 MB
 [STAGE 2:w6_02] OK | ground=flint | time=6.884s | maxRSS=271.67 MB
 [STAGE 3:w6_03] OK | ground=flint | time=3.378s | maxRSS=272.59 MB
 [STAGE 4:w6_04] OK | ground=flint | time=0.100s | maxRSS=272.67 MB
-PASS: webui_audit_w6_01_04_carbon_check.py | stage=all | ground=flint | sha256=2f21da390815af50 | runtime=11.15s (<30s) | maxRSS=272.7MB
-PASS: webui_audit_w6_01_04_carbon_check.py | stage=all | ground=python | sha256=2f21da390815af50 | runtime=20.20s (<30s) | maxRSS=261.6MB
+PASS: private checker (omitted) | stage=all | ground=flint | sha256=2f21da390815af50 | runtime=11.15s (<30s) | maxRSS=272.7MB
+PASS: private checker (omitted) | stage=all | ground=python | sha256=2f21da390815af50 | runtime=20.20s (<30s) | maxRSS=261.6MB
 ```
 
 ---
@@ -204,17 +204,17 @@ For $w^2 = F_0(x,y,z) = xyz(x-y)(y-z)(z-x)$ (branch locus of 6 lines in $\mathbb
 
 | Artifact Role | Repository-Relative Path (from repo root) | Lines | SHA-256 Digest |
 |---|---|---:|---|
-| `W6-01` Prompt | `attacks/wave-06/web_ui_prompts/prompt_w6_01_6pro_wall1_multiprime_jets_plastic.md` | `46` | `313fda5d9145a3d2630be7222944e847b31973b6458d75aa5b0813dc0cfeee60` |
+| `W6-01` Prompt | `attacks/wave-06/private-prompt-archive/prompt_w6_01_6pro_wall1_multiprime_jets_plastic.md` | `46` | `313fda5d9145a3d2630be7222944e847b31973b6458d75aa5b0813dc0cfeee60` |
 | `W6-01` Response | `attacks/wave-06/private-response-archive/prompt_w6_01_response.md` | `1,233` | `349ab1cb41160260f79d97adde8e489a408d7034040963b78e70521b1c141503` |
 | `W6-01` Lean Companion | `attacks/lean_direct/Wave6_Wall1_PlasticCardan_And_MultiPrimeJets.lean` | `424` | `daf42fe47e220aa674635b4bd9694b93d2d51558ac07f3e47502d406b4b92263` |
-| `W6-02` Prompt | `attacks/wave-06/web_ui_prompts/prompt_w6_02_6pro_wall2_sturm_brandt_gluing.md` | `61` | `cffc52e4d8bf1caf30832bc7af325c1654064d7166a357ffd5ce43f886345818` |
+| `W6-02` Prompt | `attacks/wave-06/private-prompt-archive/prompt_w6_02_6pro_wall2_sturm_brandt_gluing.md` | `61` | `cffc52e4d8bf1caf30832bc7af325c1654064d7166a357ffd5ce43f886345818` |
 | `W6-02` Response | `attacks/wave-06/private-response-archive/prompt_w6_02_response.md` | `1,281` | `0fcdd095ac7fbdfefefd940808aa5603c8070b367f46c748984a74450ac34611` |
 | `W6-02` Lean Companion | `attacks/lean_direct/Wave6_Wall2_DyadicFreyTree_And_BrandtGluing.lean` | `871` | `abc9d5fe6dc331421c4a7e892755f1565da2d690a8fc9ec37a702ab6d2015127` |
-| `W6-03` Prompt | `attacks/wave-06/web_ui_prompts/prompt_w6_03_6pro_wall3_a5_gram_stepanov.md` | `52` | `08025c1e36e430d27ec17586b10a64ad4c245e290c9cc8496111a6a443093afa` |
+| `W6-03` Prompt | `attacks/wave-06/private-prompt-archive/prompt_w6_03_6pro_wall3_a5_gram_stepanov.md` | `52` | `08025c1e36e430d27ec17586b10a64ad4c245e290c9cc8496111a6a443093afa` |
 | `W6-03` Response | `attacks/wave-06/private-response-archive/prompt_w6_03_response.md` | `1,359` | `c49be6b298dfebfef73008fd994296f5a2a06bbd2748bd13aea8c68176cefaf2` |
 | `W6-03` Lean Companion | `attacks/lean_direct/Wave6_Wall3_A5_BrauerMass_And_RankinSelberg.lean` | `793` | `7d409f2dd3abd4fa95755acfdd8edb441388e09ad05c42a87a4dc88bd873110e` |
 | `W6-03` Astra Cross-Ref | `attacks/wave-06/alpoge_post_reread_astra.md` | `136` | `a144be04e998e127c48c2e3d58be079dc95a7fea41cb241ca5604a23d81726e1` |
-| `W6-04` Prompt | `attacks/wave-06/web_ui_prompts/prompt_w6_04_6pro_geom_planegenus_rank19k3.md` | `56` | `9fbb62586337df1ca4567b77d2f30cfce4f540a5e08d8bdad65567064d7171bc` |
+| `W6-04` Prompt | `attacks/wave-06/private-prompt-archive/prompt_w6_04_6pro_geom_planegenus_rank19k3.md` | `56` | `9fbb62586337df1ca4567b77d2f30cfce4f540a5e08d8bdad65567064d7171bc` |
 | `W6-04` Response | `attacks/wave-06/private-response-archive/prompt_w6_04_response.md` | `1,218` | `ac77d27e183fb61bcdc75b07014b5eac639018495ff61b5275f48b8c218c0484` |
 | `W6-04` Lean Companion | `attacks/lean_direct/Wave6_Geom_PlaneGenus_And_Rank19K3.lean` | `500` | `8ca397500c19f49564669d5e43200cb158db9209a1bf0b680de81bbf3f5b1577` |
-| Carbon Checkpointed Verifier | `attacks/checks/webui_audit_w6_01_04_carbon_check.py` | `2,813` | `2f21da390815af502ffb99a741baa052df17af5d577f880a92aca520d07de45c` |
+| Carbon Checkpointed Verifier | the private checker (omitted from this export) | `2,813` | `2f21da390815af502ffb99a741baa052df17af5d577f880a92aca520d07de45c` |

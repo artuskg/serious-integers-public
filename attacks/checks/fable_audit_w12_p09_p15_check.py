@@ -55,13 +55,13 @@ import sympy as sp
 
 SCRIPT_NAME = "fable_audit_w12_p09_p15_check.py"
 ROOT = Path(__file__).resolve().parents[2]
-OUT_DIR = "attacks/wave-12/web_ui_outputs"
-PROMPT_DIR = "attacks/wave-12/web_ui_prompts"
+OUT_DIR = "attacks/wave-12/private-response-archive"
+PROMPT_DIR = "attacks/wave-12/private-prompt-archive"
 MANIFEST = "attacks/wave-12/w12_56pro_swarm_manifest_astra.md"
 MANIFEST_SHA = "d00f9fc94be4844031899b18523030d1bed363b69c0fb9cbf66a4eeedbba9f4a"
 LEAN_DIR = "statements_only/statements_only"
 REPORT = "attacks/wave-12/fable_audit_w12_p09_p15_swarm.md"
-LEDGER = PROMPT_DIR + "/session_ledger_56pro.md"
+LEDGER = PROMPT_DIR + "/private-session-ledger"
 
 AUDITED = {
     "W12-P09": ("prompt_w12_p09_response.md", 27489, "b0f0bb973b4019e88db37c0cc1684628c420ff0ed4521021586c2ca60098dbcc",

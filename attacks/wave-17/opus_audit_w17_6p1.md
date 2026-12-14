@@ -1,10 +1,10 @@
 # Opus audit of W17-6P1: Bolza 11/8, the 277.a.277.1 lattices, the collision kill test and five dyadic additive types
 
-**Audited object.** The *W17-6P1 response* *(private archive)* to the [Wave 17 Phase-IV prompt](web_ui_prompts/prompt_w17_6p1_6pro_berkovich_z1_law_and_g2_bridge.md#L72-L93), read at pinned commit `f8a6ce8`. The four context files (prompt, [Astra polewindow lattice](astra_w17_polewindow_graded_lattice.md#L87-L170), [Astra wild-Mason/Frey table](astra_w17_wild_mason_and_frey_rival3p.md#L181-L190), [Astra tame alpha audit](astra_w17_audit_carbon_and_tame_alpha.md#L255-L263)) have the same Git blobs at the pin and at the end of the audit.
+**Audited object.** The *W17-6P1 response* *(private archive)* to the *Wave 17 Phase-IV prompt* *(private archive)*, read at pinned commit `f8a6ce8`. The four context files (prompt, [Astra polewindow lattice](astra_w17_polewindow_graded_lattice.md#L87-L170), [Astra wild-Mason/Frey table](astra_w17_wild_mason_and_frey_rival3p.md#L181-L190), [Astra tame alpha audit](astra_w17_audit_carbon_and_tame_alpha.md#L255-L263)) have the same Git blobs at the pin and at the end of the audit.
 
-**Method.** Every claim was re-derived by hand. Every claim that can be checked by exact arithmetic is also re-checked by the staged verifier [opus_audit_w17_6p1_check.py](../checks/opus_audit_w17_6p1_check.py#L1-L42). It uses rational arithmetic, exact MacLane chains, residual polynomials factored over F_2, Gröbner bases modulo 2 and 277, and a cell engine whose inequality tests hold in every ordered value group. No Lean was run and `.lake` was not touched.
+**Method.** Every claim was re-derived by hand. Every claim that can be checked by exact arithmetic is also re-checked by the staged verifier *private checker (omitted from this export)*. It uses rational arithmetic, exact MacLane chains, residual polynomials factored over F_2, Gröbner bases modulo 2 and 277, and a cell engine whose inequality tests hold in every ordered value group. No Lean was run and `.lake` was not touched.
 
-**Holdout.** The sealed H1 holdout was not touched. Both sealed Weierstrass tuples are refused before any arithmetic by the [curve constructor and Tate routine](../checks/opus_audit_w17_6p1_check.py#L326-L354). The self-test exercises that guard on a harmless stand-in tuple, never on the sealed ones.
+**Holdout.** The sealed H1 holdout was not touched. Both sealed Weierstrass tuples are refused before any arithmetic by the *curve constructor and Tate routine* *(private checker, omitted from this export)*. The self-test exercises that guard on a harmless stand-in tuple, never on the sealed ones.
 
 ## Executive verdict
 
@@ -16,7 +16,7 @@
 | 4 | Bolza lattice \(\mathcal L_{m,N}\) for every \(m\) and \(N\le3m\), the \(m\le4\) table, and dimensions \(2,3,5,7\) / \(2,5,8,11\) (*L390-L417* *(private archive)*) | **VERIFIED** | Necessity from orthogonality. Sufficiency from generator inequalities with budget 3 in all 13 cells. The table matches exactly. |
 | 5 | Bolza tangent ideal \(2^{\lceil(23k+7i)/8\rceil}\) with limit \(23/32\), and the \((0,0)\) exponent \(25/64\) (*L419-L435* *(private archive)*) | **VERIFIED** | Exact formula, proved in general and checked for \(m\le400\). The \((0,0)\) exponent lies in \([25m/64,\,25m/64+29/8]\). |
 | 6 | Local cusp cutoff \(a<m\); finite-mass dimensions \(2,4,7,10\) (*L598-L616* *(private archive)*) | **VERIFIED** | Polar integral and \(\ell((3m-1)\infty)\). |
-| 7 | Bolza stable-reduction/radius comparison is OPEN (*L439* *(private archive)*) | **QUALIFIED** | The radius \(2^{1/4}\) and the two-component stable fibre are already recorded in [wiki B341](../../wiki/pages/10-verified-building-blocks.md#L1852-L1854). Only the requested norm comparison is open, and the response does not deliver it ([prompt L77](web_ui_prompts/prompt_w17_6p1_6pro_berkovich_z1_law_and_g2_bridge.md#L77-L77)). |
+| 7 | Bolza stable-reduction/radius comparison is OPEN (*L439* *(private archive)*) | **QUALIFIED** | The radius \(2^{1/4}\) and the two-component stable fibre are already recorded in [wiki B341](../../wiki/pages/10-verified-building-blocks.md#L1852-L1854). Only the requested norm comparison is open, and the response does not deliver it (*prompt L77* *(private archive)*). |
 | 8 | 277.a.277.1 is smooth at 2; at 277 it has a unique nonsplit node \((22,101)\) of thickness 1 (*L457-L469* *(private archive)*) | **VERIFIED** | Gröbner bases, tangent discriminant 153 (a nonsquare), and \(F(22,101)=277\cdot4106\). |
 | 9 | 277 canonical lattice at both primes for every \(m\) (*L471-L495* *(private archive)*) | **VERIFIED** | Membership checked for \(m\le8\); the dimension count matches. The all-\(m\) statement follows from the regular-model integrality argument (Block 2). |
 | 10 | 277 pointed lattices for both infinity marks, and \(H_{5,7}=x^7y+x^6\) (*L497-L533* *(private archive)*) | **VERIFIED** | Integral recurrence, membership for \(m\le8\) at both marks (via the involution), count \(3m-1\), no corrections for \(m\le4\). |
@@ -39,7 +39,7 @@
 | 27 | Evaluation exponents \(11/32\), \(5/8\) at \((-1,1)\), and \(1/2\) at \((0,0)\) (*L276-L325* *(private archive)*) | **VERIFIED** | Exact for \(m\le400\), with general bounds. |
 | 28 | 33 archive anchors (*L86-L106* *(private archive)*) | **VERIFIED** | Every anchor line matches the TAR member. |
 | 29 | "3,387 positive checks; 50 rejected mutations" and the package SHA-256 values (*L620-L664* *(private archive)*) | **QUALIFIED** | Unverifiable: the package is not in the repository. |
-| 30 | Gate C ledger with five anchors (*L39-L71* *(private archive)*) | **QUALIFIED** | It follows the prompt's five-anchor list ([prompt L19](web_ui_prompts/prompt_w17_6p1_6pro_berkovich_z1_law_and_g2_bridge.md#L19-L19)). The pinned [ledger](../../STRENGTH_LEDGER.md#L14-L21) has six anchors; `ANCHOR-GEOM` is added below. |
+| 30 | Gate C ledger with five anchors (*L39-L71* *(private archive)*) | **QUALIFIED** | It follows the prompt's five-anchor list (*prompt L19* *(private archive)*). The pinned [ledger](../../STRENGTH_LEDGER.md#L14-L21) has six anchors; `ANCHOR-GEOM` is added below. |
 
 No claim of the response is refuted. Its own refutations (rows 12, 15, 19 and 26) are confirmed.
 
@@ -62,7 +62,7 @@ The anchors are the six of the pinned [STRENGTH_LEDGER.md](../../STRENGTH_LEDGER
 
 ## Block 1 — Bolza \(y^2=x^5-x\) at \(p=2\)
 
-**Lower valuation** ([verifier](../checks/opus_audit_w17_6p1_check.py#L654-L686)). The construction uses \(z=x-1\) and \(V=z^4+2z^2-4z+4\):
+**Lower valuation** (*verifier* *(private checker, omitted from this export)*). The construction uses \(z=x-1\) and \(V=z^4+2z^2-4z+4\):
 
 - **Key polynomial.** Over \([v_0;z\to1/2]\) the residual polynomial of \(V\) in \(t=\overline{z^2/2}\) is \(t^2+t+1\), which is irreducible over \(\mathbb F_2\). Also \(\deg V=4=e_1\deg R\), and the first-stage value 2 is below \(21/8\). So \(w_*=[v_0;z\to1/2;V\to21/8]\) is a valid MacLane chain with value group \(\tfrac18\mathbb Z\).
 - **The \(U\)-extension.** With \(U=y-2\), \(U(U+4)=N=x^5-x-4\). The \(V\)-adic division gives \(N=(z+5)V+8z^3+4z^2+20z-24\), so \(\operatorname{in}(N)=\operatorname{in}(20z)\) has value \(5/2<2v(4)\). Hence \(w(U)=5/4\in\Gamma\). The normalized residue has an odd \(\tau\)-exponent, so it is a nonsquare. The extension is the unique, purely inseparable one, and the rule \(w(a+bU)=\min(v(a),v(b)+5/4)\) holds.
@@ -70,7 +70,7 @@ The anchors are the six of the pinned [STRENGTH_LEDGER.md](../../STRENGTH_LEDGER
 - **Gains.** \(z\), \(U\), \(V\) gain \(3/2\), \(11/8\), \(11/8\). Leibniz on the orthogonal basis \(z^iV^kU^j\) (\(i<4\), \(j<2\)) and the quotient rule give \(\rho(w_*)=11/8\). Since \(w_*(x)=0\), the same holds for \(x\,\omega\).
 - **Residue degree.** The residue tower \(\mathbb F_4\), then two inseparable quadratics, has total degree \(8=[K:\mathbb Q(V)]\). This is the response's "degree eight" (*L384* *(private archive)*) and Astra's post-pin \(A^2+A+1=0\), \(X^2=A/T\), \(Z^2=X\) ([Astra 2c91ccb](astra_w17_valuegroup_genus2_d0_and_cover_archimedean.md#L89-L93)).
 
-**Upper cover** ([table](../checks/opus_audit_w17_6p1_check.py#L687-L761)). There are three partitions, with automatic gap and overlap checks.
+**Upper cover** (*table* *(private checker, omitted from this export)*). There are three partitions, with automatic gap and overlap checks.
 
 | Cell | Witness | Value range |
 |---|---|---|
@@ -85,7 +85,7 @@ The anchors are the six of the pinned [STRENGTH_LEDGER.md](../../STRENGTH_LEDGER
 - **Supremum.** It is \(11/8\) for \(\omega\) and for \(x\,\omega\); for \(x\,\omega\) the witness values are shifted by \(-w(x)\). Every cell inequality is an affine form in the cell parameter checked at closed or open endpoints, so it holds in every ordered divisible value group, of any rank.
 - **Residue cancellation.** Cancellation is handled by exact residual polynomials. In the generic cell the verifier asserts that every irreducible factor (other than \(t\)) of the residual polynomials of \(y^2\), \(Dy\) and \(V\) is \(t+1\) or \(t^2+t+1\). Removing \(t^2+t+1\) from the split list is a self-test mutation, and it is rejected.
 
-**Lattice for every \(m\) and \(N\le3m\)** ([verifier](../checks/opus_audit_w17_6p1_check.py#L762-L821)):
+**Lattice for every \(m\) and \(N\le3m\)** (*verifier* *(private checker, omitted from this export)*):
 
 - **Necessity** follows from orthogonality at \(w_*\).
 - **Sufficiency.** In every cell, for every lower-bound form and every witness form, each generator \(g\in\{z,U,V\}\) with pole order \(d_g\in\{2,5,8\}\) satisfies \(w(g)-w_*(g)+\tfrac{d_g}{3}(11/8-r)\ge0\). The budget 3 comes from \(\sum n_gd_g\le N\le3m\). A budget of \(4m\) is a rejected mutation.
@@ -101,7 +101,7 @@ The anchors are the six of the pinned [STRENGTH_LEDGER.md](../../STRENGTH_LEDGER
 
 ## Block 2 — 277.a.277.1 at \(p=2\) and \(p=277\)
 
-**Model** ([verifier](../checks/opus_audit_w17_6p1_check.py#L1475-L1519)):
+**Model** (*verifier* *(private checker, omitted from this export)*):
 
 - \(\operatorname{disc}(h^2+4f)=2^{12}\cdot277\).
 - Both points at infinity are smooth modulo 2 and 277, and the affine chart is smooth modulo 2.
@@ -118,14 +118,14 @@ The anchors are the six of the pinned [STRENGTH_LEDGER.md](../../STRENGTH_LEDGER
 - Pole bookkeeping at \(P_0\) and \(P_-\) (where \(y\) has orders \(+1\) and \(-3\)) rules out cancellation, so the basis is exactly the stated one.
 - The adelic "all valuation" form of the claim uses the response's regular semistable theorem (row 25).
 
-**Pointed lattices** ([verifier](../checks/opus_audit_w17_6p1_check.py#L1520-L1542)):
+**Pointed lattices** (*verifier* *(private checker, omitted from this export)*):
 
 - **The series.** \(s(u)\) solves \(u^4s^2+(1+u+u^2+u^3)s+1+u=0\) to order 56, with integer coefficients (the constant term of \(H\) is a unit), \(c_r=s_{r-1}\) and \(c_1=-1\).
 - **Mark \(P_-\).** For \(m\le8\), every \(x^i\) and \(H_{m,j}\) (\(j\le2m-3\)) lies in \(L(mP_0+2mP_-)\). The count is \(3m-1=\dim\). There are no corrections for \(m\le4\), and \(H_{5,7}=x^7y+x^6\).
 - **Mark \(P_0\).** The involution \(y\mapsto-h-y\) maps every basis element into \(L(2mP_0+mP_-)\) (checked for \(m\le8\)).
 - **Integrality** follows exactly as for the canonical lattice, because the corrections \(c_rx^{j-r}\) have integer coefficients and degrees above \(m\).
 
-**\([4,5]\) normalization** ([verifier](../checks/opus_audit_w17_6p1_check.py#L1543-L1556)).
+**\([4,5]\) normalization** (*verifier* *(private checker, omitted from this export)*).
 
 - \(x=g/(f+1)\) and \(y=f(f+1)/g\) hold in the function field.
 - The five functions \(-xy,\ -(x^2y+x),\ y^2,\ xy^2,\ x^2y^2\) are regular at \(P_0\). Their expansions at \(P_-\) are monic and integral, with orders \(4..8\).
@@ -134,7 +134,7 @@ The anchors are the six of the pinned [STRENGTH_LEDGER.md](../../STRENGTH_LEDGER
 
 ## Block 3 — Collision kill test (Carbon `P0-1`)
 
-**The curve** ([verifier](../checks/opus_audit_w17_6p1_check.py#L1559-L1588)). Take \(C:y^2+y=x^5-13x\).
+**The curve** (*verifier* *(private checker, omitted from this export)*). Take \(C:y^2+y=x^5-13x\).
 
 - The genus-two discriminant \(2^{-12}\cdot16\cdot\operatorname{disc}(4x^5-52x+1)\) is odd, and both charts are smooth modulo 2. So the proper model is smooth over \(\mathbb Z_2\).
 - \(P=(0,0)\) and \(Q=(2,2)\) lie on \(C\) and agree modulo 2.
@@ -145,7 +145,7 @@ The anchors are the six of the pinned [STRENGTH_LEDGER.md](../../STRENGTH_LEDGER
 
 - The normalization sequence gives \(H^1(C_s,\mathcal O(nP_s))\cong H^1(C_0,\mathcal O)\), so \(h^1=2\) for every \(n\ge0\).
 - \(P\) is not a Weierstrass point (\(y(P)=0\ne-1/2\)). So the generic fibre has functions with sole poles of orders 4 and 5 at \(P\): the \([2g,2g+1]\) hypothesis holds generically, while the special-fibre vanishing fails for every \(k\).
-- This is exactly the kill criterion of [prompt L81-L84](web_ui_prompts/prompt_w17_6p1_6pro_berkovich_z1_law_and_g2_bridge.md#L81-L84). It shows that the integral-special-fibre hypothesis of the record's [B342](../../wiki/pages/10-verified-building-blocks.md#L1856-L1858) cannot be dropped once marks collide.
+- This is exactly the kill criterion of *prompt L81-L84* *(private archive)*. It shows that the integral-special-fibre hypothesis of the record's [B342](../../wiki/pages/10-verified-building-blocks.md#L1856-L1858) cannot be dropped once marks collide.
 
 **The correction.**
 
@@ -155,7 +155,7 @@ The anchors are the six of the pinned [STRENGTH_LEDGER.md](../../STRENGTH_LEDGER
 
 ## Block 4 — Five dyadic additive types
 
-**Tate and Ogg** ([own Tate algorithm](../checks/opus_audit_w17_6p1_check.py#L822-L910), [archive forms](../checks/opus_audit_w17_6p1_check.py#L1611-L1678)):
+**Tate and Ogg** (*own Tate algorithm* *(private checker, omitted from this export)*, *archive forms* *(private checker, omitted from this export)*):
 
 | Curve | Type, \(v\Delta_{\min}\), \(f\) | Archive Tate form holds literally | Swan | Lower valuation | Extension | Gains | \(\alpha\) | Excess |
 |---|---|---|---:|---|---|---|---:|---:|
@@ -168,7 +168,7 @@ The anchors are the six of the pinned [STRENGTH_LEDGER.md](../../STRENGTH_LEDGER
 **Checks behind the table.**
 
 - **Tate data.** Our own implementation of Tate's algorithm reproduces the response's \((\text{type},v\Delta,f)\) on all twelve rows and on Astra's \(E_{8,1}\) (III\*, 10, 3). The component counts 3, 7, 5, 6, 8 give Ogg's \(f\).
-- **Swan-zero forcing.** In the archive's IV form, \(\Delta+27b_6^2\equiv0\pmod{2^6}\) and \(v(b_6)=2\), so \(v(\Delta)=4\). In the IV\* form the congruence holds modulo \(2^9\) and \(v(b_6)=4\), so \(v(\Delta)=8\). In both cases \(f=2\) and the Swan conductor is 0 ([verifier](../checks/opus_audit_w17_6p1_check.py#L988-L1006)).
+- **Swan-zero forcing.** In the archive's IV form, \(\Delta+27b_6^2\equiv0\pmod{2^6}\) and \(v(b_6)=2\), so \(v(\Delta)=4\). In the IV\* form the congruence holds modulo \(2^9\) and \(v(b_6)=4\), so \(v(\Delta)=8\). In both cases \(f=2\) and the Swan conductor is 0 (*verifier* *(private checker, omitted from this export)*).
 - **Upper bounds.** Each type has a symbolic partition over \(w(x)\), with witnesses \(y\) and \(x\); for III\* the witnesses are \(Y=y+x\) and \(x\). Each supremum equals the tabulated \(\alpha\).
 - **Corrupted III\* values.** Values of \(11/12\) and \(13/12\) for III\* are rejected by the self-test.
 
@@ -183,7 +183,7 @@ The anchors are the six of the pinned [STRENGTH_LEDGER.md](../../STRENGTH_LEDGER
 
 ## Further items
 
-- **\(E_6\) maxima** ([verifier](../checks/opus_audit_w17_6p1_check.py#L1176-L1221)):
+- **\(E_6\) maxima** (*verifier* *(private checker, omitted from this export)*):
   - \(\zeta=[x-2\to7/4]\) with \(z=y-2x\) at \(9/4\) (inseparable) has \(\rho=5/4\). This matches the response's chart \(w(x+2)=7/4\), \(w(y-4)=9/4\).
   - A second point is \([\zeta;\ \phi'=d^4+32d^2-128\to8]\) with \(T=y-(2x+d^3/8)\) at \(11/4\) (inseparable). Its gains are \(d\ 5/4\), \(T\ 3/2\), \(\phi'\ 9/4\).
   - Five further depths \(\lambda\in\{29/4,15/2,31/4,33/4,17/2\}\) also maximize, with \(\phi'\)-gain \(41/4-\lambda\). Here \(T=hd^3/8\) for \(h=8z/d^3-1\). So \(c=w(h)=\mu-9/4\) and \(\lambda=2c+7\): this is the post-pin ray of [Astra a06a9be §6](astra_w17_maclane_alpha2_solver.md#L216-L229) for \(c\in(0,3/4]\).
@@ -198,7 +198,7 @@ The anchors are the six of the pinned [STRENGTH_LEDGER.md](../../STRENGTH_LEDGER
   - The verifier proves the lattice with Astra's two-witness partition \(\{u,h\}\), which is smaller than the response's six witnesses.
   - The response's chain uses \(J=z^2+2\) and Astra's uses \(h=3d^2-8d+2\). Since \(v_1(J-h/3)=5/2>17/8\), the two are equivalent key polynomials, so \(w_*\) and the lattices coincide for every \(m\). The bases agree explicitly for \(m\le14\).
   - \(e_m=\lceil(7m-17\lfloor m/4\rfloor-s_{m\bmod4})/8\rceil\) holds for \(m\le400\), with limit \(11/32\).
-- **Other rows** ([verifier](../checks/opus_audit_w17_6p1_check.py#L1224-L1408)):
+- **Other rows** (*verifier* *(private checker, omitted from this export)*):
   - The odd-\((A,B)\) family has a symbolic cover and lattice (\(w(2A)=w(2B)=1\), \(w(A+3B)\ge2\)). Its lower valuation is checked on four \((A,B)\) pairs, and its key \(x^2-2x+2B\) is equivalent to Astra's \(x^2+2x+2\).
   - The denominator-six family has a symbolic cover and lattice; its lower valuation is checked on seven members.
   - \(x^3-2x\) gives \(5/4\), with a ramified \(y\) and lattice; \(x^3-x+2\) gives 1, with an inseparable \(y\) at \(3/4\).
@@ -227,7 +227,7 @@ The anchors are the six of the pinned [STRENGTH_LEDGER.md](../../STRENGTH_LEDGER
 16. **The \(y^2+qy=x^3\) family** (*L633* *(private archive)*) is not printed. Only its instances \(q=2,4\) are checked.
 17. **Coverage of the \(E_6\) segment.** The six depths are certified individually. The closed interval \(c\in[0,5/4]\) and other rays rest on Astra `a06a9be`.
 18. **Tate-routine coverage.** My \(I_m^*\) subprocedure is exercised only at \(m=1,3\). Even \(m\) is untested here.
-19. **Prompt-ledger mismatch.** The prompt still marks \(x^3+4x\) and \(x^3+2x+2\) as unaudited leads ([prompt L37-L39](web_ui_prompts/prompt_w17_6p1_6pro_berkovich_z1_law_and_g2_bridge.md#L37-L39)), while the ledger lists them as cross-family certified ([L53](../../STRENGTH_LEDGER.md#L53-L53)). This is an input inconsistency, not a response defect.
+19. **Prompt-ledger mismatch.** The prompt still marks \(x^3+4x\) and \(x^3+2x+2\) as unaudited leads (*prompt L37-L39* *(private archive)*), while the ledger lists them as cross-family certified ([L53](../../STRENGTH_LEDGER.md#L53-L53)). This is an input inconsistency, not a response defect.
 20. **Novelty is judged against a later HEAD.** The audited inputs are pinned at `f8a6ce8`, but novelty is judged against later work: Astra `2c91ccb` and `a06a9be`, and Fable `deacc36`. Fable `deacc36` has no collision overlap.
 
 ## List B — high-impact load-bearing claims (second-family sign-off)
@@ -249,7 +249,7 @@ The anchors are the six of the pinned [STRENGTH_LEDGER.md](../../STRENGTH_LEDGER
 
 ## Receipts
 
-**Custody** ([verifier](../checks/opus_audit_w17_6p1_check.py#L1589-L1610)):
+**Custody** (*verifier* *(private checker, omitted from this export)*):
 
 | Input | Bytes | SHA-256 |
 |---|---:|---|
@@ -258,11 +258,11 @@ The anchors are the six of the pinned [STRENGTH_LEDGER.md](../../STRENGTH_LEDGER
 | `statements_only.tar` (41 Lean members + 1 directory) | 346,624 | `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8` |
 | `STRENGTH_LEDGER.md` at `f8a6ce8` | — | `8372b7a1576b517c37551d2f2f63213db348023d316ebf1f879ee668e6449b54` |
 
-- One byte-identical mirror of the response exists under the private response archive.
+- One byte-identical mirror of the response exists under `private-response-archive/`.
 - The prompt and the three Astra context files equal their pin blobs.
 - HEAD moved from `f8a6ce8` to `deacc36` during the audit. None of the twelve intervening commits changes an audited input or the ledger.
 
-**Verifier runs.** All runs used `uv run --offline --with sympy python3 -B attacks/checks/opus_audit_w17_6p1_check.py` with Python 3.14.6 and SymPy 1.14.0. The checkpoint lived in the agent scratch volume. These runs were made before this report was written.
+**Verifier runs.** All runs used the private checker (omitted from this export) with Python 3.14.6 and SymPy 1.14.0. The checkpoint lived in the agent scratch volume. These runs were made before this report was written.
 
 | Run | Result | Stage time | Wall time |
 |---|---|---:|---:|
@@ -278,7 +278,7 @@ Stage seconds in the fresh run:
 
 - Every stage runs under its own 15 s SIGALRM.
 - Inputs digest `2e993f5e4527814f`; facts digest `bf768a8377dbe942`.
-- The [self-test](../checks/opus_audit_w17_6p1_check.py#L1801-L1889) rejects these mutations:
+- The *self-test* *(private checker, omitted from this export)* rejects these mutations:
   - a corrupted response SHA-256 and a corrupted TAR SHA-256;
   - Bolza \(11/8\) changed to \(3/2\) or \(5/4\) on the lower side, to \(5/4\) on the cover side, and to \(3/2\) as the supremum;
   - the \(V\)-weight \(5/2\);

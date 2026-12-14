@@ -1,0 +1,601 @@
+verified source and receipt digests, archive, arithmetic headers and tensor controls
+quintic log and Dirichlet bins regenerated on entire authenticated stream
+authenticated oriented chart and five input digests OK
+atg matched scalar changes rejected 100
+ray matched scalar changes rejected 128
+divisors matched scalar changes rejected 1162
+repeat matched scalar changes rejected 1528
+quintic block 0 143
+quintic block 144 287
+quintic block 288 431
+quintic block 432 575
+quintic block 576 719
+quintic block 720 863
+quintic block 864 1007
+quintic block 1008 1151
+quintic block 1152 1295
+quintic block 1296 1439
+quintic block 1440 1583
+quintic block 1584 1727
+quintic block 1728 1871
+quintic block 1872 2015
+quintic block 2016 2159
+quintic block 2160 2303
+quintic block 2304 2447
+quintic block 2448 2591
+quintic block 2592 2735
+quintic block 2736 2879
+quintic block 2880 3023
+quintic block 3024 3167
+quintic block 3168 3168
+centre matched scalar changes rejected 706
+T ++++++++++++++++++++++++++++++++++++????????????? D +++++++------????????????????????????????????????
+T+ +++++++++++++++++++++++++???????????????????????? T- +++++++++++++++++++++++++++??????????????????????
+sector matched scalar changes rejected 2661
+frame matched scalar changes rejected 612
+sector k 8 14 word 66
+erasures matched scalar changes rejected 134
+angles matched scalar changes rejected 1438
+box -4 nodes 8 hits 0
+box -3 nodes 231441 hits 0
+box -2 nodes 27532679 hits 0
+box -1 nodes 326517195 hits 0
+box 0 nodes 808228262 hits 2
+box 1 nodes 507875134 hits 0
+box 2 nodes 73564835 hits 0
+box 3 nodes 1486666 hits 0
+box 4 nodes 663 hits 0
+box matched scalar changes rejected 3685
+integral search nodes 1745436883 leaves 17137 hits 2
+PASS 12154 single-value receipt mutations rejected by replay, 793 additional structural and mathematical rejection tests passed
+The finite checks do not certify the general paper proofs or archive closure.
+
+Resumed worker verification after adding two receipts
+verified source and receipt digests, archive, arithmetic headers and tensor controls
+authenticated oriented chart and five input digests OK
+atg matched scalar changes rejected 100
+capacity matched scalar changes rejected 786
+motohashi matched scalar changes rejected 359
+coset boundary / 10000000000000000 [8316528784291842, 8316528784291843] Gauss products 1286
+ray matched scalar changes rejected 128
+divisors matched scalar changes rejected 1162
+repeat matched scalar changes rejected 1528
+centre matched scalar changes rejected 706
+T ++++++++++++++++++++++++++++++++++++????????????? D +++++++------????????????????????????????????????
+T+ +++++++++++++++++++++++++???????????????????????? T- +++++++++++++++++++++++++++??????????????????????
+sector matched scalar changes rejected 2661
+resumed previous GP certificate
+frame matched scalar changes rejected 612
+sector k 8 14 word 66
+erasures matched scalar changes rejected 134
+angles matched scalar changes rejected 1438
+box -4 nodes 8 hits 0
+box -3 nodes 231441 hits 0
+box -2 nodes 27532679 hits 0
+box -1 nodes 326517195 hits 0
+box 0 nodes 808228262 hits 2
+box 1 nodes 507875134 hits 0
+box 2 nodes 73564835 hits 0
+box 3 nodes 1486666 hits 0
+box 4 nodes 663 hits 0
+box matched scalar changes rejected 3685
+integral search nodes 1745436883 leaves 17137 hits 2
+PASS 13299 single-value receipt mutations rejected by replay, 1778 additional structural and mathematical rejection tests passed
+The finite checks do not certify the general paper proofs or archive closure.
+
+Resumed worker verification with the composite power ranges and vertical projections
+verified source and receipt digests, archive, arithmetic headers and tensor controls
+authenticated oriented chart and five input digests OK
+atg matched scalar changes rejected 100
+capacity matched scalar changes rejected 786
+powers matched scalar changes rejected 844
+motohashi matched scalar changes rejected 359
+coset boundary / 10000000000000000 [8316528784291842, 8316528784291843] Gauss products 1286
+ray matched scalar changes rejected 128
+divisors matched scalar changes rejected 1162
+repeat matched scalar changes rejected 1528
+centre matched scalar changes rejected 706
+T ++++++++++++++++++++++++++++++++++++????????????? D +++++++------????????????????????????????????????
+T+ +++++++++++++++++++++++++???????????????????????? T- +++++++++++++++++++++++++++??????????????????????
+sector matched scalar changes rejected 2661
+resumed previous GP certificate
+frame matched scalar changes rejected 612
+sector k 8 14 word 66
+erasures matched scalar changes rejected 134
+angles matched scalar changes rejected 1438
+box -4 nodes 8 hits 0
+box -3 nodes 231441 hits 0
+box -2 nodes 27532679 hits 0
+box -1 nodes 326517195 hits 0
+box 0 nodes 808228262 hits 2
+box 1 nodes 507875134 hits 0
+box 2 nodes 73564835 hits 0
+box 3 nodes 1486666 hits 0
+box 4 nodes 663 hits 0
+box matched scalar changes rejected 3685
+integral search nodes 1745436883 leaves 17137 hits 2
+PASS 14143 single-value receipt mutations rejected by replay, 2398 additional structural and mathematical rejection tests passed
+The finite checks do not certify the general paper proofs or archive closure.
+
+Resumed worker verification including the polar converse finite controls
+verified source and receipt digests, archive, arithmetic headers and tensor controls
+authenticated oriented chart and five input digests OK
+atg matched scalar changes rejected 100
+capacity matched scalar changes rejected 786
+powers matched scalar changes rejected 844
+flow matched scalar changes rejected 1163
+motohashi matched scalar changes rejected 359
+coset boundary / 10000000000000000 [8316528784291842, 8316528784291843] Gauss products 1286
+ray matched scalar changes rejected 128
+divisors matched scalar changes rejected 1162
+repeat matched scalar changes rejected 1528
+centre matched scalar changes rejected 706
+T ++++++++++++++++++++++++++++++++++++????????????? D +++++++------????????????????????????????????????
+T+ +++++++++++++++++++++++++???????????????????????? T- +++++++++++++++++++++++++++??????????????????????
+sector matched scalar changes rejected 2661
+resumed previous GP certificate
+frame matched scalar changes rejected 612
+sector k 8 14 word 66
+erasures matched scalar changes rejected 134
+angles matched scalar changes rejected 1438
+box -4 nodes 8 hits 0
+box -3 nodes 231441 hits 0
+box -2 nodes 27532679 hits 0
+box -1 nodes 326517195 hits 0
+box 0 nodes 808228262 hits 2
+box 1 nodes 507875134 hits 0
+box 2 nodes 73564835 hits 0
+box 3 nodes 1486666 hits 0
+box 4 nodes 663 hits 0
+box matched scalar changes rejected 3685
+integral search nodes 1745436883 leaves 17137 hits 2
+PASS 15306 single-value receipt mutations rejected by replay, 2941 additional structural and mathematical rejection tests passed
+The finite checks do not certify the general paper proofs or archive closure.
+
+Resumed worker verification including the one-block transfer and signed sieve
+verified source and receipt digests, archive, arithmetic headers and tensor controls
+authenticated oriented chart and five input digests OK
+atg matched scalar changes rejected 100
+capacity matched scalar changes rejected 786
+powers matched scalar changes rejected 844
+flow matched scalar changes rejected 1163
+transfer matched scalar changes rejected 1089
+motohashi matched scalar changes rejected 359
+coset boundary / 10000000000000000 [8316528784291842, 8316528784291843] Gauss products 1286
+ray matched scalar changes rejected 128
+divisors matched scalar changes rejected 1162
+repeat matched scalar changes rejected 1528
+centre matched scalar changes rejected 706
+T ++++++++++++++++++++++++++++++++++++????????????? D +++++++------????????????????????????????????????
+T+ +++++++++++++++++++++++++???????????????????????? T- +++++++++++++++++++++++++++??????????????????????
+sector matched scalar changes rejected 2661
+resumed previous GP certificate
+frame matched scalar changes rejected 612
+sector k 8 14 word 66
+erasures matched scalar changes rejected 134
+angles matched scalar changes rejected 1438
+box -4 nodes 8 hits 0
+box -3 nodes 231441 hits 0
+box -2 nodes 27532679 hits 0
+box -1 nodes 326517195 hits 0
+box 0 nodes 808228262 hits 2
+box 1 nodes 507875134 hits 0
+box 2 nodes 73564835 hits 0
+box 3 nodes 1486666 hits 0
+box 4 nodes 663 hits 0
+box matched scalar changes rejected 3685
+integral search nodes 1745436883 leaves 17137 hits 2
+PASS 16395 single-value receipt mutations rejected by replay, 3504 additional structural and mathematical rejection tests passed
+The finite checks do not certify the general paper proofs or archive closure.
+
+Resumed worker verification including the modular-curve period differences and nested divisor checks
+verified source and receipt digests, archive, arithmetic headers and tensor controls
+authenticated oriented chart and five input digests OK
+atg matched scalar changes rejected 100
+capacity matched scalar changes rejected 786
+powers matched scalar changes rejected 844
+flow matched scalar changes rejected 1163
+transfer matched scalar changes rejected 1089
+rank matched scalar changes rejected 869
+period minors [3, 5, 11, 13, 29, 33, 55, 61, 111, 97] compact part 166
+motohashi matched scalar changes rejected 359
+coset boundary / 10000000000000000 [8316528784291842, 8316528784291843] Gauss products 1286
+ray matched scalar changes rejected 128
+divisors matched scalar changes rejected 1162
+repeat matched scalar changes rejected 1528
+centre matched scalar changes rejected 706
+T ++++++++++++++++++++++++++++++++++++????????????? D +++++++------????????????????????????????????????
+T+ +++++++++++++++++++++++++???????????????????????? T- +++++++++++++++++++++++++++??????????????????????
+sector matched scalar changes rejected 2661
+resumed previous GP certificate
+frame matched scalar changes rejected 612
+sector k 8 14 word 66
+erasures matched scalar changes rejected 134
+angles matched scalar changes rejected 1438
+box -4 nodes 8 hits 0
+box -3 nodes 231441 hits 0
+box -2 nodes 27532679 hits 0
+box -1 nodes 326517195 hits 0
+box 0 nodes 808228262 hits 2
+box 1 nodes 507875134 hits 0
+box 2 nodes 73564835 hits 0
+box 3 nodes 1486666 hits 0
+box 4 nodes 663 hits 0
+box matched scalar changes rejected 3685
+integral search nodes 1745436883 leaves 17137 hits 2
+PASS 17264 single-value receipt mutations rejected by replay, 4125 additional structural and mathematical rejection tests passed
+The finite checks do not certify the general paper proofs or archive closure.
+
+Resumed worker verification including the all-conductor Gauss and Hecke controls
+verified source and receipt digests, archive, arithmetic headers and tensor controls
+authenticated oriented chart and five input digests OK
+atg matched scalar changes rejected 100
+capacity matched scalar changes rejected 786
+powers matched scalar changes rejected 844
+flow matched scalar changes rejected 1163
+transfer matched scalar changes rejected 1089
+population matched scalar changes rejected 723
+Gauss frequencies 6931 Hecke frequencies 3812 mixed edges 29376
+rank matched scalar changes rejected 869
+period minors [3, 5, 11, 13, 29, 33, 55, 61, 111, 97] compact part 166
+motohashi matched scalar changes rejected 359
+coset boundary / 10000000000000000 [8316528784291842, 8316528784291843] Gauss products 1286
+ray matched scalar changes rejected 128
+divisors matched scalar changes rejected 1162
+repeat matched scalar changes rejected 1528
+centre matched scalar changes rejected 706
+T ++++++++++++++++++++++++++++++++++++????????????? D +++++++------????????????????????????????????????
+T+ +++++++++++++++++++++++++???????????????????????? T- +++++++++++++++++++++++++++??????????????????????
+sector matched scalar changes rejected 2661
+resumed previous GP certificate
+frame matched scalar changes rejected 612
+sector k 8 14 word 66
+erasures matched scalar changes rejected 134
+angles matched scalar changes rejected 1438
+box -4 nodes 8 hits 0
+box -3 nodes 231441 hits 0
+box -2 nodes 27532679 hits 0
+box -1 nodes 326517195 hits 0
+box 0 nodes 808228262 hits 2
+box 1 nodes 507875134 hits 0
+box 2 nodes 73564835 hits 0
+box 3 nodes 1486666 hits 0
+box 4 nodes 663 hits 0
+box matched scalar changes rejected 3685
+integral search nodes 1745436883 leaves 17137 hits 2
+PASS 17987 single-value receipt mutations rejected by replay, 4848 additional structural and mathematical rejection tests passed
+The finite checks do not certify the general paper proofs or archive closure.
+
+Resumed worker verification including the opposite-cusp interval tests
+verified source and receipt digests, archive, arithmetic headers and tensor controls
+authenticated oriented chart and five input digests OK
+atg matched scalar changes rejected 100
+capacity matched scalar changes rejected 786
+powers matched scalar changes rejected 844
+flow matched scalar changes rejected 1163
+transfer matched scalar changes rejected 1089
+band matched scalar changes rejected 863
+opposite cusp frames 55170 slot permutations 5332
+population matched scalar changes rejected 723
+Gauss frequencies 6931 Hecke frequencies 3812 mixed edges 29376
+rank matched scalar changes rejected 869
+period minors [3, 5, 11, 13, 29, 33, 55, 61, 111, 97] compact part 166
+motohashi matched scalar changes rejected 359
+coset boundary / 10000000000000000 [8316528784291842, 8316528784291843] Gauss products 1286
+ray matched scalar changes rejected 128
+divisors matched scalar changes rejected 1162
+repeat matched scalar changes rejected 1528
+centre matched scalar changes rejected 706
+T ++++++++++++++++++++++++++++++++++++????????????? D +++++++------????????????????????????????????????
+T+ +++++++++++++++++++++++++???????????????????????? T- +++++++++++++++++++++++++++??????????????????????
+sector matched scalar changes rejected 2661
+resumed previous GP certificate
+frame matched scalar changes rejected 612
+sector k 8 14 word 66
+erasures matched scalar changes rejected 134
+angles matched scalar changes rejected 1438
+box -4 nodes 8 hits 0
+box -3 nodes 231441 hits 0
+box -2 nodes 27532679 hits 0
+box -1 nodes 326517195 hits 0
+box 0 nodes 808228262 hits 2
+box 1 nodes 507875134 hits 0
+box 2 nodes 73564835 hits 0
+box 3 nodes 1486666 hits 0
+box 4 nodes 663 hits 0
+box matched scalar changes rejected 3685
+integral search nodes 1745436883 leaves 17137 hits 2
+PASS 18850 single-value receipt mutations rejected by replay, 5711 additional structural and mathematical rejection tests passed
+The finite checks do not certify the general paper proofs or archive closure.
+
+Ninth worker run. Added simultaneous phase, parity and local translation controls. Resumed authenticated completed stages.
+verified source and receipt digests, archive, arithmetic headers and tensor controls
+authenticated oriented chart and five input digests OK
+atg matched scalar changes rejected 100
+capacity matched scalar changes rejected 786
+powers matched scalar changes rejected 844
+flow matched scalar changes rejected 1163
+transfer matched scalar changes rejected 1089
+phase matched scalar changes rejected 589
+signed phase tests 48020 determinant translations 22770
+band matched scalar changes rejected 863
+opposite cusp frames 55170 slot permutations 5332
+population matched scalar changes rejected 723
+Gauss frequencies 6931 Hecke frequencies 3812 mixed edges 29376
+rank matched scalar changes rejected 869
+period minors [3, 5, 11, 13, 29, 33, 55, 61, 111, 97] compact part 166
+motohashi matched scalar changes rejected 359
+coset boundary / 10000000000000000 [8316528784291842, 8316528784291843] Gauss products 1286
+ray matched scalar changes rejected 128
+divisors matched scalar changes rejected 1162
+repeat matched scalar changes rejected 1528
+centre matched scalar changes rejected 706
+T ++++++++++++++++++++++++++++++++++++????????????? D +++++++------????????????????????????????????????
+T+ +++++++++++++++++++++++++???????????????????????? T- +++++++++++++++++++++++++++??????????????????????
+sector matched scalar changes rejected 2661
+resumed previous GP certificate
+frame matched scalar changes rejected 612
+sector k 8 14 word 66
+erasures matched scalar changes rejected 134
+angles matched scalar changes rejected 1438
+box -4 nodes 8 hits 0
+box -3 nodes 231441 hits 0
+box -2 nodes 27532679 hits 0
+box -1 nodes 326517195 hits 0
+box 0 nodes 808228262 hits 2
+box 1 nodes 507875134 hits 0
+box 2 nodes 73564835 hits 0
+box 3 nodes 1486666 hits 0
+box 4 nodes 663 hits 0
+box matched scalar changes rejected 3685
+integral search nodes 1745436883 leaves 17137 hits 2
+PASS 19439 single-value receipt mutations rejected by replay, 6300 additional structural and mathematical rejection tests passed
+The finite checks do not certify the general paper proofs or archive closure.
+
+Tenth worker run. Added signed Euler probes, local tilted moments and primitive marginals. Resumed authenticated completed stages.
+verified source and receipt digests, archive, arithmetic headers and tensor controls
+authenticated oriented chart and five input digests OK
+atg matched scalar changes rejected 100
+capacity matched scalar changes rejected 786
+powers matched scalar changes rejected 844
+flow matched scalar changes rejected 1163
+transfer matched scalar changes rejected 1089
+probe matched scalar changes rejected 459
+primitive marginals 4482 reindexed Euler coefficients 1408
+phase matched scalar changes rejected 589
+signed phase tests 48020 determinant translations 22770
+band matched scalar changes rejected 863
+opposite cusp frames 55170 slot permutations 5332
+population matched scalar changes rejected 723
+Gauss frequencies 6931 Hecke frequencies 3812 mixed edges 29376
+rank matched scalar changes rejected 869
+period minors [3, 5, 11, 13, 29, 33, 55, 61, 111, 97] compact part 166
+motohashi matched scalar changes rejected 359
+coset boundary / 10000000000000000 [8316528784291842, 8316528784291843] Gauss products 1286
+ray matched scalar changes rejected 128
+divisors matched scalar changes rejected 1162
+repeat matched scalar changes rejected 1528
+centre matched scalar changes rejected 706
+T ++++++++++++++++++++++++++++++++++++????????????? D +++++++------????????????????????????????????????
+T+ +++++++++++++++++++++++++???????????????????????? T- +++++++++++++++++++++++++++??????????????????????
+sector matched scalar changes rejected 2661
+resumed previous GP certificate
+frame matched scalar changes rejected 612
+sector k 8 14 word 66
+erasures matched scalar changes rejected 134
+angles matched scalar changes rejected 1438
+box -4 nodes 8 hits 0
+box -3 nodes 231441 hits 0
+box -2 nodes 27532679 hits 0
+box -1 nodes 326517195 hits 0
+box 0 nodes 808228262 hits 2
+box 1 nodes 507875134 hits 0
+box 2 nodes 73564835 hits 0
+box 3 nodes 1486666 hits 0
+box 4 nodes 663 hits 0
+box matched scalar changes rejected 3685
+integral search nodes 1745436883 leaves 17137 hits 2
+PASS 19898 single-value receipt mutations rejected by replay, 6759 additional structural and mathematical rejection tests passed
+The finite checks do not certify the general paper proofs or archive closure.
+
+Eleventh worker run. Added rational height ranges, shifted sampling and conductor phase deletion. Resumed authenticated completed stages.
+verified source and receipt digests, archive, arithmetic headers and tensor controls
+authenticated oriented chart and five input digests OK
+atg matched scalar changes rejected 100
+capacity matched scalar changes rejected 786
+powers matched scalar changes rejected 844
+flow matched scalar changes rejected 1163
+transfer matched scalar changes rejected 1089
+shell matched scalar changes rejected 649
+reduced fraction hits 517114 independent pairs 255046
+probe matched scalar changes rejected 459
+primitive marginals 4482 reindexed Euler coefficients 1408
+phase matched scalar changes rejected 589
+signed phase tests 48020 determinant translations 22770
+band matched scalar changes rejected 863
+opposite cusp frames 55170 slot permutations 5332
+population matched scalar changes rejected 723
+Gauss frequencies 6931 Hecke frequencies 3812 mixed edges 29376
+rank matched scalar changes rejected 869
+period minors [3, 5, 11, 13, 29, 33, 55, 61, 111, 97] compact part 166
+motohashi matched scalar changes rejected 359
+coset boundary / 10000000000000000 [8316528784291842, 8316528784291843] Gauss products 1286
+ray matched scalar changes rejected 128
+divisors matched scalar changes rejected 1162
+repeat matched scalar changes rejected 1528
+centre matched scalar changes rejected 706
+T ++++++++++++++++++++++++++++++++++++????????????? D +++++++------????????????????????????????????????
+T+ +++++++++++++++++++++++++???????????????????????? T- +++++++++++++++++++++++++++??????????????????????
+sector matched scalar changes rejected 2661
+resumed previous GP certificate
+frame matched scalar changes rejected 612
+sector k 8 14 word 66
+erasures matched scalar changes rejected 134
+angles matched scalar changes rejected 1438
+box -4 nodes 8 hits 0
+box -3 nodes 231441 hits 0
+box -2 nodes 27532679 hits 0
+box -1 nodes 326517195 hits 0
+box 0 nodes 808228262 hits 2
+box 1 nodes 507875134 hits 0
+box 2 nodes 73564835 hits 0
+box 3 nodes 1486666 hits 0
+box 4 nodes 663 hits 0
+box matched scalar changes rejected 3685
+integral search nodes 1745436883 leaves 17137 hits 2
+PASS 20547 single-value receipt mutations rejected by replay, 7408 additional structural and mathematical rejection tests passed
+The finite checks do not certify the general paper proofs or archive closure.
+
+Twelfth worker run. Reused the authenticated inputs and complete slices. Added the moving strip, balanced exponent and disk-product checks.
+verified source and receipt digests, archive, arithmetic headers and tensor controls
+authenticated oriented chart and five input digests OK
+atg matched scalar changes rejected 100
+capacity matched scalar changes rejected 786
+powers matched scalar changes rejected 844
+flow matched scalar changes rejected 1163
+transfer matched scalar changes rejected 1089
+strip matched scalar changes rejected 220
+vertical balances 23808 moving edges 5410 disk powers 27540
+shell matched scalar changes rejected 649
+reduced fraction hits 517114 independent pairs 255046
+probe matched scalar changes rejected 459
+primitive marginals 4482 reindexed Euler coefficients 1408
+phase matched scalar changes rejected 589
+signed phase tests 48020 determinant translations 22770
+band matched scalar changes rejected 863
+opposite cusp frames 55170 slot permutations 5332
+population matched scalar changes rejected 723
+Gauss frequencies 6931 Hecke frequencies 3812 mixed edges 29376
+rank matched scalar changes rejected 869
+period minors [3, 5, 11, 13, 29, 33, 55, 61, 111, 97] compact part 166
+motohashi matched scalar changes rejected 359
+coset boundary / 10000000000000000 [8316528784291842, 8316528784291843] Gauss products 1286
+ray matched scalar changes rejected 128
+divisors matched scalar changes rejected 1162
+repeat matched scalar changes rejected 1528
+centre matched scalar changes rejected 706
+T ++++++++++++++++++++++++++++++++++++????????????? D +++++++------????????????????????????????????????
+T+ +++++++++++++++++++++++++???????????????????????? T- +++++++++++++++++++++++++++??????????????????????
+sector matched scalar changes rejected 2661
+resumed previous GP certificate
+frame matched scalar changes rejected 612
+sector k 8 14 word 66
+erasures matched scalar changes rejected 134
+angles matched scalar changes rejected 1438
+box -4 nodes 8 hits 0
+box -3 nodes 231441 hits 0
+box -2 nodes 27532679 hits 0
+box -1 nodes 326517195 hits 0
+box 0 nodes 808228262 hits 2
+box 1 nodes 507875134 hits 0
+box 2 nodes 73564835 hits 0
+box 3 nodes 1486666 hits 0
+box 4 nodes 663 hits 0
+box matched scalar changes rejected 3685
+integral search nodes 1745436883 leaves 17137 hits 2
+PASS 20767 single-value receipt mutations rejected by replay, 7628 additional structural and mathematical rejection tests passed
+The finite checks do not certify the general paper proofs or archive closure.
+
+Thirteenth worker run. Reused the authenticated inputs and complete slices. Added signed transport, rational corrections and first-prime controls.
+verified source and receipt digests, archive, arithmetic headers and tensor controls
+authenticated oriented chart and five input digests OK
+atg matched scalar changes rejected 100
+capacity matched scalar changes rejected 786
+powers matched scalar changes rejected 844
+flow matched scalar changes rejected 1163
+transfer matched scalar changes rejected 1089
+transport matched scalar changes rejected 187
+assignment comparisons 42504 folds 54240 square residues 5022
+strip matched scalar changes rejected 220
+vertical balances 23808 moving edges 5410 disk powers 27540
+shell matched scalar changes rejected 649
+reduced fraction hits 517114 independent pairs 255046
+probe matched scalar changes rejected 459
+primitive marginals 4482 reindexed Euler coefficients 1408
+phase matched scalar changes rejected 589
+signed phase tests 48020 determinant translations 22770
+band matched scalar changes rejected 863
+opposite cusp frames 55170 slot permutations 5332
+population matched scalar changes rejected 723
+Gauss frequencies 6931 Hecke frequencies 3812 mixed edges 29376
+rank matched scalar changes rejected 869
+period minors [3, 5, 11, 13, 29, 33, 55, 61, 111, 97] compact part 166
+motohashi matched scalar changes rejected 359
+coset boundary / 10000000000000000 [8316528784291842, 8316528784291843] Gauss products 1286
+ray matched scalar changes rejected 128
+divisors matched scalar changes rejected 1162
+repeat matched scalar changes rejected 1528
+centre matched scalar changes rejected 706
+T ++++++++++++++++++++++++++++++++++++????????????? D +++++++------????????????????????????????????????
+T+ +++++++++++++++++++++++++???????????????????????? T- +++++++++++++++++++++++++++??????????????????????
+sector matched scalar changes rejected 2661
+resumed previous GP certificate
+frame matched scalar changes rejected 612
+sector k 8 14 word 66
+erasures matched scalar changes rejected 134
+angles matched scalar changes rejected 1438
+box -4 nodes 8 hits 0
+box -3 nodes 231441 hits 0
+box -2 nodes 27532679 hits 0
+box -1 nodes 326517195 hits 0
+box 0 nodes 808228262 hits 2
+box 1 nodes 507875134 hits 0
+box 2 nodes 73564835 hits 0
+box 3 nodes 1486666 hits 0
+box 4 nodes 663 hits 0
+box matched scalar changes rejected 3685
+integral search nodes 1745436883 leaves 17137 hits 2
+PASS 20954 single-value receipt mutations rejected by replay, 7815 additional structural and mathematical rejection tests passed
+The finite checks do not certify the general paper proofs or archive closure.
+
+Fourteenth worker run. Reused the authenticated inputs and complete slices. Added the signed Toeplitz and interpolation checks within the transport receipt.
+verified source and receipt digests, archive, arithmetic headers and tensor controls
+authenticated oriented chart and five input digests OK
+atg matched scalar changes rejected 100
+capacity matched scalar changes rejected 786
+powers matched scalar changes rejected 844
+flow matched scalar changes rejected 1163
+transfer matched scalar changes rejected 1089
+transport matched scalar changes rejected 223
+assignment comparisons 42504 folds 54240 square residues 5022
+strip matched scalar changes rejected 220
+vertical balances 23808 moving edges 5410 disk powers 27540
+shell matched scalar changes rejected 649
+reduced fraction hits 517114 independent pairs 255046
+probe matched scalar changes rejected 459
+primitive marginals 4482 reindexed Euler coefficients 1408
+phase matched scalar changes rejected 589
+signed phase tests 48020 determinant translations 22770
+band matched scalar changes rejected 863
+opposite cusp frames 55170 slot permutations 5332
+population matched scalar changes rejected 723
+Gauss frequencies 6931 Hecke frequencies 3812 mixed edges 29376
+rank matched scalar changes rejected 869
+period minors [3, 5, 11, 13, 29, 33, 55, 61, 111, 97] compact part 166
+motohashi matched scalar changes rejected 359
+coset boundary / 10000000000000000 [8316528784291842, 8316528784291843] Gauss products 1286
+ray matched scalar changes rejected 128
+divisors matched scalar changes rejected 1162
+repeat matched scalar changes rejected 1528
+centre matched scalar changes rejected 706
+T ++++++++++++++++++++++++++++++++++++????????????? D +++++++------????????????????????????????????????
+T+ +++++++++++++++++++++++++???????????????????????? T- +++++++++++++++++++++++++++??????????????????????
+sector matched scalar changes rejected 2661
+resumed previous GP certificate
+frame matched scalar changes rejected 612
+sector k 8 14 word 66
+erasures matched scalar changes rejected 134
+angles matched scalar changes rejected 1438
+box -4 nodes 8 hits 0
+box -3 nodes 231441 hits 0
+box -2 nodes 27532679 hits 0
+box -1 nodes 326517195 hits 0
+box 0 nodes 808228262 hits 2
+box 1 nodes 507875134 hits 0
+box 2 nodes 73564835 hits 0
+box 3 nodes 1486666 hits 0
+box 4 nodes 663 hits 0
+box matched scalar changes rejected 3685
+integral search nodes 1745436883 leaves 17137 hits 2
+PASS 20990 single-value receipt mutations rejected by replay, 7851 additional structural and mathematical rejection tests passed
+The finite checks do not certify the general paper proofs or archive closure.

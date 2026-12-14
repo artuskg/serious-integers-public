@@ -1,4 +1,4 @@
-# Wave 20 external P2/P3 closure and Lean import sweep (Fable 5.2 max): cghart's orbit lemma ported, Olivier's Skolem certificates, the three Brox forks, Grogan, the Ruach-Tov fixtures, Brasca, abcBeale, Turchet and Goel
+# Wave 20 external P2/P3 closure and Lean import sweep (Fable): cghart's orbit lemma ported, Olivier's Skolem certificates, the three Brox forks, Grogan, the Ruach-Tov fixtures, Brasca, abcBeale, Turchet and Goel
 
 **Date:** 2026-12-13 (dispatched 2026-12-12). **Role:** independent closure audit of the remaining P2 and P3 targets of the external-mining checklist, with one Lean import, for Stage B, Wave 20. Dispatched at our commit `8d30cf2`; frozen at head `ee7233d` (69 commits later; §13 says what moved).
 

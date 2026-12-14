@@ -1719,10 +1719,10 @@ def mutations(state):
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     here = os.path.dirname(os.path.abspath(__file__))
-    ap.add_argument("--staged", default="/home/ubuntu/ext_openai_math_0a7d702/src/preprints")
+    ap.add_argument("--staged", default="external-math/preprints")
     ap.add_argument("--tar", default=os.path.join(here, "..", "wave-15r", "statements_only.tar"))
-    ap.add_argument("--closures", default="/home/ubuntu/w20_fable_openai_384_transcendence_audit")
-    ap.add_argument("--repo", default="/home/ubuntu/ext_openai_math_0a7d702/src")
+    ap.add_argument("--closures", default="local-replay")
+    ap.add_argument("--repo", default="external-math")
     ap.add_argument("--trusted", default=os.path.join(here, "..", "..", "trusted_imports"))
     ap.add_argument("--adapter", default=os.path.join(here, "..", "..", "history", "external-mining-20261212",
                                                       "openai-20261212", "check", "ERHBridge.lean"))

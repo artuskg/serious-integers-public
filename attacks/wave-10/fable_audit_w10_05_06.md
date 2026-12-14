@@ -21,7 +21,7 @@ Two smaller additions are also verified: the proof that no smaller order or prec
 
 ## 2. Verdicts for `W10-05`
 
-Task numbers are those of the [prompt](web_ui_prompts/prompt_w10_05_6pro_constants_different_bmy_forensics.md#L100-L113). Sections in brackets are those of the *response* *(private archive)*.
+Task numbers are those of the *prompt* *(private archive)*. Sections in brackets are those of the *response* *(private archive)*.
 
 | Task | Claim | Verdict | New at the pin |
 |---|---|---|---|
@@ -48,7 +48,7 @@ Task numbers are those of the [prompt](web_ui_prompts/prompt_w10_05_6pro_constan
 
 ## 3. Verdicts for `W10-06`
 
-Task numbers are those of the [prompt](web_ui_prompts/prompt_w10_06_6pro_wall3_a5_nonabelian_sign_and_11a1_ap.md#L57-L70). Sections in brackets are those of the *response* *(private archive)*.
+Task numbers are those of the *prompt* *(private archive)*. Sections in brackets are those of the *response* *(private archive)*.
 
 | Task | Claim | Verdict | New at the pin |
 |---|---|---|---|
@@ -79,8 +79,8 @@ Task numbers are those of the [prompt](web_ui_prompts/prompt_w10_06_6pro_wall3_a
 | Object | Bytes | SHA-256 |
 |---|---:|---|
 | Source TAR, 41 Lean members | — | `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8` |
-| [W10-05 prompt](web_ui_prompts/prompt_w10_05_6pro_constants_different_bmy_forensics.md) | 16,270 | `725c51f095a082cc4cbc07083615f4075c01e6d7404f39b8252e9c43388ba9e2` |
-| [W10-06 prompt](web_ui_prompts/prompt_w10_06_6pro_wall3_a5_nonabelian_sign_and_11a1_ap.md) | 15,715 | `a0ada61f6a34f84b40d630933e5fec40ebd0901629d54bce789a06e45bdf4ab4` |
+| *W10-05 prompt* *(private archive)* | 16,270 | `725c51f095a082cc4cbc07083615f4075c01e6d7404f39b8252e9c43388ba9e2` |
+| *W10-06 prompt* *(private archive)* | 15,715 | `a0ada61f6a34f84b40d630933e5fec40ebd0901629d54bce789a06e45bdf4ab4` |
 | *W10-05 response* *(private archive)* | 28,889 | `2bfd1554db8ef1bc4b77aa4f31994b84bd8729f7af3eb2175f29d68d94644b4b` |
 | *W10-06 response* *(private archive)* | 31,741 | `181b49675879aff7476fab49abb7284c8dd743d827a7eedf694a374b256d7501` |
 | [Core-definition finding](fable_meet_the_integers_core_definition.md) | 46,941 | `b05a6522cf6a9ddb26c773eba0369f34f6e9fd04d524aab1538fed35aa09ef3f` |
@@ -115,7 +115,7 @@ uv run --offline --with sympy python3 -B attacks/checks/fable_audit_w10_05_06_ch
 
 | Run | Result |
 |---|---|
-| Default | Exit 0 in 6.06 s. Stage `w10_05` 1.68 s, stage `w10_06` 4.38 s, peak memory 90 MB. |
+| Default | Exit 0 in 6.06 s. Stage `local-replay` 1.68 s, stage `local-replay` 4.38 s, peak memory 90 MB. |
 | `SYMPY_GROUND_TYPES=python` | Exit 0 in 6.00 s. |
 | `--selftest` | `CHECKPOINT_RESUME_ROUNDTRIP_OK`, 6.70 s wall time. |
 | `--stage w10_05 --tar <file>` | Exit 0. TAR digest matches, 41 Lean members, 8 of 8 files read are byte-identical. |

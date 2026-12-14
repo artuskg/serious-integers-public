@@ -2,7 +2,7 @@
 
 **Five promotions, two qualified hunches, five early discards. Gate C: 0/6.** Prioritize S04's mixed-kernel bound and S02's exact denominator law. S04 also supplies actual adverse rational phases. Each verdict applies to the indicated fragment. No full route to a universal anchor survived this pass.
 
-The comparison baseline is `7efd5b857201920bea363b1d218e09be281ae8ed`, including the [errata](ACTIVE_ERRATA.md#L1-L81), [strength ledger](../../STRENGTH_LEDGER.md#L1-L12) and [v2 schema](../../tools/LANE_COMPLETION_SCHEMA.md). The concurrent wiki pass at `2c65ebc` retained 0/6 and left the cited mathematical inputs unchanged. Three native Astra 6.3 max readers split S01–04, S05–08 and S09–12. The twelve prompt receipts, both copies of every answer and six attached files matched their recorded byte counts and SHA-256 values. Line numbers below refer to the indicated answer unless marked as code. The review is selective. No Lean or Mathlib verification was attempted.
+The comparison baseline is `7efd5b857201920bea363b1d218e09be281ae8ed`, including the [errata](ACTIVE_ERRATA.md#L1-L81), [strength ledger](../../STRENGTH_LEDGER.md#L1-L12) and [v2 schema](../../tools/LANE_COMPLETION_SCHEMA.md). The concurrent wiki pass at `2c65ebc` retained 0/6 and left the cited mathematical inputs unchanged. Three native Astra readers split S01–04, S05–08 and S09–12. The twelve prompt receipts, both copies of every answer and six attached files matched their recorded byte counts and SHA-256 values. Line numbers below refer to the indicated answer unless marked as code. The review is selective. No Lean or Mathlib verification was attempted.
 
 | Scout | Verdict | Deciding fragment and answer lines | Reply SHA-256 |
 |---|---|---|---|

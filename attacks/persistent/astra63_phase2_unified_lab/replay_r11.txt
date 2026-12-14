@@ -1,0 +1,16 @@
+R11 exact finite replay | inputs 5 | sources 12 | receipts 11
+group checks=30408 excluded=338 sha256=53901348bf1825eac1c8417d5d5980b78d56cbbb170f4e698688033342deb46f
+cut checks=20817 excluded=354 sha256=9f98d726fbfc6c3340dc2f65dca75dea4dfb2d899cfb547f706d508ff6a3ebeb
+scale checks=63442 excluded=8247 sha256=354ad2d8377cb06768ca233bb885d6d4395ca175cd5644d0503579fe1d7fcd88
+tilt checks=89167 excluded=8473 sha256=017775f4591ad67067dab46161e0390f18f4f67d63379a7f52ac7f49df22b9d4
+circle checks=3997 excluded=160 sha256=91a23f485584cf6cecba3fd53081982ad8c8c87f07de5c06f37bd2ccfa64e564
+matrix checks=61111 excluded=825 sha256=a3b1f455f7c2792d44d7ae62947e30da9c7c75c71e13a879eb1ad1371f33da1d
+transport checks=20587 excluded=1367 sha256=e7b46549d894c8ab5569486922a002a7385ea76541cbf05d5c2bfd0c6f23ee3c
+completion checks=19090 excluded=843 sha256=2e73c0b24a99056fc490060e4857a0e35db114008171343ff1d28444a11863ca
+growth checks=55919 excluded=87 sha256=1027bc412e06b779df0c6cbf7d0836fb7b77cf8a8f77de1375fc90bcbd8ac4b9
+switch checks=62146 excluded=4254 sha256=cc0fcb86fb46d715016131f8ee89c169f2e0c0173417beef20ee35c87c9fc47d
+packets checks=18790 excluded=1577 sha256=a70649897c3aab7321eb3d16405ccec7f18de065b3fcd4006173cf0c0e66a813
+checks=445474 excluded=26525
+receipt mutations {"dup":11,"eof":11,"extended":700,"extra_key":73,"low_bit":21602,"missing_key":564,"repeated":11,"shortened":2411,"space":11,"type":2213,"value":2213}
+receipt mutations rejected=29820 accepted=0
+finite controls PASS | no analytic or gate certification

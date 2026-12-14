@@ -2,16 +2,16 @@
 
 **Gate C 0/6.** The most immediate new test concerns the spin ten at 41959. A single upper bound on the negative mass of Bernstein row 4096 would exclude central order five under the retained observations. No such arithmetic upper bound is claimed. At three tensor sites the minimum price of a binary label falls first to the shortest side and then to zero as the denominator budget increases. On Row 09 we obtain explicit low-parameter bounds and moment estimates for genuine field counts. The all-field ERH formulations agree after repairing the endpoints. Zero location still leaves a sign question for the degree-37 quotient.
 
-[Dispatch and pins](external_math_drops_ingestion_queue.md#L131-L163) at SI `c45426fbf2d5d5f80dfe501994aff3e163f5d455`. This non-blind intake combines six parallel research assignments. The table gives each executed model and recorded effort setting. Each claim identifies its evidence and scope.
+[Dispatch and pins](external_math_drops_ingestion_queue.md#L131-L163) at SI `c45426fbf2d5d5f80dfe501994aff3e163f5d455`. This non-blind intake combines six parallel research assignments. Each claim identifies its evidence and scope.
 
-| Seat | Model | reasoningEffort | Audit |
-|---|---|---|---|
-| 1 | `gpt-6.3-astra` | `max` | 379.01 → 382.01, three readers and both errors |
-| 2 | `gpt-6.3-astra` | `max` | 379.03 → 382.02 and 384, twelve sections |
-| 3 | `gpt-6.3-astra` | `max` | G05 × 021, no 003 or 015 redispatch |
-| 4 | `gpt-6.3-astra` | `max` | G01 × AD01/02, two entire witnesses |
-| 5 | `gpt-6.3-astra` | `max` | G02, 41959 and the signed degree-37 quotient |
-| 6 | `gpt-6.3-astra` | `max` | G03/04 × AD03/04, ramification and character products |
+| Seat | Audit |
+|---|---|
+| 1 | 379.01 → 382.01, three readers and both errors |
+| 2 | 379.03 → 382.02 and 384, twelve sections |
+| 3 | G05 × 021, no 003 or 015 redispatch |
+| 4 | G01 × AD01/02, two entire witnesses |
+| 5 | G02, 41959 and the signed degree-37 quotient |
+| 6 | G03/04 × AD03/04, ramification and character products |
 
 **Custody.** *SI tar* *(private archive)* SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8`. All 41 Lean members matched the local statements (tree `8c3d5478ea29beb686fda26c93088e09b2f1e045`) byte for byte. SI references below use [this directory](../../statements_only/statements_only/). Only the predicates and their definitions are targets. No placeholder proof used. The ledger and [errata](ACTIVE_ERRATA.md#L89-L97) take precedence over search rankings. Concurrent source updates used here include the landed R9 at `c920367e4bd19dceab76e79c2a11741ce333d482` (report SHA-256 `c8b24337b2cd1d5560562067512690c54f7d06473f720e4e8df6cd66d0f9f701`, superseding the queue's snapshot) and R13 at `7a2a21b8f9390c4b2dc96f518cafce111e7aa0b0`.
 
@@ -327,7 +327,7 @@ The checker compares 48 individual marked values to primitive conductors, 48 sub
 
 ### 1.7 Exact replay and scope [theorem | independent_audit | finite_test]
 
-**EXACT-COMPUTED.** The [verifier](../checks/astra63_w20_intake3_batch_a_check.py) uses Python 3.10+ standard library arithmetic. A fresh computation in the designated AWS run directory `w20_astra63_intake3_batch_a/r4` with Python 3.12.3 and the subsequent checkpoint replay give **57/57 rejected**, zero survivors. Each proposed change differs from the accepted input. `trial` insists on the named failed invariant and propagates unexpected exceptions. A cached seat is bound to code SHA, seat number and a digest of its completed output. The append-only journal tolerates a partial final line. It is for trusted recovery. The six aggregate results hash to `c445cafffa02c8a8fca6898132ff81d0e8178de0fc63af576587176346e2067f` in sorted compact JSON.
+**EXACT-COMPUTED.** The [verifier](../checks/astra63_w20_intake3_batch_a_check.py) uses Python 3.10+ standard library arithmetic. A fresh computation in the designated AWS run directory `local-replay` with Python 3.12.3 and the subsequent checkpoint replay give **57/57 rejected**, zero survivors. Each proposed change differs from the accepted input. `trial` insists on the named failed invariant and propagates unexpected exceptions. A cached seat is bound to code SHA, seat number and a digest of its completed output. The append-only journal tolerates a partial final line. It is for trusted recovery. The six aggregate results hash to `c445cafffa02c8a8fca6898132ff81d0e8178de0fc63af576587176346e2067f` in sorted compact JSON.
 
 | Seat and checker lines | Positive replay | Rejected changes, in execution order |
 |---|---|---|

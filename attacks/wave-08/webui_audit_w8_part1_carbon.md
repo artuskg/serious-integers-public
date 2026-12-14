@@ -6,25 +6,25 @@
 
 **Inputs Audited (Strictly Read-Only):**
 - **`W8-01` (Reading K′ `TwistedLattice` Intrinsic Realizability & Inert/Supersingular CM Curve $E: y^2 = x^3 - 2x$):**
-  - Prompt: [prompt_w8_01_6pro_reading_kprime_twisted_lattice_and_inert_cm.md](web_ui_prompts/prompt_w8_01_6pro_reading_kprime_twisted_lattice_and_inert_cm.md) (`71` lines, SHA-256 `6cd429b6d8e71a21050bcd7df8d5c0e88602bec2d7ff0c754b2e922224ba7a7b`)
+  - Prompt: *prompt_w8_01_6pro_reading_kprime_twisted_lattice_and_inert_cm.md* *(private archive)* (`71` lines, SHA-256 `6cd429b6d8e71a21050bcd7df8d5c0e88602bec2d7ff0c754b2e922224ba7a7b`)
   - Response: *prompt_w8_01_response.md* *(private archive)* (`1,348` lines, SHA-256 `62b19228b009bafa57e0fbe43b429ed692bdbb54f8dbddfa489ede826cc5403c`)
   - Kernel-Verified Lean `4.34.1` Companion: [Wave8_ReadingKPrime_TwistedLattice_And_InertCM.lean](../lean_direct/Wave8_ReadingKPrime_TwistedLattice_And_InertCM.lean) (`450` lines, `28` public theorems, `3` private theorems, `0` `sorry`/`axiom`/`.statement`, SHA-256 `fff15feafc80802bf83891ee0c53c0162c2e83281a5467ac52452b0b6db03e40`)
 - **`W8-04` (`E09-Joint` Specification Obstructions — Singular `IsGloballyMinimal`, `max 4` Tamagawa $k=1..7$ vs $k=8$, Exceptional-$j$ Good-Tame Refutation, & 2-Adic `256 ∣ c₄ ∧ 2048 ∣ c₆`):**
-  - Prompt: [prompt_w8_04_6pro_direct_r10_szpiro_sharp_and_bochner_area_lean.md](web_ui_prompts/prompt_w8_04_6pro_direct_r10_szpiro_sharp_and_bochner_area_lean.md) (`145` lines, SHA-256 `9c4d19c7b00bc3779fb864783302b74532aa6f590600e00a4e57866ecf007a39`)
+  - Prompt: *prompt_w8_04_6pro_direct_r10_szpiro_sharp_and_bochner_area_lean.md* *(private archive)* (`145` lines, SHA-256 `9c4d19c7b00bc3779fb864783302b74532aa6f590600e00a4e57866ecf007a39`)
   - Response: *prompt_w8_04_response.md* *(private archive)* (`361` lines, SHA-256 `5db3e31c2089a86e50af9a88ce63834dd8ada062436b1a41881f110e0b32efa5`)
   - Kernel-Verified Lean `4.34.1` Companion: [Wave8_E09_WildAndTamagawa_Obstructions.lean](../lean_direct/Wave8_E09_WildAndTamagawa_Obstructions.lean) (`90` lines, `8` public theorems, `0` `sorry`/`axiom`/`.statement`, verbatim `0`-line delta, SHA-256 `4927507a9e4a951a8fd6fcdcc8f3bc1dc975b55833807e6be0903b6daef8ea86`)
 - **`W8-05` (Front 2 / `FourTermEquation` at $N = 7$ — Fermat Septic $X_7$ Exclusions, Plane-Section Classification, Wronskian Rigidity, & Residual Equations):**
-  - Prompt: [prompt_w8_05_6pro_fermat_septic_nodal_sextic_and_four_term_n7.md](web_ui_prompts/prompt_w8_05_6pro_fermat_septic_nodal_sextic_and_four_term_n7.md) (`71` lines, SHA-256 `e79cdc37710a8b6d1b26fc3a6220fbd564094fa96657163eca345889a838d484`)
+  - Prompt: *prompt_w8_05_6pro_fermat_septic_nodal_sextic_and_four_term_n7.md* *(private archive)* (`71` lines, SHA-256 `e79cdc37710a8b6d1b26fc3a6220fbd564094fa96657163eca345889a838d484`)
   - Response: *prompt_w8_05_response.md* *(private archive)* (`1,693` lines, SHA-256 `6e0e3600a8ebacb2232e6ea1e323099fafeb2d333c46e8f2ef159edca7e00435`)
   - Kernel-Verified Lean `4.34.1` Companion: [Wave8_FermatSeptic_NodalSextic_And_FourTermN7.lean](../lean_direct/Wave8_FermatSeptic_NodalSextic_And_FourTermN7.lean) (`798` lines, `47` public theorems, `2` private theorems, `0` `sorry`/`axiom`/`.statement`, SHA-256 `ebb38e371a919a25972a7e7f429c2528d2e7a5b7e10051a92938679dfa6a8e6b`)
 - **`W8-06` (`[lean-direct]` Multi-Archive Bundle — `ZilberPinkHeights` 3-Clause Pure Reduction, `SkolemProblem` 3-Clause Collapse, & `E09-Joint` Conductor/Tate Bridges):**
-  - Prompt: [prompt_w8_06_6pro_direct_zp_skolem_and_e09_conductor_lean.md](web_ui_prompts/prompt_w8_06_6pro_direct_zp_skolem_and_e09_conductor_lean.md) (`85` lines, SHA-256 `441a5b6545c25138718adb23d67f24a3a01ddcf4afca4b962473980987bc5236`)
+  - Prompt: *prompt_w8_06_6pro_direct_zp_skolem_and_e09_conductor_lean.md* *(private archive)* (`85` lines, SHA-256 `441a5b6545c25138718adb23d67f24a3a01ddcf4afca4b962473980987bc5236`)
   - Response: *prompt_w8_06_response.md* *(private archive)* (`2,323` lines, SHA-256 `5f01df84f0e9d5bd037ad8fe4b4a42ec849689081f2f4b19b672e114efc0746f`)
   - Kernel-Verified Lean `4.34.1` Companion: [DirectArrow_W8_ZP_Skolem_And_E09Conductor.lean](../lean_direct/DirectArrow_W8_ZP_Skolem_And_E09Conductor.lean) (`2,240` lines, `83` public theorems, `75` private theorems, `0` `sorry`/`axiom`/`.statement`, SHA-256 `31a0cc75331cb05ee8a9d2b529fd043acbb55cdeb4e58e65e0919a6b3f30535a`)
 - **Cross-References & Unmodified Lean 4 Archive:** [november_grh_deep_anatomy_fable.md](../wave-07/november_grh_deep_anatomy_fable.md), [webui_audit_w7_batch1_carbon.md](../wave-07/webui_audit_w7_batch1_carbon.md), [webui_audit_w7_batch2_carbon.md](../wave-07/webui_audit_w7_batch2_carbon.md), [SharpMordellConjecture.lean](../../statements_only/statements_only/SharpMordellConjecture.lean), [SzpiroConjectureSharp.lean](../../statements_only/statements_only/SzpiroConjectureSharp.lean), [SzpiroConjecture.lean](../../statements_only/statements_only/SzpiroConjecture.lean), [AbcInequalityFields.lean](../../statements_only/statements_only/AbcInequalityFields.lean), [AbcInequalityRationals.lean](../../statements_only/statements_only/AbcInequalityRationals.lean), [FourTermEquation.lean](../../statements_only/statements_only/FourTermEquation.lean), [ZilberPinkHeights.lean](../../statements_only/statements_only/ZilberPinkHeights.lean), [ZilberPinkConjecture.lean](../../statements_only/statements_only/ZilberPinkConjecture.lean), [SkolemProblem.lean](../../statements_only/statements_only/SkolemProblem.lean)
 
 **Standalone Resumable Checkpointed Verification Certificate:**
-- Verifier: [webui_audit_w8_part1_carbon_check.py](../checks/webui_audit_w8_part1_carbon_check.py) (`1,559` lines, SHA-256 `31d3dc4b02d950321c8eeb4e57b270c792ffed90f20babe54a3a507e183c31f1`; supports `--stage <w8_01|w8_04|w8_05|w8_06|all>`, `--checkpoint <path>`, `--resume`, and per-stage `signal.alarm(15)`; exits `0` in **`2.07s`** under `flint` and **`1.96s`** under `SYMPY_GROUND_TYPES=python` with `PYTHONOPTIMIZE=0 -B`, with staged `--checkpoint`/`--resume` roundtrip verified inside `tempfile.TemporaryDirectory()`).
+- Verifier: *private checker (omitted from this export)* (`1,559` lines, SHA-256 `31d3dc4b02d950321c8eeb4e57b270c792ffed90f20babe54a3a507e183c31f1`; supports `--stage <w8_01|w8_04|w8_05|w8_06|all>`, `--checkpoint <path>`, `--resume`, and per-stage `signal.alarm(15)`; exits `0` in **`2.07s`** under `flint` and **`1.96s`** under `SYMPY_GROUND_TYPES=python` with `PYTHONOPTIMIZE=0 -B`, with staged `--checkpoint`/`--resume` roundtrip verified inside `tempfile.TemporaryDirectory()`).
 
 ---
 
@@ -57,20 +57,20 @@ All protected paths (`statements_only/`, `attacks/wave-*/private-response-archiv
 - [Wave8_FermatSeptic_NodalSextic_And_FourTermN7.lean](../lean_direct/Wave8_FermatSeptic_NodalSextic_And_FourTermN7.lean#L1-L798) (`798` lines vs `797` inline, `47` public theorems): minor tactic separator (`<;>` $\to$ `;`) and `simp [..., map_ofNat]; ring` adjustments.
 - [DirectArrow_W8_ZP_Skolem_And_E09Conductor.lean](../lean_direct/DirectArrow_W8_ZP_Skolem_And_E09Conductor.lean#L1-L2240) (`2,240` lines, `83` public theorems, `75` private theorems): compiled inside `W8-06`'s session against Lean `4.34.1`, with `15` minor `simp`/linter cleanups (`if_neg`/`dif_pos` $\to$ `ite_eq_right`/`dite_eq_left`, `Set.mem_setOf_eq` $\to$ `Set.mem_ofPred_eq`) in the committed tree.
 
-Executing [webui_audit_w8_part1_carbon_check.py](../checks/webui_audit_w8_part1_carbon_check.py) exits `0` in **`2.07s`** under `flint` and **`1.96s`** under `SYMPY_GROUND_TYPES=python` (`PYTHONOPTIMIZE=0 -B`), more than an order of magnitude below both the `15s` per-stage `signal.alarm` timeout and the `30s` total wall-time ceiling:
+Executing *private checker (omitted from this export)* exits `0` in **`2.07s`** under `flint` and **`1.96s`** under `SYMPY_GROUND_TYPES=python` (`PYTHONOPTIMIZE=0 -B`), more than an order of magnitude below both the `15s` per-stage `signal.alarm` timeout and the `30s` total wall-time ceiling:
 
 ```text
 [STAGE w8_01] OK stage_w8_01 | time=0.214s | maxRSS=90.41 MB
 [STAGE w8_04] OK stage_w8_04 | time=0.070s | maxRSS=90.44 MB
 [STAGE w8_05] OK stage_w8_05 | time=1.558s | maxRSS=100.53 MB
 [STAGE w8_06] OK stage_w8_06 | time=0.231s | maxRSS=101.02 MB
-PASS: webui_audit_w8_part1_carbon_check.py | stage=all | ground=flint | sha256=31d3dc4b02d95032 | runtime=2.07s | maxRSS=101.0MB
+PASS: private checker (omitted) | stage=all | ground=flint | sha256=31d3dc4b02d95032 | runtime=2.07s | maxRSS=101.0MB
 
 [STAGE w8_01] OK stage_w8_01 | time=0.150s | maxRSS=71.80 MB
 [STAGE w8_04] OK stage_w8_04 | time=0.066s | maxRSS=71.84 MB
 [STAGE w8_05] OK stage_w8_05 | time=1.563s | maxRSS=81.72 MB
 [STAGE w8_06] OK stage_w8_06 | time=0.183s | maxRSS=82.59 MB
-PASS: webui_audit_w8_part1_carbon_check.py | stage=all | ground=python | sha256=31d3dc4b02d95032 | runtime=1.96s | maxRSS=82.6MB
+PASS: private checker (omitted) | stage=all | ground=python | sha256=31d3dc4b02d95032 | runtime=1.96s | maxRSS=82.6MB
 ```
 
 Staged checkpoint persistence and `--resume` were verified across `--stage w8_01`, `--stage w8_05 --resume`, and `--stage all --resume` (`[STAGE w8_01] RESUMED`, `[STAGE w8_04] OK`, `[STAGE w8_05] RESUMED`, `[STAGE w8_06] OK`) inside a Python `tempfile.TemporaryDirectory()`.
@@ -175,7 +175,7 @@ In [DirectArrow_W8_ZP_Skolem_And_E09Conductor.lean](../lean_direct/DirectArrow_W
    - **Infinite family $\mathrm{I}_m^*$ ($m \ge 3$) at wild primes $p \in \{2, 3\}$:** Since `HasStarOrders W m` enforces $v_p(a_1) \ge 1$ and $v_p(a_2) = 1$:
      - At $p = 3$: $v_3(b_2) = v_3(a_1^2 + 4 a_2) = 1$ always; for odd $m = 2k-1$, $v_3(b_6) = 2k+2$ and $v_3(b_4) \ge k+2$ give $v_3(4 b_8) = v_3(b_2 b_6 - b_4^2) = 2k+3$, while for even $m = 2k$, $v_3(a_4^2 - 4 a_2 a_6) = 2k+4$ gives $v_3(b_8) = 2k+4$. In both parities, $-b_2^2 b_8$ uniquely dominates $\Delta = -b_2^2 b_8 - 8 b_4^3 - 27 b_6^2 + 9 b_2 b_4 b_6$ with exact valuation $v_3(W.\Delta) = m + 6 < \infty$.
      - At $p = 2$: $v_2(a_2) = 1$ forces $v_2(b_2) \in \{2, 3\}$ (2 when $v_2(a_1) = 1$, 3 when $v_2(a_1) \ge 2$); `SatisfiesStarCondition` forces $v_2(b_8) = m + 4$ ($2k+3$ for $m = 2k-1$, $2k+4$ for $m = 2k$), and for all $m \ge 3$ ($k \ge 2$), $-b_2^2 b_8$ uniquely dominates $\Delta$ with exact valuation $v_2(W.\Delta) \in \{m + 8, m + 10\} < \infty$ (save $(m=3, v_2(b_2)=3)$ where $-27 b_6^2$ uniquely dominates at $v_2(W.\Delta) = 12 < 13$).
-   - **All 9 fixed additive cases ($\mathrm{II}, \mathrm{III}, \mathrm{IV}, \mathrm{I}_0^*, \mathrm{I}_1^*, \mathrm{I}_2^*, \mathrm{IV}^*, \mathrm{III}^*, \mathrm{II}^*$) at $p = 2$ and $p = 3$:** In [webui_audit_w8_part1_carbon_check.py](../checks/webui_audit_w8_part1_carbon_check.py#L1185-L1315), exact ultrametric clopen-ball arithmetic (`_PBall`) partitions the entire compact spaces $\mathbb{Z}_2^5$ (`841` active clopen leaves) and $\mathbb{Z}_3^5$ (`5,514` active clopen leaves) in `0.17s`, certifying constant finite valuations on every `IsTateForm`-admissible ball and reproducing Papadopoulos's exact wild-valuation ceilings:
+   - **All 9 fixed additive cases ($\mathrm{II}, \mathrm{III}, \mathrm{IV}, \mathrm{I}_0^*, \mathrm{I}_1^*, \mathrm{I}_2^*, \mathrm{IV}^*, \mathrm{III}^*, \mathrm{II}^*$) at $p = 2$ and $p = 3$:** In *private checker (omitted from this export)*, exact ultrametric clopen-ball arithmetic (`_PBall`) partitions the entire compact spaces $\mathbb{Z}_2^5$ (`841` active clopen leaves) and $\mathbb{Z}_3^5$ (`5,514` active clopen leaves) in `0.17s`, certifying constant finite valuations on every `IsTateForm`-admissible ball and reproducing Papadopoulos's exact wild-valuation ceilings:
      - $p = 2$: $\max v_2(W.\Delta) = (7, 9, 4, 10, 8, 13, 8, 15, 14)$ on $(\mathrm{II}, \mathrm{III}, \mathrm{IV}, \mathrm{I}_0^*, \mathrm{I}_1^*, \mathrm{I}_2^*, \mathrm{IV}^*, \mathrm{III}^*, \mathrm{II}^*)$ ($\max f_2 = 8$);
      - $p = 3$: $\max v_3(W.\Delta) = (5, 3, 7, 6, 7, 8, 11, 9, 13)$ on $(\mathrm{II}, \mathrm{III}, \mathrm{IV}, \mathrm{I}_0^*, \mathrm{I}_1^*, \mathrm{I}_2^*, \mathrm{IV}^*, \mathrm{III}^*, \mathrm{II}^*)$ ($\max f_3 = 5$).
    Thus `IsTateForm W κ → W.Δ ≠ 0` is **unconditionally TRUE** for all primes and symbols (confirming zero archive defect in `SzpiroConjectureSharp.Corollaries.ConductorCount.IsTateForm`).

@@ -28,7 +28,7 @@ Let \(q_m\) count the classes of \(F^\times/(F^\times)^m\) hit by \(A\). Multipl
 \[
  q_m\le m a^m c/T^{m+1}.
 \]
-Indeed the products lie in \(A^{[m+1]}\), whose size is at most \(c(P/c)^{m+1}\). This is the same product-set lemma as in the single-quartic calculation. [Pinned elementary proof](astra_w19_blind_four_chasm_benchmark.md#L233-L251)
+Indeed the products lie in \(A^{[m+1]}\), whose size is at most \(c(P/c)^{m+1}\). This is the same product-set lemma as in the single-quartic calculation. *Pinned elementary proof* *(private archive)*
 
 For \(s\in A+B\) use the distinct neighbours \(b\in B\) with \(s-b\in A\). There are \(ab\) edges. If \(T\ge4k\), vertices of degree at least \(ab/(2S)\) support at least half the edges. Counting ordered, distinct \(k\)-stars gives \(\gg_k ab T^{k-1}\). For any fixed ordered leaves there are at most \(G\prod q_{m_i}\) possible centres, by the curve above. Hence, with \(w=\sum m_i\),
 \[

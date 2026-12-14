@@ -6,22 +6,22 @@
 
 **Inputs Audited (Strictly Read-Only):**
 - **`W8-02r` (Wall 3 — Exact $29 \times 29$ $A_5$ Cartier–Manin Separation, Stronger Mod-$11^m$ Counterfeits, & Corrected Nonabelian Obstructions):**
-  - Prompt: [prompt_w8_02_6pro_a5_cartier_manin_and_nonabelian_cm_place_obstruction.md](web_ui_prompts/prompt_w8_02_6pro_a5_cartier_manin_and_nonabelian_cm_place_obstruction.md) (`73` lines, SHA-256 `d219391384dd7fc1c7dc380f2747c9e843b40b4642bfc02c51877d03d345fbf6`)
+  - Prompt: *prompt_w8_02_6pro_a5_cartier_manin_and_nonabelian_cm_place_obstruction.md* *(private archive)* (`73` lines, SHA-256 `d219391384dd7fc1c7dc380f2747c9e843b40b4642bfc02c51877d03d345fbf6`)
   - Response: *prompt_w8_02r_response.md* *(private archive)* (`1,744` lines, SHA-256 `303b4cf1a2aac0c775d0df243fb08993e42c43e360bbdb294369b378e0fb4562`)
   - Kernel-Verified Lean `4.34.1` Companion: [Wave8_Wall3_A5_CartierManin_And_NonAbelianObstruction.lean](../lean_direct/Wave8_Wall3_A5_CartierManin_And_NonAbelianObstruction.lean) (`1,105` lines, `41` public theorems, `33` private theorems, `0` `sorry`/`axiom`/`.statement`, SHA-256 `585441184509fdc7726c8e542c1c7f3851181aaae5b91b90a852e6d701583df5`)
 - **`W8-03r` (Wall 3 / November Barrier — `11a1` Height-1 Ordinary Valuation Blindness & Exact `m ≤ 2√x` Source Audit):**
-  - Prompt: [prompt_w8_03_6pro_11a1_ordinary_height1_blindness_and_sqrt_barrier.md](web_ui_prompts/prompt_w8_03_6pro_11a1_ordinary_height1_blindness_and_sqrt_barrier.md) (`71` lines, SHA-256 `4588e5e9b857a147a1c4e3154e17c1bb17312931ec9d5bf4ec47ea1733d12fd0`)
+  - Prompt: *private-archive* *(private archive)* (`71` lines, SHA-256 `4588e5e9b857a147a1c4e3154e17c1bb17312931ec9d5bf4ec47ea1733d12fd0`)
   - Response: *prompt_w8_03r_response.md* *(private archive)* (`1,258` lines, SHA-256 `f9cd4035ad80df6ce06703eab0c72f051572d68de9e2c5981a3688b6cb74d693`)
-  - Kernel-Verified Lean `4.34.1` Companion: [Wave8_Wall3_11a1_Height1Blindness_And_SqrtBarrier.lean](../lean_direct/Wave8_Wall3_11a1_Height1Blindness_And_SqrtBarrier.lean) (`322` lines, `31` public theorems, `0` private theorems, `0` `sorry`/`axiom`/`.statement`, verbatim `0`-line delta, SHA-256 `9418b9e459f909d691a1db7c6b14aa0bf78173f8abb3fe7e971fe99cb8dd1eef`)
+  - Kernel-Verified Lean `4.34.1` Companion: *private-archive* *(private archive)* (`322` lines, `31` public theorems, `0` private theorems, `0` `sorry`/`axiom`/`.statement`, verbatim `0`-line delta, SHA-256 `9418b9e459f909d691a1db7c6b14aa0bf78173f8abb3fe7e971fe99cb8dd1eef`)
   - Cross-Family Reconciliation Baseline: [november_grh_sqrt_barrier_and_compact_fable.md](november_grh_sqrt_barrier_and_compact_fable.md) (`776` lines, SHA-256 `0529582d55302a5fc09546d3a12da6c8e1522f66a2776ff1e05616a26fc9ea8b`)
 - **`W8-04r` (`[lean-direct]` `E09-Joint` Core — Unconditional Bochner `curveArea`, Sharp $k = 8$ Tamagawa Counterexample, Wild $p = 2, 3$ GCD Bounds & Exceptional-$j$ Models):**
-  - Prompt: [prompt_w8_04r_6pro_direct_e09_area_tamagawa_and_wild_bounds_lean.md](web_ui_prompts/prompt_w8_04r_6pro_direct_e09_area_tamagawa_and_wild_bounds_lean.md) (`123` lines, SHA-256 `0fbb2c6f60ad1d75ab5cec1eb0e1df45c9985fe0c70a1211188faa1541b26226`)
+  - Prompt: *prompt_w8_04r_6pro_direct_e09_area_tamagawa_and_wild_bounds_lean.md* *(private archive)* (`123` lines, SHA-256 `0fbb2c6f60ad1d75ab5cec1eb0e1df45c9985fe0c70a1211188faa1541b26226`)
   - Response: *prompt_w8_04r_response.md* *(private archive)* (`1,454` lines, SHA-256 `b27c9b1473ab6cf3c8c2addccc6a33f85061c02b4228c6709dfb3461a2f0a5b8`)
   - Kernel-Verified Lean `4.34.1` Companion: [DirectArrow_W8_E09_Area_Tamagawa_WildBounds.lean](../lean_direct/DirectArrow_W8_E09_Area_Tamagawa_WildBounds.lean) (`1,626` lines, `32` public theorems, `46` private theorems, `0` `sorry`/`axiom`/`.statement`, SHA-256 `6ce92e0fbea785d8aae075747236738d30bbe15ad4a1b754530619d319ed4e98`)
 - **Cross-References & Unmodified Lean 4 Archive:** [webui_audit_w8_part1_carbon.md](webui_audit_w8_part1_carbon.md), [november_grh_deep_anatomy_fable.md](../wave-07/november_grh_deep_anatomy_fable.md), [ArtinHolomorphy.lean](../../statements_only/statements_only/ArtinHolomorphy.lean), [ExtendedRiemannHypothesis.lean](../../statements_only/statements_only/ExtendedRiemannHypothesis.lean), [SzpiroConjectureSharp.lean](../../statements_only/statements_only/SzpiroConjectureSharp.lean), [AbcInequalityRationals.lean](../../statements_only/statements_only/AbcInequalityRationals.lean), [AbcInequalityFields.lean](../../statements_only/statements_only/AbcInequalityFields.lean)
 
 **Standalone Resumable Checkpointed Verification Certificate:**
-- Verifier: [webui_audit_w8_part2_carbon_check.py](../checks/webui_audit_w8_part2_carbon_check.py) (`2,048` lines, SHA-256 `04aaec4ee7036acd4db188c1d09e7df8790cc2ba388775ca74a66534a793794d`; supports `--stage <w8_02r|w8_03r|w8_04r|all>`, `--checkpoint <path>`, `--resume`, and per-stage `signal.alarm(15)`; exits `0` in **`5.13s`** under `flint` and **`5.10s`** under `SYMPY_GROUND_TYPES=python` with `PYTHONOPTIMIZE=0 -B`, with staged `--checkpoint`/`--resume` roundtrip verified inside `tempfile.TemporaryDirectory()`).
+- Verifier: *private checker (omitted from this export)* (`2,048` lines, SHA-256 `04aaec4ee7036acd4db188c1d09e7df8790cc2ba388775ca74a66534a793794d`; supports `--stage <w8_02r|w8_03r|w8_04r|all>`, `--checkpoint <path>`, `--resume`, and per-stage `signal.alarm(15)`; exits `0` in **`5.13s`** under `flint` and **`5.10s`** under `SYMPY_GROUND_TYPES=python` with `PYTHONOPTIMIZE=0 -B`, with staged `--checkpoint`/`--resume` roundtrip verified inside `tempfile.TemporaryDirectory()`).
 
 ---
 
@@ -45,22 +45,22 @@
 ## 0. Verification, Reproducibility, & Lean Port Delta Record
 
 All protected paths (`statements_only/`, `attacks/wave-*/private-response-archive/`, `attacks/lean_direct/`, `wiki/pages/`, `wiki/ledger/`, and all existing repository files) were audited strictly read-only at pinned HEAD `5132527e65c85e5d52dc0b991eeb6a24890099c6` (`wiki/.curator.lock` verified absent). Comparing the inline ```` ```lean ```` blocks in `prompt_w8_{02r,03r,04r}_response.md` against the three committed kernel-verified Lean `4.34.1` modules in `attacks/lean_direct/` (`3,053` total lines, `104` public theorems, `79` private theorems, `104` `#print axioms` checks) reveals:
-- [Wave8_Wall3_11a1_Height1Blindness_And_SqrtBarrier.lean](../lean_direct/Wave8_Wall3_11a1_Height1Blindness_And_SqrtBarrier.lean#L1-L322) (`322` lines, `31` public theorems, `0` private theorems): **verbatim `0`-line match** with `W8-03r`'s inline code block (which was compiled inside `W8-03r`'s session on Lean `4.34.1`).
+- *private-archive* *(private archive)* (`322` lines, `31` public theorems, `0` private theorems): **verbatim `0`-line match** with `W8-03r`'s inline code block (which was compiled inside `W8-03r`'s session on Lean `4.34.1`).
 - [Wave8_Wall3_A5_CartierManin_And_NonAbelianObstruction.lean](../lean_direct/Wave8_Wall3_A5_CartierManin_And_NonAbelianObstruction.lean#L1-L1105) (`1,105` lines, `41` public theorems, `33` private theorems): `W8-02r` authored its inline block (`767` lines) without a Lean compiler and omitted `ofCoeffList` + its `6` coefficient-list helper lemmas while using slow existential `decide` over `alternatingGroup (Fin 5)`. The committed `1,105`-line port restores `ofCoeffList` (`L27-L70`) and adds an explicit bijection `enumA5 : Fin 5 × Fin 3 × Fin 4 → A5` + inversion-parity `signed5Fast` (`L619-L855`) so all `41` public theorems compile cleanly under `maxHeartbeats 1600000`.
 - [DirectArrow_W8_E09_Area_Tamagawa_WildBounds.lean](../lean_direct/DirectArrow_W8_E09_Area_Tamagawa_WildBounds.lean#L1-L1626) (`1,626` lines, `32` public theorems, `46` private theorems): `W8-04r` authored its inline block (`1,446` lines) without a Lean compiler using `decide` on the `41,969`-bit product `∏ p ∈ counterPrimes, p` (`p ≤ 23581`). The committed `1,626`-line port replaces that single big-integer `decide` with a fast depth-`14` binary tree `scanOdd 0 14` (`L679-L847`) certifying all `3,511` odd primes $< 32768$ via $p^2 \le 2^{\lfloor\log_2(p^2)\rfloor+1}$ (`16384 + 95479 < 32 * 3511`), alongside minor Mathlib `4.34.1` tactic adjustments, preserving all `32` public theorem signatures verbatim.
 
-Executing [webui_audit_w8_part2_carbon_check.py](../checks/webui_audit_w8_part2_carbon_check.py) exits `0` in **`5.13s`** under `flint` and **`5.10s`** under `SYMPY_GROUND_TYPES=python` (`PYTHONOPTIMIZE=0 -B`), well below both the `15s` per-stage `signal.alarm` timeout and the `30s` total wall-time ceiling:
+Executing *private checker (omitted from this export)* exits `0` in **`5.13s`** under `flint` and **`5.10s`** under `SYMPY_GROUND_TYPES=python` (`PYTHONOPTIMIZE=0 -B`), well below both the `15s` per-stage `signal.alarm` timeout and the `30s` total wall-time ceiling:
 
 ```text
 [STAGE w8_02r] OK stage_w8_02r | time=0.526s | maxRSS=95.33 MB
 [STAGE w8_03r] OK stage_w8_03r | time=4.155s | maxRSS=97.27 MB
 [STAGE w8_04r] OK stage_w8_04r | time=0.450s | maxRSS=100.23 MB
-PASS: webui_audit_w8_part2_carbon_check.py | stage=all | ground=flint | sha256=04aaec4ee7036acd | runtime=5.13s | maxRSS=100.2MB
+PASS: private checker (omitted) | stage=all | ground=flint | sha256=04aaec4ee7036acd | runtime=5.13s | maxRSS=100.2MB
 
 [STAGE w8_02r] OK stage_w8_02r | time=0.525s | maxRSS=86.05 MB
 [STAGE w8_03r] OK stage_w8_03r | time=4.143s | maxRSS=87.78 MB
 [STAGE w8_04r] OK stage_w8_04r | time=0.437s | maxRSS=90.77 MB
-PASS: webui_audit_w8_part2_carbon_check.py | stage=all | ground=python | sha256=04aaec4ee7036acd | runtime=5.10s | maxRSS=90.8MB
+PASS: private checker (omitted) | stage=all | ground=python | sha256=04aaec4ee7036acd | runtime=5.10s | maxRSS=90.8MB
 ```
 
 Staged checkpoint persistence and `--resume` were verified across `--stage w8_02r`, `--stage w8_04r --resume`, and `--stage all --resume` (`[STAGE w8_02r] RESUMED`, `[STAGE w8_03r] OK | time=4.148s`, `[STAGE w8_04r] RESUMED`, `CHECKPOINT_RESUME_ROUNDTRIP_OK`) using Python's `tempfile.TemporaryDirectory()`.
@@ -109,7 +109,7 @@ For every integer $m \ge 1$, `W8-02r` defines $Q_m(T) = 1 - 11^m \phi T^{2m} + 1
 ### 2.1 Exact `11a1` Formal-Group Expansion, Failure of Exact Honda Equality, & ASD Congruences (`[VERIFIED]`)
 On $E = \mathrm{11a1} : y^2 + y = x^3 - x^2 - 10x - 20$ ($\Delta = -11^5 = -161051, c_4 = 496$) in the standard local parameter $T = -x/y$ with $w = -1/y$ (so $x = T/w$, $y = -1/w$), substituting into the Weierstrass equation gives $F(T,w) := w - T^3 + T^2 w - (1 - 10T)w^2 + 20 w^3 = 0$, and differentiating yields $-(T F_T + w F_w) = w(2 - w)$, so the normalized invariant differential is identically
 $$\omega = -\frac{dx}{2y + 1} = \frac{dT}{1 + T^2 - 2w + 20 T w + 60 w^2} = \sum_{n \ge 1} c_n T^{n-1}\,dT.$$
-Independent expansion in [webui_audit_w8_part2_carbon_check.py](../checks/webui_audit_w8_part2_carbon_check.py#L1266-L1353) through degree $65$ (with compositional inversion $\log_{\widehat{E}}(\exp_{\widehat{E}}(z)) = z$ cross-checked against iterated derivation $e_n = D^n(T)(0)$ for $D = (\omega/dT)^{-1}\frac{d}{dT}$) confirms:
+Independent expansion in *private checker (omitted from this export)* through degree $65$ (with compositional inversion $\log_{\widehat{E}}(\exp_{\widehat{E}}(z)) = z$ cross-checked against iterated derivation $e_n = D^n(T)(0)$ for $D = (\omega/dT)^{-1}\frac{d}{dT}$) confirms:
 - $c_1, \dots, c_{15} = (1, 0, -1, 2, -19, -6, 5, -108, 691, 200, 89, 6490, -26139, -6482, -8891)$ (and $c_{30} = 61220704114$);
 - $e_1 = 1,\ e_2 = 0,\ e_3 = 2,\ e_4 = -12,\ e_5 = 496,\ e_6 = -120,\ e_7 = 54752,\ e_8 = -124992$, refuting `prompt_w8_03`'s claim that $v_p(e_n) = 0$ at all ordinary primes ($v_3(e_4) = 1$, $v_5(e_6) = 1$, $v_7(e_8) = 1$, $v_{13}(e_{14}) = 1$, $v_{17}(e_{18}) = 1$), while supersingular $p = 19$ ($a_{19} = 0$) satisfies $v_{19}(c_{19}) = v_{19}(e_{19}) = 1$ and $v_{19}(e_n) = 1$ for all $19 \le n \le 30$;
 - **Honda vs ASD:** Because $T = -x/y$ is a global Weierstrass coordinate rather than the $p$-adic Lubin–Tate/Honda coordinate at each $p$, exact Honda equality fails ($c_5 - a_5 c_1 = -19 - 1 = -20 \neq 0$; $c_9 - a_3 c_3 + 3 c_1 = 691 - 1 + 3 = 693 \neq 0$), whereas the **Atkin–Swinnerton-Dyer congruence**

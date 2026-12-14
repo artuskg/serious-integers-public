@@ -10,7 +10,7 @@
 4. `fe1ff44`, [Lane 4 R8](astra63_w20_lane4_r8_jt14_bs03_width_sc3_and_53130.md) §1.3 and §1.5–§1.7.
 5. `315b2b9`, the [Guo audit](astra63_w20_guo_3b65a17_no_siegel_zero_hostile_audit.md): extensions §1.9–§1.12 and their base §1.2–§1.8.
 
-`web_ui_prompts/` and the private response archive were not opened. Wiki, errata and `git log` lines were displayed only through a filter that drops lines matching `h1\b|sealed|holdout|showdown|blind|H4|custodian|two-window|depth4`.
+`private-prompt-archive/` and `private-response-archive/` were not opened. Wiki, errata and `git log` lines were displayed only through a filter that drops lines matching `h1\b|sealed|holdout|showdown|blind|H4|custodian|two-window|depth4`.
 
 **Verdict.** No target contains a mathematical error that changes a load-bearing conclusion.
 
@@ -174,7 +174,7 @@ none
 ## Verification record
 
 - **Custody.** All reading was done at pin `a18d74f`. Before sealing, `git diff a18d74f 6008579` was empty, and the working tree was clean, on the five target reports, on the Guo verifier (SHA-256 `a14efdfefb6c4cd68451039cf3e516303ec980ee5309b04b21b6264b641e0699`), on Carbon Run 13 and on `statements_only/`.
-- **This audit's verifier.** SHA-256 `7eb0a8ad53e5e9d1d47e0383e3932a9f0637ae8dd12322b1a3eac19b348d4f13`. I staged it by `scp` to the AWS worker, in the fresh directory `w20_opus55_bedrock_audit_s_s04_r12_r8_guo` (Python 3.12.3, 8 cores). The staged SHA-256 matched. Three runs, all exit 0 and `ALL_PASS`:
+- **This audit's verifier.** SHA-256 `7eb0a8ad53e5e9d1d47e0383e3932a9f0637ae8dd12322b1a3eac19b348d4f13`. I staged it by `scp` to the AWS worker, in the fresh directory `local-replay` (Python 3.12.3, 8 cores). The staged SHA-256 matched. Three runs, all exit 0 and `ALL_PASS`:
 
   | Command | Checks | Mutations rejected | Time | Output SHA-256 |
   |---|---|---|---|---|
@@ -191,7 +191,7 @@ none
   - the R8 checker, which needs PARI/GP, flint, numpy and fpylll.
 
   Carbon Run 13 replayed parts of T2–T4. Astra `5401727` and Carbon Run 14 replayed parts of T1.
-- **Sealed material.** `web_ui_prompts/` and the private response archive were never opened. The count-only guard loads its denylist at run time and reports totals only. It returned 0 on the verifier, this report and the inbox card. Wiki, ledger and log displays went through the line filter stated at the top. One post-pin R13 ledger row id contains a filter word. It names Lane 2's own retained-measurement split, not sealed material, so I displayed that row by Python slicing after checking.
+- **Sealed material.** `private-prompt-archive/` and `private-response-archive/` were never opened. The count-only guard loads its denylist at run time and reports totals only. It returned 0 on the verifier, this report and the inbox card. Wiki, ledger and log displays went through the line filter stated at the top. One post-pin R13 ledger row id contains a filter word. It names Lane 2's own retained-measurement split, not sealed material, so I displayed that row by Python slicing after checking.
 - **Constraints.** No `.lake`, no tracked edits, no commits or pushes, and no deletion commands. The inbox card was published by an exclusive-create script that runs the same `validate_wiki.entry` check, filename scheme and inbox lock as `submit_inbox.py`, because that helper removes its own staging file. Scratch output stayed outside the repository (AgentScratch and `/tmp`) and in the AWS directory above.
 
 ```yaml

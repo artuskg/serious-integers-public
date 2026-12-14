@@ -10,14 +10,14 @@
 
 The six simultaneous assignments used these execution settings.
 
-| Seat | Archive rows | Model | reasoningEffort | Main issue |
-|---|---|---|---|---|
-| S1 | 04, 10 | gpt-6.3-astra | max | Nonnegative orders in the compositum |
-| S2 | 09 | gpt-6.3-astra | max | Embedded fields at printed exponents |
-| S3 | 40, 41 | gpt-6.3-astra | max | Integral data, orbit height and equations |
-| S4 | 06, 07, 08, 36 | gpt-6.3-astra | max | Uniform witnesses and exceptional sets |
-| S5 | 17, 28, 29, 35 | gpt-6.3-astra | max | Good reduction, images and torsion |
-| S6 | 19 | gpt-6.3-astra | max | Strict asymmetric expansion |
+| Seat | Archive rows | Main issue |
+|---|---|---|
+| S1 | 04, 10 | Nonnegative orders in the compositum |
+| S2 | 09 | Embedded fields at printed exponents |
+| S3 | 40, 41 | Integral data, orbit height and equations |
+| S4 | 06, 07, 08, 36 | Uniform witnesses and exceptional sets |
+| S5 | 17, 28, 29, 35 | Good reduction, images and torsion |
+| S6 | 19 | Strict asymmetric expansion |
 
 **Import key.** Each letter below in an implication carries the corresponding full *trusted external assumption* *(pinned Tier-1 external import)*. Classical theorems cited by name have their usual mathematical scope. No internal upstream proof is being assessed. Write $T_0(x)=x$, $T_{h+1}(x)=2^{T_h(x)}$.
 

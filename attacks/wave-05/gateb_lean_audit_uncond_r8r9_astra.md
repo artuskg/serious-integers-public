@@ -154,11 +154,11 @@ Each archive control had the expected uppercase statement type. All six yielded 
 
 ## Reproduction
 
-The original probes and transcripts are in `/tmp/gateb-audit8-4864bab.7faIL5lm`. The six complete probe sources are embedded below so the checks can be repeated after temporary storage expires. From the repository root, the following commands extract only those probe files under a fresh `/tmp/` directory. They compile the archive-only expectations without adding the target object to the search path, then replay the target and run the checks.
+The original probes and transcripts are in `local-replay`. The six complete probe sources are embedded below so the checks can be repeated after temporary storage expires. From the repository root, the following commands extract only those probe files under a fresh `/tmp/` directory. They compile the archive-only expectations without adding the target object to the search path, then replay the target and run the checks.
 
 ```sh
 set -eu
-audit_dir=$(mktemp -d /tmp/gateb-audit8-replay.XXXXXXXX)
+audit_dir=$(mktemp -d ./gateb-audit8-replay.XXXXXXXX)
 export TMPDIR="$audit_dir" LEAN4341_WORK_DIR="$audit_dir/work" PYTHONDONTWRITEBYTECODE=1
 mod=DirectArrow_UnconditionalConjuncts_And_R8R9_Bridges
 report=attacks/wave-05/gateb_lean_audit_uncond_r8r9_astra.md

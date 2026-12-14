@@ -26,7 +26,7 @@ ARCHIVE = 'fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8'
 EXPECTED_TREE = '8c3d5478ea29beb686fda26c93088e09b2f1e045'
 SPEC = 'fcb763ca3615de8fbe81dbebbc4f0542d7cccf7f058533debd2cda403744bfcc'
 AX = '[Classical.choice,Quot.sound,propext]'
-W = Path.home()/'w20_intake_google_symq_and_frontier_scout'
+W = Path("local-replay")
 
 
 def need(cond,label):
@@ -1378,9 +1378,9 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--si',type=Path,default=W/'SI',help='SI checkout or AWS snapshot with Round 10 and 11 checkers')
     p.add_argument('--archive',type=Path,default=W/'statements_only.tar')
-    p.add_argument('--google',type=Path,default=Path.home()/'ext_google_sym_q_stability/repo')
+    p.add_argument('--google',type=Path,default=Path("google_sym_q_stability/repo"))
     p.add_argument('--cover',type=Path,default=W/'replay/q9_cover.json.gz',help='pinned public v1.0.0 cover')
-    p.add_argument('--openai',type=Path,default=Path.home()/'ext_openai_math_0a7d702/src')
+    p.add_argument('--openai',type=Path,default=Path("openai_math_0a7d702/src"))
     p.add_argument('--selftest',action='store_true',help='accepted for compatibility, controls always run')
     arg=p.parse_args()
     rejected={}

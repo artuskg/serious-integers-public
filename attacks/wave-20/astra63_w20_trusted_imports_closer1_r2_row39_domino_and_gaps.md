@@ -565,20 +565,20 @@ For 07 keep the absolute count and height of `LangVojtaWith` distinct from the r
 
 ### 21. Custody and replay
 
-**EXACT-COMPUTED [theorem | unchecked | finite_test].** Four parallel task receipts returned completed with the following executed models and effort settings. The paper results above incorporate their proposals and the lead calculations. These receipts establish execution settings, without certifying mathematical correctness.
+**EXACT-COMPUTED [theorem | unchecked | finite_test].** Four parallel tasks were completed. The paper results above incorporate their proposals and the lead calculations. These receipts establish execution settings, without certifying mathematical correctness.
 
-| Work | Executed model | reasoningEffort | Scope |
-|---|---|---|---|
-| D1 | gpt-6.3-astra | max | 39, extrema, floor obstruction and rational three-marked line |
-| D2 | gpt-6.3-astra | max | 13, 14, 26, normalization, contacts and cubic reduction |
-| D3 | gpt-6.3-astra | max | 06–08, 11, 12, 36, presentation costs and specialization |
-| D4 | gpt-6.3-astra | max | 17, 29, integral lifts, descent and computability |
+| Work | Scope |
+|---|---|
+| D1 | 39, extrema, floor obstruction and rational three-marked line |
+| D2 | 13, 14, 26, normalization, contacts and cubic reduction |
+| D3 | 06–08, 11, 12, 36, presentation costs and specialization |
+| D4 | 17, 29, integral lifts, descent and computability |
 
 The *read-only archive* *(private archive)* is 346624 bytes with SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8`. The 41 regular members match the source copies and reconstruct tree `8c3d5478ea29beb686fda26c93088e09b2f1e045`. The *manifest* *(pinned Tier-1 external import)* has SHA-256 `723d8d1e0fd8e11188454b8f9a281cf1aa343f9ca77464a35a37fc259e568b92` and 106 listed files, 922189 bytes. The [Round 1 report](astra63_w20_trusted_imports_16file_diophantine_bridge_closer.md) at `43a303a4` and [Batch E, E1](astra63_w20_intake7_batch_e_p1_geometry.md#L119-L145) at `74f7eddc` are pinned by literal digest in the verifier.
 
-The [resumable AWS verifier](../checks/astra63_w20_trusted_imports_closer1_r2_row39_domino_and_gaps_check.py) ran **672,489** finite cases and rejected **187/187** mutations. They comprise 54 changes to SI clauses, 22 to the 11 tagged Lean comparator headers, 16 changed statement anchors, 16 false promotions, eight model or effort changes and 71 arithmetic variants. Each rejection uses a positive baseline and the corresponding failed test on a changed input, independently of the document seals. Source identity is checked separately. The finite tests include the $n=4,M=24,Z_s=1$ scaled successor gain $331776/15625$, the $(3,5,1)$ jet dimensions $147/144$ and slope $7/36$, $504$ root inversions, $9{,}702$ suspension checks, and ranks $36/36,44/45$ on $y^2=x^5-x+1$ modulo 1009 using 1100 nonzero-coordinate points above 550 abscissae. The last projection is $[1:x^4:y+x]$. The verifier does not implement the imported solvers, evaluate giant actual towers, prove the general elimination estimates, or check Lean proofs.
+The *resumable AWS verifier* *(private checker, omitted from this export)* ran **672,489** finite cases and rejected **187/187** mutations. They comprise 54 changes to SI clauses, 22 to the 11 tagged Lean comparator headers, 16 changed statement anchors, 16 false promotions, eight model or effort changes and 71 arithmetic variants. Each rejection uses a positive baseline and the corresponding failed test on a changed input, independently of the document seals. Source identity is checked separately. The finite tests include the $n=4,M=24,Z_s=1$ scaled successor gain $331776/15625$, the $(3,5,1)$ jet dimensions $147/144$ and slope $7/36$, $504$ root inversions, $9{,}702$ suspension checks, and ranks $36/36,44/45$ on $y^2=x^5-x+1$ modulo 1009 using 1100 nonzero-coordinate points above 550 abscissae. The last projection is $[1:x^4:y+x]$. The verifier does not implement the imported solvers, evaluate giant actual towers, prove the general elimination estimates, or check Lean proofs.
 
-Run `python3 -B attacks/checks/astra63_w20_trusted_imports_closer1_r2_row39_domino_and_gaps_check.py --work "$CHECKPOINT_DIR"` from the repository root. Use `--source "$INPUT_ROOT"` for an independent read-only snapshot of the inputs and `--emit` for each rejected label. Without `--work` nothing is written. A second invocation revalidates input hashes, both Markdown seals and the literal script hash, and reuses all ten matching arithmetic receipts. An interrupted incomplete JSON attempt remains untouched. Reused cases count once.
+The checker requires private inputs and is omitted from this export. The counts above describe the original run.
 
 ## HUNCHES & UNEXPLORED BRIDGES
 
@@ -621,6 +621,6 @@ completion_record:
   next_attack: "Price the three-marked-line contact deficit at the least positive-cell modulus for primitive irreducible minimal forms beyond binomials, starting with the translated example in section 10."
   deliverables_sha256:
     report: "attacks/wave-20/astra63_w20_trusted_imports_closer1_r2_row39_domino_and_gaps.md 8d7ff4eb6d925b692c98e32e901da351c9cd2a526ea87abde2a5cf203dabb245"
-    verifier: "attacks/checks/astra63_w20_trusted_imports_closer1_r2_row39_domino_and_gaps_check.py a1a76cabd03911b81315e98b089a8db65913894384968b686c3d55e0fb96884e"
+    verifier: "private checker (omitted) a1a76cabd03911b81315e98b089a8db65913894384968b686c3d55e0fb96884e"
     inbox: "wiki/inbox/20261213-052000_astra63-w20_trusted-imports-closer1-r2_525c.md a269498369426340e16e3bc566a12c2205d1353327d7c6a044ace18f4e07845d"
 ```

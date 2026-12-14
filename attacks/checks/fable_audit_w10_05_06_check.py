@@ -68,9 +68,9 @@ RESPONSES = {
                "181b49675879aff7476fab49abb7284c8dd743d827a7eedf694a374b256d7501"),
 }
 PROMPTS = {
-    "w10_05": ("attacks/wave-10/web_ui_prompts/prompt_w10_05_6pro_constants_different_bmy_forensics.md",
+    "w10_05": ("attacks/wave-10/private-prompt-archive/prompt_w10_05_6pro_constants_different_bmy_forensics.md",
                "725c51f095a082cc4cbc07083615f4075c01e6d7404f39b8252e9c43388ba9e2"),
-    "w10_06": ("attacks/wave-10/web_ui_prompts/prompt_w10_06_6pro_wall3_a5_nonabelian_sign_and_11a1_ap.md",
+    "w10_06": ("attacks/wave-10/private-prompt-archive/prompt_w10_06_6pro_wall3_a5_nonabelian_sign_and_11a1_ap.md",
                "a0ada61f6a34f84b40d630933e5fec40ebd0901629d54bce789a06e45bdf4ab4"),
 }
 IV = mpmath.iv

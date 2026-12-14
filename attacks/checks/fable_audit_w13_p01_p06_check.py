@@ -181,8 +181,8 @@ def int_det(rows):
 # Stage custody
 # --------------------------------------------------------------------------
 ARCHIVE_SHA256 = "fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8"
-OUT_DIR = "attacks/wave-13/web_ui_outputs"
-PROMPT_DIR = "attacks/wave-13/web_ui_prompts"
+OUT_DIR = "attacks/wave-13/private-response-archive"
+PROMPT_DIR = "attacks/wave-13/private-prompt-archive"
 LEAN_DIR = "statements_only/statements_only"
 AUDITED = {
     "p01": ("prompt_w13_p01_response.md", 26546, 761, "acf06a4243cc633e801c6fb9c0b1922bb3455fc70e7e571081c1f4ba1d455e4d",

@@ -65,8 +65,8 @@ import sympy as sp
 
 SCRIPT_NAME = "fable_audit_w13_p09_p16_check.py"
 ROOT = Path(__file__).resolve().parents[2]
-OUT_DIR = "attacks/wave-13/web_ui_outputs"
-PROMPT_DIR = "attacks/wave-13/web_ui_prompts"
+OUT_DIR = "attacks/wave-13/private-response-archive"
+PROMPT_DIR = "attacks/wave-13/private-prompt-archive"
 MANIFEST = "attacks/wave-13/w13_56pro_swarm_manifest_astra.md"
 MANIFEST_SHA = "c9e9a9e7dc9130406eaa9691afb148df8fcab5219517ba7338c301b312da54f6"
 LEAN_DIR = "statements_only/statements_only"

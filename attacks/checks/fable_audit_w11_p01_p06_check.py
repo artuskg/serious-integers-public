@@ -164,8 +164,8 @@ def vp(n, p):
 # Stage custody
 # --------------------------------------------------------------------------
 ARCHIVE_SHA256 = "fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8"
-OUT_DIR = "attacks/wave-11/web_ui_outputs"
-PROMPT_DIR = "attacks/wave-11/web_ui_prompts"
+OUT_DIR = "attacks/wave-11/private-response-archive"
+PROMPT_DIR = "attacks/wave-11/private-prompt-archive"
 AUDITED = {
     "p01": ("prompt_w11_p01_response.md", 22631, "8240b16682df13999f484e16c1cf4e52541fa09fdcb8e10e44cd8d82c04663b6",
             "prompt_w11_p01_56pro_genus1_isdisc_landscape_t1.md", "50dba101d5a9eca59efadf2e78a2dbc3d03fd7114909db307c871a8cf4a9d28c"),

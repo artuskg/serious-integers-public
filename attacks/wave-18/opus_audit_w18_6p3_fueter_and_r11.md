@@ -31,7 +31,7 @@ Pinned at `93a61a9`. This audit uses a fresh verifier for three tasks:
   - All 49 intermediate budget items re-derive in exact integer or SymPy arithmetic, each with a mutation-sensitive check.
   - One slip is cosmetic (R11-37).
   - R12 is VERIFIED in `ae5a16a`, so the literal census **31 → 29** is now certified.
-- **Verifier.** [`opus_audit_w18_6p3_fueter_and_r11_check.py`](../checks/opus_audit_w18_6p3_fueter_and_r11_check.py) has SHA-256 `1495be5ff8c34afd5054277735afb3f09915216b9aad84c5b4b13af162ca60a1`, 88,605 bytes and 1,786 lines.
+- **Verifier.** *private checker (omitted from this export)* has SHA-256 `1495be5ff8c34afd5054277735afb3f09915216b9aad84c5b4b13af162ca60a1`, 88,605 bytes and 1,786 lines.
   - All 9 stages pass in 1.60 s.
   - `--selftest` rejects 53/53 mutation controls in 0.27 s. They corrupt W18-6P3, `93a61a9` and R11 constants, one input digest, one archive literal, the register, the ledger, Gate C and the privacy scan. As a positive control, the unmutated report passes the ledger stage.
   - It runs no Lean, Lake or leanchecker command.
@@ -43,7 +43,7 @@ Pinned at `93a61a9`. This audit uses a fresh verifier for three tasks:
 | Input | Path | Bytes | SHA-256 | Pinned as |
 |---|---|---:|---|---|
 | W18-6P3 response | `attacks/wave-18/private-response-archive/prompt_w18_6p3_response.md` | 47,360 | `a0e277dd7204cea911c1ec8634a8dbecae230803339e8eda75379f40674adad6` | untracked file on disk |
-| W18-6P3 prompt | `attacks/wave-18/web_ui_prompts/prompt_w18_6p3_moduli_fueter_and_abc_erh_bridge.md` | 11,809 | `4ddab43cef43f5702be4fa2b13930f2de5fbedb8297f07c8eede57991ab0b399` | blob at the pin, from `bb76e67` |
+| W18-6P3 prompt | `attacks/wave-18/private-prompt-archive/prompt_w18_6p3_moduli_fueter_and_abc_erh_bridge.md` | 11,809 | `4ddab43cef43f5702be4fa2b13930f2de5fbedb8297f07c8eede57991ab0b399` | blob at the pin, from `bb76e67` |
 | Astra blind report | `attacks/wave-18/astra_w18_granville_stark_fueter_polyval_and_moduli.md` | 50,671 | `dd642f132b63a7c6f87a9d283c7e0fbedd158674de24951629dee99bedcfef7a` | blob at the pin, from `2d1dd84` |
 | Astra NoIntPairing report | `attacks/wave-18/astra_w18_fueter_nointpairing_polyval_and_serre.md` | 43,716 | `ff9637847c7ef226f0ce1b766ca466235de6be1e6ff48cdfa9ff792d6829f663` | blob at the pin, from `93a61a9` |
 | Astra deep reduction web | `attacks/wave-17/astra_w17_41file_deep_reduction_web.md` | 74,356 | `81de2368731471f57db761bd19ce3be1b5bc60d68dae157108220ae6b07d69ae` | blob at the pin, from `f34eafd` |
@@ -383,24 +383,24 @@ The external inputs are Kawamata's addition formula (noncomplete source and base
 
 | Stage | Budget (s) | Measured (s) | Checks | Code |
 |---|---:|---:|---|---|
-| `custody` | 60 | 0.15 | SHA-256 and sizes of 6 inputs; pinned blobs; untracked-at-pin files; pinned ledger rows 16–21; three Astra ancestors; unchanged inputs at HEAD; drift | [L409–L437](../checks/opus_audit_w18_6p3_fueter_and_r11_check.py#L409-L437) |
-| `archive` | 30 | 0.02 | 41 members read in memory; 7,424 lines; 108 line guards; no `BoundedPencilSections`, no Axiom D | [L440–L465](../checks/opus_audit_w18_6p3_fueter_and_r11_check.py#L440-L465) |
-| `abc` | 120 | 0.97 | Relative ⇒ Fields; constants; Legendre map; ray class degrees and discriminants; h(j) budget; $\lvert j_D\rvert$; class numbers; $L'$; small $D$; Kronecker limit formula; obstruction; zero sums | [L469–L655](../checks/opus_audit_w18_6p3_fueter_and_r11_check.py#L469-L655) |
-| `bridge` | 120 | 0.17 | Serre thresholds; $\mathrm{GL}_2/\mathrm{SL}_2$ brute force; CM curve; $E_J$, Legendre, Tate; Ackermann; Shafarevich counts; $N_2$; class-field count; EV; $y^2=x^3-2$ | [L659–L848](../checks/opus_audit_w18_6p3_fueter_and_r11_check.py#L659-L848) |
-| `polyvalues` | 60 | 0.03 | Degree-two collisions; Schur–Hensel; Pell and shear; norm form; `termsConst` trace; Xiao; coprime covers | [L852–L952](../checks/opus_audit_w18_6p3_fueter_and_r11_check.py#L852-L952) |
-| `nointpairing` | 60 | 0.01 | Two-place collision; real quadratic units; inert parity; Horn register 29 → 28, 24 → 23; f34eafd census | [L956–L1069](../checks/opus_audit_w18_6p3_fueter_and_r11_check.py#L956-L1069) |
-| `r11` | 120 | 0.23 | R11-01 to R11-49 | [L1080–L1546](../checks/opus_audit_w18_6p3_fueter_and_r11_check.py#L1080-L1546) |
-| `ledger` | 30 | 0.00 | 63 + 17 + 49 rows; tally; the QUALIFIED set; Gate C rows; lists; the quoted SHA-256 and selftest count | [L1550–L1582](../checks/opus_audit_w18_6p3_fueter_and_r11_check.py#L1550-L1582) |
-| `deliverables` | 30 | 0.01 | Privacy scan of verifier, report and entry; the entry cites both files | [L1585–L1599](../checks/opus_audit_w18_6p3_fueter_and_r11_check.py#L1585-L1599) |
+| `custody` | 60 | 0.15 | SHA-256 and sizes of 6 inputs; pinned blobs; untracked-at-pin files; pinned ledger rows 16–21; three Astra ancestors; unchanged inputs at HEAD; drift | *L409–L437* *(private checker, omitted from this export)* |
+| `archive` | 30 | 0.02 | 41 members read in memory; 7,424 lines; 108 line guards; no `BoundedPencilSections`, no Axiom D | *L440–L465* *(private checker, omitted from this export)* |
+| `abc` | 120 | 0.97 | Relative ⇒ Fields; constants; Legendre map; ray class degrees and discriminants; h(j) budget; $\lvert j_D\rvert$; class numbers; $L'$; small $D$; Kronecker limit formula; obstruction; zero sums | *L469–L655* *(private checker, omitted from this export)* |
+| `bridge` | 120 | 0.17 | Serre thresholds; $\mathrm{GL}_2/\mathrm{SL}_2$ brute force; CM curve; $E_J$, Legendre, Tate; Ackermann; Shafarevich counts; $N_2$; class-field count; EV; $y^2=x^3-2$ | *L659–L848* *(private checker, omitted from this export)* |
+| `polyvalues` | 60 | 0.03 | Degree-two collisions; Schur–Hensel; Pell and shear; norm form; `termsConst` trace; Xiao; coprime covers | *L852–L952* *(private checker, omitted from this export)* |
+| `nointpairing` | 60 | 0.01 | Two-place collision; real quadratic units; inert parity; Horn register 29 → 28, 24 → 23; f34eafd census | *L956–L1069* *(private checker, omitted from this export)* |
+| `r11` | 120 | 0.23 | R11-01 to R11-49 | *L1080–L1546* *(private checker, omitted from this export)* |
+| `ledger` | 30 | 0.00 | 63 + 17 + 49 rows; tally; the QUALIFIED set; Gate C rows; lists; the quoted SHA-256 and selftest count | *L1550–L1582* *(private checker, omitted from this export)* |
+| `deliverables` | 30 | 0.01 | Privacy scan of verifier, report and entry; the entry cites both files | *L1585–L1599* *(private checker, omitted from this export)* |
 
 ## 9. Reproduction
 
-[read] From the repository root:
+Original run (private inputs)
 
 ```
-uv run --offline --with sympy python3 -B attacks/checks/opus_audit_w18_6p3_fueter_and_r11_check.py
-uv run --offline --with sympy python3 -B attacks/checks/opus_audit_w18_6p3_fueter_and_r11_check.py --selftest
-uv run --offline --with sympy python3 -B attacks/checks/opus_audit_w18_6p3_fueter_and_r11_check.py --final --json
+# The checker requires private inputs and is omitted from this export.
+
+
 ```
 
-The verifier writes nothing. `--final` requires all three deliverables, and `--stage NAME` runs selected stages. The whole run takes about 1.60 s, so it keeps no checkpoint. The stage table is [`STAGES`](../checks/opus_audit_w18_6p3_fueter_and_r11_check.py#L1602-L1616), and the mutation controls are in [`mutations()`](../checks/opus_audit_w18_6p3_fueter_and_r11_check.py#L1633-L1700).
+The verifier writes nothing. `--final` requires all three deliverables, and `--stage NAME` runs selected stages. The whole run takes about 1.60 s, so it keeps no checkpoint. The stage table is *`STAGES`* *(private checker, omitted from this export)*, and the mutation controls are in *`mutations()`* *(private checker, omitted from this export)*.

@@ -1,7 +1,7 @@
 # Opus 5.5 cross-family Dual-List Audit: W19-6P3 against the blind twin, Frontier 15 (`9e966fe`), and Sol's Wave 20 deductions (`290a9ee`, `030196b` §1)
 
 Pinned at `89f29cc56a6f0e41d9aada3ee510d0e0fd7bb68d`. This is the second-family (Opus 5.5) audit of three blocks:
-1. the W19-6P3 web response, adjudicated head to head against the blind twin [`cc78e1d`](../wave-19/astra_w19_blind_twin_w19_6p3_benchmark.md);
+1. the W19-6P3 web response, adjudicated head to head against the blind twin *`cc78e1d`* *(private archive)*;
 2. Frontier 15 [`9e966fe`](../wave-19/astra_w19_frontier15_mordell_langsilverman_and_d2.md) §1–§4;
 3. Sol's Wave 20 deductions in [`290a9ee`](astra63_w20_spar2_sf_n53130_refutation_and_tradeoff.md) and the §1 jet certificate of [`030196b`](astra63_w20_artin_joint_zeros_zeta_vs_l5.md).
 
@@ -9,7 +9,7 @@ Every recomputable number was recomputed with code written for this audit; no As
 
 | Block | Scope | Claims | VERIFIED | QUALIFIED | REFUTED |
 |---|---|---:|---:|---:|---:|
-| 1 | W19-6P3 against the blind twin [`cc78e1d`](../wave-19/astra_w19_blind_twin_w19_6p3_benchmark.md), Parts I–IV | 42 | 33 | 9 | 0 |
+| 1 | W19-6P3 against the blind twin *`cc78e1d`* *(private archive)*, Parts I–IV | 42 | 33 | 9 | 0 |
 | 2 | Frontier 15 [`9e966fe`](../wave-19/astra_w19_frontier15_mordell_langsilverman_and_d2.md) §1–§4 | 31 | 21 | 10 | 0 |
 | 3 | Sol's Wave 20 deductions in [`290a9ee`](astra63_w20_spar2_sf_n53130_refutation_and_tradeoff.md) and the [`030196b`](astra63_w20_artin_joint_zeros_zeta_vs_l5.md) §1 certificate | 29 | 27 | 2 | 0 |
 | **Total** | | **102** | **81** | **21** | **0** |
@@ -39,7 +39,7 @@ Each QUALIFIED verdict names the input that this audit did not re-derive. These 
 
 [computed] Checks of the pinned inputs:
 - **Archive TAR.** `attacks/wave-15r/statements_only.tar` has 346,624 B and SHA-256 `fc095790…94a8`. It is an untracked data file. All 41 `.lean` members are byte-equal to `statements_only/statements_only/*.lean` at the pin.
-- **The 6P3 response.** It is untracked. It is bound by SHA-256 `3fbcb8c4…507f` (32,703 B), checked in the working tree. The session-scoped copy under `private-response-archive/6b1ca0ee-…/` is byte-equal, and the session ledger's digest entry agrees; the ledger is digest-checked only, never quoted. The prompt is tracked ([`d2579b5`](../wave-19/web_ui_prompts/prompt_w19_6p3.md)).
+- **The 6P3 response.** It is untracked. It is bound by SHA-256 `3fbcb8c4…507f` (32,703 B), checked in the working tree. The session-scoped copy under `private-response-archive/6b1ca0ee-…/` is byte-equal, and the session ledger's digest entry agrees; the ledger is digest-checked only, never quoted. The prompt is tracked (*`d2579b5`* *(private archive)*).
 - **Tracked inputs.** The twin, Frontier 15 and its checker, the `290a9ee` report and checker, the `030196b` report and the prior audit each have the briefed SHA-256 at the pin and in the working tree. Their first-add commits are `cc78e1d`, `9e966fe`, `290a9ee`, `030196b` and `89f29cc`.
 - **HEAD drift.** HEAD moved during this audit to `1280ea4`, 15 commits past the pin, with 112 files changed. None of them is an audited input.
 
@@ -80,9 +80,9 @@ The sum is direct because Ω_{F(B)/K} = (F(B) ⊗ Ω_{F/K}) ⊕ ⊕F(B)dt_i. Λ�
 
 *Matching the sup and the inf.* For each (L′, w′), the upper bound gives sup_{W′} ≤ sup_O, and the good extension gives sup_{W′} ≥ sup_O. The infima over (L′, w′) then agree term by term. The cofinality condition passes to W because v(N(w)) and the value group are unchanged. Hence α_K(X × B, ω ∧ η) = α_K(X, ω).
 
-**Adjudication.** The arbitrary-rank claim does **not** overreach. The divisorial-DVR transfer is the special case where O is discrete of rank one and W is the divisorial valuation of the special fibre. 6P3 writes (a) and the descent explicitly. It compresses (b) into "relative étale coordinates give the same value group" and leaves (c) and (d) implicit. The twin supplies the Gauss-polynomial and étale details but uses a determinant expansion for the descent ([BT L126](../wave-19/astra_w19_blind_twin_w19_6p3_benchmark.md#L126-L126)). Neither proof needs a uniformizer.
+**Adjudication.** The arbitrary-rank claim does **not** overreach. The divisorial-DVR transfer is the special case where O is discrete of rank one and W is the divisorial valuation of the special fibre. 6P3 writes (a) and the descent explicitly. It compresses (b) into "relative étale coordinates give the same value group" and leaves (c) and (d) implicit. The twin supplies the Gauss-polynomial and étale details but uses a determinant expansion for the descent (*BT L126* *(private archive)*). Neither proof needs a uniformizer.
 
-[derived] **Consequences.** (A × B)^d = A^d × B^d with B^d good, and s(B) = 0 in Néron units. So α_K((A × B)^d) = α_K(A^d) and δ_d(A × B_good) = δ_d(A) for every d (*L547–L560* *(private archive)*). Hence d₀(E₁ × E_good) = d₀(E₁) = 6. The value 6 is the W17-certified onset of E₁: 6P3 uses it without an equation (*L567* *(private archive)*). The twin names E₁: y² = x³ − x and prints the profile 7/8, 5/4, 27/16, 17/8, 41/16, then d/2 ([BT L128–L135](../wave-19/astra_w19_blind_twin_w19_6p3_benchmark.md#L128-L135)). The verifier recomputes the defects 3/8, 1/4, 3/16, 1/8, 1/16, 0 and the onset 6 from that profile. The elliptic divisor values were audited earlier as inherited ([prior B1-26](../wave-19/opus55_audit_w19_post04bcf62_five_commits.md#L193-L193)). Δ(y² + y = x³) = −27 is recomputed from the Tate invariants.
+[derived] **Consequences.** (A × B)^d = A^d × B^d with B^d good, and s(B) = 0 in Néron units. So α_K((A × B)^d) = α_K(A^d) and δ_d(A × B_good) = δ_d(A) for every d (*L547–L560* *(private archive)*). Hence d₀(E₁ × E_good) = d₀(E₁) = 6. The value 6 is the W17-certified onset of E₁: 6P3 uses it without an equation (*L567* *(private archive)*). The twin names E₁: y² = x³ − x and prints the profile 7/8, 5/4, 27/16, 17/8, 41/16, then d/2 (*BT L128–L135* *(private archive)*). The verifier recomputes the defects 3/8, 1/4, 3/16, 1/8, 1/16, 0 and the onset 6 from that profile. The elliptic divisor values were audited earlier as inherited ([prior B1-26](../wave-19/opus55_audit_w19_post04bcf62_five_commits.md#L193-L193)). Δ(y² + y = x³) = −27 is recomputed from the Tate invariants.
 
 ### 1.2 Part I (formal Artin poles at a simple zeta zero): VERIFIED, with one label nit
 
@@ -105,7 +105,7 @@ Head to head:
 - **Annihilator.** p_g(a_ℓ(f)) is a nonzero integer, because a_ℓ(f) ∈ ℤ is not a conjugate of a_ℓ(g). Its absolute value is at most (4√B)^{deg} by Deligne.
 - **Congruence ideal.** The product annihilates the complement, so it lies in Ann(ker λ_f). Its eigenvalue at f is therefore a multiple of r_new.
 
-In the same-sign refinement, a_p(g) = ±1 at squarefree level. So A_f = ∏(1 + ε_pU_p) with ε_p = a_p(f) has eigenvalue 2^w on f and 0 on sign-different forms, and r_new ∣ 2^w when d_same = 1 (*L334–L354* *(private archive)*). The prompt stipulates squarefree N = rad(abc) with 32 ∣ abc ([prompt L16](../wave-19/web_ui_prompts/prompt_w19_6p3.md#L16-L16)), so the squarefree hypothesis and 2 ∣ N always hold. Hence the Sel₂ ambient (ℚ(S, 2))² has dimension 2(ω(N) + 1) as printed.
+In the same-sign refinement, a_p(g) = ±1 at squarefree level. So A_f = ∏(1 + ε_pU_p) with ε_p = a_p(f) has eigenvalue 2^w on f and 0 on sign-different forms, and r_new ∣ 2^w when d_same = 1 (*L334–L354* *(private archive)*). The prompt stipulates squarefree N = rad(abc) with 32 ∣ abc (*prompt L16* *(private archive)*), so the squarefree hypothesis and 2 ∣ N always hold. Hence the Sel₂ ambient (ℚ(S, 2))² has dimension 2(ω(N) + 1) as printed.
 
 [computed] The two countermodels are exact:
 - **T_t.** Pairing determinant −1, residual algebra 𝔽₂[X]/X² and I/I² ≅ ℤ/2^t, for t ≤ 11.
@@ -113,7 +113,7 @@ In the same-sign refinement, a_p(g) = ±1 at squarefree level. So A_f = ∏(1 + 
 
 ‖dx/2y‖² ≥ 5π/(96c) follows from the substitution x = cu and the bound 3·4·4 = 48 on the annulus 2 ≤ |u| ≤ 3.
 
-The remaining inputs are stipulated or cited: the bridge m_f = N L(1, Sym²f) e^{2h_F}/2π, the Manin constant, 2h_F ≤ log c + O(1) with the 163 isogeny bound, and Pastén. They stay QUALIFIED. The envelope log m_f ≪ N^{1/3}(log N)³ follows from them and Stewart–Yu. It matches the twin's independent period-shape derivation ([BT L94–L112](../wave-19/astra_w19_blind_twin_w19_6p3_benchmark.md#L94-L112)).
+The remaining inputs are stipulated or cited: the bridge m_f = N L(1, Sym²f) e^{2h_F}/2π, the Manin constant, 2h_F ≤ log c + O(1) with the 163 isogeny bound, and Pastén. They stay QUALIFIED. The envelope log m_f ≪ N^{1/3}(log N)³ follows from them and Stewart–Yu. It matches the twin's independent period-shape derivation (*BT L94–L112* *(private archive)*).
 
 ### 1.4 Part IV (sharing inventory): census VERIFIED, final gate QUALIFIED
 
@@ -278,7 +278,7 @@ D(m, p, w) = min{m, p, w + ⌊p/2⌋} is exact on a 7 × 9 × 7 box, with the wi
 | B1-06 | Principal-system criterion; 31 and 511 systems (*L154–L176* *(private archive)*) | Proof checked; exact LP implementation agrees with Hadeler on 382 matrices | VERIFIED |
 | B1-07 | B_H generated by P Ind λ (λ ≠ 1, dim 1); rational membership gives entire continuation (*L182–L195* *(private archive)*) | Ind λ has no trivial constituent; clearing denominators and meromorphy | VERIFIED |
 | B1-08 | Cone table 59/8/5/6, 156/24/11/13, 76/20/10/12 (*L197–L201* *(private archive)*) | Subgroups, rows, extreme rays and facets recomputed | VERIFIED |
-| B1-09 | 12 SL₂(5) facets do not replace the certified 11 of an earlier system (*L203* *(private archive)*) | 12 verified for B_H; the 11-facet system's generators are not supplied ([prompt L13](../wave-19/web_ui_prompts/prompt_w19_6p3.md#L13-L13)) | QUALIFIED |
+| B1-09 | 12 SL₂(5) facets do not replace the certified 11 of an earlier system (*L203* *(private archive)*) | 12 verified for B_H; the 11-facet system's generators are not supplied (*prompt L13* *(private archive)*) | QUALIFIED |
 | B1-10 | Explicit A₅, S₅ and SL₂(5) inequalities cut out the self-square preimages (*L205–L252* *(private archive)*) | Printed normals equal the computed facets | VERIFIED |
 | B1-11 | Anti-circularity; witnesses; violations by −2t; P(3a²) = 3a + 5 ∉ B_H (*L256–L288* *(private archive)*) | Only negative fusion entries join 1 to the pole; violations for t ≤ 6 | VERIFIED |
 | B1-12 | `decide_orders.py` and package-printed coefficients and facet matrices (*L178* *(private archive)*, *L213* *(private archive)*) | Not in custody; the procedure itself is B1-06 | QUALIFIED |
@@ -290,7 +290,7 @@ D(m, p, w) = min{m, p, w + ⌊p/2⌋} is exact on a 7 × 9 × 7 box, with the wi
 | B1-18 | Bridge m_f = N L(1, Sym²f) e^{2h_F(O)}/2π with c_f = 1 (*L408–L414* *(private archive)*) | Stipulated by the prompt; Manin constant cited | QUALIFIED |
 | B1-19 | ‖dx/2y‖² ≥ 5π/(96c) (*L416–L429* *(private archive)*) | x = cu, area 5π, bound 48 checked on 4000 samples | VERIFIED |
 | B1-20 | 2h_F(O) ≤ log c + O(1); a least rational isogeny has degree ≤ 163 (*L431–L435* *(private archive)*) | Cited | QUALIFIED |
-| B1-21 | log m_f ≤ log c + (1 + ε)log N + C_ε; log m_f ≪ N^{1/3}(log N)³ (*L437–L454* *(private archive)*) | Correct implication from B1-18, B1-20 and Stewart–Yu; equals the twin's [BT L107–L112](../wave-19/astra_w19_blind_twin_w19_6p3_benchmark.md#L107-L112) | VERIFIED |
+| B1-21 | log m_f ≤ log c + (1 + ε)log N + C_ε; log m_f ≪ N^{1/3}(log N)³ (*L437–L454* *(private archive)*) | Correct implication from B1-18, B1-20 and Stewart–Yu; equals the twin's *BT L107–L112* *(private archive)* | VERIFIED |
 | B1-22 | Pastén's two estimates (*L456–L468* *(private archive)*) | Cited | QUALIFIED |
 | B1-23 | Squarefree conductor: congruence number = modular degree; new ideal divides full (*L470* *(private archive)*) | Agashe–Ribet–Stein; the full complement contains the new one | VERIFIED |
 | B1-24 | Gap N^{1/3}(log N)² to the (2 + ε)log N target (*L472–L480* *(private archive)*) | Exponent arithmetic | VERIFIED |
@@ -307,7 +307,7 @@ D(m, p, w) = min{m, p, w + ⌊p/2⌋} is exact on a 7 × 9 × 7 box, with the wi
 | B1-35 | Six named predicates are single-file (*L652* *(private archive)*) | Declared and used in one file each | VERIFIED |
 | B1-36 | `VojtaBothDegrees` ⇒ qualitative rational ABC with slope 1 + 1/(n + 1) (*L658–L685* *(private archive)*) | Hypotheses on ℙ¹; heights; truncated counting = log rad on random triples | VERIFIED |
 | B1-37 | Artin ⇒ both literal Dedekind conjuncts (*L689–L716* *(private archive)*) | W multiplicities ≥ 0, trivial 0, over every subgroup pair of three groups | VERIFIED |
-| B1-38 | A foundational minimum needs an admissible principle language (*L720–L729* *(private archive)*) | Conjunction packaging; agrees with [BT L215](../wave-19/astra_w19_blind_twin_w19_6p3_benchmark.md#L215-L215) | VERIFIED |
+| B1-38 | A foundational minimum needs an admissible principle language (*L720–L729* *(private archive)*) | Conjunction packaging; agrees with *BT L215* *(private archive)* | VERIFIED |
 | B1-39 | K_qual = 22 and K_exact = 28 remain register-relative values (*L731–L735* *(private archive)*) | Supplied by the prompt; 21/28 in the twin and Frontier 15 | QUALIFIED |
 | B1-40 | Missing bridges; 12/11 does not reach 3/2 (*L737–L748* *(private archive)*) | 12/11 < 3/2 ≤ 2 − 1/(n + 1) | VERIFIED |
 | B1-41 | Final gate: 85 payload files, nine controls, archive `d845d182…` (*L814–L823* *(private archive)*) | Not in custody; six session-local links; digest absent at the pin | QUALIFIED |
@@ -317,10 +317,10 @@ D(m, p, w) = min{m, p, w + ⌊p/2⌋} is exact on a 7 × 9 × 7 box, with the wi
 
 | Part | W19-6P3 | Blind twin `cc78e1d` | Adjudication |
 |---|---|---|---|
-| I | Closed-form families for every m, k ≥ 1; decision procedure; explicit inequalities for three groups (*L77–L252* *(private archive)*) | Sharp minimal compensation 2 (A₅ 3a) and 1 (SL₂(5) 2a), rising to 2 with Sym^j ([BT L33–L52](../wave-19/astra_w19_blind_twin_w19_6p3_benchmark.md#L33-L52)) | Agree. The twin is sharper; 6P3's A₅ vector equals the twin's at m = 1 and its SL₂(5) vector adds k·6_s |
-| II | Same Sturm and same-sign construction; T_t and ℤ⁵ countermodels; Stewart–Yu envelope (*L296–L504* *(private archive)*) | Same construction; E¹² period-shape formula log m_f = log c + log N − log(1 + log(c/min)) + O(log log 3N) ([BT L66–L114](../wave-19/astra_w19_blind_twin_w19_6p3_benchmark.md#L66-L114)) | Agree on N^{1/3}(log N)³. The twin is sharper on the period shape; 6P3 adds two exact countermodels |
-| III | Invariance with an explicit decomposition and the descent IW ∩ F = I; d₀ = 6 with the supplied E₁; 428 (*L510–L618* *(private archive)*) | Invariance with Gauss/étale details; explicit E₁ profile; J₃ onset 4; order-32 onset 33; 229 ([BT L120–L185](../wave-19/astra_w19_blind_twin_w19_6p3_benchmark.md#L120-L185)) | Both invariance proofs are sound at arbitrary rank (§1.1). The twin is stronger overall |
-| IV | Census; Vojta ⇒ ABC and Artin ⇒ Dedekind written in full; K_qual 22 (*L622–L748* *(private archive)*) | Census with FQN; register 21/28 with closures ([BT L189–L215](../wave-19/astra_w19_blind_twin_w19_6p3_benchmark.md#L189-L215)) | No conflicting count. The twin is stronger (21); the 6P3 arrows are verified and complementary |
+| I | Closed-form families for every m, k ≥ 1; decision procedure; explicit inequalities for three groups (*L77–L252* *(private archive)*) | Sharp minimal compensation 2 (A₅ 3a) and 1 (SL₂(5) 2a), rising to 2 with Sym^j (*BT L33–L52* *(private archive)*) | Agree. The twin is sharper; 6P3's A₅ vector equals the twin's at m = 1 and its SL₂(5) vector adds k·6_s |
+| II | Same Sturm and same-sign construction; T_t and ℤ⁵ countermodels; Stewart–Yu envelope (*L296–L504* *(private archive)*) | Same construction; E¹² period-shape formula log m_f = log c + log N − log(1 + log(c/min)) + O(log log 3N) (*BT L66–L114* *(private archive)*) | Agree on N^{1/3}(log N)³. The twin is sharper on the period shape; 6P3 adds two exact countermodels |
+| III | Invariance with an explicit decomposition and the descent IW ∩ F = I; d₀ = 6 with the supplied E₁; 428 (*L510–L618* *(private archive)*) | Invariance with Gauss/étale details; explicit E₁ profile; J₃ onset 4; order-32 onset 33; 229 (*BT L120–L185* *(private archive)*) | Both invariance proofs are sound at arbitrary rank (§1.1). The twin is stronger overall |
+| IV | Census; Vojta ⇒ ABC and Artin ⇒ Dedekind written in full; K_qual 22 (*L622–L748* *(private archive)*) | Census with FQN; register 21/28 with closures (*BT L189–L215* *(private archive)*) | No conflicting count. The twin is stronger (21); the 6P3 arrows are verified and complementary |
 
 ## 4. Block 2 ledger: Frontier 15, `9e966fe` (31 claims)
 
@@ -437,27 +437,27 @@ D(m, p, w) = min{m, p, w + ⌊p/2⌋} is exact on a 7 × 9 × 7 box, with the wi
 
 | Stage | Measured (s) | Checks | Code |
 |---|---:|---|---|
-| `custody` | 0.5 | 8 pinned inputs and working copies; untracked 6P3 digest, its session copy and ledger digest; TAR size, SHA-256 and 41 members against the pin; drift touches no audited input | [L30–L57](../checks/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee_check.py#L30-L57), [L135–L169](../checks/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee_check.py#L135-L169) |
-| `census` | 0.0 | Own declaration census (1,162 / 184 / 188 / 189 / 208 / 0 FQN / 41 sorry / 7,424 lines); 40 6P3 and 24 F15 anchors; four F15 near misses; six single-file predicates | [L175–L370](../checks/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee_check.py#L175-L370) |
-| `block1_I` | 0.5 | Character tables, subgroups 59/156/76, rows, rays, facets; printed inequalities; symbolic family certificates; 31/511 systems; minors −2/−8; label convention; witnesses; Hadeler cross-check | [L377–L875](../checks/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee_check.py#L377-L875) |
-| `block1_II` | 0.1 | Sturm B; v₂ corollary; A_f eigenvalues; T_t; Sel₂ ambient; ℤ⁴ and ℤ⁵ valuations; 5π/(96c); envelope exponents | [L882–L955](../checks/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee_check.py#L882-L955) |
-| `block1_III` | 0.0 | Δ = −27; twin E₁ × B profile and d₀ = 6; countermodels; literal `normalizedLogAbs`/`finLogNorm`; rank-two Gauss lemma | [L962–L1049](../checks/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee_check.py#L962-L1049) |
-| `block1_IV` | 0.3 | `VojtaBothDegrees` hypotheses; ABC slope; log rad; W multiplicities over all subgroup pairs; Dedekind literals; K_qual 22/21; 12/11; final gate not in custody | [L1056–L1108](../checks/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee_check.py#L1056-L1108) |
-| `block2` | 0.2 | Belyi margin, 17, 360, b(N); genus-four family and `SlopeOneExplicit`; `ForHeights` order; m·[E:F]·(U+4s); Lang–Silverman literals and inequalities; elliptic identities; ring computations; Kummer levels; W census; 720/1440/2880 | [L1114–L1495](../checks/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee_check.py#L1114-L1495) |
-| `block3_frey` | 7.2 | Level table; 15 rows against the allowlist; signed models; S₀ by exact Legendre sums; L₀, L₁, counts; ID 21 arithmetic, area/J₀, exponents | [L1501–L1515](../checks/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee_check.py#L1501-L1515), [L1539–L1625](../checks/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee_check.py#L1539-L1625), [L1723–L1815](../checks/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee_check.py#L1723-L1815) |
-| `block3_analytic` | 8.5 | Trade-off boundary; 60 dual-distance instances; Stewart–Tijdeman k = 3..5; §6.2 top row, Bézout, Fricke height, slash factor, cusp maxima, Schwarz and absorption constants, divisor sums | [L1526–L1536](../checks/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee_check.py#L1526-L1536), [L1628–L1720](../checks/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee_check.py#L1628-L1720), [L1818–L1910](../checks/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee_check.py#L1818-L1910) |
-| `block3_sol` | 0.0 | 17 raw rows; 13,016 cone points; triplet, base-zero and quotient tests; D(m, p, w) with witnesses; converse failures | [L1516–L1523](../checks/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee_check.py#L1516-L1523), [L1913–L1975](../checks/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee_check.py#L1913-L1975) |
-| `gp` | 33.2 | PARI/GP: conductors, min `ellmoddegree` over `ellisomat` = m_f, S₀ and S₁ for 15 rows; ID 21 first-M cutoffs | [L1981–L2045](../checks/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee_check.py#L1981-L2045) |
-| `privacy` | 0.0 | 0 hits in the verifier, this report and the inbox entry once published | [L2051–L2074](../checks/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee_check.py#L2051-L2074) |
-| `ledger` | 0.0 | Ledger IDs contiguous; header table equals the tallies; total row; the report quotes the verifier SHA-256 | [L2077–L2103](../checks/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee_check.py#L2077-L2103) |
-| `selftest` | 3.9 | 33 mutation controls, each rejected | [L2106–L2170](../checks/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee_check.py#L2106-L2170) |
+| `custody` | 0.5 | 8 pinned inputs and working copies; untracked 6P3 digest, its session copy and ledger digest; TAR size, SHA-256 and 41 members against the pin; drift touches no audited input | *L30–L57* *(private checker, omitted from this export)*, *L135–L169* *(private checker, omitted from this export)* |
+| `census` | 0.0 | Own declaration census (1,162 / 184 / 188 / 189 / 208 / 0 FQN / 41 sorry / 7,424 lines); 40 6P3 and 24 F15 anchors; four F15 near misses; six single-file predicates | *L175–L370* *(private checker, omitted from this export)* |
+| `block1_I` | 0.5 | Character tables, subgroups 59/156/76, rows, rays, facets; printed inequalities; symbolic family certificates; 31/511 systems; minors −2/−8; label convention; witnesses; Hadeler cross-check | *L377–L875* *(private checker, omitted from this export)* |
+| `block1_II` | 0.1 | Sturm B; v₂ corollary; A_f eigenvalues; T_t; Sel₂ ambient; ℤ⁴ and ℤ⁵ valuations; 5π/(96c); envelope exponents | *L882–L955* *(private checker, omitted from this export)* |
+| `block1_III` | 0.0 | Δ = −27; twin E₁ × B profile and d₀ = 6; countermodels; literal `normalizedLogAbs`/`finLogNorm`; rank-two Gauss lemma | *L962–L1049* *(private checker, omitted from this export)* |
+| `block1_IV` | 0.3 | `VojtaBothDegrees` hypotheses; ABC slope; log rad; W multiplicities over all subgroup pairs; Dedekind literals; K_qual 22/21; 12/11; final gate not in custody | *L1056–L1108* *(private checker, omitted from this export)* |
+| `block2` | 0.2 | Belyi margin, 17, 360, b(N); genus-four family and `SlopeOneExplicit`; `ForHeights` order; m·[E:F]·(U+4s); Lang–Silverman literals and inequalities; elliptic identities; ring computations; Kummer levels; W census; 720/1440/2880 | *L1114–L1495* *(private checker, omitted from this export)* |
+| `block3_frey` | 7.2 | Level table; 15 rows against the allowlist; signed models; S₀ by exact Legendre sums; L₀, L₁, counts; ID 21 arithmetic, area/J₀, exponents | *L1501–L1515* *(private checker, omitted from this export)*, *L1539–L1625* *(private checker, omitted from this export)*, *L1723–L1815* *(private checker, omitted from this export)* |
+| `block3_analytic` | 8.5 | Trade-off boundary; 60 dual-distance instances; Stewart–Tijdeman k = 3..5; §6.2 top row, Bézout, Fricke height, slash factor, cusp maxima, Schwarz and absorption constants, divisor sums | *L1526–L1536* *(private checker, omitted from this export)*, *L1628–L1720* *(private checker, omitted from this export)*, *L1818–L1910* *(private checker, omitted from this export)* |
+| `block3_sol` | 0.0 | 17 raw rows; 13,016 cone points; triplet, base-zero and quotient tests; D(m, p, w) with witnesses; converse failures | *L1516–L1523* *(private checker, omitted from this export)*, *L1913–L1975* *(private checker, omitted from this export)* |
+| `gp` | 33.2 | PARI/GP: conductors, min `ellmoddegree` over `ellisomat` = m_f, S₀ and S₁ for 15 rows; ID 21 first-M cutoffs | *L1981–L2045* *(private checker, omitted from this export)* |
+| `privacy` | 0.0 | 0 hits in the verifier, this report and the inbox entry once published | *L2051–L2074* *(private checker, omitted from this export)* |
+| `ledger` | 0.0 | Ledger IDs contiguous; header table equals the tallies; total row; the report quotes the verifier SHA-256 | *L2077–L2103* *(private checker, omitted from this export)* |
+| `selftest` | 3.9 | 33 mutation controls, each rejected | *L2106–L2170* *(private checker, omitted from this export)* |
 
 ## 10. Reproduction and deliverables
 
-[read] From the repository root:
+Original run (private inputs)
 
 ```
-uv run --offline --with sympy python3 -B attacks/checks/opus55_audit_w19_6p3_9e966fe_sol_and_290a9ee_check.py --selftest
+# The checker requires private inputs and is omitted from this export.
 ```
 
 Add `--gp PATH` with a PARI/GP binary for the conductor, modular-degree and Fourier-sum cross-check (about 35 s). Without `--gp` the run takes about 20 s. Verifier SHA-256: `171608958d4315df1b85f51dc601c289e590a135f12151b97833c7c425f5a463`.

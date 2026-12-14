@@ -14,12 +14,12 @@ The question governing a threshold in this report is whether the bound has the *
 
 **Execution.** Four parallel research assignments completed. The execution records for each identify the requested model and the reasoning setting shown here. The independent Seat 12 audit compares Astra with Carbon. The R15 recheck is an independent calculation within the same model family. Two calculations in this package by the same family do not constitute cross-family review.
 
-| Lane | Executed model | reasoningEffort | Inputs and evidence |
-|---|---|---|---|
-| C2R3-1 | gpt-6.3-astra | max | V and W, the literal thresholds and Seat 11. 214,391 finite checks including seven custody checks. |
-| C2R3-2 | gpt-6.3-astra | max | Seat 12 §§1–3. Seven completed control logs including the PARI/GP pair and ideal-class calculations. 23 files in the evidence manifest. |
-| C2R3-3 | gpt-6.3-astra | max | Brox and R15. The evidence manifest covers 55 files. 224 frozen endpoint tests, 311 updates, 146,960 additional determinants. |
-| C2R3-4 | gpt-6.3-astra | max | Skolem and four modules. 30,347 finite or lexical assertions and 325 rejected controls including a syntax error. |
+| Lane | Inputs and evidence |
+|---|---|
+| C2R3-1 | V and W, the literal thresholds and Seat 11. 214,391 finite checks including seven custody checks. |
+| C2R3-2 | Seat 12 §§1–3. Seven completed control logs including the PARI/GP pair and ideal-class calculations. 23 files in the evidence manifest. |
+| C2R3-3 | Brox and R15. The evidence manifest covers 55 files. 224 frozen endpoint tests, 311 updates, 146,960 additional determinants. |
+| C2R3-4 | Skolem and four modules. 30,347 finite or lexical assertions and 325 rejected controls including a syntax error. |
 
 **[theorem | independent_audit | finite_test] EXACT-COMPUTED.** The integrated checker verifies the 41 source members, 106 frozen files, two manuscript objects, 21 additional pins and 24 literal clause guards. The standalone Lean 4.34.1 parser accepts the four exact payloads with the indicated syntax declarations and rejects the malformed control. The combined replay rejects **743/743** changed inputs or assertions. Of these, 324 are embedded interface and arithmetic controls from lane 4, one is the parser negative, 84 are binary controls, 241 concern the Gaussian calculation, 16 remove a digit of precision, 54 concern restrictions and ranks, one switches the quartic field, eight change the generator list, three drop local or tail hypotheses and one restores the false slack at zero 14. Ten further controls cover the cubic gluing, loss of coprimality and omitted exceptional powers. Some tests share inputs across runs. The four lane totals above are separate evidence and are never added to this total. §2.11 gives the command and the limits of reproduction.
 
@@ -1026,7 +1026,7 @@ For EffectiveFaltings an Ackermann intercept can absorb an elementary dependence
 
 #### `ROW09.md` · Row 09 corrected proofs and cap accounting
 
-C2R3-2 · gpt-6.3-astra · max · ba5db2dd082e77ee164040b10cbdc98235fe98fb
+C2R3-2 · same-family AI · ba5db2dd082e77ee164040b10cbdc98235fe98fb
 
 Line references S refer to attacks/wave-20/carbon_w20_ultrab_seat12_erh_classgroups_fable_r2_and_ls_g2.md. C refers to statements_only/statements_only/ClassGroupsAndFields.lean.
 
@@ -1162,7 +1162,7 @@ For a positive mixed-splitting witness take \(a^4=2,\ K=\mathbf Q(a)\), imprimit
 
 #### `HELLING.md` · Helling, the cone lemma and the finite checks
 
-C2R3-2 · gpt-6.3-astra · max · ba5db2dd082e77ee164040b10cbdc98235fe98fb
+C2R3-2 · same-family AI · ba5db2dd082e77ee164040b10cbdc98235fe98fb
 
 S = attacks/wave-20/carbon_w20_ultrab_seat12_erh_classgroups_fable_r2_and_ls_g2.md. F = attacks/wave-20/fable52_w20_discovery_r2_ks_krichever_frey64.md at the same pin. The unmodified F references of interest are **20–29,67–75,81–101,105–115**, not the line numbers in S:45–51. V = attacks/checks/carbon_w20_ultrab_seat12_erh_classgroups_fable_r2_and_ls_g2_check.py.
 
@@ -1234,7 +1234,7 @@ Substitute for Q and multiply by w. In degree \(6-k\) the coefficient of the unk
 
 #### `ROW25.md` · Row 25 · local torsion, orbifolds, Kummer descent and the literal quantifiers
 
-C2R3-2 · gpt-6.3-astra · max · ba5db2dd082e77ee164040b10cbdc98235fe98fb
+C2R3-2 · same-family AI · ba5db2dd082e77ee164040b10cbdc98235fe98fb
 
 S = attacks/wave-20/carbon_w20_ultrab_seat12_erh_classgroups_fable_r2_and_ls_g2.md. LS = statements_only/statements_only/LangSilvermanConjecture.lean. Write \(D=[K:\mathbf Q]\), \(d_K=D^{-1}\log|\Delta_K|\), and \(\mathcal D\) for a quaternion discriminant. Geometric QM means an actual unital action of an order in an indefinite **division** quaternion algebra. The coarse curve need not carry a universal abelian surface. Statements about K-points on a surface concern actual K-descents.
 
@@ -1340,7 +1340,7 @@ The old verifier attacks/checks/carbon_w20_ultrab_seat12_erh_classgroups_fable_r
 
 #### `PAIR.md` · Fixed-discriminant pair orbits and a Vojta product bound
 
-C2R3-2 · gpt-6.3-astra · max · ba5db2dd082e77ee164040b10cbdc98235fe98fb
+C2R3-2 · same-family AI · ba5db2dd082e77ee164040b10cbdc98235fe98fb
 
 **New paper implication, unchecked.** The argument gives an effective free constant for a power strictly better than one half. It does not certify the printed numerical cap. It needs neither the Dedekind grant nor an average over discriminants. The only nonclassical grant in this section is [trusted_external_import | openai/math@0a7d702b | OAI.NumberTheory.EffectiveVojta.Solvers.prescribed_correct], here called EV0. See trusted_imports/openai_math_0a7d702b/ComparatorChallenges/EffectiveVojta.lean:350–352,408–419,635–680,822–835,887–938,954–1026,1048–1053. The ordinary bounded-degree truncated inequality suffices without effectivity. We use the statement only.
 
@@ -1488,7 +1488,7 @@ All three determinant cubics are isomorphic to R, the quartic and cubic discrimi
 
 #### `QM_PUSH.md` · Escaping the diagonal on compact QM curves
 
-C2R3-2 · gpt-6.3-astra · max · ba5db2dd082e77ee164040b10cbdc98235fe98fb
+C2R3-2 · same-family AI · ba5db2dd082e77ee164040b10cbdc98235fe98fb
 
 **New paper argument, unchecked, free computable constants.** This addresses attacks/wave-20/carbon_w20_ultrab_seat12_erh_classgroups_fable_r2_and_ls_g2.md:141,147,170,185–186,203,208,219. At bounded degree the asymptotic non-torsion floor on the specified simple fibres follows from the ordinary exceptional-set version of Vojta, even with unbounded ground discriminant. There is no numerical polynomial claim here. The diagonal test in the separate geometric threshold theorem does not exclude the argument.
 
@@ -1615,7 +1615,7 @@ Fable denotes attacks/wave-20/fable52_bedrock_w20_combined_brox_pr21_rain1_dexte
 
 #### `BROX_PART1.md` · Brox transfer audit
 
-C2R3-3 • gpt-6.3-astra • max • ba5db2dd082e77ee164040b10cbdc98235fe98fb. The seven inputs in history/external-mining-20261212/brox-diophantine-z-q/ are unchanged from 76f661bb9837f96aff926bdf76cc26ea3161174a. References without paths use INDEX.md. This evaluates the local deductions, not the upstream arithmetic package or the record table of README.md:20–35.
+C2R3-3 • same-family AI • ba5db2dd082e77ee164040b10cbdc98235fe98fb. The seven inputs in history/external-mining-20261212/brox-diophantine-z-q/ are unchanged from 76f661bb9837f96aff926bdf76cc26ea3161174a. References without paths use INDEX.md. This evaluates the local deductions, not the upstream arithmetic package or the record table of README.md:20–35.
 
 ##### Row 21. CONFIRM fixed-degree enumeration and 49eB descent
 
@@ -1662,7 +1662,7 @@ For each of 7⁴ tuples ζ the initial functional fixes β, then the other fixes
 
 #### `BROX_PART2.md` · Brox rows 19 and 39
 
-C2R3-3 • gpt-6.3-astra • max • ba5db2d with 76f661b. INDEX.md defines the paths. See BROX_PART1.md for the septic and receiver proofs.
+C2R3-3 • same-family AI • ba5db2d with 76f661b. INDEX.md defines the paths. See BROX_PART1.md for the septic and receiver proofs.
 
 ##### Row 19. CONFIRM finite counterexample to a Sidon inference
 
@@ -1701,7 +1701,7 @@ Apply this to the selected W equations and all Y_{i0}. There are B=binom(L+n,n) 
 
 #### `ALGEBRA.md` · R15 algebra, analytic implication and prime levels
 
-C2R3-3 • gpt-6.3-astra • max • ba5db2dd082e77ee164040b10cbdc98235fe98fb. See INDEX.md for paths and evidence categories. The 41959 certificate is in ZEROS.md. All references are pin-relative. No upstream OpenAI proofs were reviewed.
+C2R3-3 • same-family AI • ba5db2dd082e77ee164040b10cbdc98235fe98fb. See INDEX.md for paths and evidence categories. The 41959 certificate is in ZEROS.md. All references are pin-relative. No upstream OpenAI proofs were reviewed.
 
 ##### 1. Strengthening (3) under exactly its finite hypotheses
 
@@ -1776,7 +1776,7 @@ For the reverse direction the product Fejér density has mass one, coordinate me
 
 #### `ZEROS.md` · 41959. Signed orders, finite certificate, and numerical erratum
 
-C2R3-3 • gpt-6.3-astra • max • ba5db2d with 76f661b. R15 and C15 denote the report and its checker as in INDEX.md.
+C2R3-3 • same-family AI • ba5db2d with 76f661b. R15 and C15 denote the report and its checker as in INDEX.md.
 
 **Verdict. CONFIRM 25/25 under [trusted_external_import | openai/math@0a7d702b | OAI.NumberTheory.ERH.extended_riemann_hypothesis]. Correct R15:290–297.** The number .01566 for index 14 is false for the delivered certificate on the stated numerical stack. All six printed lower slacks need more than the checker's midpoint conversion. The contradiction depends only on strict positivity, which does survive. A sharper bound below recovers the other five decimals. Nothing here gives a global Artin, nested or spin sign.
 
@@ -1865,7 +1865,7 @@ To remove the library-dependent numerical proposal step, fixed.py records the tw
 
 #### `skolem.md` · C2R3-4 · A direct test on two phase ratios
 
-Pin ba5db2dd082e77ee164040b10cbdc98235fe98fb. The additional steer is 35ba8cca8d4e4296a15cb11e769cd717133fbd2b, carbon_w20_ultrab_seat11_audit_l4r11_batchcd_and_skolem_k6.md:77–115. Model gpt-6.3-astra max.
+Pin ba5db2dd082e77ee164040b10cbdc98235fe98fb. The additional steer is 35ba8cca8d4e4296a15cb11e769cd717133fbd2b, carbon_w20_ultrab_seat11_audit_l4r11_batchcd_and_skolem_k6.md:77–115. Model same-family AI.
 
 **PROPOSED [implication | unchecked | class].** Under the five manuscript grants below I get #6 for every order through five, including the previously unpaid smooth graph, and a two-variable exponential separation for #7 covering the new genus-one example. The latter works for a family of **arbitrary** orders, specified below. The companion order10.md describes an additional descent for both sign predicates through order eleven. Both use the literal cutoffs. The universal clauses remain open. This is a paper derivation requiring independent review. The tests cover only stated finite and symbolic controls.
 

@@ -5,21 +5,21 @@
 
 **Inputs Audited (Strictly Read-Only):**
 - **`W6-05` (`FourTermEquation` $N=8$ Counterfamily, Ramified Wronskian & `AbcInequalityRelative` Discriminant Split):**
-  - Prompt: [prompt_w6_05_6pro_fourterm_octic_rel_disc.md](web_ui_prompts/prompt_w6_05_6pro_fourterm_octic_rel_disc.md) (`62` lines)
+  - Prompt: *prompt_w6_05_6pro_fourterm_octic_rel_disc.md* *(private archive)* (`62` lines)
   - Response: *prompt_w6_05_response.md* *(private archive)* (`1,317` lines, SHA-256 `74bf93781b941bcaef2c6580c872064ae9977a95e530790a2816ce0b6d4a8cfa`)
   - Kernel-Verified Lean `4.34.1` Companion: [Wave6_FourTermOctic_And_RelativeDiscriminant.lean](../lean_direct/Wave6_FourTermOctic_And_RelativeDiscriminant.lean) (`685` lines, SHA-256 `beee5b40ab948a77606bb56bb5c1e6ca2323e1c35e0047086586b1552cec274b`)
 - **`W6-06` (Fermat Septic $X_7$, Zilber–Pink `WellDefined`, & `HeightConjecture.lean` Precedence Audit):**
-  - Prompt: [prompt_w6_06_6pro_septic_zilberpink_heightdim1.md](web_ui_prompts/prompt_w6_06_6pro_septic_zilberpink_heightdim1.md) (`69` lines)
+  - Prompt: *prompt_w6_06_6pro_septic_zilberpink_heightdim1.md* *(private archive)* (`69` lines)
   - Response: *prompt_w6_06_response.md* *(private archive)* (`1,006` lines, SHA-256 `34437fdd3a901f979f6165a5216751dab4cf0ffa2ddddc9ce18d793077c68517`)
   - Kernel-Verified Lean `4.34.1` Companion: [Wave6_Septic_ZilberPink_HeightDim1.lean](../lean_direct/Wave6_Septic_ZilberPink_HeightDim1.lean) (`532` lines, SHA-256 `47d8258f694952d7fbf0173e12a036c3bbac5cc7646337947babeb2222c4d8e8`)
 - **`W6-07` ($E_{96/215}$ & CP-070 Scope, `FL25` Reduced Contact, `GT39` Reflection Minimal Heights, & `CP-064` Tensor Cones):**
-  - Prompt: [prompt_w6_07_6pro_cp070_fl25_gt39_cp064.md](web_ui_prompts/prompt_w6_07_6pro_cp070_fl25_gt39_cp064.md) (`67` lines)
+  - Prompt: *prompt_w6_07_6pro_cp070_fl25_gt39_cp064.md* *(private archive)* (`67` lines)
   - Response: *prompt_w6_07_response.md* *(private archive)* (`1,099` lines, SHA-256 `f3211df8d47f27f6c3fc49e16404c69b98cffbbbac3c10db018ef06093707878`)
   - Kernel-Verified Lean `4.34.1` Companion: [Wave6_FL25_GT39_CP064_Controls.lean](../lean_direct/Wave6_FL25_GT39_CP064_Controls.lean) (`510` lines, SHA-256 `a97bff4837c646d03f480dd6abc96876fab0cd9804524c1c9b67320f7e7aa5a3`)
 - **Unmodified Lean 4 Archive:** [statements_only](../../statements_only/statements_only/) (`41` files)
 
 **Standalone Resumable Checkpointed Verification Certificate:**
-- Verifier: [webui_audit_w6_05_07_carbon_check.py](../checks/webui_audit_w6_05_07_carbon_check.py) (`1,707` lines, SHA-256 `521be0dc71e683e583887677b9f9bcc9836689392b545f65b8a66afb4431aef1`, supports `--stage <w6_05|w6_06|w6_07|all>`, `--checkpoint <path>`, `--resume`, and per-stage `signal.alarm(15)`; exits `0` in **`2.98s`** under `flint` and **`4.66s`** under `SYMPY_GROUND_TYPES=python` with `PYTHONOPTIMIZE=0 -B`, with staged `--resume` verified).
+- Verifier: *private checker (omitted from this export)* (`1,707` lines, SHA-256 `521be0dc71e683e583887677b9f9bcc9836689392b545f65b8a66afb4431aef1`, supports `--stage <w6_05|w6_06|w6_07|all>`, `--checkpoint <path>`, `--resume`, and per-stage `signal.alarm(15)`; exits `0` in **`2.98s`** under `flint` and **`4.66s`** under `SYMPY_GROUND_TYPES=python` with `PYTHONOPTIMIZE=0 -B`, with staged `--resume` verified).
 
 ---
 
@@ -45,18 +45,18 @@
 
 ## 0. Verification & Reproducibility Record
 
-All protected paths (`statements_only/`, `attacks/wave-*/private-response-archive/`, and existing repository files) were treated as strictly read-only. Executing [webui_audit_w6_05_07_carbon_check.py](../checks/webui_audit_w6_05_07_carbon_check.py) exits `0` in **`2.98s`** under `flint` and **`4.66s`** under `SYMPY_GROUND_TYPES=python` (`PYTHONOPTIMIZE=0 -B`), well within both the `15s` per-stage `signal.alarm` timeout and the `30s` total wall-time budget:
+All protected paths (`statements_only/`, `attacks/wave-*/private-response-archive/`, and existing repository files) were treated as strictly read-only. Executing *private checker (omitted from this export)* exits `0` in **`2.98s`** under `flint` and **`4.66s`** under `SYMPY_GROUND_TYPES=python` (`PYTHONOPTIMIZE=0 -B`), well within both the `15s` per-stage `signal.alarm` timeout and the `30s` total wall-time budget:
 
 ```text
 [STAGE w6_05] OK stage_w6_05 | time=0.149s | maxRSS=93.45 MB
 [STAGE w6_06] OK stage_w6_06 | time=0.317s | maxRSS=95.12 MB
 [STAGE w6_07] OK stage_w6_07 | time=2.514s | maxRSS=97.77 MB
-PASS: webui_audit_w6_05_07_carbon_check.py | stage=all | ground=flint | sha256=521be0dc71e683e5 | runtime=2.98s | maxRSS=97.8MB
+PASS: private checker (omitted) | stage=all | ground=flint | sha256=521be0dc71e683e5 | runtime=2.98s | maxRSS=97.8MB
 
 [STAGE w6_05] OK stage_w6_05 | time=0.106s | maxRSS=73.44 MB
 [STAGE w6_06] OK stage_w6_06 | time=0.454s | maxRSS=75.30 MB
 [STAGE w6_07] OK stage_w6_07 | time=4.097s | maxRSS=76.56 MB
-PASS: webui_audit_w6_05_07_carbon_check.py | stage=all | ground=python | sha256=521be0dc71e683e5 | runtime=4.66s | maxRSS=76.6MB
+PASS: private checker (omitted) | stage=all | ground=python | sha256=521be0dc71e683e5 | runtime=4.66s | maxRSS=76.6MB
 ```
 
 Staged checkpoint persistence and `--resume` were independently tested across `--stage w6_05`, `--stage w6_06 --resume`, and `--stage all --resume` (`[STAGE w6_05] RESUMED`, `[STAGE w6_06] RESUMED`, `[STAGE w6_07] OK`).

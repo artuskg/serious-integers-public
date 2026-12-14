@@ -12,12 +12,12 @@
 | 40 and 41, §§1.4 and 1.7 | Pure row 40 through domain dimension one. Both rows for the indicated mixed modular and toric family. Arbitrary pure models in the rationally split three-dimensional case with the stated class estimate. | Equations (12)–(15) retain the exact missing growth and arithmetic requirements. |
 | 01–41, §§1.8 and 2.1 | In the specified graph, row 18 is the unique best single input under G+. There are two minimum sets of 26 additional whole files. | No uniqueness claim for an underlying theory. The primary themes have sizes 22 inferred, 2, 10 and 4. |
 
-| Seat | Model | reasoningEffort | Mathematical assignment |
-|---|---|---|---|
-| C1 | gpt-6.3-astra | max | Degree cost, products and conjugate surfaces in 25 |
-| C2 | gpt-6.3-astra | max | Counting and strict expansion in 09 and 19 |
-| C3 | gpt-6.3-astra | max | Intrinsic weights and arithmetic models in 40 and 41 |
-| C4 | gpt-6.3-astra | max | Incidence, rules and minimum inputs for 01–41 |
+| Seat | Mathematical assignment |
+|---|---|
+| C1 | Degree cost, products and conjugate surfaces in 25 |
+| C2 | Counting and strict expansion in 09 and 19 |
+| C3 | Intrinsic weights and arithmetic models in 40 and 41 |
+| C4 | Incidence, rules and minimum inputs for 01–41 |
 
 The *unchanged archive* *(private archive)* is the reference, with the *ledger at 5691b9c* *(private archive)* for historical counts, R1, Q and S at `2e36c680f8419cc0e55101e63eaedd67e897810d`, and the [first closer's second comparison](astra63_w20_trusted_imports_closer1_r2_row39_domino_and_gaps.md#L543-L560) at `5dea861637635bf87f61db6d7c7777c752cb0886`. The *frozen manifest* *(pinned Tier-1 external import)* defines [trusted_external_import] throughout, including `0a7d702b`, `6fbdced1` and `d891d0d7`. Letters E, EV, UV and Z denote respectively the imported ERH, EffectiveVojta, UnboundedVojta and Effective Zilber–Pink results as [indexed with their exact interfaces](astra63_w20_6subagent_closure_pusher_s1_s6.md#L20-L27). A manuscript applying those results to new data needs its own proof. All new paper arguments here are unchecked pending independent review. This round ran no compiler or kernel. Write $T_0(x)=x$, $T_{h+1}(x)=2^{T_h(x)}$ and use natural logarithms except where indicated.
 

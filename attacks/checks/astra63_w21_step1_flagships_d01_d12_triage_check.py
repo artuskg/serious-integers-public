@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Wave 21 D01–D12. Pure Python 3.11+ with exact integer/rational controls.
 
-On the source machine: python3 -B CHECKER --source-root . --sources-only
+Source comparison unavailable in this export. It requires private inputs.
 On the worker: python3 -Bu CHECKER --state FRESH_DIRECTORY
 Resume with the same checker and directory by adding --resume.
 The optional local pass reads the archive in memory. The mathematical passes
@@ -41,21 +41,21 @@ PINS = {
 
 
 def check_sources(root):
-    for name, digest in PINS.items():
-        if hashlib.sha256((root / name).read_bytes()).hexdigest() != digest:
-            raise ValueError("source changed: " + name)
-    lean = root / "statements_only"
-    with tarfile.open(root / "attacks/wave-15r/statements_only.tar", "r:") as archive:
-        members = [entry for entry in archive if entry.isfile()]
-        names = {ent.name for ent in members}
-        if len(members) != 41 or len(names) != 41:
-            raise ValueError("archive cardinality")
-        for entry in members:
-            path = Path(entry.name)
-            if (path.parent != Path("statements_only") or path.suffix != ".lean"
-                    or archive.extractfile(entry).read() != (lean / path).read_bytes()):
-                raise ValueError("archive mismatch: " + entry.name)
-    return {"pins": len(PINS), "responses": 12, "matched_lean": len(names)}
+    raise SystemExit("Source comparison unavailable in this export. It requires private inputs.")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 def cross_checks():

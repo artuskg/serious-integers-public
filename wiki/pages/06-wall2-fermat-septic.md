@@ -65,6 +65,6 @@
 
 ## Finite quotient tests at Pass v22
 
-[computed] The 442,581 exclusions split into **111,930** choices of four from 42 translated elliptic sections at quotient degree 14, **14,400** paired cubic choices at 22 and **316,251** choices of four from 54 octics at 56. These are ranks in specified families, not an enumeration over arbitrary coefficients or elliptic moduli. [Astra, families and rank tests](../../attacks/wave-19/astra_w19_blind_four_chasm_benchmark.md#L202-L224) · [Fable, independent audit](../../attacks/wave-19/fable_audit_w19_6p2_four_chasms.md#L40-L89)
+[computed] The 442,581 exclusions split into **111,930** choices of four from 42 translated elliptic sections at quotient degree 14, **14,400** paired cubic choices at 22 and **316,251** choices of four from 54 octics at 56. These are ranks in specified families, not an enumeration over arbitrary coefficients or elliptic moduli. *Astra, families and rank tests* *(private archive)* · [Fable, independent audit](../../attacks/wave-19/fable_audit_w19_6p2_four_chasms.md#L40-L89)
 
 [derived] The general obstructions constrain collisions and Wronskians. Closing the surviving low-genus cases or the archive height inequality requires more than enlarging this finite list. These quotient degrees are not the degrees in the earlier classification through six. [B441](../../wiki/pages/10-verified-building-blocks.md#b441-four-chasms-and-the-finite-septic-exclusions) · [B455](../../wiki/pages/10-verified-building-blocks.md#b455-separate-the-web-response-from-its-blind-comparator)

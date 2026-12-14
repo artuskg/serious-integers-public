@@ -10,26 +10,26 @@
 
 | Probe | Lane | Prompt | TAR | Bytes | Prompt SHA-256 |
 |---|---|---|---|---:|---|
-| W15R-01 | D | [Function-field DiscMordell and slope one](web_ui_prompts/prompt_w15r_01_56pro_function_field_discmordell_pair_conductor.md) | *TAR* *(private archive)* | 8052 | `8991cb7801134097bcd5dd01e6b1b554da6b41403927f4dcb44ab092ae93563f` |
-| W15R-02 | D | [Intrinsic wild logarithmic different](web_ui_prompts/prompt_w15r_02_56pro_wild_log_different_fieldwise_thresholds.md) | *TAR* *(private archive)* | 7740 | `65e8d01ae734f44588ed626064ada2541d517a7a0b9dc00b9e6ad41682f15428` |
-| W15R-03 | D | [Mordell levels and jump depths](web_ui_prompts/prompt_w15r_03_56pro_mordell_ackermann_induction.md) | *TAR* *(private archive)* | 7821 | `eae67c548b5d169730013a13692dff26a6e04817f6416b090754f6691ebf4df7` |
-| W15R-04 | D | [Relative abc and the six-layer envelope](web_ui_prompts/prompt_w15r_04_56pro_relative_abc_and_tower_constants.md) | *TAR* *(private archive)* | 7371 | `d34060b0dcc5a3619073cd5df38355695abf3ef74fbc310c7ae5ed408b5ffe68` |
-| W15R-05 | A | [One pseudonorm and four predicates](web_ui_prompts/prompt_w15r_05_56pro_one_adelic_pseudonorm_four_predicates.md) | *TAR* *(private archive)* | 7434 | `3212831ac90990ed97bf1380ad087c5b2b7e7fd431f7030c240341619a938edd` |
-| W15R-06 | A | [Positive-genus disc and ψ comparison](web_ui_prompts/prompt_w15r_06_56pro_positive_genus_disc_psi_belyi_lift.md) | *TAR* *(private archive)* | 11052 | `bcfbc909973dc3c9ec67ebe7e2ffa44167bd3f199117019d4bf5e3222d02382e` |
-| W15R-07 | A | [Minimal datum beyond a bare germ](web_ui_prompts/prompt_w15r_07_56pro_pointed_germ_minimal_arithmetic_datum.md) | *TAR* *(private archive)* | 8297 | `a6d34e9269a0516f084d552a351903ed2f3244b7da66ae3b35f44a1b80602c9b` |
-| W15R-08 | C | [Prime-additive carrier conservation](web_ui_prompts/prompt_w15r_08_56pro_prime_additive_carrier_conservation.md) | *TAR* *(private archive)* | 7610 | `0a9c592e4f7512c0992f2eeb4a1d43455703b2b6386c953db491e8d985f5031e` |
-| W15R-09 | C | [Weil calibration without base Frobenius](web_ui_prompts/prompt_w15r_09_56pro_weil_calibration_without_base_frobenius.md) | *TAR* *(private archive)* | 7544 | `dad6f88b054b8601db3a9e48fe2e94b770ac19d117910ad37f516a591ad5eab7` |
-| W15R-10 | C | [Join–meet and actual Frobenius power orbits](web_ui_prompts/prompt_w15r_10_56pro_dedekind_join_meet_actual_power_orbits.md) | *TAR* *(private archive)* | 8998 | `24159a133c0e15158a8f540d00a73a52292e52128d61a3044ecf9cbbcbfefc54` |
+| W15R-01 | D | *Function-field DiscMordell and slope one* *(private archive)* | *TAR* *(private archive)* | 8052 | `8991cb7801134097bcd5dd01e6b1b554da6b41403927f4dcb44ab092ae93563f` |
+| W15R-02 | D | *Intrinsic wild logarithmic different* *(private archive)* | *TAR* *(private archive)* | 7740 | `65e8d01ae734f44588ed626064ada2541d517a7a0b9dc00b9e6ad41682f15428` |
+| W15R-03 | D | *Mordell levels and jump depths* *(private archive)* | *TAR* *(private archive)* | 7821 | `eae67c548b5d169730013a13692dff26a6e04817f6416b090754f6691ebf4df7` |
+| W15R-04 | D | *Relative abc and the six-layer envelope* *(private archive)* | *TAR* *(private archive)* | 7371 | `d34060b0dcc5a3619073cd5df38355695abf3ef74fbc310c7ae5ed408b5ffe68` |
+| W15R-05 | A | *One pseudonorm and four predicates* *(private archive)* | *TAR* *(private archive)* | 7434 | `3212831ac90990ed97bf1380ad087c5b2b7e7fd431f7030c240341619a938edd` |
+| W15R-06 | A | *Positive-genus disc and ψ comparison* *(private archive)* | *TAR* *(private archive)* | 11052 | `bcfbc909973dc3c9ec67ebe7e2ffa44167bd3f199117019d4bf5e3222d02382e` |
+| W15R-07 | A | *Minimal datum beyond a bare germ* *(private archive)* | *TAR* *(private archive)* | 8297 | `a6d34e9269a0516f084d552a351903ed2f3244b7da66ae3b35f44a1b80602c9b` |
+| W15R-08 | C | *Prime-additive carrier conservation* *(private archive)* | *TAR* *(private archive)* | 7610 | `0a9c592e4f7512c0992f2eeb4a1d43455703b2b6386c953db491e8d985f5031e` |
+| W15R-09 | C | *Weil calibration without base Frobenius* *(private archive)* | *TAR* *(private archive)* | 7544 | `dad6f88b054b8601db3a9e48fe2e94b770ac19d117910ad37f516a591ad5eab7` |
+| W15R-10 | C | *Join–meet and actual Frobenius power orbits* *(private archive)* | *TAR* *(private archive)* | 8998 | `24159a133c0e15158a8f540d00a73a52292e52128d61a3044ecf9cbbcbfefc54` |
 
 ## Five retained P1 prompts
 
 | Probe | Prompt | TAR | Prompt SHA-256 |
 |---|---|---|---|
-| W15-P01 | [Pointed elliptic scheme and expansion](../wave-15/web_ui_prompts/prompt_w15_p01_56pro_pointed_elliptic_scheme_laurent_expansion.md) | *TAR* *(private archive)* | `086921fd8c6c93b648b3e3917680eda653c8564e1aee459b31fac7d9e2e38c74` |
-| W15-P02 | [Marked positive-genus charts](../wave-15/web_ui_prompts/prompt_w15_p02_56pro_marked_positive_genus_charts_pairs_2_7.md) | *TAR* *(private archive)* | `2a12cb60c64665cd3e5ae7afea855ce3d7d66c0e73a955a9e133e5309d3c76ed` |
-| W15-P03 | [Genus-zero intercept and line charts](../wave-15/web_ui_prompts/prompt_w15_p03_56pro_genus_zero_native_intercept_and_line_charts.md) | *TAR* *(private archive)* | `310d033fbb82fa7be7a5b3b9d62ca403a2249a1909f1c30929b858a96cb593af` |
-| W15-P04 | [Double sextics and Kummer loci](../wave-15/web_ui_prompts/prompt_w15_p04_56pro_double_sextic_tangent_families_and_kummer_loci.md) | *TAR* *(private archive)* | `99cff5797f01e6018516d97249383d4e7e9d208a669e46ea818c33d78d6aaa40` |
-| W15-P06 | [Faltings cosets and Shafarevich witnesses](../wave-15/web_ui_prompts/prompt_w15_p06_56pro_faltings_cosets_and_shafarevich_concrete_witnesses.md) | *TAR* *(private archive)* | `21ecdd423a2418696a753ef49ff0305b3629274cde69a92fd61812d03d3e40b3` |
+| W15-P01 | *Pointed elliptic scheme and expansion* *(private archive)* | *TAR* *(private archive)* | `086921fd8c6c93b648b3e3917680eda653c8564e1aee459b31fac7d9e2e38c74` |
+| W15-P02 | *Marked positive-genus charts* *(private archive)* | *TAR* *(private archive)* | `2a12cb60c64665cd3e5ae7afea855ce3d7d66c0e73a955a9e133e5309d3c76ed` |
+| W15-P03 | *Genus-zero intercept and line charts* *(private archive)* | *TAR* *(private archive)* | `310d033fbb82fa7be7a5b3b9d62ca403a2249a1909f1c30929b858a96cb593af` |
+| W15-P04 | *Double sextics and Kummer loci* *(private archive)* | *TAR* *(private archive)* | `99cff5797f01e6018516d97249383d4e7e9d208a669e46ea818c33d78d6aaa40` |
+| W15-P06 | *Faltings cosets and Shafarevich witnesses* *(private archive)* | *TAR* *(private archive)* | `21ecdd423a2418696a753ef49ff0305b3629274cde69a92fd61812d03d3e40b3` |
 
 ## Rival A and Rival B predictions
 

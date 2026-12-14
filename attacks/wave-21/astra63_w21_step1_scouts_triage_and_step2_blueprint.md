@@ -6,7 +6,7 @@
 
 **Scope and pin.** Start tree `d67ac968e2deabb56807466e3d5f4700a90be2f1`, including `attacks/wave-20/ACTIVE_ERRATA.md:1–162` (SHA-256 `d229b3b5ab69e5bccd27c1e0c189aad41b489277783a394997e479ce4f9f0a71`). The checkout advanced concurrently. The only additional frontier inputs used for status are the requested `3538233` Paid 4, `cf19f9d` S5 and the Dream paper (SHA-256 `ea03db50bdff9abf5d7714929b2c8a92f61b20039851215520da817ba5cd6cec`). Below short mathematical paper names and line numbers refer to `attacks/wave-20/`, bare archive filenames to `statements_only/statements_only/`, and comparator filenames to `trusted_imports/openai_math_0a7d702b/ComparatorChallenges/`. `Sxx:L` indexes the captured text by line in this table. Section 2 is reproduced independently of those texts, with only its title and completion metadata supplied separately in the standalone version.
 
-| ID | Input under the private response archive | SHA-256 |
+| ID | Input under `attacks/wave-21/private-response-archive/` | SHA-256 |
 |---|---|---|
 | S01 | *w21_s01_56pro_response.md* *(private archive)* | `d0f5faa502e8792a99c0a5c8520e3b4f640daf172987734d97e002a2e2925acd` |
 | S02 | *w21_s02_56pro_response.md* *(private archive)* | `62dc0ffade475c19c763faa2fff29e1c6aa757c8d357ad2d27748f68bb3276d8` |
@@ -25,19 +25,19 @@
 
 **Frontier.** [implication | independent_audit | class] `carbon_w20_paid4_audit_closer2r2_fueter_torsion_and_l2r15.md:25–46` records zero mathematical errors across five seams for 23 then 22. Those are Witt division and truncation, moving-gcd insertion, pre-prime quantifiers, two-stage budgets and transfer. Double certification uses **additional** V/W manuscript grants (one-target obstruction, thresholds, elimination, Taylor pairing and energy) beyond the frozen Lean comparator signatures. The requested snapshot still awaits Fable Referee 2. No promotion here. `astra63_w20_closer3_r2_ls_g1_and_41row_matrix.md:1315–1324,1348–1388` (C3) gives the unique best singleton 18 in G+, reaching 15, 18, 22, 23, 32. With those two additional grants the marginal set is 15, 18, 32. The best original triple is 02,03,18 and the two 26-input bases differ by 13/26. These are reach counts in the declared implication graph. No mathematical optimality over all discoveries follows. I use the matrix numbering, hence 03 is relative abc, 04 Artin, 10 Dedekind.
 
-**Execution audit.** Three parallel native children completed. For each, I matched the spawn path to the runtime turn-context model and effort and the completion event. This records execution independently of requested launch settings. The numerical checker is shared and attributed to this integration.
+**Execution audit.** Three parallel native children completed. The numerical checker is shared and attributed to this integration.
 
-| Child | Assigned | Executed model | Executed effort | Result |
-|---|---|---|---|---|
-| T1 | S01–S04 | `gpt-6.3-astra` | `max` | Completed, order and cutoff reconciled |
-| T2 | S05–S08 | `gpt-6.3-astra` | `max` | Completed, family and constant distinctions retained |
-| T3 | S09–S12 | `gpt-6.3-astra` | `max` | Completed, character and marked lifts checked |
+| Child | Assigned | Result |
+|---|---|---|
+| T1 | S01–S04 | Completed, order and cutoff reconciled |
+| T2 | S05–S08 | Completed, family and constant distinctions retained |
+| T3 | S09–S12 | Completed, character and marked lifts checked |
 
 ### 1.1 LOAD-BEARING PROVED
 
 #### Certificate and limits · EXACT-COMPUTED [theorem | independent_audit | finite_test]
 
-[Verifier](../checks/astra63_w21_step1_scouts_triage_check.py) lines 28–87 bind the archive and source tree, 892 onward bind per-stage receipts to code and input. The read-only archive is 346,624 bytes, SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8`. All 41 regular sources, 314,896 bytes, match the staged checkout byte for byte, and their reconstructed Git tree is `8c3d5478ea29beb686fda26c93088e09b2f1e045`, the pinned subtree. No extraction or modification. The worker used standard-library Python 3.12.3 in a fresh directory. Supply an outer uncompressed tar with `attacks/wave-15r/statements_only.tar` and the 41 current `statements_only/statements_only/*.lean` files at those relative paths. Run `python3 -B check04.py --inputs inputs.tar --state run04` using the verifier bytes, then add `--resume` to validate receipts. The stable worker directory basename is `w21-21a4-d67ac96.QDT07l`. Old runs were retained. Attempt 01 exposed an undersized power table and 02 exposed incorrect pruning of strict subgroups. Dynamic powers and single-coset pruning fixed these. Run 03 passed before the independent Hankel, quaternion and Pell controls were added. Run 04 and its resume agree.
+[Verifier](../checks/astra63_w21_step1_scouts_triage_check.py) lines 28–87 bind the archive and source tree, 892 onward bind per-stage receipts to code and input. The read-only archive is 346,624 bytes, SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a8`. All 41 regular sources, 314,896 bytes, match the staged checkout byte for byte, and their reconstructed Git tree is `8c3d5478ea29beb686fda26c93088e09b2f1e045`, the pinned subtree. No extraction or modification. The worker used standard-library Python 3.12.3 in a fresh directory. Supply an outer uncompressed tar with `attacks/wave-15r/statements_only.tar` and the 41 current `statements_only/statements_only/*.lean` files at those relative paths. Run `python3 -B check04.py --inputs inputs.tar --state run04` using the verifier bytes, then add `--resume` to validate receipts. Old runs were retained. Attempt 01 exposed an undersized power table and 02 exposed incorrect pruning of strict subgroups. Dynamic powers and single-coset pruning fixed these. Run 03 passed before the independent Hankel, quaternion and Pell controls were added. Run 04 and its resume agree.
 
 | Stage and lines | Passing predicates | Rejected mutants | Coverage and adverse control |
 |---|---:|---:|---|

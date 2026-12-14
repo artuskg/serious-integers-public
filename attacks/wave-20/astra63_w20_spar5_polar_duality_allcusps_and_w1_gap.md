@@ -32,7 +32,7 @@ $$
  \lceil h\rceil\le t\le\kappa_1,\qquad
  0\le\kappa_1-\lceil h\rceil\le \lfloor h+\mu\rfloor-\lceil h\rceil.
 $$
-One can subtract $\lceil h\rceil$ from the rounded lower bound in (2) with $j=1$. There is **no** positive lower loss from small $\lambda$ alone: use a direct sum with full rows $e_1,(0,1,H)$ and target $e_1$; its $h=\kappa_1=1$ whereas $\lambda=1/H$. The response direction of the deleted dual restricts to zero here, as in [round 4, (9)–(10)](astra63_w20_spar4_post_h4_projection_covrad_and_53130_w1.md#L218-L251).
+One can subtract $\lceil h\rceil$ from the rounded lower bound in (2) with $j=1$. There is **no** positive lower loss from small $\lambda$ alone: use a direct sum with full rows $e_1,(0,1,H)$ and target $e_1$; its $h=\kappa_1=1$ whereas $\lambda=1/H$. The response direction of the deleted dual restricts to zero here, as in *round 4, (9)–(10)* *(private archive)*.
 
 ### 1.2 Explicit general and frame bounds
 
@@ -66,7 +66,7 @@ If an integer covector is closer than the asserted bound, its prefix lies in the
 
 For $(x,y)\in\ker C$, choose a vertex $y'$ of the coordinate floor/ceiling box of $y$ intersected with $Ty'=Ty$. At most $g$ entries are fractional. Independently round them without bias, obtaining $z$ with $\|y-z\|_\infty\le1$ and $\|R(y'-z)\|_\infty\le v\sqrt{\log(2m)/2}$ for some outcome. Then $x+R(y'-z)$ solves $Pu=-Tz$, a fiber with an integral point. Round in that fiber at cost $\mu_P$. This proves (5). The same vertex argument and dyadic coloring replace the additive term by $O(b\sqrt{g\log(2m/g)})$. Simply rounding the tail and calling the remainder a kernel vector would be wrong. For a systematic integral column basis of size $g$ use zero prefix radius and omit the prefix minimum.
 
-**Modular consequence.** At the Sturm index the full column lattice is generated, including bad $U_p$; adjoining more columns costs only a *real* section and codimension in (5). For a polynomial extension of an all-cusp prefix where integral image stability holds, T9 controls the section as well: with $E$ its weighted coefficient map in an orthonormal Petersson basis, $E^*E\ge cI$. For a new column functional $\ell$, $E(E^*E)^{-1}\ell$ has norm at most $\|\ell\|/\sqrt c$; multiply by the prefix row weights to get expansion coefficients. This is not a bound on the prefix integral radius. Deligne and the integral trace basis alone yield only a much weaker global estimate: take the traces of good Hecke translates of primitive packets, and their degeneracies. The good operators span each primitive coefficient field over $\mathbb Q$ by multiplicity one; alternatively use $T_j$ through the primitive Sturm index, which span by the coefficient pairing. The traces $\mathrm{Tr}(a_j a_n)$ are integers, span by nondegeneracy of the trace pairing, and have polynomial size by Deligne for polynomial windows. A nonzero augmented minor therefore gives $\lambda\ge 1/\max|\text{order-}g\text{ minor}|\ge N^{-O(g)}$ for a polynomial one-cusp window. This elementary bound does not exclude tiny distances. T4/T7 constrain a product, not the missing individual minimum. At the first nongap of the prime eta family, (1) actually gives $\lambda=1/\max|b_n|\ll1/\log N$ by [round 4 §5.3](astra63_w20_spar4_post_h4_projection_covrad_and_53130_w1.md#L254-L265); that window is not W0 or W1.
+**Modular consequence.** At the Sturm index the full column lattice is generated, including bad $U_p$; adjoining more columns costs only a *real* section and codimension in (5). For a polynomial extension of an all-cusp prefix where integral image stability holds, T9 controls the section as well: with $E$ its weighted coefficient map in an orthonormal Petersson basis, $E^*E\ge cI$. For a new column functional $\ell$, $E(E^*E)^{-1}\ell$ has norm at most $\|\ell\|/\sqrt c$; multiply by the prefix row weights to get expansion coefficients. This is not a bound on the prefix integral radius. Deligne and the integral trace basis alone yield only a much weaker global estimate: take the traces of good Hecke translates of primitive packets, and their degeneracies. The good operators span each primitive coefficient field over $\mathbb Q$ by multiplicity one; alternatively use $T_j$ through the primitive Sturm index, which span by the coefficient pairing. The traces $\mathrm{Tr}(a_j a_n)$ are integers, span by nondegeneracy of the trace pairing, and have polynomial size by Deligne for polynomial windows. A nonzero augmented minor therefore gives $\lambda\ge 1/\max|\text{order-}g\text{ minor}|\ge N^{-O(g)}$ for a polynomial one-cusp window. This elementary bound does not exclude tiny distances. T4/T7 constrain a product, not the missing individual minimum. At the first nongap of the prime eta family, (1) actually gives $\lambda=1/\max|b_n|\ll1/\log N$ by *round 4 §5.3* *(private archive)*; that window is not W0 or W1.
 
 ### 1.4 Measured full dual minima, not deleted minima
 
@@ -97,7 +97,7 @@ $N$ | $m$ | $H$ | squared norm | $\mu(M_0)\le$ | $\mu(M_1)\le$
 1110 | 442 | 24 | 14644 | 247 | 264
 1218 | 466 | 23 | 15354 | 253 | 275
 
-The disclosed minus Manin-symbol engine from [round 4](astra63_w20_spar4_post_h4_projection_covrad_and_53130_w1.md#L307-L365) builds the entire rational row space: impose the two- and three-term relations and conjugation, check genus dimension, find a cyclic vector by exact Sturm rank and expand using all Hecke recurrences. The minus summand has no boundary contribution here (squarefree, rational cusps). A maximal rank modulo $1000000007$ proves rational independence. Column image equality follows from Sturm, with explicit HNF inclusion through $B$ also checked where $m<B$. Indeed on the saturated integral expansion lattice a proper subimage through $B$ would have a nonzero mod-prime annihilator, contrary to Sturm. One may change rational row coordinates freely in this argument.
+The disclosed minus Manin-symbol engine from *round 4* *(private archive)* builds the entire rational row space: impose the two- and three-term relations and conjugation, check genus dimension, find a cyclic vector by exact Sturm rank and expand using all Hecke recurrences. The minus summand has no boundary contribution here (squarefree, rational cusps). A maximal rank modulo $1000000007$ proves rational independence. Column image equality follows from Sturm, with explicit HNF inclusion through $B$ also checked where $m<B$. Indeed on the saturated integral expansion lattice a proper subimage through $B$ would have a nonzero mod-prime annihilator, contrary to Sturm. One may change rational row coordinates freely in this argument.
 
 For (5), let $R_0$ be an integer approximation to $D_0 P^+$, $D_0=2^{33}$, and $E=D_0 I-PR_0$, $e=\|E\|_{\infty\to\infty}<D_0$. The exact choice $R=R_0(PR_0)^{-1}T$ has rank at most $g$. By the geometric series its entrywise error from $R_0T/D_0$ is at most $\|R_0\|_{\infty\to\infty}e\|T\|_{\max}/(D_0(D_0-e))$. Apply this to the largest $g$ entries per row and use $\sqrt{\log(2m)/2}<2$ for $m\le1024$. This certifies each extension without computing a long-window integer null basis or using a floating singular value as proof. No claimed asymptotic follows from these finite upper bounds.
 
@@ -141,7 +141,7 @@ $$
 $$
 Indeed use just $Q=N$ for the first inequality. The ordinary Hecke sum realizing the prefix response commutes with every $T_j$, so vanishing on the complement at the first coefficient kills **all** coefficients (the complement is stable under $T_j$). Right multiplication by $W_N$ preserves that property. The last equality is reindexing $d=N/Q$, retaining multiplicity. Here $S_f(x)=\sum_{n\le x}|a_n(f)|$. The $Qn$ interpretation of the magnitudes uses the primitive bad-prime recurrence only on the target, not on the mixed complement.
 
-For fixed $\kappa$ with $c(\kappa)=1-3e^{-2\pi(\sqrt3-1)\kappa}>0$, [T9 as audited in round 4](astra63_w20_spar4_post_h4_projection_covrad_and_53130_w1.md#L192-L210) gives $D_{\rm ac}\ge\sqrt{4\pi c(\kappa)}\|f\|$: each squared weight is $e^{-2\sqrt3\pi n/Q}/(4\pi n)\le1/(4\pi)$. The norm is Petersson with measure $dx\,dy$ in weight two, $\|f\|^2=N^{1+o(1)}$. T9 does **not** directly give this bound for `op`. In what follows $\preceq$ allows $N^\epsilon$ for every fixed $\epsilon>0$ with polynomial lengths.
+For fixed $\kappa$ with $c(\kappa)=1-3e^{-2\pi(\sqrt3-1)\kappa}>0$, *T9 as audited in round 4* *(private archive)* gives $D_{\rm ac}\ge\sqrt{4\pi c(\kappa)}\|f\|$: each squared weight is $e^{-2\sqrt3\pi n/Q}/(4\pi n)\le1/(4\pi)$. The norm is Petersson with measure $dx\,dy$ in weight two, $\|f\|^2=N^{1+o(1)}$. T9 does **not** directly give this bound for `op`. In what follows $\preceq$ allows $N^\epsilon$ for every fixed $\epsilon>0$ with polynomial lengths.
 
 **Width-sensitive strengthening for fixed $\kappa$.** Put $Q_* = \min\{Q\mid N:\kappa Q\ge1\}$. Then
 $$
@@ -160,7 +160,7 @@ Set $h_0=\sum_{(Q,m)\in J} b_{Q,m} P_m|W_Q$. In every observed coefficient of $h
 $$
  N\preceq\sum_Q (1+\sqrt{N/Q}) A_Q,
 $$
-which proves (9). This argument does not assume an Atkin–Lehner sign for $h$ or a newspace-only trace. Constants in (9) may depend on the fixed $\kappa$; one may also use a smaller fixed truncation by monotonicity. For $\kappa=N^{\beta+o(1)}$, fixed $\beta>0$, (8) and [round 4 (1)](astra63_w20_spar4_post_h4_projection_covrad_and_53130_w1.md#L5-L16) give for **both** systems
+which proves (9). This argument does not assume an Atkin–Lehner sign for $h$ or a newspace-only trace. Constants in (9) may depend on the fixed $\kappa$; one may also use a smaller fixed truncation by monotonicity. For $\kappa=N^{\beta+o(1)}$, fixed $\beta>0$, (8) and *round 4 (1)* *(private archive)* give for **both** systems
 $$
  D\succeq (\kappa N)^{3/2}\min(1,\sqrt\kappa/N^{1/4}). \tag{11}
 $$
@@ -168,7 +168,7 @@ This is sharp in exponent for $\beta\ge1/2$. T9's fixed weights exponentially at
 
 ### 3.2 Admissible exponents and the exact first jumps
 
-If an integral `op` separator exists, its correspondence acts as $qe_f$. The optimal quotient has connected kernel, hence is surjective on integral homology, with primitive dual inclusion. Since $e_f=\pi^\vee\pi/m_f$, integrality forces $m_f\mid q$, as in [round 4 §4.2](astra63_w20_spar4_post_h4_projection_covrad_and_53130_w1.md#L210-L217). Pullback reverses order. Integrality of the first-coefficient functional by itself has no such implication on old blocks. For a cap $K$, $m_f\le |q|\le K A(\kappa)\preceq K(\kappa N)^{3/2}$ by Deligne and $\sum d^{-3/2}<\infty$. Thus for $K=N^{\gamma+o(1)}$, $\kappa=N^{\beta+o(1)}$, $\beta,\gamma\ge0$, the direct triangle-budget region is
+If an integral `op` separator exists, its correspondence acts as $qe_f$. The optimal quotient has connected kernel, hence is surjective on integral homology, with primitive dual inclusion. Since $e_f=\pi^\vee\pi/m_f$, integrality forces $m_f\mid q$, as in *round 4 §4.2* *(private archive)*. Pullback reverses order. Integrality of the first-coefficient functional by itself has no such implication on old blocks. For a cap $K$, $m_f\le |q|\le K A(\kappa)\preceq K(\kappa N)^{3/2}$ by Deligne and $\sum d^{-3/2}<\infty$. Thus for $K=N^{\gamma+o(1)}$, $\kappa=N^{\beta+o(1)}$, $\beta,\gamma\ge0$, the direct triangle-budget region is
 $$
  \gamma+\tfrac32(1+\beta)\le2 . \tag{12}
 $$
@@ -268,7 +268,7 @@ Round up after division for integer row objectives, and certify contradictions a
 
 ## 5. Sharpness of the high-strip estimate as a scalar argument
 
-This is an obstruction **inside** [round 4 §§2.1–2.3](astra63_w20_spar4_post_h4_projection_covrad_and_53130_w1.md#L26-L132), not a counterexample to a modular distance theorem. In that notation $X=M/(10^5\log(2NM))$, $Y=X/N$, $P=A/X$, $A=\sum_{n\le M}|a_n(f-v)|$. At width $w=N$ put $J(t)=\int_0^N G_N(x+it)\overline{F_N(x+it)}dx$ after the Fricke change. The two bounds used above $Y$, for $1\ll Y\le\sqrt N$, are
+This is an obstruction **inside** *round 4 §§2.1–2.3* *(private archive)*, not a counterexample to a modular distance theorem. In that notation $X=M/(10^5\log(2NM))$, $Y=X/N$, $P=A/X$, $A=\sum_{n\le M}|a_n(f-v)|$. At width $w=N$ put $J(t)=\int_0^N G_N(x+it)\overline{F_N(x+it)}dx$ after the Fricke change. The two bounds used above $Y$, for $1\ll Y\le\sqrt N$, are
 $$
  |J(t)|\preceq(P/Y)\sqrt{N/t}\quad(Y\le t\le\sqrt N),\qquad
  \int_T^\infty|J(t)|\,dt\preceq PN/(Y\sqrt T)\quad(T\ge Y).

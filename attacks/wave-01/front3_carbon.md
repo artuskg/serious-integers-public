@@ -254,7 +254,7 @@ Scored strictly at the specified $(A_5, \chi_3)$ Artin foundation (§1) + candid
 
 ### 4.3 Exact Single Target Inequalities for Wave 2 (Astra + Carbon + Fable Front 3 Relay) (`[conjecture]`)
 
-We hand off **one razor-sharp open inequality on each branch** — stripped of every refuted shortcut — so Wave 2 and our strategic Fable 5.2 max run can attack the exact mathematical heart of `ArtinHolomorphy.lean`:
+We hand off **one razor-sharp open inequality on each branch** — stripped of every refuted shortcut — so Wave 2 and our strategic Fable run can attack the exact mathematical heart of `ArtinHolomorphy.lean`:
 
 1. **`Target-3A` (Attack #3 — $1/N$-Contracting External-Multiplicity Divisor Seesaw on $(A_5, \chi_3)$):**
    Construct an external auxiliary polynomial/section module $\mathcal{A}_N$ of degree $M_{\mathrm{aux}}(N) \gg p$ over $\mathbb{Z}[\phi]$ equipped with a $\sigma_1$-targeted ($(C_{5A} - C_{5B})$-sensitive) seesaw evaluation pairing against the full composite symmetric-power modules $\bigoplus_{X \le n \le eX} \bigotimes_{p^j \parallel n} \operatorname{Sym}^j(\mathcal{F}_{\chi_3, p}^{\mathrm{sat}})$ (**retaining $j = 2$!**) proving, for `B08`'s universal weight $w(u) = \psi(\log u)$,

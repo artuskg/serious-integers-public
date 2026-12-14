@@ -6,25 +6,25 @@
 
 **Inputs Audited (Strictly Read-Only):**
 - **`W7-L1` (`E09-Joint` Blueprint Audit, Three Auxiliary Refutations, Elementary Depressed-Cubic Area Bound, & Partial Lean Bridges):**
-  - Prompt: [prompt_w7_l1_6pro_e09_joint_abc_szpiro_sharp.md](web_ui_prompts/prompt_w7_l1_6pro_e09_joint_abc_szpiro_sharp.md) (`73` lines, SHA-256 `c79284942129a59c041101949cb0b86c3072c344bc68ae2507d504d2e6885abc`)
+  - Prompt: *prompt_w7_l1_6pro_e09_joint_abc_szpiro_sharp.md* *(private archive)* (`73` lines, SHA-256 `c79284942129a59c041101949cb0b86c3072c344bc68ae2507d504d2e6885abc`)
   - Response: *prompt_w7_l1_response.md* *(private archive)* (`618` lines, SHA-256 `0e1be6b93ce26426863556e4ff1e0720c24c0260694bfe51ce16faad72f2d11d`)
   - Lean `4.34.1` Companion: [DirectArrow_E09Joint_Abc_To_SzpiroSharp.lean](../lean_direct/DirectArrow_E09Joint_Abc_To_SzpiroSharp.lean) (`477` lines, `40` theorems, `1` def, `40` `#print axioms`, `0` `sorry`/`axiom`, SHA-256 `7d14b921411d4dbb3e74c98a32f6fe464bd16cac036033fa05e00efcab0b10f0`)
 - **`W7-01` (Wall 1 — `star_inequality` Exact Threshold & Near-Full-Rank Leakage, Monoid-Evaluation Rank Obstruction, Moving Quadratic $x_u = u + 7^m\sqrt{2}$, & `IsDisc` $g=0$ Vacuity):**
-  - Prompt: [prompt_w7_01_6pro_wall1_star_ineq_isdisc_moving_quad.md](web_ui_prompts/prompt_w7_01_6pro_wall1_star_ineq_isdisc_moving_quad.md) (`48` lines, SHA-256 `d4e711c151d8e1ad5befb07c3981894683a45bd66759c199b725638ab87d7c24`)
+  - Prompt: *prompt_w7_01_6pro_wall1_star_ineq_isdisc_moving_quad.md* *(private archive)* (`48` lines, SHA-256 `d4e711c151d8e1ad5befb07c3981894683a45bd66759c199b725638ab87d7c24`)
   - Response: *prompt_w7_01_response.md* *(private archive)* (`1,306` lines, SHA-256 `323c7a464fb77c09252a4d040aab2da781d82fb3ee682c7cb3a533767a2f4133`)
   - Lean `4.34.1` Companion: [Wave7_Wall1_StarIneq_IsDisc_MovingQuad.lean](../lean_direct/Wave7_Wall1_StarIneq_IsDisc_MovingQuad.lean) (`814` lines, `72` theorems, `27` defs, `73` `#print axioms`, `0` `sorry`/`axiom`, SHA-256 `ae3d667f25377306fd8aa349480f7f8a9574cdbd6ced9b823802daeec119e7d3`)
 - **`W7-02` (Wall 3 — Non-CM `11a1` Arithmetic & Endomorphism-Degree Obstruction, Conductor-$40{,}000$ Control, Totally Real Conductor-$41959^2$ $A_5$ Shifted-Twist Gram & Full-$A_5$ Projection):**
-  - Prompt: [prompt_w7_02_6pro_wall3_11a1_stepanov_and_totreal_a5.md](web_ui_prompts/prompt_w7_02_6pro_wall3_11a1_stepanov_and_totreal_a5.md) (`42` lines, SHA-256 `716127fc310e0281104a4f91fab74cd33c77eb97836833daaef83cc200415fe6`)
+  - Prompt: *prompt_w7_02_6pro_wall3_11a1_stepanov_and_totreal_a5.md* *(private archive)* (`42` lines, SHA-256 `716127fc310e0281104a4f91fab74cd33c77eb97836833daaef83cc200415fe6`)
   - Response: *prompt_w7_02_response.md* *(private archive)* (`1,134` lines, SHA-256 `d5494161dfe3a94c540a7cb5453011e7cd3ebd88b144eb01b708de4a780b9b6a`)
   - Lean `4.34.1` Companion: [Wave7_Wall3_11a1_Stepanov_And_TotRealA5.lean](../lean_direct/Wave7_Wall3_11a1_Stepanov_And_TotRealA5.lean) (`700` lines, `58` theorems, `19` defs, `58` `#print axioms`, `0` `sorry`/`axiom`, SHA-256 `be461d24bd0ff3f70771caba0d32f6065f0a56aae10fa4d023e6be4425c0ed2b`)
 - **`W7-03` (Corrected Dim-5 Oscillator & Dim-7 Graded Jacobi Mixed Shimura Datums, $C(\delta) = 1 + 4\delta$ Bound, Fixed-Index Cutout Pencils, & Septic $X_7$ Wronskian Boundary):**
-  - Prompt: [prompt_w7_03_6pro_mixed_jacobi_zp_and_septic_sextics.md](web_ui_prompts/prompt_w7_03_6pro_mixed_jacobi_zp_and_septic_sextics.md) (`47` lines, SHA-256 `5002b654516cef9d3dc65639c96020973dc70185b431c69bda37c0d660d98070`)
+  - Prompt: *prompt_w7_03_6pro_mixed_jacobi_zp_and_septic_sextics.md* *(private archive)* (`47` lines, SHA-256 `5002b654516cef9d3dc65639c96020973dc70185b431c69bda37c0d660d98070`)
   - Response: *prompt_w7_03_response.md* *(private archive)* (`1,349` lines, SHA-256 `355c526cfcb29b30aa77a104c3d613405cd301ec28592135fe3bae608fd1950f`)
   - Lean `4.34.1` Companion: [Wave7_MixedJacobi_ZP_And_SepticSextics.lean](../lean_direct/Wave7_MixedJacobi_ZP_And_SepticSextics.lean) (`798` lines, `53` theorems [`51` public + `2` private helpers], `22` defs, `62` `#print axioms`, `0` `sorry`/`axiom`, SHA-256 `5a421ee23fdfd23fc6d12b21b617937087f44bee99259359ea30cbc1d8f0655a`)
 - **Cross-Reference Re-Read & Unmodified Lean 4 Archive:** [alpoge_post_reread_fable.md](../wave-06/alpoge_post_reread_fable.md), [AbcInequalityFields.lean](../../statements_only/statements_only/AbcInequalityFields.lean), [AbcInequalityRationals.lean](../../statements_only/statements_only/AbcInequalityRationals.lean), [AbcInequalityRelative.lean](../../statements_only/statements_only/AbcInequalityRelative.lean), [SzpiroConjectureSharp.lean](../../statements_only/statements_only/SzpiroConjectureSharp.lean), [SzpiroConjecture.lean](../../statements_only/statements_only/SzpiroConjecture.lean), [SharpMordellConjecture.lean](../../statements_only/statements_only/SharpMordellConjecture.lean), [ArtinHolomorphy.lean](../../statements_only/statements_only/ArtinHolomorphy.lean), [ExtendedRiemannHypothesis.lean](../../statements_only/statements_only/ExtendedRiemannHypothesis.lean), [ZilberPinkConjecture.lean](../../statements_only/statements_only/ZilberPinkConjecture.lean), [ZilberPinkHeights.lean](../../statements_only/statements_only/ZilberPinkHeights.lean), [FourTermEquation.lean](../../statements_only/statements_only/FourTermEquation.lean)
 
 **Standalone Reproducible Checkpointed Verifier:**
-- Verifier: [webui_audit_w7_batch1_carbon_check.py](../checks/webui_audit_w7_batch1_carbon_check.py) (`1,470` lines, SHA-256 `4f17295513a8e24cf947826cc499bc91a33c3addb4fb17eb4cd28b77aec8d89d`; supports `--stage <w7_l1|w7_01|w7_02|w7_03|all>`, `--checkpoint <path>`, `--resume`, and per-stage `signal.alarm(15)`; exits `0` in **`0.40s`** under `flint` and **`0.35s`** under `SYMPY_GROUND_TYPES=python` with `PYTHONOPTIMIZE=0 -B`, with `--checkpoint`/`--resume` roundtrip verified).
+- Verifier: *private checker (omitted from this export)* (`1,470` lines, SHA-256 `4f17295513a8e24cf947826cc499bc91a33c3addb4fb17eb4cd28b77aec8d89d`; supports `--stage <w7_l1|w7_01|w7_02|w7_03|all>`, `--checkpoint <path>`, `--resume`, and per-stage `signal.alarm(15)`; exits `0` in **`0.40s`** under `flint` and **`0.35s`** under `SYMPY_GROUND_TYPES=python` with `PYTHONOPTIMIZE=0 -B`, with `--checkpoint`/`--resume` roundtrip verified).
 
 ---
 
@@ -53,15 +53,15 @@
 
 All existing repository files were audited strictly read-only at HEAD `cadd1f32604b523a7d6a209e645bdaf8920ad528`. Because `6 Pro` operated in a Web UI container without a local Lean toolchain, each response (`prompt_w7_*_response.md`) honestly labeled its inline Lean block as uncompiled; in commit `cadd1f32`, those four modules were ported into `attacks/lean_direct/` with minor tactic adjustments (e.g., `field_simp [hq]; ring` and `add_le_add_left` in `W7-L1`; `Matrix.det_fin_two`/`three` rewrites in `W7-01`; `List.not_mem_nil` and `fin_cases` in `W7-02`; bare imports and explicit `diagonal_grading_poly` / `dot_smul_right` lemmas replacing `decide` over `ℚ` matrices in `W7-03`) and kernel-verified under Lean `4.34.1` with zero warnings and zero `sorry`/`axiom`/`native_decide`/`.statement`.
 
-Executing [webui_audit_w7_batch1_carbon_check.py](../checks/webui_audit_w7_batch1_carbon_check.py) passes all 4 stages in **`< 0.5s`** under both `flint` and `SYMPY_GROUND_TYPES=python`:
+Executing *private checker (omitted from this export)* passes all 4 stages in **`< 0.5s`** under both `flint` and `SYMPY_GROUND_TYPES=python`:
 
 ```text
 [STAGE w7_l1] OK stage_w7_l1 | time=0.153s | maxRSS=91.89 MB
 [STAGE w7_01] OK stage_w7_01 | time=0.015s | maxRSS=92.03 MB
 [STAGE w7_02] OK stage_w7_02 | time=0.150s | maxRSS=93.59 MB
 [STAGE w7_03] OK stage_w7_03 | time=0.082s | maxRSS=93.92 MB
-PASS: webui_audit_w7_batch1_carbon_check.py | stage=all | ground=flint | sha256=4f17295513a8e24c | runtime=0.40s | maxRSS=93.9MB
-PASS: webui_audit_w7_batch1_carbon_check.py | stage=all | ground=python | sha256=4f17295513a8e24c | runtime=0.35s | maxRSS=74.5MB
+PASS: private checker (omitted) | stage=all | ground=flint | sha256=4f17295513a8e24c | runtime=0.40s | maxRSS=93.9MB
+PASS: private checker (omitted) | stage=all | ground=python | sha256=4f17295513a8e24c | runtime=0.35s | maxRSS=74.5MB
 ```
 
 ---

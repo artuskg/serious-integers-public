@@ -1,6 +1,6 @@
 # Wave 12 · Joint-arrow audit and live Lean preflight
 
-**W11-P12 supports zero new full-file implications. The confirmed graph has 31 generating components, 40 unary strongly connected components and coverage of all 41 files.** The certificate contains 67 open route records and three controls for previously known rules. It assigns neither E10-Joint nor E11-Joint. The best triple reaches four of five polynomial-value clauses. A proof of the signed non-bijection clause would take 31 to 30. A second independent saving remains unidentified. *Saved response* *(private archive)* · [Frozen rules](../wave-11/web_ui_prompts/prompt_w11_p12_56pro_graph_multipremise_joint_arrows_hunt.md) · [Gate-B #24](../wave-11/gateb_lean_audit_w11_m77_m79_fable.md#L10)
+**W11-P12 supports zero new full-file implications. The confirmed graph has 31 generating components, 40 unary strongly connected components and coverage of all 41 files.** The certificate contains 67 open route records and three controls for previously known rules. It assigns neither E10-Joint nor E11-Joint. The best triple reaches four of five polynomial-value clauses. A proof of the signed non-bijection clause would take 31 to 30. A second independent saving remains unidentified. *Saved response* *(private archive)* · *Frozen rules* *(private archive)* · [Gate-B #24](../wave-11/gateb_lean_audit_w11_m77_m79_fable.md#L10)
 
 | Selected task | Exact output requested from the live prover | Present evidence | Generator effect of the requested output |
 |---|---|---|---|
@@ -196,12 +196,12 @@ The observed axiom union in each seed is exactly `{propext, Classical.choice, Qu
 
 | Artifact | SHA-256 |
 |---|---|
-| [W12-L1 prompt](web_ui_prompts/prompt_w12_l1_6pro_graph_collapse_1_lean.md) | `dabc90f74d162be4b3353250f52ccaf073e40d82737b7cde1dd89e4916ddc89d` |
+| *W12-L1 prompt* *(private archive)* | `dabc90f74d162be4b3353250f52ccaf073e40d82737b7cde1dd89e4916ddc89d` |
 | `Wave12MarkedSeed.lean` fence bytes | `5015d0a73fdfc63e0f1adbf6923501be7b4fddb24b5e6ca681cb0d5ec5e9f76e` |
 | `Wave12MarkedSeed.olean` replayed object | `c7521d37fc8ff6bcc86eab5d4611adce8fb45575f6eac299b40b9901362636fe` |
 | `SharpMordellConjecture.lean` original input | `2b81a4347503fd0e9083b6356b85c414acc34b54995a08212b87ced7f29d9283` |
 | `SharpMordellConjecture.olean` fresh build | `bef694527e0183b9bd8b06af951e677da1bf7b3a138f593720c00ad1a0c111b8` |
-| [W12-L2 prompt](web_ui_prompts/prompt_w12_l2_6pro_graph_collapse_2_lean.md) | `b8aa48ad39c6bfa6c94ccbe559c44f6ae4a29d5d418c8d062ab30767b48041c1` |
+| *W12-L2 prompt* *(private archive)* | `b8aa48ad39c6bfa6c94ccbe559c44f6ae4a29d5d418c8d062ab30767b48041c1` |
 | `Wave12SignedSeed.lean` fence bytes | `c393095c4f11f481f9af5f23ab18d504a73e91d70a9ac45ca1c1c89537d65b4c` |
 | `Wave12SignedSeed.olean` replayed object | `e53a674c95bd8d8b85240d140a8b2cb2a856a114eb457735e9b5b11f73d5fd15` |
 | `FueterPolyaConjecture.lean` original input | `6263827cc42b657f75d30de92c543551b585b21736f2eed80823429467f42a92` |

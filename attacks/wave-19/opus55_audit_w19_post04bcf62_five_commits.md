@@ -4,11 +4,11 @@ Pinned at `cc78e1d699971d27f7dd31539462ffdea87bb200`. This is the second-family 
 
 | Block | Scope | Claims | VERIFIED | QUALIFIED | REFUTED |
 |---|---|---:|---:|---:|---:|
-| 1 | e_K-free abelian stabilization, 229 and 720 ([`6c1aa0c`](astra_w19_higher_dim_aDg_ek_independence_and_k3_floor.md), [`cc78e1d`](astra_w19_blind_twin_w19_6p3_benchmark.md) Part III, [`6ac485a`](astra_w19_cluster7_erdos_szemeredi_and_d2_k3_closures.md) §4–§6) | 29 | 18 | 11 | 0 |
-| 2 | Z5 Part 2 census and adjoint Selmer ([`9d71548`](astra_w19_z5_part2_dyadic_vs_odd_rnew_and_adjoint_selmer.md), [`cc78e1d`](astra_w19_blind_twin_w19_6p3_benchmark.md) Part II) | 20 | 11 | 9 | 0 |
+| 1 | e_K-free abelian stabilization, 229 and 720 ([`6c1aa0c`](astra_w19_higher_dim_aDg_ek_independence_and_k3_floor.md), *`cc78e1d`* *(private archive)* Part III, [`6ac485a`](astra_w19_cluster7_erdos_szemeredi_and_d2_k3_closures.md) §4–§6) | 29 | 18 | 11 | 0 |
+| 2 | Z5 Part 2 census and adjoint Selmer ([`9d71548`](astra_w19_z5_part2_dyadic_vs_odd_rnew_and_adjoint_selmer.md), *`cc78e1d`* *(private archive)* Part II) | 20 | 11 | 9 | 0 |
 | 3 | K_qual 22 → 21 and Frontier 14 ([`9cd024e`](astra_w19_frontier14_cluster1_satellites_and_uf.md)) | 16 | 8 | 8 | 0 |
 | 4 | Cluster-7 sum–product geometry ([`6ac485a`](astra_w19_cluster7_erdos_szemeredi_and_d2_k3_closures.md) §1–§3) | 12 | 7 | 5 | 0 |
-| 5 | Self-square Artin orders at a zeta zero ([`cc78e1d`](astra_w19_blind_twin_w19_6p3_benchmark.md) Part I) | 11 | 9 | 2 | 0 |
+| 5 | Self-square Artin orders at a zeta zero (*`cc78e1d`* *(private archive)* Part I) | 11 | 9 | 2 | 0 |
 | **Total** | | **88** | **53** | **35** | **0** |
 
 **Verdict.** There are no refutations, and every recomputable number matches. Highlights:
@@ -87,7 +87,7 @@ Then, for every H ≤ W, the search runs over:
 - every normal H₁ ⊴ H without elements of order 8;
 - every normal elementary abelian H₂ ⊆ H₁ of order ≤ 4.
 
-It evaluates 3 + Σ F_σ with F_σ = 1 + 2·1_{H₁} + 4·1_{H₂}, applying both printed improvements: F ≤ 2 for σ² = −I in H₁, and F_{−I} ≤ 4 ([`cc78e1d` L149–L171](astra_w19_blind_twin_w19_6p3_benchmark.md#L149-L171)). The maximum is **exactly 229**. The case maxima are 165, 181, 221 and 229, each within the printed 204/204/224/229.
+It evaluates 3 + Σ F_σ with F_σ = 1 + 2·1_{H₁} + 4·1_{H₂}, applying both printed improvements: F ≤ 2 for σ² = −I in H₁, and F_{−I} ≤ 4 (*`cc78e1d` L149–L171* *(private archive)*). The maximum is **exactly 229**. The case maxima are 165, 181, 221 and 229, each within the printed 204/204/224/229.
 
 The search relaxes one printed constraint: a rank-two H₂ need not contain −I. It is therefore a superset of the admissible configurations, and the bound holds a fortiori. The two improved savings are deformation arguments, read and not re-derived (B1-12).
 
@@ -147,19 +147,19 @@ Hence `UniformMordell ⇒` 6/5 (loss N^{9/10}) is strictly weaker than what is k
 
 ### 1.6 Self-square Artin orders at a zeta zero: VERIFIED
 
-[computed] The verifier builds A₅, S₅ and SL₂(5) from scratch. Its character tables equal those of [Appendix I](astra_w19_blind_twin_w19_6p3_benchmark.md#L257-L385), up to class order and same-dimension label swaps. It reproduces:
+[computed] The verifier builds A₅, S₅ and SL₂(5) from scratch. Its character tables equal those of *Appendix I* *(private archive)*, up to class order and same-dimension label swaps. It reproduces:
 - **Counts.** Raw, nontrivial, projected, B and M columns: 17/8/15/6/6, 43/24/41/13/9 and 32/20/30/12/12. All six printed normal lists are exactly the facets.
-- **The principal-face criterion.** For every nonempty S, max_{i∈S} d_S(u_S)_i ≥ 0 ([L20–L29](astra_w19_blind_twin_w19_6p3_benchmark.md#L20-L29)). It agrees with direct copositivity sampling on 150 random matrices.
-- **Sharp compensation formulas** ([L37–L44](astra_w19_blind_twin_w19_6p3_benchmark.md#L37-L44)). For A₅ 3a: v = max(0, ⌈k²/m⌉ + k − m), count k + max(k, v), weighted 3k + 4(k − v)₊ + 5v. For 2.A₅ 2a: r = max(0, ⌈k²/m⌉ − m), count k + r, weighted 4k + 3r. These hold for 50 attaining vectors (m, k ≤ 5) against all 31/511 face tests, with PSD + nonnegative certificates. They are minimal in 13 exhaustive checks.
+- **The principal-face criterion.** For every nonempty S, max_{i∈S} d_S(u_S)_i ≥ 0 (*L20–L29* *(private archive)*). It agrees with direct copositivity sampling on 150 random matrices.
+- **Sharp compensation formulas** (*L37–L44* *(private archive)*). For A₅ 3a: v = max(0, ⌈k²/m⌉ + k − m), count k + max(k, v), weighted 3k + 4(k − v)₊ + 5v. For 2.A₅ 2a: r = max(0, ⌈k²/m⌉ − m), count k + r, weighted 4k + 3r. These hold for 50 attaining vectors (m, k ≤ 5) against all 31/511 face tests, with PSD + nonnegative certificates. They are minimal in 13 exhaustive checks.
 - **m = k = 1.** This gives 2 compensating zeros for A₅ 3a and 1 for SL₂(5) 2a. The face matrix D[3a, 4] has determinant −2.
-- **The Sym^j strengthening** ([L48](astra_w19_blind_twin_w19_6p3_benchmark.md#L48-L48)). Sym⁷(2b) = 2a + 6s, and c = (1,2,0,0,1,0,0,0,0) gives Q = −2. The least compensating multiplicity rises to 2, attained by (1,−1,0,0,1,0,0,0,1) at dimension cost 9. All 36 cheaper vectors fail the Sym^j system (j ≤ 30).
+- **The Sym^j strengthening** (*L48* *(private archive)*). Sym⁷(2b) = 2a + 6s, and c = (1,2,0,0,1,0,0,0,0) gives Q = −2. The least compensating multiplicity rises to 2, attained by (1,−1,0,0,1,0,0,0,1) at dimension cost 9. All 36 cheaper vectors fail the Sym^j system (j ≤ 30).
 
 So poles of every depth survive every reducible self-square test at every m ≥ 1. The abelian-twist and cone-duality statements are QUALIFIED (read).
 
 ### 1.7 Errata and nits
 
 1. **[`9cd024e` L155](astra_w19_frontier14_cluster1_satellites_and_uf.md#L155-L155) (nit).** "Even the infimum of these exponents exceeds it by 1/6" is true for ℓ ≥ 3, where α(2, 3) = 1/3. But [`ClassGroupTorsionWith`](../../statements_only/statements_only/ClassGroupsAndFields.lean#L66-L68) admits every 0 < l ≤ g. At (d, ℓ) = (2, 2) the EV exponent is 1/2 − 1/4 = 1/4, an excess of 1/12. The conclusion stands. Genus theory makes the quadratic 2-torsion case irrelevant anyway.
-2. **Scope (not an error).** In [`cc78e1d` L7](astra_w19_blind_twin_w19_6p3_benchmark.md#L7-L7), "an absolutely simple ternary Jacobian has onset four" is the local d₀ over ℚ₃. Its global first gluing power still lies in [4, 16] ([`6ac485a` List A](astra_w19_cluster7_erdos_szemeredi_and_d2_k3_closures.md#L264-L269)).
+2. **Scope (not an error).** In *`cc78e1d` L7* *(private archive)*, "an absolutely simple ternary Jacobian has onset four" is the local d₀ over ℚ₃. Its global first gluing power still lies in [4, 16] ([`6ac485a` List A](astra_w19_cluster7_erdos_szemeredi_and_d2_k3_closures.md#L264-L269)).
 
 ## 2. Block 1 ledger: `6c1aa0c` + `cc78e1d` Part III + `6ac485a` §4–§6 (29 claims)
 
@@ -174,9 +174,9 @@ So poles of every depth survive every reducible self-square test at every m ≥ 
 | B1-07 | B_g = Π q^{Σ⌊2g/(q^j(q−1))⌋} with e ∣ B_g; C(g), D_suff(g) ([L42–L51](astra_w19_higher_dim_aDg_ek_independence_and_k3_floor.md#L42-L51)) | q-parts of \|Sp_2g(𝔽_ℓ)\| at three primitive ℓ per q, g ≤ 6; B₂ = 5760; 2-exponent 3g + Σ⌊g/2^j⌋ | VERIFIED |
 | B1-08 | The dimension-only bound is below B_g for all g ≥ 2 ([L76](astra_w19_higher_dim_aDg_ek_independence_and_k3_floor.md#L76-L76)) | Computed for g ≤ 8; for all g the bound is < 11E, 7E, 2E against cofactors ≥ 45, 640, 128 (minimal at g = 2) | VERIFIED |
 | B1-09 | Every surface stabilizes by 428 = 3 + 11·7 + 116·3; mixed/toric 168; at 3, 58; at 5, 8 ([L78](astra_w19_higher_dim_aDg_ek_independence_and_k3_floor.md#L78-L78)) | W built in Sp₄(𝔽₁₁) with element census 1/11/68/48; noninvolutions have an eigenvalue ≠ −1, so F_σ ≤ 3 | VERIFIED |
-| B1-10 | Subgroup census of W by −I and the index ≤ 2 facts ([C7 L142–L153](astra_w19_cluster7_erdos_szemeredi_and_d2_k3_closures.md#L142-L153), [BT L162](astra_w19_blind_twin_w19_6p3_benchmark.md#L162-L162)) | 256 subgroups, [0,1,27,79,79,31,7,1] / [1,10,12,8,0,0,0,0]; 7 index-two subgroups contain ΔQ₈ and (−1,1); H₁ = base when \|H₁\| = 64; 36 squares to −I | VERIFIED |
-| B1-11 | d ≥ 229 suffices for every abelian surface, case table 204/204/224/229 ([BT L147–L171](astra_w19_blind_twin_w19_6p3_benchmark.md#L147-L171)) | Exhaustive (H, H₁, H₂) search in a relaxed superset: maximum exactly 229, case maxima 165/181/221/229 (§1.2) | VERIFIED |
-| B1-12 | Constraints and improved savings: H₂ elementary abelian of order ≤ 4, H₁ free of order 8; F ≤ 2 when σ² = −I in H₁; F_{−I} ≤ 4 by [2] = VF ([BT L153–L160](astra_w19_blind_twin_w19_6p3_benchmark.md#L153-L160)) | Φ₈ on all 48 elements and rank ≤ 2 recomputed; square-zero rigidity and two-row saving arguments read | QUALIFIED |
+| B1-10 | Subgroup census of W by −I and the index ≤ 2 facts ([C7 L142–L153](astra_w19_cluster7_erdos_szemeredi_and_d2_k3_closures.md#L142-L153), *BT L162* *(private archive)*) | 256 subgroups, [0,1,27,79,79,31,7,1] / [1,10,12,8,0,0,0,0]; 7 index-two subgroups contain ΔQ₈ and (−1,1); H₁ = base when \|H₁\| = 64; 36 squares to −I | VERIFIED |
+| B1-11 | d ≥ 229 suffices for every abelian surface, case table 204/204/224/229 (*BT L147–L171* *(private archive)*) | Exhaustive (H, H₁, H₂) search in a relaxed superset: maximum exactly 229, case maxima 165/181/221/229 (§1.2) | VERIFIED |
+| B1-12 | Constraints and improved savings: H₂ elementary abelian of order ≤ 4, H₁ free of order 8; F ≤ 2 when σ² = −I in H₁; F_{−I} ≤ 4 by [2] = VF (*BT L153–L160* *(private archive)*) | Φ₈ on all 48 elements and rank ≤ 2 recomputed; square-zero rigidity and two-row saving arguments read | QUALIFIED |
 | B1-13 | Slope formula s_w = a/10 − max(0, εa − 5h)/(60ε); compact type (εa + h)/(12ε); denominators divide 720 ([L88–L92](astra_w19_higher_dim_aDg_ek_independence_and_k3_floor.md#L88-L92)) | Branch denominators divide lcm(10, 48, 36, 12) = 720; the formula itself is cited (Liu stable types) | QUALIFIED |
 | B1-14 | Rational certificates: slope 143/48 at 2 with orders (7,16,18,23,30); slope 43/36 at 3 with (3,7,7,10,12) ([L94–L101](astra_w19_higher_dim_aDg_ek_independence_and_k3_floor.md#L94-L101)) | Igusa–Clebsch from Mestre transvectants = Igusa root sums at 120 digits; I₁₀ = disc; Liu J's; coefficient mutation rejected | VERIFIED |
 | B1-15 | Odd-prime lower bound n ∣ M(g) for n = q^a with φ(n) ≤ 2g; the 2/5 slope at n = 5; the wild 9/10 test at 5 ([L109](astra_w19_higher_dim_aDg_ek_independence_and_k3_floor.md#L109-L109), [L121](astra_w19_higher_dim_aDg_ek_independence_and_k3_floor.md#L121-L121)) | Half-block sums ≡ (q²−1)/8, a unit, for q ≤ 13, a ≤ 3; Y² = X⁵ − X special fibre; 5v − 3v = 9/10 | VERIFIED |
@@ -189,10 +189,10 @@ So poles of every depth survive every reducible self-square test at every m ≥ 
 | B1-22 | C₃ dyadic certificates: G of degree 16, leading −95, slope 1/4; T⁴ − 2 slope 15/8; residual (Y²+Y+1)⁸; all 240 root differences of value 1/2 ([C7 L163–L172](astra_w19_cluster7_erdos_szemeredi_and_d2_k3_closures.md#L163-L172)) | All recomputed; the difference polynomial of degree 240 has one Newton slope 1/2 and v₂(disc G) = 120 | VERIFIED |
 | B1-23 | C₃ dyadic inertia exactly 16, lower breaks 1 and 5, upper slope 3/2, Swan 6, conductor exponent 10 ([C7 L174–L195](astra_w19_cluster7_erdos_szemeredi_and_d2_k3_closures.md#L174-L195)) | Commutator pairing nondegenerate on the 16 translations over GF(2^m), so the involution lies in inertia; Herbrand φ(5) = 3/2, Swan 4·3/2 = 6; the partial-sum orders 4, 8, 12, 15 were read | QUALIFIED |
 | B1-24 | C₃ glues with 6^{−d} for every d ≥ 16 ([C7 L197–L201](astra_w19_cluster7_erdos_szemeredi_and_d2_k3_closures.md#L197-L201)) | 1 + 14 + 3 = 18 from the coset bound; the improvement to 16 by the explicit quadratic model was read | QUALIFIED |
-| B1-25 | J₃ is absolutely simple ([BT L137–L143](astra_w19_blind_twin_w19_6p3_benchmark.md#L137-L143)) | N₁ = 13, N₂ = 145 at 11; P irreducible; resultant 11⁴(T−1)⁴Q₁Q₂² with primitive nonmonic quartics, so no power of Frobenius splits | VERIFIED |
-| B1-26 | E₁ × B has exact d₀ = 6 (profile 7/8, …, 41/16, d/2); J₃ has local d₀ = 4 at 3 (7/6, 19/9, 55/18, 4) ([BT L122–L137](astra_w19_blind_twin_w19_6p3_benchmark.md#L122-L137)) | Both profiles and defects recomputed from the printed formulas; the E₁ divisor values 5/8 and 7/16 and the J₃ charts are inherited from W17 | QUALIFIED |
-| B1-27 | Jac(y² = 1 + 3x⁴ + x⁵): disc 65333, wild order 32, s = 4/5, attained by 33 ([BT L175–L179](astra_w19_blind_twin_w19_6p3_benchmark.md#L175-L179)) | Disc, factor patterns (5) mod 7 and (1,1,1,2) mod 71, J₁₀ = 2⁸·65333, s = 4/5 and 1 + 30 + 2 recomputed; the order-32 identification was read | QUALIFIED |
-| B1-28 | Finite attainment under a fixed denominator M; countermodel α_d = ds + 1/d ([BT L183–L185](astra_w19_blind_twin_w19_6p3_benchmark.md#L183-L185)) | Discrete-lattice argument checked; the countermodel is subadditive with strictly positive, decreasing defects | VERIFIED |
+| B1-25 | J₃ is absolutely simple (*BT L137–L143* *(private archive)*) | N₁ = 13, N₂ = 145 at 11; P irreducible; resultant 11⁴(T−1)⁴Q₁Q₂² with primitive nonmonic quartics, so no power of Frobenius splits | VERIFIED |
+| B1-26 | E₁ × B has exact d₀ = 6 (profile 7/8, …, 41/16, d/2); J₃ has local d₀ = 4 at 3 (7/6, 19/9, 55/18, 4) (*BT L122–L137* *(private archive)*) | Both profiles and defects recomputed from the printed formulas; the E₁ divisor values 5/8 and 7/16 and the J₃ charts are inherited from W17 | QUALIFIED |
+| B1-27 | Jac(y² = 1 + 3x⁴ + x⁵): disc 65333, wild order 32, s = 4/5, attained by 33 (*BT L175–L179* *(private archive)*) | Disc, factor patterns (5) mod 7 and (1,1,1,2) mod 71, J₁₀ = 2⁸·65333, s = 4/5 and 1 + 30 + 2 recomputed; the order-32 identification was read | QUALIFIED |
+| B1-28 | Finite attainment under a fixed denominator M; countermodel α_d = ds + 1/d (*BT L183–L185* *(private archive)*) | Discrete-lattice argument checked; the countermodel is subadditive with strictly positive, decreasing defects | VERIFIED |
 | B1-29 | Fermat K3: minimum 11d/8 + 1/4 at the main divisor, c_∞ ≥ 1/4, 3 ≤ α₂ ≤ 7/2; second divisor 5d/4 + 1/2; open-chart supremum equality ([AD L146–L188](astra_w19_higher_dim_aDg_ek_independence_and_k3_floor.md#L146-L188), [C7 L207–L249](astra_w19_cluster7_erdos_szemeredi_and_d2_k3_closures.md#L207-L249)) | Deep and shallow coincidence bookkeeping desk-checked (net ≤ 1/4); the lifted-model identities were read; the global floor stays open, as the report says | QUALIFIED |
 
 ## 3. Block 2 ledger: `9d71548` + `cc78e1d` Part II (20 claims)
@@ -210,14 +210,14 @@ So poles of every depth survive every reducible self-square test at every m ≥ 
 | B2-09 | Lattice transfer [r_n/r_B]_P ≤ c^{o(1)}; ratio tally ([Z5 L75–L80](astra_w19_z5_part2_dyadic_vs_odd_rnew_and_adjoint_selmer.md#L75-L80)) | Tally {1: 14, 2: 10, 8: 1} and r_B ∣ r_n recomputed; transfer argument read | QUALIFIED |
 | B2-10 | New dimensions of S₂(Γ₀(N)) at the 11 levels ([Z5 L184–L196](astra_w19_z5_part2_dyadic_vs_odd_rnew_and_adjoint_selmer.md#L184-L196)) | Genus and Möbius newform formula recomputed | VERIFIED |
 | B2-11 | Sign bound r_{n,s} ∣ r_n ∣ 2^w r_{n,s} ([Z5 L165–L169](astra_w19_z5_part2_dyadic_vs_odd_rnew_and_adjoint_selmer.md#L165-L169)) | Idempotent algebra: 2^w e_s ∈ 𝕋 for the w commuting involutions | VERIFIED |
-| B2-12 | Residual-degree Sturm bound v₂(r_n) ≤ w + ⌊D log₂(4√B)⌋ and D_{s,2} ≥ 4 + 2δ − o(1) ([Z5 L173–L180](astra_w19_z5_part2_dyadic_vs_odd_rnew_and_adjoint_selmer.md#L173-L180), [BT L74–L90](astra_w19_blind_twin_w19_6p3_benchmark.md#L74-L90)) | Threshold arithmetic verified; the norm argument was read | QUALIFIED |
-| B2-13 | Parity model: pairwise versus collective dyadic depth ([Z5 L182](astra_w19_z5_part2_dyadic_vs_odd_rnew_and_adjoint_selmer.md#L182-L182), [BT L88](astra_w19_blind_twin_w19_6p3_benchmark.md#L88-L88)) | Denominator 4^d with pairwise modulus 4 computed for d ≤ 5 | VERIFIED |
+| B2-12 | Residual-degree Sturm bound v₂(r_n) ≤ w + ⌊D log₂(4√B)⌋ and D_{s,2} ≥ 4 + 2δ − o(1) ([Z5 L173–L180](astra_w19_z5_part2_dyadic_vs_odd_rnew_and_adjoint_selmer.md#L173-L180), *BT L74–L90* *(private archive)*) | Threshold arithmetic verified; the norm argument was read | QUALIFIED |
+| B2-13 | Parity model: pairwise versus collective dyadic depth ([Z5 L182](astra_w19_z5_part2_dyadic_vs_odd_rnew_and_adjoint_selmer.md#L182-L182), *BT L88* *(private archive)*) | Denominator 4^d with pairwise modulus 4 computed for d ≤ 5 | VERIFIED |
 | B2-14 | Formulas (1), (2), (2a): [m_f]_ℓ = S_ℓB_ℓ/h_ℓ, C_{p,ℓ} = m·gcd(m, p−1, u), [N]₃C₃,₃ = 3^{v₃(n₃)} ([Z5 L211–L241](astra_w19_z5_part2_dyadic_vs_odd_rnew_and_adjoint_selmer.md#L211-L241)) | 35 proven-entry local products recomputed from PARI optimal curves; the proofs cite DFG/DDT/Dummigan | QUALIFIED |
 | B2-15 | The Selmer table's 18 rows ([Z5 L277–L298](astra_w19_z5_part2_dyadic_vs_odd_rnew_and_adjoint_selmer.md#L277-L298)) | Every odd prime of m listed; S·local = [m]_ℓ; /old = [new]_ℓ; exceptional rows consistent | VERIFIED |
 | B2-16 | One-sided bound (R) at reducible 3 and at 2 ([Z5 L302–L366](astra_w19_z5_part2_dyadic_vs_odd_rnew_and_adjoint_selmer.md#L302-L366)) | AB + BA trace identity and the M_g relations checked; derivative-lifting proof read | QUALIFIED |
 | B2-17 | (3), (4), (4a): D₂E_exc S_G = r_n u_G/B_G; abc ⇔ r_n ≪ N^{2+ε}; a failure forces D₂ Π S_ℓ(F) ≥ N^{2+δ−o(1)} ([Z5 L368–L395](astra_w19_z5_part2_dyadic_vs_odd_rnew_and_adjoint_selmer.md#L368-L395)) | Read; rests on B2-14, B2-16 and Part 1's c^{o(1)} bounds | QUALIFIED |
 | B2-18 | Genus-four pullback and the two-way equivalence (5) on irreducible O[3] ([Z5 L399–L408](astra_w19_z5_part2_dyadic_vs_odd_rnew_and_adjoint_selmer.md#L399-L408)) | Monodromy order 12, base genus 0, s⁵ pullback genus 4 (Riemann–Hurwitz), loss δ/(5 + 4δ); finiteness by Faltings | VERIFIED |
-| B2-19 | log m_f ≪ N^{1/3}(log 3N)³ and v₂(r_n) ≤ log₂ m_f ([BT L94–L112](astra_w19_blind_twin_w19_6p3_benchmark.md#L94-L112)) | E¹² bridge and K(x)K(1−x) ≥ π²/4 verified; Stewart–Yu cited | QUALIFIED |
+| B2-19 | log m_f ≪ N^{1/3}(log 3N)³ and v₂(r_n) ≤ log₂ m_f (*BT L94–L112* *(private archive)*) | E¹² bridge and K(x)K(1−x) ≥ π²/4 verified; Stewart–Yu cited | QUALIFIED |
 | B2-20 | Matched-changes table and its tallies ([Z5 L107–L119](astra_w19_z5_part2_dyadic_vs_odd_rnew_and_adjoint_selmer.md#L107-L119)) | All 9 excess ratios, Δv₂, odd and new-order ratios recomputed; rises/ties/falls 6/2/1, 4/3/2, 7/2/0 | VERIFIED |
 
 ## 4. Block 3 ledger: `9cd024e` (16 claims)
@@ -262,17 +262,17 @@ So poles of every depth survive every reducible self-square test at every m ≥ 
 
 | ID | Claim | Evidence | Verdict |
 |---|---|---|---|
-| B5-01 | Appendix I character tables of A₅, S₅, SL₂(5) ([BT L257–L385](astra_w19_blind_twin_w19_6p3_benchmark.md#L257-L385)) | Computed from scratch; equal up to class order and same-dimension label swaps; a mutated SL₂(5) value is rejected | VERIFIED |
-| B5-02 | Principal-face criterion, exact for every integral order vector ([BT L14–L29](astra_w19_blind_twin_w19_6p3_benchmark.md#L14-L29)) | Proof checked; agrees with direct copositivity on 150 random matrices | VERIFIED |
-| B5-03 | Column counts raw/nontrivial/projected/B/M ([BT L27](astra_w19_blind_twin_w19_6p3_benchmark.md#L27-L27), [L56–L58](astra_w19_blind_twin_w19_6p3_benchmark.md#L56-L58)) | 17/8/15/6/6, 43/24/41/13/9, 32/20/30/12/12 | VERIFIED |
+| B5-01 | Appendix I character tables of A₅, S₅, SL₂(5) (*BT L257–L385* *(private archive)*) | Computed from scratch; equal up to class order and same-dimension label swaps; a mutated SL₂(5) value is rejected | VERIFIED |
+| B5-02 | Principal-face criterion, exact for every integral order vector (*BT L14–L29* *(private archive)*) | Proof checked; agrees with direct copositivity on 150 random matrices | VERIFIED |
+| B5-03 | Column counts raw/nontrivial/projected/B/M (*BT L27* *(private archive)*, *L56–L58* *(private archive)*) | 17/8/15/6/6, 43/24/41/13/9, 32/20/30/12/12 | VERIFIED |
 | B5-04 | The printed normal lists are the facets of the cones | Validity, facet rank, and extreme rays equal generators, for all six lists | VERIFIED |
-| B5-05 | A₅ 3a: count k + max(k, v), weighted 3k + 4(k − v)₊ + 5v ([BT L37–L42](astra_w19_blind_twin_w19_6p3_benchmark.md#L37-L42)) | Attaining vectors pass all 31 face tests; lower bound from the binary face and Hecke columns; exhaustive minimality for m, k ≤ 3 | VERIFIED |
-| B5-06 | 2.A₅ 2a: count k + r, weighted 4k + 3r ([BT L37–L44](astra_w19_blind_twin_w19_6p3_benchmark.md#L37-L44)) | All 511 face tests; exhaustive minimality at (1,1), (1,2), (2,2), (2,3) | VERIFIED |
-| B5-07 | m = k = 1 examples; D[3a, 4] has det −2; m = 0 forces nonnegative orders ([BT L46](astra_w19_blind_twin_w19_6p3_benchmark.md#L46-L46)) | Recomputed | VERIFIED |
-| B5-08 | Formal Sym^j strengthening: Sym⁷(2b) = 2a + 6s, Q = −2, cost 9, two zeros ([BT L48](astra_w19_blind_twin_w19_6p3_benchmark.md#L48-L48)) | Newton-recurrence symmetric powers for j ≤ 30; dominance certificate; all 36 cheaper vectors fail | VERIFIED |
-| B5-09 | Poles of every depth survive every reducible self-square test at every m ≥ 1 ([BT L5](astra_w19_blind_twin_w19_6p3_benchmark.md#L5-L5)) | Follows from B5-05, B5-06 and B5-08 for all k | VERIFIED |
-| B5-10 | External abelian twists all tested at once ([BT L52](astra_w19_blind_twin_w19_6p3_benchmark.md#L52-L52)) | Read | QUALIFIED |
-| B5-11 | Projected joint orders = integral dual of B; anti-circularity theorem ([BT L31](astra_w19_blind_twin_w19_6p3_benchmark.md#L31-L31), [L56–L60](astra_w19_blind_twin_w19_6p3_benchmark.md#L56-L60)) | Facets verified (B5-04); sufficiency for large m was read | QUALIFIED |
+| B5-05 | A₅ 3a: count k + max(k, v), weighted 3k + 4(k − v)₊ + 5v (*BT L37–L42* *(private archive)*) | Attaining vectors pass all 31 face tests; lower bound from the binary face and Hecke columns; exhaustive minimality for m, k ≤ 3 | VERIFIED |
+| B5-06 | 2.A₅ 2a: count k + r, weighted 4k + 3r (*BT L37–L44* *(private archive)*) | All 511 face tests; exhaustive minimality at (1,1), (1,2), (2,2), (2,3) | VERIFIED |
+| B5-07 | m = k = 1 examples; D[3a, 4] has det −2; m = 0 forces nonnegative orders (*BT L46* *(private archive)*) | Recomputed | VERIFIED |
+| B5-08 | Formal Sym^j strengthening: Sym⁷(2b) = 2a + 6s, Q = −2, cost 9, two zeros (*BT L48* *(private archive)*) | Newton-recurrence symmetric powers for j ≤ 30; dominance certificate; all 36 cheaper vectors fail | VERIFIED |
+| B5-09 | Poles of every depth survive every reducible self-square test at every m ≥ 1 (*BT L5* *(private archive)*) | Follows from B5-05, B5-06 and B5-08 for all k | VERIFIED |
+| B5-10 | External abelian twists all tested at once (*BT L52* *(private archive)*) | Read | QUALIFIED |
+| B5-11 | Projected joint orders = integral dual of B; anti-circularity theorem (*BT L31* *(private archive)*, *L56–L60* *(private archive)*) | Facets verified (B5-04); sufficiency for large m was read | QUALIFIED |
 
 ## 7. Gate C strength ledger (six anchors)
 
@@ -317,29 +317,29 @@ So poles of every depth survive every reducible self-square test at every m ≥ 
 
 | Stage | Measured (s) | Checks | Code |
 |---|---:|---|---|
-| `custody` | 0.6 | TAR size and SHA-256; 41 `.lean` members byte-equal to the pinned tree; report SHA-256 at the pin and in the tree; first-add commits; commit span from `7cf4cd5`; drift touches no audited input | [L540–L564](../checks/opus55_audit_w19_post04bcf62_five_commits_check.py#L540-L564) |
-| `anchors` | 0.0 | 21 + 9 definition anchors in the coset and Vojta files; literal clauses (jump⁴ to jump⁶, ack 17/18, cut-out degree, common exception, additive error, abc slope literals, `ClassGroupTorsionWith` range) | [L570–L613](../checks/opus55_audit_w19_post04bcf62_five_commits_check.py#L570-L613) |
-| `block1_cuts` | 0.7 | (P_p, F_p) cuts and per-stage savings; binomial depth lemma; thickening degrees; B_g against \|Sp_2g(𝔽_ℓ)\|; 428, 168, 58, 8, 33, 34; Bolza costs; E₁ × B onset; countermodel; half-block units; 720 | [L620–L733](../checks/opus55_audit_w19_post04bcf62_five_commits_check.py#L620-L733) |
-| `block1_W` | 0.3 | W in Sp₄(𝔽₁₁): element orders, Φ₈, 256-subgroup census, index-two subgroups, exhaustive (H, H₁, H₂) maximum 229 | [L743–L865](../checks/opus55_audit_w19_post04bcf62_five_commits_check.py#L743-L865) |
-| `block1_igusa` | 0.1 | Mestre transvectants against Igusa root sums; I₁₀ = disc; orders and slopes 143/48, 43/36; Liu inequalities; C₃ discriminant and valuations; order-32 quintic | [L875–L1036](../checks/opus55_audit_w19_post04bcf62_five_commits_check.py#L875-L1036) |
-| `block1_jac` | 0.4 | J₃ point counts, irreducibility and resultant; J₃ local d₀ = 4; Herbrand and Swan for C₃; G, all 240 root differences, (Y²+Y+1)⁸; commutator pairing (inertia 16) | [L1039–L1209](../checks/opus55_audit_w19_post04bcf62_five_commits_check.py#L1039-L1209) |
-| `block2` | 0.0 | 31 Frey rows by an own Tate algorithm; digits; Brandt products; tallies; N = 39,270 reversal; N = 53,130 excess; matched-changes table; record class and Selmer arithmetic; 18 Selmer rows; 11 new dimensions | [L153–L418](../checks/opus55_audit_w19_post04bcf62_five_commits_check.py#L153-L418), [L1216–L1378](../checks/opus55_audit_w19_post04bcf62_five_commits_check.py#L1216-L1378) |
-| `block2_algebra` | 0.1 | AB + BA trace identity; monodromy of order 12 and the genus-four pullback; δ/(5 + 4δ); Sturm threshold; parity model; K(x)K(1−x) ≥ π²/4 | [L1381–L1468](../checks/opus55_audit_w19_post04bcf62_five_commits_check.py#L1381-L1468) |
-| `block2_census` | 0.9 | Independent radical-pair sieve: 13/117/252/86 and the four maxima | [L1471–L1534](../checks/opus55_audit_w19_post04bcf62_five_commits_check.py#L1471-L1534) |
-| `block2_gp` | 24.3 | PARI/GP `ellisomat` and `ellmoddegree` on all 31 classes; optimal orders; 35 local products | [L1537–L1608](../checks/opus55_audit_w19_post04bcf62_five_commits_check.py#L1537-L1608) |
-| `block3` | 0.6 | F13 digests; 48 free gates (`c00987fa…`); 21 singleton blocks; printed 28; SCCs 37/40; Vojta ⇒ EFC sensitivity; Ackermann, cut-out, packing, EV and Hessian lemmas | [L1615–L1758](../checks/opus55_audit_w19_post04bcf62_five_commits_check.py#L1615-L1758) |
-| `block4` | 0.0 | Fibre map and x(2P) = 96/25; Hessian det h; mixed-power genera and optimum 10; Basit–Lund, Elekes, chain and Solymosi–Wong exponents; Gate C ordering | [L1764–L1832](../checks/opus55_audit_w19_post04bcf62_five_commits_check.py#L1764-L1832) |
-| `block5` | 2.5 | A₅, S₅, SL₂(5) character tables; column counts; facets; criterion against sampling; compensation formulas and minimality; det −2; Sym^j certificate | [L425–L534](../checks/opus55_audit_w19_post04bcf62_five_commits_check.py#L425-L534), [L1839–L2135](../checks/opus55_audit_w19_post04bcf62_five_commits_check.py#L1839-L2135) |
-| `privacy` | 0.0 | 0 hits in the verifier and this report | [L2141–L2153](../checks/opus55_audit_w19_post04bcf62_five_commits_check.py#L2141-L2153) |
-| `ledger` | 0.0 | Ledger IDs contiguous; header table equals the tallies; total row; the report quotes the verifier SHA-256 | [L2156–L2175](../checks/opus55_audit_w19_post04bcf62_five_commits_check.py#L2156-L2175) |
-| `selftest` | 2.0 | 23 mutation controls, each rejected | [L2178–L2233](../checks/opus55_audit_w19_post04bcf62_five_commits_check.py#L2178-L2233) |
+| `custody` | 0.6 | TAR size and SHA-256; 41 `.lean` members byte-equal to the pinned tree; report SHA-256 at the pin and in the tree; first-add commits; commit span from `7cf4cd5`; drift touches no audited input | *L540–L564* *(private checker, omitted from this export)* |
+| `anchors` | 0.0 | 21 + 9 definition anchors in the coset and Vojta files; literal clauses (jump⁴ to jump⁶, ack 17/18, cut-out degree, common exception, additive error, abc slope literals, `ClassGroupTorsionWith` range) | *L570–L613* *(private checker, omitted from this export)* |
+| `block1_cuts` | 0.7 | (P_p, F_p) cuts and per-stage savings; binomial depth lemma; thickening degrees; B_g against \|Sp_2g(𝔽_ℓ)\|; 428, 168, 58, 8, 33, 34; Bolza costs; E₁ × B onset; countermodel; half-block units; 720 | *L620–L733* *(private checker, omitted from this export)* |
+| `block1_W` | 0.3 | W in Sp₄(𝔽₁₁): element orders, Φ₈, 256-subgroup census, index-two subgroups, exhaustive (H, H₁, H₂) maximum 229 | *L743–L865* *(private checker, omitted from this export)* |
+| `block1_igusa` | 0.1 | Mestre transvectants against Igusa root sums; I₁₀ = disc; orders and slopes 143/48, 43/36; Liu inequalities; C₃ discriminant and valuations; order-32 quintic | *L875–L1036* *(private checker, omitted from this export)* |
+| `block1_jac` | 0.4 | J₃ point counts, irreducibility and resultant; J₃ local d₀ = 4; Herbrand and Swan for C₃; G, all 240 root differences, (Y²+Y+1)⁸; commutator pairing (inertia 16) | *L1039–L1209* *(private checker, omitted from this export)* |
+| `block2` | 0.0 | 31 Frey rows by an own Tate algorithm; digits; Brandt products; tallies; N = 39,270 reversal; N = 53,130 excess; matched-changes table; record class and Selmer arithmetic; 18 Selmer rows; 11 new dimensions | *L153–L418* *(private checker, omitted from this export)*, *L1216–L1378* *(private checker, omitted from this export)* |
+| `block2_algebra` | 0.1 | AB + BA trace identity; monodromy of order 12 and the genus-four pullback; δ/(5 + 4δ); Sturm threshold; parity model; K(x)K(1−x) ≥ π²/4 | *L1381–L1468* *(private checker, omitted from this export)* |
+| `block2_census` | 0.9 | Independent radical-pair sieve: 13/117/252/86 and the four maxima | *L1471–L1534* *(private checker, omitted from this export)* |
+| `block2_gp` | 24.3 | PARI/GP `ellisomat` and `ellmoddegree` on all 31 classes; optimal orders; 35 local products | *L1537–L1608* *(private checker, omitted from this export)* |
+| `block3` | 0.6 | F13 digests; 48 free gates (`c00987fa…`); 21 singleton blocks; printed 28; SCCs 37/40; Vojta ⇒ EFC sensitivity; Ackermann, cut-out, packing, EV and Hessian lemmas | *L1615–L1758* *(private checker, omitted from this export)* |
+| `block4` | 0.0 | Fibre map and x(2P) = 96/25; Hessian det h; mixed-power genera and optimum 10; Basit–Lund, Elekes, chain and Solymosi–Wong exponents; Gate C ordering | *L1764–L1832* *(private checker, omitted from this export)* |
+| `block5` | 2.5 | A₅, S₅, SL₂(5) character tables; column counts; facets; criterion against sampling; compensation formulas and minimality; det −2; Sym^j certificate | *L425–L534* *(private checker, omitted from this export)*, *L1839–L2135* *(private checker, omitted from this export)* |
+| `privacy` | 0.0 | 0 hits in the verifier and this report | *L2141–L2153* *(private checker, omitted from this export)* |
+| `ledger` | 0.0 | Ledger IDs contiguous; header table equals the tallies; total row; the report quotes the verifier SHA-256 | *L2156–L2175* *(private checker, omitted from this export)* |
+| `selftest` | 2.0 | 23 mutation controls, each rejected | *L2178–L2233* *(private checker, omitted from this export)* |
 
 ## 11. Reproduction and deliverables
 
-[read] From the repository root:
+Original run (private inputs)
 
 ```
-uv run --offline --with sympy --with numpy python3 -B attacks/checks/opus55_audit_w19_post04bcf62_five_commits_check.py --selftest
+# The checker requires private inputs and is omitted from this export.
 ```
 
 Add `--census` for the box re-enumeration (about 1 s). Add `--gp PATH` with a PARI/GP binary for the modular-degree and optimal-curve cross-check (about 25 s). Verifier SHA-256: `f420c8bcd59ee15d3f90a5ede51b2029aa85b8f9851c0229933d8f6661538357`.

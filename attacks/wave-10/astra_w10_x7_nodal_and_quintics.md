@@ -9,7 +9,7 @@
 | **COMPUTED** | Exact coprime eliminants exclude a single-transposition section family and four secant families. An additional two-jet identity excludes the normal \(V_4\) family with a common image of the fixed branches of one involution. |
 | **OPEN** | The unrestricted saturated nodal-sextic system, including asymmetric curves and higher-\(p\) involution strata outside the exclusions below. No characteristic-zero counterexample was obtained. The number-field height assertion has wider scope. |
 
-Carbon’s audit and checker occur in the pinned tree. The W10-04 response is a working-copy input. Its SHA-256 is `610bfa32872ff564d830281c69aae2c641cb2bda4aca8e24b8c5634e67c4545c`, matching Carbon's recorded bytes. [Audit](webui_audit_w10_03_04_carbon.md#L90-L129) · [Carbon checker](../checks/webui_audit_w10_03_04_carbon_check.py#L909-L945) · *Response* *(private archive)* · [Height statement](../../statements_only/statements_only/FourTermEquation.lean#L24-L38)
+Carbon’s audit and checker occur in the pinned tree. The W10-04 response is a working-copy input. Its SHA-256 is `610bfa32872ff564d830281c69aae2c641cb2bda4aca8e24b8c5634e67c4545c`, matching Carbon's recorded bytes. [Audit](webui_audit_w10_03_04_carbon.md#L90-L129) · *Carbon checker* *(private checker, omitted from this export)* · *Response* *(private archive)* · [Height statement](../../statements_only/statements_only/FourTermEquation.lean#L24-L38)
 
 ## 1. PROVED — an arithmetic-genus bound on all three pair projections
 

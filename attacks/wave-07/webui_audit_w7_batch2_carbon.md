@@ -6,21 +6,21 @@
 
 **Inputs Audited (Strictly Read-Only):**
 - **`W7-04` (Genus-1 `(1, 2)` `MarkedHeightAt 1 1 1` Elliptic Wieferich `IsMarkedDisc`, Arbitrary Admissible Embeddings, Arakelov Covolume, & CM Frobenius-Lift Obstructions):**
-  - Prompt: [prompt_w7_04_6pro_genus1_isdisc_wieferich_and_cm_lift.md](web_ui_prompts/prompt_w7_04_6pro_genus1_isdisc_wieferich_and_cm_lift.md) (`52` lines, SHA-256 `87384d81ab22e1c361badeb60458164fbd964beb4eafe3784b0ef59cfda24d82`)
+  - Prompt: *prompt_w7_04_6pro_genus1_isdisc_wieferich_and_cm_lift.md* *(private archive)* (`52` lines, SHA-256 `87384d81ab22e1c361badeb60458164fbd964beb4eafe3784b0ef59cfda24d82`)
   - Response: *prompt_w7_04_response.md* *(private archive)* (`1,579` lines, SHA-256 `571f57e46b6c4cadb0abc25b96c4da77ba68ac3c7b5a930b4e21bf91a5170fac`)
   - Kernel-Verified Lean `4.34.1` Companion: [Wave7_Genus1_IsDisc_Wieferich_And_CM_Lift.lean](../lean_direct/Wave7_Genus1_IsDisc_Wieferich_And_CM_Lift.lean) (`671` lines, `51` theorems, `14` defs, `0` `sorry`/`axiom`/`.statement`, SHA-256 `eeb17790a38e8c7614ec88f1fc9c502a6d12c9b07d33e58a2edb6d28d8ef1060`)
 - **`W7-05` (Explicit Genus-29 $A_5$-Cover over $\mathbb{F}_{11}$, Integrality-Preserving Nonnegative Counterfeit Table & Spectral Gram, Totally Real $41959^2$ $D(s)$, & `11a1` Landau Sum to $10^6$):**
-  - Prompt: [prompt_w7_05_6pro_a5_5a5b_fnfield_control_and_11a1_landau.md](web_ui_prompts/prompt_w7_05_6pro_a5_5a5b_fnfield_control_and_11a1_landau.md) (`66` lines, SHA-256 `d8e0dc3ec02e26820b774f8064e8f246d27736b2ef1a378695c7606457ec3844`)
+  - Prompt: *prompt_w7_05_6pro_a5_5a5b_fnfield_control_and_11a1_landau.md* *(private archive)* (`66` lines, SHA-256 `d8e0dc3ec02e26820b774f8064e8f246d27736b2ef1a378695c7606457ec3844`)
   - Response: *prompt_w7_05_response.md* *(private archive)* (`1,133` lines, SHA-256 `49a0328574f41456b5a432b63b89039804d6e193ae8c0e50dc862565c14e47e3`)
   - Kernel-Verified Lean `4.34.1` Companion: [Wave7_Wall3_A5_5A5B_And_Landau_Formal.lean](../lean_direct/Wave7_Wall3_A5_5A5B_And_Landau_Formal.lean) (`391` lines, `44` theorems, `34` defs, `0` `sorry`/`axiom`/`.statement`, SHA-256 `4ec32f50af636310627f76ebde7056577af77d50a6922123676ed4b70275d3e7`)
 - **`W7-06` (Direct Archive Lean `4.34.1` Bundle & Gap Audit — Elementary `curveArea` $883/216$ Bound, Literal `[H, Z] = 2Z` `solvable2Datum`, and `IsDisc`/`IsMarkedDisc`):**
-  - Prompt: [prompt_w7_06_6pro_direct_archive_area_mixed_zp_and_isdisc_lean.md](web_ui_prompts/prompt_w7_06_6pro_direct_archive_area_mixed_zp_and_isdisc_lean.md) (`101` lines, SHA-256 `12cfeac4920b6d80b2131c6b9d3eeaecc4095b0198c04b2f1a6e971b08b4a97f`)
+  - Prompt: *prompt_w7_06_6pro_direct_archive_area_mixed_zp_and_isdisc_lean.md* *(private archive)* (`101` lines, SHA-256 `12cfeac4920b6d80b2131c6b9d3eeaecc4095b0198c04b2f1a6e971b08b4a97f`)
   - Response: *prompt_w7_06_response.md* *(private archive)* (`1,130` lines, SHA-256 `e8282144cb979a8e1ac4c573ccc1d917dc0591f0e6aeecc1347f8648392965b0`)
   - Kernel-Verified Lean `4.34.1` Companion: [DirectArrow_Wave7_Area_MixedZP_IsDisc.lean](../lean_direct/DirectArrow_Wave7_Area_MixedZP_IsDisc.lean) (`1,067` lines, `56` theorems, `8` defs, `0` `sorry`/`axiom`/`.statement`, SHA-256 `d03047677b6689f63eb62d835055befea5677d019983382fdad1e982d5b5d465`)
 - **Cross-References & Unmodified Lean 4 Archive:** [november_grh_deep_anatomy_fable.md](november_grh_deep_anatomy_fable.md), [webui_audit_w7_batch1_carbon.md](webui_audit_w7_batch1_carbon.md), [gateb_lean_audit_w7_batch1_astra.md](gateb_lean_audit_w7_batch1_astra.md), [SharpMordellConjecture.lean](../../statements_only/statements_only/SharpMordellConjecture.lean), [ArtinHolomorphy.lean](../../statements_only/statements_only/ArtinHolomorphy.lean), [ExtendedRiemannHypothesis.lean](../../statements_only/statements_only/ExtendedRiemannHypothesis.lean), [SzpiroConjectureSharp.lean](../../statements_only/statements_only/SzpiroConjectureSharp.lean), [ZilberPinkConjecture.lean](../../statements_only/statements_only/ZilberPinkConjecture.lean)
 
 **Standalone Resumable Checkpointed Verification Certificate:**
-- Verifier: [webui_audit_w7_batch2_carbon_check.py](../checks/webui_audit_w7_batch2_carbon_check.py) (`1,780` lines, SHA-256 `0b248143e1bd46316645f367f9ca47e7a729ad1e6f2d9e292080600c77cd739c`; supports `--stage <w7_04|w7_05|w7_06|all>`, `--checkpoint <path>`, `--resume`, and per-stage `signal.alarm(15)`; exits `0` in **`6.40s`** under `flint` and **`6.49s`** under `SYMPY_GROUND_TYPES=python` with `PYTHONOPTIMIZE=0 -B`, with staged `--checkpoint`/`--resume` roundtrip verified).
+- Verifier: *private checker (omitted from this export)* (`1,780` lines, SHA-256 `0b248143e1bd46316645f367f9ca47e7a729ad1e6f2d9e292080600c77cd739c`; supports `--stage <w7_04|w7_05|w7_06|all>`, `--checkpoint <path>`, `--resume`, and per-stage `signal.alarm(15)`; exits `0` in **`6.40s`** under `flint` and **`6.49s`** under `SYMPY_GROUND_TYPES=python` with `PYTHONOPTIMIZE=0 -B`, with staged `--checkpoint`/`--resume` roundtrip verified).
 
 ---
 
@@ -47,18 +47,18 @@
 
 All protected paths (`statements_only/`, `attacks/wave-*/private-response-archive/`, `attacks/lean_direct/`, and existing repository files) were audited strictly read-only against Batch 2 baseline `d1b9873be9282361d8b33af5f29c09392d7e70ed`. Because the `6 Pro` Web UI sessions had no local Lean compiler, each response honestly marked its inline Lean block as uncompiled; in commit `d1b9873b`, the three modules (`2,129` total lines across `Wave7_Genus1_IsDisc_Wieferich_And_CM_Lift.lean`, `Wave7_Wall3_A5_5A5B_And_Landau_Formal.lean`, and `DirectArrow_Wave7_Area_MixedZP_IsDisc.lean`) were ported with minor Mathlib `v4.34.1` tactic adjustments (e.g., explicit `Matrix.diagonal` algebra in `solvable2Datum.deg`, `Module.finrank_pos_iff_exists_ne_zero` in `solvable2Frame_isFrame`, `(μ 1).re` projection in `solvable2_periodPoints_not_countable`, and `LaurentSeries.algebraMap_apply` / `omit [Algebra F E]` in `Wave7_Genus1`) and kernel-verified under Lean `4.34.1` with **`0` errors, `0` warnings, `0` `sorry`, `0` custom `axiom`, and `0` `.statement` placeholder references** (`Wave7_Wall3_A5_5A5B_And_Landau_Formal.lean` compiled verbatim aside from trailing newline normalization).
 
-Executing [webui_audit_w7_batch2_carbon_check.py](../checks/webui_audit_w7_batch2_carbon_check.py) exits `0` in **`6.40s`** under `flint` and **`6.49s`** under `SYMPY_GROUND_TYPES=python` (`PYTHONOPTIMIZE=0 -B`), well below both the `15s` per-stage `signal.alarm` timeout and the `30s` total wall-time ceiling:
+Executing *private checker (omitted from this export)* exits `0` in **`6.40s`** under `flint` and **`6.49s`** under `SYMPY_GROUND_TYPES=python` (`PYTHONOPTIMIZE=0 -B`), well below both the `15s` per-stage `signal.alarm` timeout and the `30s` total wall-time ceiling:
 
 ```text
 [STAGE w7_04] OK stage_w7_04 | time=0.516s | maxRSS=96.38 MB
 [STAGE w7_05] OK stage_w7_05 | time=5.864s | maxRSS=148.81 MB
 [STAGE w7_06] OK stage_w7_06 | time=0.020s | maxRSS=148.81 MB
-PASS: webui_audit_w7_batch2_carbon_check.py | stage=all | ground=flint | sha256=0b248143e1bd4631 | runtime=6.40s | maxRSS=148.8MB
+PASS: private checker (omitted) | stage=all | ground=flint | sha256=0b248143e1bd4631 | runtime=6.40s | maxRSS=148.8MB
 
 [STAGE w7_04] OK stage_w7_04 | time=0.608s | maxRSS=88.03 MB
 [STAGE w7_05] OK stage_w7_05 | time=5.864s | maxRSS=141.08 MB
 [STAGE w7_06] OK stage_w7_06 | time=0.020s | maxRSS=141.08 MB
-PASS: webui_audit_w7_batch2_carbon_check.py | stage=all | ground=python | sha256=0b248143e1bd4631 | runtime=6.49s | maxRSS=141.1MB
+PASS: private checker (omitted) | stage=all | ground=python | sha256=0b248143e1bd4631 | runtime=6.49s | maxRSS=141.1MB
 ```
 
 Staged persistence and `--resume` were verified across `--stage w7_04`, `--stage w7_06 --resume`, and `--stage all --resume` (`[STAGE w7_04] RESUMED`, `[STAGE w7_05] OK`, `[STAGE w7_06] RESUMED`) inside an in-workspace `tempfile.TemporaryDirectory`.
