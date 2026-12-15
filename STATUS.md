@@ -13,13 +13,13 @@ The [evidence ledger](STRENGTH_LEDGER.md) lists the external assumptions. A loca
 
 ## Claim register
 
-**971 active entries** include smaller lemmas, implications, failed approaches and corrections. A claim may concern several statements. AI reviews are internal assessments. They do not count as independent human review.
+**974 active entries** include smaller lemmas, implications, failed approaches and corrections. A claim may concern several statements. AI reviews are internal assessments. They do not count as independent human review.
 
 | Recorded evidence or status | Entries | With direct source links |
 | --- | ---: | ---: |
 | Lean kernel check | 26 | 7 |
 | Three AI families | 22 | 20 |
-| Two AI families | 362 | 275 |
+| Two AI families | 365 | 278 |
 | Qualified | 412 | 293 |
 | Conditional on a preprint | 7 | 2 |
 | Conditional argument | 17 | 3 |
@@ -27,7 +27,7 @@ The [evidence ledger](STRENGTH_LEDGER.md) lists the external assumptions. A loca
 | Refuted | 106 | 40 |
 | Approach set aside | 5 | 0 |
 
-The [public evidence index](CLAIMS.md) has **641** exact source matches. An exact match identifies the cited text. It says nothing about whether the proof is correct. Some sources are summaries. Unmatched entries count towards the research totals only.
+The [public evidence index](CLAIMS.md) has **644** exact source matches. An exact match identifies the cited text. It says nothing about whether the proof is correct. Some sources are summaries. Unmatched entries count towards the research totals only.
 
 ## All 41 statements
 
@@ -38,13 +38,13 @@ Select a statement for the original Lean definition. The last column links to ma
 | 01 | [Abc Inequality Fields](statements_only/statements_only/AbcInequalityFields.lean) | Open | [4 / 6](CLAIMS.md#row-01) |
 | 02 | [Abc Inequality Rationals](statements_only/statements_only/AbcInequalityRationals.lean) | Open | [143 / 173](CLAIMS.md#row-02) |
 | 03 | [Abc Inequality Relative](statements_only/statements_only/AbcInequalityRelative.lean) | Open | [4 / 6](CLAIMS.md#row-03) |
-| 04 | [Artin Holomorphy](statements_only/statements_only/ArtinHolomorphy.lean) | Open | [216 / 312](CLAIMS.md#row-04) |
+| 04 | [Artin Holomorphy](statements_only/statements_only/ArtinHolomorphy.lean) | Open | [219 / 315](CLAIMS.md#row-04) |
 | 05 | [Bogomolov Miyaoka Yau](statements_only/statements_only/BogomolovMiyaokaYau.lean) | Open | [9 / 26](CLAIMS.md#row-05) |
 | 06 | [Bombieri Lang Conjecture](statements_only/statements_only/BombieriLangConjecture.lean) | Open | [1 / 1](CLAIMS.md#row-06) |
 | 07 | [Bombieri Lang Heights](statements_only/statements_only/BombieriLangHeights.lean) | Open | [1 / 1](CLAIMS.md#row-07) |
 | 08 | [Bombieri Lang Hypersurface](statements_only/statements_only/BombieriLangHypersurface.lean) | Open | [1 / 1](CLAIMS.md#row-08) |
 | 09 | [Class Groups And Fields](statements_only/statements_only/ClassGroupsAndFields.lean) | Open | [41 / 61](CLAIMS.md#row-09) |
-| 10 | [Dedekind Conjecture](statements_only/statements_only/DedekindConjecture.lean) | Open | [217 / 306](CLAIMS.md#row-10) |
+| 10 | [Dedekind Conjecture](statements_only/statements_only/DedekindConjecture.lean) | Open | [220 / 309](CLAIMS.md#row-10) |
 | 11 | [Effective Faltings](statements_only/statements_only/EffectiveFaltings.lean) | Open | [1 / 1](CLAIMS.md#row-11) |
 | 12 | [Effective Faltings Cosets](statements_only/statements_only/EffectiveFaltingsCosets.lean) | Open | [1 / 1](CLAIMS.md#row-12) |
 | 13 | [Effective Mordell](statements_only/statements_only/EffectiveMordell.lean) | Open | [1 / 1](CLAIMS.md#row-13) |

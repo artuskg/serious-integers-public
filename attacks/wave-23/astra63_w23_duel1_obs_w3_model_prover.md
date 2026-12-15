@@ -1,0 +1,239 @@
+# Duel 1 · OBS-W3-MODEL · original-field comparison for Rows 25 and 28
+
+**Scope.** PROVER, blind first pass at `ae5901b194fd504dc47bad10609824e8b5783ab1`. *Obstruction rev 1* *(private archive)*, [(O) in CP-W3-036](../persistent/astra63_programm_a_wall3/CP-W3-036.md#L8-L36). Proposed `delta="discharged"` for (O), pending hostile cross-family review.
+**Limit.** Single lineage `[unchecked]`, paper proof, `exec: false`. No award or gate change. The baseline's three-family result is an implication. Neither its projected counting input (P) nor its universal simple-type price follows here.
+
+Throughout, L denotes [LangSilvermanConjecture.lean](../../statements_only/statements_only/LangSilvermanConjecture.lean#L17-L379) and S denotes [SerreUniformityQuestion.lean](../../statements_only/statements_only/SerreUniformityQuestion.lean#L19-L111). Numbers after L or S are source lines.
+
+## 1. LOAD-BEARING PROVED
+
+### 1.1 Verdict and exact statement
+
+**PROVED [theorem | unchecked | universal].** Let $K$ be any archive ground number field, $D=[K:\mathbb Q]$, $A/K$ arbitrary of dimension $g>0$, $c$ any `Embedding` of any size. Let $h_N$ be the absolute degree of the original Néron top differential line with product-area metric, $h_{\rm st}$ its semistable value, $H=1+\max(0,h_{\rm st})$, and $W=\sum_{w\ {\rm bad}}\log Nw$ over **$K$**. For all real $T$,
+\[
+ \boxed{\mathrm{Below}(A,T)\iff T\ge\max(1,W,h_{\rm st}),\qquad
+        \mathrm{Over}(A,T)\iff T\ge\max(1,h_N).}
+\]
+Put $z=8g,\ m=2z,\ n=64m^2,\ b=m!n^m,\ N=15(b+1),\ J=N^{4z^2}$. If a finite set generates in L319–323 and has `c.canon` at most $v$, then
+\[
+ W\le D(NJ)^3(H+v),\qquad
+ 0\le h_N-h_{\rm st}\le g\big(W/D+4g^2\log15\big).
+\]
+Consequently $h_N\le (NJ)^4(H+v)$. Since $H\ge1$ and $v>0$, both predicates hold for **every** $T\ge D(NJ)^6(H+v)$, including equality. The boxed equivalences need no generating points.
+
+| Test | Verdict | Quantity actually tested |
+|---|---|---|
+| L304–333, arbitrary charts, generation and regulator | PROVED | Integral ample class, absolute quadratic height, half-pairing |
+| L335–337, `Below.1` | PROVED | $1$ and the unnormalized $W$ |
+| L338–339, `Below.2a` | PROVED | $h_{\rm st}$ on every compositum after one extension |
+| L340, `Below.2b` | PROVED | $D h_{\rm st}$ against $DT$ |
+| L341–342, `Below.2c` | PROVED | Every qualifying model gives the Néron ideal, with $h_N=h_{\rm st}$ there |
+| L284–286, 367–368, `Over` | PROVED | Both original ideals give $h_N$, and $T\ge1$ |
+| S19–35, 47–109 | PROVED for transport, QUALIFIED for the conclusion | Non-CM and original field retained. Uniform image remains open |
+
+The proof combines the [periodic component and log-lattice arguments](../wave-20/astra63_w20_lane4_r3_audit_big1_turn2_g30_units_hecke_and_models.md#L175-L220) with the [original-field grid of CP-W3-035](../persistent/astra63_programm_a_wall3/CP-W3-035.md#L8-L62). The argument here uses a single reduction modulo each assigned prime in the grid and a separate level-15 trace estimate.
+
+### 1.2 What the archive takes as height and generation
+
+L105–151 gives a proper geometrically integral group, hence an abelian variety in characteristic zero. For L155–157, 304–315 the tuples $(s_{ji})_i$ define projective maps on $U_j$ by `self`. On overlaps `inf` makes the transition factor a unit, and `mul` tested at the function-field point gives equality of sections by integrality. They glue by `cover` and the inverse image of the $i$th coordinate chart is exactly $U_i$. Two geometric points over one image thus share a chart and agree by `inj`. The map is proper and quasi-finite, hence finite. Its pullback $L_0$ of $\mathcal O(1)$ is ample, even without an immersion on tangent spaces.
+
+An inactive tuple is zero with log height zero. All active tuples have the same nonnegative height by the product formula. Mathlib v4.34.1 uses [products of maxima](https://github.com/leanprover-community/mathlib4/blob/v4.34.1/Mathlib/NumberTheory/Height/Basic.lean#L231-L278) with [infinite multiplicities and finite places](https://github.com/leanprover-community/mathlib4/blob/v4.34.1/Mathlib/NumberTheory/Height/NumberField.lean#L49-L93), $|x|_w=(Nw)^{-\operatorname{ord}_w x}$. L327–330 divides by $D$ exactly once. For $L_+=L_0\otimes[-1]^*L_0$, the height machine gives
+\[
+ h_{L_0}([k]P)=\tfrac12 k^2\widehat h_{L_+}(P)+O_P(k+1).
+\]
+Indeed the antisymmetric difference is in $\mathrm{Pic}^0$ and contributes linearly. Thus `limUnder` is an actual limit $q=\widehat h_{L_+}/2$, the canonical quadratic height for the **integral** polarization $\phi_{L_0}$. A geometric symmetric representative of that polarization has height $q$ since symmetric representatives differ by torsion. This is positive definite on the free Mordell–Weil lattice, with finite rational sublevels by Northcott. L332–333 takes the Gram determinant for $(q(P+Q)-q(P)-q(Q))/2$.
+
+L319–323 says that the rational preimage under one $[k]$, $k>0$, of the subgroup generated by ground endomorphism images is dense. Its image is dense by surjectivity of $[k]$, and conversely one can take $k=1$ for a dense module. Density persists geometrically by expanding coefficients in a ground-field basis. A torsion set cannot generate by Mordell–Weil, so $v>0$. Choose $s\le g$ original points $P_j$ still generating. Until full dimension is reached some new point has an endomorphism image nontorsion modulo the current connected closure, else the quotient sees only its finite rational torsion. Each addition raises dimension. We charge only $q(P_j)$.
+
+### 1.3 Regularity and ordinary lattices
+
+For L17–35, 64–66 the spectrum of the affine ring is birational to $A$ and the coordinate map is generically finite separable. Shrink the target so that this map is finite étale and the source lies in the common birational open, discarding lower-dimensional images. Over each complex embedding the homomorphisms in the sum are precisely the sheets. Change of variables gives, for the rational form $\omega$ represented by the chart,
+\[
+ \mathrm{archSqNorm}_\sigma=\|\omega\|_\sigma^2
+ =\frac{i^{g^2}}{2^g}\int_{A_\sigma(\mathbb C)}\omega\wedge\bar\omega .
+\]
+Exceptional fibres, even infinite ones, lie over a null set. The integral off the omitted divisors still diverges at a pole of order $d\ge1$ by $\int_0^\epsilon r^{1-2d}\,dr$. Normality therefore gives global regularity, nonzero by separability and the coefficient condition. Such forms are invariant since invariant top forms trivialize the canonical line and global functions are constant. Conversely each nonzero invariant form occurs by adjoining its coefficient in separating coordinates to those coordinates and finitely many field generators.
+
+For any number field $F$ in the comparison let $\mathcal B_F$ be the Néron model of $A_F$, smooth, separated and of finite type by the Néron existence theorem. At each finite place $u$ write $\omega=a_u\eta_u$ for a generator of its invariant top line over the local DVR, and put
+\[
+ I_F(\omega)=\prod_u\mathfrak p_u^{-\operatorname{ord}_u a_u},\qquad
+ h_N(A/F)=-\frac{\log N I_F(\omega)+\sum_{\tau:F\to\mathbb C}\log\|\omega\|_\tau}{[F:\mathbb Q]} .
+\]
+This is a nonzero fractional ideal with finite support since the line is invertible. Indeed $c\omega$ is integral precisely when $\operatorname{ord}_u c\ge-\operatorname{ord}_u a_u$ at every $u$, including $c=0$ by convention. The log norm of the ideal is $-\sum_u\operatorname{ord}_u(a_u)\log Nu$. Rescaling cancels by the product formula. For extended forms the archimedean average equals the original one, exactly the two denominators of L249–252.
+
+L206–216, 221–243. Smoothness, flatness and the integral generic fibre make the total model regular with dense generic fibre. The displayed germs are exactly stalks in the function field. `RegularOn` tests the image of the top relative differential module, by the generators $a\,df_1\wedge\cdots\wedge df_g$. The Néron model tests precisely $I_F$ by translation and any vertical generic point over each prime. L234–236 gives uniqueness by applying the mapping property in both directions, so every `IsNeron` model gives it.
+
+Every such vertical DVR is an `IsSmoothPlace` as a localization of a smooth algebra. Conversely a test ring is a noetherian valuation ring with the given fraction field, hence a field or DVR, essentially smooth over $\mathcal O_F$. Indeed in an essentially finite presentation formal lifting modulo the squared defining ideal splits the conormal map. Choose a local basis of the conormal, lift generators by Nakayama and invert a nonvanishing Jacobian minor to obtain a smooth neighborhood. For a horizontal DVR properness gives the map to $A$. At a vertical DVR inverting nonzero base elements gives the function field. In both cases finite presentation spreads the generic map to the generic fibre of a neighborhood, then the Néron property extends it. Pullback proves integrality for $I_F$, including the trivial field test. Thus `smoothMultipliers` equals $I_F$ exactly, proving both original comparisons L284–286.
+
+### 1.4 Why the universal smooth-model condition cannot raise the degree
+
+Let $X$ be a smooth model in L221–228 and $j:X\to\mathcal B_K$ its generic-identity comparison. Pullback gives $I_K\subseteq I_X$. A larger fractional ideal can **raise** the degree. For proper $X$, $j$ is proper with dense image, hence surjective. Over each prime a vertical component dominates one downstairs and the corresponding DVRs are equal by local inclusion in the same fraction field. This forces equality of ideals. Smooth proper base change on $H^1$ and Néron–Ogg–Shafarevich give good reduction.
+
+In L270–272 the [Hom multiplication](https://github.com/leanprover-community/mathlib4/blob/v4.34.1/Mathlib/CategoryTheory/Monoidal/Cartesian/Mon.lean#L207-L239) is pointwise, so the power is $[n]$. At a DVR with uniformizer $\pi$ and residue characteristic $p$, use just the locally quasi-finite extension $f$ of $[p]$. Then $jf=[p]j$ by density. Surjectivity and quasi-compactness give a nonempty special fibre with finitely many components, all of dimension $g$ by smoothness and generic density. Quasi-finiteness maps each dominantly to a component, hence every component eventually reaches a cycle.
+
+Let $\xi$ be a periodic generic point of period $l$, $\zeta=j(\xi)$, $U=\kappa(\xi)$, $V=\kappa(\zeta)$. If $\operatorname{trdeg}V<g$ over the residue field, take two copies of $U$ over $V$ with independent transcendence bases. Their intersection is algebraic over $V$. This defines a point of $X\times X$ over the DVR with both projections $\xi$ and equal image in the Néron special fibre. In its smooth local ring complete $\pi$ to regular parameters and quotient by the others. The resulting DVR gives two points $x_1,x_2$ preserving the vertical order, with these residue maps.
+
+The images $jf^{lk}x_i$ agree modulo $\pi^{lk+1}$ because $[p](t)=pt+O(t^2)$ on the formal group raises positive depth by at least one. For lifts in $\mathcal O_{X,\xi}$ of a finite set of field generators of $U$ over the residue field, write each as $a/d$ with $a,d\in\mathcal O_{\mathcal B_K,\zeta}$ by birationality. The order of $j^*d$ stays fixed under $(f^l)^*$ since this local map fixes $\pi$. The numerator has at least that order. Taking $lk+1$ larger than all these denominator orders gives identical residues of the quotients. The two copies agree on $(f^{lk})^*U$, of transcendence degree $g$ by dominance, a contradiction. This argument allows inseparability.
+
+Thus periodic components dominate components downstairs, and so do predecessors since image dimension cannot increase. Vertical DVRs agree. The comparison Jacobian is a unit there and on the generic fibre, hence everywhere by purity for a principal divisor. The map is étale and separated birational, hence an open immersion by Zariski's main theorem. Dominance of $[p^l]$ on the image component forces semiabelian reduction since an iterate kills any geometric unipotent radical. Any retained component tests the entire invariant lattice. This proves L341–342 even for opens without a group structure. It also proves persistence of the identity lattice under finite extension at semistable places by applying the same argument to the base-changed Néron model, whose fibrewise multiplications remain quasi-finite. Hence any qualifying $X$ gives $h_N=h_{\rm st}$, and with no such $X$ the implication in L341–342 is vacuous.
+
+### 1.5 The extension infimum, including valuations of arbitrary rank
+
+Take $F_0=K(A[15])$, Galois of relative degree $M_0\le15^{4g^2}$. Full level 3 or 5 prime to the residue characteristic gives everywhere semistable reduction by the semistable reduction criterion. In L183–188, 254–258 the compatibility, linear independence and generation conditions identify the function field with that of the constant base change. The same holds for tensor injectivity and adjoin in L75–81 by geometric integrality. All such extensions are available. By §1.4, $F_0$ witnesses `Eventually` for every further embedding and every isomorphic compositum when $T\ge h_{\rm st}$. Conversely extend any witness and $F_0$ to a common field to get necessity.
+
+Fix $w$ of $K$, $u\mid w$ in $F_0$, and $\alpha_w=\operatorname{ord}_u(a_u)/e(u/w)$. This is independent of prolongation by conjugacy and unchanged by further extension. L39–51 tests exactly the place above $w$ by positivity of order. The ratio of the two orders of the nonzero integer $Nw$ is $1/e(w'/w)$, so the price of $c\ne0$ is $-\operatorname{ord}_{w'}(c)\log Nw/e(w'/w)$.
+
+**Lower bound for each outer choice.** For any earlier field and prime in L75–84 pass to a common extension with $F_0$ above that prime. Restrict its Néron identity-component vertical DVR back to the earlier function field. It meets constants correctly and powers of $Nw$ clear every denominator by discreteness upstairs. In that DVR every nonzero function is $\pi^j$ times a local unit for a base uniformizer $\pi$ with $d\pi=0$. Hence $d\log$ of every nonzero function is integral there. Conversely $df=f\,d\log f$ for integral $f\ne0$. Every L53–58 expression $\omega=c\sum a_j\bigwedge_i d\log u_{ji}$ in the restricted ring therefore forces $\operatorname{ord}_{w'}(c)/e(w'/w)\le\alpha_w$. This one term bounds the supremum below by $-\alpha_w\log Nw$, even if its scalar set is empty.
+
+**Upper bound for one outer choice.** At this one place over $F_0$ use [Künnemann, Theorem 5.6(iii) and correction §5.8, pp. 517–518](https://www.numdam.org/item/10.1016/s0012-9593(01)01068-0.pdf#page=15). The variety has semiabelian reduction and an ample bundle. After finite field extension localize the integral closure at a prime above the place. This gives a projective regular model with reduced strict normal crossings. Its smooth locus maps to the Néron model. The pulled-back invariant generator $\eta$ extends to the relative dualizing line by normality since the omitted crossings have codimension at least two.
+
+At a closed point take actual component equations $t_1,\ldots,t_{b'}$ (write $b'$ for the number of branches), absorbing a unit so $\pi=\prod_{i=1}^{b'}t_i$, and lifts $x_j$ of stratum parameters. These give an étale map to the split hypersurface chart by regular parameters and residue separability. Its residue generator on the generic fibre, up to a unit and sign, is
+\[
+ \bigwedge_{i<b'} d\log t_i\ \wedge\ \bigwedge_{j=1}^{g+1-b'} dx_j .
+\]
+Indeed eliminate the last component coordinate by dividing by $\prod_{i<b'}t_i$. Strictness gives these functions in the given field itself, so the expression uses the field units of L56–58. These neighborhoods cover the special fibre. By properness **every** admitted valuation ring has a center, so $\eta$ belongs to its logarithmic lattice by the displayed formula and $dx=x\,d\log x$ for $x\ne0$. Thus the coefficient of $\omega$ in $\eta$ works for the entire supremum. No single strict model stable under arbitrary ramification was used.
+
+Consequently `finLogNorm` is $-\alpha_w\log Nw$. Only finitely many terms survive in L86–91. By $\sum_{u\mid w}e_uf_u=[F_0:K]$, their sum is $\log N I_{F_0}/[F_0:K]$. The leading minus and the half log of the squared norm give `relFaltingsHeight` $=D h_{\rm st}$. This proves L338–340.
+
+### 1.6 Exact original jump and wild bound
+
+For $u\mid w$ in $F_0$ let $\Lambda_w,\Lambda_u$ be the Lie lattices and $R_u$ the upstairs DVR, working at completions (Néron models commute with completion here). Set
+\[
+ j_u=\operatorname{length}_{R_u}(\Lambda_u/(\Lambda_w\otimes R_u)).
+\]
+The Néron map induces the inclusion. On top differentials its determinant has order $j_u$, so $\operatorname{ord}_u a_u=e_u\operatorname{ord}_w a_w-j_u$. In particular
+\[
+ h_N-h_{\rm st}=D^{-1}\sum_w(j_u/e_u)\log Nw .
+\]
+The ratio is independent of the semistable extension by §1.4. This is the base-change conductor contribution, with no identification with an Artin conductor.
+
+For the reverse lattice control, Weil-restrict an affine smooth identity neighborhood upstairs. It is smooth downstairs and the generic sum of conjugates extends to the downstairs Néron model. Its differential sends $\Lambda_u$ into $\Lambda_w$ by field trace. Apply this to all $R_u$-multiples of every vector. Trace duality gives $\Lambda_u\subseteq\mathfrak D_{u/w}^{-1}(\Lambda_w\otimes R_u)$. Thus
+\[
+ 0\le j_u/e_u\le g\,\operatorname{ord}_u(\mathfrak D_{u/w})/e_u
+ \le g(1-1/e_u+\operatorname{ord}_w e_u).
+\]
+For the last step remove the unramified part and differentiate an Eisenstein polynomial of a uniformizer. The nonzero derivative terms have distinct orders modulo $e_u$, so the leading term bounds the minimum. Good places have zero jump even under ramification. As $e_u\mid M_0$ and $\sum_w\operatorname{ord}_w(M_0)\log Nw=D\log M_0$, summation proves the asserted bound including wild additive places.
+
+### 1.7 Charging bad reduction at the original primes
+
+L163–177 gives exactly inertia. The residue condition preserves the valuation ring in both directions by testing inverses of nonintegral elements. The embeddings into the algebraic $p$-adic closure realize prolongations. Good reduction fixes all prime-to-$p$ torsion by finite étaleness. Conversely the printed condition implies trivial inertia on any auxiliary Tate module, enough by Néron–Ogg–Shafarevich. Bad primes are finite by spreading out. Since every summand is positive their set is the least-cost witness in L336–337. We next bound its cost without a product hypothesis.
+
+**Principal auxiliary variety.** On $Z=A^4\times(A^\vee)^4$ let $\lambda$ repeat $\phi_{L_0}$ four times, $d=h^0(A,L_0)$, and choose an integral four-square matrix $U^tU=(d-1)I_4$. Use
+\[
+ \Xi=\begin{pmatrix}\lambda&-U\\-U^t&d\lambda^{-1}\end{pmatrix}.
+\]
+The polarization type implies $d$ kills the kernel. Pullback by $(x,y)\mapsto(Ux-y,\lambda x)$ gives $\operatorname{diag}(\lambda,\lambda)$. The map has degree $d^8$, so $\Xi$ is principal, restricting to the original class on the first axis. These block entries are defined over $K$. Good reduction of $A$ and $Z$ is equivalent over any extension by products and duality. By [duality, Suzuki Thm 1.1](https://arxiv.org/pdf/2504.04993v3#page=1) and additivity, $h_{\rm st}(Z)=8h_{\rm st}(A)$.
+
+Use $E=K(Z[N])$ with $[E:K]\le J$, again semistable. Primes over rational $p\le N$ cost at most $DN\log N$. Original primes remaining bad upstairs cost at most $32DJ(8H+2z)$. Indeed [de Jong–Shokrieh Thms A, B, (1.7), (12.1)](https://arxiv.org/pdf/1810.02637v3#page=3) bound the sum of tropical second moments times $\log Nu$ by $[E:\mathbb Q](h_{\rm st}(Z)+z\log(\pi\sqrt2))$. A positive toric rank gives an integral positive period Gram matrix of determinant at least one. A ball of radius $1/4$ occupies at most half a fundamental volume by the enclosing cube, so the moment is at least $1/32$. One upstairs place per original prime suffices. The same bound applied to the principal eightfold construction gives $h_{\rm st}(B)\ge-2\dim B$ for any abelian variety $B$.
+
+At each remaining bad $w$ select one $u\mid w$ in $E$, now good for $Z$, and $\sigma\in I(u/w)$ acting nontrivially on $A[3]$. Inertia on the 3-adic Tate module is finite nontrivial, and the level-three congruence kernel is torsion-free by binomial expansion. The descent action specializes to a polarized automorphism $\iota_u$ of $\bar Z$ preserving the axes and commuting there with ground endomorphisms. It is nontrivial on the first axis by étale torsion specialization. This uses no scalar or quadratic description of inertia.
+
+**One grid per $\sigma$.** On $X=Z^2$ with product principal polarization $\Lambda$ take all labels
+\[
+ (Q,\sigma Q),\qquad Q=T_0+\sum_{j=1}^s i_jP_j,\qquad
+ T_0\in Z[N],\quad 0\le i_j\le b .
+\]
+The points $P_j$ lie on the first axis of $Z$. Reductions of the pairs lie on the graph of $\iota_u$ at every place assigned to $\sigma$. Count labels with repetitions.
+
+Choose a smallest-dimensional geometric abelian subvariety $Y\subset X$ having a coset with at least fraction $d_Y/b$ of the labels, $d_Y=\deg_{n\Lambda}Y$ (top intersection). $X$ qualifies since $d_X=b$. Fixing the indices suitably retains at least $N^{2z}/b$ torsion labels, whereas a proper projected coset contains at most $N^{2z-2}$ of them. Hence both projections $f_i:Y\to Z$ are onto. Fixing all labels except $i_j$ suitably retains at least $(b+1)/b>1$ entries. So $Y$ contains a nonzero integer multiple of every $(P_j,P_j)$.
+
+All such $Y$ descend to $E$. Galois acts on the endomorphism lattice of $X$ through a finite group trivial modulo three, since differences killing $X[3]$ factor through $[3]$. Thus it fixes the lattice, and $Y$ is the image of a multiple of a rational projector by complete reducibility. Write $c_0=\dim Y$, $M=\Lambda|_Y$ and $\mathcal L$ for the symmetric bundle of class $nM$ given by pulling the Poincaré bundle back along $(1,\phi_M)$ and taking power $n/2$. This works over $E$ since the Poincaré pullback has class $2M$ by the theorem of the square.
+
+Translate the retained points by subtracting one of them, obtaining $S_0\subset Y(E)$ with $0\in S_0$. The $m$-fold sumset has full evaluation rank for $\mathcal L$. Otherwise a divisor $D_0$ of that system contains it. The nested nonempty intersections $W_j=\bigcap_{x\in jS_0}(D_0-x)$ for $0\le j\le c_0$ have component degree sums at most $d_Y$ by successive intersection, retaining any contained components. Two successive top dimensions agree. A top component $C$ of the later intersection is translated by $S_0$ onto top components of the earlier $W_j$. Thus $\bigcap_{x\in C}(W_j-x)$ contains $S_0$ and is a union of cosets of $Y'=\operatorname{Stab}(C)^0$ of smaller dimension than $Y$. It too is cut by finitely many translates of $D_0$ by Noetherianity. At most $d_Y/d_{Y'}$ cosets suffice, so one retains fraction at least $d_{Y'}/b$ of all labels after undoing translation. This contradicts minimality.
+
+Choose $R=h^0(Y,\mathcal L)=n^{c_0}\chi$ independent evaluations, $\chi=h^0(M)$ for a geometric representative. Each chosen point has $M$-height at most $2m^2g^2 b^2v$ by the triangle inequality for $\sqrt q$ on each axis, since torsion costs zero and each summed coefficient difference has absolute value at most $mb$.
+
+**Loss of rank after reduction.** At an assigned $u$, $Y$ has good reduction by its Tate module inclusion. The combined map on the good fibres has finite kernel since the pulled-back polarization has constant positive top intersection. Its factors are the reductions $\bar f_i$. Suppose $\bar f_2=\iota_u\bar f_1$. Then $z\le c_0\le z$ since the combined image lies in a graph. Both generic projections are isogenies of degree at most $b$ since $z!\deg f_i=(f_i^*\Xi)^z\le M^z\le b$. Since $p>N>b$, their finite étale kernels agree upstairs by agreement on the special fibre and étale specialization. Their intersection is trivial, so both are isomorphisms. Then $f_2 f_1^{-1}$ lifts $\iota_u$. Specialization is injective on Hom by auxiliary torsion, so the lift preserves the first axis and commutes there with every ground endomorphism. Its differences on the $P_j$ are torsion by the slice argument. A common multiple of the dense module is dense, forcing identity on that axis, a contradiction.
+
+Thus $h=\bar f_2-\iota_u\bar f_1$ has rank $r>0$. All rows reduce into $V=(\ker h)_{\rm red}$ because addition and subtraction preserve the special graph. By the parallelogram identity $h^*\Xi\le 2M$ in nef order on the special fibre. Intersect its $r$th power with $M^{c_0-r}$. The projection formula bounds $\deg_M V$ by $2^r\deg_M Y$ since the image has degree at least one and any scheme multiplicity only increases the intersection. Riemann–Roch on the smooth translates comprising $V$ gives
+\[
+ \frac{h^0(V,\mathcal L|_V)}R
+ =\frac{\deg_M V}{\deg_M Y}\frac{c_0!}{(c_0-r)!n^r}
+ \le(2m/n)^r<1/2.
+\]
+Here the polarizations extend over good reduction. Indeed extend an ample representative after scalar extension by closing a divisor on the regular model. Semicontinuity gives effectivity, hence nefness by translations, and constant positive top degree then gives ampleness on the abelian special fibre.
+
+Consequently the determinant vanishes to order at least $R/2$ already over $\mathcal O_{E,u}$, since the reduced evaluation map factors through the displayed space of sections and each missing rank contributes at least one elementary divisor of positive order. The even Poincaré construction extends there, and sections commute with base change by higher cohomology vanishing for ample bundles on abelian varieties. At a prolongation of index $e$ the lower bound is **$eR/2$**. Indeed a Moret–Bailly model there is the good model by §1.4 applied to the semiabelian group scheme, whose open subgroup image contains the entire connected good fibre. Rigidified extensions agree since vertical divisors on this good model come from the base. This justifies charging the old order before any auxiliary ramification.
+
+**Global upper bound.** Use [Pazuki §2.2 and Thm 3.4(i),(ii),(v)](https://arxiv.org/pdf/0907.1458v2#page=12) over a finite $E'/E$ for $\mathcal L$ and these rows. The evaluation line degrees, normalized by $[E':\mathbb Q]$, are $n$ times their $M$-heights. The probability-Haar source slope is
+\[
+ \mu=-h_D(Y)/2+\tfrac14\log(R/(2\pi)^{c_0}),\qquad
+ h_D(Y)=h_{\rm st}(Y)+(c_0/2)\log\pi .
+\]
+The determinant degree formula, with $\Delta_\tau$ the archimedean evaluation determinant norm, gives
+\[
+ \frac{\sum_{u\ {\rm assigned}}\log Nu}{2[E:\mathbb Q]}
+ \le 2nm^2g^2 b^2 v-\mu+R^{-1}\operatorname{avg}_{\tau}\log\Delta_\tau .
+\]
+Indeed the left side is bounded by total finite cokernel length weighted by log norms divided by $R[E':\mathbb Q]$, using $\sum ef=[E':E]$. Other finite contributions are nonnegative.
+
+For details of the error, the complementary subvariety in principally polarized $X$ adds with $Y$ by an isogeny of degree $\chi^2$ since their intersection is $\ker\phi_M$. [Faltings comparison and Gaudron–Rémond Prop. 3.6](https://arxiv.org/pdf/1105.1230v1#page=7), the lower bound on the complement, and $R\le d_Y\le b$ give
+\[
+ h_{\rm st}(Y)\le16H+2m+\log b,\qquad
+ \operatorname{avg}\rho^{-2}\le11\max(1,h_D(Y),\log\deg_M Y)
+\]
+for the shortest period $\rho$ in the $M$ metric. A unit section in probability $L^2$ has pointwise norm at most
+\[
+ e^{\pi/2}\sqrt{\chi/\nu_{2c_0}}\ n^{c_0/2}\max(1,3/\rho)^{c_0}.
+\]
+Use the holomorphic mean inequality on an injective ball of radius $\min(1,\rho/3)/\sqrt n$ in a centered frame of norm $e^{-\pi n\|x\|^2/2}$, with lattice covolume $\chi$ and Euclidean unit ball volume $\nu_{2c_0}$. This bounds each evaluation functional. Put $B_0=H+m+\log b$. Then $h_D(Y)\le16B_0$ and $-\mu\le9B_0$. By Hadamard, $\nu_{2c_0}\ge(2/\sqrt{2c_0})^{2c_0}$ and $\log^+(1/\rho)\le\rho^{-2}/2$, the mean log determinant per row is at most
+\[
+ \pi/2+\tfrac12\log b+\tfrac m2\log(2m)+m\log3+88m B_0 .
+\]
+The two error terms together are at most $512(m+1)^2B_0$. Thus the right side is at most $nb^3(H+v)$ using $b\ge n^2$ and $m+\log b\le2b$.
+
+Sum over at most $J$ choices of $\sigma$, keeping $\log Nw\le\log Nu$. We obtain
+\[
+ W/D\le N\log N+32J(8H+2z)+2n b^3J^2(H+v)\le(NJ)^3(H+v).
+\]
+Indeed $8+2z\le 2N$, $n\le J$, $15b<N$ and $NJ\ge 30$. This covers twists of any order and all nonproduct inputs. In §1.6 use $4g^2\log15\le\log J\le (NJ)^3$ and $1+2g\le NJ$ to obtain the stated bound on $h_N$. The least bad set, §1.5 and §1.4 give both directions of the first equivalence in §1.1. Existence of a regular chart and §1.3 give the second. This proves (O).
+
+### 1.8 Row 28 transport and boundary witnesses
+
+S19–35, 47–57, 67–77, 87–96, 100–109 quantify over a nonsingular Weierstrass curve ($\Delta\ne0$ or `IsElliptic`). Embed any such number field $F$ isomorphically onto $K\subset\overline{\mathbb Q}$. This preserves degree, discriminant, prime thresholds and the Galois action up to identification of algebraic closures. Setting $Y=2y+a_1x+a_3$ and $X=x+b_2/12$ gives $Y^2=4X^3-(c_4/12)X-c_6/216$. Complex uniformization supplies exactly the period pairs of that equation, whose lattice multipliers are its geometric endomorphisms. The printed condition is therefore $\operatorname{End}_{\bar F}W=\mathbb Z$, invariant under extension since every embedding extends. It must be imposed separately. Neither generation nor the bad-support estimate is a hypothesis of S.
+
+For prime $p$ any basis identifies $(\mathbb Z/p)^2$ with all geometric $p$-torsion. The image over an extension is a subgroup of the original image, so $\mathrm{SL}_2$ containment upstairs would suffice downstairs. For $p\nmid\operatorname{disc}F$, $F\cap\mathbb Q(\mu_p)=\mathbb Q$ by total ramification at $p$, so the Weil pairing gives surjective determinant downstairs and containment would give full image. Auxiliary extensions can change both discriminant and degree. All thresholds and the unramified test must use the original $F$.
+
+**Guardrail 2 [theorem | unchecked | instance].** The following are hand checks, independent of a verifier.
+
+* $g=D=1$. For the quadratic twist $y^2=x^3-36x$, $P=(12,36)$ has $x(2P)=25/4$, hence infinite order by Nagell–Lutz. It generates. At 3 the minimal discriminant order is 6 and the reduced cubic is cuspidal, giving additive reduction. Untwisting by $\sqrt6$ gives good reduction and $\omega=dx/(2y)$ becomes $1/\sqrt6$ times the good generator. Thus $\operatorname{ord}_3 I_{\mathbb Q}=0$, `finLogNorm` is $(\log3)/2$, and the original jump contributes $(\log3)/2$. The plane cubic embedding gives three times the origin height. This CM curve is excluded by S25–27. The curve $y^2=x^3-x+1$ has $j=-6912/23$ nonintegral, hence is non-CM, and $(0,1)$ doubles to $x=1/4$.
+* Wild check. On $y^2=x^3-2$ the point $(3,5)$ doubles to $x=129/100$. Its minimal discriminant $-1728$ and integral $j=0$ give jumps $6/12$ at 2 and $3/12$ at 3 by discriminant scaling to good reduction. The first denominator forces wild ramification.
+* $g=2,D=1$. Let $A=\operatorname{Jac}(y^2=x^5-x+1)$. Modulo 3 the polynomial has no root even in $\mathbb F_9$ since $x^4=\pm1$ for $x\ne0$ gives either $1$ or $1+x$ (and $-1$ is a square). Hence it has no factor of degree one or two and is irreducible. Modulo 2 it factors as $(x^2+x+1)(x^3+x^2+1)$. The transitive degree-five group contains a transposition by cubing this Frobenius, hence is $S_5$ by primitivity. [Zarhin Thm 2.1](https://arxiv.org/pdf/math/9909052#page=2) gives geometric endomorphism ring $\mathbb Z$, hence geometric simplicity.
+  At good primes $3,5$ the curve counts over the ground and quadratic residue fields are $(7,15),(11,31)$. Over $\mathbb F_9$ the four nonsquares give $1+x$ with norm $\operatorname{Tr}(x)$, twice each sign, and the other five inputs give 1. Over $\mathbb F_{25}$ the difference $x^5-x$ takes each $b\sqrt2$ five times, and $1-2b^2$ is square for $b=0,\pm1$ only. With $n_q=\#C(\mathbb F_q)$ the symmetric square gives $(n_p^2+n_{p^2})/2-p$ (the canonical pencil replaces one point by $\mathbb P^1$), hence Jacobian orders $29,71$. Prime-to-residue torsion injection at both primes kills all rational torsion. The class $[(0,1)-\infty]$ is nonzero since a function with that divisor would have degree one. It generates by simplicity, for instance with a $3\Theta$ embedding.
+* $v=0$ and the empty family are excluded for $g>0$. Dimension zero is outside CP-W3-036. L355 and L370 explicitly guard it, and the trivial group satisfies L357–359.
+
+## 2. CONDITIONAL / PARTIAL / NUMERIC
+
+**QUALIFIED [implication | unchecked | class].** In [CP-W3-036, lines 75–103](../persistent/astra63_programm_a_wall3/CP-W3-036.md#L75-L103) this removes (O) from the numerical implication. Write $B$ for its integer and $0<\epsilon\le1$ for its lower scale. Subject to the remaining count and price arguments, a generating singleton or sublevel of height $\le v$ has $v\ge\epsilon H$, with sublevels finite by Northcott. Then $Bv\ge a(H+v)$ for $B\ge16a/\epsilon$, $a=D(NJ)^6$, covering L355 and the first two tests of L370–371. For a generating independent list of length $r>0$ take successive minima in $\sqrt q$. A finite-index sublattice still generates by dominance of multiplication. With $R_*=r^r\mathrm{reg}$, the needed inputs are $R_*\ge\epsilon^r H$ and largest squared minimum $\le R_*\epsilon^{1-r}$ by Minkowski II and the earlier minima. Thus $B^r R_*$ suffices in L370–372.
+
+L357–359 still needs a nontorsion floor $\epsilon$ and torsion bound $C_*$ from the count. For a subgroup of free rank $\le r$, ball packing on its lattice modulo torsion gives at integer $T\ge1$ at most $C_*(1+2\sqrt{T/\epsilon})^r\le B(1+\lfloor\sqrt{BT}\rfloor)^r$ when $B\ge\max(C_*,16/\epsilon)$. This uses $\lfloor x\rfloor\ge x/2$ for $x\ge1$ and includes rank zero. For $T=0$ only torsion contributes. The printed exponent in L352–353 still needs a universal price such as CP-W3-036 (5).
+
+For S101–109 the missing step is uniform $\mathrm{SL}_2$ containment at $p>2^{2^{2^{20}}}D^4$. The separate cutoffs also remain unproved here. S47–57 asks for determinant-one matrices at $p>2^{2^{2^{360D^2+13}}}$ and all matrices if unramified. S67–77 demands full image at unramified $p>2^{2^{252500\cdot2^D+8}}(2+\lfloor\log_2|\operatorname{disc}F|\rfloor)^{120}$. S87–96,109 asks for full image over $\mathbb Q$ above $2^{2^{161}}$.
+
+The first-pass proof needs independent review, particularly §§1.4–1.7. Gate C and Gate D deltas are each **0/6 anchors, 0/41 files**. No kernel replay.
+
+## 3. HUNCHES & UNEXPLORED BRIDGES
+
+None.
+
+## 4. FAILED / REFUTED / NEGATIVE REGISTER
+
+**FALSIFIED only for weakened hypotheses [counterexample | unchecked | class].** On $y^2=x^3-\ell^2x$ for odd primes $\ell$, the stable height is fixed and the torsion singleton $(0,0)$ has height zero, yet quadratic inertia forces $W\ge\log\ell$. It fails generation. Also, over $\mathbb Q$ dilate a Néron model at the identity of a good fibre over $p$ by keeping the blowup chart with local parameters divided by $p$. The smooth surjective model gains $p^{-g}$ in its multiplier ideal by the Jacobian, but is nonproper and $[p]$ collapses its additive special fibre. Separatedness forbids another extension. Neither is a countermodel to (O). These are excluded controls, no new refutation of a registered claim.
+
+## 5. DO-NOT-REDO & KILL CRITERIA
+
+Do not charge endomorphism images, normalize away $D$ in $W$, or use a semistable generator as the ground generator. If a proposed exceptional model lacks quasi-finite $[p]$ and properness, discard it. If a valid chart, valuation or qualifying model violates the boxed identities, withdraw that comparison. If a retained subgroup admits zero special difference or the old determinant order fails to scale, reopen the grid proof. An actual kill of (O) must keep generation and violate a literal clause at the stated threshold.
+
+```yaml
+completion_record:
+  proved: "[theorem | unchecked | universal] For every positive-dimensional original input and embedding, the two exact model thresholds and the generating-set bound prove (O). Row 28 field and non-CM data transport."
+  open_assumptions: "Hostile cross-family review pending. Projected counts, universal simple-type price and uniform large image remain separate."
+  hunches: "none"
+  refuted: "none new"
+  do_not_redo: "Do not replace the original bad support or differential lattice by its value after extension."
+  research_leverage: "HIGH — the original-field model hypothesis can be removed from the endpoint implication if confirmed."
+  audit_needed: "Check periodic components, strict crossings, trace indices, the grid projection argument and descent of the determinant order."
+  next_attack: "Referee the frozen proof at the ramified good-model evaluation step and the unrestricted valuation supremum."
+  gate_c_delta: "0/6 anchors, 0/41 files"
+  gate_d_delta: "0/6 anchors, 0/41 files"
+```
