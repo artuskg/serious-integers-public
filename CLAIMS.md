@@ -482,9 +482,14 @@ Each entry shows its recorded status and a separate audit label. A qualified cla
 - [Substituting the absolute cubic discriminant can change the sign field](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L838-L838) · Qualified · audit unchecked · [CLM-W24-T47QSIGN-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T47QSIGN-001%22)
 - [Support 229 · corrected dyadic image and discriminant strata](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L866-L867) · Qualified · audit independent_audit · [CLM-W24-T48Q229-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T48Q229-001%22)
 - [Equal spread is a lower envelope](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L846-L846) · Qualified · audit unchecked · [CLM-W24-T48QSPREAD-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T48QSPREAD-001%22)
-- [Row 09 · quartic narrow-rank identities, first pass](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L868-L868) · Qualified · audit independent_audit · [CLM-W24-T48QRANK-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T48QRANK-001%22)
+- [Row 09 · embedded quartics and narrow ranks on cubic lines](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L868-L868) · Two AI families · audit independent_audit · [CLM-W24-T48QRANK-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T48QRANK-001%22)
 - [Four ordinary cubic lines at signed discriminant −4027](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L868-L868) · Qualified · audit unchecked · [CLM-W24-T50Q4027-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T50Q4027-001%22)
 - [Sharp zero boundary of the coefficient guard](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L861-L861) · Qualified · audit unchecked · [CLM-W24-T49FGUARD-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T49FGUARD-001%22)
+- [Ordinary class groups · classes killed by three in degrees two and three](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L869-L869) · Two AI families · audit independent_audit · [CLM-W24-T48C3-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T48C3-001%22)
+- [Ordinary class groups · involutions in degree three](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L868-L868) · Two AI families · audit independent_audit · [CLM-W24-T48Q2-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T48Q2-001%22)
+- [Embedded cubic profile · conditional normalization](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L825-L825) · Lean kernel check · audit kernel_verified · [CLM-W24-T51L5-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T51L5-001%22)
+- [Absolute automorphism and exact index loci](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L929-L930) · Qualified · audit unchecked · [CLM-W24-T52INDEX-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T52INDEX-001%22)
+- [Cubic support from a triple diagonal](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L930-L930) · Qualified · audit unchecked · [CLM-W24-T52GRID-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T52GRID-001%22)
 
 ## Row 10
 
@@ -892,6 +897,8 @@ Each entry shows its recorded status and a separate audit label. A qualified cla
 - [A product need not determine the clipped depth sum](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L880-L880) · Qualified · audit unchecked · [CLM-W24-T49UCLIP-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T49UCLIP-001%22)
 - [Positive hit flag loses the count](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L870-L870) · Qualified · audit unchecked · [CLM-W24-T49UPOS-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T49UPOS-001%22)
 - [Signed scalar escape on the empty-prefix five-block test](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L870-L870) · Qualified · audit unchecked · [CLM-W24-T50USIGNED-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T50USIGNED-001%22)
+- [Fixed-target necessity fails in the trimmed product decoder](attacks/lean_direct/Row19_GM_CellDecoder.lean#L188-L195) · Qualified · audit unchecked · [CLM-W24-T51CF-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T51CF-001%22)
+- [Trimmed supply as a single common subset optimization](attacks/lean_direct/Row19_GM_CellDecoder.lean#L188-L195) · Qualified · audit unchecked · [CLM-W24-T51TRIM-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T51TRIM-001%22)
 
 ## Row 20
 
@@ -1206,6 +1213,13 @@ Each entry shows its recorded status and a separate audit label. A qualified cla
 
 - [R2 · coordinate heights on plane curves](attacks/lean_direct/DirectArrow_Mordell_Fueter.lean#L14-L23) · Lean kernel check · audit kernel_verified · [CLM-LEAN-026](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-LEAN-026%22)
 
+## Row 27
+
+**[Polynomial Values](statements_only/statements_only/PolynomialValues.lean)** · Paper with imports
+
+- [Row 27 · outstanding pencil and cover suppliers](attacks/lean_direct/DirectArrow_Tier1_PolynomialValues_Row27_v2.lean#L2154-L2166) · Qualified · audit unchecked · [CLM-W24-T51R27-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T51R27-001%22)
+- [Bad levels from a uniform residue count](attacks/lean_direct/DirectArrow_Tier1_PolynomialValues_Row27_v2.lean#L2033-L2045) · Qualified · audit unchecked · [CLM-W24-T52BAD-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T52BAD-001%22)
+
 ## Row 28
 
 **[Serre Uniformity Question](statements_only/statements_only/SerreUniformityQuestion.lean)** · Open
@@ -1291,6 +1305,8 @@ Each entry shows its recorded status and a separate audit label. A qualified cla
 - [Coach 06 §1.3 · Row 31 · Bounded monomial walk generates exact relation lattice](attacks/coach_reviews/review_06_gpt_20261214.md?plain=1#L60-L69) · Two AI families · audit independent_audit · [CLM-COACH06-003](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-COACH06-003%22)
 - [Coach 06 §1.4 · Row 31 · Oracle-free Hermite-signature rational QE procedure for PhaseTests and Gap](attacks/coach_reviews/review_06_gpt_20261214.md?plain=1#L70-L112) · Two AI families · audit independent_audit · [CLM-COACH06-004](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-COACH06-004%22)
 - [Coach 06 §1.11 · Row 31 · Computable moving zero-fibre reduction for initial chart cover](attacks/coach_reviews/review_06_gpt_20261214.md?plain=1#L317-L341) · Two AI families · audit independent_audit · [CLM-COACH06-011](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-COACH06-011%22)
+- [Row 31 · persistent last-hit obligation](attacks/lean_direct/DirectArrow_Tier1_SkolemPositivity_Row31_Charts.lean#L19-L22) · Qualified · audit unchecked · [CLM-W24-T51R31-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T51R31-001%22)
+- [One primitive recursive cutoff on two recurrence classes](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L921-L921) · Qualified · audit unchecked · [CLM-W24-T52LAST-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T52LAST-001%22)
 
 ## Row 32
 
@@ -1497,3 +1513,10 @@ Each entry shows its recorded status and a separate audit label. A qualified cla
 - [An isolated negative cosine defeats the uncorrected product floor](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L872-L872) · Qualified · audit unchecked · [CLM-W24-T49MFLOOR-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T49MFLOOR-001%22)
 - [One-sided dyadic root does not certify a full square](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L873-L873) · Qualified · audit unchecked · [CLM-W24-T49APAIR-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T49APAIR-001%22)
 - [An endpoint sign cancellation survives bounded energy](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L874-L874) · Qualified · audit unchecked · [CLM-W24-T49YABS-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T49YABS-001%22)
+- [Composition qualifications · T-II, T-III and T-IV](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L860-L860) · Qualified · audit independent_audit · [CLM-W24-T49ALIGN-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T49ALIGN-001%22)
+- [Crossed wires · conditional Laurent rank and rate](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L781-L781) · Lean kernel check · audit kernel_verified · [CLM-W24-T51L3-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T51L3-001%22)
+- [Finite draws · extremal cell bound](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L841-L841) · Lean kernel check · audit kernel_verified · [CLM-W24-T51L4-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T51L4-001%22)
+- [Gaussian four-copy realization and unconditional specialization](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L781-L781) · Qualified · audit unchecked · [CLM-W24-T52QI-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T52QI-001%22)
+- [Existence of an oriented Eisenstein arithmetic structure](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L924-L924) · Qualified · audit unchecked · [CLM-W24-T52ARITH-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T52ARITH-001%22)
+- [Sparse cubic sixth moment over complete periods](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L791-L791) · Qualified · audit unchecked · [CLM-W24-T52MOM-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T52MOM-001%22)
+- [Two signed mod-five windows and an unsigned obstruction](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L893-L893) · Qualified · audit unchecked · [CLM-W24-T52SIGN-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T52SIGN-001%22)
