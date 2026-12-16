@@ -11,7 +11,7 @@ Archive SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a
 
 ## 41-Row Scoreboard
 
-95 executive cards of 993 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper closures **2** · conditional files **2** · other open files **36**.
+100 executive cards of 1033 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper closures **2** · conditional files **2** · other open files **36**.
 
 Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FULL.md#row-02) [03](FIVE_BIN_FRONTIER_FULL.md#row-03) [04](FIVE_BIN_FRONTIER_FULL.md#row-04) [05](FIVE_BIN_FRONTIER_FULL.md#row-05) [06](FIVE_BIN_FRONTIER_FULL.md#row-06) [07](FIVE_BIN_FRONTIER_FULL.md#row-07) [08](FIVE_BIN_FRONTIER_FULL.md#row-08) [09](FIVE_BIN_FRONTIER_FULL.md#row-09) [10](FIVE_BIN_FRONTIER_FULL.md#row-10) [11](FIVE_BIN_FRONTIER_FULL.md#row-11) [12](FIVE_BIN_FRONTIER_FULL.md#row-12) [13](FIVE_BIN_FRONTIER_FULL.md#row-13) [14](FIVE_BIN_FRONTIER_FULL.md#row-14) [15](FIVE_BIN_FRONTIER_FULL.md#row-15) [16](FIVE_BIN_FRONTIER_FULL.md#row-16) [17](FIVE_BIN_FRONTIER_FULL.md#row-17) [18](FIVE_BIN_FRONTIER_FULL.md#row-18) [19](FIVE_BIN_FRONTIER_FULL.md#row-19) [20](FIVE_BIN_FRONTIER_FULL.md#row-20) [21](FIVE_BIN_FRONTIER_FULL.md#row-21) [22](FIVE_BIN_FRONTIER_FULL.md#row-22) [23](FIVE_BIN_FRONTIER_FULL.md#row-23) [24](FIVE_BIN_FRONTIER_FULL.md#row-24) [25](FIVE_BIN_FRONTIER_FULL.md#row-25) [26](FIVE_BIN_FRONTIER_FULL.md#row-26) [27](FIVE_BIN_FRONTIER_FULL.md#row-27) [28](FIVE_BIN_FRONTIER_FULL.md#row-28) [29](FIVE_BIN_FRONTIER_FULL.md#row-29) [30](FIVE_BIN_FRONTIER_FULL.md#row-30) [31](FIVE_BIN_FRONTIER_FULL.md#row-31) [32](FIVE_BIN_FRONTIER_FULL.md#row-32) [33](FIVE_BIN_FRONTIER_FULL.md#row-33) [34](FIVE_BIN_FRONTIER_FULL.md#row-34) [35](FIVE_BIN_FRONTIER_FULL.md#row-35) [36](FIVE_BIN_FRONTIER_FULL.md#row-36) [37](FIVE_BIN_FRONTIER_FULL.md#row-37) [38](FIVE_BIN_FRONTIER_FULL.md#row-38) [39](FIVE_BIN_FRONTIER_FULL.md#row-39) [40](FIVE_BIN_FRONTIER_FULL.md#row-40) [41](FIVE_BIN_FRONTIER_FULL.md#row-41)
 
@@ -65,7 +65,7 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-T36Z-001 | verified_2fam | L1 Carbon SURVIVED_HOSTILE_AUDIT, L2 SURVIVED_SCOPED_2FAM, scope T:1-219 only |
 | CLM-W24-T37Z09-001 | verified_2fam | decided_by: Partner-Astra@turn47 · record Fable E826 on the precise 841f5f11 implication only. E793 locates the frozen claim. No regrading of the earlier proof. |
 | CLM-W24-T37U24-001 | verified_2fam | T42-L2-Row19Thm24 SURVIVED_SCOPED_2FAM on (24), no aggregate credit |
-| CLM-W24-T38VRANK-001 | qualified | Partner-Astra@turn45 · record the proof’s stronger codimension separately from the named interface · no audit upgrade |
+| CLM-W24-T38VRANK-001 | verified_2fam | decided_by: Partner-Astra@turn49 · transcribe Fable #8 at E860, retain the two component dispositions |
 | CLM-W24-T40V5-001 | verified_2fam | T43-L2-V5Projected SURVIVED_SCOPED_2FAM · paper only, exec: false · Gate C/D +0 |
 | CLM-W24-T41VM6-001 | verified_2fam | T43-L2-VM6 SURVIVED_SCOPED_2FAM · paper only, exec: false · Gate C/D +0 |
 | CLM-W24-T42VG-001 | verified_2fam | T43-L2-VMixedGram SURVIVED_SCOPED_2FAM · paper only, exec: false · Gate C/D +0 |
@@ -79,6 +79,46 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-T46CROOT-001 | qualified | decided_by: Partner-Astra@turn47 · record E821 at witness scope only |
 | CLM-W24-T46ALIFT-001 | qualified | decided_by: Partner-Astra@turn47 · record E822 at witness scope only |
 | CLM-W24-T46MLOSS-001 | qualified | decided_by: Partner-Astra@turn47 · record E823 at witness scope only |
+| CLM-W24-T44D2-001 | verified_2fam | decided_by: Partner-Astra@turn49 · transcribe Fable #8 at E860, retain the two component dispositions |
+| CLM-W24-T46CSQRT-001 | verified_2fam | decided_by: Partner-Astra@turn48 · transcribe the scoped Fable disposition E842 only |
+| CLM-W24-T47CRES-001 | qualified | decided_by: Partner-Astra@turn48 · index the explicit witness at E835, no global kill |
+| CLM-W24-T47UCLIP-001 | qualified | decided_by: Partner-Astra@turn48 · index the explicit witness at E836, no global kill |
+| CLM-W24-T47APRIME-001 | qualified | decided_by: Partner-Astra@turn48 · index the explicit witness at E837, no global kill |
+| CLM-W24-T47UGATES-001 | qualified | decided_by: Partner-Astra@turn48 · index the explicit witness at E853, no global kill |
+| CLM-W24-T47QSIGN-001 | qualified | decided_by: Partner-Astra@turn48 · index the explicit witness at E854, no global kill |
+| CLM-W24-T47APROJ-001 | qualified | decided_by: Partner-Astra@turn48 · index the explicit witness at E855, no global kill |
+| CLM-W24-T47VPRICE-001 | qualified | decided_by: Partner-Astra@turn48 · index the explicit witness at E856, no global kill |
+| CLM-W24-T47MFOLD-001 | qualified | decided_by: Partner-Astra@turn48 · index the explicit witness at E857, no global kill |
+| CLM-W24-T47H3-001 | verified_2fam | decided_by: Partner-Astra@turn49 · transcribe the Fable #7 disposition at E859 |
+| CLM-W24-T46FSPEC-001 | qualified | decided_by: Partner-Astra@turn49 · index the bounded scope at E861 without promotion |
+| CLM-W24-T47Q09-001 | verified_2fam | decided_by: Partner-Astra@turn50 · transcribe the bounded paper disposition at E881 |
+| CLM-W24-T48Q229-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E882 without promotion |
+| CLM-W24-T48QSPREAD-001 | qualified | decided_by: Partner-Astra@turn49 · index the bounded scope at E875 without promotion |
+| CLM-W24-T48MLOG-001 | qualified | decided_by: Partner-Astra@turn49 · index the bounded scope at E876 without promotion |
+| CLM-W24-T48VMARGIN-001 | qualified | decided_by: Partner-Astra@turn49 · index the bounded scope at E877 without promotion |
+| CLM-W24-T48Y50-001 | qualified | decided_by: Partner-Astra@turn49 · index the bounded scope at E878 without promotion |
+| CLM-W24-T48ARES-001 | qualified | decided_by: Partner-Astra@turn49 · index the bounded scope at E879 without promotion |
+| CLM-W24-T48USUM-001 | qualified | decided_by: Partner-Astra@turn49 · index the bounded scope at E880 without promotion |
+| CLM-W24-T48QRANK-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E883 without promotion |
+| CLM-W24-T50Q4027-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E887 without promotion |
+| CLM-W24-T49FUM-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E888 without promotion |
+| CLM-W24-T49D09-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E889 without promotion |
+| CLM-W24-T49UFIVE-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E891 without promotion |
+| CLM-W24-T49UCLIP-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E892 without promotion |
+| CLM-W24-T49YFLOOR-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E894 without promotion |
+| CLM-W24-T49MFULL-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E896 without promotion |
+| CLM-W24-T49VCODE-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E898 without promotion |
+| CLM-W24-T49ANORM-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E900 without promotion |
+| CLM-W24-T50QPROD-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E901 without promotion |
+| CLM-W24-T50FPHI-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E902 without promotion |
+| CLM-W24-T49FGUARD-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E903 without promotion |
+| CLM-W24-T49DNARROW-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E905 without promotion |
+| CLM-W24-T49UPOS-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E906 without promotion |
+| CLM-W24-T49VPOOL-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E907 without promotion |
+| CLM-W24-T49MFLOOR-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E908 without promotion |
+| CLM-W24-T49APAIR-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E909 without promotion |
+| CLM-W24-T49YABS-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E910 without promotion |
+| CLM-W24-T50USIGNED-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E911 without promotion |
 
 ## Bin 1 · LOAD-BEARING PROVED
 
@@ -808,6 +848,22 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Provenance / Audit** — `attacks/wave-23/astra63_w23_triage_p1.md @ e9ce0397` · Astra · attacks/wave-20/ACTIVE_ERRATA.md#L399
 
+#### CLM-W24-T38VRANK-001 · Cubic twists · spectral paucity (Rank), named interface
+
+`[theorem | independent_audit | class]` · `verified_2fam` · r4 · general
+
+**Hypotheses** — $Q=4X^2$, $X\to\infty$, primary Eisenstein generators $1\bmod 3$, cubic symbols zero on nonunits. $\mathcal C$ consists of all primary products of a prime over each of two distinct split primes $X\le p<q<2X$, either orientation. On norms $[Q/4,Q]$ let $A_{\lambda\nu}=(\bar\nu/\lambda)_3^2$ for $\lambda,\nu\in\mathcal C$.
+
+**Statement** — For every fixed $\eta>0$ and all sufficiently large $X$, one unmasked complex Euclidean decomposition $A=A_s+A_f$ satisfies $\|A_s\|^2\ll_\eta Q^{4/3-10^{-7}+\eta}$, $\operatorname{rank} A_f\le Q^{1/10}$ and $\|A_f\|^2\ll_\eta Q^{4/3+\eta}$.
+
+**Open Gap** — Paper exec: false. Only the named rank exponent is released. The internal $Q^{1/2000}$ is qualified and requires P:225–242. E860 aligns this unmasked interface with D2. No effective threshold or masked rank claim.
+
+**Scope / Witness** — Zero at common Eisenstein factors of $\lambda$ and $\bar\nu$. Sharing a rational prime alone does not give zero.
+
+**Next Target** — Use the same two pieces before choosing weights. Price any restriction of the sampling pool separately.
+
+**Provenance / Audit** — `history/sessions-archive-20261215/official_drop_returns/stage1_forensics/stage15/partner_astra_turn38_synthesis.md#L311-L508 @ fbde37549766af34e8b6d1da02bdd5b3957edbb2` · Carbon, Fable · PR 717f63f98293a907c6e0f44409e358a30ea92b7eb84054cb418cb3d948caae9a T:1–198, named P:157–168 · Carbon f3c9ef065b567c6f319114f12661269932c4025ab89a5d6bd215ef43e1dd23ab · Fable ee98b83033343e38d6520b3a6ee57670e649ac006a0a2c543bb617f5a1ce343e lines 21–25,76,121 · E860 Fable alignment 7bc91514c729a3aabf1cfb9db90a0f44f11f17c36c5b5017974904a388a88558 lines 12–15,34–63,76–102. Single-lineage substitution. · attacks/wave-20/ACTIVE_ERRATA.md#L840
+
 #### CLM-W24-T40V5-001 · Cubic twists · projected rational twists (5) on biased rows
 
 `[theorem | independent_audit | class]` · `verified_2fam` · r2 · general
@@ -855,6 +911,22 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 **Next Target** — Check the separate recursion with the squared threshold and the ordered A,B factor retained.
 
 **Provenance / Audit** — `history/sessions-archive-20261215/official_drop_returns/stage1_forensics/stage15/partner_astra_turn42_synthesis.md#L482-L556 @ bcde9098ad9a337794799990c8acfa7a7ac1a13f` · Carbon, Fable · Carbon 1308966ba7c3 · Fable l2_dispositions/fable52_l2_disposition_v_mixed_gram.md 8bb6e52b25d6 · attacks/wave-20/ACTIVE_ERRATA.md#L792
+
+#### CLM-W24-T44D2-001 · Cubic twists · Rank applied to D2, uniform mean and balanced specialization
+
+`[theorem | independent_audit | class]` · `verified_2fam` · r2 · general
+
+**Hypotheses** — Fix $c_0>0$. For large integer $X$, $L=\ln X$, $r=\lfloor L/(3\ln3)\rfloor$, choose $M\ge c_0X/L$ distinct marks $(p,w)$ at primes $X\le p<2X$ with $w$ a primitive cube root, and two ternary labels per mark before the draw. Draw $r$ ordered distinct primes $1\bmod 9$ uniformly in $[L^2,2L^2]$. Record the cubic exponents relative to $w$ and both labels.
+
+**Statement** — With all cell counts $n$ and label totals $m$, put $J_9=9\cdot3^r\sum n^2-M^2$, $J_0=9\sum m^2-M^2$. Uniformly for fixed $c_0>0$, $\mathbb E(J_9-J_0)=o(M^2)$. If $J_0=o(M^2)$, averaging gives a minimizing sample with $J_9=o(M^2)$, also after one-label marginalization. For primes split in $\mathbb Q(\omega,\sqrt[3]3,\sqrt[3]{-2})$, the two exponents of $(1-\omega A)(1-\omega^2A)^2$ and $\omega$, $A^3=3$, are balanced with both marks or one fixed in advance per prime. In this specialization the sample satisfies $J_9,J_3=o(M^2)$ for the same draw chosen by averaging.
+
+**Open Gap** — Paper exec: false. Two families verified each component. Fable alone checked composition. No adaptive choice, effective threshold, simultaneous maximum or selected-pool (S) consequence.
+
+**Scope / Witness** — Constant labels have $J_0=8M^2$. Per offset the asymptotic count is $X/(81L)$ with both marks and $X/(162L)$ with one.
+
+**Next Target** — Control a predetermined family after deletion, with a fresh sample in the residual pool. Keep E803.
+
+**Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L802-L802 @ ab4a7a3b59b8e2552f2423716b3f9cb2973718cd` · Carbon, Fable · Tracked scope locator only. PD a29bd77a99d9610e457525ba1290bcaea347b3f4fc3c7643aca474366593afd0 T:1–143 · Carbon b3793cdf92429a8ed59b3eacbe72586921c37d9882dacd6f3aebc5ee2f638b03 · Fable blind f89fb8b9d38699ff84fe0f88c3d068b6b491debdd7a144b02babd919b838c258 and reconciliation d598652a3e8b20ed3e61aeb45119c1a556abf5d0873e75ff0b77ed1678fc609b lines 13–26,67–104,133 · E860 Fable alignment 7bc91514c729a3aabf1cfb9db90a0f44f11f17c36c5b5017974904a388a88558 lines 12–15,34–63,76–102. Single-lineage substitution. · attacks/wave-20/ACTIVE_ERRATA.md#L860
 
 ### O · Other archive targets
 
@@ -1049,6 +1121,54 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 **Next Target** — Keep finite sets before casting. Reopen on changes to embeddings, index, shear conventions or conductor input.
 
 **Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L805-L805 @ f2959cba798dbbc23c629f7ca055ba6f37584191` · Carbon, Fable · Tracked scope locator only. Audited paper 132d54abcb0be82f8dd3546f2ff639570775f0bf57166f79cdda257a8f4812fa T:1–125, R9:30–39,111–116,129–133 · Carbon 330459b2b48bdc537fec2fd37bdab2fd9df803ce398359f8a81186fe3acd5d08 · Fable 3bcc381344f28d55e35f7eae2952f2c29b8f38090ca25c0dba583387831d2744 · attacks/wave-20/ACTIVE_ERRATA.md#L825
+
+#### CLM-W24-T46CSQRT-001 · Row 09 · all-degree square-root torsion and logarithmic refinement
+
+`[theorem | independent_audit | class]` · `verified_2fam` · r1 · 09
+
+**Hypotheses** — Number field $K$ of degree $d\ge2$, $\ell\ge1$ integral, $D$ absolute field discriminant, ordinary ideal classes killed by $\ell$. Set $X=2^d\sqrt D$. For the refinement use $0<\theta<1$, $D>2^{2d(d-1)/\theta}$, $\eta=\theta/(4d(d-1))$, $R=(2+3\ell/\eta)^d$, $Q=(32e^4 d(d-1)\ell/(1-\theta))^d$.
+
+**Statement** — Always $h_\ell(K)\le2^{7((d+1)\ell+4)^4}\sqrt D$. In the refinement range, for the common small-generator field of degree $1\le r\le\lfloor d/2\rfloor$ of PT (3)–(5), also $h_\ell(K)\le 2^{d+1}(8d+1)RQ(2e^8)^r(1+\ln\ln D)^r\sqrt D/\ln X$.
+
+**Open Gap** — Paper exec: false. Claim 1 only. The staged transfer at $g=0,1$ is qualified on four Mathlib meanings. No $g\ge2$, universal fifth conjunct or kernel result.
+
+**Scope / Witness** — $d=2,\theta=1/2,D=257$ gives $\eta=1/16$. Equality at $D=256$ would miss the strict analytic cutoff.
+
+**Next Target** — Stage the actual upstream definitions and review the exact class count, discriminant, degree and real power.
+
+**Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L827-L827 @ ab4a7a3b59b8e2552f2423716b3f9cb2973718cd` · Carbon, Fable · Tracked scope locator only. PT 34746d6d5d61258ba0cd48e4556a03900ebbe7bd8f8de0be1f091131826cea7b T:1–187 · Carbon c44b70081a4552f207a63bec97e1088c1c664a6d6f3e7221ef35c7dd081fbc34 · Fable 80726069f88b7d89230b136f82775009d54533dd65d5acd27a69cd602019148b lines 9–17,73–82,128–137 · attacks/wave-20/ACTIVE_ERRATA.md#L842
+
+#### CLM-W24-T47H3-001 · Row 09 · quadratic and cubic 3-torsion, Eq. (10)
+
+`[theorem | independent_audit | class]` · `verified_2fam` · r1 · 09
+
+**Hypotheses** — Ordinary ideal classes killed by $3$ in any quadratic $k$ or cubic $K$ over $\mathbb Q$, with $D$ the absolute maximal-order discriminant.
+
+**Statement** — $h_3(k)\le2^{2^{145}}D_k^{1/3}$ and $h_3(K)\le2^{2^{146}}D_K^{1/3}$. Neither estimate uses (Z).
+
+**Open Gap** — Paper exec: false. No stronger power, arbitrary torsion, full fifth conjunct or Lean credit.
+
+**Scope / Witness** — $\mathbb Q(\sqrt{-3})$ has class number one. E845 and E865 correct only audit examples.
+
+**Next Target** — Check the exact binary fifth-clause specialization for degrees two and three, order three and g at most two.
+
+**Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L843-L843 @ 13f99eb45fad53c9e7f7cee5d7996d82f8ea2f3f` · Carbon, Fable · Tracked scope locator only. PH 816e15233f4cd2aac52aaf1d1a8233741af6019c767a8decfb1b7e59951f4fcc T:1–167 · Carbon 39fa4929fc35711e5ef55ed8029008cf37d2b68fe40dc41bd3ee1d3cd72f6c74 · Fable 2d38621fb4c31937f29b84463c9908055776a5a844d8d01635bb0573524aeb62 lines 5,10–14,147–154 · E843 · attacks/wave-20/ACTIVE_ERRATA.md#L859
+
+#### CLM-W24-T47Q09-001 · Row 09 · quartic support (8) and linear bounds for g=0
+
+`[theorem | independent_audit | class]` · `verified_2fam` · r2 · 09
+
+**Hypotheses** — Count embedded quartic fields in one algebraic closure, absolute discriminant supported on squarefree $n\ge1$, $w=\omega(n)$.
+
+**Statement** — $N_4(n)\le2^{62+8w}n^{5/6}(1+\ln n)$. At $d=4,g=0$ the support and exact absolute discriminant counts for positive $m,D$ are finite and at most $Cm,CD$ respectively, $C=T_5(2^{28672})$.
+
+**Open Gap** — Paper exec: false. U:2,5 still GAP_OR_UNVERIFIED_INPUT. No stronger Euler product, g=1, other conjunct or Lean verdict.
+
+**Scope / Witness** — At support 229 the 13 fields include only four of absolute discriminant 229. The side correction preserves the bound.
+
+**Next Target** — Check the staged linear premise and exact consumer against authenticated imported definitions.
+
+**Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L862-L864 @ b9f40b3232f4dce18c7b171f49c6c4eac0705470` · Carbon, Fable · Tracked scope locator only. PQ 184ae4c0c82da4e06073a58180396da313f21adefd8305d34133ae3fca48f999 T:1–93 U:1–5 · Carbon a41978bafba61c2767a939f1d97f7df006c71da5247df7dd9202c47abde19409 3–25,31–39,88 · Fable #9 d22d88a7784816aa649415fabe306ea9063551fb7211454f46629dea58e4ddcc 7–10,37,88,113,136,159,161–178,184–191 · #9b 19b5aef631908bd7080fc92cf59c76ac34f7f7bd2aca5b91a4fb523ee195868e 13–18,51–61,82–95 · attacks/wave-20/ACTIVE_ERRATA.md#L881
 
 ### cross-wall · Shared structures
 
@@ -1674,7 +1794,7 @@ completion_record:
   audit_needed: "Compare formulae and scope against pinned proofs and active errata."
   next_attack: "Test the signed Toeplitz upper estimate on the matched packets."
   deliverables_sha256:
-    report: "attacks/wave-20/claims.jsonl d0cf49f98bb8d2f95a943b5dd3a58792b3b8bade3983318445b270e431989248"
+    report: "attacks/wave-20/claims.jsonl 88785d68ba66af555b9ee5bbabbe6518e5a378201db8fd3fd4d85e6e0ee13c86"
     verifier: "tools/claims.py 4303b313d0c1e429cf66c8b32913f2d59cd1a0915cfaf8efd003b9b5510e27e6"
-    inbox: "attacks/wave-20/ACTIVE_ERRATA.md bc931b36574aa7329caef6e1461bac502a2ef038b358f86002573adb613e365c"
+    inbox: "attacks/wave-20/ACTIVE_ERRATA.md 767144d45fba4733f07e77900fb4dbe8fbfe669e3a4f01d2d6ba34684bf8e583"
 ```
