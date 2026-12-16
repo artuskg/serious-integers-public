@@ -13,21 +13,21 @@ The [evidence ledger](STRENGTH_LEDGER.md) lists the external assumptions. A loca
 
 ## Claim register
 
-**1053 active entries** include smaller lemmas, implications, failed approaches and corrections. A claim may concern several statements. AI reviews are internal assessments. They do not count as independent human review.
+**1066 active entries** include smaller lemmas, implications, failed approaches and corrections. A claim may concern several statements. AI reviews are internal assessments. They do not count as independent human review.
 
 | Recorded evidence or status | Entries | With direct source links |
 | --- | ---: | ---: |
-| Lean kernel check | 30 | 11 |
-| Three AI families | 22 | 20 |
-| Two AI families | 383 | 283 |
-| Qualified | 469 | 344 |
+| Lean kernel check | 35 | 14 |
+| Three AI families | 27 | 24 |
+| Two AI families | 385 | 284 |
+| Qualified | 470 | 346 |
 | Conditional on a preprint | 7 | 2 |
 | Conditional argument | 17 | 3 |
 | Conjectural | 14 | 1 |
 | Refuted | 106 | 40 |
 | Approach set aside | 5 | 0 |
 
-The [public evidence index](CLAIMS.md) has **704** exact source matches. An exact match identifies the cited text. It says nothing about whether the proof is correct. Some sources are summaries. Unmatched entries count towards the research totals only.
+The [public evidence index](CLAIMS.md) has **714** exact source matches. An exact match identifies the cited text. It says nothing about whether the proof is correct. Some sources are summaries. Unmatched entries count towards the research totals only.
 
 ## All 41 statements
 
@@ -43,7 +43,7 @@ Select a statement for the original Lean definition. The last column links to ma
 | 06 | [Bombieri Lang Conjecture](statements_only/statements_only/BombieriLangConjecture.lean) | Open | [1 / 1](CLAIMS.md#row-06) |
 | 07 | [Bombieri Lang Heights](statements_only/statements_only/BombieriLangHeights.lean) | Open | [1 / 1](CLAIMS.md#row-07) |
 | 08 | [Bombieri Lang Hypersurface](statements_only/statements_only/BombieriLangHypersurface.lean) | Open | [1 / 1](CLAIMS.md#row-08) |
-| 09 | [Class Groups And Fields](statements_only/statements_only/ClassGroupsAndFields.lean) | Open | [56 / 87](CLAIMS.md#row-09) |
+| 09 | [Class Groups And Fields](statements_only/statements_only/ClassGroupsAndFields.lean) | Open | [57 / 90](CLAIMS.md#row-09) |
 | 10 | [Dedekind Conjecture](statements_only/statements_only/DedekindConjecture.lean) | Open | [220 / 309](CLAIMS.md#row-10) |
 | 11 | [Effective Faltings](statements_only/statements_only/EffectiveFaltings.lean) | Open | [1 / 1](CLAIMS.md#row-11) |
 | 12 | [Effective Faltings Cosets](statements_only/statements_only/EffectiveFaltingsCosets.lean) | Open | [1 / 1](CLAIMS.md#row-12) |
@@ -53,7 +53,7 @@ Select a statement for the original Lean definition. The last column links to ma
 | 16 | [Effective Roth](statements_only/statements_only/EffectiveRoth.lean) | Open | [1 / 1](CLAIMS.md#row-16) |
 | 17 | [Effective Shafarevich](statements_only/statements_only/EffectiveShafarevich.lean) | Open | [2 / 2](CLAIMS.md#row-17) |
 | 18 | [Effective Subspace](statements_only/statements_only/EffectiveSubspace.lean) | Open | [104 / 162](CLAIMS.md#row-18) |
-| 19 | [Erdos Szemeredi](statements_only/statements_only/ErdosSzemeredi.lean) | Open | [33 / 75](CLAIMS.md#row-19) |
+| 19 | [Erdos Szemeredi](statements_only/statements_only/ErdosSzemeredi.lean) | Open | [34 / 77](CLAIMS.md#row-19) |
 | 20 | [Extended Riemann Hypothesis](statements_only/statements_only/ExtendedRiemannHypothesis.lean) | Lean with imports | [2 / 2](CLAIMS.md#row-20) |
 | 21 | [Four Term Equation](statements_only/statements_only/FourTermEquation.lean) | Open | [5 / 11](CLAIMS.md#row-21) |
 | 22 | [Fueter Polya Conjecture](statements_only/statements_only/FueterPolyaConjecture.lean) | Open · conditional | — / 1 |
@@ -61,7 +61,7 @@ Select a statement for the original Lean definition. The last column links to ma
 | 24 | [Height Conjecture](statements_only/statements_only/HeightConjecture.lean) | Open | [1 / 18](CLAIMS.md#row-24) |
 | 25 | [Lang Silverman Conjecture](statements_only/statements_only/LangSilvermanConjecture.lean) | Open | [279 / 343](CLAIMS.md#row-25) |
 | 26 | [Mordell Plane Curves](statements_only/statements_only/MordellPlaneCurves.lean) | Open | [1 / 1](CLAIMS.md#row-26) |
-| 27 | [Polynomial Values](statements_only/statements_only/PolynomialValues.lean) | Paper with imports | [2 / 4](CLAIMS.md#row-27) |
+| 27 | [Polynomial Values](statements_only/statements_only/PolynomialValues.lean) | Paper with imports | [4 / 6](CLAIMS.md#row-27) |
 | 28 | [Serre Uniformity Question](statements_only/statements_only/SerreUniformityQuestion.lean) | Open | [58 / 63](CLAIMS.md#row-28) |
 | 29 | [Shafarevich Varieties](statements_only/statements_only/ShafarevichVarieties.lean) | Open | [1 / 1](CLAIMS.md#row-29) |
 | 30 | [Sharp Mordell Conjecture](statements_only/statements_only/SharpMordellConjecture.lean) | Open | [1 / 1](CLAIMS.md#row-30) |
