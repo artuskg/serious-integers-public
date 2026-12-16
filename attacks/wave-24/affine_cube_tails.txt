@@ -1,0 +1,104 @@
+T. Theorem (24). Paper proof, exec: false.
+Let \(d,n\in\mathbb N,\ m=n+1,\ [F:\mathbb Q]\le d\). The case \(d=0\) is empty. Take \(N=2^r\ge T_9(10^9m^2+d)\), including equality, with \(r\ge1\) an integer. Here \(T_0(t)=t,\ T_{j+1}(t)=2^{T_j(t)}\). Write
+\[
+ x(e)=z+\sum_{i=1}^r u_i e_i,\quad e\in\{0,1\}^r,\qquad
+ A=B=\{x(e)\},\quad |A|=N,\quad 0\notin A.
+\]
+All coefficients are in the number field \(F\), with unrestricted heights. Let \(e\) be uniform, \(S_i=(-1)^{e_i}\), \(S=(S_i)_{i\le r}\), \(X=x(e)\). Entropy \(\mathcal H\) and mutual information are in bits. Set \(k=64m,\ \tau=(2k)^{-128m},\ \rho=\tau^2\). Thus \(r\ge T_8(10^9m^2+d)\).
+For each finite place \(v\), normalized with value group \(\mathbb Z\), of residue characteristic \(P\), let \(Z_v=v(X)-\min_{x\in A}v(x)\). Only finitely many places have nonconstant valuations on the finite set of nonzero elements. Put
+\[
+ c_v=\max\big(\{j\ge1:\Pr(Z_v\ge j)>\rho\}\cup\{0\}\big),\qquad
+ Q_v=\min(Z_v,c_v),\qquad R_v=(Z_v-c_v)_+ .
+\]
+Here and below the probabilities refer to the uniform row, so \(\Pr(R_v>0)\le\rho\).
+Let \(R=(R_v)_{P>2/\rho}\) include all the shifted tails at large characteristic, with \(R_v=Z_v\) if \(c_v=0\). Then, for **every** cube in scope, without any assumption on the incidence graph, the heights, or the degrees of the supports,
+\[
+ \boxed{\displaystyle
+       \mathcal H(S\mid R)<\left(\frac25+\frac{3}{8192m}\right)r,
+       \qquad \mathcal H(R)>\left(\frac35-\frac{3}{8192m}\right)r.}
+ \tag{24}
+\]
+
+Fix a discrete finite-place valuation \(v\) normalized to \(\mathbb Z\), residue characteristic \(P\), uniformizer \(\pi\), and put \(\nu=\min_e v(x(e))\). Locally divide by \(\pi^\nu\) and denote the new constant and increments by \(z',u_i'\). They are integral since each increment is a difference of rows. For \(t\ge1\) define
+\[
+ f_t(e)=1_{\{v(x(e))-\nu\ge t\}},\qquad
+ I_t=\{i:v(u'_i)<t\}.
+\]
+This is an affine zero test modulo \(\pi^t\) supported on \(I_t\). If nonempty it depends on every member of \(I_t\), since flipping any one breaks a hit. At depth one there is at least one active bit whenever there is a hit.
+
+For \(s=|I_t|\ge1\) and \(\alpha_t=\Pr(f_t=1)\),
+\[
+                     \alpha_t\le 1/P+2/\sqrt{s}.                 \tag{5}
+\]
+Indeed take characters of the finite additive group of the residue ring at depth \(t\), uniformly. Fourier inversion and the triangle inequality bound \(\alpha_t\) by the average of \(\prod_{i\in I_t}|(1+\chi(u_i'))/2|\). For clarity, orthogonality follows by writing the finite abelian group as a product of cyclic groups and summing roots of unity. Evaluation at an element of order \(b\) ranges uniformly over the \(b\)-th roots, since in the cyclic decomposition the image order is the least common multiple of its component orders. Here each \(b\) is a power of \(P\) at least \(P\). Hölder with exponent \(s\) for each factor gives (5) from
+\[
+ b^{-1}\sum_{j=0}^{b-1}|\cos(\pi j/b)|^s
+ \le b^{-1}+2\int_0^{1/2}\cos(\pi x)^s\,dx\le b^{-1}+2/\sqrt s .
+\]
+The integral bound follows from \(\cos(\pi x)\le e^{-2x^2}\) on that interval, by differentiating \(\log\cos(\pi x)\). In particular, every depth with \(\alpha_t\ge\rho\) and \(P>2/\rho\) has support at most
+\(s_0=\lceil16/\rho^2\rceil\).
+
+Call \(P>2/\rho\) large and the remaining characteristics small. Write \(l_v=\log_2|\mathcal O_F/\mathfrak p_v|\) with \(\mathfrak p_v\) the prime ideal of \(v\). There are at most \(d\) places above a prime by the index of its ideal. Use all embeddings, counting conjugates separately.
+*Height-independent side information.* Encode in a label \(Z\) the following data of one row.
+
+* All the \(R_v\)'s at large characteristic, including the full shifted values at nonpopular places.
+* All finite valuations at small characteristic.
+* At each complex embedding the level \(\lfloor\log_2|\sigma x|\rfloor=b_\sigma\), and the box of \(\sigma x/2^{b_\sigma}\) in the grid of side \(1/2\) on \([-2,2)^2\).
+
+The last two items together have entropy at most
+\[
+       B_0=(2d/\rho+d)\log_2(64(r+2)^5)< r/(8192m).              \tag{14}
+\]
+To see the bound for levels, represent the row by the integer vector \((1,e)\) of length \(r+1\). For a finite valuation, select one vector for each distinct level in decreasing order. A newly selected vector cannot lie in the integer span of those preceding it, by the valuation inequality. On a segment of constant rational rank \(u\), each such extension after the first reduces the index in the saturated lattice by at least two. The initial index is at most \(u!\), by projecting onto \(u\) coordinates of a nonzero minor of \(u\) independent vectors, using injectivity of that projection on their span and the determinant expansion. So there are at most \(\sum_{u=1}^{r+1}(1+\log_2(u!))\) distinct levels. For an archimedean embedding select vectors in increasing order of dyadic levels spaced by at least \(g_0=\lceil\log_2(4(r+1)(r+1)!)\rceil\), greedily starting at the least. If dependent on earlier selected vectors, a new vector is a combination of at most \(r+1\) independent earlier vectors with coefficients of magnitude at most \((r+1)!\), by Cramer's rule. Their images are too small to sum to the new image. Thus at most \(r+1\) selections suffice to cover at most \((r+1)g_0\) levels. Both counts are at most \((r+2)^5\) here. There are at most 64 boxes per level. For the numerical slack, \(\log_2(2d/\rho+d)\le 2+d+2048m^2\), whereas \(\log_2 r\ge T_7(10^9m^2+d)\). In particular \(2d/\rho+d\le r^{1/8},\ m\le r^{1/16},\ \log_2(64(r+2)^5)\le r^{1/8}\), which suffice for (14).
+
+For every large-characteristic level \(a=(v,t),\ 1\le t\le c_v\), write \(l_a=l_v,\ J_a=I_t,\ R_a^*(x)=x/\pi^\nu\bmod\pi^t,\ f_a=1_{\{R_a^*=0\}}\). All have \(1\le |J_a|\le s=s_0\). For distinct rows \(x,y\) of one label \(Z\),
+\[
+ \sum_a l_a\big(1_{\{R_a^*(x)=R_a^*(y)\}}-f_a(x)\big)<0. \tag{15}
+\]
+Indeed \(|\sigma(x-y)|<|\sigma x|\) at every embedding by the box label. The norm of \((x-y)/x\) therefore has absolute value below 1, and its base-two logarithm is \(\sum_v l_v(v(x-y)-v(x))\), by factoring the principal fractional ideal. Where the row valuations agree the corresponding difference is nonnegative. At a remaining place the number of equal initial residues is the common depth truncated at \(c_v\). If \(R_v>0\), both rows have valuation \(\nu+c_v+R_v\), so the excess \(R_v\) cancels. If \(R_v=0\), the difference valuation is at least \(\nu\) plus the common depth. These facts give (15), even with strict inequality. In particular a zero-weight suffix has no distinct rows with the same label and prefix.
+A level fixed throughout a prefix class has nonnegative summand in (15) and may be discarded. Order bits by nonincreasing load \(w_j=\sum_{a:j\in J_a}l_a\). Before revealing bit \(i\), retain the levels with \(\max J_a\ge i\). Their weight \(W_i=\sum_{a:\max J_a\ge i}l_a\) satisfies \(W_i\ge\sum_{j\ge i}w_j/s\).
+
+Take \(T\) to be independent binary symmetric channel observations of the bits, with crossover \(\epsilon=(1-1/\sqrt2)/2\), and \(D_{\rm flip}\) the total number of flips. In a class with \(Z,T,D_{\rm flip}\) and a given true prefix, the true row is uniform, since its prior mass and channel likelihood are constant there.
+At a surviving level take the baseline residue law \(\mu\) conditional on the **true prefix bits** and the noisy observations of the remaining bits in its support, without the flip count, \(Z\) or any other conditioning. Use the drift variable
+\[
+             Y_{ia}= f_a-2\mu(R_a^*)+\sum_z\mu(z)^2 .
+\]
+In the independent experiment, averaging first given the true prefix and these noisy suffix observations gives the conditional hit probability minus the conditional collision probability as the mean of \(Y_{ia}\).
+Two posterior draws then differ independently on the free bits with probability \(2\epsilon(1-\epsilon)=1/4\) per bit, averaged over the observations. For any fixed true prefix, write \(G\) for the additive residue group, \(a_j\) for the remaining increments of the normalized affine form and \(\chi(a_j)=e^{2\mathrm i\phi_j}\). Its hit probability, at any target, is bounded by
+\[
+   |G|^{-1}\sum_{\chi}\prod_j|\cos\phi_j|.
+\]
+The expected conditional collision probability of that residue under the noisy observations is exactly
+\[
+   |G|^{-1}\sum_\chi\prod_j
+   (3/4+\tfrac14\cos(2\phi_j))
+    = |G|^{-1}\sum_\chi\prod_j\frac{1+\cos^2\phi_j}{2}.
+\]
+Indeed each difference digit is \(0,1,-1\) with respective probabilities \(3/4,1/8,1/8\), and the constant term cancels. The second expression dominates the first by \((1-|x|)^2\ge0\). This is the needed nonpositive conditional drift at **every** restriction. For a forced level at least one remaining increment is nonzero, giving conditional hit probability at most \(1/2\).
+Thus \(Y_{ia}\), and also \(X_{ia}=f_a-1/2\), have nonpositive means given the preceding true and noisy bits in the original experiment.
+
+Set \(u=\lceil r^{1-1/(8s)}\rceil\). At stage \(i\) choose at most \(u\) deterministic suffix bits maximizing the weight of retained levels whose remaining bits are all chosen, called forced levels. A uniform subset of size \(u\), or the entire suffix if shorter, forces each level with probability at least
+\[
+                (u/r)^s(1-s^2/u)\ge \tfrac12 r^{-1/8},
+\]
+by multiplying successive fractions. Hence this fraction of \(W_i\) is forced. Define \(A_i\) by the condition that the class with the same \(Z,T,D_{\rm flip}\) and true prefix of length \(i-1\) has size at least \(2^u r^2\). These events are nested decreasingly. At zero weight the event is empty by (15) and use \(D_i^*=0\).
+On a class in \(A_i\) sample a uniform row and then a uniform second row in the same class with the chosen bits also fixed to those of the first. Each refined class gives two independent uniform draws. The average probability of equality is at most \(2^u/|\text{class}|\le r^{-2}\) by counting refined classes. In the normalized weighted sum of hit minus agreement, (15) gives a lower bound zero off the diagonal, and on it a lower bound \(-1\). On forced levels this difference is \(X_{ia}-1/2\). On the others if \(p\) is the actual refined-class residue law then \(\sum_z p(z)^2\ge2\sum_z p(z)\mu(z)-\sum_z\mu(z)^2\). The baseline \(\mu\) is fixed on the class, so the mean difference is at most the mean of \(Y_{ia}\). With \(D_i^*\) the sum of \(X_{ia}\) on forced levels and \(Y_{ia}\) on the rest, weighted by \(l_a/W_i\), this gives
+\[
+ (r^{-1/8}/4)\Pr(A_i)\le\mathbb E[1_{A_i}D_i^*]+r^{-2}. \tag{22}
+\]
+
+By nesting, \(\sum_i1_{A_i}D_i^*\le\max_{0\le t'\le r}\sum_{i\le t'}D_i^*\) pointwise. For each fixed \(t'\), subtract from each component of \(D_i^*\) its mean given the first \(i-1\) true and noisy bits. This only increases the sum. Expand each centered component into conditional expectation increments under the successive revelation of the independent pairs (bit, channel output), starting at \(i\). Each component before weighting has range length at most 4, and increments arise only at incident remaining bits. The combined increment at \(j\) is bounded in absolute value by
+\[
+ 4\sum_{i\le\min(j,t'),\,W_i>0}w_j/W_i\le4s(1+\ln r)
+\]
+since \(W_i\ge(j-i+1)w_j/s\). At each reveal a centered increment bounded by \(b=4s(1+\ln r)\) has conditional exponential moment at most \(\exp(\lambda^2 b^2/2)\) by convexity and the hyperbolic cosine series. Iterating, summing over the \(r+1\) choices, taking the log and minimizing \(\ln(r+1)/\lambda+r\lambda b^2/2\) for \(\lambda>0\) bounds the expected maximum by \(8s(1+\ln r)\sqrt{r\ln(r+1)}\).
+In the entropy chain given \(Z,T,D_{\rm flip}\), disclose a bit at cost at most one while \(A_i\) holds. The first smaller class has conditional entropy at most the log of its size, at most \(u+2\log_2 r\). Stopping is determined by the labels and the bits already disclosed. Hence the entropy is bounded by \(\sum_i\Pr(A_i)+u+2\log_2 r\). Summing (22) gives
+\[
+ \mathcal H(S\mid Z,T,D_{\rm flip})
+ \le u+2\log_2 r+
+ 4r^{1/8}\big(8s(1+\ln r)\sqrt{r\ln(r+1)}+1/r\big)
+ <r/(8192m).                                                     \tag{25}
+\]
+Here \(s\le 2^{6+4096m^2}\), \(\log_2 r\ge T_7(10^9m^2+d)\); in particular \(u\ge2s^2\), \(r^{1/(8s)}>2^{20}m\), \(s,m\le r^{1/32}\) and \((1+\ln r)\sqrt{\ln(r+1)}\le r^{1/8}\). These inequalities already follow with \(T_2\) in place of \(T_7\) in the bound for \(\log_2 r\). They verify the finite estimates including equality at the printed cutoff. The support bound used in (25) is fixed from \(m\) before varying \(r\).
+
+Write \(h_2(t)=-t\log_2t-(1-t)\log_2(1-t)\). Since \(Z\) is a function of \(S\), \(I(S;T\mid Z)\le I(S;T)=r(1-h_2(\epsilon))\). Here \(\epsilon>183/1250\) and \(h_2(183/1250)>3/5\). For instance, for \(t=(x-1)/(x+1)\ge0\) with \(t<1\), \(2(t+t^3/3)\le\ln x\le 2(t+t^3/3)+2t^5/(5(1-t^2))\) by the geometric series. This gives \(\ln(1250/732)>.5346,\ \ln(1250/1067)>.1582,\ \ln 2<.6933\), and \(183(.5346)+1067(.1582)>384(.6933)\) after splitting off \(2\ln 2\) in \(\ln(1250/183)\). Thus \(1-h_2(\epsilon)<2/5\). Add the flip-count cost \(\log_2(r+1)\), (25) and (14), each at most \(r/(8192m)\), to obtain (24), using that \(R\) is a function of \(S\) and \(\mathcal H(S)=r\).

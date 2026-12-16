@@ -1,0 +1,73 @@
+T. Sixth moment on lattice rows. Paper proof, exec: false. Let \(X\to\infty,\ Q=4X^2,\ L=\log X,\ Y=L^b\) with \(b>1\) fixed. Let \(\mathcal S\) be all rational primes \(\ell\equiv1\bmod9\) in \([Y,2Y]\), \(T=|\mathcal S|\sim L^b/(6b\log L)\), \(\omega=e^{2\pi i/3}\). Use fixed-progression PNT, local and global reciprocity, basic ramification theory and classical Fourier analysis. In upper bounds \(Q^{o(1)}\) allows every fixed positive exponent loss. All lengths, ranks and matrix scales are polynomially bounded in \(Q\). Take fixed \(d>0,\ j>0\) and \(D\ge1\) for lattice row lengths in (L) and (M6).
+
+**Characters and completion.** In \(\mathcal O=\mathbb Z[\omega]\), \(N z=z\bar z\), the lattice is norm Euclidean by nearest-point division. The six units represent the invertible classes mod 3, so use the unique primary generator \(1\bmod3\) for ideals prime to 3. Lattice counts through norm \(D\ge1\) are \(O(D)\) by area. Ordinary and ideal divisor counts to any fixed power cost \(Q^{o(1)}\) on our scales, since prime powers of exponent \(a\) contribute \(a+1\le(N\mathfrak p)^{\epsilon a}\) at large primes and a fixed extra constant at each remaining prime. Denote by \(\chi_n(m)=(m/n)_3\) the cubic symbol, extended by zero at nonunits and multiplicatively from residue powering. The unit modulus has constant character 1. For squarefree primary \(n\) this is primitive by cyclicity locally.
+
+For primary arguments we use \(\chi_n(m)=\chi_m(n)\). Indeed the Kummer pairing given by the action of reciprocity of the second argument on the cube root of the first is alternating by the norm of the radical. Away from 3 a unit gives an unramified extension, and an arithmetic Frobenius gives residue powering. At \(\pi=1-\omega\), if \(v_\pi(a-1)\ge3\) the polynomial for \((\sqrt[3]a-1)/\pi\) is integral with separable reduction. For valuation 2 the Newton polygon gives total ramification with \(t=\sqrt[3]a-1\) of normalized extension valuation 2. A nonidentity conjugation changes \(t\) by a relative term of valuation 1, hence likewise for the uniformizer \(t^2/\pi\). The break is 1 and the conductor exponent is 2. Thus the local pairing of primary units is trivial. Global reciprocity proves the assertion, extending to simultaneous zeros. This also explains why positive rational arguments coprime to 3 can be given their primary sign without changing any values.
+
+Write \(\mathcal C\) for the primary products of one prime over each of two different split primes \(X\le p<q<2X\), all orientations allowed. On integers they are distinct primitive cubic characters with conductors \(q_\lambda=N\lambda=pq\), since conjugation interchanges the two nontrivial local characters. Put
+\[
+ B_\lambda=T^{-1}\sum_{\ell\in\mathcal S}\chi_\lambda(\ell),
+ \qquad \mathcal E_\eta=\{\lambda\in\mathcal C:|B_\lambda|>\eta\}
+\]
+for any fixed \(0<\eta<1\). Write \(\mathcal K_R(D)=\sum_{i\le R}s_i(D)^2\) for the sum of the leading squared singular values, capped at the dimension. Diagonalizing either Gram matrix identifies this with the maximum of \(\sum_i\|D z_i\|^2\) over orthonormal lists of length at most \(R\) in the input, or of \(\|\Pi D\|_{\rm HS}^2\) over orthogonal output projections of rank at most \(R\). Consequently \(\mathcal K_R(D_1 D D_2)\le\|D_1\|^2\|D_2\|^2\mathcal K_R(D)\), with Euclidean operator norms. Here and below the rank argument \(R\) is local notation independent of the radicand.
+
+For a primitive nonprincipal character \(\psi\bmod F_1\) in \(\mathcal O\), smooth nonnegative compactly supported radial disk majorant \(g\), and \(W>0\), Poisson gives
+\[
+ \sum_m g(m/\sqrt W)\psi(m)=
+ {W\over NF_1}\tau_{F_1}(\psi)
+ \sum_{k\ne0}\bar\psi(k)\widehat g(k\sqrt W/F_1). \tag{P}
+\]
+Use the unimodular pairing \({\rm Tr}(xy/\sqrt{-3})\) on the lattice, measure normalized by its covolume and negative Fourier sign. Pass to residue classes. The positive finite transform is given on units by substitution and is zero on nonunits by primitivity, using a unit in the additive stabilizer. Parseval gives Gauss magnitude \(\sqrt{NF_1}\). For \(\chi_{u_1}\bar\chi_{u_2}\) on coprime squarefree primary residuals the CRT cross factor is 1 by reciprocity. The conjugate character has conjugate Gauss sum since \(-1\) is a cube. One unit residual is allowed with Gauss sum 1.
+
+For \(Nu_i\asymp V,\ Nk\asymp K_1\), remove the scalar \(W/V\) and normalized phases. Radiality leaves a smooth weight proportional to
+\[
+ (x_1x_2)^{-1/2}\widehat g\left(\sqrt{Z y/(x_1 x_2)}\right),
+ \quad x_i=Nu_i/V,\quad y=Nk/K_1,\quad Z=K_1W/V^2.
+\]
+Smoothly cut off and periodize in the three logarithms on a larger fixed box. The Fourier coefficients are \(O_{B_1,D_1}((1+Z)^{-B_1}(1+|\mathbf h|)^{-D_1})\) for arbitrary fixed orders by rapid decay and integration by parts. The separate factors have modulus one. Summing scalar magnitudes with the number of frequencies \(k\) costs
+\[
+ {W\over V}\sum_{K_1\ge1\ {\rm dyadic}} K_1(1+K_1W/V^2)^{-3}\ll V, \tag{S}
+\]
+also for \(V^2<W\).
+
+**Sparse trace lemma.** For *any* set \(\mathcal B\) of squarefree positive rational integers through \(U\), prime to 3, and any rows in \(\mathcal C\), the matrix \(D_{\lambda a}=\chi_\lambda(a)\) satisfies
+\[
+ \boxed{\mathcal K_R(D)\ll Q^{o(1)}(RQ+U^2|\mathcal B|).} \tag{T}
+\]
+On a dyadic piece of upper scale \(U_1\), keep the original orthonormal list \(z_i\) on its actual columns. By reciprocity replace the entries by \(\chi_{\pm a}(\lambda)\) and majorize the row sum of squares by all lattice points with \(g(\lambda/\sqrt Q)\). The diagonal costs \(O(Q\sum_i\|z_i\|^2)\). For distinct \(a_1,a_2\), fix their positive integer gcd \(d_0\), with primary signs on all factors. The residuals \(u_i=\pm a_i/d_0\) are squarefree in the ring since 3 was excluded. The mask at \(d_0\) is removed with **ideal** divisors \(e\mid(d_0)\) and ideal Möbius weights. Substitution \(\lambda=e m\) adds separated values at the primary generator of \(e\). Use (P) with \(W=Q/Ne,\ V=(U_1/d_0)^2\). Omit the pair of unit residuals, for example split into first residual nonunit, or first unit and second nonunit. No principal term is completed.
+
+Extend the resulting separated formula to the Cartesian sets and enforce coprimality with **rational** \(l\mid |u_1|,|u_2|\) and \(\mu(l)\). Coprimality here agrees with ideal coprimality of the two rational residuals. There is no Poisson assertion on the extra pairs. At each \(d_0,e,l,k\) and Fourier triple each linear form is, up to conjugation and the unit restriction,
+\[
+ \sum_{a\in\mathcal B_1:\ d_0 l\mid a}
+ z_i(a)\chi_u(e){\tau_u(\chi_u)\over\sqrt{Nu}}\bar\chi_u(k)
+ (Nu/V)^{\mathrm i\theta},\qquad u=\pm a/d_0 .
+\]
+The squared coefficient norm is at most \(n(d_0l)=\#\{a\in\mathcal B_1:d_0l\mid a\}\). Extend by zero and use Bessel on the original list, then Cauchy–Schwarz in \(i\) for the product of the two forms. This gives \(n(d_0l)\), without a rank factor. By (S) the entire off-diagonal costs at most a constant times
+\[
+ \sum_{a\in\mathcal B_1}\sum_{d_0\mid a}
+ {U_1^2\over d_0^2}\sum_{e\mid(d_0)}1\sum_{l\mid a/d_0}1
+ \ll U_1^2|\mathcal B_1|Q^{o(1)} .
+\]
+Sum dyadics with a fixed output projection and maximize last. This proves (T), including arbitrary column holes and row compressions.
+
+**Amplifying on the true column set.** Put \(\alpha=1-1/b\). For fixed \(d>0\) let \(k=\lfloor d\log Q/\log(2Y)\rfloor\). Choose a pool by independent fair coins on \(\mathcal S\). Except with probability \(O(Q\exp(-c_\eta T))\) all \(\lambda\in\mathcal E_\eta\) have \(|p_1|\ge cT,\ c=\eta/4\), for \(p_j=\sum_{\ell\ {\rm in\ pool}}\chi_\lambda(\ell)^j\). Indeed each real or imaginary centered sum has moment generating function bounded by \(\exp(Ts^2/8)\) by \(\cosh t\le\exp(t^2/2)\). Apply the exponential bound and union bound. Call such a pool good. A given nonzero polynomial-size integer avoids the pool with probability at least \(2^{-O(L/\log L)}\) by counting its prime factors from \(\mathcal S\). The same bound up to a constant holds jointly with goodness since \(T/L\to\infty\). This works per index, including for a norm, without a joint avoidance claim.
+
+**A second completion for projected twists.** Here is a further gain specific to the amplified matrix. It does not assert a saving in (T) for arbitrary sparse sets. Put \(W_0=Q^{w_0}\), \(0\le w_0<j\), and
+\[
+ \mu_*=(6+3\alpha)d,\qquad
+ \mu_*\le 2j,\qquad \mu_*\le 4(j-w_0+d)-1 .
+\]
+
+Here are details. The proof of (T) also gives, on lattice rows \(0<Nk\ll D\), \(D\ge1\), for squarefree rational columns \(a\in\mathcal B\subset[1,U]\) prime to 3 and a list \(z_i\) satisfying \(\sum_i|\langle z_i,f\rangle|^2\le\|f\|^2\),
+\[
+ \sum_{k,i}\left|\sum_a z_i(a)\chi_{\pm a}(k)\right|^2
+ \ll Q^{o(1)}\left(D\sum_i\|z_i\|^2+U^2|\mathcal B|\right). \tag{L}
+\]
+Indeed this is the same majorant calculation with the diagonal kept at its actual mass. The list condition persists under restriction, diagonal contractions, relabeling by an injection and conjugation. A single vector of arbitrary norm gives the corresponding operator estimate by normalization.
+
+Use \(P_d=Q^{\alpha d}\). For a good pool, let \(b_0\) be any fixed product of \(k_0\) pool primes, \(0\le k_0\le k\), and \(m'\) run over any subset of products of \(k-k_0\) different pool primes outside \(b_0\). Write \(P'=Q^{\alpha d(1-k_0/k)}\) for positive \(d\). Uniformly for coefficients \(|c_{m'}|\le1\) one has
+\[
+ \sum_{0<Nk'\ll D}\left|\sum_{m'} c_{m'}\chi_{m'}(k')\right|^6
+ \ll Q^{o(1)}(P')^3(D+Q^{\mu_*}).                         \tag{M6}
+\]
+In fact the number of products with \(i\le k\) factors is \(\le T^i/i!\le Q^{\alpha d i/k+o(1)}\) uniformly, using \(i\log(k/i)=O(k)\). In the cube of the sum, fix the primes occurring in exactly two of the three products, in three disjoint groups by the pair, and those occurring in all three, in a fourth group. If the first three group sizes sum to \(u\) and the last size is \(v\), the number of choices is at most \(Q^{\alpha d(u+v)/k+o(1)}\). Remove their common character factor as a row contraction **after** fixing them. The remaining product is squarefree with \(s=3(k-k_0)-2u-3v\) primes, length \(\le Q^{3d}\), support size \(\le Q^{\alpha d s/k+o(1)}\) (the same counting proof through \(3k\)), coefficients bounded by \(3^s=Q^{o(1)}\). Apply the single-vector version of (L) and the triangle inequality in \(\ell^2(k')\) over the fixed groups. The cost exponent in units \(\alpha d/k\) outside the square root of \(D+Q^{\mu_*}\) is at most \(u+v+s/2\le3(k-k_0)/2\). Summing the polynomially many in \(k\) size choices and squaring proves (M6). This treatment of repeated primes includes their zeros.

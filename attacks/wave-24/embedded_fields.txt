@@ -1,0 +1,471 @@
+The deductions below are conditional on the supplied field-counting hypothesis. I use the standard unit theorem, elementary Kummer theory and, where specified, ordinary class field theory. No assertion about the existence or size of the hypothesized constants \(U(n,h)\) is made.
+
+## 1. Main result
+
+Fix an algebraic closure \(\overline{\mathbf Q}\). All fields below are actual subfields of this closure. In particular, distinct conjugate subfields count separately.
+
+Write
+\[
+\mathcal N(n,m)=
+\#\{E\subset\overline{\mathbf Q}:
+ [E:\mathbf Q]=n,\
+ E/\mathbf Q\text{ unramified outside }m\}.
+\]
+
+The hypothesis is that, for the parameters under consideration and every positive integer \(m\),
+\[
+\mathcal N(n,m)\le U(n,h)m^{1/(h+1)}.
+\tag{1}
+\]
+
+For a degree-\(d\) field \(K\) and a prime \(p\), put
+\[
+\begin{aligned}
+D&=|\operatorname{disc}K|,&
+S&=\operatorname{rad}(D),&
+M&=\operatorname{lcm}(S,p),\\
+\nu&=r_1(K)+r_2(K),&
+T&=|\operatorname{Cl}(K)[p]|,\\
+\epsilon&=\mathbf1_{\mu_p\not\subset K},&
+u&=p^{\nu-\epsilon},\\
+A&=p^\nu+\epsilon,&
+B&=1+p\epsilon.
+\end{aligned}
+\]
+
+For convenience define
+\[
+N(n,h,m)=\left\lfloor U(n,h)m^{1/(h+1)}\right\rfloor.
+\]
+
+### Theorem 1 — Exact fixed-base count [unchecked]
+
+The union of
+
+* degree-\(p\) extensions of \(K\) obtained by adjoining a \(p\)th root of an element whose finite valuations are all divisible by \(p\), and
+* everywhere-unramified cyclic degree-\(p\) extensions of \(K\) corresponding to ordinary ideal classes
+
+contains exactly
+\[
+\boxed{\frac{AT-B}{p-1}}
+\tag{2}
+\]
+distinct embedded fields.
+
+Every one of these fields has absolute degree \(dp\) and is unramified outside \(M\). Consequently,
+\[
+\boxed{
+T\le
+\frac{(p-1)N(dp,h,M)+1+p\epsilon}
+     {p^\nu+\epsilon}.
+}
+\tag{3}
+\]
+
+There is the independent class-field-theoretic bound
+\[
+\boxed{
+T\le 1+(p-1)N(dp,h_0,S).
+}
+\tag{4}
+\]
+
+One may take the minimum over all available choices of \(h,h_0\), and round down to the largest power of \(p\) permitted by that minimum.
+
+The exact coefficients in (3) are as follows.
+
+| Case | Number of fields in the union | Coefficient of \(N(dp,h,M)\) in the bound for \(T\) |
+|---|---:|---:|
+| \(\mu_p\not\subset K\) | \(\displaystyle\frac{(p^\nu+1)T-(p+1)}{p-1}\) | \(\displaystyle\frac{p-1}{p^\nu+1}\) |
+| \(\mu_p\subset K\) | \(\displaystyle\frac{p^\nu T-1}{p-1}\) | \(\displaystyle\frac{p-1}{p^\nu}\) |
+| \(p=2\) | \(2^\nu T-1\) | \(2^{-\nu}\) |
+
+The first row includes a genuine additional contribution from class field theory. The second and third rows already contain the entire ordinary unramified cyclic contribution.
+
+There is a further improvement from counting conjugate bases, with an explicit correction for intersections. Section 5 gives its exact form.
+
+---
+
+## 2. The virtual-unit space
+
+Define
+\[
+V_p(K)=
+\frac{\{a\in K^\times:
+ v_{\mathfrak q}(a)\in p\mathbf Z
+ \text{ for every finite prime }\mathfrak q\}}
+ {K^{\times p}}.
+\]
+
+This is an \(\mathbf F_p\)-vector space.
+
+For a representative \(a\), there is a unique fractional ideal \(\mathfrak a\) satisfying
+\[
+(a)=\mathfrak a^p.
+\]
+Sending the class of \(a\) to \([\mathfrak a]\) gives the exact sequence
+\[
+1\longrightarrow
+\mathcal O_K^\times/\mathcal O_K^{\times p}
+\longrightarrow V_p(K)
+\longrightarrow\operatorname{Cl}(K)[p]
+\longrightarrow1.
+\tag{5}
+\]
+
+Indeed, multiplication by a \(p\)th power changes \(\mathfrak a\) by a principal ideal. Every class killed by \(p\) has a representative whose \(p\)th power is principal. The kernel consists precisely of unit classes.
+
+Dirichlet's unit theorem gives
+\[
+|\mathcal O_K^\times/\mathcal O_K^{\times p}|
+=
+p^{r_1+r_2-1+\mathbf1_{\mu_p\subset K}}
+=p^{\nu-\epsilon}=u.
+\tag{6}
+\]
+
+The torsion contribution in (6) is essential. In particular, it is always present for \(p=2\).
+
+It follows that
+\[
+|V_p(K)|=uT,
+\qquad
+\#\mathbf P(V_p(K))=\frac{uT-1}{p-1}.
+\tag{7}
+\]
+
+Here \(\mathbf P(V)\) means the set of one-dimensional subspaces.
+
+Counting only a chosen representative of each ideal class discards the unit factor. Counting every nonzero vector separately introduces a spurious factor \(p-1\). The projective space in (7) accounts for both effects exactly.
+
+---
+
+## 3. Radical lines, cyclotomic intersections and ramification
+
+### 3.1. The cyclotomic extension
+
+Let
+\[
+C=\mathbf Q(\zeta_p),\qquad
+F=KC,\qquad
+g=[K\cap C:\mathbf Q],\qquad
+e=[F:K]=\frac{p-1}{g}.
+\tag{8}
+\]
+
+The restriction map
+\[
+K^\times/K^{\times p}\longrightarrow F^\times/F^{\times p}
+\tag{9}
+\]
+is injective.
+
+In fact, if \(a=b^p\) in \(F\), taking norms to \(K\) shows that \(a^e\in K^{\times p}\). Since \((e,p)=1\), this implies \(a\in K^{\times p}\).
+
+The same argument proves that distinct lines over \(K\) remain distinct lines over \(F\).
+
+### 3.2. Exact number of embedded fields from one line
+
+Take a nonzero class \([a]\in V_p(K)\), and choose \(\alpha^p=a\).
+
+By Kummer theory over \(F\),
+\[
+[F(\alpha):F]=p.
+\]
+Consequently,
+\[
+[K(\alpha):K]=p.
+\tag{10}
+\]
+
+The \(p\) possible choices of a root give
+\[
+L_j=K(\zeta_p^j\alpha),\qquad j\in\mathbf F_p.
+\]
+
+If \(e=1\), these are all the same field, which is cyclic over \(K\).
+
+If \(e>1\), they are pairwise distinct. Equality of \(L_i\) and \(L_j\) for \(i\ne j\) would put \(\zeta_p^{i-j}\) in that field, forcing
+\[
+F\subseteq L_i.
+\]
+This contradicts \(e>1\) and \(e\mid p-1\), since \([L_i:K]=p\).
+
+Thus the number of embedded degree-\(p\) fields over \(K\) arising from one radical line is
+\[
+w=
+\begin{cases}
+1,&e=1,\\
+p,&e>1.
+\end{cases}
+\tag{11}
+\]
+
+In particular, an intermediate cyclotomic intersection with \(1<e<p-1\) still gives **all \(p\) fields**.
+
+Changing \(a\) within its projective line leaves this collection unchanged. Conversely, if fields from two lines coincide, adjoining \(F\) gives the same cyclic Kummer extension of \(F\), so the corresponding lines coincide by (9).
+
+This proves the exact radical count
+\[
+\boxed{
+R_K=\frac{w(uT-1)}{p-1}.
+}
+\tag{12}
+\]
+
+There is no primitive-element ambiguity in this count. If one requires a field literally of the form \(\mathbf Q(\sqrt[p]{b})\), a representative can be chosen to achieve that as well. Replace \(a\) by \(ax^p\) with \(x\in K^\times\). The elements \(x\) for which \(\mathbf Q(ax^p)\ne K\) lie in a finite union of proper algebraic subsets of the rational vector space \(K\). Choose \(x\) outside their union. Then
+\[
+\mathbf Q(x\alpha)\supseteq\mathbf Q(ax^p)=K,
+\]
+and \(\mathbf Q(x\alpha)=K(\alpha)\).
+
+### 3.3. Ramification
+
+Let \(\mathfrak q\nmid p\) be a finite prime of \(K\). Locally write
+\[
+a=\pi^{pk}v,\qquad v\in\mathcal O_{K_{\mathfrak q}}^\times.
+\]
+The extension is generated locally by a root of \(X^p-v\). Its discriminant is a unit at \(\mathfrak q\), so the associated local algebra is unramified.
+
+Hence every field in (12) is unramified over \(K\) away from primes above \(p\).
+
+At primes above \(p\), divisibility of the valuation by \(p\) is insufficient to guarantee unramifiedness. The precise local test for the full degree-\(p\) algebra to be unramified at \(v\mid p\) is
+\[
+\mu_p\subset K_v^{\mathrm{nr}},
+\qquad
+a\in (K_v^{\mathrm{nr},\times})^p,
+\tag{13}
+\]
+where \(K_v^{\mathrm{nr}}\) is the maximal unramified extension of \(K_v\).
+
+Indeed, all roots of \(X^p-a\) must lie in \(K_v^{\mathrm{nr}}\).
+
+For odd \(p\) with \(p\nmid D\), every nontrivial radical field in (12) is ramified somewhere above \(p\). Otherwise its normal closure over \(K\) would be unramified there, although it contains \(K(\zeta_p)\), which is ramified there.
+
+The absolute ramification support is therefore safely bounded by
+\[
+M=\operatorname{lcm}(\operatorname{rad}D,p).
+\tag{14}
+\]
+
+Using \(M=S\) indiscriminately would invalidate the deduction.
+
+---
+
+## 4. The class field contribution and its exact overlap
+
+By ordinary class field theory, the everywhere-unramified cyclic extensions of \(K\) of degree \(p\), with real places splitting, correspond to index-\(p\) subgroups of \(\operatorname{Cl}(K)\).
+
+For a finite abelian group \(G\),
+\[
+|G/pG|=|G[p]|.
+\]
+
+Thus the number of these embedded extensions is
+\[
+H_K=\frac{T-1}{p-1}.
+\tag{15}
+\]
+
+They are unramified outside \(S\) as absolute fields.
+
+### Case I. \(\mu_p\not\subset K\)
+
+Every radical extension in (12) is nonnormal over \(K\). A normal such extension would contain every root of \(X^p-a\), and therefore \(\zeta_p\).
+
+Every extension in (15) is cyclic over \(K\).
+
+The two collections are disjoint. Their union has size
+\[
+R_K+H_K
+=
+\frac{p(uT-1)+(T-1)}{p-1}
+=
+\frac{(p^\nu+1)T-(p+1)}{p-1}.
+\tag{16}
+\]
+
+### Case II. \(\mu_p\subset K\)
+
+Every cyclic degree-\(p\) extension is Kummer, so it has the form
+\[
+L=K(\sqrt[p]{a}).
+\]
+
+Suppose \(L/K\) is unramified at a finite prime \(\mathfrak q\). For a prime \(\mathfrak Q\) above it,
+\[
+p\,v_{\mathfrak Q}(\sqrt[p]{a})
+=
+v_{\mathfrak Q}(a)
+=
+v_{\mathfrak q}(a).
+\]
+Consequently \(p\mid v_{\mathfrak q}(a)\).
+
+Every field counted in (15) therefore occurs in (12). The union has size
+\[
+R_K=\frac{p^\nu T-1}{p-1}.
+\tag{17}
+\]
+
+The intersection consists exactly of the radical lines whose corresponding extensions are unramified at every prime above \(p\) and satisfy the real-place condition. For \(p=2\), the latter condition means that the radicand is positive at every real embedding.
+
+In particular, using a narrow class group would change the real-place condition and the relevant class-group cardinality. Formula (15) uses the ordinary class group throughout.
+
+Equations (16) and (17) prove Theorem 1.
+
+### The coefficient gain
+
+For a fixed base and the same ambient field count, the original class-field coefficient is \(p-1\). The combined coefficient is smaller by a factor
+\[
+\boxed{p^\nu+\epsilon.}
+\tag{18}
+\]
+
+Relative to the radical count alone, adjoining the class field contribution improves the denominator from \(p^\nu\) to \(p^\nu+1\) precisely when \(\mu_p\not\subset K\).
+
+When comparing bounds expressed in terms of \(D\) at the same \(h\), the additional ramification prime must be charged. Put
+\[
+\beta=\frac1{h+1},
+\qquad
+q=\frac MS=
+\begin{cases}
+p,&p\nmid D,\\
+1,&p\mid D.
+\end{cases}
+\]
+The leading-coefficient improvement over (4), using the same \(U(dp,h)\) and \(S^\beta\), is
+\[
+\frac{p^\nu+\epsilon}{q^\beta}.
+\tag{19}
+\]
+
+For odd \(p\), the case \(\mu_p\subset K\) forces \(p\mid D\).
+
+For \(p=2\), one obtains the particularly simple bound
+\[
+\boxed{
+|\operatorname{Cl}(K)[2]|
+\le
+2^{-\nu}\bigl(N(2d,h,\operatorname{lcm}(S,2))+1\bigr).
+}
+\tag{20}
+\]
+
+Since \(\nu\ge\lceil d/2\rceil\), a uniform consequence of Theorem 1 is
+\[
+\boxed{
+|\operatorname{Cl}(K)[p]|
+\le
+1+(p-1)p^{1/(h+1)-\lceil d/2\rceil}
+ U(dp,h)D^{1/(h+1)}.
+}
+\tag{21}
+\]
+
+The signature-dependent formula (3) is sharper.
+
+---
+
+## 5. Counting all conjugate embedded bases
+
+The hypothesis counts embedded fields. This allows an additional gain when \(K\) has several distinct conjugates.
+
+Let
+\[
+k=\frac{d}{|\operatorname{Aut}_{\mathbf Q}(K)|},
+\]
+and enumerate its distinct conjugate subfields as \(K_1,\ldots,K_k\).
+
+Let \(\mathcal X_i\) denote the union counted in Theorem 1 for \(K_i\).
+
+All \(\mathcal X_i\) have the same cardinality
+\[
+f_K=\frac{AT-B}{p-1}.
+\]
+
+### 5.1. Exact pair-intersection principle [unchecked]
+
+If \(K_i\ne K_j\) and \(L\in\mathcal X_i\cap\mathcal X_j\), then
+\[
+K_i\subsetneq K_iK_j\subseteq L.
+\]
+Since \([L:K_i]=p\), necessarily
+\[
+\boxed{L=K_iK_j.}
+\tag{22}
+\]
+
+In particular,
+\[
+|\mathcal X_i\cap\mathcal X_j|\le1.
+\tag{23}
+\]
+
+This argument applies to arbitrary distinct degree-\(d\) base fields.
+
+It gives an exact finite procedure for finding all duplicate fields. Form the distinct composita \(K_iK_j\) of degree \(dp\). For each such compositum \(L\), let
+\[
+b_L=\#\{i:L\in\mathcal X_i\}.
+\]
+Define the duplicate correction
+\[
+\Delta=\sum_{L:\,b_L\ge2}(b_L-1).
+\tag{24}
+\]
+
+Then
+\[
+\boxed{
+\left|\bigcup_{i=1}^k\mathcal X_i\right|
+=kf_K-\Delta.
+}
+\tag{25}
+\]
+
+The correction satisfies
+\[
+0\le\Delta
+\le\sum_L\binom{b_L}{2}
+\le\binom{k}{2}.
+\tag{26}
+\]
+
+The exact conjugate-base bound is consequently
+\[
+\boxed{
+T\le
+\frac{B}{A}
++
+\frac{p-1}{kA}
+\left(N(dp,h,M)+\Delta\right).
+}
+\tag{27}
+\]
+
+Without computing any composita, one has
+\[
+\boxed{
+T\le
+\frac{
+ B+(p-1)\left(N(dp,h,M)/k+(k-1)/2\right)
+}{A}.
+}
+\tag{28}
+\]
+
+The leading coefficient is now
+\[
+\boxed{\frac{p-1}{k(p^\nu+\epsilon)}.}
+\tag{29}
+\]
+
+The duplicate correction is bounded in terms of \(d\) alone.
+
+The corresponding class-field-only estimate is
+\[
+T\le 1+\frac{p-1}{k}
+\bigl(N(dp,h_0,S)+\Delta_{\mathrm{cl}}\bigr),
+\tag{30}
+\]
+with the analogous correction computed using the cyclic unramified collection alone.

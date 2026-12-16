@@ -1,0 +1,75 @@
+Let \(X\to\infty\), \(Q=4X^2\), \(\omega=e^{2\pi i/3}\), \(\sqrt{-3}=1+2\omega\). All scale parameters in estimates with \(Q^{o(1)}\) are of polynomial size in \(Q\), and \(Q^{o(1)}\) allows every fixed positive exponent loss. The background used is PNT in fixed progressions, Kummer theory, reciprocity and basic ramification theory, classical Fourier and complex analysis.
+
+Write \({\cal O}=\mathbb Z[\omega]\), \(N z=z\bar z\). Nearest lattice points give Euclidean division. The six units exhaust \(({\cal O}/3)^\times\), so each ideal prime to 3 has a unique generator \(1\bmod 3\), called primary. A star is a squarefree primary element, including 1 and allowing rational factors. There are \(O(W)\) elements through norm \(W\ge1\) by area. On polynomial scales any fixed power of the divisor function costs \(Q^{o(1)}\), by absorbing the factors \(j+1\) for exponents \(j\) into \((N\mathfrak p)^{\epsilon j}\) outside finitely many primes and using a constant times this bound at the rest. This applies also to rational integers.
+
+Use \(\chi_n(m)=(m/n)_3\), defined by residue powering at primes and multiplication, extended by zero on nonunits, identically 1 for unit modulus. For star \(n\) this is primitive by cyclicity at each prime. For primary \(m,n\) we have reciprocity \(\chi_n(m)=\chi_m(n)\). Here are details at the bad place. The local reciprocity pairing for cubing is alternating since the radical has norm the radicand in the nontrivial cubic extension. Away from 3 units give unramified extensions and arithmetic Frobenius acts by residue powering. At \(\pi=1-\omega\), for a primary unit \(a\) with \(v_\pi(a-1)\ge3\) the equation for \((\sqrt[3]a-1)/\pi\) is integral with separable reduction. At valuation 2 the Newton polygon gives total ramification and \(t=\sqrt[3]a-1\) has normalized extension valuation 2. For a nonidentity automorphism \(\sigma\), \((\sigma t-t)/t\) has valuation 1, as does the relative change of the uniformizer \(t^2/\pi\). Hence the break is 1, the conductor exponent 2 and the pairing of two primary units trivial. The global product formula now gives reciprocity, with both sides zero for a shared prime. A rational integer prime to 3 can be made primary by a sign, which is a cube.
+
+With covolume-normalized measure and pairing \(\mathrm{Tr}(xy/\sqrt{-3})\) (integral Gram determinant of absolute value one), take the Fourier transform with negative sign. For a smooth compactly supported radial nonnegative disk majorant \(g_0\) and primitive nonprincipal character \(\psi\bmod F_0'\), Poisson summation by classes gives
+\[
+ \sum_m g_0(m/\sqrt W)\psi(m)
+ ={W\over NF_0'}\tau(\psi)\sum_{k\ne0}\bar\psi(k)
+             \widehat g_0(k\sqrt W/F_0'). \tag{P}
+\]
+Indeed the positive finite transform is \(\bar\psi(k)\tau(\psi)\) by substitution on units and by primitivity on nonunits (a stabilizing unit changes the character). Finite Parseval gives \(|\tau|=\sqrt{NF_0'}\). CRT gives the cross factor \(\psi_1(F_2)\psi_2(F_1)\) for coprime moduli. It cancels for \(\chi_{u_1}\bar\chi_{u_2}\) on coprime stars by reciprocity. Conjugating conjugates the Gauss sum since \(-1\) is a cube. One residual modulus can be 1 with phase 1.
+
+For \(Nu_i\asymp V\), \(Nk\asymp D\), separate the normalized weight after removing \(W/V\) and the phases. It is
+\((a_1a_2)^{-1/2}\widehat g_0(\sqrt{Z c/(a_1a_2)})\)
+in radial notation, \(a_i=Nu_i/V,\ c=Nk/D,\ Z=DW/V^2\). Smoothly cut off on a larger fixed box in the three logarithms and periodize. All fixed derivatives are \(O_B((1+Z)^{-B})\), so Fourier triples \(\mathbf h\) have coefficients
+\(O_{B,H}((1+Z)^{-B}(1+|\mathbf h|)^{-H})\)
+by integration by parts. The separated functions have modulus one. This applies to any conductor norm comparable with \(V^2\) factoring into two variable parts and fixed factors by rescaling their lengths. In particular
+\[
+ {W\over V}\sum_{D\ge1\ {\rm dyadic}} D(1+DW/V^2)^{-3}\ll V . \tag{S}
+\]
+The bound follows by two geometric sums, including when \(V^2<W\).
+
+**Star bound.** For norm intervals of lengths \(M_1,N_1\) (fixed-ratio dyadics), the squared norm of the matrix with entries \(\chi_n(m)\) on stars satisfies
+\[
+ {\mathfrak B}(M_1,N_1)\ll_\epsilon (2M_1N_1)^\epsilon
+ [M_1+N_1+(M_1N_1)^{2/3}]. \tag{B}
+\]
+To see this, majorize the row square by all lattice points with disk weight at \(M_1\). The diagonal costs \(O(M_1)\) on a unit vector \(a\). At two different columns write \(n_i=d_0 u_i\) with primary gcd \(d_0\). Remove the common mask by ideal Möbius inversion over \(e\mid d_0\), substituting \(m=e m'\). Use (P) at \(W=M_1/Ne,\ V=N_1/Nd_0\). First separate on coprime residuals. Extend this expression to the Cartesian sets, exclude the unit pair by a bounded union of rectangles, and impose residual coprimality by an ideal Möbius divisor \(l\) of both residuals. No identity for a nonprimitive Poisson sum is needed. With \(u_i=l n'_i\), Cauchy–Schwarz on the two separated sides reduces the estimate to nonnegative sums of squares over nonzero \(k\) of forms
+\[
+ \sum_{n'} z_{n'}\bar\chi_{n'}(k),\qquad
+ z_{n'}=a_{d_0 l n'}\gamma(n'),\quad |\gamma|\le1,\quad Nn'\asymp V/Nl . \tag{I}
+\]
+The common \(|\chi_l(k)|^2\) may be removed here by positivity. The phases, restrictions and possible conjugations act on the two images separately. In a class of lengths and frequencies, summing the squared image norms over \(d_0,e,l\) costs only divisor powers per original column.
+
+Initially one has \(M_1+N_1^2\) up to losses by (S) and absolute row sums on the column Gram matrix. Assume (B) with \(N_1^\xi\) replacing \(N_1\), \(4/3<\xi\le2\). Factor each dual row uniquely as
+\[
+ k=\zeta(1-\omega)^i a_1 b_1^2 c_1^3 ,
+\]
+where \(\zeta\) is a unit, \(a_1,b_1\) are coprime stars and \(c_1\) is primary. For \(Nk\asymp D\) let \(A_1\ge B_1\) be the sorted lengths of the stars and \(C_1\) the length of \(c_1\). Then \(A_1B_1^2 C_1^3\ll D\) even after sorting. Fix the smaller star and \(c_1\), absorbing their characters, the unit, the power at 3 and the exact cube mask on columns. Use reciprocity or conjugation to place \(A_1\) second in the induction. Since \(B_1 C_1\ll D^{1/3}\) and \(B_1 C_1 A_1^t\ll D^t\) for \(t=\xi,2/3\), the all-row bound is
+\(D^{1/3}V+D^\xi+(DV)^{2/3}\)
+up to arbitrary losses. Summing with the scalar and decay in (S) gives
+\[
+ (WV)^{2/3}+ W^{1-\xi}V^{2\xi-1}+W^{1/3}V.
+\]
+One can take sufficiently high decay to absorb losses in large \(D\), by summing \(D^t(1+DW/V^2)^{-B}\ll (V^2/W)^t\) dyadically for \(0<t<B\). For \(M_1\ge N_1\), the last term fits the first since \(Ne\le Nd_0\), and the middle term is at most \(M_1^{1-\xi}N_1^{2\xi-1}\). It fits the mixed term once \(M_1\ge N_1^{t_0}\), \(t_0=(6\xi-5)/(3\xi-1)\).
+
+For \(N_1\le M_1<N_1^{t_0}\) choose \(J_0\gg P_1/\log P_1\) primary primes over split primes of norms between \(P_1\) and \(2P_1\), \(P_1=C_0 N_1^{t_0}\log^3(2M_1N_1)/M_1\). If \(v(n)\) counts these divisors then \(\max v\ll\log(2M_1N_1)\) on both intervals. Distribute \(a_n\) equally among the \(J_0-v(n)\) primes \(\pi\nmid n\). On rows \(\pi\nmid m\) use the injective map \(m\mapsto \pi m\) and twist the corresponding coefficients by \(\bar\chi_n(\pi)\). The enlarged rows are stars in boundedly many enlarged blocks, for which the preceding estimate holds. Cauchy–Schwarz over primes costs \(J_0\), canceled up to a constant by total squared coefficient norm \(O(1/J_0)\). On rows \(\pi\mid m\) leave the sums unchanged, apply Cauchy–Schwarz over those divisors and enlarge each restricted sum to all original rows. This part costs \(O(\max v\,\mathfrak B(M_1,N_1)/J_0)\), absorbable after splitting the two squares by increasing \(C_0\). The enlarged exponent \(2(1+t_0)/3=(6\xi-4)/(3\xi-1)\) also dominates \(t_0\). By symmetry the shorter-side power suffices in sorted order. Finite iteration decreases \(\xi\) to within any prescribed distance of \(4/3\), where the shorter-side power fits the mixed term. Taking the earlier losses small proves (B). Factoring the rows once more gives the squared norm for **all** nonzero lattice rows of norm \(\ll D\) and stars at \(U\),
+\[
+ \ll Q^{o(1)}[D^{1/3}U+D+(DU)^{2/3}]. \tag{B'}
+\]
+
+**Mixed Gram audit.** Take pair rows \(\psi_{a,b_1}=\chi_a\bar\chi_{b_1}\) for coprime stars of lengths \(A_1,B_1\) in the indicated order, evaluated on all lattice columns of norm \(\asymp V_1\). For \(P_1=A_1B_1\) smooth the column sum of their Gram matrix as above, writing it as diagonal plus \(O_0\) off the diagonal. The diagonal has norm \(O(V_1)\). I obtain
+\[
+ \begin{split}
+ \|O_0\|&\ll Q^{o(1)} P_1(A_1+B_1+P_1^{2/3}),\\
+ \|O_0\|_{\rm HS}^2&\ll Q^{o(1)} P_1 B_1 V_1
+ [D_1^{1/3}A_1+D_1+(D_1 A_1)^{2/3}],\qquad
+ D_1=\max(1,P_1^2/V_1).
+ \end{split}\tag{G}
+\]
+For rows \((a,b_1),(c,d_1)\) fix \(g=(ab_1,cd_1)\) and the allocations on both sides. Remove \(g\), denoting the residuals by primes. Equal local characters on \(g_0\mid g\) give a mask, expanded over \(e\mid g_0\). The other shared primes give fixed nontrivial local factors. Thus the primitive part has conductor norm \(F_0\asymp P_1^2/(Ng\,Ng_0)\) and the row scale in (P) is \(V'=V_1/Ne\). If \(g=g_0\), remove the both-sides-unit residual pair before (P), by rectangular restrictions. That is precisely the principal case. All cross terms against the fixed part separate. Across the residuals the signs are \(+,-,-,+\) on \(a',b_1',c',d_1'\). Opposite signs cancel by reciprocity and like signs give
+\(\chi_{a'}(d_1')^2\overline{\chi_{b_1'}(c')}^{\,2}\).
+For the operator estimate extend the separated expression, then enforce coprimality of the two residual products by ideal Möbius inversion. The cross matrix on the Cartesian sets is a permuted tensor product of two star matrices, with the variables paired in opposite orders. Its norm is bounded by \(Q^{o(1)}(A_1+B_1+P_1^{2/3})\) by (B). Restrictions within each side are contractions, including divisibility by the Möbius index. Each row index belongs to only divisor-power many restrictions since \(g\), allocations on the other side, \(e\), and the common residual divisor all have that many choices. Cauchy–Schwarz over restrictions and (S) at \(V=\sqrt{F_0}\ll P_1\) give the first bound.
+
+For the square fix the entire first pair. The \(g\), allocations and \(e\) cost divisor powers, even after squaring a sum in \(e\). Fix \(d_1'\) at cost \(O(B_1)\) in the outer sum of squares. Now all coprimality conditions simply restrict \(c'\). Cross symbols and normalized Gauss sums depending on \(c'\) have modulus at most one and are independent of \(k\). After smooth separation at \(Nk\asymp D\), the only joint dependence is
+\(\sum b_k\chi_{c'}(k)\)
+or its conjugated-character version with \(|b_k|\le1\) and the same \(b_k\) for all retained \(c'\). In particular no coprimality condition depending jointly on \(k,c'\) was discarded. Apply the transpose of (B') with \(U\ll A_1\) and \(\sum|b_k|^2\ll D\). Including the scalar the squared bound for this block, before rapid decay, is
+\[
+ Q^{o(1)}{(V')^2\over F_0}D[D^{1/3}A_1+D+(DA_1)^{2/3}].
+\]
+Sum in norm with decay \((1+DV'/F_0)^{-B}\) and square. The scale \(F_0/V'\ll P_1^2/V_1\) by \(Ne\le Ng_0\), so the prefactor including \(D\) contributes \(O(V')\) and the bracket is bounded at \(D_1\) up to losses. If the scale is below 1, the extra factor \(DV'/F_0\) in the prefactor is absorbed by decay starting at \(D=1\). Counting \(O(P_1)\) first pairs proves (G).
+
+For squared threshold \(Q^\Theta\) exceeding \(V_1\) by a fixed power, at most \(O(Q^{-2\Theta}\|O_0\|_{\rm HS}^2)\) singular values squared can exceed it. The smoothed Gram dominates the original in positive order. On the large subspace its off-diagonal part has Rayleigh quotient at least \(Q^\Theta/2\), giving the count by min-max. This uses **squared** Hilbert–Schmidt norm of the off-diagonal alone. Compression, transposition and conjugation preserve the upper bound on the count.

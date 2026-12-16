@@ -1,0 +1,179 @@
+T. Theorem (J). Paper proof, exec: false.
+
+**Statement and method.** Put \(T_0(a)=a,\ T_{j+1}(a)=2^{T_j(a)}\). Let \(F\) be a number field of degree at most \(d\), \(N=2^r\ge T_9(9\cdot10^9+d)\), and let
+\[
+ x(e)=z+\sum_{i=1}^r u_i e_i,\qquad e\in\{0,1\}^r,
+\]
+be injective with values in \(F^\times\). Take \(A=B=\operatorname{im}x\) and any nonempty \(C\subset F^\times\) with \(|C|\le N\). Set \(\rho=384^{-768}\). At each finite place \(v\) of residue characteristic \(P>2/\rho\), use the integer valuation, and define
+\[
+ \nu_v=\min_A v,\quad Z_v=v(x(e))-\nu_v,\quad
+ c_v=\max(\{t\ge1:\Pr[Z_v\ge t]>\rho\}\cup\{0\}),
+ \quad Q_v=\min(Z_v,c_v),\quad R_v=(Z_v-c_v)_+ .
+\]
+Probabilities on a row start from independent fair bits. All entropies are in bits. Write \(h_2\) for binary entropy. A popular place has \(c_v>0\). Its last support is \(J_v=\{i:v(u_i)-\nu_v<c_v\}\).
+
+Assume every last support has size at most six, with arbitrary overlaps. Define the row label \(Z\) as in “Arithmetic label and norm inequality” below. For every deterministic subset \(U_*\) of coordinates and every fixed assignment on it, the entropy of the row conditional on \(Z\), in the law with that assignment fixed and the other bits fair and independent, satisfies (J) below. Here all valuation thresholds and the supports are defined under the original fair law.
+
+**A local linear lower bound for a simultaneous coupling.** Let \(t=1/20\). For a binary word \(x\) on \(n'\le r\) coordinates put
+\[
+ v_b=(\sqrt{1-t},(-1)^b\sqrt t)^{\mathsf T},\qquad
+ v_x=\bigotimes_j v_{x_j},\qquad P_x=v_xv_x^{\mathsf T}.
+\]
+Here the single-bit \(v_b\) is a column vector, and the word notation agrees at length one. Let \(\mathcal D\) be any nonempty set of words and \(m'=|\mathcal D|\). Write \(S=m'^{-1}\sum_{x\in\mathcal D}P_x\), with inverse powers zero on the kernel. Define a joint law on \(\mathcal D^2\) by
+\[
+ \mathbb P_{\mathcal D}(x,y)=
+       (m')^{-2}\big(v_x^{\mathsf T}S^{-1/2}v_y\big)^2.                    \tag{A}
+\]
+It is symmetric, and summing over \(y\) gives \(1/m'\) because \(v_x\) belongs to the range of \(S\).
+
+For **every** function \(g\) of a set \(J\) of \(a\le6\) bits with finite range, there is a real function \(L_g(x_J)\) independent of \(\mathcal D\) such that
+\[
+ \begin{split}
+ -2^a\le L_g\le2,\qquad
+ \mathbb P_{\mathcal D}(g(x)=g(y))&\ge \mathbb E_{\mathcal D}L_g(x_J),\\
+ \mathbb E_{\rm fair} L_g&=\Pr[g(B)=g(B\oplus D)].
+ \end{split}                                                            \tag{B}
+\]
+In the last line \(B\) is uniform on the \(a\)-cube and the bits of \(D\) are independent of \(B\) and one another, with
+\[
+                      \eta=\Pr(D_j=1)=\tfrac12-\sqrt{t(1-t)}.
+\]
+The same pair (A) works for all \(g\). In the first line expectation denotes the first marginal. Thus the lower bound is linear in the local marginal of the class, although the pair itself depends on the entire class.
+
+Here is a direct proof. On the \(J\)-space define
+\[
+ \Lambda=\operatorname{diag}(1-t,t)^{\otimes a},\quad
+ \Lambda_z=2^{-a}\sum_{g(b)=z}P_b,\qquad H_z=\Lambda^{-1/2}\Lambda_z\Lambda^{-1/2}.
+\]
+Thus \(\sum_z H_z=I\) and \(H_z\) is positive semidefinite. Extend \(H_z\) by the identity on all other factors, writing \(\widetilde H_z\). Put \(S_z=(m')^{-1}\sum_{x\in\mathcal D:g(x)=z}P_x\). By summing (A), the desired probability equals
+\[
+ \sum_z \operatorname{tr}(S_z S^{-1/2} S_z S^{-1/2})
+ \ \ge\
+ 2\sum_z\operatorname{tr}(S_z\widetilde H_z)
+       -\sum_z \operatorname{tr}(\sqrt S\,\widetilde H_z\sqrt S\,\widetilde H_z). \tag{C}
+\]
+Indeed take the squared Hilbert–Schmidt norm of the difference of \(S^{-1/4}S_z S^{-1/4}\) and \(S^{1/4}\widetilde H_z S^{1/4}\), and use the range inclusion. Equality holds on the fair \(J\)-cube without other factors.
+
+To bound the subtracted term, for any positive semidefinite \(V\) and real symmetric \(H\) use
+\[
+ \operatorname{tr}(\sqrt V H\sqrt V H)=
+ \frac1\pi\int_0^\infty \lambda^{-1/2}
+ \min_{X+Y=H}\left(\operatorname{tr}(X^{\mathsf T}VX)
+      +\lambda^{-1}\operatorname{tr}(Y VY^{\mathsf T})\right)d\lambda.         \tag{D}
+\]
+Matrices \(X,Y\) are unrestricted real matrices. In a diagonal basis with entries \(s_i\) for \(V\), the minimum at entry \(i,j\) is \(H_{ij}^2s_i s_j/(\lambda s_i+s_j)\), interpreted as zero for a zero factor. Integration gives \(H_{ij}^2\sqrt{s_i s_j}\) by \(\int_0^\infty u^{-1/2}/(1+u)\,du=\pi\), obtained by \(u=w^2\). This proves (D) also for singular \(V\).
+
+For \(H_z\) take the minimizers in (D) at \(V=\Lambda\), explicitly \(X_{ij}=(H_z)_{ij}s_j/(\lambda s_i+s_j)\), \(Y=H_z-X\). Freeze them and call the resulting integral on a variable **local** matrix \(V\) the linear functional \(\ell_z(V)\). It is positive on positive semidefinite matrices, finite since every such matrix is bounded above by a multiple of \(\Lambda\), and exact at \(\Lambda\). In (D) for \(S,\widetilde H_z\) insert these same matrices tensored by the identity. This gives an upper bound on the subtracted quadratic form, since (D) minimizes for each \(\lambda\). The two traces on \(P_x\) reduce to their local traces on \(P_{x_J}\) because all exterior vectors are unit vectors. Therefore (C) proves (B)'s inequality with
+\[
+                  L_g(b)=2\operatorname{tr}(P_b H_{g(b)})-\sum_z\ell_z(P_b).
+\]
+On the fair local cube both inequalities are equalities. There (A) factors over bits, and the one-bit off-diagonal mass in each direction is \((\sqrt{1-t}-\sqrt t)^2/4=\eta/2\). This proves the mean formula. Also \(\sum_z\ell_z(\Lambda)\) equals that fair collision by the definition of \(H_z\), so it is at most one. The bounds on \(L_g\) follow from \(0\le H_z\le I\) and \(P_b\le2^a\Lambda\) in the positive semidefinite order. In particular (B) never requires the bits to remain independent within \(\mathcal D\).
+
+**Cost of placing (A) on the diagonal.** Uniformly for \(n'\le r\) and \(m'\ge 2^{0.290r}\),
+\[
+                    \mathbb P_{\mathcal D}(x=y)<1/5000.                    \tag{E}
+\]
+Indeed let \(\Pi\) project onto standard tensor coordinates indexed by subsets of size \(\le 101r/2000\). Its rank is \(\le 2^{r h_2(101/2000)}<2^{0.289r}\). For the first bound pad to \(r\) bits and give each subset of size at most \(ur\) its Bernoulli-\(u\) probability, at least \(2^{-r h_2(u)}\) for \(u=101/2000\). The second bound is the integer comparison \(2000^{2000}<2^{578}101^{101}1899^{1899}\). Every \(v_x\) has squared mass outside this space bounded by
+\[
+ \Pr[\operatorname{Bin}(n',1/20)>101r/2000]\le 10^6/r
+\]
+by variance \(\le r/4\) and gap \(\ge r/2000\). Put \(a_x=(m')^{-1/2} S^{-1/2}v_x\). Then \(\sum_x a_xa_x^{\mathsf T}\) is the range projection of \(S\), so \(\|a_x\|\le1\). By (A) and Cauchy–Schwarz on the two pieces of \(v_x\),
+\[
+ \mathbb P_{\mathcal D}(x=y)=\frac1{m'}\sum_x |a_x^{\mathsf T}v_x|^2
+ \le 2\,\operatorname{rank}(\Pi)/m'+2\cdot10^6/r.
+\]
+This implies (E) already for \(r\ge2^{40}\). This estimate charges a single threshold for the whole row. In particular one does not pay \(1-h_2((1-\sqrt{1-2\eta})/2)\) for independent classical observations.
+
+**Strict local test at every true prefix.** Divide the affine form locally by a uniformizer to power \(\nu_v\). The form and all increments are integral, the latter by subtraction. Write \(g\) for the residue modulo the \(j\)-th power of the maximal ideal at any \(1\le j\le c_v\), and \(f=1_{\{g=0\}}\). The support at depth \(j\) consists of the increments nonzero modulo that power. At least one exists since a popular hit occurs and the minimum normalized valuation is zero. Each active bit breaks a hit when flipped. These supports are nested in the last support, and \(Q_v\) is the sum of the indicators through \(c_v\). Fix any subset of true bits to any values, translating the target, and assume \(1\le a\le6\) active bits remain. The additive residue group has order a power of \(P>2/\rho\), so every nonzero element has order greater than 12. We claim
+\[
+             \mathbb E_{\rm fair}(L_g-f)>1/1250.                          \tag{F}
+\]
+Only the \(a\) remaining bits enter (B).
+
+For (B) we may lower bound collision by using \(p_0=283/1000>\eta=(10-\sqrt{19})/20\) as the disagreement. Indeed for each residue \(z\) expand \(1_{\{g=z\}}\) in the orthonormal basis of sign products \(\prod_{i\in K}(-1)^{b_i}\) on the fair cube. The correlation at disagreement \(p'\) sums its squared coefficients times \((1-2p')^{|K|}\), by independence. Sum over \(z\), and use monotonicity for \(0\le p'\le1/2\). Complement bits to orient increments equal up to sign in common classes. If their multiplicities form the partition \(\lambda\) of \(a\), the collision at \(p_0\) is at least
+\[
+ B(\lambda)=\prod_{j\in\lambda} b_j,\qquad
+ b_j=\sum_{k=0}^{\lfloor j/2\rfloor}\binom j{2k}\binom{2k}k
+              (p_0/2)^{2k}(1-p_0)^{j-2k}.                               \tag{G}
+\]
+Each factor asks for zero net change inside a class. Extra relations can increase this probability.
+
+Here are hit-count upper bounds \(K\) and \(\lfloor1000\cdot 2^a B(\lambda)\rfloor\) in matching order. Digits of a partition denote separate parts. The star has a separate case below.
+
+| \(a\) | \(\lambda\) | \(K\) | scaled floors |
+|---|---|---|---|
+| 1 | 1 | 1 | 1434 |
+| 2 | 2, 11 | 2, 1 | 2216, 2056 |
+| 3 | 3, 21, 111 | 3, 2, 2 | 3637, 3178, 2948 |
+| 4 | 4, 31, 22, 211, 1111 | 6, 4, 4, 4, 4 | 6243, 5216, 4913, 4557, 4228 |
+| 5 | 5, 41, 32, 311, 221, 2111, 11111 | 10, 8, 7, 7, 5, 5, 5 | 11063, 8953, 8063, 7480, 7045, 6536, 6063 |
+| 6 | 6, 51, 42*, 33, 411, 321, 3111, 222, 2211, 21111, 111111 | 20, 15, 12*, 12, 11, 10, 10, 10, 10, 8, 8 | 20052, 15864, 13838, 13234, 12838, 11563, 10727, 10889, 10102, 9372, 8695 |
+
+We prove the hit bounds. A single class gives the largest binomial coefficient. An inequivalent pair gives four distinct sums, proving the other bounds through four bits. For five and six bits split into a triple and the remaining two or three. The number of hits is at most the dot product of the two decreasing multiplicity lists padded with zeros. Indeed one list is matched against a translated reflection of the other, and interchanging inverted entries cannot decrease the sorted product.
+
+There are just three triple types.
+
+* Type \(E\), three equal up to sign, has list \((3,3,1,1)\).
+* Type \(M\), two copies of \(u\) and a third \(v\ne\pm u\), has list \((2,2,1,1,1,1)\), or \((2,2,2,1,1)\) when \(v=\pm2u\). Indeed translate the list at \(0,u,2u\) by \(v\) and check intersections.
+* Type \(D\), three inequivalent, has eight singles or \((2,1,1,1,1,1,1)\). A repeat requires a signed relation on all three. Two such relations different up to global sign imply a relation on one or two by adding or subtracting and cancelling 2, which is impossible. The all-single list can be bounded in decreasing dot products by the latter list since moving one unit from the last slot to the first only increases the bound.
+
+For five bits split off an inequivalent pair. The remaining types for \(41,32,311,221,2111,11111\) can be taken as \(E,M,M,D,D,D\), respectively. This gives the displayed bounds by summing the first four entries. For six bits use \(E,M\) for \(51\), \(E,D\) for \(411\), and \(M,D\) for \(321,3111,2211\). Use \(D,D\) for \(222\). For \(21111,111111\) choose two inequivalent increments, including a copy of the repeated one if present. Of at least three remaining inequivalent classes different from the first two, at most two could give a relation, since the third must equal the sum or difference up to sign. Complete this triple with a class giving no relation. Its eight singles bound the count by eight.
+
+For \(33\) use \(M,M\) with the two roles reversed. Both exceptional lists cannot occur since \(v=\pm2u,\ u=\pm2v\) would imply \(3u=0\) or \(5u=0\). The dot product is at most 12. For \(42\) take \(M,M\) both with the same repeated \(u\). The bound 12 holds unless \(v=\pm2u\), when the dot product gives 14. In the latter case credit also the disjoint changes with two \(u\)'s changing in the same direction and one \(v\) compensating, all others unchanged. They add
+\[
+                2\binom42\binom21(p_0/2)^3(1-p_0)^3>0.025
+\]
+to (G), which suffices even for 14 hits. In all cases the table gives \(B(\lambda)-K/2^a>1/1250\) with the indicated correction. In particular the tight central six uses \(0.052/64>1/1250\). This proves (F) for every restriction, including a target with no hits.
+
+**Arithmetic label and norm inequality.** Use the full vector \(R=(R_v)_{P>2/\rho}\). Only finitely many varying valuation coordinates occur, since finitely many nonzero field elements have together finitely many prime ideal divisors in their principal fractional ideals. Write \(Z=(R,Z_{\rm side})\). In \(Z_{\rm side}\) include all valuations at \(P\le 2/\rho\), and for each embedding \(\sigma:F\to\mathbb C\) include \(b=\lfloor\log_2|\sigma x|\rfloor\) and the half-open square of side \(1/2\) in \([-2,2)^2\) containing \(\sigma x/2^b\). Entropy \(\mathcal H\) is in bits.
+
+First,
+\[
+ \mathcal H(Z_{\rm side})\le (2d/\rho+d)\log_2(64(r+2)^5)<r/24576.         \tag{H}
+\]
+There are at most \(d\) prime ideals over each rational prime by the norm of its ideal. At a finite place order the binary vectors \((1,e)\), one per attained valuation, by strictly decreasing valuation. No new vector belongs to the integer span of earlier ones, by applying the linear form and using the valuation inequality. While the rational rank \(k\) stays fixed, each addition thus at least halves the index of this span in the integral points of its rational span. On entering rank \(k\) the index is at most \(k!\), by projecting injectively on the span to a nonzero \(k\)-column minor of independent vectors and using determinant expansion. The number of levels is at most \(\sum_{k\le r+1}(1+\log_2(k!))\). For an embedding greedily select vectors of increasing dyadic level, starting at the smallest and taking each next smallest with gap at least \(h=\lceil\log_2(4(r+1)(r+1)!)\rceil\). These are independent over \(\mathbb Q\). Otherwise the first dependence would express the new vector in terms of earlier ones with coefficients of modulus at most \((r+1)!\) by an invertible minor and Cramer's rule. Their images could together reach at most \((r+1)(r+1)!\,2^{b-h+1}<2^b\), a contradiction. There are at most \((r+1)h\) attained levels. Both bounds are below \((r+2)^5\) by \(k!\le k^k\), and each embedding level has 64 squares available.
+
+For the finite slack throughout, \(\log_2 r\ge T_7(9\cdot10^9+d)\) implies \(\log_2 r>10^6(d+10^4)\) already using \(2^{9\cdot10^9+d}\) and \(2^d\ge d\) for \(d\ge1\). Thus \(\log_2(2d/\rho+d)<d+7000<(\log_2 r)/8\) and \(\log_2(64(r+2)^5)<r^{1/8}\). This gives (H).
+
+At every popular level \(a=(v,j)\), \(1\le j\le c_v\), let \(l_a=\log_2|\mathcal O_F/\mathfrak p_v|\), \(g_a\) be its normalized residue and \(f_a=1_{\{g_a=0\}}\). For distinct rows with the same \(Z\),
+\[
+           \sum_a l_a\left(1_{\{g_a(x)=g_a(y)\}}-f_a(x)\right)<0.         \tag{I}
+\]
+Here and below we identify words with field rows by injectivity. The common square gives \(|\sigma(x-y)|<|\sigma x|\) at each embedding. Factoring the principal fractional ideal of \((x-y)/x\) shows that the log absolute norm is the sum of \(l_v(v(x-y)-v(x))\) over finite places, where \(l_v=\log_2|\mathcal O_F/\mathfrak p_v|\). This sum is strictly negative by the embedding product, counting conjugates separately. At equal known valuations the term is nonnegative. At a popular place with equal positive tails both valuations are equal above the cutoff depth and the displayed level contribution is zero. With both tails zero the number of agreements is the common residue depth truncated at \(c_v\), at most \(v(x-y)-\nu_v\), while the hits sum to \(v(x)-\nu_v\). This proves (I). Any level with all bits fixed contributes a nonnegative amount and may be removed from its left side. In particular the proof uses each depth, even when many depths have the same support or hit set.
+
+**Large classes along a true prefix.** Fix any deterministic set \(U_*\) of bit positions and fix their actual values arbitrarily. The rest are initially independent and fair. We prove
+\[
+              \mathcal H(e\mid Z,e_{U_*})\le 0.290r+r/24576               \tag{J}
+\]
+uniformly in those values. The empty choice is permitted.
+
+Write \(J_a\) for the active support after removing \(U_*\). Order the remaining \(r'\le r\) positions by nonincreasing \(w_j=\sum_{a:j\in J_a}l_a\), breaking ties deterministically. At stage \(i\) let \(\mathcal F_{i-1}\) specify the true prefix of length \(i-1\), in addition to the fixed bits. Use every level with a remaining index \(\ge i\), of total weight \(W_i\). Then \(6W_i\ge\sum_{j\ge i}w_j\). If \(W_i=0\), (I) forces singleton classes at that prefix. Otherwise define
+\[
+ D_i=\frac{1}{W_i}\sum_{a:\,\max J_a\ge i} l_a(f_a-L_{g_{ia}}),\qquad
+ B_i=D_i-\mathbb E[D_i\mid\mathcal F_{i-1}],
+\]
+where \(g_{ia}\) is the restricted function at that prefix, and the maximum condition excludes empty sets. Set both variables to zero if \(W_i=0\). By (F) the conditional mean of \(D_i\) is at most \(-1/1250\) for positive weight. The range of each local summand before weighting has length at most 67 by (B).
+
+Let \(A_i\) mean that the class \(\mathcal D\) of suffix words with the given prefix and the given \(Z\) has size at least \(2^{0.290r}\). Within a class the true word is uniform. Use (A) on this suffix **after** fixing the class. On unequal words the normalized agreement minus hit is strictly negative by (I). On identical words it is at most one. For each large class, (B) for all retained levels with this same pair, followed by (I) and (E), gives
+\[
+ -\mathbb E_{\mathcal D} D_i
+ \le \frac1{W_i}\sum_{a:\,\max J_a\ge i}l_a
+       \left(\mathbb P_{\mathcal D}(g_{ia}(x)=g_{ia}(y))-\mathbb E_{\mathcal D} f_a\right)
+ \le \mathbb P_{\mathcal D}(x=y)<1/5000 .
+\]
+Subtract the pre-label conditional mean of \(D_i\), which is fixed on the class and at most \(-1/1250\). Thus
+\[
+                  \frac{3}{5000}\Pr(A_i)\le\mathbb E[1_{A_i}B_i].          \tag{K}
+\]
+This argument only needs (F) before conditioning on \(Z\). The linear lower bound in (B) is what permits conditioning on a class in the other direction.
+
+For each fixed \(0\le b\le r'\), expand \(\sum_{i\le b}B_i\) in successive conditional expectation increments under the original independent bits. Stage \(i\) contributes only from \(j\ge i\), and a summand can contribute there only if \(j\in J_a\). Indeed its prefix is already known and all other future bits are independent. At reveal \(j\) the combined absolute increment is bounded by
+\[
+ 67\sum_{i\le\min(j,b),\,W_i>0}\frac{w_j}{W_i}
+            \le 402(1+\ln r)=:K_0,
+\]
+since \(6W_i\ge(j-i+1)w_j\). A centered increment in \([-K_0,K_0]\) has conditional exponential moment at \(\lambda>0\) at most \(\exp(\lambda^2 K_0^2/2)\), by convex interpolation to the endpoints and the series for the hyperbolic cosine. Iteration, summing the exponential bounds over \(b\) and optimizing \(\lambda\) bound the expected maximum of the prefix sums by \(K_0\sqrt{2r\ln(r+1)}\). Along any row the events \(A_i\) form an initial segment by class inclusion. Thus (K) gives
+\[
+ \sum_i\Pr(A_i)\le (5000/3)K_0\sqrt{2r\ln(r+1)}<r/24576.
+\]
+For example \((1+\ln r)\sqrt{2\ln(r+1)}\le 2r^{1/8}\) for \(\log_2 r\ge1024\) by taking logs and comparing derivatives. Then \(1.34\cdot10^6 r^{5/8}<r/24576\) there. The stopping position needs no independence or separate message. Given \(Z\) and the fixed bits, reveal a bit while the current class is large. Each such node costs at most one bit. The first small class has entropy at most \(0.290r\) for the entire suffix. The chain rule on this decision tree proves (J), also when there are no free bits.

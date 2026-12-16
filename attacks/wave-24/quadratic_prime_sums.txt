@@ -1,0 +1,1141 @@
+Fix a primitive nonprincipal real quadratic Dirichlet
+character chi. For positive integers m allow independently chosen
+finite real q>=v>=2. Put X=m^2, Z=(qX)^2,
+h(t)=3t-4t^2/3+t^3/4 for 0<t<=1, and
+h(t)=4-(log(t)+25/12)/t otherwise. Define
+
+S(m;q,v)=-sum_{p<=Z prime} chi(p) log(p)/p
+           [h(vX/p)-h(X/p)].
+
+## 1. Statement of the result
+
+Let \(d\) be the conductor of \(\chi\), and put
+\[
+ C=\frac{256}{35},
+ \qquad
+ \alpha=1-\frac1{\sqrt2}.
+\]
+
+**Theorem.** For every integer \(M\ge1\) and rational \(B<\alpha C\), there is an unconditional terminating algorithm producing an integer \(m\ge M\) and a finite certificate of
+\[
+ \boxed{\displaystyle
+ \inf_{q\ge v\ge2}mS(m;q,v)>B.}
+\]
+
+The algorithm can be arranged to certify the more explicit inequality
+\[
+ mS(m;q,v)\ge
+ c\left(1-\frac1{\sqrt v}\right)-\frac{63}{m}
+ \qquad(q\ge v\ge2),
+ \tag{1}
+\]
+where \(c\) is a rational number satisfying
+\[
+ 0<c<C,\qquad \alpha c>B.
+ \tag{2}
+\]
+
+In particular,
+\[
+ \limsup_{m\to\infty}\inf_{q\ge v\ge2}mS(m;q,v)
+ \ge \alpha C.
+ \tag{3}
+\]
+
+All estimates below are effective. The a priori bounds are intentionally generous and are not claimed to be computationally practical.
+
+---
+
+## 2. Removing the moving cutoff
+
+Define
+\[
+ F(x)=\sum_p\frac{\chi(p)\log p}{p}h(x/p),
+ \qquad x>0.
+ \tag{4}
+\]
+
+This series converges absolutely. We will use the elementary bounds
+\[
+ 0\le h(t)\le4,\qquad
+ h(t)\le3t\quad(0<t\le1),\qquad h(t)\le4t.
+ \tag{5}
+\]
+The function \(h\) is increasing and twice continuously differentiable.
+
+Write
+\[
+ \vartheta(y)=\sum_{p\le y}\log p.
+\]
+The central binomial coefficient bound gives
+\[
+ \vartheta(2n)-\vartheta(n)
+ \le \log\binom{2n}{n}\le2n\log2.
+\]
+Summation over dyadic intervals yields
+\[
+ \vartheta(y)\le4y\qquad(y\ge1).
+ \tag{6}
+\]
+Consequently, for every real \(y\ge1\) and \(b>1\),
+\[
+ \sum_{p>y}\frac{\log p}{p^b}
+ \le\frac{4b}{b-1}y^{1-b}.
+ \tag{7}
+\]
+Indeed, integrate the identity
+\(p^{-b}=b\int_p^\infty t^{-b-1}\,dt\)
+and apply (6).
+
+Let \(X=m^2\) and \(Z=(qX)^2\). The difference between \(S(m;q,v)\) and \(F(X)-F(vX)\) has absolute value at most
+\[
+ \sum_{p>Z}\frac{\log p}{p}
+           \left|h(vX/p)-h(X/p)\right|.
+\]
+For such primes \(vX/p\le1\). Monotonicity and (5) give
+\[
+ \begin{aligned}
+ |S(m;q,v)-F(X)+F(vX)|
+ &\le3vX\sum_{p>Z}\frac{\log p}{p^2}\\
+ &\le \frac{24vX}{Z}\\
+ &\le \frac{24}{vX}\le\frac{12}{X}.
+ \end{aligned}
+ \tag{8}
+\]
+
+This estimate already handles **every discontinuity of the cutoff**, including equality \(Z=p\). The omitted sum is exactly over \(p>Z\), and the estimate holds for every real \(Z\) in the specified range.
+
+There is no need to enumerate the cutoff discontinuities.
+
+---
+
+## 3. Interpolation between integer squares
+
+For the moment let \(P_1\) be an unspecified real constant. Its precise value is established in Section 4.
+
+Define
+\[
+ R(x)=F(x)-4P_1,\qquad
+ G_c(x)=R(x)-\frac{c}{\sqrt x}.
+ \tag{9}
+\]
+The constant \(4P_1\) cancels from all differences of these functions.
+
+Write \(D_t=t\,d/dt\). Direct differentiation gives
+\[
+ D_t^2h(t)=
+ \begin{cases}
+ 3t-\dfrac{16}{3}t^2+\dfrac94t^3,&0<t\le1,\\[4pt]
+ -\dfrac{\log t+1/12}{t},&t>1.
+ \end{cases}
+\]
+In particular,
+\[
+ |D_t^2h(t)|\le11t\qquad(0<t\le1).
+\]
+
+For \(x\ge1\), the contribution from \(p\le x\) to the second logarithmic derivative of \(F\) is bounded by
+\[
+ \frac1x\sum_{p\le x}\log p
+       \left(\log(x/p)+\frac1{12}\right)
+ \le 4+\frac13.
+\]
+Here we used
+\[
+ \sum_{p\le x}\log p\log(x/p)
+ =\int_1^x\frac{\vartheta(t)}{t}\,dt\le4x.
+\]
+The contribution from \(p>x\) is at most
+\[
+ 11x\sum_{p>x}\frac{\log p}{p^2}\le88.
+\]
+Termwise differentiation is justified locally by these absolutely convergent tails.
+
+Since \(c<C<8\), we obtain
+\[
+ \left|\frac{d^2}{du^2}G_c(e^u)\right|\le100
+ \qquad(u\ge0).
+ \tag{10}
+\]
+
+The standard linear interpolation remainder for a twice differentiable function on an interval of length \(\ell\) is bounded by
+\(\ell^2\sup|f''|/8\).
+Apply it on
+\[
+ [2\log k,2\log(k+1)],
+ \qquad
+ 2\log(1+1/k)\le2/k.
+\]
+
+We obtain the following uniform estimate.
+
+**Interpolation lemma.** For every integer \(k\ge1\) and every real \(x\in[k^2,(k+1)^2]\),
+\[
+ G_c(x)\le
+ \max\{G_c(k^2),G_c((k+1)^2)\}+\frac{50}{k^2}.
+ \tag{11}
+\]
+
+### 3.1. The discrete maximum criterion
+
+Choose \(c\) as in (2), and choose an integer \(m_0\ge\max(M,2)\) with
+\[
+ \frac{63}{m_0}<\alpha c-B.
+ \tag{12}
+\]
+Both choices are effective.
+
+Suppose we find \(m\ge m_0\) satisfying
+\[
+ G_c(m^2)\ge
+ \sup_{k\ge m_0}G_c(k^2)-\frac1{m^2}.
+ \tag{13}
+\]
+For every \(v\ge2\), put \(k=\lfloor m\sqrt v\rfloor\), so \(k\ge m\).
+Equation (11) gives
+\[
+ G_c(vm^2)\le G_c(m^2)+\frac{51}{m^2}.
+\]
+Returning to \(F\), we find
+\[
+ F(m^2)-F(vm^2)
+ \ge \frac c m(1-v^{-1/2})-\frac{51}{m^2}.
+\]
+Combining with (8) proves
+\[
+ mS(m;q,v)
+ \ge c(1-v^{-1/2})-\frac{63}{m}
+ \ge \alpha c-\frac{63}{m_0}>B.
+ \tag{14}
+\]
+
+Thus the remaining problem is to find an approximately maximizing integer square on an infinite half-line.
+
+We will prove two facts sufficient to do this.
+
+1. \(R(x)\to0\) with an explicit effective bound.
+2. \(G_c(k^2)>0\) for arbitrarily large integers \(k\).
+
+---
+
+## 4. An effective limit for the smoothed prime sum
+
+For \(\Re w>1\), define
+\[
+ \begin{aligned}
+ L(w)&=L(w,\chi),\\
+ Q(w)&=\sum_p\sum_{\nu\ge2}
+       \frac{\chi(p)^\nu\log p}{p^{\nu w}},\\
+ P(w)&=\sum_p\frac{\chi(p)\log p}{p^w}
+      =-\frac{L'(w)}{L(w)}-Q(w).
+ \end{aligned}
+ \tag{15}
+\]
+The series defining \(Q\) is holomorphic for \(\Re w>1/2\).
+
+We shall prove that \(P\) is holomorphic in a neighborhood of every point of \(\Re w=1\), with explicit bounds. In particular we can take
+\[
+ P_1=-\frac{L'(1)}{L(1)}-Q(1).
+ \tag{16}
+\]
+
+### 4.1. A conductor-only lower bound for \(L(1,\chi)\)
+
+Because \(\chi\) is nonprincipal,
+\[
+ A_\chi(u)=\sum_{n\le u}\chi(n)
+ \quad\text{satisfies}\quad |A_\chi(u)|\le d.
+\]
+Hence
+\[
+ L(w)=w\int_1^\infty A_\chi(u)u^{-w-1}\,du
+ \qquad(\Re w>0).
+ \tag{17}
+\]
+This supplies the required analytic continuation of \(L\).
+
+Similarly,
+\[
+ \zeta(w)=\frac1{w-1}
+            +1-w\int_1^\infty\{u\}u^{-w-1}\,du.
+ \tag{18}
+\]
+
+The coefficients of
+\[
+ \zeta(w)L(w)=\sum_{n\ge1}\frac{a(n)}{n^w}
+\]
+are nonnegative, since
+\[
+ a(n)=\sum_{r\mid n}\chi(r)
+\]
+is multiplicative and each prime-power factor is nonnegative. Moreover \(a(k^2)\ge1\).
+
+On the disk \(|w-2|\le7/4\), equations (17) and (18) give
+\[
+ |L(w)|\le16d,\qquad |L'(w)|\le68d,
+ \qquad
+ \left|\zeta(w)-\frac1{w-1}\right|\le17.
+\]
+It follows that the holomorphic function
+\[
+ \zeta(w)L(w)-\frac{L(1)}{w-1}
+\]
+has absolute value at most \(340d\) throughout this disk.
+
+Let \(b_j\) be the coefficient of \(z^j\) in
+\(\zeta(2-z)L(2-z)\). By Cauchy's coefficient estimate,
+\[
+ |b_j-L(1)|\le340d(4/7)^j.
+ \tag{19}
+\]
+On the other hand, using the square coefficients,
+\[
+ \begin{aligned}
+ b_j
+ &\ge\sum_{k\ge1}\frac{(2\log k)^j}{k^4j!}\\
+ &\ge\frac1{16}\int_1^\infty
+            \frac{(2\log u)^j}{u^4j!}\,du\\
+ &=\frac1{48}(2/3)^j.
+ \end{aligned}
+ \tag{20}
+\]
+For the integral comparison, take \(k=\lceil u\rceil\) and use
+\(u\le k\le2u\).
+
+Choose an integer \(j_0\ge1\) satisfying
+\[
+ (7/6)^{j_0}\ge32640d,
+ \qquad
+ \lambda=\frac1{96}(2/3)^{j_0}.
+ \tag{21}
+\]
+Equations (19) and (20) prove
+\[
+ \boxed{L(1,\chi)\ge\lambda>0.}
+ \tag{22}
+\]
+
+This also gives an elementary effective exclusion interval for an exceptional real zero. If \(L(\beta,\chi)=0\) and \(1/2\le\beta<1\), differentiation of (17) on the real interval gives
+\[
+ |L'(\sigma)|\le4d,\qquad \tfrac12\le\sigma\le1,
+\]
+and therefore
+\[
+ 1-\beta\ge\frac{\lambda}{4d}.
+ \tag{23}
+\]
+
+No exceptional-zero estimate of Siegel type is required.
+
+### 4.2. Explicit bounds on the line \(\Re w=1\)
+
+Put
+\[
+ \ell(t)=1+\log(1+|t|),
+ \quad
+ \eta=\frac{\lambda}{64000d},
+ \quad
+ A_0=1000d+\frac2\eta,
+ \quad
+ A(t)=A_0\ell(t)^4.
+ \tag{24}
+\]
+
+For \(1\le\sigma\le3/2\) and \(0\le j\le3\), elementary partial summation gives
+\[
+ |L^{(j)}(\sigma+it)|\le1000d\,\ell(t)^4.
+ \tag{25}
+\]
+For completeness, truncate at \(N=\lceil4(1+|t|)\rceil\). The initial part is bounded by
+\((1+\log N)(\log N)^j\).
+For the tail, use the bound \(2d\) for partial character sums starting at \(N\) and
+\[
+ \int_N^\infty\frac{\log^j u}{u^2}\,du
+ \le\frac{16\log^j N}{N}
+ \qquad(0\le j\le3).
+\]
+Since \(\log N\le2\ell(t)\), these estimates imply (25).
+
+The same argument for the periodic sequence \(\chi^2\), with its mean separated, gives, for \(t\ne0\) and \(\sigma>1\),
+\[
+ |L(\sigma+2it,\chi^2)|
+ \le1000d\,\ell(t)^4+\frac1{2|t|}.
+ \tag{26}
+\]
+The mean contributes an integral of absolute value at most \(1/(2|t|)\), and the discrepancy of the sequence from its mean has partial sums bounded by \(2d\).
+
+For \(\sigma>1\), the Euler products give
+\[
+ 1\le
+ \zeta(\sigma)^3
+ |L(\sigma+it,\chi)|^4
+ |L(\sigma+2it,\chi^2)|.
+ \tag{27}
+\]
+Indeed, the contribution of an unramified prime power to the logarithm of the right hand side has a nonnegative trigonometric factor
+\[
+ 3+4\chi(p)^\nu\cos u+\cos(2u)
+ =2(1+\chi(p)^\nu\cos u)^2.
+\]
+The ramified contributions are also nonnegative.
+
+Suppose first that \(|t|\ge\eta\). Take
+\[
+ \delta=\frac1{128A(t)^5}.
+\]
+Equations (26), (27), and
+\(\zeta(\sigma)\le2/(\sigma-1)\)
+show that, for \(1+\delta\le\sigma\le3/2\),
+\[
+ |L(\sigma+it)|\ge\frac1{64A(t)^4}.
+\]
+The derivative bound (25) extends the lower bound
+\(1/(128A(t)^4)\) to \(1\le\sigma\le1+\delta\).
+
+For \(|t|<\eta\) and \(1\le\sigma\le1+\eta\), (22) and (25) give
+\[
+ |L(\sigma+it)|\ge\lambda/2.
+\]
+For \(\sigma\ge1+\eta\), one can also use
+\[
+ |L(\sigma+it)|^{-1}\le\zeta(\sigma)\le1+1/\eta.
+\]
+
+Together these estimates prove the uniform bound
+\[
+ |L(\sigma+it)|^{-1}\le128A(t)^4,
+ \qquad 1\le\sigma\le3/2.
+ \tag{28}
+\]
+
+In particular \(L\) has no zeros on this closed strip.
+
+Define the explicit constant
+\[
+ E=8(128A_0^5)^3.
+ \tag{29}
+\]
+Differentiating the quotient in (15) and applying (25), (28) yields
+\[
+ |P^{(j)}(\sigma+it)|\le E\,\ell(t)^{60},
+ \qquad j=0,1,2,\quad 1\le\sigma\le3/2.
+ \tag{30}
+\]
+To check that the prime-power correction fits this bound, use
+\[
+ 1+y^2\le33e^{y/4}\qquad(y\ge0).
+\]
+For \(0\le j\le2\), the series for \(|Q^{(j)}|\) on this strip is bounded by
+\[
+ 33\sum_p\log p\sum_{\nu\ge2}p^{-3\nu/4}
+ \le 99\sum_p\frac{\log p}{p^{3/2}}
+ \le1188,
+\]
+using (7). The derivatives of \(-L'/L\) through order two are bounded by \(6(128A(t)^5)^3\), which proves (30).
+
+### 4.3. Mellin inversion and an effective remainder
+
+Integration by parts gives, for \(0<\Re s<1\),
+\[
+ \int_0^\infty h(t)t^{-s-1}\,dt=\frac{K(s)}s,
+\]
+where
+\[
+ \begin{aligned}
+ K(s)
+ &=\frac3{1-s}-\frac{8/3}{2-s}+\frac{3/4}{3-s}
+       +\frac1{(1+s)^2}+\frac{13/12}{1+s}\\
+ &=\frac{24}{(1-s)(2-s)(3-s)(1+s)^2}.
+ \end{aligned}
+ \tag{31}
+\]
+In particular,
+\[
+ K(0)=4,\qquad K(-1/2)=\frac{256}{35}=C.
+ \tag{32}
+\]
+
+Absolute convergence permits Mellin inversion of (4). Subtracting \(P_1h(x)\) gives
+\[
+ F(x)-P_1h(x)
+ =\frac1{2\pi i}\int_{(1/2)}
+       J(s)x^s\,ds,
+ \qquad
+ J(s)=K(s)\frac{P(1+s)-P_1}{s}.
+ \tag{33}
+\]
+The apparent singularity at zero is removable.
+
+By (30), \(J\) is holomorphic throughout the strip needed to move the contour to \(\Re s=0\), and the horizontal integrals vanish. Indeed,
+\[
+ \frac{P(1+s)-P_1}{s}
+ =\int_0^1P'(1+us)\,du.
+\]
+On the imaginary axis,
+\[
+ |K(it)|\le24(1+t^2)^{-5/2},
+ \qquad |K'(it)|\le5|K(it)|.
+\]
+It follows that
+\[
+ |J'(it)|\le
+ 144 E\frac{\ell(t)^{60}}{(1+t^2)^{5/2}}.
+ \tag{34}
+\]
+The elementary integral bound
+\[
+ \int_{\mathbb R}
+ \frac{\ell(t)^{60}}{(1+t^2)^{5/2}}\,dt
+ \le36\cdot60!
+ \tag{35}
+\]
+follows by putting \(u=\log(1+|t|)\) and using
+\(1+t^2\ge(1+|t|)^2/2\).
+
+Integrating the resulting Fourier integral once by parts gives, for \(x>1\),
+\[
+ |F(x)-P_1h(x)|
+ \le \frac{144\cdot36\cdot60!E}{2\pi\log x}.
+\]
+Also, for \(x\ge e\),
+\[
+ |P_1|\,|h(x)-4|
+ \le E\frac{\log x+25/12}{x}
+ \le\frac{5E}{\log x}.
+\]
+
+We have proved the explicit estimate
+\[
+ \boxed{\displaystyle
+ |R(x)|=|F(x)-4P_1|\le\frac{C_*}{\log x},
+ \qquad x\ge e,\qquad
+ C_*=6000\cdot60!E.}
+ \tag{36}
+\]
+
+This proves effective convergence without an ineffective prime number theorem.
+
+---
+
+## 5. Why a positive adjusted square must exist
+
+This section gives a short termination proof. Section 7 strengthens it to an explicit a priori search bound.
+
+Fix \(c<C\) as in (2) and \(U=m_0^2\). Suppose that
+\[
+ G_c(k^2)\le0\qquad(k\ge m_0).
+ \tag{37}
+\]
+By interpolation, whenever \(x\in[k^2,(k+1)^2]\),
+\[
+ G_c(x)\le\frac{50}{k^2}\le\frac{200}{x}.
+\]
+Thus the continuous function
+\[
+ b(x)=\frac{c}{\sqrt x}+\frac{200}{x}-R(x)
+ \tag{38}
+\]
+would be nonnegative for \(x\ge U\).
+
+Consider its Mellin integral
+\[
+ \mathcal D(z)=\int_U^\infty b(x)x^{z-1}\,dx,
+ \qquad \Re z<0.
+ \tag{39}
+\]
+The integral converges by (36).
+
+Define
+\[
+ I(z)=\int_0^U F(x)x^{z-1}\,dx,\qquad
+ Y(z)=L(1-z,\chi).
+\]
+Since (5) and (7) imply \(|F(x)|\le32x\), the function \(I\) is holomorphic on \(\Re z>-1\).
+
+Taking the Mellin transform in (31), initially for \(-1<\Re z<0\), gives the identity
+\[
+ \begin{aligned}
+ \mathcal D(z)
+ ={}&\frac{cU^{z-1/2}}{1/2-z}
+       +\frac{200U^{z-1}}{1-z}+I(z)\\
+ &+\frac{K(-z)P(1-z)-4P_1U^z}{z},
+ \end{aligned}
+ \tag{40}
+\]
+where
+\[
+ P(1-z)=\frac{Y'(z)}{Y(z)}-Q(1-z).
+ \tag{41}
+\]
+The singularity at \(z=0\) is removable. These formulas provide meromorphic continuation along the real interval up to \(1/2\).
+
+### 5.1. The first real singularity
+
+If \(Y\) has a real zero in \((0,1/2)\), let \(z_*\) be its first such zero. If no such zero exists, put \(z_*=1/2\).
+
+In the first case, a zero of multiplicity \(r\ge1\) gives
+\[
+ \frac{Y'(z)}{Y(z)}
+ =-\frac{r}{z_*-z}+O(1)
+ \qquad(z\uparrow z_*).
+\]
+All the other terms in (40) are regular there, and \(K(-z_*)/z_*>0\). Consequently,
+\[
+ \mathcal D(z)\longrightarrow-\infty
+ \qquad(z\uparrow z_*).
+ \tag{42}
+\]
+
+In the second case, use the prime-square term in \(Q\). As \(z\uparrow1/2\),
+\[
+ Q(1-z)=\frac1{1-2z}+O_d(1).
+ \tag{43}
+\]
+To see this directly, the \(\nu=2\) term equals
+\[
+ \sum_{p\nmid d}\frac{\log p}{p^{2-2z}}.
+\]
+Replace this by \(-\zeta'/\zeta(2-2z)\). The omitted ramified primes and higher prime powers have bounded total contribution. The terms \(\nu\ge3\) in \(Q(1-z)\) remain absolutely bounded. The simple pole of \(\zeta\) at \(1\) now proves (43).
+
+In (40), the coefficient of \(1/(1/2-z)\) contributed by this term is
+\[
+ -\frac{K(-1/2)}{2(1/2)}=-C.
+\]
+The first term in (40) contributes \(c\). A zero of \(Y\) at \(1/2\), if present, contributes an additional negative coefficient.
+
+Since \(c<C\), equation (42) follows in this case as well.
+
+### 5.2. Positivity contradicts the singularity
+
+We need only the elementary positivity principle behind Landau's theorem.
+
+If \(b(x)\ge0\) for \(x\ge U\ge1\), all derivatives at a real point \(z_0<0\) satisfy
+\[
+ \mathcal D^{(j)}(z_0)
+ =\int_U^\infty b(x)(\log x)^jx^{z_0-1}\,dx\ge0.
+ \tag{44}
+\]
+A real analytic continuation along an interval preserves nonnegativity of all derivatives when one advances by successive positive Taylor steps inside disks of convergence.
+
+Indeed, each new Taylor coefficient is a convergent sum of nonnegative old coefficients multiplied by nonnegative numbers. Any compact subinterval of the real continuation interval can be traversed in finitely many such steps.
+
+It follows from (40)–(41) that
+\[
+ \mathcal D(z)\ge0\qquad(0\le z<z_*).
+\]
+This contradicts (42).
+
+Hence assumption (37) is impossible.
+
+**Positive-square lemma.** For every \(c<C\) and every integer \(m_0\ge2\), there exists an integer \(k\ge m_0\) satisfying
+\[
+ \boxed{G_c(k^2)>0.}
+ \tag{45}
+\]
+
+Since \(m_0\) is arbitrary, there are arbitrarily large such integers.
+
+The proof handles a possible exceptional zero directly. Its real pole strengthens the contradiction.
+
+---
+
+## 6. The terminating construction and its finite certificates
+
+We can already give a completely effective algorithm.
+
+### 6.1. Certified evaluation of the constants and finite sums
+
+The following bounds suffice to perform all evaluations with rational interval arithmetic.
+
+For \(T\ge\max(3,x)\),
+\[
+ \left|F(x)-
+ \sum_{p\le T}\frac{\chi(p)\log p}{p}h(x/p)\right|
+ \le\frac{24x}{T}.
+ \tag{46}
+\]
+
+For the character series at \(1\), partial summation gives
+\[
+ \left|L(1)-\sum_{n\le T}\frac{\chi(n)}n\right|
+ \le\frac{2d}{T},
+ \tag{47}
+\]
+and
+\[
+ \left|L'(1)+\sum_{n\le T}\frac{\chi(n)\log n}{n}\right|
+ \le\frac{2d\log T}{T}.
+ \tag{48}
+\]
+For the prime-power correction we have
+\[
+ Q(1)=\sum_p
+ \frac{\chi(p)^2\log p}{p(p-\chi(p))}
+\]
+and
+\[
+ \left|Q(1)-
+ \sum_{p\le T}\frac{\chi(p)^2\log p}{p(p-\chi(p))}\right|
+ \le\frac{16}{T}.
+ \tag{49}
+\]
+The positive denominator bound (22) permits certified division in (16).
+
+All logarithms in these formulas can be enclosed by rational intervals using range reduction and the convergent series
+\[
+ \log y
+ =2\sum_{j=0}^\infty
+       \frac{u^{2j+1}}{2j+1},
+ \qquad u=\frac{y-1}{y+1}.
+\]
+After terms through \(j=J\), the absolute remainder is at most
+\[
+ \frac{2|u|^{2J+3}}{(2J+3)(1-u^2)}.
+\]
+Prime enumeration and evaluation of the periodic character are finite integer computations.
+
+Thus \(P_1\), \(F(k^2)\), and \(G_c(k^2)\) are computable real numbers with fully explicit error certificates.
+
+### 6.2. Algorithm
+
+**Step 1.** Choose \(c\) and \(m_0\) satisfying (2) and (12).
+
+**Step 2.** Search for an integer \(k_0\ge m_0\) and a positive rational \(r_0\) such that
+\[
+ G_c(k_0^2)>r_0.
+ \tag{50}
+\]
+
+Use dovetailing. At stage \(j\), enclose the values for
+\(m_0\le k\le m_0+j\) to error at most \(2^{-j}\), and accept any strictly positive certified lower endpoint.
+
+This avoids the undecidable operation of testing exact equality of computable reals. The positive-square lemma proves termination.
+
+**Step 3.** Choose an integer \(N\ge k_0\) satisfying
+\[
+ \frac{C_*}{\log N^2}<r_0.
+ \tag{51}
+\]
+One explicit choice is sufficiently large \(N=2^n\), using \(2\log2>1\).
+
+For every integer \(k>N\), (36) implies
+\[
+ G_c(k^2)\le R(k^2)
+ \le\frac{C_*}{\log k^2}<r_0<G_c(k_0^2).
+ \tag{52}
+\]
+Thus the global supremum over integer squares with \(k\ge m_0\) is attained in the finite interval \(m_0\le k\le N\).
+
+**Step 4.** For every \(m_0\le k\le N\), compute a rational interval \([l_k,u_k]\) enclosing
+\[
+ F(k^2)-\frac ck
+\]
+with width at most \(N^{-2}\).
+
+Choose \(m\) for which \(l_m\) is largest. Then
+\[
+ \sup_{k\ge m_0}G_c(k^2)
+ \le G_c(m^2)+\frac1{N^2}
+ \le G_c(m^2)+\frac1{m^2}.
+ \tag{53}
+\]
+The constant \(4P_1\) cancels in this comparison.
+
+**Step 5.** Return \(m\) and the certificate described below. Equation (14) proves the required conclusion.
+
+### 6.3. The certificate
+
+A finite certificate may contain the following data.
+
+| Certificate component | Verified assertion |
+|---|---|
+| \(d,\chi,c,m_0\) | Character data and inequalities (2), (12) |
+| \(j_0,\lambda,\eta,A_0,E,C_*\) | Explicit constants in Sections 4.1–4.3 |
+| Certified enclosures of \(L(1),L'(1),Q(1)\) | Valid enclosure of \(P_1\) |
+| \(k_0,r_0\) and an enclosure of \(F(k_0^2)\) | Strict positivity (50) |
+| Integer \(N\) | Effective infinite-tail exclusion (51) |
+| Finite table \([l_k,u_k]\) | Approximate discrete maximum (53) |
+| Selected \(m\) | The largest lower endpoint |
+| Rational enclosure of \(\alpha c-63/m_0\) | Strict lower bound exceeding \(B\) |
+
+The verification of the real parameters is then entirely analytic.
+
+- Every real \(v\ge2\) is handled by interpolation (11).
+- Arbitrarily large \(v\) are covered by the discrete tail exclusion (52) and the same interpolation estimate.
+- Every real \(q\ge v\), including all prime-cutoff discontinuities, is handled by (8).
+
+No compactness assumption on the parameter domain is used. No limiting endpoint is silently discarded.
+
+This completes the effective construction and its termination proof.
+
+---
+
+## 7. An explicit a priori bound for the first positive square
+
+The preceding algorithm uses a terminating positivity search. Its termination was established by contradiction in Section 5.
+
+For completeness, this section replaces that search by a bound specified entirely through finite arithmetic operations and elementary inequalities in \(d,m_0,c\). It makes the effectivity independent of any qualitative interpretation of the positivity argument.
+
+The sizes of the constants in this section are far beyond what is needed for a useful implementation.
+
+### 7.1. Explicit estimates for the continued Mellin transform
+
+Retain the definitions of \(U=m_0^2\), \(\mathcal D\), \(I\), \(Y\), \(E\), and \(C_*\).
+
+Set
+\[
+ V(z)=\frac1{K(-z)}
+ =\frac{(1+z)(2+z)(3+z)(1-z)^2}{24}.
+\]
+For \(|z|\le1\),
+\[
+ |V(z)|\le4,\qquad |(zV(z))'|\le24.
+ \tag{54}
+\]
+
+For \(0\le z<1/2\), the prime-square decomposition used above admits the explicit lower bound
+\[
+ Q(1-z)\ge\frac1{1-2z}-100-d.
+ \tag{55}
+\]
+Here are sufficient details. For \(1<u\le2\), write
+\[
+ \zeta(u)=\frac1{u-1}+E_\zeta(u).
+\]
+Equation (18) gives
+\[
+ |E_\zeta(u)|\le2,\qquad |E_\zeta'(u)|\le2.
+\]
+Since \(\zeta(u)\ge1/(u-1)\),
+\[
+ -\frac{\zeta'(u)}{\zeta(u)}
+ \ge\frac1{u-1}-4.
+\]
+Removing the higher prime powers costs at most \(16\) by (7). Removing the primes dividing \(d\) costs at most \(\log d\). Finally the total absolute contribution to \(Q(1-z)\) from \(\nu\ge3\) is at most
+\[
+ \frac1{1-2^{-1/2}}
+ \sum_p\frac{\log p}{p^{3/2}}\le48.
+\]
+These estimates imply (55).
+
+Also,
+\[
+ |I(z)|\le64U^2\qquad(|z|\le1/2),
+ \tag{56}
+\]
+by the bound \(|F(x)|\le32x\).
+
+Rearranging (40) yields
+\[
+ \begin{aligned}
+ \frac{Y'(z)}{Y(z)}={}&Q(1-z)+4P_1U^zV(z)\\
+ &+zV(z)\left(
+ \mathcal D(z)-I(z)
+ -\frac{cU^{z-1/2}}{1/2-z}
+ -\frac{200U^{z-1}}{1-z}\right).
+ \end{aligned}
+ \tag{57}
+\]
+
+Put
+\[
+ \kappa=1-\frac cC>0,\qquad
+ J_0=\left\lceil 10000(1+d+E)U^2\right\rceil,
+ \qquad
+ \mu=\lambda\,2^{-2J_0}.
+ \tag{58}
+\]
+Since \(V(1/2)=1/C\), the derivative bound in (54) gives, for \(0\le z<1/2\),
+\[
+ \frac{czV(z)U^{z-1/2}}{1/2-z}
+ \le \frac{c/C}{1-2z}+24c.
+\]
+Combining this with (54)–(57), \(|P_1|\le E\), and \(\mathcal D(z)\ge-1\) gives
+\[
+ \frac{Y'(z)}{Y(z)}
+ \ge\frac{\kappa}{1-2z}-J_0
+ \tag{59}
+\]
+on every real subinterval where \(Y\) is positive and \(\mathcal D\ge-1\).
+
+After integration from zero, we obtain
+\[
+ \boxed{\displaystyle
+ Y(z)\ge\mu(1-2z)^{-\kappa/2}.}
+ \tag{60}
+\]
+
+Choose a positive integer \(b_0\) with
+\[
+ \mu\,2^{b_0\kappa/2}>2d,
+\]
+and set
+\[
+ r=\frac{1-2^{-b_0}}2,\qquad
+ \delta=\frac12-r.
+ \tag{61}
+\]
+Should \(\mathcal D\ge-1\) and \(Y>0\) persist all the way to \(r\), equation (60) would give \(Y(r)>2d\).
+
+But (17) implies
+\[
+ |L(\sigma,\chi)|\le d\qquad(\sigma>0).
+ \tag{62}
+\]
+There must therefore be a failure of that persistence before \(r\).
+
+### 7.2. A finite Taylor propagation bound
+
+Choose an integer \(n_0\ge1\) sufficiently large that, with
+\[
+ a=\frac r{n_0},
+\]
+one has
+\[
+ 5a\le\min\left(\frac\delta2,\frac{\mu}{20d}\right).
+ \tag{63}
+\]
+Use the successive centers
+\[
+ t_0=-a,\quad t_1=0,\quad t_i=(i-1)a
+ \quad(2\le i\le n_0+1).
+\]
+The last center is \(r\).
+
+Suppose \(t_i\ge0\) and \(Y(t_i)\ge\mu\). On the disk of radius \(4a\) about \(t_i\), formula (17) gives
+\[
+ |Y'|\le10d,\qquad |Y|\ge\mu/2.
+ \tag{64}
+\]
+For the initial disk about \(-a\) the same conclusion follows by comparison with \(Y(0)\ge\lambda\), since every point is within \(5a\) of zero.
+
+On these disks,
+\[
+ |z|<1/2,\qquad
+ \Re z\le1/2-\delta/2.
+\]
+The absolutely convergent series for \(Q\) and (7) yield
+\[
+ |Q(1-z)|\le32/\delta.
+\]
+Thus
+\[
+ |P(1-z)|\le20d/\mu+32/\delta.
+ \tag{65}
+\]
+
+Define a rational upper bound
+\[
+ H=
+ 64U^2+\frac{16}{\delta}+400
+ +\frac{64(20d/\mu+32/\delta)+4EU}{a}.
+ \tag{66}
+\]
+We claim that \(\mathcal D\) is holomorphic and bounded by \(H\) on each disk above whenever the stated lower bound for \(Y\) at the center holds.
+
+The claim follows from (40), (56), (64), and (65), using \(|K(-z)|\le64\) for \(|z|\le1/2\). For the quotient by \(z\) in (40), the bound is direct when \(|z|\ge a\). When \(|z|<a\), use the removable singularity and the maximum modulus principle on \(|z|\le a\). The latter disk is zero-free by (63) and \(Y(0)\ge\lambda\).
+
+For a real center \(t\), write the scaled Taylor coefficients as
+\[
+ B_j(t)=\frac{(4a)^j}{j!}\mathcal D^{(j)}(t).
+\]
+Cauchy's estimate gives
+\[
+ |B_j(t_i)|\le H.
+ \tag{67}
+\]
+
+We specify finite precision and Taylor orders backwards, starting with
+\[
+ K_{n_0+1}=0,\qquad \varepsilon_{n_0+1}=1.
+\]
+For \(i=n_0,n_0-1,\ldots,0\), choose
+\[
+ \varepsilon_i=
+ \frac{\varepsilon_{i+1}}{4\cdot4^{K_{i+1}}},
+ \tag{68}
+\]
+and take any integer \(K_i\ge K_{i+1}\) satisfying
+\[
+ H2^{-K_i}
+ \le\frac{\varepsilon_{i+1}}{2\cdot4^{K_{i+1}}}.
+ \tag{69}
+\]
+
+Suppose the scaled coefficients through order \(K_i\) satisfy
+\[
+ B_j(t_i)\ge-\varepsilon_i
+ \qquad(0\le j\le K_i).
+ \tag{70}
+\]
+For \(0\le u\le a\), Taylor translation gives
+\[
+ B_n(t_i+u)=
+ \sum_{j\ge n}\binom jn
+       \left(\frac{u}{4a}\right)^{j-n}B_j(t_i).
+ \tag{71}
+\]
+The known initial coefficients contribute at least
+\[
+ -2\cdot4^n\varepsilon_i.
+\]
+The remaining tail contributes at least
+\[
+ -4^nH2^{-K_i}.
+\]
+For these bounds one may use
+\(\binom jn\le2^j\) and \(u/(4a)\le1/4\).
+
+Equations (68)–(69) establish
+\[
+ B_n(t_i+u)\ge-\varepsilon_{i+1}
+ \qquad(0\le n\le K_{i+1},\ 0\le u\le a).
+ \tag{72}
+\]
+
+In particular \(\mathcal D\ge-1\) throughout the step, and the required coefficient inequalities hold at the next center.
+
+Starting at \(-a\), the initial disk is available unconditionally. At every nonnegative center, (60) supplies \(Y(t_i)\ge\mu\), provided the coefficient inequalities have propagated that far. Equation (64) then supplies a zero-free disk for the next step.
+
+Consequently, if (70) holds initially at \(t_0=-a\), this induction reaches \(r\), contradicting (62).
+
+We conclude that at least one scaled coefficient at \(-a\), of order at most \(K_0\), must be less than \(-\varepsilon_0\).
+
+### 7.3. Converting the coefficient obstruction into a square bound
+
+All constants below are now specified in terms of \(d,m_0,c\).
+
+Set
+\[
+ \xi=\frac{a\varepsilon_0}{4\cdot8^{K_0}}>0.
+ \tag{73}
+\]
+Choose an integer \(W\ge m_0\), for example a power of two, so large that
+\[
+ (208+C_*)W^{-a}\le\xi.
+ \tag{74}
+\]
+
+Suppose for contradiction that
+\[
+ G_c(k^2)\le\xi\qquad(m_0\le k\le W).
+ \tag{75}
+\]
+Interpolation then gives
+\[
+ b(x)=200/x-G_c(x)\ge-\xi
+ \qquad(U\le x\le W^2).
+\]
+For \(x\ge W^2\), the effective remainder estimate (36) gives
+\[
+ |b(x)|\le208+C_*.
+\]
+
+At the initial Taylor center \(t_0=-a\), we have
+\[
+ B_j(-a)=
+ \int_U^\infty
+ b(x)\frac{(4a\log x)^j}{j!}x^{-a-1}\,dx.
+\]
+For \(x\ge1\),
+\[
+ \frac{(4a\log x)^j}{j!}\le8^j x^{a/2}.
+\]
+Hence, for \(0\le j\le K_0\),
+\[
+ \begin{aligned}
+ B_j(-a)
+ &\ge-\frac2a8^{K_0}
+       \left(\xi+(208+C_*)W^{-a}\right)\\
+ &\ge-\frac4a8^{K_0}\xi\\
+ &=-\varepsilon_0.
+ \end{aligned}
+\]
+This is precisely the initial condition (70) that was shown to be impossible.
+
+Therefore
+\[
+ \boxed{\displaystyle
+ \max_{m_0\le k\le W}G_c(k^2)>\xi.}
+ \tag{76}
+\]
+
+This is a fully explicit finite bound for the positive-square lemma.
+
+### 7.4. A conductor-only bound for the output index
+
+Choose
+\[
+ N=2^n,\qquad
+ n\ge\max\left(\log_2 W,\frac{2C_*}{\xi}\right)
+ \tag{77}
+\]
+with \(n\) an integer.
+
+Then for all \(x\ge N^2\),
+\[
+ G_c(x)\le |R(x)|
+ \le\frac{C_*}{\log N^2}<\frac{\xi}{2}.
+\]
+By (76) the maximum over the integer squares is therefore attained among
+\[
+ m_0\le k\le N.
+\]
+
+It suffices to compute the finite approximate maximum in Step 4 of Section 6. The result satisfies
+\[
+ \boxed{M\le m\le N}
+\]
+and the asserted strict inequality.
+
+The formulas (21), (24), (29), (36), (58), (61), (63), (66), (68)–(69), (73)–(74), and (77) specify a finite recursive bound in \(d,M,B\). Integer choices involving rational powers of two can equivalently be made by raising the comparisons to positive integer powers.
+
+No unspecified exceptional-zero parameter occurs in this bound.
+
+---
+
+## 8. The quantifier distinctions
+
+There are several logically distinct conclusions one could seek.
+
+### 8.1. Separate indices for fixed parameters
+
+The assertion
+\[
+ \forall q\ge v\ge2\quad
+ \exists m\ge M:\quad mS(m;q,v)>B
+\]
+allows the index to depend on the pair. Such a statement alone does not establish a common index.
+
+### 8.2. Arbitrarily moving parameters
+
+If \(q_m\ge v_m\ge2\) are arbitrary sequences, the theorem proves
+\[
+ \limsup_{m\to\infty}mS(m;q_m,v_m)\ge\alpha C.
+\]
+The sequences may depend on \(m\) in completely unrestricted ways.
+
+There is a useful quantifier subtlety here. If every conceivable sequence of choices has some successful index, then a failure of the corresponding pointwise common-index assertion would allow one to choose a failing pair separately at each index. This observation concerns pointwise inequalities. It does not by itself supply a strict uniform infimum margin or an effective certificate.
+
+### 8.3. A common index with strict uniform margin
+
+The construction proves the stronger assertion
+\[
+ \forall M\ \forall B<\alpha C\
+ \exists m\ge M:\quad
+ \inf_{q\ge v\ge2}mS(m;q,v)>B.
+\]
+Its uniform margin is explicit:
+\[
+ \inf_{q\ge v\ge2}mS(m;q,v)-B
+ \ge\alpha c-\frac{63}{m_0}-B>0.
+\]
+
+### 8.4. A computably certified common index
+
+Sections 4 and 6 show how to turn that existence proof into an algorithm with finite, independently verifiable rational enclosures.
+
+Section 7 additionally supplies an a priori bound on the finite search.
+
+This establishes the requested computably certified common-index conclusion.

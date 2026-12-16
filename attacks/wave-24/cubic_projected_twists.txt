@@ -1,0 +1,83 @@
+T. Projected twists. Paper proof, exec: false. Let \(X\to\infty,\ L=\log X,\ Y=L^b\) with fixed \(b>1\). The candidates are all rational primes \(\ell\equiv1\bmod 9\) in \([Y,2Y]\). The parameters \(J\ge1,\ R\ge1\) are polynomially bounded, \(R\) integral, \(d\ge0\) fixed. Matrices act on complex Euclidean spaces. In (5) the projection acts on the rows.
+
+**Foundations and notation.** Use the fixed progression prime number theorem, local and global reciprocity, basic ramification theory and classical Fourier analysis. Write \(Q=4X^2\). A factor \(Q^{o(1)}\) in upper bounds allows every fixed positive exponent loss. The scales in the matrix estimates are polynomially bounded in \(Q\). Let \(\omega=e^{2\pi i/3}\), \(\mathcal O=\mathbb Z[\omega]\), \(N z=z\bar z\). This triangular lattice is norm Euclidean by rounding to a nearest lattice point. For ideals prime to 3 there is one primary generator \(1\bmod3\), since the units exhaust the six invertible residues. Lattice counts up to norm \(V\ge1\) are \(O(V)\) by area comparison. Ideal divisor counts and any fixed powers thereof cost an arbitrary power loss, by bounding \(j+1\) by \((N\mathfrak p)^{\epsilon j}\) at large primes and taking a fixed constant at each remaining prime. We use the analogous integer facts.
+
+Write \(\chi_n(m)=(m/n)_3\), by residue powering at primes and multiplication, with zeros at nonunits. Squarefree primary denominators give primitive characters by cyclicity of finite field units. For primary arguments \(\chi_n(m)=\chi_m(n)\). Here is a verification of the reciprocity convention. In the local Kummer pairing \([x,y]\) take the multiplier on \(\sqrt[3]x\) under reciprocity of \(y\) with arithmetic Frobenius. The norm of the radical gives alternation. Away from 3 a unit defines an unramified extension and a uniformizer acts by residue powering. At 3 let \(\pi=1-\omega\). When \(v(x-1)\ge3\), the polynomial for \((\sqrt[3]x-1)/\pi\) has integral coefficients and separable reduction since \(3/\pi^2\) is a unit. At \(v(x-1)=2\), the Newton polygon gives a totally ramified cubic with \(v'(\sqrt[3]x-1)=2\) in normalized extension valuation. For \(t=\sqrt[3]x-1\), a nonidentity conjugation gives \(v'(g(t)/t-1)=1\). The uniformizer \(t^2/\pi\) has the same relative change valuation, hence break 1 and conductor exponent 2. In both cases the pairing is trivial against primary units. Global reciprocity and alternation give the equality for coprime arguments, and simultaneous zeros cover the rest.
+
+Let \(\mathcal C\) consist of all primary products of a prime above each of two distinct split rational primes \(X\le p<q<2X\), either choice at each. On integers these give distinct primitive characters of conductor \(q_\lambda=N\lambda=pq\), since conjugating a prime inverts the nontrivial local character. Let \(\mathcal S\) be the candidate primes, \(T=|\mathcal S|\sim L^b/(6b\log L)\), and
+\[
+ B_\lambda=T^{-1}\sum_{\ell\in\mathcal S}\chi_\lambda(\ell),\qquad
+ \mathcal E_\eta=\{\lambda\in\mathcal C: |B_\lambda|>\eta\}
+ \quad(0<\eta<1\text{ fixed}).
+\]
+This set is conjugation invariant. Throughout, matrix norms without subscripts are Euclidean operator norms. Write \(\mathcal K_R(A)=\sum_{i\le R}s_i(A)^2\), summing decreasing singular values up to the available dimension. This equals the maximum of \(\|\Pi A\|_{\rm HS}^2\) over orthogonal projections of rank at most \(R\), or the maximum of \(\sum_i\|A z_i\|^2\) over at most \(R\) orthonormal input vectors, by diagonalizing the Gram matrices. Thus
+\(\mathcal K_R(D A C)\le\|D\|^2\|C\|^2\mathcal K_R(A)\)
+by using each description on the appropriate side. Restrictions are contractions. Transposition and conjugation preserve the singular values. All projections are orthogonal.
+
+**The pool and the squarefree multiplier.** Put \(\alpha=1-1/b\). For a fixed \(d>0\) take \(k=\lfloor d\log Q/\log(2Y)\rfloor\). Include each candidate in a pool independently with probability \(1/2\). Except with probability \(\ll Q\exp(-c_\eta T)\), every biased \(\lambda\) has
+\[
+ |p_1|=\left|\sum_{\ell\ {\rm in\ pool}}\chi_\lambda(\ell)\right|\ge\eta T/4 .
+\]
+Indeed each centered real or imaginary sum has moment generating function bounded by \(\exp(Tt^2/8)\) by \(\cosh x\le e^{x^2/2}\). Apply the exponential bound to deviations of order \(\eta T\) and sum over \(O(Q)\) columns. Call such pools good. For each nonzero rational integer or nonzero lattice element of polynomially bounded size, at most \(O(L/\log L)\) different candidates divide it or its norm. It therefore avoids all pool primes, even in its norm, with probability \(Q^{-o(1)}\) or larger, also when a good pool is required, since \(T/L\to\infty\). This is a lower bound for each index, with no simultaneous avoidance requirement.
+
+For a good pool and a fixed biased \(\lambda\) write \(p_j\) for the sum of the \(j\)-th powers, \(e_j\) for the elementary symmetric functions of the values. Put \(c=\eta/4\). Newton's identities give, for \(1\le i\le k\),
+\[
+ i e_i=p_1 e_{i-1}+\sum_{j=2}^i(-1)^{j-1}p_j e_{i-j},
+ \qquad |e_i|\ge {cT\over 2i}|e_{i-1}|.
+\]
+For the inequality start with \(e_0=1\). Inductively the tail divided by \(|e_{i-1}|\) is at most \(T\sum_{a\ge1}(2k/(cT))^a=o(T)\) since \(k/T=o(1)\). Thus for the set \(\mathcal M\) of products of \(k\) distinct pool primes,
+\[
+ m\le Q^d,\quad |\mathcal M|\le T^k/k!,\qquad
+ \left|\sum_{m\in\mathcal M}\chi_\lambda(m)\right|\ge(cT/2)^k/k!,\quad
+ {|\mathcal M|\over\min_\lambda |e_k|^2}\le Q^{-\alpha d+o(1)}.
+ \tag{2}
+\]
+The minimum is over relevant biased indices. The last assertion uses \(\log(T/k)=(b-1)\log L+O_b(1)\) and Stirling. The empty multiplier \(d=0\) works with factor 1. Only a lower bound on modulus is needed. The result applies to conjugates as well.
+
+On an input variable \(a\) avoiding the pool, multiplication \(a\mapsto am\) preserves squarefreeness for squarefree \(a\), in either ring. In \(\mathcal O\) the rational multipliers are primary and split into distinct primes. The linear map sending each basis vector to the sum of the basis vectors at all its products has squared norm at most \(Q^{o(1)}|\mathcal M|\), by Cauchy–Schwarz at each output and the divisor bound. Dividing the biased evaluations by \(e_k\) recovers the original matrix exactly. Thus (2) buys the factor \(Q^{-\alpha d+o(1)}\) in a squared norm or a \(\mathcal K_R\) bound on enlarged ranges. For a projected Hilbert–Schmidt sum over the avoiding indices we average **after** projection, holding the original projection fixed. Every summand is nonnegative and survives with probability at least \(Q^{-o(1)}\). This also applies to a squared operator estimate with the avoiding indices on the output and the input vector fixed.
+
+**Lattice completion.** For a smooth nonnegative radial compactly supported disk majorant \(g\), a nonprincipal primitive character \(\psi\bmod F\) on \(\mathcal O\), and scale \(W>0\), we have
+\[
+ \sum_m g(m/\sqrt W)\psi(m)
+ ={W\over NF}\tau_F(\psi)\sum_{k\ne0}\bar\psi(k)\widehat g(k\sqrt W/F).
+ \tag{3}
+\]
+Use the pairing \({\rm Tr}(xy/\sqrt{-3})\), unimodular in the basis \(1,\omega\), Haar measure normalized by lattice covolume, and negative Fourier sign. Poisson in residue classes gives the positive finite transform. On units substitute \(k^{-1}\) and on nonunits use primitivity (multiply by a unit fixing the additive character with nontrivial character value). Finite Parseval gives \(|\tau_F|=\sqrt{NF}\). For \(\psi=\chi_{u_1}\bar\chi_{u_2}\) with coprime primary squarefree denominators, CRT gives the two individual Gauss sums times \(\chi_{u_1}(u_2)\bar\chi_{u_2}(u_1)=1\). The conjugate character has conjugate Gauss sum because \(-1\) is a cube. Unit factors are allowed, with Gauss sum 1. Radiality eliminates the argument of \(F\).
+
+When \(Nu_i\asymp V\), extract \(W/V\) and the individual unit Gauss phases. On \(Nk\asymp K_1\) the remaining smooth weight is
+\[
+ (x_1x_2)^{-1/2}\widehat g\big(\sqrt{Zy/(x_1x_2)}\big),\quad
+ x_i=Nu_i/V,\quad y=Nk/K_1,\quad Z=K_1 W/V^2.
+\]
+A fixed change of radial units is immaterial. Smoothly cut off on a slightly larger box in the three logarithms and periodically expand there. Each Fourier coefficient at \(\mathbf h\) is \(O_{B,D}((1+Z)^{-B}(1+|\mathbf h|)^{-D})\) by differentiating and integrating by parts. This separates the indices with factors of modulus one. The separated expression can be extended to noncoprime residual pairs and then restricted by Möbius inversion. No primitive transformation is being made on the new pairs.
+
+**A rational trace lemma.** Let \(A_U=(\chi_\lambda(a))\) have rows indexed by any subset of \(\mathcal C\), and integer columns \(1\le a\le U\), squarefree and prime to 3. Then
+\[
+ \boxed{\mathcal K_R(A_U)\ll Q^{o(1)}(RQ+U^3).}             \tag{4}
+\]
+The \(U^3\) carries no rank multiplier. To see this, work first on \(a\asymp U\) and replace \(a\) by its primary sign. By reciprocity the entries are \(\chi_{\pm a}(\lambda)\), since the sign is a cube. Take an orthonormal system \(z_i\) on the columns and sum \(\|A_U z_i\|^2\). Majorize the row range by **all** lattice points with \(g(\lambda/\sqrt Q)\). Equal columns give \(O(RQ)\).
+
+For distinct columns factor their positive rational gcd \(d_0\), with primary signs on all factors. Their residuals \(u_1,u_2\) have coprime ideals because the underlying integers are coprime, and are squarefree in \(\mathcal O\) since 3 is excluded. The mask at \(d_0\) is removed by \(e\mid d_0\) in \(\mathcal O\), with Möbius weights. Substituting \(\lambda=e m\) adds separated character values at \(e\). Apply (3) with \(W=Q/Ne,\ V=(U/d_0)^2\). Omit the two unit residuals before extending (on this block the diagonal is exactly the two units, and can be excluded by a bounded split into Cartesian sets). Restore residual coprimality by a **rational** common divisor \(l\) with \(\mu(l)\), using the separated expression. For fixed \(k,d_0,e,l\) and Fourier term we have two linear forms on \(z_i\), each with coefficient entries bounded by one supported on at most \(O(U/(d_0 l))\) integers. By Cauchy–Schwarz in \(i\) and Bessel the sum over \(i\) of absolute products is \(O(U/(d_0 l))\), irrespective of \(R\). Explicitly, up to complex conjugation, each such form is
+\[
+ \sum_{\substack{a=d_0 |u|\\l\mid u}}
+ z_i(a)\,\chi_u(e)\,{\tau_u(\chi_u)\over\sqrt{Nu}}\,
+      \bar\chi_u(k)(Nu/V)^{i_{\mathbb C}\theta},
+\]
+where \(u\) is the primary signed residual integer, \(i_{\mathbb C}=\sqrt{-1}\), and the original column range and the unit split are understood. The frequency \(\theta\) may differ between the two factors. For either vector of multipliers \(v\), \(\sum_i|\langle z_i,v\rangle|^2\le\|v\|^2\ll U/(d_0 l)\) on the original column space. Thus no orthogonality of a restricted list is presumed. The absolute sum of scalar weights is
+\[
+ {W\over V}\sum_{K_1\ {\rm dyadic}\ge1}K_1(1+K_1W/V^2)^{-3}\ll V
+\]
+even if \(V^2<W\). Summing \(l\) costs a harmonic sum, \(e\) a divisor factor and \(d_0\) a convergent sum of \(d_0^{-3}\). Thus the total off-diagonal bound is \(U^3Q^{o(1)}\). A dyadic partition through \(U\) costs at most logarithms by the output-projection description of \(\mathcal K_R\). This proves (4). The only enlargement of the row set in this proof is to the smooth lattice majorant. The diagonal term is genuinely charged even if the original rows are sparse.
+
+**Projected twists, including all integers.** For \(I\subset\mathcal E_\eta,\ |I|=N_I\ge1\), take \(Z_{\lambda a}=w_\lambda\chi_\lambda(a)\) on \(0<|a|\le J\), with \(|w_\lambda|\le N_I^{-1/2}\) supported on \(I\). Either conjugation is permitted. For any projection of rank \(\le R\), and \(W_0\in[1,J]\),
+\[
+ {1\over J}\|\Pi Z\|_{\rm HS}^2
+ \ll Q^{o(1)}\left\{
+ W_0^{-1/2}+{W_0^{1/2}R Q^{1-\alpha d}\over N_I J}
+             +{J^2 Q^{(3-\alpha)d}\over N_I}\right\}.        \tag{5}
+\]
+Indeed signs fold at cost two. Factor each positive \(a=t a_0\) by putting the entire 3-part and all other prime powers of exponent at least two into \(t\). Then \(a_0\) is squarefree prime to 3. There are \(O(V^{1/2})\) possible \(t\le V\), since every squarefull integer is \(u^2 v^3\) with \(v\) squarefree and \(\sum v^{-3/2}\) converges, and the 3-powers cost a geometric sum. For \(t>W_0\) use the column norm bound 1 and sum \(J/t\) dyadically. For each \(t\le W_0\) absorb \(\chi_\lambda(t)\) into the weights and keep just the \(a_0\) avoiding a good pool. Apply (2) and (4) with \(U=(J/t)Q^d\), allowing column restrictions including \((a_0,t)=1\). More explicitly the submatrix is \(D A_U C\), where \(D\) includes the row weights, the \(t\)-factor and \(1/e_k\), and \(C\) is the product map. Its projected squared sum is bounded by
+\[
+ N_I^{-1}Q^{-\alpha d+o(1)}\{RQ+(JQ^d/t)^3\}.
+\]
+Average as in (2). The diagonal counts \(O(W_0^{1/2})\) possible \(t\)'s, while the off-diagonal uses \(\sum t^{-3}=O(1)\). Division by \(J\) proves (5). Independently the left side is at most 2. The coefficient weights must be fixed across \(a\) in each use.
