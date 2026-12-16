@@ -13,21 +13,21 @@ The [evidence ledger](STRENGTH_LEDGER.md) lists the external assumptions. A loca
 
 ## Claim register
 
-**987 active entries** include smaller lemmas, implications, failed approaches and corrections. A claim may concern several statements. AI reviews are internal assessments. They do not count as independent human review.
+**993 active entries** include smaller lemmas, implications, failed approaches and corrections. A claim may concern several statements. AI reviews are internal assessments. They do not count as independent human review.
 
 | Recorded evidence or status | Entries | With direct source links |
 | --- | ---: | ---: |
 | Lean kernel check | 26 | 8 |
 | Three AI families | 22 | 20 |
-| Two AI families | 372 | 279 |
-| Qualified | 418 | 297 |
+| Two AI families | 374 | 280 |
+| Qualified | 422 | 302 |
 | Conditional on a preprint | 7 | 2 |
 | Conditional argument | 17 | 3 |
 | Conjectural | 14 | 1 |
 | Refuted | 106 | 40 |
 | Approach set aside | 5 | 0 |
 
-The [public evidence index](CLAIMS.md) has **650** exact source matches. An exact match identifies the cited text. It says nothing about whether the proof is correct. Some sources are summaries. Unmatched entries count towards the research totals only.
+The [public evidence index](CLAIMS.md) has **656** exact source matches. An exact match identifies the cited text. It says nothing about whether the proof is correct. Some sources are summaries. Unmatched entries count towards the research totals only.
 
 ## All 41 statements
 
@@ -43,7 +43,7 @@ Select a statement for the original Lean definition. The last column links to ma
 | 06 | [Bombieri Lang Conjecture](statements_only/statements_only/BombieriLangConjecture.lean) | Open | [1 / 1](CLAIMS.md#row-06) |
 | 07 | [Bombieri Lang Heights](statements_only/statements_only/BombieriLangHeights.lean) | Open | [1 / 1](CLAIMS.md#row-07) |
 | 08 | [Bombieri Lang Hypersurface](statements_only/statements_only/BombieriLangHypersurface.lean) | Open | [1 / 1](CLAIMS.md#row-08) |
-| 09 | [Class Groups And Fields](statements_only/statements_only/ClassGroupsAndFields.lean) | Open | [41 / 63](CLAIMS.md#row-09) |
+| 09 | [Class Groups And Fields](statements_only/statements_only/ClassGroupsAndFields.lean) | Open | [44 / 66](CLAIMS.md#row-09) |
 | 10 | [Dedekind Conjecture](statements_only/statements_only/DedekindConjecture.lean) | Open | [220 / 309](CLAIMS.md#row-10) |
 | 11 | [Effective Faltings](statements_only/statements_only/EffectiveFaltings.lean) | Open | [1 / 1](CLAIMS.md#row-11) |
 | 12 | [Effective Faltings Cosets](statements_only/statements_only/EffectiveFaltingsCosets.lean) | Open | [1 / 1](CLAIMS.md#row-12) |

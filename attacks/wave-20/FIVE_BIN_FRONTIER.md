@@ -11,7 +11,7 @@ Archive SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a
 
 ## 41-Row Scoreboard
 
-94 executive cards of 987 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper closures **2** · conditional files **2** · other open files **36**.
+95 executive cards of 993 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper closures **2** · conditional files **2** · other open files **36**.
 
 Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FULL.md#row-02) [03](FIVE_BIN_FRONTIER_FULL.md#row-03) [04](FIVE_BIN_FRONTIER_FULL.md#row-04) [05](FIVE_BIN_FRONTIER_FULL.md#row-05) [06](FIVE_BIN_FRONTIER_FULL.md#row-06) [07](FIVE_BIN_FRONTIER_FULL.md#row-07) [08](FIVE_BIN_FRONTIER_FULL.md#row-08) [09](FIVE_BIN_FRONTIER_FULL.md#row-09) [10](FIVE_BIN_FRONTIER_FULL.md#row-10) [11](FIVE_BIN_FRONTIER_FULL.md#row-11) [12](FIVE_BIN_FRONTIER_FULL.md#row-12) [13](FIVE_BIN_FRONTIER_FULL.md#row-13) [14](FIVE_BIN_FRONTIER_FULL.md#row-14) [15](FIVE_BIN_FRONTIER_FULL.md#row-15) [16](FIVE_BIN_FRONTIER_FULL.md#row-16) [17](FIVE_BIN_FRONTIER_FULL.md#row-17) [18](FIVE_BIN_FRONTIER_FULL.md#row-18) [19](FIVE_BIN_FRONTIER_FULL.md#row-19) [20](FIVE_BIN_FRONTIER_FULL.md#row-20) [21](FIVE_BIN_FRONTIER_FULL.md#row-21) [22](FIVE_BIN_FRONTIER_FULL.md#row-22) [23](FIVE_BIN_FRONTIER_FULL.md#row-23) [24](FIVE_BIN_FRONTIER_FULL.md#row-24) [25](FIVE_BIN_FRONTIER_FULL.md#row-25) [26](FIVE_BIN_FRONTIER_FULL.md#row-26) [27](FIVE_BIN_FRONTIER_FULL.md#row-27) [28](FIVE_BIN_FRONTIER_FULL.md#row-28) [29](FIVE_BIN_FRONTIER_FULL.md#row-29) [30](FIVE_BIN_FRONTIER_FULL.md#row-30) [31](FIVE_BIN_FRONTIER_FULL.md#row-31) [32](FIVE_BIN_FRONTIER_FULL.md#row-32) [33](FIVE_BIN_FRONTIER_FULL.md#row-33) [34](FIVE_BIN_FRONTIER_FULL.md#row-34) [35](FIVE_BIN_FRONTIER_FULL.md#row-35) [36](FIVE_BIN_FRONTIER_FULL.md#row-36) [37](FIVE_BIN_FRONTIER_FULL.md#row-37) [38](FIVE_BIN_FRONTIER_FULL.md#row-38) [39](FIVE_BIN_FRONTIER_FULL.md#row-39) [40](FIVE_BIN_FRONTIER_FULL.md#row-40) [41](FIVE_BIN_FRONTIER_FULL.md#row-41)
 
@@ -60,8 +60,10 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-B4-019 | refuted | Sol field corrected from 11 to 101 |
 | CLM-B4-025 | refuted | HU-d refuted at ground-field degree |
 | CLM-W22B-P4-019 | qualified | Carbon Ultra A blind audit caught strict-entry typo b=2*S_5 (2*log 3 < 1 + log 6); valid at b >= 3*S_5 (Conic2.py tested 4*S_5) |
-| CLM-W24-E5R7-001 | verified_2fam | 1 lineage unchecked to SURVIVED_HOSTILE_AUDIT by isolated Astra, 2 families, Gate C/D +0 |
+| CLM-W24-E5R7-001 | verified_2fam | decided_by: Partner-Astra@turn46 · provenance only, signed rate-use row E781, E778 for the full verdict and E779 qualifications. Same mathematical bytes, same two lineages, one sampling unit. |
+| CLM-W24-E5R7-002 | qualified | decided_by: Partner-Astra@turn46 · provenance only, E779 supplies the size, map and real-form fences. No change to proof, qualification or lineage. |
 | CLM-W24-T36Z-001 | verified_2fam | L1 Carbon SURVIVED_HOSTILE_AUDIT, L2 SURVIVED_SCOPED_2FAM, scope T:1-219 only |
+| CLM-W24-T37Z09-001 | verified_2fam | decided_by: Partner-Astra@turn47 · record Fable E826 on the precise 841f5f11 implication only. E793 locates the frozen claim. No regrading of the earlier proof. |
 | CLM-W24-T37U24-001 | verified_2fam | T42-L2-Row19Thm24 SURVIVED_SCOPED_2FAM on (24), no aggregate credit |
 | CLM-W24-T38VRANK-001 | qualified | Partner-Astra@turn45 · record the proof’s stronger codimension separately from the named interface · no audit upgrade |
 | CLM-W24-T40V5-001 | verified_2fam | T43-L2-V5Projected SURVIVED_SCOPED_2FAM · paper only, exec: false · Gate C/D +0 |
@@ -71,6 +73,12 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-T44D2MATE-001 | qualified | decided_by: Partner-Astra@turn45 · scoped paper witness only |
 | CLM-W24-T44U21-001 | qualified | decided_by: Partner-Astra@turn45 · scoped paper witness only |
 | CLM-W24-T44ALAYER-001 | qualified | decided_by: Partner-Astra@turn45 · scoped paper witness only |
+| CLM-W24-T45C31-001 | qualified | decided_by: Partner-Astra@turn46 · scoped witness only, no change to the count audit. |
+| CLM-W24-E5R7CE-001 | qualified | decided_by: Partner-Astra@turn46 · derived bounded-slack obstruction. Historical reversal E767, signed input E781. No independent verification or additional calibration unit. |
+| CLM-W24-T44C09-001 | verified_2fam | decided_by: Partner-Astra@turn47 · transcribe Fable E825 on T-A, T-B and T-C as a single linked paper unit. E812 and E813 remain separate. |
+| CLM-W24-T46CROOT-001 | qualified | decided_by: Partner-Astra@turn47 · record E821 at witness scope only |
+| CLM-W24-T46ALIFT-001 | qualified | decided_by: Partner-Astra@turn47 · record E822 at witness scope only |
+| CLM-W24-T46MLOSS-001 | qualified | decided_by: Partner-Astra@turn47 · record E823 at witness scope only |
 
 ## Bin 1 · LOAD-BEARING PROVED
 
@@ -978,6 +986,22 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Provenance / Audit** — `history/sessions-archive-20261215/official_drop_returns/stage1_forensics/stage15/t36_theorem_z_frozen_packet.txt#L45-L263 @ 469761f7e6db6c256c54a8c77550e3c95bccdc36` · Astra, Carbon · Carbon 5d42d4d0 P36 T:1-219 · l2_dispositions/fable52_l2_disposition_theorem_z.md 80e2ea32 · attacks/wave-20/ACTIVE_ERRATA.md#L768
 
+#### CLM-W24-T37Z09-001 · Row 09 · L59 implication (A) from Theorem Z for embedded degree three
+
+`[implication | independent_audit | class]` · `verified_2fam` · r3 · 09
+
+**Hypotheses** — Assume (Z) in the same closure, including finiteness and nonzero vectors of minimal positive length. Use standard Mathlib meanings, $m>0$, $s=\operatorname{rad}m$, $d=3$ and $0\le g\le2$.
+
+**Statement** — The embedded fields whose discriminant primes divide $m$ form a finite set of cardinality at most $4096\cdot2^{8L_0}s^{23/72}\le C_5(3,g)m^{1/(g+1)}$, $L_0=2^{1000000}$. This is the indicated binary first conjunct. At $g\ge3$ uniform domination by this comparison fails.
+
+**Open Gap** — Paper only, exec: false. The consumer adds no evidence for (Z). Keep Step O1 on upstream semantics, O2 on cardinality and the positive minimum. Neither a bare ncard nor a higher-g field count follows. No kernel or whole Statement credit.
+
+**Scope / Witness** — Prime $m=s$ gives residual exponent $5/72$ at $g=3$. This defeats only majorant comparison.
+
+**Next Target** — Review Malle and torsion separately. Reopen the implication on changes to Z, embeddings, finiteness or the constants.
+
+**Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L793-L793 @ f2959cba798dbbc23c629f7ca055ba6f37584191` · Carbon, Fable · Tracked scope locator only. Audited paper 841f5f11c3482e0d319687704dc1b439aff364b4a7aeed0b488a8b44c4fa7181 T:1–14, P:61, G:104–106,129–133 · Carbon 5072f2056547c433201dc645595450b6dd4ddad9b6aaf4cf332d1f92249995cc · Fable 39dc985fb01ee4ef9c661159ecd81cad2f496ef236c26bbb931e984bd0249cba · attacks/wave-20/ACTIVE_ERRATA.md#L826
+
 #### CLM-W24-T37U24-001 · Row 19 · rare large-prime valuation tails on injective affine cubes (24)
 
 `[theorem | independent_audit | class]` · `verified_2fam` · r1 · 19
@@ -1009,6 +1033,22 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 **Next Target** — Prove an entropy budget for broad last supports under the actual product decoder.
 
 **Provenance / Audit** — `history/sessions-archive-20261215/official_drop_returns/stage1_forensics/stage15/partner_astra_turn39_synthesis.md#L317-L495 @ fbde37549766af34e8b6d1da02bdd5b3957edbb2` · Carbon, Fable · Carbon 401036ee17eb · Fable l2_dispositions/fable52_l2_disposition_u_thm_j.md d80b5631a7e0 · attacks/wave-20/ACTIVE_ERRATA.md#L789
+
+#### CLM-W24-T44C09-001 · Row 09 · embedded cubic count and permutation index filter
+
+`[theorem | independent_audit | class]` · `verified_2fam` · r1 · 09
+
+**Hypotheses** — All embedded cubic subfields in one algebraic closure of $\mathbb Q$, absolute discriminant at most real $X\ge1$. For integer $a>0$ require every permutation index on embeddings to be zero or at least $a$. Standard Mathlib semantics.
+
+**Statement** — These sets are finite, with $N_1=N\le(3046400/9)X<2^{19}X$, $N_2\le\sqrt X(1+\ln\sqrt X)$ and $N_a=0$ for $a\ge3$. Thus binary five-exponential clauses 3 and 4 hold at $d=3$ for every natural $g$.
+
+**Open Gap** — Paper only, exec: false. E805 indexes just the count and index scope. Only the specified packet supplies the sharper constants. No credit here for clauses 1, 2 or 5, other degrees, the six-exponential conjunction or kernel verification.
+
+**Scope / Witness** — Nonnormal cubics have three embedded images and a transposition of index one. Cyclic cubics have one image and nonzero indices two. The B:94 sign slip leaves the count intact.
+
+**Next Target** — Keep finite sets before casting. Reopen on changes to embeddings, index, shear conventions or conductor input.
+
+**Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L805-L805 @ f2959cba798dbbc23c629f7ca055ba6f37584191` · Carbon, Fable · Tracked scope locator only. Audited paper 132d54abcb0be82f8dd3546f2ff639570775f0bf57166f79cdda257a8f4812fa T:1–125, R9:30–39,111–116,129–133 · Carbon 330459b2b48bdc537fec2fd37bdab2fd9df803ce398359f8a81186fe3acd5d08 · Fable 3bcc381344f28d55e35f7eae2952f2c29b8f38090ca25c0dba583387831d2744 · attacks/wave-20/ACTIVE_ERRATA.md#L825
 
 ### cross-wall · Shared structures
 
@@ -1122,7 +1162,7 @@ $$
 
 #### CLM-W24-E5R7-001 · e5r7 · rate of crossed wires in the cluster tensor is above 3/4 over every number field
 
-`[theorem | independent_audit | universal]` · `verified_2fam` · r1 · general
+`[theorem | independent_audit | universal]` · `verified_2fam` · r2 · general
 
 **Hypotheses** — Conventions of e5r7:9-15. $\mathrm{Cl}^{\otimes n}=\sum_{x,y}(-1)^{x\cdot y}e_xe_ye_xe_y$, single block $I_A^{ac}\otimes I_B^{bd}$, degeneration by Laurent polynomial maps, $R=\sup_n\frac1{2n}\log_2(AB)$, cold price $H$ over a number field $K$. Positive unassisted blocks.
 
@@ -1134,7 +1174,7 @@ $$
 
 **Next Target** — Separate exact fixed-copy rational realizability from the established asymptotic descent.
 
-**Provenance / Audit** — `attacks/wave-24/fable52_w24_track2_dreaming_e5r7.md#L343-L461 @ 75fb26c683fbb83232bc9718b2caf99225b03fc8` · Fable, Astra · restricted-archive/20261216/e5r7_sealed/astra63_e5r7_hostile_audit.md bd0e81b3 · attacks/wave-20/ACTIVE_ERRATA.md#L767
+**Provenance / Audit** — `attacks/wave-24/fable52_w24_track2_dreaming_e5r7.md#L343-L461 @ 75fb26c683fbb83232bc9718b2caf99225b03fc8` · Fable, Astra · restricted-archive/20261216/e5r7_sealed/astra63_e5r7_hostile_audit.md bd0e81b3 · attacks/wave-20/ACTIVE_ERRATA.md#L781
 
 ## Bin 2 · CONDITIONAL / PARTIAL / NUMERIC
 
@@ -1373,22 +1413,6 @@ $$
 **Next Target** — Check the three premises on a common resolved model before all-field export.
 
 **Provenance / Audit** — `attacks/wave-21/astra63_w21_s25_s30_6x56pro_hostile_triage.md#L164-L214 @ d1db534bd447b71e5a76497e77aba22b90537bdd` · Astra, Carbon · carbon_s26s29_warmr2_2fam:233373f2 · ACTIVE_ERRATA.md#L204
-
-#### CLM-W24-T37Z09-001 · Theorem Z consumer · degree three, g at most 2 slice of UnramifiedOutsideWith
-
-`[implication | unchecked | class]` · `qualified` · r1 · 09
-
-**Hypotheses** — Exactly the statement of CLM-W24-T36Z-001, with $m>0$ replaced by its radical. Predicate G:104-106 and tower G:129 of ClassGroupsAndFields.lean.
-
-**Statement** — The count of embedded cubic fields is at most $4096\cdot2^{8L_0}m^{23/72}$, and since $23/72<1/3\le1/(g+1)$ for $g=0,1,2$ this reaches the degree-three, $g\le2$ slice of UnramifiedOutsideWith with the five-exponential constant.
-
-**Open Gap** — One lineage, unchecked. No $g=3$ bound, other degrees, full five/six conjunction, Malle estimate or class-group torsion statement follows.
-
-**Scope / Witness** — No division by the number of conjugates is allowed: each shortest vector determines its embedded field.
-
-**Next Target** — One cross-family check of T37:17-19 against G:104-106 and G:129, then a frozen consumer adapter.
-
-**Provenance / Audit** — `history/sessions-archive-20261215/official_drop_returns/stage1_forensics/stage15/partner_astra_turn37_synthesis.md#L17-L19 @ fbde37549766af34e8b6d1da02bdd5b3957edbb2` · Astra · attacks/wave-20/ACTIVE_ERRATA.md#L768
 
 ### cross-wall · Shared structures
 
@@ -1650,7 +1674,7 @@ completion_record:
   audit_needed: "Compare formulae and scope against pinned proofs and active errata."
   next_attack: "Test the signed Toeplitz upper estimate on the matched packets."
   deliverables_sha256:
-    report: "attacks/wave-20/claims.jsonl deb20b0d752194fa3862ab927ab40f61fcdac09d7a35907707c3fc5c0eb2bb80"
-    verifier: "tools/claims.py 67c494eeda41b2a98242c09134cf5bab1071b48546d4ea21c656c263b5caca69"
-    inbox: "attacks/wave-20/ACTIVE_ERRATA.md 846d596cad7f0948369aaa07972972f29467a782678eed140c0d1f1f866d2341"
+    report: "attacks/wave-20/claims.jsonl d0cf49f98bb8d2f95a943b5dd3a58792b3b8bade3983318445b270e431989248"
+    verifier: "tools/claims.py 4303b313d0c1e429cf66c8b32913f2d59cd1a0915cfaf8efd003b9b5510e27e6"
+    inbox: "attacks/wave-20/ACTIVE_ERRATA.md bc931b36574aa7329caef6e1461bac502a2ef038b358f86002573adb613e365c"
 ```
