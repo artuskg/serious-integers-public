@@ -13,21 +13,21 @@ The [evidence ledger](STRENGTH_LEDGER.md) lists the external assumptions. A loca
 
 ## Claim register
 
-**974 active entries** include smaller lemmas, implications, failed approaches and corrections. A claim may concern several statements. AI reviews are internal assessments. They do not count as independent human review.
+**987 active entries** include smaller lemmas, implications, failed approaches and corrections. A claim may concern several statements. AI reviews are internal assessments. They do not count as independent human review.
 
 | Recorded evidence or status | Entries | With direct source links |
 | --- | ---: | ---: |
-| Lean kernel check | 26 | 7 |
+| Lean kernel check | 26 | 8 |
 | Three AI families | 22 | 20 |
-| Two AI families | 365 | 278 |
-| Qualified | 412 | 293 |
+| Two AI families | 372 | 279 |
+| Qualified | 418 | 297 |
 | Conditional on a preprint | 7 | 2 |
 | Conditional argument | 17 | 3 |
 | Conjectural | 14 | 1 |
 | Refuted | 106 | 40 |
 | Approach set aside | 5 | 0 |
 
-The [public evidence index](CLAIMS.md) has **644** exact source matches. An exact match identifies the cited text. It says nothing about whether the proof is correct. Some sources are summaries. Unmatched entries count towards the research totals only.
+The [public evidence index](CLAIMS.md) has **650** exact source matches. An exact match identifies the cited text. It says nothing about whether the proof is correct. Some sources are summaries. Unmatched entries count towards the research totals only.
 
 ## All 41 statements
 
@@ -36,14 +36,14 @@ Select a statement for the original Lean definition. The last column links to ma
 | # | Lean statement | Whole statement | Linked / tracked |
 | ---: | --- | --- | ---: |
 | 01 | [Abc Inequality Fields](statements_only/statements_only/AbcInequalityFields.lean) | Open | [4 / 6](CLAIMS.md#row-01) |
-| 02 | [Abc Inequality Rationals](statements_only/statements_only/AbcInequalityRationals.lean) | Open | [143 / 173](CLAIMS.md#row-02) |
+| 02 | [Abc Inequality Rationals](statements_only/statements_only/AbcInequalityRationals.lean) | Open | [144 / 174](CLAIMS.md#row-02) |
 | 03 | [Abc Inequality Relative](statements_only/statements_only/AbcInequalityRelative.lean) | Open | [4 / 6](CLAIMS.md#row-03) |
 | 04 | [Artin Holomorphy](statements_only/statements_only/ArtinHolomorphy.lean) | Open | [219 / 315](CLAIMS.md#row-04) |
 | 05 | [Bogomolov Miyaoka Yau](statements_only/statements_only/BogomolovMiyaokaYau.lean) | Open | [9 / 26](CLAIMS.md#row-05) |
 | 06 | [Bombieri Lang Conjecture](statements_only/statements_only/BombieriLangConjecture.lean) | Open | [1 / 1](CLAIMS.md#row-06) |
 | 07 | [Bombieri Lang Heights](statements_only/statements_only/BombieriLangHeights.lean) | Open | [1 / 1](CLAIMS.md#row-07) |
 | 08 | [Bombieri Lang Hypersurface](statements_only/statements_only/BombieriLangHypersurface.lean) | Open | [1 / 1](CLAIMS.md#row-08) |
-| 09 | [Class Groups And Fields](statements_only/statements_only/ClassGroupsAndFields.lean) | Open | [41 / 61](CLAIMS.md#row-09) |
+| 09 | [Class Groups And Fields](statements_only/statements_only/ClassGroupsAndFields.lean) | Open | [41 / 63](CLAIMS.md#row-09) |
 | 10 | [Dedekind Conjecture](statements_only/statements_only/DedekindConjecture.lean) | Open | [220 / 309](CLAIMS.md#row-10) |
 | 11 | [Effective Faltings](statements_only/statements_only/EffectiveFaltings.lean) | Open | [1 / 1](CLAIMS.md#row-11) |
 | 12 | [Effective Faltings Cosets](statements_only/statements_only/EffectiveFaltingsCosets.lean) | Open | [1 / 1](CLAIMS.md#row-12) |
@@ -53,8 +53,8 @@ Select a statement for the original Lean definition. The last column links to ma
 | 16 | [Effective Roth](statements_only/statements_only/EffectiveRoth.lean) | Open | [1 / 1](CLAIMS.md#row-16) |
 | 17 | [Effective Shafarevich](statements_only/statements_only/EffectiveShafarevich.lean) | Open | [2 / 2](CLAIMS.md#row-17) |
 | 18 | [Effective Subspace](statements_only/statements_only/EffectiveSubspace.lean) | Open | [104 / 162](CLAIMS.md#row-18) |
-| 19 | [Erdos Szemeredi](statements_only/statements_only/ErdosSzemeredi.lean) | Open | [23 / 62](CLAIMS.md#row-19) |
-| 20 | [Extended Riemann Hypothesis](statements_only/statements_only/ExtendedRiemannHypothesis.lean) | Lean with imports | [1 / 2](CLAIMS.md#row-20) |
+| 19 | [Erdos Szemeredi](statements_only/statements_only/ErdosSzemeredi.lean) | Open | [24 / 65](CLAIMS.md#row-19) |
+| 20 | [Extended Riemann Hypothesis](statements_only/statements_only/ExtendedRiemannHypothesis.lean) | Lean with imports | [2 / 2](CLAIMS.md#row-20) |
 | 21 | [Four Term Equation](statements_only/statements_only/FourTermEquation.lean) | Open | [5 / 11](CLAIMS.md#row-21) |
 | 22 | [Fueter Polya Conjecture](statements_only/statements_only/FueterPolyaConjecture.lean) | Open · conditional | — / 1 |
 | 23 | [Fueter Polya Explicit](statements_only/statements_only/FueterPolyaExplicit.lean) | Open · conditional | — / 1 |

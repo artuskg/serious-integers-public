@@ -163,6 +163,7 @@ Each entry shows its recorded status and a separate audit label. A qualified cla
 - [An integral jet subgroup with squarefree variables and a word bound of order v to the power s minus one](attacks/persistent/astra63_wall1_common_theory/CP-W1-185.md?plain=1#L1-L97) · Qualified · audit unchecked · [CLM-CP-W1-185](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-CP-W1-185%22)
 - [Congruent transport with digit coefficient independent of width at fixed input budget](attacks/persistent/astra63_wall1_common_theory/CP-W1-186.md?plain=1#L1-L189) · Qualified · audit unchecked · [CLM-CP-W1-186](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-CP-W1-186%22)
 - [Width optimization with the power two times the Witt length minus two and a matching budget obstruction](attacks/persistent/astra63_wall1_common_theory/CP-W1-188.md?plain=1#L1-L128) · Qualified · audit unchecked · [CLM-CP-W1-188](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-CP-W1-188%22)
+- [abc · one repeated-prime charge misses higher valuation layers](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L800-L800) · Qualified · audit unchecked · [CLM-W24-T44ALAYER-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T44ALAYER-001%22)
 
 ## Row 03
 
@@ -873,11 +874,13 @@ Each entry shows its recorded status and a separate audit label. A qualified cla
 - [N2 · Norm-only multivariate count fails](attacks/wave-23/astra63_w23_triage_p4.md?plain=1#L334-L336) · Refuted · audit unchecked · [CLM-W23-P4-016](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W23-P4-016%22)
 - [N3 · Cutoff-free disjunction fails](attacks/wave-23/astra63_w23_triage_p4.md?plain=1#L338-L340) · Refuted · audit unchecked · [CLM-W23-P4-017](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W23-P4-017%22)
 - [N4 · Half-degree necessity without cutoff fails](attacks/wave-23/astra63_w23_triage_p4.md?plain=1#L342-L344) · Refuted · audit unchecked · [CLM-W23-P4-018](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W23-P4-018%22)
+- [Row 19 · the last popular support need not have size at most twenty](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L797-L797) · Qualified · audit unchecked · [CLM-W24-T44U21-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T44U21-001%22)
 
 ## Row 20
 
 **[Extended Riemann Hypothesis](statements_only/statements_only/ExtendedRiemannHypothesis.lean)** · Lean with imports
 
+- [OA-34 · archive ERH](attacks/wave-20/astra63_w20_openai_lean4341_kernel_verify_0a7d702.md?plain=1#L11-L76) · Lean kernel check · audit kernel_verified · [CLM-W2-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W2-001%22)
 - [Input and dual inducing lines](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L192-L192) · Two AI families · audit independent_audit · [CLM-W2-002](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W2-002%22)
 
 ## Row 21
@@ -1455,3 +1458,6 @@ Each entry shows its recorded status and a separate audit label. A qualified cla
 
 - [CP-S-Alex · conductor and derived lengths](attacks/wave-21/astra63_w21_intake_brox_sweep2_stage2_audit.md?plain=1#L209-L221) · Two AI families · audit independent_audit · [CLM-B2-034](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-B2-034%22)
 - [Epoch 2 R1 · spectral independence on a triangle](attacks/wave-21/fable52_w21_foundational_epoch2_r1.md?plain=1#L26-L78) · Qualified · audit unchecked · [CLM-W21-E2R1-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W21-E2R1-001%22)
+- [e5r7 · rate of crossed wires in the cluster tensor is above 3/4 over every number field](attacks/wave-24/fable52_w24_track2_dreaming_e5r7.md?plain=1#L343-L461) · Two AI families · audit independent_audit · [CLM-W24-E5R7-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-E5R7-001%22)
+- [e5r7 · one-cluster exclusions on the Sylvester line, scoped by the hostile audit](attacks/wave-24/fable52_w24_track2_dreaming_e5r7.md?plain=1#L681-L731) · Qualified · audit independent_audit · [CLM-W24-E5R7-002](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-E5R7-002%22)
+- [Cubic twists · D2 fails with a post-sample choice of marks](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L795-L795) · Qualified · audit unchecked · [CLM-W24-T44D2MATE-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T44D2MATE-001%22)

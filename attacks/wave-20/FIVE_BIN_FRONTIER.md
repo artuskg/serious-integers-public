@@ -11,7 +11,7 @@ Archive SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a
 
 ## 41-Row Scoreboard
 
-86 executive cards of 974 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper closures **2** · conditional files **2** · other open files **36**.
+94 executive cards of 987 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper closures **2** · conditional files **2** · other open files **36**.
 
 Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FULL.md#row-02) [03](FIVE_BIN_FRONTIER_FULL.md#row-03) [04](FIVE_BIN_FRONTIER_FULL.md#row-04) [05](FIVE_BIN_FRONTIER_FULL.md#row-05) [06](FIVE_BIN_FRONTIER_FULL.md#row-06) [07](FIVE_BIN_FRONTIER_FULL.md#row-07) [08](FIVE_BIN_FRONTIER_FULL.md#row-08) [09](FIVE_BIN_FRONTIER_FULL.md#row-09) [10](FIVE_BIN_FRONTIER_FULL.md#row-10) [11](FIVE_BIN_FRONTIER_FULL.md#row-11) [12](FIVE_BIN_FRONTIER_FULL.md#row-12) [13](FIVE_BIN_FRONTIER_FULL.md#row-13) [14](FIVE_BIN_FRONTIER_FULL.md#row-14) [15](FIVE_BIN_FRONTIER_FULL.md#row-15) [16](FIVE_BIN_FRONTIER_FULL.md#row-16) [17](FIVE_BIN_FRONTIER_FULL.md#row-17) [18](FIVE_BIN_FRONTIER_FULL.md#row-18) [19](FIVE_BIN_FRONTIER_FULL.md#row-19) [20](FIVE_BIN_FRONTIER_FULL.md#row-20) [21](FIVE_BIN_FRONTIER_FULL.md#row-21) [22](FIVE_BIN_FRONTIER_FULL.md#row-22) [23](FIVE_BIN_FRONTIER_FULL.md#row-23) [24](FIVE_BIN_FRONTIER_FULL.md#row-24) [25](FIVE_BIN_FRONTIER_FULL.md#row-25) [26](FIVE_BIN_FRONTIER_FULL.md#row-26) [27](FIVE_BIN_FRONTIER_FULL.md#row-27) [28](FIVE_BIN_FRONTIER_FULL.md#row-28) [29](FIVE_BIN_FRONTIER_FULL.md#row-29) [30](FIVE_BIN_FRONTIER_FULL.md#row-30) [31](FIVE_BIN_FRONTIER_FULL.md#row-31) [32](FIVE_BIN_FRONTIER_FULL.md#row-32) [33](FIVE_BIN_FRONTIER_FULL.md#row-33) [34](FIVE_BIN_FRONTIER_FULL.md#row-34) [35](FIVE_BIN_FRONTIER_FULL.md#row-35) [36](FIVE_BIN_FRONTIER_FULL.md#row-36) [37](FIVE_BIN_FRONTIER_FULL.md#row-37) [38](FIVE_BIN_FRONTIER_FULL.md#row-38) [39](FIVE_BIN_FRONTIER_FULL.md#row-39) [40](FIVE_BIN_FRONTIER_FULL.md#row-40) [41](FIVE_BIN_FRONTIER_FULL.md#row-41)
 
@@ -60,6 +60,17 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-B4-019 | refuted | Sol field corrected from 11 to 101 |
 | CLM-B4-025 | refuted | HU-d refuted at ground-field degree |
 | CLM-W22B-P4-019 | qualified | Carbon Ultra A blind audit caught strict-entry typo b=2*S_5 (2*log 3 < 1 + log 6); valid at b >= 3*S_5 (Conic2.py tested 4*S_5) |
+| CLM-W24-E5R7-001 | verified_2fam | 1 lineage unchecked to SURVIVED_HOSTILE_AUDIT by isolated Astra, 2 families, Gate C/D +0 |
+| CLM-W24-T36Z-001 | verified_2fam | L1 Carbon SURVIVED_HOSTILE_AUDIT, L2 SURVIVED_SCOPED_2FAM, scope T:1-219 only |
+| CLM-W24-T37U24-001 | verified_2fam | T42-L2-Row19Thm24 SURVIVED_SCOPED_2FAM on (24), no aggregate credit |
+| CLM-W24-T38VRANK-001 | qualified | Partner-Astra@turn45 · record the proof’s stronger codimension separately from the named interface · no audit upgrade |
+| CLM-W24-T40V5-001 | verified_2fam | T43-L2-V5Projected SURVIVED_SCOPED_2FAM · paper only, exec: false · Gate C/D +0 |
+| CLM-W24-T41VM6-001 | verified_2fam | T43-L2-VM6 SURVIVED_SCOPED_2FAM · paper only, exec: false · Gate C/D +0 |
+| CLM-W24-T42VG-001 | verified_2fam | T43-L2-VMixedGram SURVIVED_SCOPED_2FAM · paper only, exec: false · Gate C/D +0 |
+| CLM-W24-T39UJ-001 | verified_2fam | T43-L2-Row19ThmJ SURVIVED_SCOPED_2FAM · paper only, exec: false · Gate C/D +0 |
+| CLM-W24-T44D2MATE-001 | qualified | decided_by: Partner-Astra@turn45 · scoped paper witness only |
+| CLM-W24-T44U21-001 | qualified | decided_by: Partner-Astra@turn45 · scoped paper witness only |
+| CLM-W24-T44ALAYER-001 | qualified | decided_by: Partner-Astra@turn45 · scoped paper witness only |
 
 ## Bin 1 · LOAD-BEARING PROVED
 
@@ -501,7 +512,7 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 #### CLM-W2-001 · OA-34 · archive ERH
 
-`[theorem | kernel_verified | universal]` · `verified_kernel` · r1 · 20
+`[theorem | kernel_verified | universal]` · `verified_kernel` · r2 · 20
 
 **Hypotheses** — Lean 4.34.1 with Tier-1 openai/math@0a7d702ba75d, including Hecke continuation, boundary nonvanishing and nonzero residue.
 
@@ -513,7 +524,7 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Keep the full dependency closure in any transfer.
 
-**Provenance / Audit** — `attacks/wave-20/FIVE_BIN_FRONTIER.md#L3-L7 @ c6bd11617979039a0f38a6efb573f5b75c33cebf` · Lean-4.34.1 · 17f07df · b005382/0751d37 · ACTIVE_ERRATA.md#L140
+**Provenance / Audit** — `attacks/wave-20/astra63_w20_openai_lean4341_kernel_verify_0a7d702.md#L11-L76 @ 17f07df362ec0455188a56923825c1190ca937fa` · Lean-4.34.1 · 17f07df · b005382/0751d37 · ACTIVE_ERRATA.md#L140
 
 #### CLM-W2-003 · R10 · signed Toeplitz without zero spacing
 
@@ -789,6 +800,54 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Provenance / Audit** — `attacks/wave-23/astra63_w23_triage_p1.md @ e9ce0397` · Astra · attacks/wave-20/ACTIVE_ERRATA.md#L399
 
+#### CLM-W24-T40V5-001 · Cubic twists · projected rational twists (5) on biased rows
+
+`[theorem | independent_audit | class]` · `verified_2fam` · r2 · general
+
+**Hypotheses** — $Q=4X^2$, $X\to\infty$, primary Eisenstein generators $1\bmod 3$, cubic symbols zero on nonunits. Fixed $b>1$, $Y=(\log X)^b$, pool candidates are all $T$ primes $1\bmod 9$ in $[Y,2Y]$. Pair characters $\chi_\lambda$ use all orientations of distinct split primes $X\le p<q<2X$. Bias means absolute candidate mean $>\eta$ for fixed $0<\eta<1$. $\alpha=1-1/b$. Polynomial scales. For nonempty $I\subset\mathcal E_\eta$ of biased rows, $N_I=|I|$, take $Z_{\lambda a}=w_\lambda\chi_\lambda(a)$ or conjugate on $0<|a|\le J$, weights supported on $I$, fixed in $a$, $|w_\lambda|\le N_I^{-1/2}$. Row-space orthogonal projection $\Pi$ of rank at most integer $R\ge1$, fixed $d\ge0$, $1\le W_0\le J$. Write $\chi_n(m)=(m/n)_3$. $J,R\le Q^M$ for fixed $M$.
+
+**Statement** — For each fixed $\epsilon>0$, $J^{-1}\|\Pi Z\|_{\rm HS}^2\le\min(2,C_{\epsilon,b,d,\eta,M} Q^\epsilon(W_0^{-1/2}+W_0^{1/2}R Q^{1-\alpha d}/(N_I J)+J^2 Q^{(3-\alpha)d}/N_I))$.
+
+**Open Gap** — Paper proof, exec: false. P40 T:1–83, estimate (5) only. No size or existence of biased rows, discrepancy endpoint or b≤2 closure. Reopen on changes to T, (2)–(4), reciprocity, fixed parameters, row bias, projection or weight hypotheses.
+
+**Scope / Witness** — A large multiplier pool alone does not supply the bias hypothesis. At d=0 there is no amplification.
+
+**Next Target** — Price the powerful part, the projection and both offsets before using (5).
+
+**Provenance / Audit** — `history/sessions-archive-20261215/official_drop_returns/stage1_forensics/stage15/partner_astra_turn40_synthesis.md#L699-L781 @ bcde9098ad9a337794799990c8acfa7a7ac1a13f` · Carbon, Fable · Carbon 4474c846671c · Fable l2_dispositions/fable52_l2_disposition_v5_projected_twists.md 6a9304d0bb92 · attacks/wave-20/ACTIVE_ERRATA.md#L790
+
+#### CLM-W24-T41VM6-001 · Cubic twists · sixth moment (M6) for sparse rational products on lattice rows
+
+`[theorem | independent_audit | class]` · `verified_2fam` · r2 · general
+
+**Hypotheses** — $X\to\infty$, $Q=4X^2$, $Y=(\log X)^b$, fixed $b>1$, $\alpha=1-1/b$, fixed $d>0$, $k=\lfloor d\log Q/\log(2Y)\rfloor$. Pool of primes $1\bmod 9$ in $[Y,2Y]$. Fix a product $b_0$ of $0\le k_0\le k$ distinct pool primes. Take any subset of products $m'$ of $k-k_0$ distinct pool primes outside $b_0$, $P'=Q^{\alpha d(1-k_0/k)}$, $|c_{m'}|\le1$, $D\ge1$, $\mu_*=(6+3\alpha)d$. Eisenstein $\chi_{m'}(h)=(h/m')_3$ with nonunit zeros and unit modulus character identically one.
+
+**Statement** — Over Eisenstein integers $h$, $\sum_{0<Nh\ll D}|\sum_{m'} c_{m'}\chi_{m'}(h)|^6\ll Q^{o(1)}(P')^3(D+Q^{\mu_*})$.
+
+**Open Gap** — Paper proof, exec: false. P41 T:68–72 only. Loss depends on b,d. No gain over termwise completion, (T), amplifier, discrepancy endpoint or b≤2 closure. Reopen for sharper loss, varying b,d, repeated or off-pool columns, arguments outside the prime-to-three column convention or uses of j, W_0, w_0 or their endpoint inequalities.
+
+**Scope / Witness** — At full deletion k0=k the empty product has P'=1. Repeated factors in the cube still require the nonunit masks.
+
+**Next Target** — Separate this lattice moment from the classical sixth power for the dense rational b=2 step.
+
+**Provenance / Audit** — `history/sessions-archive-20261215/official_drop_returns/stage1_forensics/stage15/partner_astra_turn41_synthesis.md#L448-L520 @ bcde9098ad9a337794799990c8acfa7a7ac1a13f` · Carbon, Fable · Carbon 7493dfb709f7 · Fable l2_dispositions/fable52_l2_disposition_v_m6.md 68bfe2f36413 · attacks/wave-20/ACTIVE_ERRATA.md#L791
+
+#### CLM-W24-T42VG-001 · Cubic twists · mixed Gram (G) and squared singular-value count
+
+`[theorem | independent_audit | class]` · `verified_2fam` · r2 · general
+
+**Hypotheses** — $Q=4X^2$, $X\to\infty$, primary Eisenstein generators $1\bmod 3$, cubic symbols zero on nonunits. $1\le A,B\le Q^{O(1)}$, $c\le V\le Q^{O(1)}$ for fixed $c>0$. Coprime squarefree primary pairs $a,b$ of respective norm lengths $A,B$ (rational factors allowed), rows $\chi_a\bar\chi_b$ on lattice columns of norm $\asymp V$. $P=AB$, $D=\max(1,P^2/V)$, $O$ the off-diagonal Gram under the smooth nonnegative radial disk majorant of T:7,54. Diagonal at most $C_0V$.
+
+**Statement** — $\|O\|_{\rm op}\ll Q^{o(1)}P(A+B+P^{2/3})$, $\|O\|_{\rm HS}^2\ll Q^{o(1)}PBV(D^{1/3}A+D+(DA)^{2/3})$. For $Q^\Theta\ge2C_0V$ (in particular $Q^\Theta\ge VQ^\delta$ for fixed $\delta>0$ at large $X$), at most $O(Q^{-2\Theta}\|O\|_{\rm HS}^2)$ singular values squared exceed the threshold, also after contractions, transposition or conjugation.
+
+**Open Gap** — Paper proof, exec: false. P42 T:54–75. Preserve order and dyadic tail losses. No operator gain for a bounded star, no HS gain over termwise for $V\ge P^2$ or over trivial for $V^2\le PB$. Reopen on input, (P), (S), (B), (B'), reciprocity, smoothing, domain or threshold change. No N3, rank recursion or discrepancy credit.
+
+**Scope / Witness** — At A=B=V=1 the unit row on six units has square 6 and O=0. A threshold of 1 fails.
+
+**Next Target** — Check the separate recursion with the squared threshold and the ordered A,B factor retained.
+
+**Provenance / Audit** — `history/sessions-archive-20261215/official_drop_returns/stage1_forensics/stage15/partner_astra_turn42_synthesis.md#L482-L556 @ bcde9098ad9a337794799990c8acfa7a7ac1a13f` · Carbon, Fable · Carbon 1308966ba7c3 · Fable l2_dispositions/fable52_l2_disposition_v_mixed_gram.md 8bb6e52b25d6 · attacks/wave-20/ACTIVE_ERRATA.md#L792
+
 ### O · Other archive targets
 
 #### CLM-O-001 · Cubic class groups
@@ -903,6 +962,54 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Provenance / Audit** — `attacks/wave-23/astra63_w23_triage_p4.md#L176-L287 @ e0ec15f5b1242547254c04a85e50a57a98b7a5a3` · attacks/wave-20/ACTIVE_ERRATA.md#L397
 
+#### CLM-W24-T36Z-001 · Theorem Z · shortest trace-zero vectors of cubic fields unramified outside squarefree m
+
+`[theorem | independent_audit | class]` · `verified_2fam` · r1 · 09
+
+**Hypotheses** — Squarefree integer $m\ge1$. $Z_3(m)$ is the union, over the cubic subfields $K$ of a fixed algebraic closure of $\mathbb Q$ unramified at every finite prime not dividing $m$, of the nonzero shortest vectors of the trace-zero sublattice of $O_K$ under the sum of squared moduli at all embeddings.
+
+**Statement** — $|Z_3(m)|\le 4096\cdot2^{8L_0}m^{23/72}$ with $L_0=2^{1000000}$.
+
+**Open Gap** — Paper proof, exec: false. Covers P36 T:1-219 only. No 7/22, no downstream, no Gate C/D credit. The internal bound (W) at T:200-205 is not released separately.
+
+**Scope / Witness** — Cap 27 is the minus part; the full group at $\mathbb Q(\sqrt{-3})$, m=6, is 81 and unused.
+
+**Next Target** — Reopen on any edit to T:1-219, a counterexample or use beyond scope.
+
+**Provenance / Audit** — `history/sessions-archive-20261215/official_drop_returns/stage1_forensics/stage15/t36_theorem_z_frozen_packet.txt#L45-L263 @ 469761f7e6db6c256c54a8c77550e3c95bccdc36` · Astra, Carbon · Carbon 5d42d4d0 P36 T:1-219 · l2_dispositions/fable52_l2_disposition_theorem_z.md 80e2ea32 · attacks/wave-20/ACTIVE_ERRATA.md#L768
+
+#### CLM-W24-T37U24-001 · Row 19 · rare large-prime valuation tails on injective affine cubes (24)
+
+`[theorem | independent_audit | class]` · `verified_2fam` · r1 · 19
+
+**Hypotheses** — $d,n\in\mathbb N$, $m=n+1$, number field $[F:\mathbb Q]\le d$, $r\ge1$, $2^r\ge T_9(10^9m^2+d)$ where $T_0(t)=t$, $T_{j+1}(t)=2^{T_j(t)}$. $X=z+\sum_{i=1}^r u_i e_i$ injective, nonzero on the uniform bit cube, $A=B$ its full image, $S_i=(-1)^{e_i}$. Put $\rho=(128m)^{-256m}$. For each finite place with value group $\mathbb Z$ over $P>2/\rho$, let $Z_v=v(X)-\min_A v$, $c_v=\max(\{j\ge1:\Pr(Z_v\ge j)>\rho\}\cup\{0\})$ and $R=((Z_v-c_v)_+)_v$.
+
+**Statement** — In bits $H(S\mid R)<(2/5+3/(8192m))r$ and $H(R)>(3/5-3/(8192m))r$.
+
+**Open Gap** — Paper proof, exec: false. P37 T:1-104 only. Tower endpoint witness UNEXECUTED_WITNESS. Lean cutoff alignment, product recovery, comparison edges and aggregate ThreeSets remain outside scope.
+
+**Scope / Witness** — At equality in the tower assumption the theorem still applies. With d=0 there is no field. Tails alone do not encode the truncated levels.
+
+**Next Target** — Within the n=2 cube restriction, pay the remaining product loss for arbitrary last supports of size twenty.
+
+**Provenance / Audit** — `history/sessions-archive-20261215/official_drop_returns/stage1_forensics/stage15/partner_astra_turn37_synthesis.md#L267-L370 @ fbde37549766af34e8b6d1da02bdd5b3957edbb2` · Astra, Carbon · Carbon f0f7487d6100 · l2_dispositions/fable52_l2_disposition_row19_thm24.md 1678b1f4 · attacks/wave-20/ACTIVE_ERRATA.md#L769
+
+#### CLM-W24-T39UJ-001 · Row 19 · conditional row entropy (J) under fixed bit assignments and last supports of size at most six
+
+`[theorem | independent_audit | class]` · `verified_2fam` · r1 · 19
+
+**Hypotheses** — $[F:\mathbb Q]\le d$, $2^r=N\ge T_9(9\cdot10^9+d)$, $T_0(t)=t$, $T_{j+1}(t)=2^{T_j(t)}$. $x=z+\sum u_i e_i$ injective from the bit cube to $F^\times$, $A=B=\mathrm{im}(x)$, $\emptyset\ne C\subset F^\times$, $|C|\le N$. Under the original fair law put $\rho=384^{-768}$. At each integer valuation over $P>2/\rho$, $\nu_v=\min_A v$, $Z_v=v(x)-\nu_v$, $c_v=\max(\{j\ge1:\Pr(Z_v\ge j)>\rho\}\cup\{0\})$. For $c_v>0$, $\#\{i:v(u_i)-\nu_v<c_v\}\le6$, overlaps allowed. Label $Z$ includes all $(Z_v-c_v)_+$, all valuations over $P\le2/\rho$, and for each embedding $\sigma$ the integer $b=\lfloor\log_2|\sigma x|\rfloor$ and half-open side-$1/2$ grid square of $[-2,2)^2$ containing $\sigma x/2^b$.
+
+**Statement** — For every deterministic coordinate subset $U_*$ and every fixed assignment on it, the remaining bits independent and fair, $H(e\mid Z,e_{U_*})\le0.290r+r/24576$ bits in that law.
+
+**Open Gap** — Paper proof, exec: false. P39 T:1–179 only. (H) is separate and unused for (J). No adaptive prefix, product or aggregate ThreeSets credit. Reopen on label, support, law, cutoff, table or constant change.
+
+**Scope / Witness** — The tight six-class cell has about 0.0000251 slack. Substituting seven or choosing the fixed coordinates from the row lacks this certificate.
+
+**Next Target** — Prove an entropy budget for broad last supports under the actual product decoder.
+
+**Provenance / Audit** — `history/sessions-archive-20261215/official_drop_returns/stage1_forensics/stage15/partner_astra_turn39_synthesis.md#L317-L495 @ fbde37549766af34e8b6d1da02bdd5b3957edbb2` · Carbon, Fable · Carbon 401036ee17eb · Fable l2_dispositions/fable52_l2_disposition_u_thm_j.md d80b5631a7e0 · attacks/wave-20/ACTIVE_ERRATA.md#L789
+
 ### cross-wall · Shared structures
 
 #### CLM-X-001 · C1 · Klein–Kummer orientation class
@@ -1012,6 +1119,22 @@ $$
 **Next Target** — Keep detached hashes and independent mathematics separate.
 
 **Provenance / Audit** — `attacks/wave-23/astra63_w23_triage_p1.md @ e9ce0397` · Astra · attacks/wave-20/ACTIVE_ERRATA.md#L399
+
+#### CLM-W24-E5R7-001 · e5r7 · rate of crossed wires in the cluster tensor is above 3/4 over every number field
+
+`[theorem | independent_audit | universal]` · `verified_2fam` · r1 · general
+
+**Hypotheses** — Conventions of e5r7:9-15. $\mathrm{Cl}^{\otimes n}=\sum_{x,y}(-1)^{x\cdot y}e_xe_ye_xe_y$, single block $I_A^{ac}\otimes I_B^{bd}$, degeneration by Laurent polynomial maps, $R=\sup_n\frac1{2n}\log_2(AB)$, cold price $H$ over a number field $K$. Positive unassisted blocks.
+
+**Statement** — For every number field K, R >= log2(70)/8 > 0.7661 via M 1.25, 1.28 and 1.29. Over K containing i there is a 10 by 7 degeneration at four copies. For every cold price over K, H(Cl) >= 5 ln(70)/4. M 1.16 and 1.18 survive for positive unassisted blocks. The first three maxima are 2, 6, 20.
+
+**Open Gap** — Paper audit, no Lean, no existence proof for ColdPrice. Open: the value of R in [0.7661, 1]; a 10 by 7 over Q or a 9 by 8 over any number field at four copies; the six-copy optimum. The price bound 7.7184 ln 2 of e5r6 is NOT improved by this block. A Lean lift needs price monotonicity (mono_kernel) besides val_tmul and val_eq_bot.
+
+**Scope / Witness** — Exact member u=4/7, v=3/5 over Q(i): seventy jet equations, rank 16, all weights nonzero. Fixed-copy claims over K without i do not follow: the descent costs four copies once.
+
+**Next Target** — Separate exact fixed-copy rational realizability from the established asymptotic descent.
+
+**Provenance / Audit** — `attacks/wave-24/fable52_w24_track2_dreaming_e5r7.md#L343-L461 @ 75fb26c683fbb83232bc9718b2caf99225b03fc8` · Fable, Astra · restricted-archive/20261216/e5r7_sealed/astra63_e5r7_hostile_audit.md bd0e81b3 · attacks/wave-20/ACTIVE_ERRATA.md#L767
 
 ## Bin 2 · CONDITIONAL / PARTIAL / NUMERIC
 
@@ -1250,6 +1373,22 @@ $$
 **Next Target** — Check the three premises on a common resolved model before all-field export.
 
 **Provenance / Audit** — `attacks/wave-21/astra63_w21_s25_s30_6x56pro_hostile_triage.md#L164-L214 @ d1db534bd447b71e5a76497e77aba22b90537bdd` · Astra, Carbon · carbon_s26s29_warmr2_2fam:233373f2 · ACTIVE_ERRATA.md#L204
+
+#### CLM-W24-T37Z09-001 · Theorem Z consumer · degree three, g at most 2 slice of UnramifiedOutsideWith
+
+`[implication | unchecked | class]` · `qualified` · r1 · 09
+
+**Hypotheses** — Exactly the statement of CLM-W24-T36Z-001, with $m>0$ replaced by its radical. Predicate G:104-106 and tower G:129 of ClassGroupsAndFields.lean.
+
+**Statement** — The count of embedded cubic fields is at most $4096\cdot2^{8L_0}m^{23/72}$, and since $23/72<1/3\le1/(g+1)$ for $g=0,1,2$ this reaches the degree-three, $g\le2$ slice of UnramifiedOutsideWith with the five-exponential constant.
+
+**Open Gap** — One lineage, unchecked. No $g=3$ bound, other degrees, full five/six conjunction, Malle estimate or class-group torsion statement follows.
+
+**Scope / Witness** — No division by the number of conjugates is allowed: each shortest vector determines its embedded field.
+
+**Next Target** — One cross-family check of T37:17-19 against G:104-106 and G:129, then a frozen consumer adapter.
+
+**Provenance / Audit** — `history/sessions-archive-20261215/official_drop_returns/stage1_forensics/stage15/partner_astra_turn37_synthesis.md#L17-L19 @ fbde37549766af34e8b6d1da02bdd5b3957edbb2` · Astra · attacks/wave-20/ACTIVE_ERRATA.md#L768
 
 ### cross-wall · Shared structures
 
@@ -1511,7 +1650,7 @@ completion_record:
   audit_needed: "Compare formulae and scope against pinned proofs and active errata."
   next_attack: "Test the signed Toeplitz upper estimate on the matched packets."
   deliverables_sha256:
-    report: "attacks/wave-20/claims.jsonl 4d3741259f4bc8c56ee33c49bc807a5668945b42b18a199a0f12c15b4cb5c06f"
-    verifier: "tools/claims.py 527f2ca0e29a7dcd3a51066cbb8000ceeb3e3392f67a6d3589d6282781952825"
-    inbox: "attacks/wave-20/ACTIVE_ERRATA.md 5590740f2db20abbe7b849678fd679ef55c0aae64411417bd06669ab1c993791"
+    report: "attacks/wave-20/claims.jsonl deb20b0d752194fa3862ab927ab40f61fcdac09d7a35907707c3fc5c0eb2bb80"
+    verifier: "tools/claims.py 67c494eeda41b2a98242c09134cf5bab1071b48546d4ea21c656c263b5caca69"
+    inbox: "attacks/wave-20/ACTIVE_ERRATA.md 846d596cad7f0948369aaa07972972f29467a782678eed140c0d1f1f866d2341"
 ```
