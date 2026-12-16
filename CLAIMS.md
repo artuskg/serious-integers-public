@@ -491,6 +491,7 @@ Each entry shows its recorded status and a separate audit label. A qualified cla
 - [Absolute automorphism and exact index loci](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L929-L930) · Lean kernel check · audit kernel_verified · [CLM-W24-T52INDEX-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T52INDEX-001%22)
 - [Cubic support from a triple diagonal](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L930-L930) · Three AI families · audit independent_audit · [CLM-W24-T52GRID-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T52GRID-001%22)
 - [Restricted occupied cubic strata](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L954-L954) · Qualified · audit unchecked · [CLM-W24-T53STRATA-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T53STRATA-001%22)
+- [Cubic fields with one suitably supported short index](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L967-L967) · Qualified · audit unchecked · [CLM-W24-T54PRICE-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T54PRICE-001%22)
 
 ## Row 10
 
@@ -901,6 +902,8 @@ Each entry shows its recorded status and a separate audit label. A qualified cla
 - [Fixed-target necessity fails in the trimmed product decoder](attacks/lean_direct/Row19_GM_CellDecoder.lean#L188-L195) · Qualified · audit unchecked · [CLM-W24-T51CF-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T51CF-001%22)
 - [Trimmed supply as a single common subset optimization](attacks/lean_direct/Row19_GM_CellDecoder.lean#L188-L195) · Qualified · audit unchecked · [CLM-W24-T51TRIM-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T51TRIM-001%22)
 - [One posterior and joint mistakes under failed sums](attacks/lean_direct/Row19_GM_CellDecoder.lean#L188-L195) · Qualified · audit unchecked · [CLM-W24-T53POST-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T53POST-001%22)
+- [Five-block scalar certificate · 86 directed digits](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L973-L973) · Qualified · audit unchecked · [CLM-W24-T54DIGITS-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T54DIGITS-001%22)
+- [One-sided Weil height and product residues](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L968-L968) · Qualified · audit unchecked · [CLM-W24-T54WEIL-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T54WEIL-001%22)
 
 ## Row 20
 
@@ -1223,6 +1226,7 @@ Each entry shows its recorded status and a separate audit label. A qualified cla
 - [Bad levels from a uniform residue count](attacks/lean_direct/DirectArrow_Tier1_PolynomialValues_Row27_v2.lean#L2033-L2045) · Qualified · audit unchecked · [CLM-W24-T52BAD-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T52BAD-001%22)
 - [Translated integral witnesses for good residues](attacks/lean_direct/DirectArrow_Tier1_PolynomialValues_Row27_v2.lean#L2037-L2045) · Qualified · audit unchecked · [CLM-W24-T53SLICE-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T53SLICE-001%22)
 - [Fixed curves and real area under Capture](attacks/lean_direct/DirectArrow_Tier1_PolynomialValues_Row27_v2.lean#L2127-L2166) · Qualified · audit unchecked · [CLM-W24-T53CAP-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T53CAP-001%22)
+- [Arc descent and the exact savings residual](attacks/lean_direct/DirectArrow_Tier1_PolynomialValues_Row27_v2.lean#L2037-L2045) · Qualified · audit unchecked · [CLM-W24-T54PLANE-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T54PLANE-001%22)
 
 ## Row 28
 
@@ -1311,6 +1315,7 @@ Each entry shows its recorded status and a separate audit label. A qualified cla
 - [Coach 06 §1.11 · Row 31 · Computable moving zero-fibre reduction for initial chart cover](attacks/coach_reviews/review_06_gpt_20261214.md?plain=1#L317-L341) · Two AI families · audit independent_audit · [CLM-COACH06-011](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-COACH06-011%22)
 - [Row 31 · persistent last-hit obligation](attacks/lean_direct/DirectArrow_Tier1_SkolemPositivity_Row31_Charts.lean#L19-L22) · Qualified · audit unchecked · [CLM-W24-T51R31-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T51R31-001%22)
 - [One primitive recursive cutoff on two recurrence classes](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L921-L921) · Qualified · audit unchecked · [CLM-W24-T52LAST-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T52LAST-001%22)
+- [One primitive recursive last-hit supplier on four coded classes](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L951-L951) · Qualified · audit unchecked · [CLM-W24-T54LAST-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T54LAST-001%22)
 
 ## Row 32
 
@@ -1530,3 +1535,5 @@ Each entry shows its recorded status and a separate audit label. A qualified cla
 - [Quadratic coefficient projection after powering](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L949-L949) · Lean kernel check · audit kernel_verified · [CLM-W24-T53PAID-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T53PAID-001%22)
 - [Masked cubic moment on Eisenstein lattice disks](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L956-L956) · Three AI families · audit independent_audit · [CLM-W24-T53TRNS-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T53TRNS-001%22)
 - [Signed mixed sums at phase zero](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L957-L957) · Qualified · audit unchecked · [CLM-W24-T53CANCEL-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T53CANCEL-001%22)
+- [Oriented cubic transforms, exact row mass and short-cube rank](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L840-L840) · Qualified · audit unchecked · [CLM-W24-T54GRAM-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T54GRAM-001%22)
+- [Eisenstein disk transport with product multiplicities](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L970-L970) · Qualified · audit unchecked · [CLM-W24-T54DISK-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T54DISK-001%22)
