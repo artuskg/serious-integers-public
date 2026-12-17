@@ -12,6 +12,12 @@ There are two Lean source collections with complete local imports and two source
 
 ## Additional paper proofs
 
+[Cubic characters and companion proofs](character_review.md) gives the scope of the
+paper checks on [ordinary cubic two-torsion](fields/cubic_characters.md),
+[the moving graph](skolem/moving_graph.md), [quadratic inverse pairs](fields/selected_pairs.md)
+and [signed rational populations](fields/signed_populations.md). The two torsion
+applications share a grid constant whose price remains open.
+
 [Distinct polynomial values on the integer plane](values/Count.md) proves a conditional power saving via one simultaneous Jacobian comparison. [Compulsory grid factors and weighted quadratic covers](fields/grid_price.md) separates a degree obstruction from an upper bound on actual classes. The [independent review](comparison_review.md) records the hypotheses and the boundary between paper verification and finite arithmetic.
 
 [Quadratic torsion, support and collisions](fields/quadratic_and_support.md) gives the conditional estimates and exact collision identities. [Independent findings and finite controls](fields/quadratic_review.md) give the three-family scope of V, Y and B1, and the two-family scope of 1+240b₃ and the elementary abelian quotient law. The independent 364(1+b₄) comparison uses a different grid. Both numerical prices remain open.
