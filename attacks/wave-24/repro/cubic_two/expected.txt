@@ -1,0 +1,26 @@
+$ python3 -B check.py
+stdout:
+halving, duplication, sum and product identities PASS
+primitive tuples by type [271, 19, 1, 28, 3] imprimitive (2,2,2) fails m=3
+conic ordered pairs 66628 equal slopes squared excluded 6428
+dyadic cases 5376 without mod-four control unit slope possible
+resultants 9 PASS angle margin at cutoff 403383000475/50331648 increment 47/1572864
+sphere entropy (290136956189/1000000000000,290136956190/1000000000000) eigenvalue squared margin 402203502183981209/119749878819186146279424
+ratio < 65536 join 17592186044416 PASS
+H (401413546085/1000000000000,401413546086/1000000000000) comparison (278433742656/1000000000000,278433742657/1000000000000)
+dyadic copies 1 target 137/500 slope 2294136875/8373141504 pre-division slack 12987137/1474560000000
+post-division slack 12987137/1046642688000 PASS
+stderr:
+exit: 0
+$ python3 -B check.py double
+stdout:
+dyadic copies 2 target 137/500 slope 2621816875/8373141504 pre-division slack -40947012863/1474560000000
+stderr:
+nonpositive exponent margin
+exit: 1
+$ python3 -B check.py shave
+stdout:
+dyadic copies 1 target 27398759/100000000 slope 2294136875/8373141504 pre-division slack -5308619/4608000000000000
+stderr:
+nonpositive exponent margin
+exit: 1

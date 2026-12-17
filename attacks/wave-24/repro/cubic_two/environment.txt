@@ -1,0 +1,29 @@
+Reproduction
+
+CPython 3.10 or newer, standard library only. Tested on CPython 3.15.3,
+Darwin arm64. No network, data downloads, random seeds or package installs.
+Run in the directory containing this file. The SHA-256 list covers the
+other public files. Use shasum -a 256 -c SHA256SUMS or sha256sum -c SHA256SUMS.
+
+python3 -B check.py
+python3 -B check_edges.py
+python3 -B check.py double
+python3 -B check.py shave
+
+The first two commands should return 0 with empty stderr. The last two
+must each return 1 and report "nonpositive exponent margin" on stderr.
+Run them separately if the shell stops on nonzero exits. expected.txt
+records the three check.py runs and edges.expected.txt the second script.
+Each transcript uses stdout and stderr headings, LF line endings and the
+exact exit code. The headings are supplied by the capture routine.
+
+Inputs are constants embedded in the two scripts. check.py includes the five
+component types with half-valuations 0 through 9, all scaled conics for
+p in 3,5,7,11, and small dyadic inputs m in 0..6, t in 0..5. It uses
+three Sylvester matrices at three scales, the dimension and shell endpoints,
+the power comparison and rational log bounds. double charges two copies of
+the leading dyadic cost. shave changes only the target to 27398759/100000000.
+check_edges.py imports check.py and exercises the field, reduction, distance
+and dimension examples in review.md, including poles with k in 1..7.
+No check relies on a floating-point comparison or external algebra package.
+The universal estimates are proved in manuscript.md.

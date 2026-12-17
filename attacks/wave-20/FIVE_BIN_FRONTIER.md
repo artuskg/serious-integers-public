@@ -11,7 +11,7 @@ Archive SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a
 
 ## 41-Row Scoreboard
 
-102 executive cards of 1103 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
+107 executive cards of 1107 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
 
 Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FULL.md#row-02) [03](FIVE_BIN_FRONTIER_FULL.md#row-03) [04](FIVE_BIN_FRONTIER_FULL.md#row-04) [05](FIVE_BIN_FRONTIER_FULL.md#row-05) [06](FIVE_BIN_FRONTIER_FULL.md#row-06) [07](FIVE_BIN_FRONTIER_FULL.md#row-07) [08](FIVE_BIN_FRONTIER_FULL.md#row-08) [09](FIVE_BIN_FRONTIER_FULL.md#row-09) [10](FIVE_BIN_FRONTIER_FULL.md#row-10) [11](FIVE_BIN_FRONTIER_FULL.md#row-11) [12](FIVE_BIN_FRONTIER_FULL.md#row-12) [13](FIVE_BIN_FRONTIER_FULL.md#row-13) [14](FIVE_BIN_FRONTIER_FULL.md#row-14) [15](FIVE_BIN_FRONTIER_FULL.md#row-15) [16](FIVE_BIN_FRONTIER_FULL.md#row-16) [17](FIVE_BIN_FRONTIER_FULL.md#row-17) [18](FIVE_BIN_FRONTIER_FULL.md#row-18) [19](FIVE_BIN_FRONTIER_FULL.md#row-19) [20](FIVE_BIN_FRONTIER_FULL.md#row-20) [21](FIVE_BIN_FRONTIER_FULL.md#row-21) [22](FIVE_BIN_FRONTIER_FULL.md#row-22) [23](FIVE_BIN_FRONTIER_FULL.md#row-23) [24](FIVE_BIN_FRONTIER_FULL.md#row-24) [25](FIVE_BIN_FRONTIER_FULL.md#row-25) [26](FIVE_BIN_FRONTIER_FULL.md#row-26) [27](FIVE_BIN_FRONTIER_FULL.md#row-27) [28](FIVE_BIN_FRONTIER_FULL.md#row-28) [29](FIVE_BIN_FRONTIER_FULL.md#row-29) [30](FIVE_BIN_FRONTIER_FULL.md#row-30) [31](FIVE_BIN_FRONTIER_FULL.md#row-31) [32](FIVE_BIN_FRONTIER_FULL.md#row-32) [33](FIVE_BIN_FRONTIER_FULL.md#row-33) [34](FIVE_BIN_FRONTIER_FULL.md#row-34) [35](FIVE_BIN_FRONTIER_FULL.md#row-35) [36](FIVE_BIN_FRONTIER_FULL.md#row-36) [37](FIVE_BIN_FRONTIER_FULL.md#row-37) [38](FIVE_BIN_FRONTIER_FULL.md#row-38) [39](FIVE_BIN_FRONTIER_FULL.md#row-39) [40](FIVE_BIN_FRONTIER_FULL.md#row-40) [41](FIVE_BIN_FRONTIER_FULL.md#row-41)
 
@@ -121,7 +121,7 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-T50USIGNED-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E911 without promotion |
 | CLM-W24-T49ALIGN-001 | qualified | decided_by: Partner-Astra@turn52 · E940–944. Promote T-I on the D2 endpoint. Retain T-II/III/IV here as qualified, without extending admissions. |
 | CLM-W24-T48C3-001 | verified_2fam | decided_by: Partner-Astra@turn57 · endpoint aliases only · evidence unchanged |
-| CLM-W24-T48Q2-001 | verified_2fam | decided_by: Partner-Astra@turn57 · endpoint aliases only · evidence unchanged |
+| CLM-W24-T48Q2-001 | verified_3fam | decided_by: Partner-Astra@turn58b · E1084 · revised M1–277 only, prior comparison remains qualified |
 | CLM-W24-T51CF-001 | qualified | decided_by: Partner-Astra@turn51 · scoped finding at E926, no promotion |
 | CLM-W24-T51TRIM-001 | qualified | decided_by: Partner-Astra@turn51 · scoped finding at E927, no promotion |
 | CLM-W24-T51R31-001 | qualified | decided_by: Partner-Astra@turn56 · E1046 · residual scope only |
@@ -174,12 +174,12 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-T55MARK-001 | qualified | decided_by: Partner-Astra@turn56 · E1060 · residual scope only |
 | CLM-W24-T55FIBRE-001 | qualified | decided_by: Partner-Astra@turn56 · E1062 · residual scope only |
 | CLM-W24-T56SPLIT-001 | verified_kernel | decided_by: Partner-Astra@turn57 · endpoint aliases only · evidence unchanged |
-| CLM-W24-T56COVER-001 | qualified | decided_by: Partner-Astra@turn56 · E1038 · scoped to the stated hypotheses |
-| CLM-W24-T56CUSP-001 | qualified | decided_by: Partner-Astra@turn56 · E1040 · scoped to the stated hypotheses |
-| CLM-W24-T56ROOT-001 | qualified | decided_by: Partner-Astra@turn56 · E1045 · scoped to the stated hypotheses |
-| CLM-W24-T56TURN-001 | qualified | decided_by: Partner-Astra@turn56 · E1046 · scoped to the stated hypotheses |
-| CLM-W24-T56FOUR-001 | qualified | decided_by: Partner-Astra@turn56 · E1042 · scoped to the stated hypotheses |
-| CLM-W24-T56SHIFT-001 | qualified | decided_by: Partner-Astra@turn56 · E1043 · scoped to the stated hypotheses |
+| CLM-W24-T56COVER-001 | qualified | decided_by: Partner-Astra@turn58 · E1073 · scoped to the displayed proposition |
+| CLM-W24-T56CUSP-001 | qualified | decided_by: Partner-Astra@turn58 · E1073 · scoped to the displayed proposition |
+| CLM-W24-T56ROOT-001 | qualified | decided_by: Partner-Astra@turn58 · E1074 · scoped to the displayed proposition |
+| CLM-W24-T56TURN-001 | qualified | decided_by: Partner-Astra@turn58 · E1074 · scoped to the displayed proposition |
+| CLM-W24-T56FOUR-001 | verified_3fam | decided_by: Partner-Astra@turn58 · E1071 · scoped to the displayed proposition |
+| CLM-W24-T56SHIFT-001 | qualified | decided_by: Partner-Astra@turn58 · E1072 · scoped to the displayed proposition |
 | CLM-W24-T56POIS-001 | qualified | decided_by: Partner-Astra@turn56 · E1047 · scoped to the stated hypotheses |
 | CLM-W24-T56PROJ-001 | qualified | decided_by: Partner-Astra@turn56 · E1048 · scoped to the stated hypotheses |
 | CLM-W24-E5R11GAP-001 | verified_2fam | decided_by: Partner-Astra@turn57 · endpoint aliases only · evidence unchanged |
@@ -189,6 +189,10 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-E5R11PACK-001 | verified_2fam | decided_by: Partner-Astra@turn57 · endpoint aliases only · evidence unchanged |
 | CLM-W24-T56HAT-001 | qualified | decided_by: Partner-Astra@turn56 · E1060 · scoped to the stated hypotheses |
 | CLM-W24-T56TRIM-001 | qualified | decided_by: Partner-Astra@turn56 · E1062 · scoped to the stated hypotheses |
+| CLM-W24-T58GRAPH-001 | qualified | decided_by: Partner-Astra@turn58 · E1075 · scoped to the displayed proposition |
+| CLM-W24-T58PROVIDER-001 | qualified | decided_by: Partner-Astra@turn58 · E1076 · scoped to the displayed proposition |
+| CLM-W24-T58SIEVE-001 | qualified | decided_by: Partner-Astra@turn58b · E1086 · replay and qualified specification review, no promotion |
+| CLM-W24-T58GRID-001 | qualified | decided_by: Partner-Astra@turn58 · E1080 · scoped to the displayed proposition |
 
 ## Bin 1 · LOAD-BEARING PROVED
 
@@ -1636,6 +1640,86 @@ $$
 
 **Provenance / Audit** — `attacks/lean_direct/DirectArrow_Tier1_PolynomialValues_Row27_v2.lean#L2037-L2045 @ 872c6d5e8e61cb495710ce037c15ab074106a6d5` · Astra, Opus · Pinned predecessor or target only. New source and evidence · astra63_t54_r27_capture_lean.md f9df90ebcf5041ac0a58288cc30d126b4bf1d50bf4cc80ca6fd5bdfbc502fd35 · R27.lean 109a7474d16560633fdfca78478f8d4bd2771edc6645f31b35064eea45106b75 · replay.stdout 6bc19463aede89c4035b5c250877ff563ad717b239287db110e0bb42005c2c42 · opus55_spec_alignment_pass.md f6c9ca1ba2b3af3f6f8f9c8c2ce1c8f11e91f81ee8d1d1bcd618c908d676e253 · Coordinator fresh replay and independent spec alignment. · Scope update Split55.lean 191152d0a9f3038a8ac2f26e0c4e05c8dd213c1b6163ded8fccac0e47d332a30 · replay.stdout 2b2013139e1be713311eb6eeb340abb3cc86807911d750b9a6b280f3e3b7d882 · opus55_spec_alignment_pass.md 177fed4821bb160a7731f0878c1996e47291c82776128ee6d12870101005c150 · attacks/wave-20/ACTIVE_ERRATA.md#L1018
 
+#### CLM-W24-T56COVER-001 · Row 27 common surface and the post-Capture cut
+
+`[implication | unchecked | class]` · `qualified` · r2 · 27
+
+**Hypotheses** — Assume Seat56.SurfaceInput and Seat54.ResolvePlane. The sector application takes Capture, s<t, degree >2, integral values on the full lattice, no global lower bound, no single parameter on the cone and ArcPair.
+
+**Statement** — Seat56.directCover and repairedCover yield CoverArithmetic. The direct route takes powers 2j+1 and 2j+2 at a single shift after reinserting the fixed equation.
+
+**Open Gap** — QUALIFIED after fresh kernel replay. Five base sources and named axiom policy absent from spec review. The missing inputs are a single surface with compatible sections, counting model and integral chart.
+
+**Scope / Witness** — A proper fixed curve can meet every index without the arc guards. Composite e=6 allows T³ even when 2<e.
+
+**Next Target** — Prove the model and reduction at good places before any exceptional choice.
+
+**Provenance / Audit** — `attacks/wave-24/repro/values/R27Cover56.lean#L283-L770 @ 6335e79b538ac069330f5e2f7be495ba51472a62` · Astra · lean_r27_cover56_coord_replay/replay.stdout e51b5654a76795916093c02afc4d0b5c07c77c2af0a794b3f1063706a0b9e8ef · lean_r27_cover56_coord_replay/opus55_spec_alignment_qualified.md 637a235e1ded96714e960b8ec0d4073657c05d82f70ce2045689d0c5400e9b51 · attacks/wave-20/ACTIVE_ERRATA.md#L1073
+
+#### CLM-W24-T56CUSP-001 · Double cusp saving for distinct values
+
+`[theorem | unchecked | instance]` · `qualified` · r2 · 27
+
+**Hypotheses** — On the entire integer lattice take f=(x²−y³)²+y. Real N≥8^64.
+
+**Statement** — Global nonnegativity and at most 20·2^56 N^(7/8) distinct represented rational values of absolute value at most N in any finite set. Hence Seat54.Saving for this polynomial.
+
+**Open Gap** — QUALIFIED after fresh kernel replay. Five base sources and named axiom policy absent from spec review. The general pencil and area comparison are open.
+
+**Scope / Witness** — Counting lattice points with multiplicity is a different assertion. The mesh bound needs strict inequalities.
+
+**Next Target** — Derive the area bound and weight extraction on repeated quadratic branches.
+
+**Provenance / Audit** — `attacks/wave-24/repro/values/R27Cusp56.lean#L947-L986 @ 6335e79b538ac069330f5e2f7be495ba51472a62` · Astra · lean_r27_cusp56_coord_replay/replay.stdout b25e1bf292fd5936d18b27ebbaf81d6d50fb028210ed6dffed41975bd5a491f2 · lean_r27_cusp56_coord_replay/opus55_spec_alignment_qualified.md 0d7e4852c9be2bebaef6cee731c2a0c480d5fbb43165d32fc087aed6b6fc2e9a · attacks/wave-20/ACTIVE_ERRATA.md#L1073
+
+#### CLM-W24-T56ROOT-001 · Computable tickets and all-live initial coverage
+
+`[theorem | unchecked | universal]` · `qualified` · r2 · 31
+
+**Hypotheses** — Use the unchanged list codes, live, scale, floorCost and exact test.
+
+**Statement** — R31Expand56.uniform gives computable obtainTicket and roots, none off live. The selected live ticket represents a unique ordered triple. Each live test hit above floorCost at scale hits a valid root at the original m.
+
+**Open Gap** — QUALIFIED after fresh kernel replay. Prepared state decoding and the external solver identification are outside this check. Computable tickets alone do not prepare reachable answers.
+
+**Scope / Witness** — Uniqueness of the chosen representation does not imply uniqueness of every certificate.
+
+**Next Target** — Supply a uniform geometric service for the normalized program.
+
+**Provenance / Audit** — `attacks/wave-24/repro/skolem/R31Expand56.lean#L570-L585 @ 6335e79b538ac069330f5e2f7be495ba51472a62` · Astra · lean_r31_expand56_coord_replay/replay.stdout ef4bcc48f39ec7446908641d6a8bcf2c75245dfc2f6f71712237376981bc2b32 · lean_r31_expand56_coord_replay/opus55_spec_alignment_qualified.md 3bea665da5f4293e48ab7ab62376c0f4d50d589189db13c959b9ed82ac7b90ee · attacks/wave-20/ACTIVE_ERRATA.md#L1074
+
+#### CLM-W24-T56TURN-001 · Arithmetic descent on prepared replies
+
+`[implication | unchecked | class]` · `qualified` · r2 · 31
+
+**Hypotheses** — A detected subgroup, translated support and Euler axis, distinct active bases, valid formal coefficient, prices for roots, local shift and LocalBill for all good specializations.
+
+**Statement** — Ready.expand_partrec and Ready.turn give computable postprocessing on prepared codes, a strict drop on every child and hit coverage above the inclusive threshold.
+
+**Open Gap** — QUALIFIED after fresh kernel replay. Prepared state decoding and the external solver identification are outside this check. Preparation still needs semantic geometry for every reachable request.
+
+**Scope / Witness** — At equality a strict charge bound cannot justify an inclusive walk. Face support can grow when the place set shrinks.
+
+**Next Target** — Carry charge+1, both children and the original hit index through the actual walk.
+
+**Provenance / Audit** — `attacks/wave-24/repro/skolem/R31Expand56.lean#L788-L1180 @ 6335e79b538ac069330f5e2f7be495ba51472a62` · Astra · lean_r31_expand56_coord_replay/replay.stdout ef4bcc48f39ec7446908641d6a8bcf2c75245dfc2f6f71712237376981bc2b32 · lean_r31_expand56_coord_replay/opus55_spec_alignment_qualified.md 3bea665da5f4293e48ab7ab62376c0f4d50d589189db13c959b9ed82ac7b90ee · attacks/wave-20/ACTIVE_ERRATA.md#L1074
+
+#### CLM-W24-T58SIEVE-001 · Row 27 conjugate norm sieve
+
+`[theorem | unchecked | class]` · `qualified` · r2 · 27
+
+**Hypotheses** — Squarefree integer d≠1. Rational β,c with c≠0 and any rational binary polynomials U,V. Take f=β+c(U²−dV²).
+
+**Statement** — The conjugate theorem gives Row27.ParityLevels f and LandauFew f, and rules out Row27.ArcPair s t (Row27.liftRat f) for all real s,t without Capture.
+
+**Open Gap** — QUALIFIED after fresh Lean 4.34.1 replay and independent spec review. The unused archive placeholder is outside the proof. Only norm forms are handled here. General classification and RemainingCounts remain open.
+
+**Scope / Witness** — A split form with d=1 escapes the inert-prime argument. An unanchored chart need not meet an integral coset.
+
+**Next Target** — Derive the norm-form equality or a valid anchored split or affine chart from the geometric hypotheses.
+
+**Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L1078-L1078 @ d17a23c452e2a74785e73861cb358c3e8f6f5f3a` · Astra · R27Sieve57.lean af1db277c6699668fba405f66eb1074317aea4eaf332d07eb355f158e59a853c · lean_r27_t57_coord_replay/replay.stdout 788076107a2b50ff0afa8ad0f3e5d11379c41e1d35c59eccd82224f423193f65 · opus55_spec_alignment_qualified.md d9d673893ff7583a04a77db3664a0ada2e14d8a669af72b4c4df76e5b85428ae · attacks/wave-20/ACTIVE_ERRATA.md#L1086
+
 ### cross-wall · Shared structures
 
 #### CLM-W21-R2-002 · Warm R2 · Theorem D and joint law (6b qualified)
@@ -1896,7 +1980,7 @@ completion_record:
   audit_needed: "Compare formulae and scope against pinned proofs and active errata."
   next_attack: "Test the signed Toeplitz upper estimate on the matched packets."
   deliverables_sha256:
-    report: "attacks/wave-20/claims.jsonl 77d2b6c9e1ba15fa7816feb91a6c6510c0050086970f56dacd14bd1e9f24bc2b"
+    report: "attacks/wave-20/claims.jsonl f7203fa304bc2cf3e86ec0abfa8c344746fb3af937420ca0aaf29f66acfaa56b"
     verifier: "tools/claims.py 8024813b61df817bbc5eee2ffbde31093027d9db0954f0a5fa62bf777cfd6b30"
-    inbox: "attacks/wave-20/ACTIVE_ERRATA.md 69f82f2db9be20782c38b6d1a9b4f1948c935a0a5fbc033a78f4e68e7c7f8404"
+    inbox: "attacks/wave-20/ACTIVE_ERRATA.md 4eb33be465e621b97d0ad1ae99c23089afaea9dab34a878a02b90f97fce80089"
 ```

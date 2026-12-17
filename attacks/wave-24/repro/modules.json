@@ -98,11 +98,18 @@
       "R27Cover56": "afb43e194af11ee52be96ec32464bc36812580254a220273b170ec0d1c900103"
     },
     "inspect": {},
-    "receipt_sha256": [],
+    "receipt_sha256": [
+      "b25e1bf292fd5936d18b27ebbaf81d6d50fb028210ed6dffed41975bd5a491f2",
+      "e51b5654a76795916093c02afc4d0b5c07c77c2af0a794b3f1063706a0b9e8ef"
+    ],
     "mode": "source-only",
     "terminal_lf_restore": {
       "R27Cover56": "174baf3ff75fe10e263704e2b0bcd259a29642dca04c180b289578d04d0dfe39"
-    }
+    },
+    "review_sha256": [
+      "0d7e4852c9be2bebaef6cee731c2a0c480d5fbb43165d32fc087aed6b6fc2e9a",
+      "637a235e1ded96714e960b8ec0d4073657c05d82f70ce2045689d0c5400e9b51"
+    ]
   },
   "skolem": {
     "external": {
@@ -117,10 +124,15 @@
       "R31Expand56": "83b7baa980c1799b9b9ca3066383b62b8470b77d9a6c27088dad715415426f50"
     },
     "inspect": {},
-    "receipt_sha256": [],
+    "receipt_sha256": [
+      "ef4bcc48f39ec7446908641d6a8bcf2c75245dfc2f6f71712237376981bc2b32"
+    ],
     "mode": "source-only",
     "terminal_lf_restore": {
       "R31Expand56": "2c6faa9dbb027051d3c8d2f41a2bd9021f5e6b3188a1b0a818975681d5c5681e"
-    }
+    },
+    "review_sha256": [
+      "3bea665da5f4293e48ab7ab62376c0f4d50d589189db13c959b9ed82ac7b90ee"
+    ]
   }
 }

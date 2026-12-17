@@ -1,0 +1,11 @@
+$ python3 -B check_edges.py
+stdout:
+cyclic order disc 961, Boolean quotient at 2, wild examples PASS
+p 3 tangents chords poles singular inputs 12 0 6 9
+p 5 tangents chords poles singular inputs 80 60 20 25
+p 7 tangents chords poles singular inputs 252 420 42 49
+dyadic normalized pole iterations PASS, finite common zero possible
+complex nearest pair and three-way tie, real-cell endpoints PASS
+zero-investment critical degree and dimension endpoints PASS
+stderr:
+exit: 0

@@ -68,20 +68,34 @@ Lean transfers general support bounds to [Malle’s bound](attacks/wave-24/repro
 
 ## Reproduce the checks
 
-From the repository root, use Python 3.10 or later with assertions enabled. The [49-file bundle](attacks/wave-24/repro/README.md) includes [the replay driver](attacks/wave-24/repro/replay.py) and [the determinant verifier](attacks/wave-24/repro/wires/check_minors.py).
+From the repository root, use Python 3.10 or later with assertions enabled. The [reproduction bundle](attacks/wave-24/repro/README.md) includes the [Lean replay driver](attacks/wave-24/repro/replay.py), the [determinant verifier](attacks/wave-24/repro/wires/check_minors.py) and [cubic 2-torsion checks with two negative controls](attacks/wave-24/repro/cubic_two/environment.txt).
 
 ```sh
 cd attacks/wave-24/repro
 python3 -IBS replay.py --dry-run
 python3 -IBS wires/check_minors.py | diff -u wires/check_minors.expected.txt -
+python3 -B cubic_two/check.py
+python3 -B cubic_two/check_edges.py
 ```
 
-The dry run checks inventory without running Lean. The determinant comparison should print nothing. [Replay `wires` and `fields`](attacks/wave-24/repro/README.md#kernel-replay-instructions) with pinned Mathlib in separate fresh build directories.
+The dry run checks inventory without running Lean. The determinant comparison should print nothing. Both cubic checks should exit zero. They test arithmetic and boundary cases only. [Replay `wires` and `fields`](attacks/wave-24/repro/README.md#kernel-replay-instructions) with pinned Mathlib in separate fresh build directories.
 The packaged driver awaits its first independent end-to-end kernel run. Rows 27 and 31 are **source only** here because external interfaces are missing. [Paper proofs and exact checks](attacks/wave-24/PROOFS.md) have separate scopes.
 
 ## Paper bounds and open steps
 
 Some links below lead to review summaries. Only the stated parts can be checked from the accompanying files.
+
+### Ordinary 2-torsion in cubic fields
+
+For every cubic field $F$ of absolute discriminant $D$, [Theorem 1](attacks/wave-24/repro/cubic_two/manuscript.md?plain=1#L1-L7) bounds the number of classes killed by two in the ordinary ideal class group of its maximal order, including the identity.
+
+$$
+|\mathrm{Cl}(\mathcal O_F)[2]|\le 2^{2^{700000}}D^{137/500},\qquad 137/500=0.274.
+$$
+
+The proof uses a local root label to recover the first binary digits of an integral coordinate. Paying for a few more digits forces separation on an elliptic curve and improves the final count. [Three-family paper review](attacks/wave-24/repro/cubic_two/verification.md) found no gap in the theorem. Formal verification and human peer review remain open.
+
+The [comparison](attacks/wave-24/repro/cubic_two/manuscript.md?plain=1#L279-L298) with $0.278433742656\ldots+\varepsilon$ is qualified. A separate check confirmed the formulas in [arXiv v1](https://arxiv.org/abs/1701.02458v1). The journal PDF returned HTTP 403 and remains unchecked. The astronomically large constant gives no effective crossover. We make no priority claim.
 
 ### Class groups and the quarter-power barrier
 
@@ -104,7 +118,7 @@ The [ledger](STRENGTH_LEDGER.md) records conditional paper deductions for all th
 
 For the double cusp $(x^2-y^3)^2+y$ on $\mathbb Z^2$, [`R27Cusp56.lean`](attacks/wave-24/repro/values/R27Cusp56.lean#L629-L646) bounds **distinct values** of magnitude at most $N$ by $20\cdot2^{56}N^{7/8}$ for $N\ge8^{64}$.
 
-[`R27Cover56.lean`](attacks/wave-24/repro/values/R27Cover56.lean#L283-L298) repairs the cut under `SurfaceInput` and fixed-curve resolution. The surface with big log canonical bundle, integral reduction, normalized heights and general counts remain open. Both [later modules](attacks/wave-24/repro/values/findings.md) have separate kernel replays with qualified specification review. [External theorem matching and admission](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1069) remain open.
+[`R27Cover56.lean`](attacks/wave-24/repro/values/R27Cover56.lean#L283-L298) repairs the cut under `SurfaceInput` and fixed-curve resolution. The surface with big log canonical bundle, integral reduction, normalized heights and general counts remain open. Both [later modules](attacks/wave-24/repro/values/findings.md) have separate kernel replays with qualified specification review. [Three further replays](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1085-L1087) cover a conditional height comparison, a norm-form sieve and a count-or-width alternative. The model construction and general counting argument remain open. [External theorem admission](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1070) is pending.
 
 </details>
 

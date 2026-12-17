@@ -1,24 +1,36 @@
 # Reproducing the Wave 24 results
 
-There are two Lean source collections with complete local imports and two source-only collections. The revised manuscript on ordinary class groups is being checked separately. Preserve the directories separately. In particular, the three modules named `Frozen` have different meanings. The arithmetic checks require Python 3.10 or later, the standard library and enabled assertions.
+There are two Lean source collections with complete local imports and two source-only collections. The cubic 2-torsion paper has its own arithmetic checks. Keep the Lean collections in separate directories. In particular, the three modules named `Frozen` have different meanings. The arithmetic checks require Python 3.10 or later, the standard library and enabled assertions.
 
 | Result | Evidence and limits |
 |---|---|
 | [Crossed wires](wires/rate.md) | [RateJets](wires/RateJets.lean) proves the characteristic-zero single-block supremum. Non-attainment is a separate paper deduction. [QuadraticRate](wires/QuadraticRate.lean) proves the earlier lower bound by descent. The [two rectangular certificates](wires/finite.md) check interpolation determinants. |
-| [Embedded fields](fields/findings.md) | [The master reduction](fields/Row09MasterReduction.lean) is an equivalence. [The unconditional cubic result](fields/Unconditional44C.lean) supplies two degree-three slices. |
+| [Embedded fields](fields/findings.md) | [The master reduction](fields/Row09MasterReduction.lean) is an equivalence. [The unconditional cubic result](fields/Unconditional44C.lean) supplies two degree-three slices. [Grid lower bounds](fields/grid_sizes.md) are an unchecked paper candidate with exact finite checks. |
+| [Ordinary cubic 2-torsion](cubic_two/manuscript.md) | The pointwise exponent $137/500=0.274$ passed [three-family paper review](cubic_two/verification.md). Formal verification and human peer review remain open. The comparison uses checked arXiv v1 formulas. The journal PDF returned HTTP 403 and remains unchecked. The astronomically large constant gives no effective crossover. No priority claim. |
 | [Polynomial values](values/findings.md) | The fixed-curve resolution has prior independent kernel and specification checks. The remaining geometric and counting premises are explicit. External interface unavailable in this distribution. |
-| [Recurrences](skolem/findings.md) | Prepared transitions and initial lists. The uniform solver construction remains open. External interfaces unavailable in this distribution. |
+| [Recurrences](skolem/findings.md) | Prepared transitions and initial lists. The uniform solver construction remains open. The local comparator and external definitions are unavailable in this distribution. |
 
 ## Offline verification
 
-From this directory in a checkout containing the original statement archive, run the following. A nonzero exit or any output difference requires investigation.
+From this directory in a checkout containing the original statement archive, run the following. The following commands should exit zero. Investigate any difference from the expected output.
 
 ~~~sh
 python3 -IBS replay.py --dry-run
 python3 -IBS wires/check_minors.py | diff -u wires/check_minors.expected.txt -
+python3 -B cubic_two/check.py
+python3 -B cubic_two/check_edges.py
 ~~~
 
-The [module inventory](modules.json) pins source bytes in build order, the original challenge files, the absent external dependencies, the advertised declarations and hashes of earlier execution records. The [checksums](SHA256SUMS) cover every other file in this directory. The dry run checks all sources against the inventory and prints the exact Lean inspection code without invoking Lean. It lists missing dependencies for the two source-only collections. The external record hashes identify historical runs and are unnecessary to run these checks.
+The [cubic check instructions](cubic_two/environment.txt) give the command order and exit codes. Compare with the [arithmetic transcript](cubic_two/expected.txt) and [boundary transcript](cubic_two/edges.expected.txt). Run the two negative controls separately. Each must report `nonpositive exponent margin` and exit **1**.
+
+~~~sh
+python3 -B cubic_two/check.py double
+python3 -B cubic_two/check.py shave
+~~~
+
+The [line-by-line review](cubic_two/review.md) separates the universal proof from the finite checks. The [local checksums](cubic_two/SHA256SUMS) cover the other files in the cubic directory.
+
+The [module inventory](modules.json) pins source bytes in build order, the original challenge files, the absent external dependencies, the advertised declarations and hashes of earlier execution records. The [checksums](SHA256SUMS) cover every other file in this directory. The dry run checks all sources against the inventory and prints the exact Lean inspection code without invoking Lean. It lists missing dependencies for the two source-only collections. The external receipt and review hashes identify historical runs and assessments and are unnecessary to run these checks.
 
 Two source-only files, `R27Cover56.lean` and `R31Expand56.lean`, omit one empty line at the very end. The inventory retains each original SHA-256 in `terminal_lf_restore`. The dry run reconstructs the original bytes in memory by appending one LF and verifies both digests. All other Lean sources are byte-identical to the originals.
 
@@ -71,7 +83,7 @@ completion_record:
   audit_needed: "Running the new kernel driver end to end requires the specified Lean and Mathlib revisions. Two other collections lack interfaces."
   next_attack: "Reproduce each self-contained collection in its own fresh directory."
   deliverables_sha256:
-    evidence: "attacks/wave-24/repro/modules.json 9bcd3c46c078d471d234644c9b17b6cb32c4defa0820df5c5ac4ae109a6b0aea"
+    evidence: "attacks/wave-24/repro/modules.json 88d2f16293149b21dae0b21e8faf18784e62082cb7c0ced0d0e3820a2dd02b5e"
 ```
 
 </details>
