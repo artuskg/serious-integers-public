@@ -11,7 +11,7 @@ Archive SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a
 
 ## 41-Row Scoreboard
 
-107 executive cards of 1107 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
+109 executive cards of 1111 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
 
 Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FULL.md#row-02) [03](FIVE_BIN_FRONTIER_FULL.md#row-03) [04](FIVE_BIN_FRONTIER_FULL.md#row-04) [05](FIVE_BIN_FRONTIER_FULL.md#row-05) [06](FIVE_BIN_FRONTIER_FULL.md#row-06) [07](FIVE_BIN_FRONTIER_FULL.md#row-07) [08](FIVE_BIN_FRONTIER_FULL.md#row-08) [09](FIVE_BIN_FRONTIER_FULL.md#row-09) [10](FIVE_BIN_FRONTIER_FULL.md#row-10) [11](FIVE_BIN_FRONTIER_FULL.md#row-11) [12](FIVE_BIN_FRONTIER_FULL.md#row-12) [13](FIVE_BIN_FRONTIER_FULL.md#row-13) [14](FIVE_BIN_FRONTIER_FULL.md#row-14) [15](FIVE_BIN_FRONTIER_FULL.md#row-15) [16](FIVE_BIN_FRONTIER_FULL.md#row-16) [17](FIVE_BIN_FRONTIER_FULL.md#row-17) [18](FIVE_BIN_FRONTIER_FULL.md#row-18) [19](FIVE_BIN_FRONTIER_FULL.md#row-19) [20](FIVE_BIN_FRONTIER_FULL.md#row-20) [21](FIVE_BIN_FRONTIER_FULL.md#row-21) [22](FIVE_BIN_FRONTIER_FULL.md#row-22) [23](FIVE_BIN_FRONTIER_FULL.md#row-23) [24](FIVE_BIN_FRONTIER_FULL.md#row-24) [25](FIVE_BIN_FRONTIER_FULL.md#row-25) [26](FIVE_BIN_FRONTIER_FULL.md#row-26) [27](FIVE_BIN_FRONTIER_FULL.md#row-27) [28](FIVE_BIN_FRONTIER_FULL.md#row-28) [29](FIVE_BIN_FRONTIER_FULL.md#row-29) [30](FIVE_BIN_FRONTIER_FULL.md#row-30) [31](FIVE_BIN_FRONTIER_FULL.md#row-31) [32](FIVE_BIN_FRONTIER_FULL.md#row-32) [33](FIVE_BIN_FRONTIER_FULL.md#row-33) [34](FIVE_BIN_FRONTIER_FULL.md#row-34) [35](FIVE_BIN_FRONTIER_FULL.md#row-35) [36](FIVE_BIN_FRONTIER_FULL.md#row-36) [37](FIVE_BIN_FRONTIER_FULL.md#row-37) [38](FIVE_BIN_FRONTIER_FULL.md#row-38) [39](FIVE_BIN_FRONTIER_FULL.md#row-39) [40](FIVE_BIN_FRONTIER_FULL.md#row-40) [41](FIVE_BIN_FRONTIER_FULL.md#row-41)
 
@@ -189,10 +189,14 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-E5R11PACK-001 | verified_2fam | decided_by: Partner-Astra@turn57 · endpoint aliases only · evidence unchanged |
 | CLM-W24-T56HAT-001 | qualified | decided_by: Partner-Astra@turn56 · E1060 · scoped to the stated hypotheses |
 | CLM-W24-T56TRIM-001 | qualified | decided_by: Partner-Astra@turn56 · E1062 · scoped to the stated hypotheses |
-| CLM-W24-T58GRAPH-001 | qualified | decided_by: Partner-Astra@turn58 · E1075 · scoped to the displayed proposition |
-| CLM-W24-T58PROVIDER-001 | qualified | decided_by: Partner-Astra@turn58 · E1076 · scoped to the displayed proposition |
+| CLM-W24-T58GRAPH-001 | qualified | decided_by: Partner-Astra@turn59 · E1088 · scoped update only |
+| CLM-W24-T58PROVIDER-001 | qualified | decided_by: Partner-Astra@turn59 · E1088 · scoped update only |
 | CLM-W24-T58SIEVE-001 | qualified | decided_by: Partner-Astra@turn58b · E1086 · replay and qualified specification review, no promotion |
 | CLM-W24-T58GRID-001 | qualified | decided_by: Partner-Astra@turn58 · E1080 · scoped to the displayed proposition |
+| CLM-W24-T59SERVICE-001 | qualified | decided_by: Partner-Astra@turn59 · E1089 · scoped update only |
+| CLM-W24-T59COUNTS-001 | qualified | decided_by: Partner-Astra@turn59 · E1091 · scoped update only |
+| CLM-W24-T59SELECT-001 | qualified | decided_by: Partner-Astra@turn59 · E1093 · scoped update only |
+| CLM-W24-T59MARK-001 | qualified | decided_by: Partner-Astra@turn59 · E1094 · scoped update only |
 
 ## Bin 1 · LOAD-BEARING PROVED
 
@@ -1704,6 +1708,38 @@ $$
 
 **Provenance / Audit** — `attacks/wave-24/repro/skolem/R31Expand56.lean#L788-L1180 @ 6335e79b538ac069330f5e2f7be495ba51472a62` · Astra · lean_r31_expand56_coord_replay/replay.stdout ef4bcc48f39ec7446908641d6a8bcf2c75245dfc2f6f71712237376981bc2b32 · lean_r31_expand56_coord_replay/opus55_spec_alignment_qualified.md 3bea665da5f4293e48ab7ab62376c0f4d50d589189db13c959b9ed82ac7b90ee · attacks/wave-20/ACTIVE_ERRATA.md#L1074
 
+#### CLM-W24-T58GRAPH-001 · Row 31 torus patch and proper-answer transport
+
+`[implication | unchecked | class]` · `qualified` · r2 · 31
+
+**Hypotheses** — Arbitrary dimension over a field for the patch. For transport assume the single encoded torus chart, boundary conditions and the simultaneous eligibility, contact, height and place data of Transfer.localBill.
+
+**Statement** — Graph57 realizes the affine torus equations over every extension. A proper solved answer yields a nonzero cleared polynomial. Transfer.localBill gives the local inequalities on those data.
+
+**Open Gap** — QUALIFIED. The unconditional torus and the conditional transfer survived fresh replay. The plane has one fixed query. A uniform proper model with the ordered columns is still needed for arbitrary r+2.
+
+**Scope / Witness** — The torus alone need not recover the projected height. A single fixed plane leaves arbitrary dimension open.
+
+**Next Target** — Build a model for the actual accepted atlas with retained projection, crossing and section frames.
+
+**Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L1075-L1075 @ addf49a1135df4690ff56dacbf59013012670cc8` · Astra · Predecessor span only. Current evidence · r31_plane/astra63_t56_r31_plane.md 6cc998f905cf589560c3be605d5052d51308d92f254c4bb57ed5b4c91c5eef87 · r31_graph/astra63_t57_r31_graph.md 6694e011b1c8d933ae550199f0c1a4596f3cb55d2968d1948a92b8f85af36831 · Coordinator and qualified specification review only · replay.stdout 085a2b0b43b08b688f4c79e5ebb9671007dbc4796b4c6cc41574d06da03ec1bc · opus55_spec_alignment_qualified.md 88956188d5fbc35741072ed2481b79fb913afd218ce7d6092526a023a236ac3f · attacks/wave-20/ACTIVE_ERRATA.md#L1088
+
+#### CLM-W24-T58PROVIDER-001 · Row 31 normalized cutoff from a geometric service
+
+`[implication | unchecked | class]` · `qualified` · r2 · 31
+
+**Hypotheses** — R31Walk57.Solver f and R31Query57.Provider service with Partrec f, Positive f, Partrec service and Provides f (serve service) on all reachable nonleaf interpretations.
+
+**Statement** — R31Target57.cutoff_normalized supplies one total computable B by the actual walk. For every live d and every m>B(d), test d (B(d),m) is false.
+
+**Open Gap** — QUALIFIED. The implication passed fresh replay. The cutoff still assumes the positive solver and Provides on the same Partrec service. Neither follows from the normalized walk.
+
+**Scope / Witness** — In ℚ(i) the primes over 5 agree on powers of 5 but give opposite orders on (3+4i)/5. One representative need not pay the coefficient invoice.
+
+**Next Target** — Realize the lists returned by the effective search on each reached interpretation, then apply the normalized cutoff.
+
+**Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L1076-L1076 @ addf49a1135df4690ff56dacbf59013012670cc8` · Astra · Predecessor span only. Current evidence · r31_producer/astra63_t57_r31_producer.md 8e2abb0943d2b8bc76787f3f6ec0e0ca34d0bc4285165520b568feed8edcac5d · Coordinator and qualified specification review only · replay.stdout 085a2b0b43b08b688f4c79e5ebb9671007dbc4796b4c6cc41574d06da03ec1bc · opus55_spec_alignment_qualified.md 88956188d5fbc35741072ed2481b79fb913afd218ce7d6092526a023a236ac3f · attacks/wave-20/ACTIVE_ERRATA.md#L1088
+
 #### CLM-W24-T58SIEVE-001 · Row 27 conjugate norm sieve
 
 `[theorem | unchecked | class]` · `qualified` · r2 · 27
@@ -1980,7 +2016,7 @@ completion_record:
   audit_needed: "Compare formulae and scope against pinned proofs and active errata."
   next_attack: "Test the signed Toeplitz upper estimate on the matched packets."
   deliverables_sha256:
-    report: "attacks/wave-20/claims.jsonl f7203fa304bc2cf3e86ec0abfa8c344746fb3af937420ca0aaf29f66acfaa56b"
+    report: "attacks/wave-20/claims.jsonl 66bac3e6b8e90501f473f7d155d8b6c806738a41dd8450e3057073e75dc1f5d4"
     verifier: "tools/claims.py 8024813b61df817bbc5eee2ffbde31093027d9db0954f0a5fa62bf777cfd6b30"
-    inbox: "attacks/wave-20/ACTIVE_ERRATA.md 4eb33be465e621b97d0ad1ae99c23089afaea9dab34a878a02b90f97fce80089"
+    inbox: "attacks/wave-20/ACTIVE_ERRATA.md 87f4010d1a65ad347a2d099f10ce34ef67f585d11701ace85798274ecc9320bb"
 ```

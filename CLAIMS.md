@@ -397,6 +397,7 @@ Each entry shows its recorded status and a separate audit label. A qualified cla
 - [Epoch 3 R3 clauses (G), (P) · the minimal totally real A&#95;5 quintic: resolvent fields and the unique lift unramified at finite primes, split from CLM-W21-E3R3-001](attacks/wave-21/fable52_w21_foundational_epoch3_r3.md?plain=1#L32-L80) · Two AI families · audit independent_audit · [CLM-W21-E3R3-005](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W21-E3R3-005%22)
 - [Epoch 3 R3 clauses (R6), (R10) and the corrected third law · abelian trace laws at unramified primes with H&#95;12 - H&#95;10 = a&#95;p, split from CLM-W21-E3R3-001](attacks/wave-21/fable52_w21_foundational_epoch3_r3.md?plain=1#L82-L93) · Two AI families · audit independent_audit · [CLM-W21-E3R3-006](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W21-E3R3-006%22)
 - [Epoch 3 R3 Proposition L · conductors, gamma factors, Euler factors at 2 and 881 and root numbers of the even icosahedral field of conductor 1762^2, own span inside CLM-W21-E3R3-002](attacks/wave-21/fable52_w21_foundational_epoch3_r3.md?plain=1#L97-L109) · Two AI families · audit independent_audit · [CLM-W21-E3R3-007](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W21-E3R3-007%22)
+- [Finite signed tests leave opposite integral order assignments](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1081-L1081) · Qualified · audit unchecked · [CLM-W24-T59MARK-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T59MARK-001%22)
 
 ## Row 05
 
@@ -719,6 +720,7 @@ Each entry shows its recorded status and a separate audit label. A qualified cla
 - [Epoch 3 R3 clauses (G), (P) · the minimal totally real A&#95;5 quintic: resolvent fields and the unique lift unramified at finite primes, split from CLM-W21-E3R3-001](attacks/wave-21/fable52_w21_foundational_epoch3_r3.md?plain=1#L32-L80) · Two AI families · audit independent_audit · [CLM-W21-E3R3-005](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W21-E3R3-005%22)
 - [Epoch 3 R3 clauses (R6), (R10) and the corrected third law · abelian trace laws at unramified primes with H&#95;12 - H&#95;10 = a&#95;p, split from CLM-W21-E3R3-001](attacks/wave-21/fable52_w21_foundational_epoch3_r3.md?plain=1#L82-L93) · Two AI families · audit independent_audit · [CLM-W21-E3R3-006](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W21-E3R3-006%22)
 - [Epoch 3 R3 Proposition L · conductors, gamma factors, Euler factors at 2 and 881 and root numbers of the even icosahedral field of conductor 1762^2, own span inside CLM-W21-E3R3-002](attacks/wave-21/fable52_w21_foundational_epoch3_r3.md?plain=1#L97-L109) · Two AI families · audit independent_audit · [CLM-W21-E3R3-007](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W21-E3R3-007%22)
+- [Finite signed tests leave opposite integral order assignments](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1081-L1081) · Qualified · audit unchecked · [CLM-W24-T59MARK-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T59MARK-001%22)
 
 ## Row 11
 
@@ -1233,6 +1235,8 @@ Each entry shows its recorded status and a separate audit label. A qualified cla
 - [Row 27 common surface and the post-Capture cut](attacks/wave-24/repro/values/R27Cover56.lean#L283-L770) · Qualified · audit unchecked · [CLM-W24-T56COVER-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T56COVER-001%22)
 - [Double cusp saving for distinct values](attacks/wave-24/repro/values/R27Cusp56.lean#L947-L986) · Qualified · audit unchecked · [CLM-W24-T56CUSP-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T56CUSP-001%22)
 - [Row 27 conjugate norm sieve](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1078-L1078) · Qualified · audit unchecked · [CLM-W24-T58SIEVE-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T58SIEVE-001%22)
+- [Row 27 residual counting through the actual shear descent](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1085-L1087) · Qualified · audit unchecked · [CLM-W24-T59COUNTS-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T59COUNTS-001%22)
+- [Sharp degree cost for the moving-equation selection](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1080-L1080) · Qualified · audit unchecked · [CLM-W24-T59SELECT-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T59SELECT-001%22)
 
 ## Row 28
 
@@ -1329,8 +1333,9 @@ Each entry shows its recorded status and a separate audit label. A qualified cla
 - [Arithmetic descent on prepared replies](attacks/wave-24/repro/skolem/R31Expand56.lean#L788-L1180) · Qualified · audit unchecked · [CLM-W24-T56TURN-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T56TURN-001%22)
 - [Four-line solver bound for the fixed recurrence family](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1023-L1023) · Three AI families · audit independent_audit · [CLM-W24-T56FOUR-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T56FOUR-001%22)
 - [Primary shifted-graph descent and the encoding gap](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1024-L1024) · Qualified · audit independent_audit · [CLM-W24-T56SHIFT-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T56SHIFT-001%22)
-- [Row 31 torus patch and proper-answer transport](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1043-L1043) · Qualified · audit unchecked · [CLM-W24-T58GRAPH-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T58GRAPH-001%22)
-- [Row 31 normalized cutoff from a geometric service](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1046-L1046) · Qualified · audit unchecked · [CLM-W24-T58PROVIDER-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T58PROVIDER-001%22)
+- [Row 31 torus patch and proper-answer transport](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1075-L1075) · Qualified · audit unchecked · [CLM-W24-T58GRAPH-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T58GRAPH-001%22)
+- [Row 31 normalized cutoff from a geometric service](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1076-L1076) · Qualified · audit unchecked · [CLM-W24-T58PROVIDER-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T58PROVIDER-001%22)
+- [Row 31 effective certificate search and geometric service](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1075-L1076) · Qualified · audit unchecked · [CLM-W24-T59SERVICE-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T59SERVICE-001%22)
 
 ## Row 32
 
