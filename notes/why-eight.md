@@ -21,6 +21,18 @@ $$
 
 The pencil of quadrics has determinant $(u^2-\lambda^2v^2/4)(v^2-\lambda^2u^2/4)$ with four distinct roots. The intersection $E$ is smooth. Indeed, a singular point would lie in the kernel of a pencil member. Its adjugate would be zero or proportional to the outer product of that point with itself. Both determinant derivatives would vanish because the point lies on both quadrics. This contradicts simplicity. A smooth complete intersection of two quadrics in $\mathbb P^3$ is connected by the Koszul resolution and has genus one by adjunction.
 
+### Where this curve fits in the classification
+
+Over an algebraic closure, our curve is one of the 384 exceptional octics listed in [Sutherland’s statement of the low-genus classification](https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/91ea0fd91b5fa65ae27c3b5a743ea0b3a856fb14/further/statements/LowGenusFermatCurves.lean#L37-L72). To check the match directly, choose $\eta^8=-1$. Multiplying the second and fourth coordinates by $\eta$ puts the equation on the all-plus Fermat surface. After `pairSwap 1` the coordinates are $(x_0,x_2,\eta x_1,\eta x_3)$. Take
+
+$$
+\beta=-\lambda/\eta^2,\qquad \gamma=-\lambda\eta^2,\qquad \delta=\beta^2.
+$$
+
+Then $\delta^2=-2$, $\gamma^2=-\delta$ and $\beta^8=\gamma^8=4$. Dividing the two equations in `IsOnQuadricPair` by $\delta$ and $\delta\eta^2$, respectively, gives exactly our two quadrics. This checks membership in the displayed family. Our construction below also exhibits infinitely many points over one fixed field.
+
+The [separate octic equal-sums statement](https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/91ea0fd91b5fa65ae27c3b5a743ea0b3a856fb14/further/statements/OcticEqualSums.lean#L18-L21) requires some prime above 2 with ramification index one. In any number field containing $\lambda$, each normalized integer valuation above 2 satisfies $v(2)=4v(\lambda)$. Every such index is divisible by four.
+
 ## Why one number field suffices
 
 We need infinitely many points **over one fixed field**. Allowing the field to grow with the point would change the proposed bound. Here is the [explicit construction](../attacks/wave-17/astra_w17_41file_root_dag_bmy_and_tower_forensics.md#an-infinite-off-lines-family-at-eight).

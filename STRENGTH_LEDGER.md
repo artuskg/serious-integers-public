@@ -8,7 +8,7 @@ A file closes only when the proof covers its original universal statement, inclu
 | Evidence | Canonical anchors | Whole files |
 |---|---|---|
 | Gate C · kernel-compiled | **1/6** (`ANCHOR-ERH`) | **1/41** (Row 20) |
-| Gate C · inclusive paper | **1/6** | **3/41** inclusive paper (Row 20 kernel-closed, Rows 27 & 31 paper-qualified under Tier-1 with open Lean/import obligations), **38/41** outside this tally |
+| Gate C · inclusive paper | **1/6** | **3/41** inclusive paper (Row 20 kernel-closed, Rows 27 & 31 paper-qualified under Tier-1 with open arithmetic, Lean and import obligations), **38/41** outside this tally |
 | CONDITIONAL-PREPRINT · Tier 2 | **0** Gate C credit | **0** Gate C credit (Rows 22, 23 and part of 25) |
 | Gate D · strict unconditional | **0/6** | **0/41** |
 

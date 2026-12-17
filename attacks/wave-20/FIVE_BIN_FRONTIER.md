@@ -3,7 +3,7 @@
 
 [Full register](FIVE_BIN_FRONTIER_FULL.md) · [Executive view](FIVE_BIN_FRONTIER.md) · [Claim index](../../CLAIMS.md) · [Strength ledger](../../STRENGTH_LEDGER.md)
 
-- **Gate C** uses only Tier-1 Lean-checked `trusted_imports/`. Kernel-compiled anchors **1/6**, whole files **1/41** (Row 20). Tier-1 paper-closed **3/41** including Row 20 and Rows 27 and 31 with partial Lean adapters. **38/41** remain open at this gate.
+- **Gate C** uses only Tier-1 Lean-checked `trusted_imports/`. Kernel-compiled anchors **1/6**, whole files **1/41** (Row 20). The inclusive paper tally is **3/41** including Row 20. Rows 27 and 31 are paper-qualified under Tier-1 with open arithmetic, Lean and import obligations. **38/41** lie outside this tally.
 - **CONDITIONAL-PREPRINT** earns **0 Gate C credit**. Rows 22 and 23 are on this shelf. Conditional slices of other files do not change whole-file status.
 - **Gate D** allows no external imports. **0/6** anchors and **0/41** files.
 
@@ -11,7 +11,7 @@ Archive SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a
 
 ## 41-Row Scoreboard
 
-101 executive cards of 1087 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper closures **2** · conditional files **2** · other open files **36**.
+102 executive cards of 1103 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
 
 Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FULL.md#row-02) [03](FIVE_BIN_FRONTIER_FULL.md#row-03) [04](FIVE_BIN_FRONTIER_FULL.md#row-04) [05](FIVE_BIN_FRONTIER_FULL.md#row-05) [06](FIVE_BIN_FRONTIER_FULL.md#row-06) [07](FIVE_BIN_FRONTIER_FULL.md#row-07) [08](FIVE_BIN_FRONTIER_FULL.md#row-08) [09](FIVE_BIN_FRONTIER_FULL.md#row-09) [10](FIVE_BIN_FRONTIER_FULL.md#row-10) [11](FIVE_BIN_FRONTIER_FULL.md#row-11) [12](FIVE_BIN_FRONTIER_FULL.md#row-12) [13](FIVE_BIN_FRONTIER_FULL.md#row-13) [14](FIVE_BIN_FRONTIER_FULL.md#row-14) [15](FIVE_BIN_FRONTIER_FULL.md#row-15) [16](FIVE_BIN_FRONTIER_FULL.md#row-16) [17](FIVE_BIN_FRONTIER_FULL.md#row-17) [18](FIVE_BIN_FRONTIER_FULL.md#row-18) [19](FIVE_BIN_FRONTIER_FULL.md#row-19) [20](FIVE_BIN_FRONTIER_FULL.md#row-20) [21](FIVE_BIN_FRONTIER_FULL.md#row-21) [22](FIVE_BIN_FRONTIER_FULL.md#row-22) [23](FIVE_BIN_FRONTIER_FULL.md#row-23) [24](FIVE_BIN_FRONTIER_FULL.md#row-24) [25](FIVE_BIN_FRONTIER_FULL.md#row-25) [26](FIVE_BIN_FRONTIER_FULL.md#row-26) [27](FIVE_BIN_FRONTIER_FULL.md#row-27) [28](FIVE_BIN_FRONTIER_FULL.md#row-28) [29](FIVE_BIN_FRONTIER_FULL.md#row-29) [30](FIVE_BIN_FRONTIER_FULL.md#row-30) [31](FIVE_BIN_FRONTIER_FULL.md#row-31) [32](FIVE_BIN_FRONTIER_FULL.md#row-32) [33](FIVE_BIN_FRONTIER_FULL.md#row-33) [34](FIVE_BIN_FRONTIER_FULL.md#row-34) [35](FIVE_BIN_FRONTIER_FULL.md#row-35) [36](FIVE_BIN_FRONTIER_FULL.md#row-36) [37](FIVE_BIN_FRONTIER_FULL.md#row-37) [38](FIVE_BIN_FRONTIER_FULL.md#row-38) [39](FIVE_BIN_FRONTIER_FULL.md#row-39) [40](FIVE_BIN_FRONTIER_FULL.md#row-40) [41](FIVE_BIN_FRONTIER_FULL.md#row-41)
 
@@ -60,7 +60,7 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-B4-019 | refuted | Sol field corrected from 11 to 101 |
 | CLM-B4-025 | refuted | HU-d refuted at ground-field degree |
 | CLM-W22B-P4-019 | qualified | Carbon Ultra A blind audit caught strict-entry typo b=2*S_5 (2*log 3 < 1 + log 6); valid at b >= 3*S_5 (Conic2.py tested 4*S_5) |
-| CLM-W24-E5R7-001 | verified_2fam | decided_by: Partner-Astra@turn53 · E959 · verified_2fam at stated guards only |
+| CLM-W24-E5R7-001 | verified_2fam | decided_by: Partner-Astra@turn57 · endpoint aliases only · evidence unchanged |
 | CLM-W24-E5R7-002 | qualified | decided_by: Partner-Astra@turn46 · provenance only, E779 supplies the size, map and real-form fences. No change to proof, qualification or lineage. |
 | CLM-W24-T36Z-001 | verified_2fam | L1 Carbon SURVIVED_HOSTILE_AUDIT, L2 SURVIVED_SCOPED_2FAM, scope T:1-219 only |
 | CLM-W24-T37Z09-001 | verified_2fam | decided_by: Partner-Astra@turn47 · record Fable E826 on the precise 841f5f11 implication only. E793 locates the frozen claim. No regrading of the earlier proof. |
@@ -103,7 +103,7 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-T50Q4027-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E887 without promotion |
 | CLM-W24-T49FUM-001 | verified_2fam | decided_by: Partner-Astra@turn53 · E974 · verified_2fam at stated guards only |
 | CLM-W24-T49D09-001 | qualified | decided_by: Partner-Astra@turn52 · Fable U:2,5 alignment only |
-| CLM-W24-T49UFIVE-001 | verified_3fam | decided_by: Partner-Astra@turn55 · E1027 · Astra origin, Carbon blind and Fable #14 plus #14b on Targets 1 and 3. |
+| CLM-W24-T49UFIVE-001 | verified_2fam | decided_by: Partner-Astra@turn57b · E1068 corrects E1027. The combined numerical statement has two lineages. The symbolic reduction and clean realization retain three. |
 | CLM-W24-T49UCLIP-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E892 without promotion |
 | CLM-W24-T49YFLOOR-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E894 without promotion |
 | CLM-W24-T49MFULL-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E896 without promotion |
@@ -120,12 +120,12 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-T49YABS-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E910 without promotion |
 | CLM-W24-T50USIGNED-001 | qualified | decided_by: Partner-Astra@turn50 · index the bounded scope at E911 without promotion |
 | CLM-W24-T49ALIGN-001 | qualified | decided_by: Partner-Astra@turn52 · E940–944. Promote T-I on the D2 endpoint. Retain T-II/III/IV here as qualified, without extending admissions. |
-| CLM-W24-T48C3-001 | verified_2fam | decided_by: Partner-Astra@turn52 · paper only · E933 |
-| CLM-W24-T48Q2-001 | verified_2fam | decided_by: Partner-Astra@turn52 · paper only · E935 |
+| CLM-W24-T48C3-001 | verified_2fam | decided_by: Partner-Astra@turn57 · endpoint aliases only · evidence unchanged |
+| CLM-W24-T48Q2-001 | verified_2fam | decided_by: Partner-Astra@turn57 · endpoint aliases only · evidence unchanged |
 | CLM-W24-T51CF-001 | qualified | decided_by: Partner-Astra@turn51 · scoped finding at E926, no promotion |
 | CLM-W24-T51TRIM-001 | qualified | decided_by: Partner-Astra@turn51 · scoped finding at E927, no promotion |
-| CLM-W24-T51R31-001 | qualified | decided_by: Partner-Astra@turn55 · E1022 · Cutoff remains conditional. |
-| CLM-W24-T51R27-001 | qualified | decided_by: Partner-Astra@turn55 · E1018 · The joint conditional statement has passed. |
+| CLM-W24-T51R31-001 | qualified | decided_by: Partner-Astra@turn56 · E1046 · residual scope only |
+| CLM-W24-T51R27-001 | qualified | decided_by: Partner-Astra@turn56 · E1036 · residual scope only |
 | CLM-W24-T51L3-001 | verified_kernel | decided_by: Partner-Astra@turn53 · E965 · verified_kernel at stated guards only |
 | CLM-W24-T51L4-001 | verified_kernel | decided_by: Partner-Astra@turn52 · Rule-11 conditional kernel |
 | CLM-W24-T51L5-001 | verified_kernel | decided_by: Partner-Astra@turn53 · E975 · verified_kernel at stated guards only |
@@ -139,16 +139,16 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-T52MOM-001 | verified_3fam | decided_by: Partner-Astra@turn55 · E1011 · Three total. Astra origin, Carbon and Fable independent audits. |
 | CLM-W24-T52SIGN-001 | qualified | decided_by: Partner-Astra@turn53 · E985 · qualified at stated guards only |
 | CLM-W24-T52EVEN-001 | qualified | decided_by: Partner-Astra@turn54 · E958 · qualified at stated guards only |
-| CLM-W24-E5R9-001 | verified_3fam | decided_by: Partner-Astra@turn55 · E1011 · Three total. Fable origin, Astra and Carbon independent audits. |
+| CLM-W24-E5R9-001 | verified_3fam | decided_by: Partner-Astra@turn57 · E1067 paper cross-reference only · three-family scope unchanged |
 | CLM-W24-T53SHARP-001 | verified_2fam | decided_by: Partner-Astra@turn53 · E960 · verified_2fam at stated guards only |
-| CLM-W24-T53RATE-001 | verified_kernel | decided_by: Partner-Astra@turn53 · E964 · verified_kernel at stated guards only |
+| CLM-W24-T53RATE-001 | verified_kernel | decided_by: Partner-Astra@turn57 · endpoint and E1067 paper scope · no new kernel or execution credit |
 | CLM-W24-T53PAID-001 | verified_kernel | decided_by: Partner-Astra@turn53 · E965 · verified_kernel at stated guards only |
 | CLM-W24-T53TRNS-001 | verified_3fam | decided_by: Partner-Astra@turn55 · E1011 · Three total. Astra origin, Carbon and Fable independent audits. |
 | CLM-W24-T53LIFT-001 | verified_3fam | decided_by: Partner-Astra@turn55 · E1027 · Astra origin, Carbon blind and Fable #14 on Target 2. |
 | CLM-W24-T5344C-001 | verified_kernel | decided_by: Partner-Astra@turn53 · E975 · verified_kernel at stated guards only |
 | CLM-W24-T53CGT-001 | verified_kernel | decided_by: Partner-Astra@turn55 · E1012 · The joint master has a replay under SquarefreeHigh. |
 | CLM-W24-T53SLICE-001 | qualified | decided_by: Partner-Astra@turn53 · E978 · qualified at stated guards only |
-| CLM-W24-T53CAP-001 | verified_3fam | decided_by: Partner-Astra@turn55 · E1019 · Astra origin, Carbon blind and Fable #17. Conditional P and C only. |
+| CLM-W24-T53CAP-001 | verified_3fam | decided_by: Partner-Astra@turn56 · E1038 · residual scope only |
 | CLM-W24-T53POST-001 | qualified | decided_by: Partner-Astra@turn53 · E980 · qualified at stated guards only |
 | CLM-W24-T53STRATA-001 | qualified | decided_by: Partner-Astra@turn53 · E981 · qualified at stated guards only |
 | CLM-W24-T53CANCEL-001 | qualified | decided_by: Partner-Astra@turn53 · E984 · qualified at stated guards only |
@@ -157,22 +157,38 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-E5R10C-001 | verified_2fam | decided_by: Partner-Astra@turn54 · E989 · verified_2fam at stated guards only |
 | CLM-W24-T54DIGITS-001 | verified_2fam | decided_by: Partner-Astra@turn55 · E1028 · Astra origin and independent Fable #14b finite reproduction. |
 | CLM-W24-T54LAST-001 | qualified | decided_by: Partner-Astra@turn55 · E1025 · Odd residues extend the guarded domain. |
-| CLM-W24-T54PLANE-001 | verified_kernel | decided_by: Partner-Astra@turn55 · E1018 · Coordinator fresh replay and independent spec alignment. |
-| CLM-W24-T54GRAM-001 | qualified | decided_by: Partner-Astra@turn54 · E999 · qualified at stated guards only |
+| CLM-W24-T54PLANE-001 | verified_kernel | decided_by: Partner-Astra@turn56 · E1035 · residual scope only |
+| CLM-W24-T54GRAM-001 | qualified | decided_by: Partner-Astra@turn56 · E1048 · residual scope only |
 | CLM-W24-T54PRICE-001 | qualified | decided_by: Partner-Astra@turn54 · E1001 · qualified at stated guards only |
 | CLM-W24-T54WEIL-001 | qualified | decided_by: Partner-Astra@turn54 · E1004 · qualified at stated guards only |
 | CLM-W24-T54DISK-001 | qualified | decided_by: Partner-Astra@turn54 · E1006 · qualified at stated guards only |
 | CLM-W24-T54CONE-001 | qualified | decided_by: Partner-Astra@turn54 · E1008 · qualified at stated guards only |
-| CLM-W24-T55MASTER-001 | verified_kernel | decided_by: Partner-Astra@turn55 · E1012 · verified_kernel at stated scope only |
+| CLM-W24-T55MASTER-001 | verified_kernel | decided_by: Partner-Astra@turn57 · endpoint aliases only · evidence unchanged |
 | CLM-W24-T55LOW-001 | verified_kernel | decided_by: Partner-Astra@turn55 · E1013 · verified_kernel at stated scope only |
 | CLM-W24-T55BIN-001 | qualified | decided_by: Partner-Astra@turn55 · E1014 · qualified at stated scope only |
 | CLM-W24-T55TWO-001 | qualified | decided_by: Partner-Astra@turn55 · E1015 · qualified at stated scope only |
 | CLM-W24-T55PAD-001 | verified_2fam | decided_by: Partner-Astra@turn55 · E1017 · verified_2fam at stated scope only |
-| CLM-W24-T55DESC-001 | qualified | decided_by: Partner-Astra@turn55 · E1022 · qualified at stated scope only |
-| CLM-W24-T55TORUS-001 | qualified | decided_by: Partner-Astra@turn55 · E1024 · qualified at stated scope only |
+| CLM-W24-T55DESC-001 | qualified | decided_by: Partner-Astra@turn56 · E1045 · residual scope only |
+| CLM-W24-T55TORUS-001 | qualified | decided_by: Partner-Astra@turn56 · E1043 · residual scope only |
 | CLM-W24-T55SCAN-001 | qualified | decided_by: Partner-Astra@turn55 · E1025 · qualified at stated scope only |
-| CLM-W24-T55MARK-001 | qualified | decided_by: Partner-Astra@turn55 · E1029 · qualified at stated scope only |
-| CLM-W24-T55FIBRE-001 | qualified | decided_by: Partner-Astra@turn55 · E1031 · qualified at stated scope only |
+| CLM-W24-T55MARK-001 | qualified | decided_by: Partner-Astra@turn56 · E1060 · residual scope only |
+| CLM-W24-T55FIBRE-001 | qualified | decided_by: Partner-Astra@turn56 · E1062 · residual scope only |
+| CLM-W24-T56SPLIT-001 | verified_kernel | decided_by: Partner-Astra@turn57 · endpoint aliases only · evidence unchanged |
+| CLM-W24-T56COVER-001 | qualified | decided_by: Partner-Astra@turn56 · E1038 · scoped to the stated hypotheses |
+| CLM-W24-T56CUSP-001 | qualified | decided_by: Partner-Astra@turn56 · E1040 · scoped to the stated hypotheses |
+| CLM-W24-T56ROOT-001 | qualified | decided_by: Partner-Astra@turn56 · E1045 · scoped to the stated hypotheses |
+| CLM-W24-T56TURN-001 | qualified | decided_by: Partner-Astra@turn56 · E1046 · scoped to the stated hypotheses |
+| CLM-W24-T56FOUR-001 | qualified | decided_by: Partner-Astra@turn56 · E1042 · scoped to the stated hypotheses |
+| CLM-W24-T56SHIFT-001 | qualified | decided_by: Partner-Astra@turn56 · E1043 · scoped to the stated hypotheses |
+| CLM-W24-T56POIS-001 | qualified | decided_by: Partner-Astra@turn56 · E1047 · scoped to the stated hypotheses |
+| CLM-W24-T56PROJ-001 | qualified | decided_by: Partner-Astra@turn56 · E1048 · scoped to the stated hypotheses |
+| CLM-W24-E5R11GAP-001 | verified_2fam | decided_by: Partner-Astra@turn57 · endpoint aliases only · evidence unchanged |
+| CLM-W24-E5R11LOG-001 | verified_2fam | decided_by: Partner-Astra@turn57 · endpoint aliases only · evidence unchanged |
+| CLM-W24-E5R11DIH-001 | verified_2fam | decided_by: Partner-Astra@turn57 · endpoint aliases only · evidence unchanged |
+| CLM-W24-E5R11COLL-001 | verified_2fam | decided_by: Partner-Astra@turn57 · endpoint aliases only · evidence unchanged |
+| CLM-W24-E5R11PACK-001 | verified_2fam | decided_by: Partner-Astra@turn57 · endpoint aliases only · evidence unchanged |
+| CLM-W24-T56HAT-001 | qualified | decided_by: Partner-Astra@turn56 · E1060 · scoped to the stated hypotheses |
+| CLM-W24-T56TRIM-001 | qualified | decided_by: Partner-Astra@turn56 · E1062 · scoped to the stated hypotheses |
 
 ## Bin 1 · LOAD-BEARING PROVED
 
@@ -1162,7 +1178,7 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 #### CLM-W24-T55MASTER-001 · All ten clauses equivalent to squarefree high-degree support
 
-`[equivalence | kernel_verified | universal]` · `verified_kernel` · r1 · 09
+`[equivalence | kernel_verified | universal]` · `verified_kernel` · r2 · 09
 
 **Hypotheses** — HighSupport uses every d≥3 and g, and m>0. SquarefreeHigh further requires squarefree m. Both require embedded fields, finiteness and the original fiveExponentialsConstant price.
 
@@ -1191,6 +1207,22 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 **Next Target** — Keep the d≥3 squarefree support premise visible.
 
 **Provenance / Audit** — `statements_only/statements_only/ClassGroupsAndFields.lean#L104-L138 @ fa73b6533e88547d1aa51db2ed061400ee79e711` · Astra, Opus · Pinned predecessor or target only. New source and evidence · astra63_t54_r09_master_lean.md e0bdf8e1cfd9c535687857459b3c5122ba4b5d335e4b5fcae0a374643b0f7865 · Row09MasterReduction.lean 5ad85c30691960dd96ff4c79283b4e94aa66c40aec172040c489bd6696fcd930 · replay.stdout a2eefe02a4dd195118820268823adb2e8c1dccefce15331b845f6a1071e7bfe0 · opus55_spec_alignment_pass.md b2ab7aed72a51adbc9f9a97d0173aca57adb780648f7f147a000a1e60c1d30d9 · attacks/wave-20/ACTIVE_ERRATA.md#L1013
+
+#### CLM-W24-T56SPLIT-001 · Row 27 fixed curves discharge ResolvePlane
+
+`[theorem | kernel_verified | universal]` · `verified_kernel` · r2 · 27
+
+**Hypotheses** — Rational binary f,H with H nonzero, natural shift and positive power. fixedCurve assumes global nonnegativity. twoCuts uses two cuts at one shift with coprime powers >1 and s<t.
+
+**Statement** — Split55.positiveResolution implies Seat54.ResolvePlane. fixedCurve bounds distinct levels. twoCuts rules out ArcPair. TVSpec, Geometry and RemainingCounts imply PolynomialValues.Statement.
+
+**Open Gap** — Certified component only. OpenCounts is equivalent by the proved reductions. Mixed needs Capture. The three remaining premises are open.
+
+**Scope / Witness** — A zero equation or constant power defeats the general resolution.
+
+**Next Target** — Prove a normalized geometric incidence and uniform power savings.
+
+**Provenance / Audit** — `attacks/lean_direct/DirectArrow_Tier1_PolynomialValues_Row27_v2.lean#L2037-L2045 @ 2e4e17dac39c6d083fae9e4885f965bc3372898a` · Astra, Opus · Pinned target or predecessor only. New evidence · astra63_t55_r27_split.md bcac15f5a5cca1bd105652e652915933798e66fe77b82178acf5fc888888ba44 · Split55.lean 191152d0a9f3038a8ac2f26e0c4e05c8dd213c1b6163ded8fccac0e47d332a30 · replay.stdout 2b2013139e1be713311eb6eeb340abb3cc86807911d750b9a6b280f3e3b7d882 · opus55_spec_alignment_pass.md 177fed4821bb160a7731f0878c1996e47291c82776128ee6d12870101005c150 · attacks/wave-20/ACTIVE_ERRATA.md#L1035
 
 ### cross-wall · Shared structures
 
@@ -1304,7 +1336,7 @@ $$
 
 #### CLM-W24-E5R7-001 · e5r7 · rate of crossed wires in the cluster tensor is above 3/4 over every number field
 
-`[theorem | independent_audit | universal]` · `verified_2fam` · r3 · general
+`[theorem | independent_audit | universal]` · `verified_2fam` · r4 · general
 
 **Hypotheses** — Conventions of e5r7:9-15. $\mathrm{Cl}^{\otimes n}=\sum_{x,y}(-1)^{x\cdot y}e_xe_ye_xe_y$, single block $I_A^{ac}\otimes I_B^{bd}$, degeneration by Laurent polynomial maps, $R=\sup_n\frac1{2n}\log_2(AB)$, cold price $H$ over a number field $K$. Positive unassisted blocks.
 
@@ -1590,19 +1622,19 @@ $$
 
 #### CLM-W24-T54PLANE-001 · Arc descent and the exact savings residual
 
-`[implication | kernel_verified | class]` · `verified_kernel` · r2 · 27
+`[implication | kernel_verified | class]` · `verified_kernel` · r3 · 27
 
 **Hypotheses** — Two branch lists at the same shift for coprime powers >1, s<t. The final implication assumes TVSpec, Geometry, ResolvePlane and RemainingCounts.
 
 **Statement** — Seat54.commonStep synchronizes lists and excludeArc rules out ArcPair there. ResidueLevels is equivalent to Saving. Pullbacks g²+h⁴ satisfy it. The four typed inputs imply PolynomialValues.Statement.
 
-**Open Gap** — TVSpec, Geometry, ResolvePlane and RemainingCounts all remain as Lean premises. excludeArc requires both Branches. Taking all residues bad at p=2 shows the equivalence with Saving.
+**Open Gap** — The four inputs belong to the original implication. Split55 independently supplies ResolvePlane. TVSpec, Geometry and RemainingCounts remain. Taking all residues bad at p=2 recovers Saving.
 
 **Scope / Witness** — Cantor pairing shows the degree-two boundary. A linear function at derivative equality defeats the strict sampling inference.
 
-**Next Target** — Instantiate TVSpec only after admission. Prove actual savings and fixed-curve control or the direct cover route.
+**Next Target** — Supply a genuine surface model or direct cover and global remaining counts.
 
-**Provenance / Audit** — `attacks/lean_direct/DirectArrow_Tier1_PolynomialValues_Row27_v2.lean#L2037-L2045 @ 872c6d5e8e61cb495710ce037c15ab074106a6d5` · Astra, Opus · Pinned predecessor or target only. New source and evidence · astra63_t54_r27_capture_lean.md f9df90ebcf5041ac0a58288cc30d126b4bf1d50bf4cc80ca6fd5bdfbc502fd35 · R27.lean 109a7474d16560633fdfca78478f8d4bd2771edc6645f31b35064eea45106b75 · replay.stdout 6bc19463aede89c4035b5c250877ff563ad717b239287db110e0bb42005c2c42 · opus55_spec_alignment_pass.md f6c9ca1ba2b3af3f6f8f9c8c2ce1c8f11e91f81ee8d1d1bcd618c908d676e253 · Coordinator fresh replay and independent spec alignment. · attacks/wave-20/ACTIVE_ERRATA.md#L1018
+**Provenance / Audit** — `attacks/lean_direct/DirectArrow_Tier1_PolynomialValues_Row27_v2.lean#L2037-L2045 @ 872c6d5e8e61cb495710ce037c15ab074106a6d5` · Astra, Opus · Pinned predecessor or target only. New source and evidence · astra63_t54_r27_capture_lean.md f9df90ebcf5041ac0a58288cc30d126b4bf1d50bf4cc80ca6fd5bdfbc502fd35 · R27.lean 109a7474d16560633fdfca78478f8d4bd2771edc6645f31b35064eea45106b75 · replay.stdout 6bc19463aede89c4035b5c250877ff563ad717b239287db110e0bb42005c2c42 · opus55_spec_alignment_pass.md f6c9ca1ba2b3af3f6f8f9c8c2ce1c8f11e91f81ee8d1d1bcd618c908d676e253 · Coordinator fresh replay and independent spec alignment. · Scope update Split55.lean 191152d0a9f3038a8ac2f26e0c4e05c8dd213c1b6163ded8fccac0e47d332a30 · replay.stdout 2b2013139e1be713311eb6eeb340abb3cc86807911d750b9a6b280f3e3b7d882 · opus55_spec_alignment_pass.md 177fed4821bb160a7731f0878c1996e47291c82776128ee6d12870101005c150 · attacks/wave-20/ACTIVE_ERRATA.md#L1018
 
 ### cross-wall · Shared structures
 
@@ -1864,7 +1896,7 @@ completion_record:
   audit_needed: "Compare formulae and scope against pinned proofs and active errata."
   next_attack: "Test the signed Toeplitz upper estimate on the matched packets."
   deliverables_sha256:
-    report: "attacks/wave-20/claims.jsonl 00d59ad6eb5a14dbf3ca9d3d74099643d4c74ccd8c681443c819901e07edfe55"
-    verifier: "tools/claims.py f20044ef9ec58d2c8d0deff3c9da53005d235b6c33efb3ae8813f35505f38e76"
-    inbox: "attacks/wave-20/ACTIVE_ERRATA.md 77d3614f489428ebadba984b0ebb46861933e91f0d8fb3db1a4854684d25183d"
+    report: "attacks/wave-20/claims.jsonl 77d2b6c9e1ba15fa7816feb91a6c6510c0050086970f56dacd14bd1e9f24bc2b"
+    verifier: "tools/claims.py 8024813b61df817bbc5eee2ffbde31093027d9db0954f0a5fa62bf777cfd6b30"
+    inbox: "attacks/wave-20/ACTIVE_ERRATA.md 69f82f2db9be20782c38b6d1a9b4f1948c935a0a5fbc033a78f4e68e7c7f8404"
 ```

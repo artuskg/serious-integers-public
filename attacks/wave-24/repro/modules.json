@@ -1,0 +1,126 @@
+{
+  "wires": {
+    "external": {},
+    "modules": {
+      "Frozen": "e17314a3f71ff12359985ac623f25b4d24f1f67b33ed6090b1115fc75ab011f8",
+      "RateJets": "6b92429a77bc7c4924ddd4c0e42df43e4b1f47ff495360f3fec60a122a070ccd",
+      "Proof": "2c30300556b1385fb58c1a03d8bda7d84a5a1310aa3b035476253c420912f4c4",
+      "SeedData": "d58797b953ad38ed185c4f38c07afb1804eed1ef8b1f199c1abdff3e943068ff",
+      "Seed": "31c5b7e8740fc0c6f6d24a9af5c3789f6fd96853f4345d5ae5c0c98cc9881557",
+      "LaurentCoordinates": "132e805a8169411967bd1fcea0e44473c382608f12582f088498ff74e66c072b",
+      "WalshDescent": "3b237f033a7a0274bfd5ee538829b2167003612eadb77685e32ab1ac8987f015",
+      "QuadraticRate": "a0ada38c08f62ff5e87c5dfd393f9d34a470482bda5e61baf494f8be5fc2e37d"
+    },
+    "inspect": {
+      "RateJets": [
+        "Jets.blocks",
+        "rate_one_charZero",
+        "rate_one",
+        "rate_rat"
+      ],
+      "QuadraticRate": [
+        "CWDescent.family",
+        "CWDescent.field_rate",
+        "CWDescent.numberField_rate",
+        "CWDescent.rational_rate"
+      ]
+    },
+    "receipt_sha256": [
+      "722d1456a6c5899bd6c96629dae0924a742d20ebdce2d9f7d22b6a6713d81309",
+      "ae0d18dce0e56ebf2e8f1055d903f8ceeaa80139b904df523bc4ce8baf1f651b"
+    ],
+    "mode": "replay"
+  },
+  "fields": {
+    "external": {
+      "statements_only.ClassGroupsAndFields": "f9639ab93cd0eabaa42d1cdc0296d9b809e9c266a888864785048431947370af"
+    },
+    "modules": {
+      "Frozen": "f482902efd5efc0396be4b3646473490a2f1a768244ac4f00484d854b785f601",
+      "CubicEmbeddingIndex": "c55cb3c3453eaba024a2a22c3353ab9b0f6c5ffa3efe51b4c2ec0f50e1034eca",
+      "IntegralGramBound": "c2d6e489cbb72643f796c5b03003f75887ac3c6a9aa5949d45dd8a6504ee5271",
+      "DiscriminantWitness": "b13241224fbafef36cce846a356565d3b4cdfc3df5b1fa78be49dcae5ea2664c",
+      "SupportToMalle": "4359c304c09a62f061f95e3036eabd79d73a506eaff0989b7757c5841b244817",
+      "R09CGT": "195233f354116d19c2c4c577e6be7c90dffd525ea14e61eeea1d90417816c180",
+      "TowerFrozen": "44b230ade2ab12dbdf3d303ee1c947d25f2515a0f14c78cf59f59744e033aa07",
+      "TowerProof": "b2cb977cfc888476e88cd55a3a31dfc2dabaa7bb3814f4f278a0db5e8d4653fa",
+      "Row09MasterReduction": "5ad85c30691960dd96ff4c79283b4e94aa66c40aec172040c489bd6696fcd930",
+      "EmbeddedHermite": "2e34ae5bfb2559cf880c20daa351829af2f3cd248ba2c068db2c46f126927c2b",
+      "CubicTableCount": "d9c8c247ac0d10a3e184bba8c01ad6c784d583624dc92eaa9b917ae5ed56b342",
+      "CyclicOrbit": "a2e7f09ffc42d054dee11e4d80a5ccd73693f52475e8b1aaf804c72c0912df17",
+      "OrbitDiscriminant": "164e7257d3686648a5d15ccdc967eaed004a9fbec345825f936a08afadb7bbfd",
+      "CubicResolvent": "f000539da3bd4353b81fc2d7d8860d71af50dc11c7707636b716297d1e623d93",
+      "CyclicCubicCount": "a1d207e71460571a2c6338bd188fc5ba33075b47ef87b2c1607cd2efa4f9ba77",
+      "CubicIntegralReduction": "a89db2f254e4dda4a2f0c62ad9ad9d1b96136d76a6f03bd2ac6d8d62824bd7f1",
+      "Proof": "bd9afd1ab021357c83399338e900e549ef13dbcd2d19951871974f72b9fa75c8",
+      "Unconditional44C": "37189a8833373bd74968bff3d6dcfad85bb8271339f5f66b4dbbc60d96466878"
+    },
+    "inspect": {
+      "DiscriminantWitness": [
+        "EmbeddingIndex.discriminant_witness"
+      ],
+      "SupportToMalle": [
+        "EmbeddingIndex.universal",
+        "EmbeddingIndex.bounded_degree"
+      ],
+      "R09CGT": [
+        "support_to_CGT"
+      ],
+      "Row09MasterReduction": [
+        "Row09MasterReduction.master",
+        "Row09MasterReduction.radicalMaster"
+      ],
+      "Unconditional44C": [
+        "Row09Unconditional44C.cubic_nearly_linear_and_malle"
+      ]
+    },
+    "receipt_sha256": [
+      "a2eefe02a4dd195118820268823adb2e8c1dccefce15331b845f6a1071e7bfe0",
+      "944f3fa6aff437a2cecbfc66a69e760c0e7d18470368724ee275cc56609e0e91",
+      "e96741a263c87b30633e1bb147fcda01bef4c831e674272b88d1ec9c4cb02a3a",
+      "d22ff41f566a931f686fca2efd5e19c0dcad830b4e1d3fb4b52c44b8567559ba"
+    ],
+    "mode": "replay"
+  },
+  "values": {
+    "external": {
+      "PolynomialValues": "d354dfbd3fbecd32f074da5291bb9b642f463c50a55f3ad24ce0c7504d61107a",
+      "OAI.NumberTheory.Vojta.Statements": "3ceeb58dc38e6800f5b726fb16a971051d50b0b2b64a5f67a2b867fb32e1004b"
+    },
+    "modules": {
+      "DiscriminantsAndLevelCounts": "03373bff4d4b0f3bfed78d535b67f19bdade46606d5c4099d1a4bf912f373c3f",
+      "ResidueSlices": "6803319e4ee276738c2c2a80691654b873c0e92cd7cda3ac144b0e870aca7799",
+      "BoxResidueLevels": "22aa05af943b8e9a0a6b2229baa652d496c7fadc89ba5ee21b88a8d489174e89",
+      "Pencil": "90d964c7e0c3132a1aaaf407afaae6dc6255034a8f9715da84e15016f270413e",
+      "R27": "109a7474d16560633fdfca78478f8d4bd2771edc6645f31b35064eea45106b75",
+      "Split55": "191152d0a9f3038a8ac2f26e0c4e05c8dd213c1b6163ded8fccac0e47d332a30",
+      "R27Cusp56": "2f55eab43f553283af1c9be11a7d2cf1048e010fdc32176ebdd743ac3bde9402",
+      "R27Cover56": "afb43e194af11ee52be96ec32464bc36812580254a220273b170ec0d1c900103"
+    },
+    "inspect": {},
+    "receipt_sha256": [],
+    "mode": "source-only",
+    "terminal_lf_restore": {
+      "R27Cover56": "174baf3ff75fe10e263704e2b0bcd259a29642dca04c180b289578d04d0dfe39"
+    }
+  },
+  "skolem": {
+    "external": {
+      "SkolemPositivity": "f161819761171e2896a388ac30e9165dc46c8e72fcbc70c5ffc856c143c32fe7",
+      "EVInterface": "67574c956bc9a6c7530079fa59eb84ba4a320236b0cb297f252d205675467098",
+      "EVDefinitions": "3d0c07736124263c0a355c1a80d4673c05cebb37bffd7368eb409a97015b28b5"
+    },
+    "modules": {
+      "Persistence": "5d3d15bb526d257a55ef4af8944cc6f3504c687b5dbe61eaac9ad7751c2879b7",
+      "Frozen": "81929ca8b1a1221c06e94d9c7fab2f004e154b8bc9e8f14f127f3eb508e95483",
+      "R31Effective": "f8721f7b7e425bbd3e3da756cfd19f0bafc457389cd89f7123b13e8273dc83b1",
+      "R31Expand56": "83b7baa980c1799b9b9ca3066383b62b8470b77d9a6c27088dad715415426f50"
+    },
+    "inspect": {},
+    "receipt_sha256": [],
+    "mode": "source-only",
+    "terminal_lf_restore": {
+      "R31Expand56": "2c6faa9dbb027051d3c8d2f41a2bd9021f5e6b3188a1b0a818975681d5c5681e"
+    }
+  }
+}

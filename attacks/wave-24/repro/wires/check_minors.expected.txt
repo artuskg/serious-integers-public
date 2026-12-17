@@ -1,0 +1,4 @@
+prime 1000003 rows in mask then j order, columns from 1
+n=8 m=5 r=8 k=11 g=17 e=80 q=192 block=159x32 det=404902 gap_det=281911 duplicate_row=0 duplicate_gap_row=0
+n=9 m=6 r=8 k=10 g=49 e=192 q=368 block=271x64 det=856042 gap_det=91046 duplicate_row=0 duplicate_gap_row=0
+Both integer jet tests passed.

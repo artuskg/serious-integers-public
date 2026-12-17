@@ -1,0 +1,77 @@
+# Reproducing the Wave 24 results
+
+There are two Lean source collections with complete local imports and two source-only collections. The revised manuscript on ordinary class groups is being checked separately. Preserve the directories separately. In particular, the three modules named `Frozen` have different meanings. The arithmetic checks require Python 3.10 or later, the standard library and enabled assertions.
+
+| Result | Evidence and limits |
+|---|---|
+| [Crossed wires](wires/rate.md) | [RateJets](wires/RateJets.lean) proves the characteristic-zero single-block supremum. Non-attainment is a separate paper deduction. [QuadraticRate](wires/QuadraticRate.lean) proves the earlier lower bound by descent. The [two rectangular certificates](wires/finite.md) check interpolation determinants. |
+| [Embedded fields](fields/findings.md) | [The master reduction](fields/Row09MasterReduction.lean) is an equivalence. [The unconditional cubic result](fields/Unconditional44C.lean) supplies two degree-three slices. |
+| [Polynomial values](values/findings.md) | The fixed-curve resolution has prior independent kernel and specification checks. The remaining geometric and counting premises are explicit. External interface unavailable in this distribution. |
+| [Recurrences](skolem/findings.md) | Prepared transitions and initial lists. The uniform solver construction remains open. External interfaces unavailable in this distribution. |
+
+## Offline verification
+
+From this directory in a checkout containing the original statement archive, run the following. A nonzero exit or any output difference requires investigation.
+
+~~~sh
+python3 -IBS replay.py --dry-run
+python3 -IBS wires/check_minors.py | diff -u wires/check_minors.expected.txt -
+~~~
+
+The [module inventory](modules.json) pins source bytes in build order, the original challenge files, the absent external dependencies, the advertised declarations and hashes of earlier execution records. The [checksums](SHA256SUMS) cover every other file in this directory. The dry run checks all sources against the inventory and prints the exact Lean inspection code without invoking Lean. It lists missing dependencies for the two source-only collections. The external record hashes identify historical runs and are unnecessary to run these checks.
+
+Two source-only files, `R27Cover56.lean` and `R31Expand56.lean`, omit one empty line at the very end. The inventory retains each original SHA-256 in `terminal_lf_restore`. The dry run reconstructs the original bytes in memory by appending one LF and verifies both digests. All other Lean sources are byte-identical to the originals.
+
+## Kernel replay instructions
+
+Use [Lean 4.34.1](https://github.com/leanprover/lean4/commit/5045d0056413266e57c625dcd7c365b10e377c52) and a clean, prepared [Mathlib checkout](https://github.com/leanprover-community/mathlib4/commit/d13f23b723b8a846827a245b89c10fc7d3f11612) at the specified revisions. Use its pinned Lake dependencies and standard compiled cache. Set `MATHLIB` to that checkout and `BUILD` to a fresh writable directory. These commands retain their output directories, including failed attempts.
+
+~~~sh
+python3 -IBS replay.py --run wires --mathlib "$MATHLIB" --out "$BUILD/wires"
+python3 -IBS replay.py --run fields --mathlib "$MATHLIB" --out "$BUILD/fields"
+~~~
+
+The runner compiles in dependency order, checks module resolution, prints theorem types, checks ownership and transitive axioms of the named declarations, and calls `leanchecker -v --fresh`. Only `propext`, `Classical.choice` and `Quot.sound` are allowed for those results. The unmodified field statement includes an admitted lowercase theorem and serves as a negative control. The general propositions use the uppercase definitions. The runner checks selected endpoints. A mathematical review must also check that the definitions express the intended problem.
+
+The prior runs used these source hashes. The reproduction driver in this package has received an offline inventory test only. Its first complete independent kernel run is pending. No new whole-statement closure is asserted.
+
+<details>
+<summary>Scope and verification record</summary>
+
+### LOAD-BEARING conclusions
+
+The inventory checks local import order, source bytes and selected theorem names. The rectangular determinant checks have deterministic reference output.
+
+### UNRESOLVED questions
+
+Running the new kernel driver end to end requires the specified Lean and Mathlib revisions. Two other collections lack interfaces.
+
+### HUNCHES
+
+None.
+
+### NEGATIVE REGISTER
+
+Using one shared module directory would conflate different definitions of Frozen.
+
+### DO-NOT-REDO
+
+Reject a run with an unexpected module path or a theorem that depends on the archive placeholder.
+
+```yaml
+completion_record:
+  proved: "The inventory checks local import order, source bytes and selected theorem names. The rectangular determinant checks have deterministic reference output."
+  open_assumptions: "Running the new kernel driver end to end requires the specified Lean and Mathlib revisions. Two other collections lack interfaces."
+  hunches: "none"
+  refuted: "No new refutations"
+  do_not_redo: "Reject a run with an unexpected module path or a theorem that depends on the archive placeholder."
+  gate_c_delta: "0/6 anchors, 0/41 files"
+  gate_d_delta: "0/6 anchors, 0/41 files"
+  research_leverage: "Source verification for README.md"
+  audit_needed: "Running the new kernel driver end to end requires the specified Lean and Mathlib revisions. Two other collections lack interfaces."
+  next_attack: "Reproduce each self-contained collection in its own fresh directory."
+  deliverables_sha256:
+    evidence: "attacks/wave-24/repro/modules.json 9bcd3c46c078d471d234644c9b17b6cb32c4defa0820df5c5ac4ae109a6b0aea"
+```
+
+</details>
