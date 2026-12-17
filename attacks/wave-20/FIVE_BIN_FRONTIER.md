@@ -11,7 +11,7 @@ Archive SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a
 
 ## 41-Row Scoreboard
 
-113 executive cards of 1139 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
+113 executive cards of 1146 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
 
 Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FULL.md#row-02) [03](FIVE_BIN_FRONTIER_FULL.md#row-03) [04](FIVE_BIN_FRONTIER_FULL.md#row-04) [05](FIVE_BIN_FRONTIER_FULL.md#row-05) [06](FIVE_BIN_FRONTIER_FULL.md#row-06) [07](FIVE_BIN_FRONTIER_FULL.md#row-07) [08](FIVE_BIN_FRONTIER_FULL.md#row-08) [09](FIVE_BIN_FRONTIER_FULL.md#row-09) [10](FIVE_BIN_FRONTIER_FULL.md#row-10) [11](FIVE_BIN_FRONTIER_FULL.md#row-11) [12](FIVE_BIN_FRONTIER_FULL.md#row-12) [13](FIVE_BIN_FRONTIER_FULL.md#row-13) [14](FIVE_BIN_FRONTIER_FULL.md#row-14) [15](FIVE_BIN_FRONTIER_FULL.md#row-15) [16](FIVE_BIN_FRONTIER_FULL.md#row-16) [17](FIVE_BIN_FRONTIER_FULL.md#row-17) [18](FIVE_BIN_FRONTIER_FULL.md#row-18) [19](FIVE_BIN_FRONTIER_FULL.md#row-19) [20](FIVE_BIN_FRONTIER_FULL.md#row-20) [21](FIVE_BIN_FRONTIER_FULL.md#row-21) [22](FIVE_BIN_FRONTIER_FULL.md#row-22) [23](FIVE_BIN_FRONTIER_FULL.md#row-23) [24](FIVE_BIN_FRONTIER_FULL.md#row-24) [25](FIVE_BIN_FRONTIER_FULL.md#row-25) [26](FIVE_BIN_FRONTIER_FULL.md#row-26) [27](FIVE_BIN_FRONTIER_FULL.md#row-27) [28](FIVE_BIN_FRONTIER_FULL.md#row-28) [29](FIVE_BIN_FRONTIER_FULL.md#row-29) [30](FIVE_BIN_FRONTIER_FULL.md#row-30) [31](FIVE_BIN_FRONTIER_FULL.md#row-31) [32](FIVE_BIN_FRONTIER_FULL.md#row-32) [33](FIVE_BIN_FRONTIER_FULL.md#row-33) [34](FIVE_BIN_FRONTIER_FULL.md#row-34) [35](FIVE_BIN_FRONTIER_FULL.md#row-35) [36](FIVE_BIN_FRONTIER_FULL.md#row-36) [37](FIVE_BIN_FRONTIER_FULL.md#row-37) [38](FIVE_BIN_FRONTIER_FULL.md#row-38) [39](FIVE_BIN_FRONTIER_FULL.md#row-39) [40](FIVE_BIN_FRONTIER_FULL.md#row-40) [41](FIVE_BIN_FRONTIER_FULL.md#row-41)
 
@@ -222,9 +222,16 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-T62FIB-001 | qualified | decided_by: Partner-Astra@turn62 · E1124 · scoped disposition only |
 | CLM-W24-T62DIFF-001 | qualified | decided_by: Partner-Astra@turn62 · E1128 · scoped disposition only |
 | CLM-W24-T62MARK-001 | qualified | decided_by: Partner-Astra@turn62 · E1130 · scoped disposition only |
-| CLM-W24-T62COUNT-001 | qualified | decided_by: Partner-Astra@turn62 · E1131 · scoped disposition only |
-| CLM-W24-T62GRID-001 | qualified | decided_by: Partner-Astra@turn62 · E1133 · scoped disposition only |
+| CLM-W24-T62COUNT-001 | verified_2fam | decided_by: Partner-Astra@turn63 · E1136 · scoped disposition only |
+| CLM-W24-T62GRID-001 | verified_2fam | decided_by: Partner-Astra@turn63 · E1137 · scoped disposition only |
 | CLM-W24-T62DIV-001 | qualified | decided_by: Partner-Astra@turn62 · E1134 · scoped disposition only |
+| CLM-W24-T63FIELDS-001 | qualified | decided_by: Partner-Astra@turn63 · E1140 · scoped disposition only |
+| CLM-W24-T63MOVING-001 | qualified | decided_by: Partner-Astra@turn63 · E1141 · scoped disposition only |
+| CLM-W24-T63ORIGIN-001 | qualified | decided_by: Partner-Astra@turn63 · E1142 · scoped disposition only |
+| CLM-W24-T63SMOOTH-001 | qualified | decided_by: Partner-Astra@turn63 · E1143 · scoped disposition only |
+| CLM-W24-T63JAC-001 | qualified | decided_by: Partner-Astra@turn63 · E1144 · scoped disposition only |
+| CLM-W24-T63JOINT-001 | qualified | decided_by: Partner-Astra@turn63 · E1145 · scoped disposition only |
+| CLM-W24-T63SURV-001 | qualified | decided_by: Partner-Astra@turn63 · E1146 · scoped disposition only |
 
 ## Bin 1 · LOAD-BEARING PROVED
 
@@ -2108,7 +2115,7 @@ completion_record:
   audit_needed: "Compare formulae and scope against pinned proofs and active errata."
   next_attack: "Test the signed Toeplitz upper estimate on the matched packets."
   deliverables_sha256:
-    report: "attacks/wave-20/claims.jsonl 61a0bad6376d07f3e1c57d9686efa79496362f03f1564a2005c16603e1ce94b6"
+    report: "attacks/wave-20/claims.jsonl ea0f28014085c4561bd8590126e376274bbbd312e79329f25e62c00e80979da0"
     verifier: "tools/claims.py 8024813b61df817bbc5eee2ffbde31093027d9db0954f0a5fa62bf777cfd6b30"
-    inbox: "attacks/wave-20/ACTIVE_ERRATA.md eaee48f4a3c8d7825ccff9186332b4523e0a3abcdfcaca635d7aae27aca03fb6"
+    inbox: "attacks/wave-20/ACTIVE_ERRATA.md eb67466940151c81e1def425262ee7325f5f04cee5dcb8a862bcc5d37d1df09b"
 ```

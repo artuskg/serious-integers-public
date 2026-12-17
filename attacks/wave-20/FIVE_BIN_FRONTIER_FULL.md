@@ -21,7 +21,7 @@ Archive SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a
 | <a id="row-06"></a>06 | `BombieriLangConjecture.lean` | Open | CLM-LEAN-008 |
 | <a id="row-07"></a>07 | `BombieriLangHeights.lean` | Open | CLM-LEAN-008 |
 | <a id="row-08"></a>08 | `BombieriLangHypersurface.lean` | Open | CLM-LEAN-008 |
-| <a id="row-09"></a>09 | `ClassGroupsAndFields.lean` | Open | CLM-O-001, CLM-O-002, CLM-O-003, CLM-O-004, CLM-O-010, CLM-O-011, CLM-B2-027, CLM-B2-028, CLM-B3-007, CLM-CP-W3-002, CLM-CP-W3-004, CLM-CP-W3-005, CLM-CP-W3-008, CLM-CP-W3-009, CLM-CP-W3-017, CLM-CP-W3-018, CLM-W22-P6-003, CLM-W22-P6-005, CLM-W22-P6-010, CLM-W22-P6-017, CLM-CP-W3-059, CLM-CP-W3-060, CLM-CP-W3-061, CLM-CP-W3-062, CLM-CP-W3-063, CLM-CP-W3-064, CLM-CP-W3-065, CLM-CP-W3-066, CLM-CP-W3-067, CLM-CP-W3-068, CLM-CP-W3-071, CLM-CP-W3-072, CLM-CP-W3-074, CLM-CP-W3-083, CLM-CP-W3-084, CLM-CP-W3-086, CLM-CP-W3-087, CLM-W22B-P1-003, CLM-W22B-P1-014, CLM-CP-W3-089, CLM-CP-W3-092, CLM-CP-W3-100, CLM-COACH06-009, CLM-CP-W3-113, CLM-CP-W3-114, CLM-CP-W3-120, CLM-CP-W3-124, CLM-W21-E5R2-008, CLM-W23-P1-001, CLM-W23-P1-002, CLM-W23-P1-003, CLM-W23-P1-004, CLM-W23-P1-005, CLM-W23-P1-006, CLM-W23-P1-007, CLM-W23-P1-008, CLM-W23-P1-009, CLM-W23-P1-012, CLM-W23-P1-019, CLM-W23-P1-020, CLM-W23-P1-022, CLM-W24-T36Z-001, CLM-W24-T37Z09-001, CLM-W24-T45C31-001, CLM-W24-T44C09-001, CLM-W24-T46CROOT-001, CLM-W24-T46CSQRT-001, CLM-W24-T47CRES-001, CLM-W24-T47QSIGN-001, CLM-W24-T47H3-001, CLM-W24-T46FSPEC-001, CLM-W24-T47Q09-001, CLM-W24-T48Q229-001, CLM-W24-T48QSPREAD-001, CLM-W24-T48QRANK-001, CLM-W24-T50Q4027-001, CLM-W24-T49FUM-001, CLM-W24-T49D09-001, CLM-W24-T50QPROD-001, CLM-W24-T50FPHI-001, CLM-W24-T49FGUARD-001, CLM-W24-T49DNARROW-001, CLM-W24-T48C3-001, CLM-W24-T48Q2-001, CLM-W24-T51L5-001, CLM-W24-T52INDEX-001, CLM-W24-T52GRID-001, CLM-W24-T5344C-001, CLM-W24-T53CGT-001, CLM-W24-T53STRATA-001, CLM-W24-E5R10-001, CLM-W24-E5R10P-001, CLM-W24-E5R10C-001, CLM-W24-T54PRICE-001, CLM-W24-T55MASTER-001, CLM-W24-T55LOW-001, CLM-W24-T55BIN-001, CLM-W24-T55TWO-001, CLM-W24-T55PAD-001, CLM-W24-E5R11GAP-001, CLM-W24-E5R11LOG-001, CLM-W24-E5R11DIH-001, CLM-W24-E5R11COLL-001, CLM-W24-E5R11PACK-001, CLM-W24-T58GRID-001, CLM-W24-T60HILBERT-001, CLM-W24-E5R12V-001, CLM-W24-E5R12Y-001, CLM-W24-E5R12Y3-001, CLM-W24-E5R12W-001, CLM-W24-E5R12X-001, CLM-W24-E5R12D-001, CLM-W24-E5R12F-001, CLM-W24-E5R12B1-001, CLM-W24-E5R12YV-001, CLM-W24-E5R12YVI-001, CLM-W24-T62GRID-001 |
+| <a id="row-09"></a>09 | `ClassGroupsAndFields.lean` | Open | CLM-O-001, CLM-O-002, CLM-O-003, CLM-O-004, CLM-O-010, CLM-O-011, CLM-B2-027, CLM-B2-028, CLM-B3-007, CLM-CP-W3-002, CLM-CP-W3-004, CLM-CP-W3-005, CLM-CP-W3-008, CLM-CP-W3-009, CLM-CP-W3-017, CLM-CP-W3-018, CLM-W22-P6-003, CLM-W22-P6-005, CLM-W22-P6-010, CLM-W22-P6-017, CLM-CP-W3-059, CLM-CP-W3-060, CLM-CP-W3-061, CLM-CP-W3-062, CLM-CP-W3-063, CLM-CP-W3-064, CLM-CP-W3-065, CLM-CP-W3-066, CLM-CP-W3-067, CLM-CP-W3-068, CLM-CP-W3-071, CLM-CP-W3-072, CLM-CP-W3-074, CLM-CP-W3-083, CLM-CP-W3-084, CLM-CP-W3-086, CLM-CP-W3-087, CLM-W22B-P1-003, CLM-W22B-P1-014, CLM-CP-W3-089, CLM-CP-W3-092, CLM-CP-W3-100, CLM-COACH06-009, CLM-CP-W3-113, CLM-CP-W3-114, CLM-CP-W3-120, CLM-CP-W3-124, CLM-W21-E5R2-008, CLM-W23-P1-001, CLM-W23-P1-002, CLM-W23-P1-003, CLM-W23-P1-004, CLM-W23-P1-005, CLM-W23-P1-006, CLM-W23-P1-007, CLM-W23-P1-008, CLM-W23-P1-009, CLM-W23-P1-012, CLM-W23-P1-019, CLM-W23-P1-020, CLM-W23-P1-022, CLM-W24-T36Z-001, CLM-W24-T37Z09-001, CLM-W24-T45C31-001, CLM-W24-T44C09-001, CLM-W24-T46CROOT-001, CLM-W24-T46CSQRT-001, CLM-W24-T47CRES-001, CLM-W24-T47QSIGN-001, CLM-W24-T47H3-001, CLM-W24-T46FSPEC-001, CLM-W24-T47Q09-001, CLM-W24-T48Q229-001, CLM-W24-T48QSPREAD-001, CLM-W24-T48QRANK-001, CLM-W24-T50Q4027-001, CLM-W24-T49FUM-001, CLM-W24-T49D09-001, CLM-W24-T50QPROD-001, CLM-W24-T50FPHI-001, CLM-W24-T49FGUARD-001, CLM-W24-T49DNARROW-001, CLM-W24-T48C3-001, CLM-W24-T48Q2-001, CLM-W24-T51L5-001, CLM-W24-T52INDEX-001, CLM-W24-T52GRID-001, CLM-W24-T5344C-001, CLM-W24-T53CGT-001, CLM-W24-T53STRATA-001, CLM-W24-E5R10-001, CLM-W24-E5R10P-001, CLM-W24-E5R10C-001, CLM-W24-T54PRICE-001, CLM-W24-T55MASTER-001, CLM-W24-T55LOW-001, CLM-W24-T55BIN-001, CLM-W24-T55TWO-001, CLM-W24-T55PAD-001, CLM-W24-E5R11GAP-001, CLM-W24-E5R11LOG-001, CLM-W24-E5R11DIH-001, CLM-W24-E5R11COLL-001, CLM-W24-E5R11PACK-001, CLM-W24-T58GRID-001, CLM-W24-T60HILBERT-001, CLM-W24-E5R12V-001, CLM-W24-E5R12Y-001, CLM-W24-E5R12Y3-001, CLM-W24-E5R12W-001, CLM-W24-E5R12X-001, CLM-W24-E5R12D-001, CLM-W24-E5R12F-001, CLM-W24-E5R12B1-001, CLM-W24-E5R12YV-001, CLM-W24-E5R12YVI-001, CLM-W24-T62GRID-001, CLM-W24-T63SURV-001 |
 | <a id="row-10"></a>10 | `DedekindConjecture.lean` | Open | CLM-W2-002, CLM-W2-003, CLM-W2-004, CLM-W2-005, CLM-W2-006, CLM-W2-007, CLM-W2-008, CLM-W2-009, CLM-W2-010, CLM-X-001, CLM-X-002, CLM-X-003, CLM-B2-016, CLM-B2-017, CLM-B3-004, CLM-B3-010, CLM-B4-015, CLM-B4-016, CLM-B4-017, CLM-B4-018, CLM-B4-019, CLM-B4-020, CLM-B4-021, CLM-B4-022, CLM-B4-023, CLM-B4-024, CLM-B5-004, CLM-W21-S-025, CLM-W21-R2-001, CLM-W21-R2-002, CLM-W21-R2-003, CLM-W21-R3-003, CLM-W21-E2R1-003, CLM-W21-E2R1-004, CLM-W21-R11-001, CLM-W21-R11-002, CLM-W21-R11-003, CLM-W21-E2R3-004, CLM-W21-E2R3-005, CLM-CP-W2-001, CLM-CP-W2-002, CLM-CP-W2-003, CLM-CP-W2-004, CLM-CP-W2-005, CLM-CP-W2-006, CLM-CP-W2-007, CLM-W21-E3R1-004, CLM-W21-E3R1-005, CLM-CP-W2-008, CLM-CP-W2-009, CLM-CP-W2-010, CLM-CP-W2-011, CLM-CP-W2-012, CLM-CP-W2-013, CLM-W21-E3R2-004, CLM-CP-W2-014, CLM-CP-W2-015, CLM-CP-W2-016, CLM-CP-W2-017, CLM-CP-W2-018, CLM-CP-W2-019, CLM-CP-W2-020, CLM-CP-W2-021, CLM-CP-W2-022, CLM-CP-W2-023, CLM-CP-W2-024, CLM-CP-W2-025, CLM-CP-W2-026, CLM-CP-W2-027, CLM-CP-W2-028, CLM-CP-W2-029, CLM-CP-W2-030, CLM-W21-E3R3-001, CLM-W21-E3R3-002, CLM-W21-E3R3-003, CLM-CP-W2-031, CLM-CP-W2-032, CLM-CP-W2-033, CLM-CP-W2-034, CLM-CP-W2-035, CLM-CP-W1-047, CLM-CP-W1-048, CLM-CP-W2-036, CLM-CP-W2-037, CLM-CP-W2-038, CLM-CP-W2-039, CLM-CP-W2-040, CLM-CP-W2-041, CLM-CP-W2-042, CLM-W21-E4R1-001, CLM-W21-E4R1-002, CLM-W21-E4R1-003, CLM-W21-E4R1-004, CLM-CP-W2-043, CLM-CP-W2-044, CLM-CP-W2-045, CLM-W22-P2-001, CLM-W22-P2-002, CLM-W22-P2-003, CLM-W22-P2-004, CLM-W22-P2-005, CLM-W22-P2-006, CLM-W22-P2-007, CLM-W22-P2-008, CLM-W22-P2-009, CLM-W22-P2-010, CLM-W22-P2-011, CLM-W22-P3-001, CLM-W22-P3-002, CLM-W22-P3-003, CLM-W22-P3-004, CLM-W22-P3-005, CLM-W22-P3-006, CLM-W22-P3-007, CLM-W22-P3-008, CLM-W22-P3-009, CLM-W22-P3-010, CLM-W21-E4R2-001, CLM-W21-E4R2-002, CLM-W21-E4R2-003, CLM-W21-E4R2-004, CLM-CP-W2-046, CLM-CP-W2-047, CLM-CP-W2-048, CLM-CP-W2-049, CLM-CP-W2-050, CLM-CP-W2-051, CLM-CP-W1-081, CLM-CP-W1-082, CLM-CP-W1-083, CLM-W21-E4R3-001, CLM-W21-E4R3-002, CLM-W21-E4R3-003, CLM-W21-E4R3-004, CLM-CP-W1-084, CLM-CP-W1-085, CLM-CP-W1-086, CLM-CP-W1-087, CLM-CP-W1-088, CLM-CP-W1-089, CLM-CP-W1-090, CLM-CP-W1-092, CLM-CP-W2-052, CLM-CP-W2-053, CLM-CP-W2-054, CLM-CP-W2-055, CLM-CP-W2-056, CLM-CP-W2-057, CLM-CP-W2-058, CLM-CP-W2-059, CLM-CP-W2-060, CLM-CP-W2-061, CLM-CP-W2-062, CLM-CP-W2-063, CLM-CP-W2-064, CLM-CP-W2-065, CLM-CP-W2-066, CLM-CP-W2-067, CLM-CP-W2-068, CLM-CP-W2-069, CLM-CP-W2-070, CLM-CP-W2-071, CLM-CP-W2-072, CLM-CP-W2-073, CLM-CP-W2-074, CLM-CP-W2-075, CLM-CP-W2-076, CLM-CP-W2-077, CLM-CP-W2-078, CLM-CP-W2-079, CLM-CP-W1-112, CLM-CP-W1-113, CLM-CP-W1-114, CLM-W21-E5R1-001, CLM-W21-E5R1-002, CLM-W21-E5R1-003, CLM-W21-E5R1-007, CLM-CP-W2-080, CLM-CP-W2-081, CLM-CP-W2-082, CLM-CP-W2-083, CLM-CP-W2-084, CLM-CP-W2-085, CLM-CP-W2-086, CLM-CP-W2-087, CLM-CP-W2-088, CLM-W22B-P2-001, CLM-W22B-P2-002, CLM-W22B-P2-003, CLM-W22B-P2-004, CLM-W22B-P2-005, CLM-W22B-P2-006, CLM-W22B-P2-007, CLM-W22B-P2-008, CLM-W22B-P2-009, CLM-W22B-P2-010, CLM-W22B-P2-011, CLM-W22B-P2-012, CLM-W22B-P2-013, CLM-W22B-P2-014, CLM-W22B-P2-015, CLM-W22B-P2-016, CLM-W22B-P2-017, CLM-CP-W2-089, CLM-CP-W2-090, CLM-CP-W2-091, CLM-CP-W2-092, CLM-CP-W2-093, CLM-CP-W2-094, CLM-CP-W2-095, CLM-CP-W2-096, CLM-CP-W2-097, CLM-CP-W2-098, CLM-CP-W2-099, CLM-CP-W2-100, CLM-CP-W2-101, CLM-CP-W2-102, CLM-CP-W2-103, CLM-CP-W2-104, CLM-W22B-P1-002, CLM-W22B-P1-001, CLM-W22B-P1-003, CLM-W22B-P1-004, CLM-W22B-P1-005, CLM-W22B-P1-006, CLM-W22B-P1-016, CLM-W22B-P1-019, CLM-W22B-P1-021, CLM-W22B-P1-023, CLM-W22B-P1-025, CLM-W22B-P1-026, CLM-W22B-P1-027, CLM-W22B-P1-032, CLM-W22B-P1-034, CLM-CP-W2-105, CLM-CP-W2-106, CLM-CP-W2-107, CLM-CP-W2-108, CLM-CP-W2-109, CLM-CP-W2-110, CLM-CP-W2-111, CLM-CP-W2-112, CLM-CP-W2-113, CLM-CP-W2-114, CLM-CP-W2-115, CLM-CP-W2-116, CLM-CP-W2-117, CLM-CP-W2-118, CLM-CP-W2-119, CLM-CP-W2-120, CLM-CP-W2-121, CLM-CP-W2-122, CLM-CP-W2-123, CLM-CP-W2-124, CLM-CP-W2-125, CLM-CP-W2-126, CLM-CP-W2-127, CLM-CP-W2-128, CLM-CP-W2-129, CLM-CP-W2-130, CLM-CP-W2-131, CLM-CP-W2-132, CLM-CP-W2-133, CLM-COACH06-006, CLM-COACH06-007, CLM-COACH06-008, CLM-CP-W2-134, CLM-CP-W2-135, CLM-CP-W2-136, CLM-CP-W2-137, CLM-CP-W2-138, CLM-CP-W2-139, CLM-CP-W2-140, CLM-CP-W2-141, CLM-CP-W2-142, CLM-W21-E5R2-001, CLM-W21-E5R2-002, CLM-W21-E5R2-003, CLM-W21-E5R2-004, CLM-W21-E5R2-009, CLM-CP-W2-143, CLM-CP-W2-144, CLM-CP-W2-145, CLM-CP-W2-146, CLM-CP-W2-147, CLM-CP-W2-148, CLM-CP-W2-149, CLM-CP-W2-150, CLM-CP-W2-151, CLM-CP-W2-152, CLM-CP-W2-153, CLM-CP-W2-154, CLM-CP-W2-155, CLM-CP-W2-156, CLM-CP-W2-157, CLM-W23-P2-001, CLM-W23-P2-002, CLM-W23-P2-003, CLM-W23-P2-004, CLM-W23-P2-005, CLM-W23-P2-006, CLM-W23-P2-007, CLM-W23-P2-008, CLM-W23-P2-009, CLM-W23-P2-010, CLM-W23-P1-018, CLM-W21-E3R3-005, CLM-W21-E3R3-006, CLM-W21-E3R3-007, CLM-W24-T54CONE-001, CLM-W24-T55MARK-001, CLM-W24-T56HAT-001, CLM-W24-T59MARK-001, CLM-W24-T60JETS-001, CLM-W24-T61CLUSTER-001, CLM-W24-T62DIV-001 |
 | <a id="row-11"></a>11 | `EffectiveFaltings.lean` | Open | CLM-LEAN-011 |
 | <a id="row-12"></a>12 | `EffectiveFaltingsCosets.lean` | Open | CLM-LEAN-011 |
@@ -39,11 +39,11 @@ Archive SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a
 | <a id="row-24"></a>24 | `HeightConjecture.lean` | Open | CLM-O-005, CLM-W22B-P3-001, CLM-W22B-P3-002, CLM-W22B-P3-003, CLM-W22B-P3-004, CLM-W22B-P3-005, CLM-W22B-P3-006, CLM-W22B-P3-008, CLM-W22B-P3-016, CLM-W22B-P3-019, CLM-W22B-P3-020, CLM-W22B-P3-021, CLM-W22B-P3-024, CLM-W22B-P3-025, CLM-W22B-P3-026, CLM-W22B-P3-031, CLM-W21-E5R2-007, CLM-W23-P1-012 |
 | <a id="row-25"></a>25 | `LangSilvermanConjecture.lean` | Open | CLM-W3-001, CLM-W3-002, CLM-W3-003, CLM-W3-004, CLM-W3-005, CLM-W3-006, CLM-W3-008, CLM-W3-009, CLM-W3-010, CLM-W3-011, CLM-X-001, CLM-X-002, CLM-X-003, CLM-B2-018, CLM-B2-019, CLM-B2-020, CLM-B2-021, CLM-B2-022, CLM-B2-023, CLM-B2-024, CLM-B3-005, CLM-B3-006, CLM-B3-010, CLM-B4-025, CLM-B4-026, CLM-B4-027, CLM-B4-028, CLM-B4-029, CLM-B5-005, CLM-W21-S-026, CLM-W21-S-029, CLM-W21-R2-001, CLM-W21-R2-002, CLM-W21-R2-003, CLM-W21-R2-004, CLM-W21-R3-001, CLM-W21-R3-002, CLM-W21-R3-004, CLM-W21-R3-005, CLM-W21-E2R1-002, CLM-CP-W1-003, CLM-W21-E2R3-001, CLM-W21-E2R3-002, CLM-W21-E2R3-003, CLM-CP-W1-011, CLM-CP-W1-012, CLM-W21-E3R1-001, CLM-W21-E3R1-002, CLM-W21-E3R1-003, CLM-W21-E3R2-001, CLM-W21-E3R2-002, CLM-W21-E3R2-003, CLM-CP-W3-001, CLM-CP-W3-002, CLM-CP-W3-003, CLM-CP-W3-004, CLM-CP-W3-005, CLM-CP-W3-006, CLM-CP-W3-007, CLM-W21-E3R3-004, CLM-CP-W3-008, CLM-CP-W3-009, CLM-CP-W1-046, CLM-CP-W1-047, CLM-CP-W1-048, CLM-CP-W3-010, CLM-CP-W3-011, CLM-CP-W3-012, CLM-CP-W3-013, CLM-CP-W3-014, CLM-CP-W3-015, CLM-CP-W3-016, CLM-CP-W3-017, CLM-CP-W3-018, CLM-CP-W3-019, CLM-CP-W3-020, CLM-CP-W3-021, CLM-CP-W3-022, CLM-CP-TF-001, CLM-CP-W3-023, CLM-W22-P4-001, CLM-W22-P4-002, CLM-W22-P4-003, CLM-W22-P4-004, CLM-W22-P4-005, CLM-W22-P4-006, CLM-W22-P4-007, CLM-W22-P4-008, CLM-W22-P4-009, CLM-W22-P4-010, CLM-W22-P4-011, CLM-W21-E4R2-004, CLM-CP-W3-024, CLM-CP-W3-025, CLM-CP-W3-026, CLM-CP-W3-027, CLM-CP-W3-028, CLM-CP-W3-029, CLM-CP-W3-030, CLM-CP-W3-031, CLM-CP-W3-032, CLM-CP-W3-033, CLM-CP-W3-034, CLM-CP-W3-035, CLM-CP-W3-036, CLM-CP-W1-075, CLM-CP-W1-076, CLM-CP-W1-077, CLM-CP-W1-078, CLM-CP-W1-079, CLM-CP-W1-080, CLM-CP-W1-081, CLM-CP-W1-082, CLM-CP-W1-083, CLM-CP-W3-037, CLM-CP-W3-038, CLM-CP-W3-039, CLM-CP-W3-040, CLM-CP-W3-041, CLM-W21-E4R3-005, CLM-CP-W1-088, CLM-CP-W1-089, CLM-CP-W1-091, CLM-CP-W1-092, CLM-CP-W1-093, CLM-CP-W1-094, CLM-CP-W1-095, CLM-CP-W1-096, CLM-CP-W1-097, CLM-CP-W1-098, CLM-CP-W1-099, CLM-CP-W1-100, CLM-CP-W1-101, CLM-CP-W1-102, CLM-CP-W1-103, CLM-CP-W3-042, CLM-CP-W3-043, CLM-CP-W3-044, CLM-CP-W3-045, CLM-CP-W3-046, CLM-CP-W3-047, CLM-CP-W3-048, CLM-CP-W3-049, CLM-CP-W3-050, CLM-CP-W3-051, CLM-CP-W3-052, CLM-CP-W3-053, CLM-CP-W3-054, CLM-CP-W3-055, CLM-CP-W3-056, CLM-CP-W3-057, CLM-CP-W3-058, CLM-CP-W3-059, CLM-CP-W3-060, CLM-CP-W3-061, CLM-CP-W3-062, CLM-CP-W3-063, CLM-CP-W3-064, CLM-CP-W3-065, CLM-CP-W3-066, CLM-CP-W3-067, CLM-CP-W1-104, CLM-CP-W1-105, CLM-CP-W1-106, CLM-CP-W1-107, CLM-CP-W1-108, CLM-CP-W1-109, CLM-CP-W1-110, CLM-CP-W1-111, CLM-CP-W1-112, CLM-CP-W1-113, CLM-CP-W1-114, CLM-CP-W1-115, CLM-CP-W1-116, CLM-CP-W1-117, CLM-CP-W1-118, CLM-CP-W1-119, CLM-CP-W1-120, CLM-CP-W1-121, CLM-CP-W1-122, CLM-CP-W1-123, CLM-CP-W1-124, CLM-CP-W1-125, CLM-CP-W1-126, CLM-CP-W1-127, CLM-CP-W1-128, CLM-CP-W3-068, CLM-CP-W3-069, CLM-CP-W3-070, CLM-CP-W3-071, CLM-CP-W3-072, CLM-CP-W3-073, CLM-CP-W3-074, CLM-CP-W3-075, CLM-CP-W3-076, CLM-CP-W3-077, CLM-W21-E5R1-004, CLM-W21-E5R1-005, CLM-W21-E5R1-006, CLM-W21-E5R1-007, CLM-W22B-P3-006, CLM-W22B-P3-007, CLM-W22B-P3-008, CLM-W22B-P3-009, CLM-W22B-P3-015, CLM-W22B-P3-016, CLM-W22B-P3-017, CLM-W22B-P3-018, CLM-W22B-P3-019, CLM-W22B-P3-020, CLM-W22B-P3-021, CLM-W22B-P3-024, CLM-W22B-P3-025, CLM-W22B-P3-026, CLM-W22B-P3-027, CLM-W22B-P3-029, CLM-W22B-P3-031, CLM-CP-W3-078, CLM-CP-W3-079, CLM-CP-W3-080, CLM-CP-W3-084, CLM-CP-W3-085, CLM-CP-W3-086, CLM-CP-W3-087, CLM-W22B-P1-016, CLM-W22B-P1-017, CLM-W22B-P1-018, CLM-W22B-P1-020, CLM-W22B-P1-022, CLM-W22B-P1-023, CLM-W22B-P1-033, CLM-CP-W1-129, CLM-CP-W1-130, CLM-CP-W1-131, CLM-CP-W1-132, CLM-CP-W1-133, CLM-CP-W1-134, CLM-CP-W1-135, CLM-CP-W1-136, CLM-CP-W1-137, CLM-CP-W1-138, CLM-CP-W1-139, CLM-CP-W1-140, CLM-CP-W1-141, CLM-CP-W1-142, CLM-CP-W1-143, CLM-CP-W1-144, CLM-CP-W1-145, CLM-CP-W1-146, CLM-CP-W1-147, CLM-CP-W1-148, CLM-CP-W1-149, CLM-CP-W1-150, CLM-CP-W1-151, CLM-CP-W1-152, CLM-CP-W1-153, CLM-CP-W1-154, CLM-CP-W1-155, CLM-CP-W3-088, CLM-CP-W3-089, CLM-CP-W3-090, CLM-CP-W3-091, CLM-CP-W3-092, CLM-CP-W3-093, CLM-CP-W3-094, CLM-CP-W3-095, CLM-CP-W3-096, CLM-CP-W3-097, CLM-CP-W3-098, CLM-CP-W3-099, CLM-CP-W3-100, CLM-CP-W1-156, CLM-CP-W1-157, CLM-CP-W1-158, CLM-CP-W1-159, CLM-CP-W1-160, CLM-CP-W1-161, CLM-CP-W1-162, CLM-CP-W1-163, CLM-CP-W1-164, CLM-CP-W1-165, CLM-CP-W1-166, CLM-CP-W1-167, CLM-CP-W1-168, CLM-CP-W1-169, CLM-CP-W1-170, CLM-CP-W1-171, CLM-COACH06-010, CLM-CP-W1-172, CLM-CP-W1-173, CLM-CP-W1-174, CLM-CP-W1-175, CLM-CP-W1-176, CLM-CP-W1-177, CLM-CP-W1-178, CLM-CP-W1-179, CLM-CP-W1-180, CLM-CP-W1-181, CLM-CP-W1-182, CLM-CP-W3-101, CLM-CP-W3-102, CLM-CP-W3-103, CLM-CP-W3-104, CLM-CP-W3-105, CLM-CP-W3-106, CLM-CP-W3-107, CLM-CP-W3-108, CLM-CP-W3-109, CLM-CP-W3-110, CLM-CP-W3-111, CLM-CP-W3-112, CLM-CP-W3-113, CLM-CP-W3-114, CLM-CP-W3-115, CLM-CP-W3-116, CLM-CP-W3-117, CLM-CP-W3-118, CLM-CP-W3-119, CLM-CP-W3-120, CLM-CP-W3-121, CLM-CP-W3-122, CLM-CP-W3-123, CLM-CP-W3-124, CLM-W21-E5R2-005, CLM-W21-E5R2-006, CLM-W21-E5R2-008, CLM-CP-W1-183, CLM-CP-W1-184, CLM-CP-W1-185, CLM-CP-W1-186, CLM-CP-W1-187, CLM-CP-W1-188, CLM-CP-W1-189, CLM-W23-P1-001, CLM-W23-P1-002, CLM-W23-P1-003, CLM-W23-P1-004, CLM-W23-P1-005, CLM-W23-P1-012, CLM-W23-P1-014, CLM-W23-P1-019, CLM-W23-P1-020, CLM-W23-P1-022 |
 | <a id="row-26"></a>26 | `MordellPlaneCurves.lean` | Open | CLM-LEAN-026 |
-| <a id="row-27"></a>27 | `PolynomialValues.lean` | Gate C Tier-1 paper-qualified | CLM-W1-005, CLM-W1-007, CLM-W24-T51R27-001, CLM-W24-T52BAD-001, CLM-W24-T53SLICE-001, CLM-W24-T53CAP-001, CLM-W24-T54PLANE-001, CLM-W24-T56SPLIT-001, CLM-W24-T56COVER-001, CLM-W24-T56CUSP-001, CLM-W24-T58SIEVE-001, CLM-W24-T59COUNTS-001, CLM-W24-T59SELECT-001, CLM-W24-T60MOVE-001, CLM-W24-T60FACES-001, CLM-W24-T61GERMS-001, CLM-W24-T61SHEAR-001, CLM-W24-T61POLY-001, CLM-W24-T62MARK-001, CLM-W24-T62COUNT-001 |
+| <a id="row-27"></a>27 | `PolynomialValues.lean` | Gate C Tier-1 paper-qualified | CLM-W1-005, CLM-W1-007, CLM-W24-T51R27-001, CLM-W24-T52BAD-001, CLM-W24-T53SLICE-001, CLM-W24-T53CAP-001, CLM-W24-T54PLANE-001, CLM-W24-T56SPLIT-001, CLM-W24-T56COVER-001, CLM-W24-T56CUSP-001, CLM-W24-T58SIEVE-001, CLM-W24-T59COUNTS-001, CLM-W24-T59SELECT-001, CLM-W24-T60MOVE-001, CLM-W24-T60FACES-001, CLM-W24-T61GERMS-001, CLM-W24-T61SHEAR-001, CLM-W24-T61POLY-001, CLM-W24-T62MARK-001, CLM-W24-T62COUNT-001, CLM-W24-T63ORIGIN-001, CLM-W24-T63SMOOTH-001, CLM-W24-T63JAC-001 |
 | <a id="row-28"></a>28 | `SerreUniformityQuestion.lean` | Open | CLM-O-008, CLM-B2-025, CLM-B2-026, CLM-B3-008, CLM-W21-S-027, CLM-CP-W3-003, CLM-CP-W3-004, CLM-CP-W3-010, CLM-CP-W3-018, CLM-CP-W3-019, CLM-CP-W3-020, CLM-CP-W3-054, CLM-CP-W3-055, CLM-CP-W3-059, CLM-CP-W3-060, CLM-CP-W3-062, CLM-CP-W3-067, CLM-CP-W3-068, CLM-CP-W3-069, CLM-CP-W3-070, CLM-CP-W3-073, CLM-CP-W3-078, CLM-CP-W3-079, CLM-CP-W3-081, CLM-CP-W3-082, CLM-CP-W3-083, CLM-CP-W3-084, CLM-CP-W3-087, CLM-W22B-P1-016, CLM-CP-W3-088, CLM-CP-W3-089, CLM-CP-W3-090, CLM-CP-W3-093, CLM-CP-W3-094, CLM-CP-W3-095, CLM-CP-W3-096, CLM-CP-W3-097, CLM-CP-W3-098, CLM-CP-W3-100, CLM-COACH06-009, CLM-COACH06-010, CLM-CP-W3-101, CLM-CP-W3-102, CLM-CP-W3-103, CLM-CP-W3-104, CLM-CP-W3-105, CLM-CP-W3-106, CLM-CP-W3-107, CLM-CP-W3-108, CLM-CP-W3-109, CLM-CP-W3-110, CLM-CP-W3-111, CLM-CP-W3-112, CLM-CP-W3-113, CLM-CP-W3-114, CLM-CP-W3-115, CLM-CP-W3-118, CLM-CP-W3-120, CLM-CP-W3-123, CLM-CP-W3-124, CLM-W21-E5R2-008, CLM-W23-P1-014, CLM-W23-P1-019 |
 | <a id="row-29"></a>29 | `ShafarevichVarieties.lean` | Open | CLM-HIST-029 |
 | <a id="row-30"></a>30 | `SharpMordellConjecture.lean` | Open | CLM-LEAN-030 |
-| <a id="row-31"></a>31 | `SkolemPositivity.lean` | Gate C Tier-1 paper-qualified | CLM-W1-004, CLM-W1-006, CLM-B2-012, CLM-B3-003, CLM-B4-012, CLM-B4-013, CLM-B4-014, CLM-W22B-P5-001, CLM-W22B-P5-002, CLM-W22B-P5-003, CLM-W22B-P5-004, CLM-W22B-P5-005, CLM-W22B-P5-006, CLM-W22B-P5-007, CLM-W22B-P5-008, CLM-W22B-P5-009, CLM-W22B-P5-010, CLM-W22B-P5-011, CLM-W22B-P5-012, CLM-W22B-P5-013, CLM-W22B-P5-014, CLM-W22B-P5-015, CLM-COACH06-003, CLM-COACH06-004, CLM-COACH06-011, CLM-W23-R31-LEAN-001, CLM-W23-R31-LEAN-002, CLM-W23-R31-LEAN-003, CLM-W23-R31-LEAN-004, CLM-W23-P1-013, CLM-W23-P5-001, CLM-W23-P5-002, CLM-W23-P5-003, CLM-W23-P5-004, CLM-W23-P5-005, CLM-W23-P5-006, CLM-W23-P5-007, CLM-W23-P5-008, CLM-W23-P5-009, CLM-W23-P5-010, CLM-W23-P5-011, CLM-W23-P5-012, CLM-W24-T51R31-001, CLM-W24-T52LAST-001, CLM-W24-T52EVEN-001, CLM-W24-T54LAST-001, CLM-W24-T55DESC-001, CLM-W24-T55TORUS-001, CLM-W24-T55SCAN-001, CLM-W24-T56ROOT-001, CLM-W24-T56TURN-001, CLM-W24-T56FOUR-001, CLM-W24-T56SHIFT-001, CLM-W24-T58GRAPH-001, CLM-W24-T58PROVIDER-001, CLM-W24-T59SERVICE-001, CLM-W24-T60JOIN-001, CLM-W24-T61MODEL-001, CLM-W24-T62DIFF-001 |
+| <a id="row-31"></a>31 | `SkolemPositivity.lean` | Gate C Tier-1 paper-qualified | CLM-W1-004, CLM-W1-006, CLM-B2-012, CLM-B3-003, CLM-B4-012, CLM-B4-013, CLM-B4-014, CLM-W22B-P5-001, CLM-W22B-P5-002, CLM-W22B-P5-003, CLM-W22B-P5-004, CLM-W22B-P5-005, CLM-W22B-P5-006, CLM-W22B-P5-007, CLM-W22B-P5-008, CLM-W22B-P5-009, CLM-W22B-P5-010, CLM-W22B-P5-011, CLM-W22B-P5-012, CLM-W22B-P5-013, CLM-W22B-P5-014, CLM-W22B-P5-015, CLM-COACH06-003, CLM-COACH06-004, CLM-COACH06-011, CLM-W23-R31-LEAN-001, CLM-W23-R31-LEAN-002, CLM-W23-R31-LEAN-003, CLM-W23-R31-LEAN-004, CLM-W23-P1-013, CLM-W23-P5-001, CLM-W23-P5-002, CLM-W23-P5-003, CLM-W23-P5-004, CLM-W23-P5-005, CLM-W23-P5-006, CLM-W23-P5-007, CLM-W23-P5-008, CLM-W23-P5-009, CLM-W23-P5-010, CLM-W23-P5-011, CLM-W23-P5-012, CLM-W24-T51R31-001, CLM-W24-T52LAST-001, CLM-W24-T52EVEN-001, CLM-W24-T54LAST-001, CLM-W24-T55DESC-001, CLM-W24-T55TORUS-001, CLM-W24-T55SCAN-001, CLM-W24-T56ROOT-001, CLM-W24-T56TURN-001, CLM-W24-T56FOUR-001, CLM-W24-T56SHIFT-001, CLM-W24-T58GRAPH-001, CLM-W24-T58PROVIDER-001, CLM-W24-T59SERVICE-001, CLM-W24-T60JOIN-001, CLM-W24-T61MODEL-001, CLM-W24-T62DIFF-001, CLM-W24-T63FIELDS-001, CLM-W24-T63MOVING-001 |
 | <a id="row-32"></a>32 | `SkolemProblem.lean` | Open | CLM-B2-008, CLM-B2-009, CLM-B4-013, CLM-W23-P1-013 |
 | <a id="row-33"></a>33 | `SzpiroConjecture.lean` | Open | CLM-LEAN-033, CLM-W21-E5R2-007 |
 | <a id="row-34"></a>34 | `SzpiroConjectureSharp.lean` | Open | CLM-LEAN-033, CLM-W21-E5R2-007 |
@@ -12791,19 +12791,35 @@ $$
 
 #### CLM-W24-T62GRID-001 · Compulsory pair factors and weighted quadratic projections
 
-`[implication | unchecked | class]` · `qualified` · r1 · 09
+`[implication | independent_audit | class]` · `verified_2fam` · r2 · 09
 
-**Hypotheses** — Simultaneous polynomial vanishing on genuine bad grids at j=4. Separately choose one representative per inverse pair in ordinary quadratic fifth torsion.
+**Hypotheses** — At j=4 or 3 require collective vanishing on all genuine bad test rows. Separately take all inverse pairs in ordinary quadratic fifth torsion of absolute discriminant D.
 
-**Statement** — Reported pair cost 620926124, simultaneous exponents ≥562141160 and b₄≤d(G°)+8703884. Weighted bins give h₅≤1+2 ceil(7 exp(−59)D^κ)bⱼ for κ=53/240 or 41/144 at j=4 or 3.
+**Statement** — The ideal is F times the residual ideal off F. At j=4 the per-slot cost is 620926124 with simultaneous exponents ≥562141160 and b₄≤d(G°)+8703884. At j=3 use 101719222, 92022832 and 2396702. Both signatures give h₅≤1+2 ceil(7 exp(−59)D^κ)bⱼ at κ=53/240,41/144 respectively.
 
-**Open Gap** — [unchecked] Paper only. No upper bound on the residual degree or tail occupancy.
+**Open Gap** — Paper bounds. The finite table has separate computation. The half split above the printed cutoff still needs actual survivor occupancy. Neither an upper grid price nor an explicit uniform torsion target follows.
 
 **Scope / Witness** — Smaller subsets can all be bad while injective tests succeed. Removing pair factors from actual survivors leaves an occupancy problem.
 
-**Next Target** — Control actual survivors after the complementary half split.
+**Next Target** — Control selected products at small content in large-norm cells.
 
-**Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L1108-L1108 @ c584b8e3c88d04baf82ab28bf442c174ed93952a` · Astra · [unchecked] Single lineage. The Git reference is predecessor context only. astra63_t61_ns_gridprice.md e3537e69df5615050efbe26dd0548b1a304f4c4d87384032615db2dd065639b9 · obstruction.md 5e6798b914606fa46bc94003e80adba453e9c58483bdf47fdaa077c50174009c · application.md 9a694267a9fba05deeb1934c6d04130e6368755bd160c0e9ee757c0c2ec5441f · attacks/wave-20/ACTIVE_ERRATA.md#L1133
+**Provenance / Audit** — `attacks/wave-24/repro/fields/grid_price.md#L1-L380 @ ed38d63897c04c2484cd4309735002839c9fb2bf` · Astra, Carbon · obstruction.md 5e6798b914606fa46bc94003e80adba453e9c58483bdf47fdaa077c50174009c · application.md 9a694267a9fba05deeb1934c6d04130e6368755bd160c0e9ee757c0c2ec5441f · packet 6244c48546c7aefe72515b966219d387324a7fe6c5a5f4fd0e30d843f225b6e6 · blind c0332eae8d72b0dc0e66275df3fd9f9d6739415c1d8c6c343140778a35a9a934 §§2.0–2.7 and E1138. The reviewer derived q,T. Exact computation of p,S₁,S₂ checked separately by direct enumeration and Möbius inversion. · staged L1–380 file b8ef217caed29b3e924edaf5b2614622b665a11676d5823eb7f6c3a439752b5d span 0f4d301b504805d62474efcd766a1bb36fe0394318bd979e67aef53b5899b92c · attacks/wave-20/ACTIVE_ERRATA.md#L1137
+
+#### CLM-W24-T63SURV-001 · Localized survivor moment and double occupancy in one subgroup
+
+`[implication | unchecked | class]` · `qualified` · r1 · 09
+
+**Hypotheses** — Selected inverse pairs with compatible lifts and real-unit control. Split-norm localization assumes failure of the stated target.
+
+**Statement** — A both-sign second moment localizes more than H/3 inverse pairs above X_* under failure. In an infinite imaginary family both inverse pairs of one order-five subgroup occupy one split cell for each j=3,4.
+
+**Open Gap** — [unchecked] No full large-norm residual price, uniform occupancy bound or new torsion coefficient.
+
+**Scope / Witness** — The family tests cap one. Two points do not contradict a larger average budget.
+
+**Next Target** — Bound residual selected products with small content at the printed half price.
+
+**Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L1133-L1133 @ ed8727bee6f1d9277f76ae69efcdb4388c4e7517` · Astra · [unchecked] One lineage. Git span is predecessor context only. astra63_t62_ns_survivors.md bd339b92218b83082c53a681df03596dc97c0d52beb3a596d4d628a85d8f66fe · survivors.md aca6a00f316061b7ca268668460d08de342746a6976aa411c800befb8f9e5024 · family.md e6019fe96eee9e22c5127540213f5d45db9dbf7111fffea9b874e9cbb9c58204 · attacks/wave-20/ACTIVE_ERRATA.md#L1146
 
 ### O · Other archive targets
 
@@ -13897,19 +13913,99 @@ $$
 
 #### CLM-W24-T62COUNT-001 · Distinct polynomial values from a simultaneous Jacobian bound
 
-`[implication | unchecked | class]` · `qualified` · r1 · 27
+`[implication | independent_audit | class]` · `verified_2fam` · r2 · 27
 
-**Hypotheses** — Assume Capture, nonnegative rational f on the integer plane and the single-parameter and parity exclusions.
+**Hypotheses** — Degree-one Capture with boundary only, inert-prime sieve, fixed-curve saving and local cusp comparison. Rational f nonnegative on the integer plane with no single-parameter or finite affine parity cover.
 
-**Statement** — The proposed simultaneous comparison for fixed lists off one cut and two rate arguments yield O(N^(1−δ)) distinct values for all large real N uniformly in representatives.
+**Statement** — For each finite list and η>0 one rational cut suffices for |Jac(P,Q)|≤C H^η max(1,|P|)max(1,|Q|). Two filters then give O(N^(1−δ)) distinct levels at every sufficiently large real N with δ>0 depending on f.
 
-**Open Gap** — [unchecked] Paper only. Model descent, metric sign, swap descent, Laurent step and finite cover require review. No sector or full-file claim.
+**Open Gap** — Paper implication. Capture and cited inputs remain. No bound on all representatives, sector estimate, universal numerical δ or formal closure.
 
 **Scope / Witness** — The uncut estimate fails on (t³,t²) with P=x²−y³ and Q=y. Infinite representatives can occur.
 
-**Next Target** — Construct the comparison on a genuine Capture model.
+**Next Target** — Build common-centre quotient towers and realize the logarithmic comparison.
 
-**Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L1116-L1116 @ c584b8e3c88d04baf82ab28bf442c174ed93952a` · Astra · [unchecked] Single lineage. The Git reference is predecessor context only. astra63_t61_r27_count.md c45fcd5eebfb9a6ce943c6ec27f9431f538e9867e3be07003a49e78fb44d36c1 · Count.md fd704c51d6cc073a3956c2497ceff12f5339447030eaf4db200b72ff1cd5a389 · attacks/wave-20/ACTIVE_ERRATA.md#L1131
+**Provenance / Audit** — `attacks/wave-24/repro/values/Count.md#L1-L165 @ ed38d63897c04c2484cd4309735002839c9fb2bf` · Astra, Carbon · Count.md fd704c51d6cc073a3956c2497ceff12f5339447030eaf4db200b72ff1cd5a389 · packet 6244c48546c7aefe72515b966219d387324a7fe6c5a5f4fd0e30d843f225b6e6 · blind c0332eae8d72b0dc0e66275df3fd9f9d6739415c1d8c6c343140778a35a9a934 §§1a–1e. Take max with 1 and use the nonshear argument at zero. · staged L1–165 file 155ee52e36791a0fa594ca1c2c26d24f280276cec74b0876bd1e6e2ae9f007ab span fd704c51d6cc073a3956c2497ceff12f5339447030eaf4db200b72ff1cd5a389 · attacks/wave-20/ACTIVE_ERRATA.md#L1136
+
+#### CLM-W24-T63FIELDS-001 · Dimension and sections on the selected recurrence model
+
+`[implication | unchecked | class]` · `qualified` · r1 · 31
+
+**Hypotheses** — Every verified u and α on the original telescope, using the actual error line over baseMap hu α.
+
+**Statement** — The two separate endpoints supply dimension r+2 for FixedRank.Canonical and Growth.FiniteSections including degree zero for Big.
+
+**Open Gap** — [unchecked] Fresh coordinator replay passed. Joint import and blind alignment pending. Construct and external positive solveSpec remain.
+
+**Scope / Witness** — The chosen error line matters. A generic positive-degree argument omits the zeroth power.
+
+**Next Target** — Join the endpoints on the identical telescope and discharge Construct at the observed reading.
+
+**Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L1128-L1128 @ ed8727bee6f1d9277f76ae69efcdb4388c4e7517` · Astra · [unchecked] One lineage. Git span is predecessor context only. astra63_t62_r31_dim.md d8fcb220fc199bd751210ebdbcdc2e1650b2263ee07289e22be28244d0732404 · R31Dim62.lean 0b55eebd7247995348445d3d5ca243c9cfa3f1e15a759bb805087330ecd099e7 · astra63_t62_r31_finsect.md 56bc31fe2f6ff6d6f4eec99d772828283e5300a174dcf2b2cf72f4191e6ab960 · R31Finsect62.lean f962d7a30f74aa417c063cb6a362918f84cd6a3e2afd67db3de5121cf029042a · replay.stdout 55b7c58989b5de00512c1bc7906b7e7d74a527e410b3630e500104b8d07b4494 · attacks/wave-20/ACTIVE_ERRATA.md#L1140
+
+#### CLM-W24-T63MOVING-001 · Pivot kernels and one chart for the moving recurrence graph
+
+`[implication | unchecked | class]` · `qualified` · r1 · 31
+
+**Hypotheses** — Required readings for the generic field and pivot transport. Exact moving M=1 root for the chart assertions.
+
+**Statement** — One generic field, exact pivot kernels and ordered transport. All twelve contact identities and a signed LocalFrame on D(bd) are formal candidates. A separate paper argument covers twelve charts.
+
+**Open Gap** — [unchecked] Coordinator replay supports the Lean subset. Blind alignment, other primes, overlaps and uniform Relative remain.
+
+**Scope / Witness** — The known collision prime (1,−1,0) lies in D(bd). The corner (0,0,0) lies outside. One selected root cannot witness Construct on all requests.
+
+**Next Target** — Produce all-prime frames and transitions on the selected geometry, then the general construction.
+
+**Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L1129-L1129 @ ed8727bee6f1d9277f76ae69efcdb4388c4e7517` · Astra · [unchecked] One lineage. Git span is predecessor context only. astra63_t62_r31_construct.md 68a6709db96e7b5bcbf4b6c1a016647cfb8e2b32135d0fed03df59db4611431e · R31Construct62.lean bceb86ee0262a5fc6ec5c1374083104a0253a332061fe544b5ea3ee71c337aec · MovingRelative.md ab346d40d3690db637eaef6b337f8ce82aded248ba63178c66b4344f31499141 · replay.stdout 55b7c58989b5de00512c1bc7906b7e7d74a527e410b3630e500104b8d07b4494 · attacks/wave-20/ACTIVE_ERRATA.md#L1141
+
+#### CLM-W24-T63ORIGIN-001 · Projective origin and local successor data for the pencil
+
+`[implication | unchecked | class]` · `qualified` · r1 · 27
+
+**Hypotheses** — Positive total degree over the rationals, original ordered pair and initial mass N².
+
+**Statement** — The projective61 origin realizes both planes, the generic square and the finite algebra. There is ordered division, a local parameter system and affected-point control before and after.
+
+**Open Gap** — [unchecked] Joint replay and alignment pending at the cut. Smoothness on saturated charts, crossings, global divided sections and the terminal tower remain.
+
+**Scope / Witness** — A local computation before saturation need not describe the proper transform.
+
+**Next Target** — Prove composite smoothness on both saturated charts and a genuine tower successor.
+
+**Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L1132-L1132 @ ed8727bee6f1d9277f76ae69efcdb4388c4e7517` · Astra · [unchecked] One lineage. Git span is predecessor context only. astra63_t62_r27_origin.md daf1b6ff3f2220ff7bd3886f90d67dd05af55ac690924298c2a354213fd45f83 · R27Projective62.lean b11eb3864b911c79a11576250627af4d9b3880ae1a3e5e80ae57efb4aa0c46aa · R27Origin62.lean 65919607613ffd2ee463d4b73ff06e58dde8d1fe724f4938f5b7b5e7c95b1ccc · R27Division62.lean 3b0bb8a8ae1991b6871ef245b4f1f22fa91c2d1eab84cd12da78a395f36e13c2 · R27Point62.lean 6f8ec2b72dbf066347a93775cd4af26f305d210d5887696224b93227c2450f62 · R27Successor62.lean d3173ed0344576133a047d4117285c19c9f27c3293cf7e2d3878b7f2c7c405f7 · attacks/wave-20/ACTIVE_ERRATA.md#L1142
+
+#### CLM-W24-T63SMOOTH-001 · Closed-point smoothness and a provenance-preserving pencil
+
+`[implication | unchecked | class]` · `qualified` · r1 · 27
+
+**Hypotheses** — An extension of the transcendental f for the smoothness proof. A tower for the reached free pair.
+
+**Statement** — The closed stalk lift gives Smooth P.p. Reached T and its actual two unit opens supply a glued map, Extension and Compared for the same terminal data.
+
+**Open Gap** — [unchecked] Joint replay and alignment pending at the cut. Tower, sector comparison and plane work remain.
+
+**Scope / Witness** — Reselecting an arbitrary free pair can lose the history attached to its terminal data.
+
+**Next Target** — Prove terminal charts with the same pair throughout.
+
+**Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L1130-L1130 @ ed8727bee6f1d9277f76ae69efcdb4388c4e7517` · Astra · [unchecked] One lineage. Git span is predecessor context only. astra63_t62_r27_smooth.md 952feb4b632c40aadc8688416d2fa4735af00f6b1d9a2e12b780e9e6254c0a3d · R27Local62.lean 1ed45a86905f288e0ab9ff380bee4a0c1f3112d3da1d1964725cc4101b5c28ee · R27Smooth62.lean d08368e3ee7070bce7fa6c42c16c0c5c560704536c18b20c113bb51ddf8eced8 · R27Line62.lean acbcf7f5f8c530514f175184a7cc789067483797409e4d3325756eb374bb87eb · attacks/wave-20/ACTIVE_ERRATA.md#L1143
+
+#### CLM-W24-T63JAC-001 · Conditional simultaneous bound for signed polynomial jets
+
+`[implication | unchecked | class]` · `qualified` · r1 · 27
+
+**Hypotheses** — Row27.Capture and Count62.Construction on the actual orbit families.
+
+**Statement** — Count62.simultaneous builds one cut and a common Jacobian estimate. A separate formal counterexample excludes deleting the cut at η=1/6.
+
+**Open Gap** — [unchecked] Joint replay and alignment pending at the cut. The common-centre towers, finish and counting tail still need formal realization.
+
+**Scope / Witness** — At (t³,t²) take x²−y³ and y. The first factor vanishes while its first derivative grows.
+
+**Next Target** — Construct Orbit L T → Nonempty (Tower L T) in Count62.
+
+**Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L1131-L1131 @ ed8727bee6f1d9277f76ae69efcdb4388c4e7517` · Astra · [unchecked] One lineage. Git span is predecessor context only. astra63_t62_r27_count_lean.md 5ac48ced191febb22238219c3855ec6d589e336d8fb24320bb14d67a974bd1fd · Frozen.lean a342b6f8c52e5542da00d753958ac97fe18c35d3af691868c1a0d6995f9c4bd6 · R27Count62.lean d185e288729fd2997dffa2b6afd432bc7dbe691f68904cfa507dbd73ca92fa68 · attacks/wave-20/ACTIVE_ERRATA.md#L1144
 
 ### cross-wall · Shared structures
 
@@ -15640,6 +15736,22 @@ $$
 **Next Target** — Check the large square-divisor bound and expected union size independently.
 
 **Provenance / Audit** — `attacks/wave-24/repro/fields/populations.md#L3-L80 @ 30a1b589da15f2eaeaf82dabb41e812fa40595e8` · Astra · Carbon 475db94395c7306de0f53c27084f28d01a3d9103f34a683bb20e837cf966a3bb §1.4(2) proposed 15–22 with an invalid simultaneous squarefree step. New replacement and extension count once. · staged L3–80 file 5923a7835b37aa0a5c22ff02af06639f7a18d39adf66c300d523296c4f889185 span 001bdefe2216ad2128adddbf148dfc2a1e35caed0f613dd527372693f8999756 · attacks/wave-20/ACTIVE_ERRATA.md#L1124
+
+#### CLM-W24-T63JOINT-001 · One-bit clipping of a signed fifteen-point score
+
+`[obstruction | unchecked | class]` · `qualified` · r1 · general
+
+**Hypotheses** — Prescribed population M, fifteen injections, uniform singleton hypothesis for the fixed-configuration implication only.
+
+**Statement** — Five-form and three-row comparisons give a conditional high-height result per fixed configuration. Conditioning on all fifteen denominators even at 27 even points has positive leading score 133/4680. Its positive part is unbounded while the signed mean goes to minus infinity.
+
+**Open Gap** — [unchecked] Configuration-dependent threshold. Universal W1 and signed W3 at M remain open.
+
+**Scope / Witness** — At 28 even points the construction gives −29/56. A clipped conditional mean loses the cancellations of the actual statistic.
+
+**Next Target** — Price moving primitive rows on the same high-gain population without clipping.
+
+**Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L1123-L1123 @ ed8727bee6f1d9277f76ae69efcdb4388c4e7517` · Astra · [unchecked] One lineage. Git span is predecessor context only. astra63_t62_ns_joint.md b1157bb3e460b4310471b052d5285b62a20829b51d549bb5e32730baaeecc432 · joint.md 3b75a4c137218bb5e3c3d2c0273d4f1a7d4620518b943779bd5ad678db6fb11a · transport.md 4299ff8f7532459e0facc08d6b397c87ddebc3e31f13eb08cd6b0d721ef21420 · boundary.md 6b0a11a93410a95220cfb4cb65f541310b7aea685bd9d41bc77eb00ed2d09d9d · attacks/wave-20/ACTIVE_ERRATA.md#L1145
 
 ## Bin 3 · HUNCHES & UNEXPLORED BRIDGES
 
@@ -18375,7 +18487,7 @@ completion_record:
   audit_needed: "Compare formulae and scope against pinned proofs and active errata."
   next_attack: "Test the signed Toeplitz upper estimate on the matched packets."
   deliverables_sha256:
-    report: "attacks/wave-20/claims.jsonl 61a0bad6376d07f3e1c57d9686efa79496362f03f1564a2005c16603e1ce94b6"
+    report: "attacks/wave-20/claims.jsonl ea0f28014085c4561bd8590126e376274bbbd312e79329f25e62c00e80979da0"
     verifier: "tools/claims.py 8024813b61df817bbc5eee2ffbde31093027d9db0954f0a5fa62bf777cfd6b30"
-    inbox: "attacks/wave-20/ACTIVE_ERRATA.md eaee48f4a3c8d7825ccff9186332b4523e0a3abcdfcaca635d7aae27aca03fb6"
+    inbox: "attacks/wave-20/ACTIVE_ERRATA.md eb67466940151c81e1def425262ee7325f5f04cee5dcb8a862bcc5d37d1df09b"
 ```

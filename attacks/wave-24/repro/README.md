@@ -12,6 +12,8 @@ There are two Lean source collections with complete local imports and two source
 
 ## Additional paper proofs
 
+[Distinct polynomial values on the integer plane](values/Count.md) proves a conditional power saving via one simultaneous Jacobian comparison. [Compulsory grid factors and weighted quadratic covers](fields/grid_price.md) separates a degree obstruction from an upper bound on actual classes. The [independent review](comparison_review.md) records the hypotheses and the boundary between paper verification and finite arithmetic.
+
 [Quadratic torsion, support and collisions](fields/quadratic_and_support.md) gives the conditional estimates and exact collision identities. [Independent findings and finite controls](fields/quadratic_review.md) give the three-family scope of V, Y and B1, and the two-family scope of 1+240b₃ and the elementary abelian quotient law. The independent 364(1+b₄) comparison uses a different grid. Both numerical prices remain open.
 
 [Shared radicals on rational populations](fields/populations.md) proves the obstruction to separate pair pricing. The small-population construction is a candidate awaiting independent review. It leaves the fixed-population question open.
@@ -24,6 +26,7 @@ From this directory in a checkout containing the original statement archive, run
 
 ~~~sh
 python3 -IBS replay.py --dry-run
+python3 -IBS fields/check_grid_price.py | diff -u fields/grid_price.expected.txt -
 python3 -IBS fields/check_populations.py | diff -u fields/populations.expected.txt -
 python3 -IBS wires/check_minors.py | diff -u wires/check_minors.expected.txt -
 python3 -B cubic_two/check.py
