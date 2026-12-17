@@ -1,0 +1,2 @@
+raw coefficient 364, refined upper bound < 240, exponent 41/144
+K=1 admits five values, K=2 excludes this set, slack 32745067491696082240507829136553/42164032538777387247519027398830600

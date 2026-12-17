@@ -11,7 +11,7 @@ Archive SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a
 
 ## 41-Row Scoreboard
 
-109 executive cards of 1111 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
+113 executive cards of 1129 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
 
 Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FULL.md#row-02) [03](FIVE_BIN_FRONTIER_FULL.md#row-03) [04](FIVE_BIN_FRONTIER_FULL.md#row-04) [05](FIVE_BIN_FRONTIER_FULL.md#row-05) [06](FIVE_BIN_FRONTIER_FULL.md#row-06) [07](FIVE_BIN_FRONTIER_FULL.md#row-07) [08](FIVE_BIN_FRONTIER_FULL.md#row-08) [09](FIVE_BIN_FRONTIER_FULL.md#row-09) [10](FIVE_BIN_FRONTIER_FULL.md#row-10) [11](FIVE_BIN_FRONTIER_FULL.md#row-11) [12](FIVE_BIN_FRONTIER_FULL.md#row-12) [13](FIVE_BIN_FRONTIER_FULL.md#row-13) [14](FIVE_BIN_FRONTIER_FULL.md#row-14) [15](FIVE_BIN_FRONTIER_FULL.md#row-15) [16](FIVE_BIN_FRONTIER_FULL.md#row-16) [17](FIVE_BIN_FRONTIER_FULL.md#row-17) [18](FIVE_BIN_FRONTIER_FULL.md#row-18) [19](FIVE_BIN_FRONTIER_FULL.md#row-19) [20](FIVE_BIN_FRONTIER_FULL.md#row-20) [21](FIVE_BIN_FRONTIER_FULL.md#row-21) [22](FIVE_BIN_FRONTIER_FULL.md#row-22) [23](FIVE_BIN_FRONTIER_FULL.md#row-23) [24](FIVE_BIN_FRONTIER_FULL.md#row-24) [25](FIVE_BIN_FRONTIER_FULL.md#row-25) [26](FIVE_BIN_FRONTIER_FULL.md#row-26) [27](FIVE_BIN_FRONTIER_FULL.md#row-27) [28](FIVE_BIN_FRONTIER_FULL.md#row-28) [29](FIVE_BIN_FRONTIER_FULL.md#row-29) [30](FIVE_BIN_FRONTIER_FULL.md#row-30) [31](FIVE_BIN_FRONTIER_FULL.md#row-31) [32](FIVE_BIN_FRONTIER_FULL.md#row-32) [33](FIVE_BIN_FRONTIER_FULL.md#row-33) [34](FIVE_BIN_FRONTIER_FULL.md#row-34) [35](FIVE_BIN_FRONTIER_FULL.md#row-35) [36](FIVE_BIN_FRONTIER_FULL.md#row-36) [37](FIVE_BIN_FRONTIER_FULL.md#row-37) [38](FIVE_BIN_FRONTIER_FULL.md#row-38) [39](FIVE_BIN_FRONTIER_FULL.md#row-39) [40](FIVE_BIN_FRONTIER_FULL.md#row-40) [41](FIVE_BIN_FRONTIER_FULL.md#row-41)
 
@@ -173,12 +173,12 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-T55SCAN-001 | qualified | decided_by: Partner-Astra@turn55 · E1025 · qualified at stated scope only |
 | CLM-W24-T55MARK-001 | qualified | decided_by: Partner-Astra@turn56 · E1060 · residual scope only |
 | CLM-W24-T55FIBRE-001 | qualified | decided_by: Partner-Astra@turn56 · E1062 · residual scope only |
-| CLM-W24-T56SPLIT-001 | verified_kernel | decided_by: Partner-Astra@turn57 · endpoint aliases only · evidence unchanged |
+| CLM-W24-T56SPLIT-001 | verified_kernel | decided_by: Partner-Astra@turn61 · E1103 · scoped disposition only |
 | CLM-W24-T56COVER-001 | qualified | decided_by: Partner-Astra@turn58 · E1073 · scoped to the displayed proposition |
 | CLM-W24-T56CUSP-001 | qualified | decided_by: Partner-Astra@turn58 · E1073 · scoped to the displayed proposition |
 | CLM-W24-T56ROOT-001 | qualified | decided_by: Partner-Astra@turn58 · E1074 · scoped to the displayed proposition |
 | CLM-W24-T56TURN-001 | qualified | decided_by: Partner-Astra@turn58 · E1074 · scoped to the displayed proposition |
-| CLM-W24-T56FOUR-001 | verified_3fam | decided_by: Partner-Astra@turn58 · E1071 · scoped to the displayed proposition |
+| CLM-W24-T56FOUR-001 | verified_3fam | decided_by: Partner-Astra@turn61 · E1103 · scoped disposition only |
 | CLM-W24-T56SHIFT-001 | qualified | decided_by: Partner-Astra@turn58 · E1072 · scoped to the displayed proposition |
 | CLM-W24-T56POIS-001 | qualified | decided_by: Partner-Astra@turn56 · E1047 · scoped to the stated hypotheses |
 | CLM-W24-T56PROJ-001 | qualified | decided_by: Partner-Astra@turn56 · E1048 · scoped to the stated hypotheses |
@@ -192,11 +192,29 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-T58GRAPH-001 | qualified | decided_by: Partner-Astra@turn59 · E1088 · scoped update only |
 | CLM-W24-T58PROVIDER-001 | qualified | decided_by: Partner-Astra@turn59 · E1088 · scoped update only |
 | CLM-W24-T58SIEVE-001 | qualified | decided_by: Partner-Astra@turn58b · E1086 · replay and qualified specification review, no promotion |
-| CLM-W24-T58GRID-001 | qualified | decided_by: Partner-Astra@turn58 · E1080 · scoped to the displayed proposition |
-| CLM-W24-T59SERVICE-001 | qualified | decided_by: Partner-Astra@turn59 · E1089 · scoped update only |
-| CLM-W24-T59COUNTS-001 | qualified | decided_by: Partner-Astra@turn59 · E1091 · scoped update only |
+| CLM-W24-T58GRID-001 | verified_2fam | decided_by: Partner-Astra@turn60 · E1095 · scoped disposition only |
+| CLM-W24-T59SERVICE-001 | qualified | decided_by: Partner-Astra@turn60 · E1098 · scoped disposition only |
+| CLM-W24-T59COUNTS-001 | qualified | decided_by: Partner-Astra@turn60 · E1097 · scoped disposition only |
 | CLM-W24-T59SELECT-001 | qualified | decided_by: Partner-Astra@turn59 · E1093 · scoped update only |
 | CLM-W24-T59MARK-001 | qualified | decided_by: Partner-Astra@turn59 · E1094 · scoped update only |
+| CLM-W24-T60MOVE-001 | verified_2fam | decided_by: Partner-Astra@turn61 · E1103 · scoped disposition only |
+| CLM-W24-T60JOIN-001 | qualified | decided_by: Partner-Astra@turn61 · E1113 · scoped disposition only |
+| CLM-W24-T60FACES-001 | qualified | decided_by: Partner-Astra@turn61 · E1114 · scoped disposition only |
+| CLM-W24-T60HILBERT-001 | qualified | decided_by: Partner-Astra@turn60 · E1101 · scoped disposition only |
+| CLM-W24-T60JETS-001 | qualified | decided_by: Partner-Astra@turn60 · E1102 · scoped disposition only |
+| CLM-W24-T61GERMS-001 | verified_2fam | decided_by: Partner-Astra@turn61 · E1105 · scoped disposition only |
+| CLM-W24-T61SHEAR-001 | verified_2fam | decided_by: Partner-Astra@turn61 · E1106 · scoped disposition only |
+| CLM-W24-E5R12V-001 | verified_2fam | decided_by: Partner-Astra@turn61 · E1107 · scoped disposition only |
+| CLM-W24-E5R12Y-001 | verified_2fam | decided_by: Partner-Astra@turn61 · E1107 · scoped disposition only |
+| CLM-W24-E5R12Y3-001 | verified_2fam | decided_by: Partner-Astra@turn61 · E1108 · scoped disposition only |
+| CLM-W24-E5R12W-001 | verified_2fam | decided_by: Partner-Astra@turn61 · E1109 · scoped disposition only |
+| CLM-W24-E5R12X-001 | verified_2fam | decided_by: Partner-Astra@turn61 · E1109 · scoped disposition only |
+| CLM-W24-E5R12D-001 | verified_2fam | decided_by: Partner-Astra@turn61 · E1110 · scoped disposition only |
+| CLM-W24-E5R12F-001 | verified_2fam | decided_by: Partner-Astra@turn61 · E1111 · scoped disposition only |
+| CLM-W24-T61MODEL-001 | qualified | decided_by: Partner-Astra@turn61 · E1115 · scoped disposition only |
+| CLM-W24-T61POLY-001 | qualified | decided_by: Partner-Astra@turn61 · E1116 · scoped disposition only |
+| CLM-W24-T61OVERLAP-001 | qualified | decided_by: Partner-Astra@turn61 · E1117 · scoped disposition only |
+| CLM-W24-T61CLUSTER-001 | qualified | decided_by: Partner-Astra@turn61 · E1118 · scoped disposition only |
 
 ## Bin 1 · LOAD-BEARING PROVED
 
@@ -1218,7 +1236,7 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 #### CLM-W24-T56SPLIT-001 · Row 27 fixed curves discharge ResolvePlane
 
-`[theorem | kernel_verified | universal]` · `verified_kernel` · r2 · 27
+`[theorem | kernel_verified | universal]` · `verified_kernel` · r3 · 27
 
 **Hypotheses** — Rational binary f,H with H nonzero, natural shift and positive power. fixedCurve assumes global nonnegativity. twoCuts uses two cuts at one shift with coprime powers >1 and s<t.
 
@@ -1230,7 +1248,7 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Prove a normalized geometric incidence and uniform power savings.
 
-**Provenance / Audit** — `attacks/lean_direct/DirectArrow_Tier1_PolynomialValues_Row27_v2.lean#L2037-L2045 @ 2e4e17dac39c6d083fae9e4885f965bc3372898a` · Astra, Opus · Pinned target or predecessor only. New evidence · astra63_t55_r27_split.md bcac15f5a5cca1bd105652e652915933798e66fe77b82178acf5fc888888ba44 · Split55.lean 191152d0a9f3038a8ac2f26e0c4e05c8dd213c1b6163ded8fccac0e47d332a30 · replay.stdout 2b2013139e1be713311eb6eeb340abb3cc86807911d750b9a6b280f3e3b7d882 · opus55_spec_alignment_pass.md 177fed4821bb160a7731f0878c1996e47291c82776128ee6d12870101005c150 · attacks/wave-20/ACTIVE_ERRATA.md#L1035
+**Provenance / Audit** — `attacks/wave-24/repro/values/Split55.lean#L781-L1298 @ 6749d3ee7e2dbecf4f0c39d84606fd32c88d40aa` · Astra, Opus · Pinned target or predecessor only. New evidence · astra63_t55_r27_split.md bcac15f5a5cca1bd105652e652915933798e66fe77b82178acf5fc888888ba44 · Split55.lean 191152d0a9f3038a8ac2f26e0c4e05c8dd213c1b6163ded8fccac0e47d332a30 · replay.stdout 2b2013139e1be713311eb6eeb340abb3cc86807911d750b9a6b280f3e3b7d882 · opus55_spec_alignment_pass.md 177fed4821bb160a7731f0878c1996e47291c82776128ee6d12870101005c150 · E1103 direct source binding only. The prior review scope is unchanged. · attacks/wave-20/ACTIVE_ERRATA.md#L1035
 
 ### cross-wall · Shared structures
 
@@ -1756,6 +1774,70 @@ $$
 
 **Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L1078-L1078 @ d17a23c452e2a74785e73861cb358c3e8f6f5f3a` · Astra · R27Sieve57.lean af1db277c6699668fba405f66eb1074317aea4eaf332d07eb355f158e59a853c · lean_r27_t57_coord_replay/replay.stdout 788076107a2b50ff0afa8ad0f3e5d11379c41e1d35c59eccd82224f423193f65 · opus55_spec_alignment_qualified.md d9d673893ff7583a04a77db3664a0ada2e14d8a669af72b4c4df76e5b85428ae · attacks/wave-20/ACTIVE_ERRATA.md#L1086
 
+#### CLM-W24-T59SERVICE-001 · Row 31 conditional recipe search and answer transport
+
+`[implication | unchecked | class]` · `qualified` · r2 · 31
+
+**Hypotheses** — For a Partrec positive solver and Required request use Algebraic for the actual ask. For invoice transport take a Model and Packet. In the service consumer require exact membership of its lists in the search output in every Fixed and Local interpretation.
+
+**Statement** — Recipes58.service is partial recursive with the certified domain and returns the first verified code extraction. Realize58 gives invoices for every positive solved pair and Provides given its own Certified. With positive solveSpec and the universal service condition positive_cutoff yields PersistentLast.
+
+**Open Gap** — Qualified fresh replay of separate modules. No joint declaration in this receipt. The Certified predicates differ. Realize the selected code and account for all denominators at the excluded places.
+
+**Scope / Witness** — A certificate at a later successful index does not identify the returned lists. An isolated primitive generator may be nonintegral.
+
+**Next Target** — Construct the required projected presentations and the actual model and frames on every passing code.
+
+**Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L1089-L1089 @ 471a23aa15c934e62715b5b470f3c16059a8e7f9` · Astra · Pinned predecessor span. Current evidence · lean_r31_t58_coord_replay/replay.stdout 882b050fe0e41a26baf77efae370cee2fa220eff6a160e97e008e2ccd6ca6944 · lean_r31_t58_coord_replay/opus55_spec_alignment_qualified.md a7b4888d9d2590248916e92e428392753e053589c0e1e42eb0263740eedc4541 · two conditional chains only · attacks/wave-20/ACTIVE_ERRATA.md#L1098
+
+#### CLM-W24-T59COUNTS-001 · Row 27 conditional area and sector consumers
+
+`[implication | unchecked | class]` · `qualified` · r2 · 27
+
+**Hypotheses** — For Area58 use Residual on Capture and the six whole-plane guards, with a common Base, Coordinates and LocalFaces when big and Saving otherwise. Model58 separately takes Construction, TVSpec and RemainingCounts.
+
+**Statement** — PowerBasis.pure identifies β with the tensor power. Shear descent actually uses noInfinite. Area58.openCounts yields OpenCounts and Split55.reducedCounts yields RemainingCounts. Model58.assembled accepts this type. Classification58 separately requires thin bounded levels for the same radius parameters.
+
+**Open Gap** — Qualified joint source review and fresh replay of the individual modules. The composite was type-checked by reading only in this receipt. Still need the sector construction, actual coordinate sections, all reachable faces, the non-big branch and TVSpec.
+
+**Scope / Witness** — Sections for f−r do not supply the simultaneous sections of both coordinates. A small width at one scale gives no eventual level count.
+
+**Next Target** — Supply the actual integral geometry and compile the complete direct application.
+
+**Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L1090-L1091 @ 471a23aa15c934e62715b5b470f3c16059a8e7f9` · Astra · Pinned predecessor span. Current evidence · lean_r27_t58_coord_replay/replay.stdout f1ca4fa57360218c6f80527e82406a34b29edb165583365dff709bed91527f8c · lean_r27_t58_coord_replay/opus55_spec_alignment_qualified.md a666cfa7f640b58745d2e29008c46e9cf4e61767c51b561a3cc174a21eb30947 · individual modules only · attacks/wave-20/ACTIVE_ERRATA.md#L1097
+
+#### CLM-W24-T60JOIN-001 · Row 31 positive solver cutoff with internal power clearing
+
+`[implication | independent_audit | class]` · `qualified` · r2 · 31
+
+**Hypotheses** — For every Partrec positive f and Required f a supply Algebraic at ask a. In the original path and field telescope supply Builders for every verified u, giving a single model with ordered words, coordinates and three fibre frames. Assume positive solveSpec.
+
+**Statement** — R31Packet59.consumer derives SkolemPositivity.Statement. For printed D=primeGuard and maximum coefficient degree h, D^(h+1) clears internally without changing the printed request or excluded places. Atlas59 reduces existence to Resolution. Model59 derives the output tuple under GlobalData.
+
+**Open Gap** — QUALIFIED independent component alignment. The only sorryAx found was on the unused lowercase archive placeholder. No combined application in T59. The newer builder application still assumes resolution and a geometric producer. Admission remains separate.
+
+**Scope / Witness** — The stress case with α=1/N and D<N⁵ fails at 1/N⁵ but its empty tape is rejected. This is no counterexample on verified requests.
+
+**Next Target** — At the same verified code produce the log-line data, Resolve60.Relative and a complete moving witness.
+
+**Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L1089-L1089 @ 471a23aa15c934e62715b5b470f3c16059a8e7f9` · Astra, Fable · Pinned predecessor span. Current evidence · R31Atlas59.lean 43ab484d8e49982f0ffc30d8fec0dbaa9c3f221e012391e1bb28dfe6272c9718 · R31Model59.lean 5003a807d801f5cf6ef05ab43970977678d7acdf9c4a59a674cfb06374735e4e · R31Packet59.lean 511b326f614634ed4892bc19f23b77268c099f5b509cd11caceed54aa730ba46 · Coordinator replay cdcaea836a64a401fdcbcddc86ef9116f35f1f4b5348f62cfce23cba6861a901 · Opus QUALIFIED 61082fae1657b7d337a4a5388c7605dbc2b708415cbee895d1fda2aad5a4db81 · Fable lineage for specification only. Execution applies only to these modules. · attacks/wave-20/ACTIVE_ERRATA.md#L1113
+
+#### CLM-W24-T60FACES-001 · Row 27 reachable face reduction to two local implications
+
+`[implication | independent_audit | class]` · `qualified` · r2 · 27
+
+**Hypotheses** — Take Faces59.Geometry on the whole-plane guards and both DoubleCusp and QuadraticChange. For the final sector application separately take Seat58.Construction and Row27.TVSpec.
+
+**Statement** — The neighbourhood fan below b=1 uses whole-plane nonnegativity, nonsingle and nonparity. The remaining critical cases reduce to the double cusp and the repeated irreducible quadratic. Faces59.counts gives RemainingCounts and application yields PolynomialValues.Statement under the stated premises.
+
+**Open Gap** — QUALIFIED independent component alignment. The compiled conditional endpoint takes both local implications. Sibling surfaces and pencil inputs are not composed in T59. The new T60 local discharges await independent verification.
+
+**Scope / Witness** — Thin bounded levels follow from Saving. Reversing this step without a simultaneous radius comparison would lose represented levels.
+
+**Next Target** — Construct a genuine common model and marked completion under the separate sector and plane guards.
+
+**Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L1090-L1091 @ 471a23aa15c934e62715b5b470f3c16059a8e7f9` · Astra, Fable · Pinned predecessor span. Current evidence · R27Surface59.lean 88758d121b0f8c1d28e19c75993477f67be9bde4b698fe02dc325649a088bad5 · R27Pencil59.lean 150ed0c5245bd12156cdc85d1d57d074a34cd527173d7a3e71a72e70bfe6f9c0 · R27Faces59.lean f68dcaee9325910c895ac8f97810cb794201a1cbb35a33b58157891a7d895703 · Faces59Proof.md 421b61ea3466786ee04ff56e6fbb2adeba51a366164b6807af7ba5b7a540984b · Coordinator replay 58744eb43ba359740c4c0b7d75bfcab43a073f1c58e5c7ac3a63147724a45af8 · Opus QUALIFIED 51980a0b88f02ce6ee54ff32f2ed5591720b6c90698c7aec37dd69b6404a5a68 · Fable lineage for specification only. Execution applies only to these modules. · attacks/wave-20/ACTIVE_ERRATA.md#L1114
+
 ### cross-wall · Shared structures
 
 #### CLM-W21-R2-002 · Warm R2 · Theorem D and joint law (6b qualified)
@@ -2016,7 +2098,7 @@ completion_record:
   audit_needed: "Compare formulae and scope against pinned proofs and active errata."
   next_attack: "Test the signed Toeplitz upper estimate on the matched packets."
   deliverables_sha256:
-    report: "attacks/wave-20/claims.jsonl 66bac3e6b8e90501f473f7d155d8b6c806738a41dd8450e3057073e75dc1f5d4"
+    report: "attacks/wave-20/claims.jsonl 46c723b7c95c525a1293cc2dd0414e567c5a2f981442acf3938f84324ee75c4a"
     verifier: "tools/claims.py 8024813b61df817bbc5eee2ffbde31093027d9db0954f0a5fa62bf777cfd6b30"
-    inbox: "attacks/wave-20/ACTIVE_ERRATA.md 87f4010d1a65ad347a2d099f10ce34ef67f585d11701ace85798274ecc9320bb"
+    inbox: "attacks/wave-20/ACTIVE_ERRATA.md f529e7fd027bc9982508921d984290e8c2d1835c5261a45451827f1859900482"
 ```

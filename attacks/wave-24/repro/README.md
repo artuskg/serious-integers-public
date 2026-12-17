@@ -5,10 +5,16 @@ There are two Lean source collections with complete local imports and two source
 | Result | Evidence and limits |
 |---|---|
 | [Crossed wires](wires/rate.md) | [RateJets](wires/RateJets.lean) proves the characteristic-zero single-block supremum. Non-attainment is a separate paper deduction. [QuadraticRate](wires/QuadraticRate.lean) proves the earlier lower bound by descent. The [two rectangular certificates](wires/finite.md) check interpolation determinants. |
-| [Embedded fields](fields/findings.md) | [The master reduction](fields/Row09MasterReduction.lean) is an equivalence. [The unconditional cubic result](fields/Unconditional44C.lean) supplies two degree-three slices. [Grid lower bounds](fields/grid_sizes.md) are an unchecked paper candidate with exact finite checks. |
+| [Embedded fields](fields/findings.md) | [The master reduction](fields/Row09MasterReduction.lean) is an equivalence. [The unconditional cubic result](fields/Unconditional44C.lean) supplies two degree-three slices. [Grid lower bounds](fields/grid_sizes.md) passed independent paper review in symbolic form. The value 788,290 comes from a separate exact computation. |
 | [Ordinary cubic 2-torsion](cubic_two/manuscript.md) | The pointwise exponent $137/500=0.274$ passed [three-family paper review](cubic_two/verification.md). Formal verification and human peer review remain open. The comparison uses checked arXiv v1 formulas. The journal PDF returned HTTP 403 and remains unchecked. The astronomically large constant gives no effective crossover. No priority claim. |
-| [Polynomial values](values/findings.md) | The fixed-curve resolution has prior independent kernel and specification checks. The remaining geometric and counting premises are explicit. External interface unavailable in this distribution. |
+| [Polynomial values](values/findings.md) | The fixed-curve resolution has prior independent kernel and specification checks. The [moving-curve estimate](values/findings.md#uniform-moving-curves) passed independent paper review under the stated incidence hypotheses. The geometric construction, selection and external interface remain separate. |
 | [Recurrences](skolem/findings.md) | Prepared transitions and initial lists. The uniform solver construction remains open. The local comparator and external definitions are unavailable in this distribution. |
+
+## Additional paper proofs
+
+[Quadratic torsion, support and collisions](fields/quadratic_and_support.md) gives the conditional estimates and exact collision identities. [Independent findings and finite controls](fields/quadratic_review.md) distinguish the coefficient 364 from the proposed refinement 240. The price of the grid is open.
+
+[Local polynomial estimates and the sheared quartic](values/local_and_sheared.md) gives the two local implications and the degree and radius tests. The complete polynomial-value assertion remains open.
 
 ## Offline verification
 

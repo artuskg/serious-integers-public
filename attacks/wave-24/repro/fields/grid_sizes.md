@@ -26,13 +26,19 @@ Run `python3 -IBS check_grids.py` in this directory. The count is half the nonze
 
 **One polynomial on several grids.** If a polynomial vanishes on all admissible tuples of a $k$-set, multiply by the product over triples of the first coordinate minus the second. The resulting polynomial vanishes on the full grid at a cost of at most one individual degree per variable. Interpolation rules out a nonzero original polynomial of individual degrees below $k-1$. A product of three Lagrange indicators for one fixed point on the first triple attains $k-1$. Now start with all polynomials of individual degrees at most 788288. While the current kernel is nonzero choose a member and a fresh disjoint 788290-set. A distinguishing tuple exists by interpolation. Enlarge its entries to 15 distinct elements of that set and impose all admissible evaluations there. Dimension drops at least once each time. After at most $788289^{15}$ steps the common kernel vanishes. These are disjoint subsets of actual bins. The full bins need not have size 15.
 
+### Scope of the independent paper review
+
+The review confirms the strict abstract lower bound, the construction with $e_4\ge C_4$, the exact parity algorithm, and the joint degree obstruction $C_4-1$. Here $C_4$ counts the nonzero 31-position words annihilating the first four moments, modulo simultaneous sign. The review established $C_4\ge16$ by hand. A finite family of **chosen** disjoint 15-point subsets suffices, since each new subset removes at least one dimension of the current kernel. Arbitrary disjoint subsets need not do so.
+
+The numerical substitution $C_4=788290$ in the proof above comes from the [separate finite calculation](check_grids.py). Two implementations returned 196, 24817, 347667 and 788290 for orders 1–4. The paper review did not execute them. Repetition between triples is allowed. Within a triple, two equal entries and a third different entry still leave a nonzero minor. Three equal entries are excluded.
+
 ### LOAD-BEARING conclusions
 
-Paper lower bounds for two distinct grid sizes, with an exact finite arithmetic check.
+Independent paper review covers the abstract bound and symbolic implications. The finite count is separate.
 
 ### UNRESOLVED questions
 
-The uniform upper estimate and independent audit remain open.
+The uniform upper estimate remains open. The numerical substitution has separate computational evidence.
 
 ### HUNCHES
 
@@ -48,15 +54,15 @@ Keep the asymptotic scale guard. Never sum different supports to form a single b
 
 ```yaml
 completion_record:
-  proved: "Paper lower bounds for two distinct grid sizes, with an exact finite arithmetic check."
-  open_assumptions: "The uniform upper estimate and independent audit remain open."
+  proved: "Independent paper review covers the abstract bound and symbolic implications. The finite count is separate."
+  open_assumptions: "The uniform upper estimate remains open. The numerical substitution has separate computational evidence."
   hunches: "none"
   refuted: "For seven terms starting at 100001 with step 210 only 16 of 196 balanced sign classes hit the last bin."
   do_not_redo: "Keep the asymptotic scale guard. Never sum different supports to form a single bin."
   gate_c_delta: "0/6 anchors, 0/41 files"
   gate_d_delta: "0/6 anchors, 0/41 files"
   research_leverage: "Intrinsic lower bounds for cubic support grids"
-  audit_needed: "The uniform upper estimate and independent audit remain open."
+  audit_needed: "The uniform upper estimate remains open. The numerical substitution has separate computational evidence."
   next_attack: "Bound the distinct directions in each bin uniformly for large support."
   deliverables_sha256:
     evidence: "attacks/wave-24/repro/fields/check_grids.py 51209d94b53e1384e35085974eccbcdacd8c5d6d6d650359f2956afaaf85286a"

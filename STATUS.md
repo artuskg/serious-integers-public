@@ -13,21 +13,21 @@ The [evidence ledger](STRENGTH_LEDGER.md) lists the external assumptions. A loca
 
 ## Claim register
 
-**1111 active entries** include smaller lemmas, implications, failed approaches and corrections. A claim may concern several statements. AI reviews are internal assessments. They do not count as independent human review.
+**1129 active entries** include smaller lemmas, implications, failed approaches and corrections. A claim may concern several statements. AI reviews are internal assessments. They do not count as independent human review.
 
 | Recorded evidence or status | Entries | With direct source links |
 | --- | ---: | ---: |
 | Lean kernel check | 39 | 16 |
 | Three AI families | 31 | 27 |
-| Two AI families | 394 | 286 |
-| Qualified | 498 | 367 |
+| Two AI families | 405 | 297 |
+| Qualified | 505 | 374 |
 | Conditional on a preprint | 7 | 2 |
 | Conditional argument | 17 | 3 |
 | Conjectural | 14 | 1 |
 | Refuted | 106 | 40 |
 | Approach set aside | 5 | 0 |
 
-The [public evidence index](CLAIMS.md) has **742** exact source matches. An exact match identifies the cited text. It says nothing about whether the proof is correct. Some sources are summaries. Unmatched entries count towards the research totals only.
+The [public evidence index](CLAIMS.md) has **760** exact source matches. An exact match identifies the cited text. It says nothing about whether the proof is correct. Some sources are summaries. Unmatched entries count towards the research totals only.
 
 ## All 41 statements
 
@@ -36,15 +36,15 @@ Select a statement for the original Lean definition. The last column links to ma
 | # | Lean statement | Whole statement | Linked / tracked |
 | ---: | --- | --- | ---: |
 | 01 | [Abc Inequality Fields](statements_only/statements_only/AbcInequalityFields.lean) | Open | [4 / 6](CLAIMS.md#row-01) |
-| 02 | [Abc Inequality Rationals](statements_only/statements_only/AbcInequalityRationals.lean) | Open | [144 / 174](CLAIMS.md#row-02) |
+| 02 | [Abc Inequality Rationals](statements_only/statements_only/AbcInequalityRationals.lean) | Open | [145 / 175](CLAIMS.md#row-02) |
 | 03 | [Abc Inequality Relative](statements_only/statements_only/AbcInequalityRelative.lean) | Open | [4 / 6](CLAIMS.md#row-03) |
-| 04 | [Artin Holomorphy](statements_only/statements_only/ArtinHolomorphy.lean) | Open | [220 / 319](CLAIMS.md#row-04) |
+| 04 | [Artin Holomorphy](statements_only/statements_only/ArtinHolomorphy.lean) | Open | [222 / 321](CLAIMS.md#row-04) |
 | 05 | [Bogomolov Miyaoka Yau](statements_only/statements_only/BogomolovMiyaokaYau.lean) | Open | [9 / 26](CLAIMS.md#row-05) |
 | 06 | [Bombieri Lang Conjecture](statements_only/statements_only/BombieriLangConjecture.lean) | Open | [1 / 1](CLAIMS.md#row-06) |
 | 07 | [Bombieri Lang Heights](statements_only/statements_only/BombieriLangHeights.lean) | Open | [1 / 1](CLAIMS.md#row-07) |
 | 08 | [Bombieri Lang Hypersurface](statements_only/statements_only/BombieriLangHypersurface.lean) | Open | [1 / 1](CLAIMS.md#row-08) |
-| 09 | [Class Groups And Fields](statements_only/statements_only/ClassGroupsAndFields.lean) | Open | [60 / 105](CLAIMS.md#row-09) |
-| 10 | [Dedekind Conjecture](statements_only/statements_only/DedekindConjecture.lean) | Open | [221 / 313](CLAIMS.md#row-10) |
+| 09 | [Class Groups And Fields](statements_only/statements_only/ClassGroupsAndFields.lean) | Open | [68 / 113](CLAIMS.md#row-09) |
+| 10 | [Dedekind Conjecture](statements_only/statements_only/DedekindConjecture.lean) | Open | [223 / 315](CLAIMS.md#row-10) |
 | 11 | [Effective Faltings](statements_only/statements_only/EffectiveFaltings.lean) | Open | [1 / 1](CLAIMS.md#row-11) |
 | 12 | [Effective Faltings Cosets](statements_only/statements_only/EffectiveFaltingsCosets.lean) | Open | [1 / 1](CLAIMS.md#row-12) |
 | 13 | [Effective Mordell](statements_only/statements_only/EffectiveMordell.lean) | Open | [1 / 1](CLAIMS.md#row-13) |
@@ -61,17 +61,17 @@ Select a statement for the original Lean definition. The last column links to ma
 | 24 | [Height Conjecture](statements_only/statements_only/HeightConjecture.lean) | Open | [1 / 18](CLAIMS.md#row-24) |
 | 25 | [Lang Silverman Conjecture](statements_only/statements_only/LangSilvermanConjecture.lean) | Open | [279 / 343](CLAIMS.md#row-25) |
 | 26 | [Mordell Plane Curves](statements_only/statements_only/MordellPlaneCurves.lean) | Open | [1 / 1](CLAIMS.md#row-26) |
-| 27 | [Polynomial Values](statements_only/statements_only/PolynomialValues.lean) | Paper-qualified under Tier-1 | [11 / 13](CLAIMS.md#row-27) |
+| 27 | [Polynomial Values](statements_only/statements_only/PolynomialValues.lean) | Paper-qualified under Tier-1 | [16 / 18](CLAIMS.md#row-27) |
 | 28 | [Serre Uniformity Question](statements_only/statements_only/SerreUniformityQuestion.lean) | Open | [58 / 63](CLAIMS.md#row-28) |
 | 29 | [Shafarevich Varieties](statements_only/statements_only/ShafarevichVarieties.lean) | Open | [1 / 1](CLAIMS.md#row-29) |
 | 30 | [Sharp Mordell Conjecture](statements_only/statements_only/SharpMordellConjecture.lean) | Open | [1 / 1](CLAIMS.md#row-30) |
-| 31 | [Skolem Positivity](statements_only/statements_only/SkolemPositivity.lean) | Paper-qualified under Tier-1 | [19 / 56](CLAIMS.md#row-31) |
+| 31 | [Skolem Positivity](statements_only/statements_only/SkolemPositivity.lean) | Paper-qualified under Tier-1 | [21 / 58](CLAIMS.md#row-31) |
 | 32 | [Skolem Problem](statements_only/statements_only/SkolemProblem.lean) | Open | [1 / 4](CLAIMS.md#row-32) |
 | 33 | [Szpiro Conjecture](statements_only/statements_only/SzpiroConjecture.lean) | Open | [2 / 2](CLAIMS.md#row-33) |
 | 34 | [Szpiro Conjecture Sharp](statements_only/statements_only/SzpiroConjectureSharp.lean) | Open | [2 / 2](CLAIMS.md#row-34) |
 | 35 | [Torsion Conjecture](statements_only/statements_only/TorsionConjecture.lean) | Open | [2 / 3](CLAIMS.md#row-35) |
 | 36 | [Uniform Bombieri Lang](statements_only/statements_only/UniformBombieriLang.lean) | Open | [1 / 1](CLAIMS.md#row-36) |
-| 37 | [Uniform Mordell Count](statements_only/statements_only/UniformMordellCount.lean) | Open | [1 / 2](CLAIMS.md#row-37) |
+| 37 | [Uniform Mordell Count](statements_only/statements_only/UniformMordellCount.lean) | Open | [2 / 3](CLAIMS.md#row-37) |
 | 38 | [Uniform Mordell Count Sharp](statements_only/statements_only/UniformMordellCountSharp.lean) | Open | [1 / 1](CLAIMS.md#row-38) |
 | 39 | [Vojta Conjecture](statements_only/statements_only/VojtaConjecture.lean) | Open | [129 / 162](CLAIMS.md#row-39) |
 | 40 | [Zilber Pink Conjecture](statements_only/statements_only/ZilberPinkConjecture.lean) | Open | — / 1 |
