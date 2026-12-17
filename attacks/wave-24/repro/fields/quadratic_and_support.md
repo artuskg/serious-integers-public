@@ -354,7 +354,7 @@ Put `X_1 = x_1²`, `Y_1 = d y_1²`, `W_1 = 4 r a_s^ℓ` and `g = gcd(X_1, Y_1)`,
 
 (c) From `x = γ + γ̄` and `y√d = γ − γ̄`, both `x²` and `d y²` are at most `4 d^{ℓ/2}`. So `H ≤ max(X_1, Y_1) ≤ 4 d^{ℓ/2}/r^{ℓ−1}`, and `ℓ/2 ≤ 3u`. By (b), `R ≤ 4 (a_s/√d) H ≤ 4H`, since `a_s ≤ N(I) ≤ √d`. Finally `1 − z = W_1/max(X_1, Y_1) ≥ 4 r a_s^ℓ · r^{ℓ−1}/(4 d^{ℓ/2}) = (r a_s/√d)^ℓ`. ∎
 
-The constant `4` in (b) can be replaced by `2`. If `g` divides `2r` then `H ≥ max(X_1, Y_1)/(2r)`. If not, the power of `2` in `g` is that of `4r`, so `2r` divides `x_1`, and `R ≤ (|x_1|/(2r)) · |y_1| · a_s`. This is not used.
+Only the radical bound admits the optional improvement to `R/H ≤ (2a_s/√d)√z`. Keep `H ≥ max(X_1,Y_1)/(4r)` in general. If `g` divides `2r`, the stronger height bound with denominator `2r` holds and gives the asserted radical improvement. Otherwise `g | 4r` forces its full 2-part, so `2r | x_1`. Since primes counted by `R` exclude 2 and the ramified primes, use `R ≤ (|x_1|/(2r)) |y_1| a_s` with the original height bound. Neither improvement is needed below.
 
 **Lemma Y2 (fibres).** Let `c, c'` be classes as in Lemma Y1, let `I ∈ c` and `I' ∈ c'` be primitive ideals, and let `γ, γ'` be generators of `I^ℓ` and `I'^ℓ`. If `z(γ') = z(γ)`, then `c' = c` or `c' = c^{−1}`.
 
@@ -384,9 +384,9 @@ which is a statement about rational points: `b_4` is the largest size of a set o
 
 In particular 196+14·1·3·4=364. The degree parameter in the target coefficient is (2+1)·5=15. The scale 364(1+b₄) is a sufficient price. Finiteness does not give it.
 
-## Unsettled extensions
+## Additional conditional consequences
 
-The following extensions have shared derivations and await separate verification. Neither contributes to the preceding result. The absolute-bin variant for the imaginary case charges log(6q) once, uses the window 4(q/3)^(ℓ/2) and takes K=ceil(q^κ) for κ as in (v). This gives 1+2 bⱼ ceil(q^κ) by the same strict comparison.
+The two extensions have now received a separate independent reading. They retain the assumptions on the corresponding grid sizes. Neither is used in the preceding result. The absolute-bin variant for the imaginary case charges log(6q) once, uses the window 4(q/3)^(ℓ/2) and takes K=ceil(q^κ) for κ as in (v). This gives 1+2 bⱼ ceil(q^κ) by the same strict comparison.
 
 (v) *A smaller index, from the height that the box gives.* Lemma Y0 is stated with the window `H ≤ 2^24 m³`, and with `m = d^u` it charges `log(6 d^u)` for the primes of `6d` and bounds each height by `24 log 2 + 3u log d`. For the numbers `z_c` of one field both charges are smaller, as in Remark (v) of Section 1.9: the primes of `6d` cost `log(6d)` once, and `H ≤ H_0 = 4 d^{ℓ/2}` by Lemma Y1(c). Let `K ≥ 1` be real and let `T` be a relative bin of fineness `K` that consists of numbers `z_c` of the field `Q(√d)`. For a tuple in `T^{3t}` without a constant block the proof of Lemma Y0(a), with `R_i ≤ 4 H_i`, gives
 
@@ -412,7 +412,7 @@ The odd-class projection and reflection formulas, the support equivalence with f
 
 ### UNRESOLVED questions
 
-A uniform numerical grid price is open. The last two refinements require a further independent reading.
+A uniform numerical grid price is open. The last two refinements give implications under the stated grid assumptions.
 
 ### HUNCHES
 
@@ -430,14 +430,14 @@ Keep the exceptional cyclotomic overlap and all embeddings in the count.
 completion_record:
   version: 2
   proved: "The odd-class projection and reflection formulas, the support equivalence with free constants and the split-prime identity hold with their stated hypotheses."
-  open_assumptions: "A uniform numerical grid price is open. The last two refinements require a further independent reading."
+  open_assumptions: "A uniform numerical grid price is open. The last two refinements give implications under the stated grid assumptions."
   hunches: "none"
   refuted: "The non-nilpotent converse fails for the simple group of order sixty."
   do_not_redo: "Keep the exceptional cyclotomic overlap and all embeddings in the count."
   gate_c_delta: "0/6 anchors, 0/41 files"
   gate_d_delta: "0/6 anchors, 0/41 files"
   research_leverage: "The odd-class projection and reflection formulas, the support equivalence with free constants and the split-prime identity hold with their stated hypotheses."
-  audit_needed: "A uniform numerical grid price is open. The last two refinements require a further independent reading."
+  audit_needed: "A uniform numerical grid price is open. The last two refinements give implications under the stated grid assumptions."
   next_attack: "Bound the rational grid at the fourth index."
   deliverables_sha256:
     evidence: "attacks/wave-24/repro/fields/check_quadratic.py a87fab5a70b9a068ee920ac9481fe078dc95ff1bf74045436d9932b6b09db5ad"

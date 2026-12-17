@@ -1,6 +1,6 @@
 # Scope and independent checks
 
-Read with [the paper](quadratic_and_support.md). The conclusions below received two distinct paper readings under the listed assumptions. The second reading was source-directed and included an independent first pass before the overlapping notes were opened. It was not a fully anonymous review. The projective-height hypotheses and their exact effective instances have no formal discharge here.
+Read with [the paper](quadratic_and_support.md). The conclusions below received at least two distinct paper readings under the listed assumptions. The second reading was source-directed and included an independent first pass before the overlapping notes were opened. It was not a fully anonymous review. The projective-height hypotheses and their exact effective instances have no formal discharge here.
 
 ## What survives
 
@@ -12,7 +12,11 @@ Read with [the paper](quadratic_and_support.md). The conclusions below received 
 
 ## Boundaries and counterexamples
 
-The numerical refinement using real K and the elementary abelian quotient in the final two remarks have a shared source. Their arithmetic and representation arguments were examined, but the second reading shares the original idea. This also affects the auxiliary count of four fields with full dihedral closure of order eight. Of the five involutions, the central involution has nontrivial core. The base index-two result and the coefficient 364 are separate. The sufficient condition 1+240 b₃≤c(15,2) is provisional. Its numerical bound uses 4+12(log 2+360/(7e))<240. No bound on b₃, ordering with b₄ or implication from finiteness is asserted.
+A separate blind reading confirmed the absolute and relative bin arguments, V, Y and the character estimate B1. These three results now have three paper lineages. For B1 the kernel of local restriction factors through the ordinary class group modulo places above S. The finite places cost at most 2ns+n local dimensions, including the wild terms over ℓ, and real signs cost at most n. This covers ℓ=2 and empty S. The degree-two sign can occur at a real place even when there is no finite ramification allowed outside S. A character ramified at a finite place outside S is excluded. The optional improvement after Y1 applies to R/H only in general. Keep the denominator 4r for H.
+
+The smaller index in (v) and the group extension in (vi) each have two independent paper lineages. The original development and overlapping review count once. With K=d^(41/144) the remaining gap to 1/3 is 7/144. The coefficient uses 4+12(log 2+360/(7e))<240. The imaginary case also follows directly from V. This proves the sufficient implication from 1+240 b₃≤c(15,2). No upper bound for b₃, ordering with b₄ or numerical price follows. The earlier coefficient 364 uses b₄.
+
+For (vi), assume every bⱼ finite. In a chief series through the nilpotent normal subgroup, a minimal normal layer in its image meets the centre and hence lies in it. The quotient acts through commuting involutions. In odd characteristic these split simultaneously. In characteristic two the odd number of nonzero vectors gives a fixed nonzero vector, so irreducibility gives the trivial line. Functional orbits therefore have size at most two. Over a fixed marked lower field distinct lifts have distinct kernels. Composition with a nonzero functional is injective by irreducibility and restriction costs the H² factor. B1 includes real signs. Over a quadratic resolvent use |disc|≤4m_S, genus theory for 2 and the quadratic torsion bounds for odd primes. Split the exponent budget over the fixed number of layers and absorb A^|S| by splitting primes at A^(2/η). This gives a free constant depending on G and η. The example D₅ × D₅ has an elementary abelian quotient of order four, yet every index-two subgroup contains both 5-factors and acts by inversion on at least one. The separate count of four full-closure fields for the group of order eight still needs independent review. No other support converse or effective constant receives additional credit.
 
 Two tempting converses fail. The assertion that every non-nilpotent group pays a class group in B fails for the simple group A₅. Its sole chief factor is nonabelian. The assertion that at most three measured values fit in every relative bin fails at d=27113, ℓ=11, j=30. The five values in the accompanying check have K=1 and strictly positive relative slack. This places no such cap on the relative-bin theorem.
 
@@ -26,7 +30,7 @@ The displayed proofs are mathematical. Run `python3 -B check_quadratic.py` in th
 
 ### LOAD-BEARING conclusions
 
-The core bin proof uses a simultaneous box and a two-class fibre bound. The fifth-torsion coefficient is 364 times one plus the fourth grid size.
+The core bin proof uses a simultaneous box and a two-class fibre bound. The two sufficient fifth-torsion coefficients are 364(1+b₄) and 1+240b₃.
 
 ### UNRESOLVED questions
 
@@ -47,14 +51,14 @@ Do not divide by a possibly empty split-prime count.
 ```yaml
 completion_record:
   version: 2
-  proved: "The core bin proof uses a simultaneous box and a two-class fibre bound. The fifth-torsion coefficient is 364 times one plus the fourth grid size."
+  proved: "The core bin proof uses a simultaneous box and a two-class fibre bound. The two sufficient fifth-torsion coefficients are 364(1+b₄) and 1+240b₃."
   open_assumptions: "The coefficient still contains an unknown grid size. The finite example does not certify a census."
   hunches: "none"
   refuted: "Five distinct projections fit a single permitted bin."
   do_not_redo: "Do not divide by a possibly empty split-prime count."
   gate_c_delta: "0/6 anchors, 0/41 files"
   gate_d_delta: "0/6 anchors, 0/41 files"
-  research_leverage: "The core bin proof uses a simultaneous box and a two-class fibre bound. The fifth-torsion coefficient is 364 times one plus the fourth grid size."
+  research_leverage: "The core bin proof uses a simultaneous box and a two-class fibre bound. The two sufficient fifth-torsion coefficients are 364(1+b₄) and 1+240b₃."
   audit_needed: "The coefficient still contains an unknown grid size. The finite example does not certify a census."
   next_attack: "Price the set of projections of actual classes."
   deliverables_sha256:

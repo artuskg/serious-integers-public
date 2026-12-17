@@ -401,6 +401,7 @@ Each entry shows its recorded status and a separate audit label. A qualified cla
 - [Finite signed tests leave opposite integral order assignments](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1081-L1081) · Qualified · audit unchecked · [CLM-W24-T59MARK-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T59MARK-001%22)
 - [Adaptive signed order test for the marked icosahedral factors](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1094-L1094) · Qualified · audit unchecked · [CLM-W24-T60JETS-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T60JETS-001%22)
 - [Two genuine signed sites through height 1.08](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1102-L1102) · Qualified · audit unchecked · [CLM-W24-T61CLUSTER-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T61CLUSTER-001%22)
+- [Repeated local divisor for both marked factors](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1118-L1118) · Qualified · audit unchecked · [CLM-W24-T62DIV-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T62DIV-001%22)
 
 ## Row 05
 
@@ -499,13 +500,16 @@ Each entry shows its recorded status and a separate audit label. A qualified cla
 - [Proper exception padding obstructs monotone extraction](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L966-L967) · Two AI families · audit independent_audit · [CLM-W24-T55PAD-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T55PAD-001%22)
 - [Intrinsic cubic grids and common interpolation degree](attacks/wave-24/repro/fields/grid_sizes.md?plain=1#L1-L27) · Two AI families · audit independent_audit · [CLM-W24-T58GRID-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T58GRID-001%22)
 - [Primitive evaluation cost and the moving-grid degree obstruction](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1080-L1080) · Qualified · audit unchecked · [CLM-W24-T60HILBERT-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T60HILBERT-001%22)
-- [Imaginary quadratic odd torsion from rational bins](attacks/wave-24/repro/fields/quadratic_and_support.md?plain=1#L95-L153) · Two AI families · audit independent_audit · [CLM-W24-E5R12V-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-E5R12V-001%22)
-- [Real quadratic odd torsion from relative bins](attacks/wave-24/repro/fields/quadratic_and_support.md?plain=1#L299-L367) · Two AI families · audit independent_audit · [CLM-W24-E5R12Y-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-E5R12Y-001%22)
+- [Imaginary quadratic odd torsion from rational bins](attacks/wave-24/repro/fields/quadratic_and_support.md?plain=1#L95-L145) · Three AI families · audit independent_audit · [CLM-W24-E5R12V-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-E5R12V-001%22)
 - [Quadratic fifth torsion at the 364 grid price](attacks/wave-24/repro/fields/quadratic_and_support.md?plain=1#L369-L385) · Two AI families · audit independent_audit · [CLM-W24-E5R12Y3-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-E5R12Y3-001%22)
 - [Quintic reflection over the real quadratic base](attacks/wave-24/repro/fields/quadratic_and_support.md?plain=1#L155-L223) · Two AI families · audit independent_audit · [CLM-W24-E5R12W-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-E5R12W-001%22)
 - [Odd prime reflection and the inverted mirror classes](attacks/wave-24/repro/fields/quadratic_and_support.md?plain=1#L225-L293) · Two AI families · audit independent_audit · [CLM-W24-E5R12X-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-E5R12X-001%22)
 - [Support with free constants and bounded-image representations](attacks/wave-24/repro/fields/quadratic_and_support.md?plain=1#L7-L71) · Two AI families · audit independent_audit · [CLM-W24-E5R12D-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-E5R12D-001%22)
 - [Exact split-prime collision moment in imaginary quadratic fields](attacks/wave-24/repro/fields/quadratic_and_support.md?plain=1#L73-L93) · Two AI families · audit independent_audit · [CLM-W24-E5R12F-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-E5R12F-001%22)
+- [Restricted cyclic characters with wild and real places](attacks/wave-24/repro/fields/quadratic_and_support.md?plain=1#L23-L25) · Three AI families · audit independent_audit · [CLM-W24-E5R12B1-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-E5R12B1-001%22)
+- [Quadratic fifth torsion at the third grid index](attacks/wave-24/repro/fields/quadratic_and_support.md?plain=1#L391-L403) · Two AI families · audit independent_audit · [CLM-W24-E5R12YV-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-E5R12YV-001%22)
+- [Support for a nilpotent kernel with elementary abelian quotient](attacks/wave-24/repro/fields/quadratic_and_support.md?plain=1#L405-L405) · Two AI families · audit independent_audit · [CLM-W24-E5R12YVI-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-E5R12YVI-001%22)
+- [Compulsory pair factors and weighted quadratic projections](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1108-L1108) · Qualified · audit unchecked · [CLM-W24-T62GRID-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T62GRID-001%22)
 
 ## Row 10
 
@@ -734,6 +738,7 @@ Each entry shows its recorded status and a separate audit label. A qualified cla
 - [Finite signed tests leave opposite integral order assignments](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1081-L1081) · Qualified · audit unchecked · [CLM-W24-T59MARK-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T59MARK-001%22)
 - [Adaptive signed order test for the marked icosahedral factors](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1094-L1094) · Qualified · audit unchecked · [CLM-W24-T60JETS-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T60JETS-001%22)
 - [Two genuine signed sites through height 1.08](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1102-L1102) · Qualified · audit unchecked · [CLM-W24-T61CLUSTER-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T61CLUSTER-001%22)
+- [Repeated local divisor for both marked factors](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1118-L1118) · Qualified · audit unchecked · [CLM-W24-T62DIV-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T62DIV-001%22)
 
 ## Row 11
 
@@ -1254,7 +1259,9 @@ Each entry shows its recorded status and a separate audit label. A qualified cla
 - [Row 27 reachable face reduction to two local implications](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1090-L1091) · Qualified · audit independent_audit · [CLM-W24-T60FACES-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T60FACES-001%22)
 - [Double cusp curvature and quadratic changes of coordinates](attacks/wave-24/repro/values/local_and_sheared.md?plain=1#L5-L83) · Two AI families · audit independent_audit · [CLM-W24-T61GERMS-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T61GERMS-001%22)
 - [Sheared quartic degree cost and sharp radius thresholds](attacks/wave-24/repro/values/local_and_sheared.md?plain=1#L85-L140) · Two AI families · audit independent_audit · [CLM-W24-T61SHEAR-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T61SHEAR-001%22)
-- [Row 27 germ discharges, weighted drop and generic fibre](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1100-L1100) · Qualified · audit unchecked · [CLM-W24-T61POLY-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T61POLY-001%22)
+- [Row 27 germ discharges, weighted drop and generic fibre](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1116-L1116) · Qualified · audit unchecked · [CLM-W24-T61POLY-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T61POLY-001%22)
+- [Marked regular proper curve on the chosen pencil surface](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1116-L1116) · Qualified · audit unchecked · [CLM-W24-T62MARK-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T62MARK-001%22)
+- [Distinct polynomial values from a simultaneous Jacobian bound](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1116-L1116) · Qualified · audit unchecked · [CLM-W24-T62COUNT-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T62COUNT-001%22)
 
 ## Row 28
 
@@ -1355,7 +1362,8 @@ Each entry shows its recorded status and a separate audit label. A qualified cla
 - [Row 31 normalized cutoff from a geometric service](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1076-L1076) · Qualified · audit unchecked · [CLM-W24-T58PROVIDER-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T58PROVIDER-001%22)
 - [Row 31 conditional recipe search and answer transport](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1089-L1089) · Qualified · audit unchecked · [CLM-W24-T59SERVICE-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T59SERVICE-001%22)
 - [Row 31 positive solver cutoff with internal power clearing](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1089-L1089) · Qualified · audit independent_audit · [CLM-W24-T60JOIN-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T60JOIN-001%22)
-- [Row 31 projective crossing and positive solver application](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1099-L1099) · Qualified · audit unchecked · [CLM-W24-T61MODEL-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T61MODEL-001%22)
+- [Row 31 projective crossing and positive solver application](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1115-L1115) · Qualified · audit unchecked · [CLM-W24-T61MODEL-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T61MODEL-001%22)
+- [Ordered differential quotient on the accepted recurrence model](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1115-L1115) · Qualified · audit unchecked · [CLM-W24-T62DIFF-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T62DIFF-001%22)
 
 ## Row 32
 
@@ -1581,3 +1589,5 @@ Each entry shows its recorded status and a separate audit label. A qualified cla
 - [Weighted Eisenstein transform with explicit slice assumptions](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L840-L840) · Qualified · audit unchecked · [CLM-W24-T56POIS-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T56POIS-001%22)
 - [One exceptional projection for the actual cubic product matrix](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L840-L840) · Qualified · audit unchecked · [CLM-W24-T56PROJ-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T56PROJ-001%22)
 - [Signed overlap and the obstruction to separate pair pricing](attacks/wave-20/ACTIVE_ERRATA.md?plain=1#L1101-L1101) · Qualified · audit unchecked · [CLM-W24-T61OVERLAP-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T61OVERLAP-001%22)
+- [Separate pair pricing fails on rational populations](attacks/wave-24/repro/fields/populations.md?plain=1#L3-L60) · Two AI families · audit independent_audit · [CLM-W24-T61PAIR-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T61PAIR-001%22)
+- [Fibonacci populations below the fixed size](attacks/wave-24/repro/fields/populations.md?plain=1#L3-L80) · Qualified · audit unchecked · [CLM-W24-T62FIB-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T62FIB-001%22)
