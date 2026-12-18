@@ -65,6 +65,10 @@ The runner compiles in dependency order, checks module resolution, prints theore
 
 The prior runs used these source hashes. The reproduction driver in this package has received an offline inventory test only. Its first complete independent kernel run is pending. No new whole-statement closure is asserted.
 
+## Further proofs and review scope
+
+See the [review table](calibration_review.md), [prime towers](fields/prime_towers.md), [two-scale estimates](fields/two_scales.md), [cubic projection](fields/cubic_projection.md), [scalar estimates](fields/scalar_excess.md) and [coefficient calculation](fields/cubic_coefficients.md).
+
 <details>
 <summary>Scope and verification record</summary>
 
