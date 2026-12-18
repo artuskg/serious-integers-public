@@ -12,15 +12,17 @@ There are two Lean source collections with complete local imports and two source
 
 ## Additional paper proofs
 
-[Pairs of cubic square ideals](fields/cubic_pairs.md) reduces the average proximity question to a planar count and gives a conditional normal test. [From a sector pencil to a last shear](values/sector_ruling.md) states the geometric and arithmetic inputs separately.
+[Pairs of cubic square ideals](fields/cubic_pairs.md) reduces the average proximity question to a planar count and gives a conditional normal test. The determinant bound for three directions requires odd discriminant or odd squarefree contents. The line count uses an additively cyclic quotient. [From a sector pencil to a last shear](values/sector_ruling.md) states the geometric and arithmetic inputs separately.
 
-[Cubic square ideals](fields/cubic_ideals.md) gives the conductor dictionary, small-term and arc bounds, and an explicit counterexample to transferring a lattice count. [Collective equations and short windows](fields/slots_and_windows.md) separates a degree obstruction from a sufficient upper bound that remains open. See [the review scope](calibration_review.md).
+[Cubic square ideals](fields/cubic_ideals.md) gives the conductor dictionary, small-term and arc bounds, and an explicit counterexample to transferring a lattice count. [Collective equations and short windows](fields/slots_and_windows.md) separates a degree obstruction from a sufficient upper bound that remains open. A series argument compares the phase charges independently of the finite totals. See [the review scope](calibration_review.md).
 
 [Cubic characters and companion proofs](character_review.md) gives the scope of the
 paper checks on [ordinary cubic two-torsion](fields/cubic_characters.md),
 [the moving graph](skolem/moving_graph.md), [quadratic inverse pairs](fields/selected_pairs.md)
 and [signed rational populations](fields/signed_populations.md). The two torsion
 applications share a grid constant whose price remains open.
+
+[Linear growth on a resolved plane](values/surface_growth.md) gives the generic rings and the additional hypotheses for Laurent coordinates.
 
 [Distinct polynomial values on the integer plane](values/Count.md) proves a conditional power saving via one simultaneous Jacobian comparison. [Compulsory grid factors and weighted quadratic covers](fields/grid_price.md) separates a degree obstruction from an upper bound on actual classes. The [independent review](comparison_review.md) records the hypotheses and the boundary between paper verification and finite arithmetic.
 

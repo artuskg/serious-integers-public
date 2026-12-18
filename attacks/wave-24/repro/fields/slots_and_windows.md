@@ -18,7 +18,7 @@ $$
  d(G^\circ)\ge D+d(G^*),\quad
  b\le d(G^*)+14R+M .
 $$
-Separately, the finite evaluation below gives M=P₀, D>10¹⁰⁵ and 14R+P₀<10⁹⁸. The obstruction persists at arbitrarily large heights on grids of exactly fifteen elements, even after finitely many further nonzero polynomial exclusions on proper subsets of the slots. The upper estimate is for G∗ without further exclusions.
+The series comparison below gives M=P₀. The separate finite evaluation gives D>10¹⁰⁵ and 14R+P₀<10⁹⁸. The obstruction persists at arbitrarily large heights on grids of exactly fifteen elements, even after finitely many further nonzero polynomial exclusions on proper subsets of the slots. The upper estimate is for G∗ without further exclusions.
 
 ## Equations
 
@@ -101,6 +101,20 @@ $$
 Ignore the matching condition between lists in this bound. Each phase charge is at most M by definition. Choose slots 11–14 without further phase conditions. For each equation fix the last four rotations. Any two choices of the first ten that give a real product have equal phase products and hence identical individual phase functions. There are at most 2¹⁰ such choices. Thus all J exclusions cost at most P₀ values of Y. No assumption that each rational product has rational radicals enters this argument.
 
 At every slot also exclude all F neighbours of earlier entries, at most 14R altogether per step. For a bad set of size >d(G∗)+14R+M there would be more than d(G∗) choices at every step of this prefix tree. Every leaf is legal, injective and in G∗. Backwards univariate interpolation from the last variable, coefficient by coefficient, contradicts the existence of the nonzero polynomial of that cap. This proves the claimed upper reduction over all heights. Straight interpolation using the degree in Y alone for J would charge D there.
+
+### Analytic comparison of the ten phase charges
+
+Take nonzero integer six-vectors k with derivative −k₁+k₂+k₃−k₄>0. Let u,v be the weighted sums of the positive and negative parts (both nonnegative magnitudes), with weights (1,1,2,2,2,4). Weight is u+v. Let c_l count ordered lists of seven vectors with total u=l, total v=191−l, 0≤l≤95. Set S=Σ c_l, P₀=2²⁴·12⁴Σ c_l². Set g₀=1, g₇=128S. For 1≤i<7 let gᵢ count ordered i-lists with total weight ≤184+i, including two independent orientation choices per entry. Define
+Eⱼ=764·132·133^(j−1) g_min(j,7) g_max(0,j−7), 1≤j≤10.
+We prove Eⱼ<P₀ for all ten j.
+
+Write A_d=(1+x^d)/(1−x^d), A=A₂, B=A₄. The one-vector series by weight before orientation is
+F=AB/2 · (A₁² A²−AB−2Σ_{n≥1}(n+A)(n+B)x^(3n)).
+Indeed two signed integers of difference n≥0 have series x^n(n+A) by separating the n+1 shortest choices and two tails. Combine opposite differences at weights 1 and 2 to subtract zero derivative, halve by sign and include the last two free entries. Swapping the first two and the next two entries and negating all six interchanges u,v preserving positive derivative. Thus S=[x^191]F⁷/2. Multiplying 3F−2x²/(1−x)⁶ by ∏(1−x^d) for d=1,1,3,4,6,6 gives ascending coefficients
+0,6,1,10,13,1,9,3,7,1,25,25,48,57,52,58,46,34,15,18,0,3
+by summing powers 0,1,2 of n geometrically. The reciprocal multiplier is coefficientwise nonnegative, hence S≥(2/3)⁷ binom(218,41)/2.
+
+Dropping the subtracted terms gives F≤H/(1−x)⁴ coefficientwise with H=(1+x²)²(1+Σ_{k≥1}2k x^(2k))/2. Coefficients of H/(1−x) in degrees 2k,2k+1 are 1/2,5/2 for k=0,1 and 2k²−2k+3 thereafter, ≤binom(2k+2,2). Thus H/(1−x)≤(1−x)^(−3). Apply this successively, retaining a factor 1/(1−x) each time, to obtain gᵢ≤2ⁱ binom(184+7i,6i) for i<7. Cauchy gives P₀≥2²⁴·12⁴ S²/96. Substituting the bounds (cancel one S when j≥7) gives Eⱼ/P₀<10^(−36) through j=6 and <.93 thereafter. The comparison requires no exact counts of the c_l.
 
 ### Finite arithmetic
 
@@ -256,11 +270,11 @@ The [coefficient calculation](count_slots.py) uses packed integers with a no-car
 
 ### LOAD-BEARING PROVED
 
-The conditional degree obstruction, symbolic maximum bound, short-window reduction and both sparse subclasses have independent paper checks.
+The conditional degree obstruction, maximum bound with M=P₀, short-window reduction and both sparse subclasses have independent paper checks.
 
 ### CONDITIONAL inputs
 
-Use the stated per-letter exclusion, point selections and W1 in their respective sections. Substituting P₀ for M uses the separate finite comparison.
+Use the stated per-letter exclusion, point selections and W1 in their respective sections. The series bound gives M=P₀ without the table. The large decimal bounds use the finite evaluation.
 
 ### UNEXPLORED BRIDGE
 
@@ -277,8 +291,8 @@ Keep the denominator range and both field selections explicit.
 ```yaml
 completion_record:
   version: 2
-  proved: "The conditional degree obstruction, symbolic maximum bound, short-window reduction and both sparse subclasses have independent paper checks."
-  open_assumptions: "Use the stated per-letter exclusion, point selections and W1 in their respective sections. Substituting P₀ for M uses the separate finite comparison."
+  proved: "The conditional degree obstruction, maximum bound with M=P₀, short-window reduction and both sparse subclasses have independent paper checks."
+  open_assumptions: "Use the stated per-letter exclusion, point selections and W1 in their respective sections. The series bound gives M=P₀ without the table. The large decimal bounds use the finite evaluation."
   hunches: "Bound the window supremum from above or control prime-power excess on arbitrary label sets."
   refuted: "The degree lower bound yields no such lower bound on the size of a bad set."
   do_not_redo: "Keep the denominator range and both field selections explicit."

@@ -18,7 +18,7 @@ For any integral ideal b with cyclic quotient the trace on b/𝔡 surjects onto 
 
 For u=pq the identity Tr(u)²−4e₂(u)=ε[p,q]²/D follows by eliminating third coordinates with trace zero. The expression is the square of an embedding minor, computed by adjoining a trace-one basis vector to L. Summing the three squared minors gives t(p)t(q)−t(p,q)²=3εD[p,q]²/4 for the half-polar form. Expanding G(xp+yq) gives x²y coefficient B₁(p,q)=G(p)Tr(q/p) and discriminant d[p,q]⁶ by substitution.
 
-In coordinates (p₁,p₂) or (p₁,Im p₂), trace splitting gives covolume 1/√D and box area A=3 or √3+2π/3<4 by slicing. For k≥2 lines through nonzero box points of L∩(b/𝔡), angularly order ± representatives. The 2k triangles with vertex zero have disjoint interiors and area ≥Nb/(2√D) each. Thus ≤max(1,A√D/Nb) lines, in particular for a squared unramified degree-one prime. When b²|(p)𝔡, O/b² cyclic and m=Nb≥2D^(1/4), at most one selected point occurs per b. Through m≤M the count is ≤Σ 3^ω(m)≤M(1+ln M)² by three choices per prime and the ternary divisor sum. For primitive points of y-smooth level ≥2D^(1/4), y≥2, multiply prime factors up to first crossing and use M=2yD^(1/4).
+In coordinates (p₁,p₂) or (p₁,Im p₂), trace splitting gives covolume 1/√D and box area A=3 or √3+2π/3<4 by slicing. Assume explicitly that b is an integral ideal with O/b additively cyclic. For k≥2 lines through nonzero box points of L∩(b/𝔡), angularly order ± representatives. The 2k triangles with vertex zero have disjoint interiors and area ≥Nb/(2√D) each. Thus ≤max(1,A√D/Nb) lines, in particular for a squared unramified degree-one prime. When b²|(p)𝔡, O/b² cyclic and m=Nb≥2D^(1/4), at most one selected point occurs per b. Through m≤M the count is ≤Σ 3^ω(m)≤M(1+ln M)² by three choices per prime and the ternary divisor sum. For primitive points of y-smooth level ≥2D^(1/4), y≥2, multiply prime factors up to first crossing and use M=2yD^(1/4).
 
 ## T. Dyadic restriction
 
@@ -26,7 +26,10 @@ First take primitive points of one twist. At dyadic primes a unit defining an un
 
 For odd d, locally each point is a unit or divisible by 4. Equal residues modulo 2L imply equality modulo 4L since a unit square root reducing to 1 squares to 1 modulo 4. Suppose three nonzero classes occur. Then ap+bq+cr=0 with odd cyclic determinant coefficients. At an all-unit place, divide by p and write a+bs²+cu²=0 modulo 4. Modulo 2, u=1+s so (a+c)/2+((b+c)/2)s²+s=0 in the residue field. Since s is neither 0 nor 1, both coefficients must be 1, the field contains 𝔽₄ and a=b=c modulo 4. At a degree-one place exactly one of the three vanishes modulo 2 by the index-two kernel. The other two agree modulo 4 so their coefficients sum to 0 modulo 4. Type 3 is impossible by the field condition, type 21 by incompatible coefficients (the degree-two place has all units by A), and type 111 by three distinct kernels and incompatible pair sums. Thus at most two classes, with constant odd oriented cross residue modulo 4. In particular no determinant is 2 modulo 4 for odd d.
 
-For arbitrary content remove its square part, writing p=s z with s squarefree and z primitive. Each ℓ|s forces every odd-ramification-index prime there to divide (z)𝔡 to odd exponent, hence a single degree-one prime and ramification of ℓ. For d odd sign z by ±1 congruent to s modulo 4. The local proof applies unchanged to these signed vectors. For d even, odd s gives one common primitive class by the ramified argument, even s forces the fixed kernel of the unique odd-index prime over 2. Thus primitive directions occupy at most two nonzero classes. No three selected lines are pairwise adjacent (primitive absolute determinant 1). For three distinct primitive representatives some absolute determinant is ≥4. For odd d repeat a class. For even d write p,p+2u,p+2v and one of the three determinants is 0 modulo 4.
+For arbitrary content remove its square part, writing p=s z with s squarefree and z primitive. Each ℓ|s forces every odd-ramification-index prime there to divide (z)𝔡 to odd exponent, hence a single degree-one prime and ramification of ℓ. For d odd sign z by ±1 congruent to s modulo 4. The local proof applies unchanged to these signed vectors. For d even, odd s gives one common primitive class by the ramified argument, even s forces the fixed kernel of the unique odd-index prime over 2. Thus primitive directions occupy at most two nonzero classes. No three selected lines are pairwise adjacent (primitive absolute determinant 1). For three distinct directions, some absolute determinant is ≥4 if d is odd or all three squarefree contents s are odd. This includes triples of primitive points. For odd d a repeated class gives divisibility by 4. For even d and odd contents write the three representatives as p,p+2u,p+2v. The determinants divided by 2 reduce modulo 2 to [p,u], [p,v], [p,v]−[p,u]. One is even. For arbitrary contents five distinct directions suffice since three share a class. Distinctness ensures a nonzero determinant.
+The restriction matters. For t³=214, O=ℤ[t], d=−1236492, use the basis (t²,t)/642. Points (0,1), (−2,12), (6,−32) have directions (0,1), (−1,6), (3,−16) with absolute determinants 1,3,2. The directions alone need not be square points.
+
+Indeed the pure cubic is maximal by squarefreeness and 214≡7 modulo 9. The different is (3t²), so (p)𝔡=(xt+y) at (x,y), with norms 1,16,13456. At 2 there is a single totally ramified prime and at 29 only the degree-one prime dividing 6t−32 contributes, to exponent two. The box bound follows from 16/3<t<6 at the real place and |tᵢ|<6 everywhere. All real signs are positive. Multiplication of the last two generators by (107/t²)² gives 3t²−107 and 321−8t², congruent to (1+t+t²)² and 1 modulo 4 and units at 2. Thus their ratios to the first point give everywhere unramified classes. The two sign rows at t=4 modulo 5 and t=3 modulo 11 are (+,+,−) and (+,−,−), separating the three classes. For the cyclicity condition in A, b=2O instead gives index 4 for 2L whereas Nb=8.
 
 ## B. Odd local laws and reciprocity
 
@@ -133,42 +136,56 @@ Among n≥2 unordered pairs in a fixed plane at most one has t=0 by injectivity.
 
 In one fixed totally real E take a common Y≥1 for all normals satisfying the three strict bounds of G2 at occupied scales. After multiplying gaps from κₐ by Y their bounds are B=e²√D/4, C=1/e², H=1/2. The three λ differences cost at most H(B+C), C(B+H), B(C+H) divided by Y². All are ≤(3√D/8+1/(2e²))/Y²≤2√D/Y²=R by the occupied lower bound for e. The two differences from one conjugate give O/ℤ as a lattice of covolume √D by subtracting one row in a basis starting with 1. A nonzero diameter ρ of conjugates satisfies √D≤ρ³/4 by the gap product. Thus a shortest vector u has length ≫D^(1/6). Count along parallel rows spaced √D/|u|, using |u|²≪√D by the planar lattice bound. This gives O(1+R/D^(1/6)+R²/√D) possible λ modulo integer translation, hence O(D^(1/6)) for Y=D^(1/12). Translation shifts x. This counts models, with no bound on pairs per model.
 
+## Further consequences
+
+For t=0 and γp rational the factorization still gives δ−=4s² nonzero and its class formula, while δ+=0. Thus the common factor times p is trivial and times q has class ω. Interchange p and q for the other normal. The two points over infinity give exactly these classes. The positive branch maps to the identity, the negative has x₀=(a²−4b)/4 by the Laurent expansion through the constant term, so x₀+λ=v/4. This extends the bound to 2n cosets without assigning a squareclass to zero.
+
+For one real place and w=D^(−1/4) let N count all points of the plane lattice in the chosen box. With Xᵢ defined by complementary half sides, duality in b,Re z′,Im z′ gives bounds for |κ_b−κₐ|, |Re(κ_z−κₐ)|, |Im κ_z| of (2X₁,X₂,X₃) times 100√D/N. Use trace with a factor two on complex coordinates. The six absolute gaps in these units have product ≤4X₁X₃(X₂+X₃)²(2X₁+X₂+X₃)². Compare with √D. For t(p)<0, X/P²=(2√3,√3w²,2w²) gives N≤650P²D^(1/6). For t(p)>0 use (4e,.36w²/e,.36w²). Then N⁶≤4·10¹²·4·.36·.72² P¹²D (8√e+.72w²/e^(3/2))². For e≥w the parentheses are ≤8.72. For e<w shrink the first half side to at most Pw, since |cos m|≥|sin h′| implies |b|≤2Π|sin h′|≤.6Πw. For this smaller box X/P²≤(4e,2w,2we). The product after removing 4P¹² is ≤8·16·144 w⁵ e²≤8·16·144 w⁶. Thus the count in the box actually used is always ≤650P²D^(1/6). This last bound concerns boxes retaining the pairs, without a claim for all points in an unshrunk box.
+
+In C, let c≥10⁵, κ₁=(c−187)/6 and κ*=((c−94)/2.5)². Suppose Pω≤κ₁ for all nonidentity products on this same selection. Then P_big(1/x)≤κ* · x. Indeed, for x≥4 we can take J≤5x in C, so h/x≤187+5κ₁ by the same absorption. Thus P_big(1/x)/x≤κ₁(187+5κ₁)≤κ* by κ₁≤c/6, 187≤.002c and κ*≥.159c². If x<4, A bounds h by 4x²<64, enough directly. This is a one-way implication only.
+
+## Averaging the totally real normal test
+
+For Y≥1 let H(Y) count nonidentity products ω admitting a nonrational quartic integer satisfying the three strict G2 gaps for some numbering and some dyadic e>.877D^(−3/16), counting each ω once. Put U=max(1,(15/16)D^(1/6)). For each ω let yω be the supremum of 1 and the Y≤U at which it is counted. In each occupied planar class N≤800P² yω. Otherwise choose Y strictly between yω and N/(800P²)≤U and apply G2. Thus summing as in G3 costs at most 1600(L₂+7)yω ordered planar pairs per product. By monotonicity Σ(yω−1)=∫₁ᵁ H(Y)dY. No interchange of a different E at each scale is allowed.
+
+The hypothesis H(Y)≤C h Y^(−δ) throughout [1,U], for an absolute C and fixed δ>.8561, suffices to beat the exponent 2294136875/8373141504 for totally real cubics. Indeed write J=∫₁ᵁ Y^(−δ)dY. Full, singleton and planar charges together give P_big(1/x)≤h[(39232+1600CJ)(L₂+7)+(3/8)(L₂+19)²]. Apply the absorption in C to get h/x at most 187 plus six times the bracket. Up to logarithms the resulting exponent is 1/4+max(1−δ,0)/6. This implication includes no assertion that such a tail bound holds.
+
 <details>
 <summary>Scope and verification</summary>
 
 ### LOAD-BEARING PROVED
 
-Under the stated inputs, primitive directions, odd determinant laws, the quartic construction, windows and planar reduction give the bounds above.
+The odd local laws, quartic construction, window estimates and planar charges hold under the displayed inputs. The dyadic bound for triples requires the stated parity guard.
 
 ### CONDITIONAL inputs
 
-One simultaneous system, the small-term estimate and the explicit classical inputs are used. The prices and uniform exclusion remain open.
+Use one simultaneous system and the stated classical inputs. The revised dyadic and cyclicity text awaits independent comparison. The tail estimate is an open hypothesis.
 
 ### UNEXPLORED BRIDGE
 
-Control the number of occupied arguments in each plane and their sum over product characters.
+Control the distribution of normal gaps across product characters.
 
 ### NEGATIVE REGISTER
 
-Unrestricted finite descent at infinity fails because one of the two representatives vanishes.
+Removing even content can break the determinant bound for triples. A noncyclic quotient can give the wrong index.
 
 ### DO-NOT-REDO
 
-Do not transfer lattice occupancy to square ideals or count distinct numerical values in place of their arguments.
+Use the nonzero descent branch at infinity. Keep the retained box explicit.
 
 ```yaml
 completion_record:
   version: 2
-  proved: "Under the stated inputs, primitive directions, odd determinant laws, the quartic construction, windows and planar reduction give the bounds above."
-  open_assumptions: "One simultaneous system, the small-term estimate and the explicit classical inputs are used. The prices and uniform exclusion remain open."
-  hunches: "Control the number of occupied arguments in each plane and their sum over product characters."
-  refuted: "Unrestricted finite descent at infinity fails because one of the two representatives vanishes."
-  do_not_redo: "Do not transfer lattice occupancy to square ideals or count distinct numerical values in place of their arguments."
+  proved: "The odd local laws, quartic construction, window estimates and planar charges hold under the displayed inputs. The dyadic bound for triples requires the stated parity guard."
+  open_assumptions: "Use one simultaneous system and the stated classical inputs. The revised dyadic and cyclicity text awaits independent comparison. The tail estimate is an open hypothesis."
+  hunches: "Control the distribution of normal gaps across product characters."
+  refuted: "Removing even content can break the determinant bound for triples. A noncyclic quotient can give the wrong index."
+  do_not_redo: "Use the nonzero descent branch at infinity. Keep the retained box explicit."
   gate_c_delta: "0/6 anchors, 0/41 files"
   gate_d_delta: "0/6 anchors, 0/41 files"
-  research_leverage: "Control the number of occupied arguments in each plane and their sum over product characters."
-  audit_needed: "Check any extension separately against its stated hypotheses."
-  next_attack: "Control the number of occupied arguments in each plane and their sum over product characters."
+  research_leverage: "Control the distribution of normal gaps across product characters."
+  audit_needed: "Check the guarded line count and the precise parity restriction separately."
+  next_attack: "Control the distribution of normal gaps across product characters."
   deliverables_sha256: {}
 ```
 
