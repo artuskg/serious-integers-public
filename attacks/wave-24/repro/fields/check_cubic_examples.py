@@ -2,7 +2,8 @@
 from fractions import Fraction as F
 from math import gcd, isqrt
 
-assert __debug__
+if not __debug__:
+    raise SystemExit("Verification requires assertions. Run python3 -IBS fields/check_cubic_examples.py from the reproduction directory.")
 
 
 def lattice():

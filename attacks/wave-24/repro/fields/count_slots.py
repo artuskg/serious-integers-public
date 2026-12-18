@@ -1,7 +1,8 @@
 """Exact factor count and interpolation costs. Run with python3 -IBS."""
 from collections import defaultdict
 from math import comb
-assert __debug__
+if not __debug__:
+    raise SystemExit("Verification requires assertions. Run python3 -IBS fields/count_slots.py from the reproduction directory.")
 M=191
 # For 42 signed integers with sum abs <=191 the number is <=2^42*C(233,42).
 # No carry when encoding nonnegative coefficients by the weight u of positive entries.

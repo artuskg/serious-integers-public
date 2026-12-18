@@ -287,7 +287,7 @@ completion_record:
   research_leverage: "Bound the window supremum from above or control prime-power excess on arbitrary label sets."
   audit_needed: "The independent readings cover the specified statements. Check further conclusions separately."
   next_attack: "Bound the window supremum from above or control prime-power excess on arbitrary label sets."
-  deliverables_sha256: {"count_slots.py": "963a02881ed68a86b359aa663f62fe00cc2b6b86d9aeb48ca671e9fbdf57f4b6", "count_slots.expected.txt": "dd165dff651c1414678ab45389dc7b59a3bbda9621f9c97c6477afa2d15aef6c"}
+  deliverables_sha256: {"count_slots.py": "9a7d1ab01ca0b01c4dcab294efc0b50cc4671df1ba364cfd4639eb8119a4d87d", "count_slots.expected.txt": "dd165dff651c1414678ab45389dc7b59a3bbda9621f9c97c6477afa2d15aef6c"}
 ```
 
 </details>

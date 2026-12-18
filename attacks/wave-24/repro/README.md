@@ -22,7 +22,7 @@ applications share a grid constant whose price remains open.
 
 [Distinct polynomial values on the integer plane](values/Count.md) proves a conditional power saving via one simultaneous Jacobian comparison. [Compulsory grid factors and weighted quadratic covers](fields/grid_price.md) separates a degree obstruction from an upper bound on actual classes. The [independent review](comparison_review.md) records the hypotheses and the boundary between paper verification and finite arithmetic.
 
-[Quadratic torsion, support and collisions](fields/quadratic_and_support.md) gives the conditional estimates and exact collision identities. [Independent findings and finite controls](fields/quadratic_review.md) give the three-family scope of V, Y and B1, and the two-family scope of 1+240b₃ and the elementary abelian quotient law. The independent 364(1+b₄) comparison uses a different grid. Both numerical prices remain open.
+[Quadratic torsion, support and collisions](fields/quadratic_and_support.md) gives the conditional estimates and exact collision identities. [Independent findings and finite controls](fields/quadratic_review.md) give the three-family scope of V, Y and B1, and the two-family scope of 1+240b₃ and the elementary abelian quotient law. The sufficient quadratic price 364(1+b₄) uses the same unrestricted grid as the cubic price 2+1380b₄. Neither upper price has been paid. The [review table](calibration_review.md) records the scope of W, D and F.
 
 [Shared radicals on rational populations](fields/populations.md) proves the obstruction to separate pair pricing. The small-population construction is a candidate awaiting independent review. It leaves the fixed-population question open.
 
@@ -30,9 +30,10 @@ applications share a grid constant whose price remains open.
 
 ## Offline verification
 
-From this directory in a checkout containing the original statement archive, run the following. The following commands should exit zero. Investigate any difference from the expected output.
+From this directory in a checkout containing the original statements, use a shell with pipeline failure propagation. Each command and output comparison must succeed. The cubic example and slot verifiers reject optimized Python because it disables their assertions.
 
-~~~sh
+~~~bash
+set -o pipefail
 python3 -IBS replay.py --dry-run
 python3 -IBS fields/check_cubic_examples.py | diff -u fields/check_cubic_examples.expected.txt -
 python3 -IBS fields/count_slots.py | diff -u fields/count_slots.expected.txt -

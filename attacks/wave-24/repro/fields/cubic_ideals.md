@@ -140,7 +140,7 @@ completion_record:
   research_leverage: "Bound the occupied levels after isolating small terms, with one common twist throughout."
   audit_needed: "The independent readings cover the specified statements. Check further conclusions separately."
   next_attack: "Bound the occupied levels after isolating small terms, with one common twist throughout."
-  deliverables_sha256: {"check_cubic_examples.py": "e3fdc600f8160ba30216857318a8e6c391c80cd3600365763d2894ae2359ab20", "check_cubic_examples.expected.txt": "c36d2f710ad75834b31af0c4d6df8c695bd705e609dd654f82ebccbdd6a99809"}
+  deliverables_sha256: {"check_cubic_examples.py": "14a95de4f5a7e8d81bf5aca9f2990de4f445b57bf752b212973e9aa53158d696", "check_cubic_examples.expected.txt": "c36d2f710ad75834b31af0c4d6df8c695bd705e609dd654f82ebccbdd6a99809"}
 ```
 
 </details>
