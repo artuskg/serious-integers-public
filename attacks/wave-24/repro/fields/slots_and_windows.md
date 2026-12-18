@@ -12,13 +12,13 @@ Every gain is nonnegative by inclusion and the radical charges each prime just o
 
 Let F be the squarefree product on pairs. Write I(S) for the rational vanishing ideal of S. For clarity its factors use swaps and independent complements, parametrized by (uᵃ,uᵇ) for coprime positive a,b and (uᵃ,(u/(2−u))ᵇ) for positive a,b with b even, in both cases a+b≤346. Put G°=G∩{F≠0}. We use the assumed rational exclusion bound of R=621706 choices per earlier letter including equality, so 14R=8703884. The corresponding premise is b≤d(G°)+14R.
 
-**Theorem.** There is an explicit reduced product J of irreducible equations, each involving all fifteen variables, with the following properties. Put G∗=G°∩{J≠0}. Write N for the number of factors specified below, D=N·12¹⁴ and P₀=N·2¹⁰·12⁴. Then
+**Theorem.** There is an explicit reduced product J of irreducible equations, each involving all fifteen variables, with the following properties. Put G∗=G°∩{J≠0}. Write N for the number of factors specified below, D=N·12¹⁴ and P₀=N·2¹⁰·12⁴. Let M be the maximum of P₀ and the ten phase charges E₁ through E₁₀ defined below. Then
 $$
  I(G^\circ)=J I(G^*),\quad
  d(G^\circ)\ge D+d(G^*),\quad
- b\le d(G^*)+14R+P_0 .
+ b\le d(G^*)+14R+M .
 $$
-Here D>10¹⁰⁵ and 14R+P₀<10⁹⁸. The obstruction persists at arbitrarily large heights on grids of exactly fifteen elements, even after finitely many further nonzero polynomial exclusions on proper subsets of the slots. The upper estimate is for G∗ without further exclusions.
+Separately, the finite evaluation below gives M=P₀, D>10¹⁰⁵ and 14R+P₀<10⁹⁸. The obstruction persists at arbitrarily large heights on grids of exactly fifteen elements, even after finitely many further nonzero polynomial exclusions on proper subsets of the slots. The upper estimate is for G∗ without further exclusions.
 
 ## Equations
 
@@ -98,9 +98,9 @@ Let g₀=1. For 1≤i<7 let gᵢ count oriented i-lists of total weight at most 
 $$
  E_j=764\cdot132\cdot133^{j-1}g_{\min(j,7)}g_{\max(0,j-7)} .
 $$
-Ignore the matching condition between lists in this bound. The exact counts below give max Eⱼ<P₀. Choose slots 11–14 without further phase conditions. For each equation fix the last four rotations. Any two choices of the first ten that give a real product have equal phase products and hence identical individual phase functions. There are at most 2¹⁰ such choices. Thus all J exclusions cost at most P₀ values of Y. No assumption that each rational product has rational radicals enters this argument.
+Ignore the matching condition between lists in this bound. Each phase charge is at most M by definition. Choose slots 11–14 without further phase conditions. For each equation fix the last four rotations. Any two choices of the first ten that give a real product have equal phase products and hence identical individual phase functions. There are at most 2¹⁰ such choices. Thus all J exclusions cost at most P₀ values of Y. No assumption that each rational product has rational radicals enters this argument.
 
-At every slot also exclude all F neighbours of earlier entries, at most 14R altogether per step. For a bad set of size >d(G∗)+14R+P₀ there would be more than d(G∗) choices at every step of this prefix tree. Every leaf is legal, injective and in G∗. Backwards univariate interpolation from the last variable, coefficient by coefficient, contradicts the existence of the nonzero polynomial of that cap. This proves the claimed upper reduction over all heights. Straight interpolation using the degree in Y alone for J would charge D there.
+At every slot also exclude all F neighbours of earlier entries, at most 14R altogether per step. For a bad set of size >d(G∗)+14R+M there would be more than d(G∗) choices at every step of this prefix tree. Every leaf is legal, injective and in G∗. Backwards univariate interpolation from the last variable, coefficient by coefficient, contradicts the existence of the nonzero polynomial of that cap. This proves the claimed upper reduction over all heights. Straight interpolation using the degree in Y alone for J would charge D there.
 
 ### Finite arithmetic
 
@@ -113,7 +113,7 @@ $$
  \sum c_l=77118780976455062286211540501522096662089481,\qquad
  N=2574086057413563274666704726426545151013532027467275135388740848608688187140552829176299520.
 $$
-In particular D>10¹⁰⁵ also follows from Cauchy using just the first sum. For the avoidance comparison max Eⱼ<1.34·10⁹⁶ and 5.46·10⁹⁷<P₀<5.47·10⁹⁷. The counting algorithm uses only integer coefficients, with no modular rank inference.
+In particular D>10¹⁰⁵ also follows from Cauchy using just the first sum. For the separate finite avoidance comparison max Eⱼ<1.34·10⁹⁶ and 5.46·10⁹⁷<P₀<5.47·10⁹⁷. The counting algorithm uses only integer coefficients, with no modular rank inference.
 
 ## II. Window price
 
@@ -256,11 +256,11 @@ The [coefficient calculation](count_slots.py) uses packed integers with a no-car
 
 ### LOAD-BEARING PROVED
 
-The conditional degree obstruction, cheaper avoidance, short-window reduction and both sparse subclasses have independent paper checks.
+The conditional degree obstruction, symbolic maximum bound, short-window reduction and both sparse subclasses have independent paper checks.
 
 ### CONDITIONAL inputs
 
-Use the stated per-letter exclusion, finite sums, point selections and W1 in their respective sections.
+Use the stated per-letter exclusion, point selections and W1 in their respective sections. Substituting P₀ for M uses the separate finite comparison.
 
 ### UNEXPLORED BRIDGE
 
@@ -277,8 +277,8 @@ Keep the denominator range and both field selections explicit.
 ```yaml
 completion_record:
   version: 2
-  proved: "The conditional degree obstruction, cheaper avoidance, short-window reduction and both sparse subclasses have independent paper checks."
-  open_assumptions: "Use the stated per-letter exclusion, finite sums, point selections and W1 in their respective sections."
+  proved: "The conditional degree obstruction, symbolic maximum bound, short-window reduction and both sparse subclasses have independent paper checks."
+  open_assumptions: "Use the stated per-letter exclusion, point selections and W1 in their respective sections. Substituting P₀ for M uses the separate finite comparison."
   hunches: "Bound the window supremum from above or control prime-power excess on arbitrary label sets."
   refuted: "The degree lower bound yields no such lower bound on the size of a bad set."
   do_not_redo: "Keep the denominator range and both field selections explicit."

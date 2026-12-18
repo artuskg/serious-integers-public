@@ -12,6 +12,8 @@ There are two Lean source collections with complete local imports and two source
 
 ## Additional paper proofs
 
+[Pairs of cubic square ideals](fields/cubic_pairs.md) reduces the average proximity question to a planar count and gives a conditional normal test. [From a sector pencil to a last shear](values/sector_ruling.md) states the geometric and arithmetic inputs separately.
+
 [Cubic square ideals](fields/cubic_ideals.md) gives the conductor dictionary, small-term and arc bounds, and an explicit counterexample to transferring a lattice count. [Collective equations and short windows](fields/slots_and_windows.md) separates a degree obstruction from a sufficient upper bound that remains open. See [the review scope](calibration_review.md).
 
 [Cubic characters and companion proofs](character_review.md) gives the scope of the
