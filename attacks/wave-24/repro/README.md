@@ -12,6 +12,8 @@ There are two Lean source collections with complete local imports and two source
 
 ## Additional paper proofs
 
+[Cubic square ideals](fields/cubic_ideals.md) gives the conductor dictionary, small-term and arc bounds, and an explicit counterexample to transferring a lattice count. [Collective equations and short windows](fields/slots_and_windows.md) separates a degree obstruction from a sufficient upper bound that remains open. See [the review scope](calibration_review.md).
+
 [Cubic characters and companion proofs](character_review.md) gives the scope of the
 paper checks on [ordinary cubic two-torsion](fields/cubic_characters.md),
 [the moving graph](skolem/moving_graph.md), [quadratic inverse pairs](fields/selected_pairs.md)
@@ -32,6 +34,8 @@ From this directory in a checkout containing the original statement archive, run
 
 ~~~sh
 python3 -IBS replay.py --dry-run
+python3 -IBS fields/check_cubic_examples.py | diff -u fields/check_cubic_examples.expected.txt -
+python3 -IBS fields/count_slots.py | diff -u fields/count_slots.expected.txt -
 python3 -IBS fields/check_grid_price.py | diff -u fields/grid_price.expected.txt -
 python3 -IBS fields/check_populations.py | diff -u fields/populations.expected.txt -
 python3 -IBS wires/check_minors.py | diff -u wires/check_minors.expected.txt -

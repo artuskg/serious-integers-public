@@ -11,7 +11,7 @@ Archive SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a
 
 ## 41-Row Scoreboard
 
-113 executive cards of 1163 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
+115 executive cards of 1177 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
 
 Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FULL.md#row-02) [03](FIVE_BIN_FRONTIER_FULL.md#row-03) [04](FIVE_BIN_FRONTIER_FULL.md#row-04) [05](FIVE_BIN_FRONTIER_FULL.md#row-05) [06](FIVE_BIN_FRONTIER_FULL.md#row-06) [07](FIVE_BIN_FRONTIER_FULL.md#row-07) [08](FIVE_BIN_FRONTIER_FULL.md#row-08) [09](FIVE_BIN_FRONTIER_FULL.md#row-09) [10](FIVE_BIN_FRONTIER_FULL.md#row-10) [11](FIVE_BIN_FRONTIER_FULL.md#row-11) [12](FIVE_BIN_FRONTIER_FULL.md#row-12) [13](FIVE_BIN_FRONTIER_FULL.md#row-13) [14](FIVE_BIN_FRONTIER_FULL.md#row-14) [15](FIVE_BIN_FRONTIER_FULL.md#row-15) [16](FIVE_BIN_FRONTIER_FULL.md#row-16) [17](FIVE_BIN_FRONTIER_FULL.md#row-17) [18](FIVE_BIN_FRONTIER_FULL.md#row-18) [19](FIVE_BIN_FRONTIER_FULL.md#row-19) [20](FIVE_BIN_FRONTIER_FULL.md#row-20) [21](FIVE_BIN_FRONTIER_FULL.md#row-21) [22](FIVE_BIN_FRONTIER_FULL.md#row-22) [23](FIVE_BIN_FRONTIER_FULL.md#row-23) [24](FIVE_BIN_FRONTIER_FULL.md#row-24) [25](FIVE_BIN_FRONTIER_FULL.md#row-25) [26](FIVE_BIN_FRONTIER_FULL.md#row-26) [27](FIVE_BIN_FRONTIER_FULL.md#row-27) [28](FIVE_BIN_FRONTIER_FULL.md#row-28) [29](FIVE_BIN_FRONTIER_FULL.md#row-29) [30](FIVE_BIN_FRONTIER_FULL.md#row-30) [31](FIVE_BIN_FRONTIER_FULL.md#row-31) [32](FIVE_BIN_FRONTIER_FULL.md#row-32) [33](FIVE_BIN_FRONTIER_FULL.md#row-33) [34](FIVE_BIN_FRONTIER_FULL.md#row-34) [35](FIVE_BIN_FRONTIER_FULL.md#row-35) [36](FIVE_BIN_FRONTIER_FULL.md#row-36) [37](FIVE_BIN_FRONTIER_FULL.md#row-37) [38](FIVE_BIN_FRONTIER_FULL.md#row-38) [39](FIVE_BIN_FRONTIER_FULL.md#row-39) [40](FIVE_BIN_FRONTIER_FULL.md#row-40) [41](FIVE_BIN_FRONTIER_FULL.md#row-41)
 
@@ -223,7 +223,7 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-T62DIFF-001 | qualified | decided_by: Partner-Astra@turn62 · E1128 · scoped disposition only |
 | CLM-W24-T62MARK-001 | qualified | decided_by: Partner-Astra@turn62 · E1130 · scoped disposition only |
 | CLM-W24-T62COUNT-001 | verified_2fam | decided_by: Partner-Astra@turn63 · E1136 · scoped disposition only |
-| CLM-W24-T62GRID-001 | verified_2fam | decided_by: Partner-Astra@turn65 · E1168 · verified_2fam at stated scope only |
+| CLM-W24-T62GRID-001 | verified_2fam | decided_by: Partner-Astra@turn66 · E1195 · verified_2fam at stated scope only |
 | CLM-W24-T62DIV-001 | qualified | decided_by: Partner-Astra@turn62 · E1134 · scoped disposition only |
 | CLM-W24-T63FIELDS-001 | qualified | decided_by: Partner-Astra@turn64 · E1156 · scoped disposition only |
 | CLM-W24-T63MOVING-001 | verified_2fam | decided_by: Partner-Astra@turn64 · E1152 · scoped disposition only |
@@ -232,9 +232,9 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-T63JAC-001 | qualified | decided_by: Partner-Astra@turn64 · E1157 · scoped disposition only |
 | CLM-W24-T63JOINT-001 | verified_3fam | decided_by: Partner-Astra@turn65 · E1169 · verified_3fam at stated scope only |
 | CLM-W24-T63SURV-001 | verified_2fam | decided_by: Partner-Astra@turn64 · E1153 · scoped disposition only |
-| CLM-W24-E5R13Q-001 | verified_2fam | decided_by: Partner-Astra@turn65 · E1170 · verified_2fam at stated scope only |
-| CLM-W24-E5R13Q12-001 | verified_2fam | decided_by: Partner-Astra@turn65 · E1170 · verified_2fam at stated scope only |
-| CLM-W24-E5R13Q11-001 | verified_2fam | decided_by: Partner-Astra@turn65 · E1170 · verified_2fam at stated scope only |
+| CLM-W24-E5R13Q-001 | verified_3fam | decided_by: Partner-Astra@turn66 · E1190 · verified_3fam at stated scope only |
+| CLM-W24-E5R13Q12-001 | verified_3fam | decided_by: Partner-Astra@turn66 · E1190 · verified_3fam at stated scope only |
+| CLM-W24-E5R13Q11-001 | verified_3fam | decided_by: Partner-Astra@turn66 · E1190 · verified_3fam at stated scope only |
 | CLM-W24-T64JOIN-001 | qualified | decided_by: Partner-Astra@turn64 · E1158 · scoped disposition only |
 | CLM-W24-T64STEP-001 | qualified | decided_by: Partner-Astra@turn65 · E1176 · qualified at stated scope only |
 | CLM-W24-T64END-001 | qualified | decided_by: Partner-Astra@turn65 · E1176 · qualified at stated scope only |
@@ -242,13 +242,27 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-T64TAIL-001 | qualified | decided_by: Partner-Astra@turn64 · E1163 · scoped disposition only |
 | CLM-W24-T65FORMS-001 | verified_2fam | decided_by: Partner-Astra@turn65 · E1169 · verified_2fam at stated scope only |
 | CLM-W24-T65COEF-001 | verified_2fam | decided_by: Partner-Astra@turn65 · E1171 · verified_2fam at stated scope only |
-| CLM-W24-T65ABC-001 | verified_2fam | decided_by: Partner-Astra@turn65 · E1172 · verified_2fam at stated scope only |
+| CLM-W24-T65ABC-001 | verified_3fam | decided_by: Partner-Astra@turn66 · E1191 · verified_3fam at stated scope only |
 | CLM-W24-T65MOVE-001 | qualified | decided_by: Partner-Astra@turn65 · E1177 · qualified at stated scope only |
 | CLM-W24-T65NINE-001 | qualified | decided_by: Partner-Astra@turn65 · E1178 · qualified at stated scope only |
-| CLM-W24-T65TAIL-001 | qualified | decided_by: Partner-Astra@turn65 · E1179 · qualified at stated scope only |
-| CLM-W24-T65LOG-001 | qualified | decided_by: Partner-Astra@turn65 · E1180 · qualified at stated scope only |
-| CLM-W24-T65SLOTS-001 | qualified | decided_by: Partner-Astra@turn65 · E1181 · qualified at stated scope only |
-| CLM-W24-T65SPARSE-001 | qualified | decided_by: Partner-Astra@turn65 · E1182 · qualified at stated scope only |
+| CLM-W24-T65TAIL-001 | qualified | decided_by: Partner-Astra@turn66 · E1196 · qualified at stated scope only |
+| CLM-W24-T65LOG-001 | qualified | decided_by: Partner-Astra@turn66 · E1196 · qualified at stated scope only |
+| CLM-W24-T65SLOTS-001 | verified_2fam | decided_by: Partner-Astra@turn66 · E1192 · verified_2fam at stated scope only |
+| CLM-W24-T65SPARSE-001 | verified_2fam | decided_by: Partner-Astra@turn66 · E1194 · verified_2fam at stated scope only |
+| CLM-W24-T66QAUX-001 | verified_2fam | decided_by: Partner-Astra@turn66 · E1190 · verified_2fam at stated scope only |
+| CLM-W24-T66QBIN-001 | verified_2fam | decided_by: Partner-Astra@turn66 · E1190 · verified_2fam at stated scope only |
+| CLM-W24-T66WINDOW-001 | verified_2fam | decided_by: Partner-Astra@turn66 · E1193 · verified_2fam at stated scope only |
+| CLM-W24-T66TOTALS-001 | qualified | decided_by: Partner-Astra@turn66 · E1195 · qualified at stated scope only |
+| CLM-W24-E5R14DICT-001 | verified_2fam | decided_by: Partner-Astra@turn66 · E1187 · verified_2fam at stated scope only |
+| CLM-W24-E5R14OCT-001 | verified_2fam | decided_by: Partner-Astra@turn66 · E1187 · verified_2fam at stated scope only |
+| CLM-W24-E5R14SMALL-001 | verified_2fam | decided_by: Partner-Astra@turn66 · E1188 · verified_2fam at stated scope only |
+| CLM-W24-E5R14ARC-001 | verified_2fam | decided_by: Partner-Astra@turn66 · E1188 · verified_2fam at stated scope only |
+| CLM-W24-E5R14PRICE-001 | verified_2fam | decided_by: Partner-Astra@turn66 · E1189 · verified_2fam at stated scope only |
+| CLM-W24-E5R14L1-001 | refuted | decided_by: Partner-Astra@turn66 · E1185 · refuted at stated scope only |
+| CLM-W24-T66SEEDS-001 | qualified | decided_by: Partner-Astra@turn66 · E1198 · qualified at stated scope only |
+| CLM-W24-T66LIFT-001 | qualified | decided_by: Partner-Astra@turn66 · E1199 · qualified at stated scope only |
+| CLM-W24-T66DESCENT-001 | qualified | decided_by: Partner-Astra@turn66 · E1200 · qualified at stated scope only |
+| CLM-W24-T66WORK-001 | qualified | decided_by: Partner-Astra@turn66 · E1201 · qualified at stated scope only |
 
 ## Bin 1 · LOAD-BEARING PROVED
 
@@ -1598,6 +1612,22 @@ $$
 
 **Provenance / Audit** — `attacks/wave-22/astra63_w22_triage_p4_p5.md @ 2b0dab332ab5ef9cf20df60df9b5d26adbd8f557` · attacks/wave-20/ACTIVE_ERRATA.md#L354
 
+#### CLM-W24-T66TOTALS-001 · Finite pair-factor degrees and minimum exponents
+
+`[theorem | unchecked | finite_test]` · `qualified` · r1 · 09
+
+**Hypotheses** — Execution-dependent integer counts at j=4 and j=3 from check_grid_price.py and the pinned table.
+
+**Statement** — At j=4 degree 620926124, minimum exponent 562141160, avoidance 8703884. At j=3 degree 101719222, minimum 92022832, avoidance 2396702. Both minima were independently recomputed within one family.
+
+**Open Gap** — No third-family numerical certification.
+
+**Scope / Witness** — Execution of the finite table does not estimate b₄.
+
+**Next Target** — Retain the finite table separately from the general deduction.
+
+**Provenance / Audit** — `attacks/wave-24/repro/fields/grid_price.expected.txt#L1-L3 @ f6bf847183cd85ad797e932dfcdd5b3a70cd9aed` · Astra · astra63_lite_0348z_family1.md 5298f89516eaed772e923ee87a1e269ba9d3188feca84564f2958951f3ae5842 L96–103. Exact finite test only. Prior symbolic review did not execute the totals. · attacks/wave-20/ACTIVE_ERRATA.md#L1195
+
 ### O · Other archive targets
 
 #### CLM-B2-025 · Serre uniformity · residual polarized count
@@ -2066,6 +2096,22 @@ $$
 
 **Provenance / Audit** — `attacks/wave-22/astra63_w22_triage_p4_p5.md @ 2b0dab332ab5ef9cf20df60df9b5d26adbd8f557` · attacks/wave-20/ACTIVE_ERRATA.md#L354
 
+#### CLM-W24-E5R14L1-001 · Full-lattice minimum does not transfer to square ideals
+
+`[counterexample | refuted | instance]` · `refuted` · r1 · 09
+
+**Hypotheses** — Primitive g=−9θ+ω in the stated maximal basis of y³=5003, Δ=−75090027. Count the entire square-ideal box.
+
+**Statement** — L1 square-ideal transfer is false. Of 16581 sign pairs, 21 have square absolute ideal norm and five give square ideals. Ten signed labels fall below D^(1/6)/2.
+
+**Open Gap** — Full-box estimate needs the separate difference-set proof. No asymptotic conclusion about exceptional high-torsion fields.
+
+**Scope / Witness** — Absolute labels 45,78,180,312,405. The nine secondary failures are scoped in E1186.
+
+**Next Target** — Upper-bound actual occupied families or exploit a genuine saving from sparsity.
+
+**Provenance / Audit** — `attacks/wave-24/repro/fields/cubic_ideals.md#L88-L105 @ 05bc9d3a1087c7f0f938cd72e7803e425c87d3b1` · Astra · fable52_w24_track2_dreaming_e5r14.md c69113a0ea8bb96b47a5a9461a74bab518974c02240b54c2167afdcb43fdcb83 · astra63_e5r14_hostile_audit.md 30e12aa23f4ae7752118fcbec909baffa4a6647e1907edd72117f5956b91ff9f · P0-KILL on the transfer only. Nine other literal refutations in E1186. · staged L88–105 file 6b49cf782abebea2cac4fe38d45d2664a826fb98d58bf98fea61dd3f0556bf02 span a52e794227cf114b7ed740216f5a8ae28aa9ff40850fde1875822d0ef538414a · Exact integer enumeration, check_cubic_examples.py SHA256 e3fdc600f8160ba30216857318a8e6c391c80cd3600365763d2894ae2359ab20 output c36d2f710ad75834b31af0c4d6df8c695bd705e609dd654f82ebccbdd6a99809. One refuting family. · attacks/wave-20/ACTIVE_ERRATA.md#L1185
+
 ### O · Other archive targets
 
 #### CLM-W22-P6-018 · R6d · H1 without its cutoff
@@ -2132,7 +2178,7 @@ completion_record:
   audit_needed: "Compare formulae and scope against pinned proofs and active errata."
   next_attack: "Test the signed Toeplitz upper estimate on the matched packets."
   deliverables_sha256:
-    report: "attacks/wave-20/claims.jsonl c100ed55b63f256e40964545ee41bbc97f70be638cfd44f2fb68341067ca2cd8"
+    report: "attacks/wave-20/claims.jsonl 1e456cf1190eafd00b371b414b1b40ab4ec6a6748b668afd1268e775b4222128"
     verifier: "tools/claims.py 8024813b61df817bbc5eee2ffbde31093027d9db0954f0a5fa62bf777cfd6b30"
-    inbox: "attacks/wave-20/ACTIVE_ERRATA.md 73ee6d31553479bdf23d3cc71f9c808cfa174c2ef9f0d7b974fb50e114649ea6"
+    inbox: "attacks/wave-20/ACTIVE_ERRATA.md 01e0f1be6a7212c775a74ee93a691eb40beca0715909c15326e1f69f3b834da9"
 ```
