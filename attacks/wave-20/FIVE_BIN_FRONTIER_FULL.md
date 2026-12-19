@@ -19881,5 +19881,5 @@ completion_record:
   deliverables_sha256:
     report: "attacks/wave-20/claims.jsonl b01d41024c87e9cc0f0668ab9b38574e008c24e07387c98edeff6d22f9ce8ec7"
     verifier: "tools/claims.py 8024813b61df817bbc5eee2ffbde31093027d9db0954f0a5fa62bf777cfd6b30"
-    inbox: "attacks/wave-20/ACTIVE_ERRATA.md 64b27d49f3ed4d40b98d044b9525ac7f3548a594c543b2918d8ffd233691fc41"
+    inbox: "attacks/wave-20/ACTIVE_ERRATA.md 5169191100273d2a11411b3a95f14c8c84152d890c3e73dfe653f438a3445ce7"
 ```
