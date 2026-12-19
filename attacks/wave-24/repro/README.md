@@ -16,6 +16,10 @@ There are two Lean source collections with complete local imports and two source
 
 [Ordered image charts](skolem/ordered_charts.md) gives a common presentation under strict resolution and an example where the projection leaves a base ideal unresolved.
 
+[Controlled pivots](skolem/controlled_pivots.md) treats a singular chart, its local repair and a conditional width bound in dimension three.
+
+[Surface balance](surface_balance.md) derives the residue and Euler identities, describes the zero-intersection pencil and tracks a signed real frame.
+
 [Pairs of cubic square ideals](fields/cubic_pairs.md) reduces the average proximity question to a planar count and gives a conditional normal test. The determinant bound for three directions requires odd discriminant or odd squarefree contents. The line count uses an additively cyclic quotient. [From a sector pencil to a last shear](values/sector_ruling.md) states the geometric and arithmetic inputs separately.
 
 [Cubic square ideals](fields/cubic_ideals.md) gives the conductor dictionary, small-term and arc bounds, and an explicit counterexample to transferring a lattice count. [Collective equations and short windows](fields/slots_and_windows.md) separates a degree obstruction from a sufficient upper bound that remains open. A series argument compares the phase charges independently of the finite totals. See [the review scope](calibration_review.md).
