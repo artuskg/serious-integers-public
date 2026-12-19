@@ -11,7 +11,7 @@ Archive SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a
 
 ## 41-Row Scoreboard
 
-117 executive cards of 1266 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
+117 executive cards of 1280 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
 
 Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FULL.md#row-02) [03](FIVE_BIN_FRONTIER_FULL.md#row-03) [04](FIVE_BIN_FRONTIER_FULL.md#row-04) [05](FIVE_BIN_FRONTIER_FULL.md#row-05) [06](FIVE_BIN_FRONTIER_FULL.md#row-06) [07](FIVE_BIN_FRONTIER_FULL.md#row-07) [08](FIVE_BIN_FRONTIER_FULL.md#row-08) [09](FIVE_BIN_FRONTIER_FULL.md#row-09) [10](FIVE_BIN_FRONTIER_FULL.md#row-10) [11](FIVE_BIN_FRONTIER_FULL.md#row-11) [12](FIVE_BIN_FRONTIER_FULL.md#row-12) [13](FIVE_BIN_FRONTIER_FULL.md#row-13) [14](FIVE_BIN_FRONTIER_FULL.md#row-14) [15](FIVE_BIN_FRONTIER_FULL.md#row-15) [16](FIVE_BIN_FRONTIER_FULL.md#row-16) [17](FIVE_BIN_FRONTIER_FULL.md#row-17) [18](FIVE_BIN_FRONTIER_FULL.md#row-18) [19](FIVE_BIN_FRONTIER_FULL.md#row-19) [20](FIVE_BIN_FRONTIER_FULL.md#row-20) [21](FIVE_BIN_FRONTIER_FULL.md#row-21) [22](FIVE_BIN_FRONTIER_FULL.md#row-22) [23](FIVE_BIN_FRONTIER_FULL.md#row-23) [24](FIVE_BIN_FRONTIER_FULL.md#row-24) [25](FIVE_BIN_FRONTIER_FULL.md#row-25) [26](FIVE_BIN_FRONTIER_FULL.md#row-26) [27](FIVE_BIN_FRONTIER_FULL.md#row-27) [28](FIVE_BIN_FRONTIER_FULL.md#row-28) [29](FIVE_BIN_FRONTIER_FULL.md#row-29) [30](FIVE_BIN_FRONTIER_FULL.md#row-30) [31](FIVE_BIN_FRONTIER_FULL.md#row-31) [32](FIVE_BIN_FRONTIER_FULL.md#row-32) [33](FIVE_BIN_FRONTIER_FULL.md#row-33) [34](FIVE_BIN_FRONTIER_FULL.md#row-34) [35](FIVE_BIN_FRONTIER_FULL.md#row-35) [36](FIVE_BIN_FRONTIER_FULL.md#row-36) [37](FIVE_BIN_FRONTIER_FULL.md#row-37) [38](FIVE_BIN_FRONTIER_FULL.md#row-38) [39](FIVE_BIN_FRONTIER_FULL.md#row-39) [40](FIVE_BIN_FRONTIER_FULL.md#row-40) [41](FIVE_BIN_FRONTIER_FULL.md#row-41)
 
@@ -347,11 +347,25 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-T72BRIDGE-001 | qualified | decided_by: Partner-Astra@turn72 · E1334 · qualified at stated scope |
 | CLM-W24-T72RESOLVE-001 | qualified | decided_by: Partner-Astra@turn72 · E1335 · qualified at stated scope |
 | CLM-W24-T72INCIDENCE-001 | qualified | decided_by: Partner-Astra@turn72 · E1336 · qualified at stated scope |
-| CLM-W24-T72REACHED-001 | qualified | decided_by: Partner-Astra@turn72 · E1338 · qualified at stated scope |
-| CLM-W24-T72RANK-001 | qualified | decided_by: Partner-Astra@turn72 · E1339 · qualified at stated scope |
-| CLM-W24-T72MARKED-001 | qualified | decided_by: Partner-Astra@turn72 · E1340 · qualified at stated scope |
-| CLM-W24-T72CONNECTED-001 | qualified | decided_by: Partner-Astra@turn72 · E1341 · qualified at stated scope |
-| CLM-W24-E5R19TWIST-001 | qualified | decided_by: Partner-Astra@turn72 · E1342 · qualified at stated scope |
+| CLM-W24-T72REACHED-001 | qualified | decided_by: Partner-Astra@turn73 · E1349 · Rule 11 component only |
+| CLM-W24-T72RANK-001 | qualified | decided_by: Partner-Astra@turn73 · E1350 · Rule 11 component only |
+| CLM-W24-T72MARKED-001 | qualified | decided_by: Partner-Astra@turn73 · E1351 · Rule 11 component only |
+| CLM-W24-T72CONNECTED-001 | qualified | decided_by: Partner-Astra@turn73 · E1352 · Rule 11 component only |
+| CLM-W24-E5R19TWIST-001 | verified_3fam | decided_by: Partner-Astra@turn74 · E1365 · shared scope only under E1011 and E1248 |
+| CLM-W24-E5R19CONTENT-001 | verified_2fam | decided_by: Partner-Astra@turn74 · E1370 · distinct two-family result, no E1248 unlock |
+| CLM-W24-E5R19PACK-001 | verified_3fam | decided_by: Partner-Astra@turn74 · E1366 · shared scope only under E1011 and E1248 |
+| CLM-W24-E5R19WINDOW-001 | verified_3fam | decided_by: Partner-Astra@turn74 · E1367 · shared scope only under E1011 and E1248 |
+| CLM-W24-E5R19CAP-001 | verified_3fam | decided_by: Partner-Astra@turn74 · E1368 · shared scope only under E1011 and E1248 |
+| CLM-W24-E5R19NEG-001 | refuted | decided_by: Partner-Astra@turn73 · E1358 · refuted at stated scope |
+| CLM-W24-E5R19NUM-001 | verified_2fam | decided_by: Partner-Astra@turn74 · E1369 · distinct two-family result, no E1248 unlock |
+| CLM-W24-E5R19RAW-001 | verified_2fam | decided_by: Partner-Astra@turn74 · E1371 · distinct two-family result, no E1248 unlock |
+| CLM-W24-E5R19G4-001 | verified_2fam | decided_by: Partner-Astra@turn74 · E1372 · distinct two-family result, no E1248 unlock |
+| CLM-W24-T74COVER-001 | qualified | decided_by: Partner-Astra@turn74 · E1373 · builder only, pending replay and alignment |
+| CLM-W24-T74STRIP-001 | qualified | decided_by: Partner-Astra@turn74 · E1374 · builder only, pending replay and alignment |
+| CLM-W24-T74FRAMES-001 | qualified | decided_by: Partner-Astra@turn74 · E1375 · builder only, pending replay and alignment |
+| CLM-W24-T74SUPPLY-001 | qualified | decided_by: Partner-Astra@turn74 · E1376 · builder only, pending replay and alignment |
+| CLM-W24-T74ROOTS-001 | qualified | decided_by: Partner-Astra@turn74 · E1377 · builder only, pending replay and alignment |
+| CLM-W24-T74CHILDREN-001 | qualified | decided_by: Partner-Astra@turn74 · E1378 · builder only, pending replay and alignment |
 
 ## Bin 1 · LOAD-BEARING PROVED
 
@@ -1747,7 +1761,7 @@ $$
 
 **Next Target** — Obtain an independent outward rational verification of each sign.
 
-**Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L1318-L1319 @ cf025ee37ef75bc612c8dd75e9a966767ded03eb` · Astra, Carbon · 20261219/e5r18_audit_astra/proof_notes.md a5e3962dacc82ceb1ed8630012e507e9a3269487b4e6680707add066572c5da9 · 20261219/e5r18_audit_astra/intervals.txt ac20cfb05eb6f8684de9b8eb7ac513969475751a7d5e093e7173866ae97b364a · 20261219/t71_synthesis/t71_carbon_packet.txt efdc58cf7e5575d28ba5212df6b49230555c8e93bd0f226834a50e4bda192e0c · private-archive f430a12161ccf6c08f55fae80004415d29c794e84f0843d3287bcf09405b2d07 · §11 exact arithmetic. Reproduced certificate 792982146da6ba6498326ed7089cf87a414358ebcb302f339848f17bdd2944d5 · attacks/wave-20/ACTIVE_ERRATA.md#L1330
+**Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L1318-L1319 @ cf025ee37ef75bc612c8dd75e9a966767ded03eb` · Astra, Carbon · 20261219/e5r18_audit_astra/proof_notes.md a5e3962dacc82ceb1ed8630012e507e9a3269487b4e6680707add066572c5da9 · 20261219/e5r18_audit_astra/intervals.txt ac20cfb05eb6f8684de9b8eb7ac513969475751a7d5e093e7173866ae97b364a · 20261219/t71_synthesis/t71_carbon_packet.txt efdc58cf7e5575d28ba5212df6b49230555c8e93bd0f226834a50e4bda192e0c · Tier-2 archive 20261219 · f430a12161ccf6c08f55fae80004415d29c794e84f0843d3287bcf09405b2d07 · §11 exact arithmetic. Reproduced certificate 792982146da6ba6498326ed7089cf87a414358ebcb302f339848f17bdd2944d5 · attacks/wave-20/ACTIVE_ERRATA.md#L1330
 
 ### O · Other archive targets
 
@@ -2299,7 +2313,7 @@ completion_record:
   audit_needed: "Compare formulae and scope against pinned proofs and active errata."
   next_attack: "Test the signed Toeplitz upper estimate on the matched packets."
   deliverables_sha256:
-    report: "attacks/wave-20/claims.jsonl 8233cb3fe1048730f69c3407088d9be2781df045a9321f42890fda530c7669a8"
+    report: "attacks/wave-20/claims.jsonl 53132fa698ab8a705d1be94655dcf547037f4611657d1d6a69740aad92593f14"
     verifier: "tools/claims.py 8024813b61df817bbc5eee2ffbde31093027d9db0954f0a5fa62bf777cfd6b30"
-    inbox: "attacks/wave-20/ACTIVE_ERRATA.md 987e98716ed57b8545da30b3a774dcfd919b8eb0ff1198c641949488ef322248"
+    inbox: "attacks/wave-20/ACTIVE_ERRATA.md cc375a6e935cf5505f1fab049c26880f973cee163fa9682df85a869d21322849"
 ```

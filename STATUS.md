@@ -13,21 +13,21 @@ The [evidence ledger](STRENGTH_LEDGER.md) lists the external assumptions. A loca
 
 ## Claim register
 
-**1266 active entries** include smaller lemmas, implications, failed approaches and corrections. A claim may concern several statements. AI reviews are internal assessments. They do not count as independent human review.
+**1280 active entries** include smaller lemmas, implications, failed approaches and corrections. A claim may concern several statements. AI reviews are internal assessments. They do not count as independent human review.
 
 | Recorded evidence or status | Entries | With direct source links |
 | --- | ---: | ---: |
 | Lean kernel check | 39 | 16 |
-| Three AI families | 72 | 68 |
-| Two AI families | 424 | 320 |
-| Qualified | 575 | 439 |
+| Three AI families | 76 | 72 |
+| Two AI families | 428 | 324 |
+| Qualified | 580 | 438 |
 | Conditional on a preprint | 7 | 2 |
 | Conditional argument | 17 | 3 |
 | Conjectural | 14 | 1 |
-| Refuted | 113 | 46 |
+| Refuted | 114 | 47 |
 | Approach set aside | 5 | 0 |
 
-The [public evidence index](CLAIMS.md) has **895** exact source matches. An exact match identifies the cited text. It says nothing about whether the proof is correct. Some sources are summaries. Unmatched entries count towards the research totals only.
+The [public evidence index](CLAIMS.md) has **903** exact source matches. An exact match identifies the cited text. It says nothing about whether the proof is correct. Some sources are summaries. Unmatched entries count towards the research totals only.
 
 ## All 41 statements
 
@@ -43,7 +43,7 @@ Select a statement for the original Lean definition. The last column links to ma
 | 06 | [Bombieri Lang Conjecture](statements_only/statements_only/BombieriLangConjecture.lean) | Open | [1 / 1](CLAIMS.md#row-06) |
 | 07 | [Bombieri Lang Heights](statements_only/statements_only/BombieriLangHeights.lean) | Open | [1 / 1](CLAIMS.md#row-07) |
 | 08 | [Bombieri Lang Hypersurface](statements_only/statements_only/BombieriLangHypersurface.lean) | Open | [1 / 1](CLAIMS.md#row-08) |
-| 09 | [Class Groups And Fields](statements_only/statements_only/ClassGroupsAndFields.lean) | Open | [125 / 168](CLAIMS.md#row-09) |
+| 09 | [Class Groups And Fields](statements_only/statements_only/ClassGroupsAndFields.lean) | Open | [133 / 178](CLAIMS.md#row-09) |
 | 10 | [Dedekind Conjecture](statements_only/statements_only/DedekindConjecture.lean) | Open | [224 / 316](CLAIMS.md#row-10) |
 | 11 | [Effective Faltings](statements_only/statements_only/EffectiveFaltings.lean) | Open | [1 / 1](CLAIMS.md#row-11) |
 | 12 | [Effective Faltings Cosets](statements_only/statements_only/EffectiveFaltingsCosets.lean) | Open | [1 / 1](CLAIMS.md#row-12) |
@@ -65,7 +65,7 @@ Select a statement for the original Lean definition. The last column links to ma
 | 28 | [Serre Uniformity Question](statements_only/statements_only/SerreUniformityQuestion.lean) | Open | [58 / 63](CLAIMS.md#row-28) |
 | 29 | [Shafarevich Varieties](statements_only/statements_only/ShafarevichVarieties.lean) | Open | [1 / 1](CLAIMS.md#row-29) |
 | 30 | [Sharp Mordell Conjecture](statements_only/statements_only/SharpMordellConjecture.lean) | Open | [1 / 1](CLAIMS.md#row-30) |
-| 31 | [Skolem Positivity](statements_only/statements_only/SkolemPositivity.lean) | Paper-qualified under Tier-1 | [55 / 92](CLAIMS.md#row-31) |
+| 31 | [Skolem Positivity](statements_only/statements_only/SkolemPositivity.lean) | Paper-qualified under Tier-1 | [55 / 96](CLAIMS.md#row-31) |
 | 32 | [Skolem Problem](statements_only/statements_only/SkolemProblem.lean) | Open | [1 / 4](CLAIMS.md#row-32) |
 | 33 | [Szpiro Conjecture](statements_only/statements_only/SzpiroConjecture.lean) | Open | [2 / 2](CLAIMS.md#row-33) |
 | 34 | [Szpiro Conjecture Sharp](statements_only/statements_only/SzpiroConjectureSharp.lean) | Open | [2 / 2](CLAIMS.md#row-34) |

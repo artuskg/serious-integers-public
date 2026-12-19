@@ -4,6 +4,8 @@ There are two Lean source collections with complete local imports and two source
 
 | Result | Evidence and limits |
 |---|---|
+| [A reached pencil](surface_frontier.md) | Plane and rank estimates, a marked frame and a connected base. Three geometric conditions and the external hypothesis remain. |
+| [Twisted cubic models](fields/cubic_twists.md) | For either signature, $D^{0.26015+o(1)}$ for ordinary 2-torsion assuming G1–G5. A separate argument removes G5. The [exact checks](fields/check_cubic_twists.py) cover the numerical comparisons and three chord examples. |
 | [Totally real cubic fields](fields/cubic_window.md) | A paper bound of $D^{0.26088+o(1)}$ for ordinary 2-torsion with the listed standard inputs. No effective threshold. |
 | [One transverse blowup](skolem/one_blowup.md) | A common polynomial block and both charts, assuming the initial embedded model. |
 | [Terminal charts](skolem/terminal_charts.md) | A common list, a resolved four-variable family and the remaining frame and history hypotheses. |
