@@ -4,6 +4,9 @@ There are two Lean source collections with complete local imports and two source
 
 | Result | Evidence and limits |
 |---|---|
+| [Totally real cubic fields](fields/cubic_window.md) | A paper bound of $D^{0.26088+o(1)}$ for ordinary 2-torsion with the listed standard inputs. No effective threshold. |
+| [One transverse blowup](skolem/one_blowup.md) | A common polynomial block and both charts, assuming the initial embedded model. |
+| [Terminal charts](skolem/terminal_charts.md) | A common list, a resolved four-variable family and the remaining frame and history hypotheses. |
 | [Crossed wires](wires/rate.md) | [RateJets](wires/RateJets.lean) proves the characteristic-zero single-block supremum. Non-attainment is a separate paper deduction. [QuadraticRate](wires/QuadraticRate.lean) proves the earlier lower bound by descent. The [two rectangular certificates](wires/finite.md) check interpolation determinants. |
 | [Embedded fields](fields/findings.md) | [The master reduction](fields/Row09MasterReduction.lean) is an equivalence. [The unconditional cubic result](fields/Unconditional44C.lean) supplies two degree-three slices. [Grid lower bounds](fields/grid_sizes.md) passed independent paper review in symbolic form. The value 788,290 comes from a separate exact computation. |
 | [Ordinary cubic 2-torsion](cubic_two/manuscript.md) | The pointwise exponent $137/500=0.274$ passed [three-family paper review](cubic_two/verification.md). Formal verification and human peer review remain open. The comparison uses checked arXiv v1 formulas. The journal PDF returned HTTP 403 and remains unchecked. The astronomically large constant gives no effective crossover. No priority claim. |

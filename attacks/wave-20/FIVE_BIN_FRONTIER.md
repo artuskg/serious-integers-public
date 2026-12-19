@@ -11,7 +11,7 @@ Archive SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a
 
 ## 41-Row Scoreboard
 
-116 executive cards of 1255 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
+117 executive cards of 1266 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
 
 Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FULL.md#row-02) [03](FIVE_BIN_FRONTIER_FULL.md#row-03) [04](FIVE_BIN_FRONTIER_FULL.md#row-04) [05](FIVE_BIN_FRONTIER_FULL.md#row-05) [06](FIVE_BIN_FRONTIER_FULL.md#row-06) [07](FIVE_BIN_FRONTIER_FULL.md#row-07) [08](FIVE_BIN_FRONTIER_FULL.md#row-08) [09](FIVE_BIN_FRONTIER_FULL.md#row-09) [10](FIVE_BIN_FRONTIER_FULL.md#row-10) [11](FIVE_BIN_FRONTIER_FULL.md#row-11) [12](FIVE_BIN_FRONTIER_FULL.md#row-12) [13](FIVE_BIN_FRONTIER_FULL.md#row-13) [14](FIVE_BIN_FRONTIER_FULL.md#row-14) [15](FIVE_BIN_FRONTIER_FULL.md#row-15) [16](FIVE_BIN_FRONTIER_FULL.md#row-16) [17](FIVE_BIN_FRONTIER_FULL.md#row-17) [18](FIVE_BIN_FRONTIER_FULL.md#row-18) [19](FIVE_BIN_FRONTIER_FULL.md#row-19) [20](FIVE_BIN_FRONTIER_FULL.md#row-20) [21](FIVE_BIN_FRONTIER_FULL.md#row-21) [22](FIVE_BIN_FRONTIER_FULL.md#row-22) [23](FIVE_BIN_FRONTIER_FULL.md#row-23) [24](FIVE_BIN_FRONTIER_FULL.md#row-24) [25](FIVE_BIN_FRONTIER_FULL.md#row-25) [26](FIVE_BIN_FRONTIER_FULL.md#row-26) [27](FIVE_BIN_FRONTIER_FULL.md#row-27) [28](FIVE_BIN_FRONTIER_FULL.md#row-28) [29](FIVE_BIN_FRONTIER_FULL.md#row-29) [30](FIVE_BIN_FRONTIER_FULL.md#row-30) [31](FIVE_BIN_FRONTIER_FULL.md#row-31) [32](FIVE_BIN_FRONTIER_FULL.md#row-32) [33](FIVE_BIN_FRONTIER_FULL.md#row-33) [34](FIVE_BIN_FRONTIER_FULL.md#row-34) [35](FIVE_BIN_FRONTIER_FULL.md#row-35) [36](FIVE_BIN_FRONTIER_FULL.md#row-36) [37](FIVE_BIN_FRONTIER_FULL.md#row-37) [38](FIVE_BIN_FRONTIER_FULL.md#row-38) [39](FIVE_BIN_FRONTIER_FULL.md#row-39) [40](FIVE_BIN_FRONTIER_FULL.md#row-40) [41](FIVE_BIN_FRONTIER_FULL.md#row-41)
 
@@ -333,14 +333,25 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-T71DEGREE-001 | qualified | decided_by: Partner-Astra@turn71 · E1313 · qualified at stated scope |
 | CLM-W24-T71GERMS-001 | qualified | decided_by: Partner-Astra@turn71 · E1314 · qualified at stated scope |
 | CLM-W24-T71TRACE-001 | qualified | decided_by: Partner-Astra@turn71 · E1315 · qualified at stated scope |
-| CLM-W24-E5R17A-001 | qualified | decided_by: Partner-Astra@turn71 · E1316 · qualified at stated scope |
-| CLM-W24-E5R17B-001 | qualified | decided_by: Partner-Astra@turn71 · E1316 · qualified at stated scope |
+| CLM-W24-E5R17A-001 | verified_3fam | decided_by: Partner-Astra@turn72 · E1325 · verified_3fam at stated scope |
+| CLM-W24-E5R17B-001 | verified_3fam | decided_by: Partner-Astra@turn72 · E1325 · verified_3fam at stated scope |
 | CLM-W24-E5R17NEG-001 | refuted | decided_by: Partner-Astra@turn71 · E1317 · refuted at stated scope |
-| CLM-W24-E5R18LABEL-001 | qualified | decided_by: Partner-Astra@turn71 · E1318 · qualified at stated scope |
-| CLM-W24-E5R18COVER-001 | qualified | decided_by: Partner-Astra@turn71 · E1318 · qualified at stated scope |
-| CLM-W24-E5R18W-001 | qualified | decided_by: Partner-Astra@turn71 · E1318 · qualified at stated scope |
-| CLM-W24-E5R18MIX-001 | qualified | decided_by: Partner-Astra@turn71 · E1319 · qualified at stated scope |
+| CLM-W24-E5R18LABEL-001 | verified_3fam | decided_by: Partner-Astra@turn72 · E1326 · verified_3fam at stated scope |
+| CLM-W24-E5R18COVER-001 | verified_3fam | decided_by: Partner-Astra@turn72 · E1327 · verified_3fam at stated scope |
+| CLM-W24-E5R18W-001 | verified_3fam | decided_by: Partner-Astra@turn72 · E1328 · verified_3fam at stated scope |
+| CLM-W24-E5R18MIX-001 | qualified | decided_by: Partner-Astra@turn72 · E1329 · qualified at stated scope |
 | CLM-W24-E5R18NEG-001 | refuted | decided_by: Partner-Astra@turn71 · E1320 · refuted at stated scope |
+| CLM-W24-T72DECIMAL-001 | qualified | decided_by: Partner-Astra@turn72 · E1330 · qualified at stated scope |
+| CLM-W24-T72BLOWUP-001 | verified_2fam | decided_by: Partner-Astra@turn72 · E1331 · verified_2fam at stated scope |
+| CLM-W24-T72REAL-001 | verified_3fam | decided_by: Partner-Astra@turn72 · E1332 · verified_3fam at stated scope |
+| CLM-W24-T72BRIDGE-001 | qualified | decided_by: Partner-Astra@turn72 · E1334 · qualified at stated scope |
+| CLM-W24-T72RESOLVE-001 | qualified | decided_by: Partner-Astra@turn72 · E1335 · qualified at stated scope |
+| CLM-W24-T72INCIDENCE-001 | qualified | decided_by: Partner-Astra@turn72 · E1336 · qualified at stated scope |
+| CLM-W24-T72REACHED-001 | qualified | decided_by: Partner-Astra@turn72 · E1338 · qualified at stated scope |
+| CLM-W24-T72RANK-001 | qualified | decided_by: Partner-Astra@turn72 · E1339 · qualified at stated scope |
+| CLM-W24-T72MARKED-001 | qualified | decided_by: Partner-Astra@turn72 · E1340 · qualified at stated scope |
+| CLM-W24-T72CONNECTED-001 | qualified | decided_by: Partner-Astra@turn72 · E1341 · qualified at stated scope |
+| CLM-W24-E5R19TWIST-001 | qualified | decided_by: Partner-Astra@turn72 · E1342 · qualified at stated scope |
 
 ## Bin 1 · LOAD-BEARING PROVED
 
@@ -1722,6 +1733,22 @@ $$
 
 **Provenance / Audit** — `attacks/wave-24/repro/fields/count_slots.py#L1-L71 @ 27442897e85bc4547ab646898012f14e663ef6dc` · Astra · astra63_lite_0748z_family1.md 82ba213935b0edfc177bd85610ce1b3993a2d18a98023e94f642220b992cb336 L91–98 independent same-family regeneration · ordinary-mode verifier 9a7d1ab01ca0b01c4dcab294efc0b50cc4671df1ba364cfd4639eb8119a4d87d · optimization refused. No other family credited for computing the series. · attacks/wave-20/ACTIVE_ERRATA.md#L1210
 
+#### CLM-W24-T72DECIMAL-001 · Exact window crossing and sharper decimal
+
+`[implication | independent_audit | class]` · `qualified` · r1 · 09
+
+**Hypotheses** — Closed-form strip reduction with monotonicity, rational interval log tails and outward square roots.
+
+**Statement** — Strict brackets .2717358267365463130560<μ*<.2717358267365463130561 and .2608679133682731565280<ρ*<.2608679133682731565281. At μ=.27174, ρ=.26087. The asymptotic .26086792 follows within the argument.
+
+**Open Gap** — Two exact families under E1248. The initial numerical implementation used floating point.
+
+**Scope / Witness** — A rounded minimizer alone does not enclose a root.
+
+**Next Target** — Obtain an independent outward rational verification of each sign.
+
+**Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L1318-L1319 @ cf025ee37ef75bc612c8dd75e9a966767ded03eb` · Astra, Carbon · 20261219/e5r18_audit_astra/proof_notes.md a5e3962dacc82ceb1ed8630012e507e9a3269487b4e6680707add066572c5da9 · 20261219/e5r18_audit_astra/intervals.txt ac20cfb05eb6f8684de9b8eb7ac513969475751a7d5e093e7173866ae97b364a · 20261219/t71_synthesis/t71_carbon_packet.txt efdc58cf7e5575d28ba5212df6b49230555c8e93bd0f226834a50e4bda192e0c · private-archive f430a12161ccf6c08f55fae80004415d29c794e84f0843d3287bcf09405b2d07 · §11 exact arithmetic. Reproduced certificate 792982146da6ba6498326ed7089cf87a414358ebcb302f339848f17bdd2944d5 · attacks/wave-20/ACTIVE_ERRATA.md#L1330
+
 ### O · Other archive targets
 
 #### CLM-B2-025 · Serre uniformity · residual polarized count
@@ -2272,7 +2299,7 @@ completion_record:
   audit_needed: "Compare formulae and scope against pinned proofs and active errata."
   next_attack: "Test the signed Toeplitz upper estimate on the matched packets."
   deliverables_sha256:
-    report: "attacks/wave-20/claims.jsonl 3aa4c6b70e0f25e662fe612a3f146bb8b49a89ce0881c66f450e738bb4a3f8e8"
+    report: "attacks/wave-20/claims.jsonl 8233cb3fe1048730f69c3407088d9be2781df045a9321f42890fda530c7669a8"
     verifier: "tools/claims.py 8024813b61df817bbc5eee2ffbde31093027d9db0954f0a5fa62bf777cfd6b30"
-    inbox: "attacks/wave-20/ACTIVE_ERRATA.md e90586eace0c142faef65ed0d2b1a5d53780f20763283589798c6de109b30b20"
+    inbox: "attacks/wave-20/ACTIVE_ERRATA.md 987e98716ed57b8545da30b3a774dcfd919b8eb0ff1198c641949488ef322248"
 ```
