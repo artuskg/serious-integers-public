@@ -5,6 +5,7 @@ There are two Lean source collections with complete local imports and two source
 | Result | Evidence and limits |
 |---|---|
 | [A reached pencil](surface_frontier.md) | Plane and rank estimates, a marked frame and a connected base. Three geometric conditions and the external hypothesis remain. |
+| [Marked quartic comparison](fields/cubic_trigonal.md) | Given a full common roster and a nonidentity character, the cubic two-torsion count is at most 16 times the quartic count in real signature and 8 times it in mixed signature. Includes two dyadic counterexamples. |
 | [Twisted cubic models](fields/cubic_twists.md) | For either signature, $D^{0.26015+o(1)}$ for ordinary 2-torsion assuming G1–G5. A separate argument removes G5. The [exact checks](fields/check_cubic_twists.py) cover the numerical comparisons and three chord examples. |
 | [Totally real cubic fields](fields/cubic_window.md) | A paper bound of $D^{0.26088+o(1)}$ for ordinary 2-torsion with the listed standard inputs. No effective threshold. |
 | [One transverse blowup](skolem/one_blowup.md) | A common polynomial block and both charts, assuming the initial embedded model. |
@@ -52,6 +53,7 @@ From this directory in a checkout containing the original statements, use a shel
 ~~~bash
 set -o pipefail
 python3 -IBS replay.py --dry-run
+python3 -IBS fields/check_cubic_trigonal.py | diff -u fields/check_cubic_trigonal.expected.txt -
 python3 -IBS fields/check_cubic_examples.py | diff -u fields/check_cubic_examples.expected.txt -
 python3 -IBS fields/count_slots.py | diff -u fields/count_slots.expected.txt -
 python3 -IBS fields/check_grid_price.py | diff -u fields/grid_price.expected.txt -

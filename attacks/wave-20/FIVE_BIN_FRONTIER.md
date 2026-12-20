@@ -11,7 +11,7 @@ Archive SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a
 
 ## 41-Row Scoreboard
 
-117 executive cards of 1280 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
+123 executive cards of 1302 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
 
 Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FULL.md#row-02) [03](FIVE_BIN_FRONTIER_FULL.md#row-03) [04](FIVE_BIN_FRONTIER_FULL.md#row-04) [05](FIVE_BIN_FRONTIER_FULL.md#row-05) [06](FIVE_BIN_FRONTIER_FULL.md#row-06) [07](FIVE_BIN_FRONTIER_FULL.md#row-07) [08](FIVE_BIN_FRONTIER_FULL.md#row-08) [09](FIVE_BIN_FRONTIER_FULL.md#row-09) [10](FIVE_BIN_FRONTIER_FULL.md#row-10) [11](FIVE_BIN_FRONTIER_FULL.md#row-11) [12](FIVE_BIN_FRONTIER_FULL.md#row-12) [13](FIVE_BIN_FRONTIER_FULL.md#row-13) [14](FIVE_BIN_FRONTIER_FULL.md#row-14) [15](FIVE_BIN_FRONTIER_FULL.md#row-15) [16](FIVE_BIN_FRONTIER_FULL.md#row-16) [17](FIVE_BIN_FRONTIER_FULL.md#row-17) [18](FIVE_BIN_FRONTIER_FULL.md#row-18) [19](FIVE_BIN_FRONTIER_FULL.md#row-19) [20](FIVE_BIN_FRONTIER_FULL.md#row-20) [21](FIVE_BIN_FRONTIER_FULL.md#row-21) [22](FIVE_BIN_FRONTIER_FULL.md#row-22) [23](FIVE_BIN_FRONTIER_FULL.md#row-23) [24](FIVE_BIN_FRONTIER_FULL.md#row-24) [25](FIVE_BIN_FRONTIER_FULL.md#row-25) [26](FIVE_BIN_FRONTIER_FULL.md#row-26) [27](FIVE_BIN_FRONTIER_FULL.md#row-27) [28](FIVE_BIN_FRONTIER_FULL.md#row-28) [29](FIVE_BIN_FRONTIER_FULL.md#row-29) [30](FIVE_BIN_FRONTIER_FULL.md#row-30) [31](FIVE_BIN_FRONTIER_FULL.md#row-31) [32](FIVE_BIN_FRONTIER_FULL.md#row-32) [33](FIVE_BIN_FRONTIER_FULL.md#row-33) [34](FIVE_BIN_FRONTIER_FULL.md#row-34) [35](FIVE_BIN_FRONTIER_FULL.md#row-35) [36](FIVE_BIN_FRONTIER_FULL.md#row-36) [37](FIVE_BIN_FRONTIER_FULL.md#row-37) [38](FIVE_BIN_FRONTIER_FULL.md#row-38) [39](FIVE_BIN_FRONTIER_FULL.md#row-39) [40](FIVE_BIN_FRONTIER_FULL.md#row-40) [41](FIVE_BIN_FRONTIER_FULL.md#row-41)
 
@@ -358,14 +358,36 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-E5R19CAP-001 | verified_3fam | decided_by: Partner-Astra@turn74 · E1368 · shared scope only under E1011 and E1248 |
 | CLM-W24-E5R19NEG-001 | refuted | decided_by: Partner-Astra@turn73 · E1358 · refuted at stated scope |
 | CLM-W24-E5R19NUM-001 | verified_2fam | decided_by: Partner-Astra@turn74 · E1369 · distinct two-family result, no E1248 unlock |
-| CLM-W24-E5R19RAW-001 | verified_2fam | decided_by: Partner-Astra@turn74 · E1371 · distinct two-family result, no E1248 unlock |
+| CLM-W24-E5R19RAW-001 | verified_3fam | decided_by: Partner-Astra@turn75 · E1386 · VII.2 only, hypothesis unchanged |
 | CLM-W24-E5R19G4-001 | verified_2fam | decided_by: Partner-Astra@turn74 · E1372 · distinct two-family result, no E1248 unlock |
-| CLM-W24-T74COVER-001 | qualified | decided_by: Partner-Astra@turn74 · E1373 · builder only, pending replay and alignment |
-| CLM-W24-T74STRIP-001 | qualified | decided_by: Partner-Astra@turn74 · E1374 · builder only, pending replay and alignment |
-| CLM-W24-T74FRAMES-001 | qualified | decided_by: Partner-Astra@turn74 · E1375 · builder only, pending replay and alignment |
-| CLM-W24-T74SUPPLY-001 | qualified | decided_by: Partner-Astra@turn74 · E1376 · builder only, pending replay and alignment |
-| CLM-W24-T74ROOTS-001 | qualified | decided_by: Partner-Astra@turn74 · E1377 · builder only, pending replay and alignment |
-| CLM-W24-T74CHILDREN-001 | qualified | decided_by: Partner-Astra@turn74 · E1378 · builder only, pending replay and alignment |
+| CLM-W24-T74COVER-001 | verified_kernel | decided_by: Partner-Astra@turn75 · E1384 · Rule 11 on the frozen finite or analytic theorem alone |
+| CLM-W24-T74STRIP-001 | verified_kernel | decided_by: Partner-Astra@turn75 · E1385 · Rule 11 on the frozen finite or analytic theorem alone |
+| CLM-W24-T74FRAMES-001 | verified_kernel | decided_by: Partner-Astra@turn76 · E1425 · accepted component only |
+| CLM-W24-T74SUPPLY-001 | verified_kernel | decided_by: Partner-Astra@turn76 · E1426 · accepted component only |
+| CLM-W24-T74ROOTS-001 | verified_kernel | decided_by: Partner-Astra@turn76 · E1427 · accepted component only |
+| CLM-W24-T74CHILDREN-001 | verified_kernel | decided_by: Partner-Astra@turn76 · E1428 · accepted component only |
+| CLM-W24-E5R20SPIN-001 | verified_3fam | decided_by: Partner-Astra@turn76 · E1410 · shared scope only |
+| CLM-W24-E5R20LOCAL-001 | verified_3fam | decided_by: Partner-Astra@turn76 · E1411 · shared scope only |
+| CLM-W24-E5R20TAME-001 | verified_3fam | decided_by: Partner-Astra@turn76 · E1412 · shared scope only |
+| CLM-W24-E5R20TENSOR-001 | verified_3fam | decided_by: Partner-Astra@turn76 · E1413 · shared scope only |
+| CLM-W24-E5R20PAIRS-001 | verified_3fam | decided_by: Partner-Astra@turn76 · E1414 · shared scope only |
+| CLM-W24-E5R20MOVE-001 | verified_3fam | decided_by: Partner-Astra@turn76 · E1415 · shared scope only |
+| CLM-W24-E5R20TRIG-001 | verified_3fam | decided_by: Partner-Astra@turn76 · E1416 · shared scope only |
+| CLM-W24-E5R20SQUARE-001 | refuted | decided_by: Partner-Astra@turn76 · E1417 · witness sustained |
+| CLM-W24-E5R20DYADIC-001 | refuted | decided_by: Partner-Astra@turn76 · E1418 · witness sustained |
+| CLM-W24-E5R20RESCALE-001 | verified_2fam | decided_by: Partner-Astra@turn76 · E1422 · separate §1.6 scope |
+| CLM-W24-E5R20PRIM-001 | verified_2fam | decided_by: Partner-Astra@turn76 · E1423 · separate §1.6 scope |
+| CLM-W24-T75LOG-001 | qualified | decided_by: Partner-Astra@turn75 · E1400 · single builder only |
+| CLM-W24-T75EXCLUDE-001 | qualified | decided_by: Partner-Astra@turn75 · E1401 · single builder only |
+| CLM-W24-T75RIGID-001 | qualified | decided_by: Partner-Astra@turn75 · E1402 · single builder only |
+| CLM-W24-E5R20PROJECTIVE-001 | verified_2fam | decided_by: Partner-Astra@turn76 · E1419 · separate §1.6 scope |
+| CLM-W24-E5R20PARITY-001 | verified_2fam | decided_by: Partner-Astra@turn76 · E1420 · separate §1.6 scope |
+| CLM-W24-E5R20MULT-001 | verified_2fam | decided_by: Partner-Astra@turn76 · E1421 · separate §1.6 scope |
+| CLM-W24-T76CHORD-001 | qualified | decided_by: Partner-Astra@turn76 · E1429 · single builder only |
+| CLM-W24-T76CONTENT-001 | qualified | decided_by: Partner-Astra@turn76 · E1430 · single builder only |
+| CLM-W24-T76CAP-001 | qualified | decided_by: Partner-Astra@turn76 · E1431 · single builder only |
+| CLM-W24-T76DET-001 | qualified | decided_by: Partner-Astra@turn76 · E1432 · single builder only |
+| CLM-W24-T76LATTICE-001 | qualified | decided_by: Partner-Astra@turn76 · E1433 · single builder only |
 
 ## Bin 1 · LOAD-BEARING PROVED
 
@@ -1143,6 +1165,38 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Provenance / Audit** — `history/sessions-archive-20261215/official_drop_returns/stage1_forensics/stage15/partner_astra_turn42_synthesis.md#L482-L556 @ bcde9098ad9a337794799990c8acfa7a7ac1a13f` · Carbon, Fable · Carbon 1308966ba7c3 · Fable l2_dispositions/fable52_l2_disposition_v_mixed_gram.md 8bb6e52b25d6 · attacks/wave-20/ACTIVE_ERRATA.md#L792
 
+#### CLM-W24-T74COVER-001 · Finite cover in ordered box coordinates
+
+`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 09
+
+**Hypotheses** — Real A≥B≥C≥9, W=ABC. For all positive integers up to 2√W let d bound the divisor count. Use the centered integer box and one common family of primitive normals.
+
+**Statement** — R09Cover72.strongest proves both branches. Cardinality ≤108√W, incidence sum ≤539Wd³ and sum of section square roots ≤242d^(3/2)W^(3/4). For A>4BC the same bounds on size and incidence sharpen to 9BC and 54W.
+
+**Open Gap** — Supply the integral lattice basis, uniform divisor asymptotic and arithmetic section estimate.
+
+**Scope / Witness** — This is a finite incidence result in box coordinates. It does not construct the lattice basis for a general centered body.
+
+**Next Target** — Produce the same integral basis for the outer box, subset counts and pulled back normals.
+
+**Provenance / Audit** — `20261219/lean_r09_t72_coord_replay/R09Cover72Apply.lean @ Tier-2 archive 20261219 · replay source SHA-256 85e15dd9c255c2e51ec851365ab80e3e88a947fa14e50b0bf3dd24f230f616dc` · Astra, Carbon · Tier-2 archive 20261219 · builder report, inventory, Freeze, proof, Apply · bf9cf46d42b0e6c049d14dcd781aab6c39b1876a1d28dc79512f0d62fbade444 · 3b5834b0ea38abebc642d6dea19ae024d0d2766d03d7c1e4ce85d92f544455f7 · 3669e21025191f13154a4dad42e6fa163718b86401d8c745a7afff082c0f50b6 · a54b703561688c78c4bbfa3d985b0e3653c60e6389359e9faafd765a3a171a4b · 85e15dd9c255c2e51ec851365ab80e3e88a947fa14e50b0bf3dd24f230f616dc · Tier-2 archive 20261219 · 542459946f444786af3a04452d8e868f31037a0ea044a6d041d8e2002c24c393 · f18620af6d1ea74c584b222912fff195d413348aa7a8b566535b3ac269202de1 · f124110aa2e269be72339c425ecbcaae2f485968ac2f3ad92bdd71c42afcd319 · ee78b76468c3a6abdbd33c6e822e3e90e1b2f6bdebbf0220857c6ec05f6f0993 · strict 8 of 8, four fresh leaves, 258 declarations, no unexpected axioms. Rule 11 PASS. · attacks/wave-20/ACTIVE_ERRATA.md#L1384
+
+#### CLM-W24-T74STRIP-001 · Equality in the original continuous strip
+
+`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 09
+
+**Hypotheses** — 1/4≤μ≤3/10, .23≤r≤.278, 1/6≤θ≤2μ and 0≤t≤μ. Use the original envelope max(θ−1/6,2θ−1/2) and clipped cosine.
+
+**Statement** — R09Strip72.complete proves the unique maximum at (θ₀,0) for θ₀=1/6+r(1−K₀). With ν=1/2−μ, Ξ is the smaller of r−ν−(3/4)(2μ−1/2) and r−ν−rκ(S(θ₀,0)). Here κ is the frozen entropy and K₀=κ(1/2).
+
+**Open Gap** — Derive this envelope from the intended count. The later twisted two-cell comparison is separate.
+
+**Scope / Witness** — Different functionals have different saturation points. This one cannot certify the twisted crossing.
+
+**Next Target** — Prove the fixed twisted window inequality on its two actual cell types.
+
+**Provenance / Audit** — `20261219/lean_r09_t72_coord_replay/R09Strip72Apply.lean @ Tier-2 archive 20261219 · replay source SHA-256 d0be4877947d0dfb3389fdab6d882306385ca991b3bdc83149a83e9fe499a046` · Astra, Carbon · Tier-2 archive 20261219 · builder report, inventory, Freeze, proof, Apply · 1d9dafc49e5c55c913fdeff431cbaf5d5c208db125476fef31e91ed6abe51555 · 10eeb7b8da290520d386218342d51da2196cec35d0d0618b3ddfc6cb66f729b4 · ab42d77e37fa9d6be5108d132e836d233974b1137f47a20a5101676abda919d1 · 16a116ffe09e4d4f05febccb920285980a738ba6108da378deaddca5189e8dbe · d0be4877947d0dfb3389fdab6d882306385ca991b3bdc83149a83e9fe499a046 · Tier-2 archive 20261219 · 542459946f444786af3a04452d8e868f31037a0ea044a6d041d8e2002c24c393 · f18620af6d1ea74c584b222912fff195d413348aa7a8b566535b3ac269202de1 · f124110aa2e269be72339c425ecbcaae2f485968ac2f3ad92bdd71c42afcd319 · ee78b76468c3a6abdbd33c6e822e3e90e1b2f6bdebbf0220857c6ec05f6f0993 · strict 8 of 8, four fresh leaves, 258 declarations, no unexpected axioms. Rule 11 PASS. · attacks/wave-20/ACTIVE_ERRATA.md#L1385
+
 ### O · Other archive targets
 
 #### CLM-O-001 · Cubic class groups
@@ -1400,6 +1454,70 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 **Next Target** — Prove a normalized geometric incidence and uniform power savings.
 
 **Provenance / Audit** — `attacks/wave-24/repro/values/Split55.lean#L781-L1298 @ 6749d3ee7e2dbecf4f0c39d84606fd32c88d40aa` · Astra, Opus · Pinned target or predecessor only. New evidence · astra63_t55_r27_split.md bcac15f5a5cca1bd105652e652915933798e66fe77b82178acf5fc888888ba44 · Split55.lean 191152d0a9f3038a8ac2f26e0c4e05c8dd213c1b6163ded8fccac0e47d332a30 · replay.stdout 2b2013139e1be713311eb6eeb340abb3cc86807911d750b9a6b280f3e3b7d882 · opus55_spec_alignment_pass.md 177fed4821bb160a7731f0878c1996e47291c82776128ee6d12870101005c150 · E1103 direct source binding only. The prior review scope is unchanged. · attacks/wave-20/ACTIVE_ERRATA.md#L1035
+
+#### CLM-W24-T74FRAMES-001 · One auxiliary list for a scheduled singular square
+
+`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 31
+
+**Hypotheses** — Actual scheduled singular square family, both orientations and every proper nonzero pivot on the common corrected list. Use the original prime and observation.
+
+**Statement** — R31Frames72 discharges SquareCase by one 369-row, 103-cone construction. Apply.actualSquare covers movingQ 1 and Apply.reduced gives R31Tail69.Supply ↔ Apply.Apart. Construction implies Frames.
+
+**Open Gap** — General histories outside SquareCase remain open.
+
+**Scope / Witness** — The square construction does not quantify over arbitrary generated histories. T72-FRAMES misses the registered universal test.
+
+**Next Target** — Resolve Apart with a schedule and list fixed before pivot choice.
+
+**Provenance / Audit** — `20261219/lean_r31_t72_coord_replay/R31Frames72Apply.lean @ Tier-2 archive 20261219 · replay source SHA-256 76494fb317ed78ccacd8a1d7476a404ef783c1f86fd0997cb13e91ec9f628214` · Astra, Carbon · Tier-2 archive 20261219 · builder report, inventory, Freeze, proof, Apply · 4126ad85046b31947510e2251399c35911231155bcdd53e1c34392739270f582 · 3fbc7df1138ead11e74fda89a19f9e14bee7f06d926ce31b317baa10de7ab4b4 · 2d8ec58edcb17b1929c2e5e8321f57253567edc66185f5f649558a990e124280 · ae0906db883ba098b3d037c6ce1aadfe0bfecc7bac2fc84b124df26fdf80ff80 · 76494fb317ed78ccacd8a1d7476a404ef783c1f86fd0997cb13e91ec9f628214 · ordered replay, stdout, check, alignment and source chain · ebdee99bf7c77bb48660adee5aea233a2eddbb67c2fb54b4e2e6bee8a886427f · d2035a5d225c64f82e8b9a18b48ea4d1d30d1824ff045cfe4adfadd4758676e6 · c4ccf1174dacca642b23a4d5f56665612c8b94353a8ec6493a8cb0b13875eb9d · b79720863e4e290a591660788db02f0e64c720549aa6a58504642913ef2dce1a · 2d8ec58edcb17b1929c2e5e8321f57253567edc66185f5f649558a990e124280 · ae0906db883ba098b3d037c6ce1aadfe0bfecc7bac2fc84b124df26fdf80ff80 · 76494fb317ed78ccacd8a1d7476a404ef783c1f86fd0997cb13e91ec9f628214 · attacks/wave-20/ACTIVE_ERRATA.md#L1425
+
+#### CLM-W24-T74SUPPLY-001 · Simultaneous boundary frames and product pivots
+
+`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 31
+
+**Hypotheses** — Original guarded chart input, one number field, product row H⊗L of length N and its original ChartTest. Use the four boundary columns simultaneously.
+
+**Statement** — R31Supply72 builds simultaneous boundary frames and proves Guarded Pivots ↔ Guarded Supply, with 4N+1 sections for the product list.
+
+**Open Gap** — The original three-dimensional Guarded Pivots input remains open.
+
+**Scope / Witness** — A multiaffine sample outside the guard cannot establish guarded supply. Existence of the input chart list remains essential.
+
+**Next Target** — Construct the product charts at the original meeting for every pivot.
+
+**Provenance / Audit** — `20261219/lean_r31_t72_coord_replay/R31Supply72Apply.lean @ Tier-2 archive 20261219 · replay source SHA-256 bee8e4280353971808708a8d65ca60b4cc19565b635d8e2cd4c185d7ce71c62f` · Astra, Carbon · Tier-2 archive 20261219 · builder report, inventory, Freeze, proof, Apply · 450ca982cc91ed939db51eeb76e72e8d7bc9307ac5ef58c3eb444395ceca69e2 · 56926495a3fc475bbacb7f4ba3534ce1103192b57f2c1e7c0e4332208c3ae8c2 · 2ef67d1dab7554226c7db68a8a4f957e5065ce645af4530a26a9b59a1c3877f2 · 17069059d03db1c13af64cbb28ad53a614ab3a5073cfd1f47f0f68b460f00b22 · bee8e4280353971808708a8d65ca60b4cc19565b635d8e2cd4c185d7ce71c62f · ordered replay, stdout, check, alignment and source chain · ebdee99bf7c77bb48660adee5aea233a2eddbb67c2fb54b4e2e6bee8a886427f · d2035a5d225c64f82e8b9a18b48ea4d1d30d1824ff045cfe4adfadd4758676e6 · c4ccf1174dacca642b23a4d5f56665612c8b94353a8ec6493a8cb0b13875eb9d · b79720863e4e290a591660788db02f0e64c720549aa6a58504642913ef2dce1a · 2ef67d1dab7554226c7db68a8a4f957e5065ce645af4530a26a9b59a1c3877f2 · 17069059d03db1c13af64cbb28ad53a614ab3a5073cfd1f47f0f68b460f00b22 · bee8e4280353971808708a8d65ca60b4cc19565b635d8e2cd4c185d7ce71c62f · attacks/wave-20/ACTIVE_ERRATA.md#L1426
+
+#### CLM-W24-T74ROOTS-001 · Root histories under translation and reflection
+
+`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 31
+
+**Hypotheses** — Generated root requests with one tuple for all pivots. In the reflected rectangle take m>0, nonzero aᵢ,b and a₀a₁(−b)^(2m) ≠ a₂a₃.
+
+**Statement** — R31Roots72 resolves translated displays, powers and reflected rectangles. The remaining live seeds satisfy the reflection and exclusion tests. Apply.iffOriginal reduces the root problem to OnRoots @Remaining with the translation Obstruction.
+
+**Open Gap** — Non-display reflected roots satisfying the obstruction remain open.
+
+**Scope / Witness** — The failure condition is per admissible tuple and translation. It is no global obstruction to resolution or unconditional root theorem.
+
+**Next Target** — Resolve an actual residual support with a common tuple.
+
+**Provenance / Audit** — `20261219/lean_r31_t72_coord_replay/R31Roots72Apply.lean @ Tier-2 archive 20261219 · replay source SHA-256 74e87d04f04911741aed60bf3e3540fb02e528e575f96c0c405575c0c8121aae` · Astra, Carbon · Tier-2 archive 20261219 · builder report, inventory, Freeze, proof, Apply · 680de8908722826e836fd0bea45d36e2bf2c4d11045b44ba29ea65bdc16cd65b · bbada0d9e8b9588213dd7a5e51ac8317e2268a2dc1cfd44b8a08d8d32a7f0a31 · c9c2d9a4ccb47c70a1da1b95e90af15daf8bbe72418d657a5f7a26cb11672175 · 1fcae9292db14977e10fd839c12915efb08e0c936ed923137c8295567ef2a286 · 74e87d04f04911741aed60bf3e3540fb02e528e575f96c0c405575c0c8121aae · ordered replay, stdout, check, alignment and source chain · ebdee99bf7c77bb48660adee5aea233a2eddbb67c2fb54b4e2e6bee8a886427f · d2035a5d225c64f82e8b9a18b48ea4d1d30d1824ff045cfe4adfadd4758676e6 · c4ccf1174dacca642b23a4d5f56665612c8b94353a8ec6493a8cb0b13875eb9d · b79720863e4e290a591660788db02f0e64c720549aa6a58504642913ef2dce1a · c9c2d9a4ccb47c70a1da1b95e90af15daf8bbe72418d657a5f7a26cb11672175 · 1fcae9292db14977e10fd839c12915efb08e0c936ed923137c8295567ef2a286 · 74e87d04f04911741aed60bf3e3540fb02e528e575f96c0c405575c0c8121aae · attacks/wave-20/ACTIVE_ERRATA.md#L1427
+
+#### CLM-W24-T74CHILDREN-001 · Installed children and same-dimension torus transport
+
+`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 31
+
+**Hypotheses** — Installed parent and opened Euler child, with actual return, support and basis changes. Transport by a scaled coordinate permutation requires equal dimensions.
+
+**Statement** — R31Children72 proves installed Euler and Face transport and resolves the scaled permutation orbit of normalQ. The split is Residual ↔ OnChildren @Elsewhere. The five-to-four example concerns a component.
+
+**Open Gap** — Stuck installed children beyond that orbit remain open.
+
+**Scope / Witness** — A component example is not a reached stuck child. The support change precludes a blanket one-row inference.
+
+**Next Target** — Use the parent track to classify or resolve another support family.
+
+**Provenance / Audit** — `20261219/lean_r31_t72_coord_replay/R31Children72Apply.lean @ Tier-2 archive 20261219 · replay source SHA-256 ff4efa071969b15888985a8ed8c7e5e2e6cad2c7af2597da0142618ecb8a55d2` · Astra, Carbon · Tier-2 archive 20261219 · builder report, inventory, Freeze, proof, Apply · 65413c0cd6fd3f7210e7683d1473cdcb77940b5ad04bbe2d104ff5fa45254902 · 8108a95a73656abd8c4709d636656c1fd3f8e7f22623bf47ac9bd6b9a2745427 · 3f251f86a88f2423b6a912dc1f5597c7e08335aadcc94902ee42df8ac4108287 · 913b3412d8cb3b5fa503afd65754e9365e9ef4fe7bccb5ea7851b578321fbeaf · ff4efa071969b15888985a8ed8c7e5e2e6cad2c7af2597da0142618ecb8a55d2 · ordered replay, stdout, check, alignment and source chain · ebdee99bf7c77bb48660adee5aea233a2eddbb67c2fb54b4e2e6bee8a886427f · d2035a5d225c64f82e8b9a18b48ea4d1d30d1824ff045cfe4adfadd4758676e6 · c4ccf1174dacca642b23a4d5f56665612c8b94353a8ec6493a8cb0b13875eb9d · b79720863e4e290a591660788db02f0e64c720549aa6a58504642913ef2dce1a · 3f251f86a88f2423b6a912dc1f5597c7e08335aadcc94902ee42df8ac4108287 · 913b3412d8cb3b5fa503afd65754e9365e9ef4fe7bccb5ea7851b578321fbeaf · ff4efa071969b15888985a8ed8c7e5e2e6cad2c7af2597da0142618ecb8a55d2 · attacks/wave-20/ACTIVE_ERRATA.md#L1428
 
 ### cross-wall · Shared structures
 
@@ -2313,7 +2431,7 @@ completion_record:
   audit_needed: "Compare formulae and scope against pinned proofs and active errata."
   next_attack: "Test the signed Toeplitz upper estimate on the matched packets."
   deliverables_sha256:
-    report: "attacks/wave-20/claims.jsonl 53132fa698ab8a705d1be94655dcf547037f4611657d1d6a69740aad92593f14"
+    report: "attacks/wave-20/claims.jsonl a6d969d2950323291a6d1433e54482a7ca43050e3fe97429447448d211ba3c3a"
     verifier: "tools/claims.py 8024813b61df817bbc5eee2ffbde31093027d9db0954f0a5fa62bf777cfd6b30"
-    inbox: "attacks/wave-20/ACTIVE_ERRATA.md cc375a6e935cf5505f1fab049c26880f973cee163fa9682df85a869d21322849"
+    inbox: "attacks/wave-20/ACTIVE_ERRATA.md b0ec226093873cc44476e0cdf0ed7028f2fac4aac982750dce19c4fdf2228c0f"
 ```

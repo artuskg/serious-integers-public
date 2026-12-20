@@ -1,0 +1,19 @@
+ok irreducible cubic and squarefree discriminant
+ok bracket and strict box -101/25
+ok bracket and strict box 3/50
+ok bracket and strict box 99/25
+ok three square norms
+ok nontrivial unit class
+ok relative integral polynomial
+ok same point class
+ok trace and exact coordinate inversion 15
+ok trace and exact coordinate inversion 11
+ok trace and exact coordinate inversion 10
+ok minor and product norm 15
+ok quartic trace and coefficients
+ok halved equation and residue tests
+ok minor and product norm 10
+ok four spinor rows including zero coordinates on 256 inputs
+ok trace quadratic identity on all matrices by interpolation
+ok nonzero row determinant after extracting imaginary scalars
+Finite controls only. Inertness also needs the marked quartic action and unramifiedness.
