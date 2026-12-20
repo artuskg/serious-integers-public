@@ -11,7 +11,7 @@ Archive SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a
 
 ## 41-Row Scoreboard
 
-165 executive cards of 1381 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
+168 executive cards of 1394 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
 
 Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FULL.md#row-02) [03](FIVE_BIN_FRONTIER_FULL.md#row-03) [04](FIVE_BIN_FRONTIER_FULL.md#row-04) [05](FIVE_BIN_FRONTIER_FULL.md#row-05) [06](FIVE_BIN_FRONTIER_FULL.md#row-06) [07](FIVE_BIN_FRONTIER_FULL.md#row-07) [08](FIVE_BIN_FRONTIER_FULL.md#row-08) [09](FIVE_BIN_FRONTIER_FULL.md#row-09) [10](FIVE_BIN_FRONTIER_FULL.md#row-10) [11](FIVE_BIN_FRONTIER_FULL.md#row-11) [12](FIVE_BIN_FRONTIER_FULL.md#row-12) [13](FIVE_BIN_FRONTIER_FULL.md#row-13) [14](FIVE_BIN_FRONTIER_FULL.md#row-14) [15](FIVE_BIN_FRONTIER_FULL.md#row-15) [16](FIVE_BIN_FRONTIER_FULL.md#row-16) [17](FIVE_BIN_FRONTIER_FULL.md#row-17) [18](FIVE_BIN_FRONTIER_FULL.md#row-18) [19](FIVE_BIN_FRONTIER_FULL.md#row-19) [20](FIVE_BIN_FRONTIER_FULL.md#row-20) [21](FIVE_BIN_FRONTIER_FULL.md#row-21) [22](FIVE_BIN_FRONTIER_FULL.md#row-22) [23](FIVE_BIN_FRONTIER_FULL.md#row-23) [24](FIVE_BIN_FRONTIER_FULL.md#row-24) [25](FIVE_BIN_FRONTIER_FULL.md#row-25) [26](FIVE_BIN_FRONTIER_FULL.md#row-26) [27](FIVE_BIN_FRONTIER_FULL.md#row-27) [28](FIVE_BIN_FRONTIER_FULL.md#row-28) [29](FIVE_BIN_FRONTIER_FULL.md#row-29) [30](FIVE_BIN_FRONTIER_FULL.md#row-30) [31](FIVE_BIN_FRONTIER_FULL.md#row-31) [32](FIVE_BIN_FRONTIER_FULL.md#row-32) [33](FIVE_BIN_FRONTIER_FULL.md#row-33) [34](FIVE_BIN_FRONTIER_FULL.md#row-34) [35](FIVE_BIN_FRONTIER_FULL.md#row-35) [36](FIVE_BIN_FRONTIER_FULL.md#row-36) [37](FIVE_BIN_FRONTIER_FULL.md#row-37) [38](FIVE_BIN_FRONTIER_FULL.md#row-38) [39](FIVE_BIN_FRONTIER_FULL.md#row-39) [40](FIVE_BIN_FRONTIER_FULL.md#row-40) [41](FIVE_BIN_FRONTIER_FULL.md#row-41)
 
@@ -440,7 +440,7 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-T82REPLAY-001 | qualified | decided_by: Partner-Astra@turn83 · E1576 · receipt index only |
 | CLM-W24-T82EDGE-001 | qualified | decided_by: Partner-Astra@turn83 · E1578 · mechanical receipt only, zero Rule 11 credit |
 | CLM-W24-T82PERIOD-001 | qualified | decided_by: Partner-Astra@turn83 · E1580 · external only, zero SI lineage |
-| CLM-W24-T82INDEX-001 | qualified | decided_by: Partner-Astra@turn83 · E1581 · external only, zero SI lineage |
+| CLM-W24-T82INDEX-001 | qualified | decided_by: Partner-Astra@turn84 · E1605 · retrieval metadata only, E1571 external scope unchanged |
 | CLM-W24-T82WL-001 | qualified | decided_by: Partner-Astra@turn82 · E1569 · external lead only |
 | CLM-W24-T83BOUNDARY-001 | qualified | decided_by: Partner-Astra@turn83 · E1577 · mechanical receipt only, zero Rule 11 credit |
 | CLM-W24-E5R23AUDIT-001 | qualified | decided_by: Partner-Astra@turn83 · E1547 · scoped finding, S5 HOLD |
@@ -467,6 +467,19 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-E5R24SIZE-001 | refuted | decided_by: Partner-Astra@turn83 · E1601 · literal refutation |
 | CLM-W24-E5R24CERT-001 | refuted | decided_by: Partner-Astra@turn83 · E1602 · literal refutation |
 | CLM-W24-E5R24FIRST-001 | refuted | decided_by: Partner-Astra@turn83 · E1603 · literal refutation |
+| CLM-W24-T84LAYERS-001 | qualified | decided_by: Partner-Astra@turn84 · E1607 · single lineage, zero Rule 11 credit |
+| CLM-W24-T84INCIDENCE-001 | qualified | decided_by: Partner-Astra@turn84 · E1608 · single lineage, zero Rule 11 credit |
+| CLM-W24-T84LOCUS-001 | qualified | decided_by: Partner-Astra@turn84 · E1609 · single lineage, zero Rule 11 credit |
+| CLM-W24-T84CHART-001 | qualified | decided_by: Partner-Astra@turn85 · E1616 · coordinator replay only, no joint proof or promotion |
+| CLM-W24-T84PAIRING-001 | qualified | decided_by: Partner-Astra@turn85 · E1616 · coordinator replay only, no joint proof or promotion |
+| CLM-W24-T85BIND-001 | qualified | decided_by: Partner-Astra@turn85 · E1612 · single lineage, zero Rule 11 credit |
+| CLM-W24-T85OWNERS-001 | qualified | decided_by: Partner-Astra@turn85 · E1613 · single lineage, zero Rule 11 credit |
+| CLM-W24-T85TIER-001 | qualified | decided_by: Partner-Astra@turn85 · E1614 · single lineage, zero Rule 11 credit |
+| CLM-W24-T85BLIJ-001 | qualified | decided_by: Partner-Astra@turn85 · E1615 · single lineage, zero Rule 11 credit |
+| CLM-W24-T85REPLAY-001 | qualified | decided_by: Partner-Astra@turn85 · E1616 · single lineage, zero Rule 11 credit |
+| CLM-W24-T85WL-001 | qualified | decided_by: Partner-Astra@turn85 · E1617 · external only, zero SI lineage |
+| CLM-W24-T85WITT-001 | qualified | decided_by: Partner-Astra@turn85 · E1618 · external only, zero SI lineage |
+| CLM-W24-T85WINDOW-001 | qualified | decided_by: Partner-Astra@turn85 · E1619 · external only, zero SI lineage |
 
 ## Bin 1 · LOAD-BEARING PROVED
 
@@ -2732,7 +2745,7 @@ $$
 
 #### CLM-W24-T82INDEX-001 · D1 Skolem nonpositive-index reduction
 
-`[implication | unchecked | finite_test]` · `qualified` · r2 · 31
+`[implication | unchecked | finite_test]` · `qualified` · r3 · 31
 
 **Hypotheses** — [EXTERNAL-HYP] E1571 concerns the external order-six b=1 example with α=1/4+arctan(1/7)/π.
 
@@ -2745,6 +2758,54 @@ $$
 **Next Target** — Test the gcd and eventual threshold separately.
 
 **Provenance / Audit** — `20261220/t82_constructions/wl_d1/run.0001/report.md @ Tier-2 archive 20261220 · SHA-256 d8f85e55af5f4ed3c41ff90da0e582d87056db204545567c24cdb0f35e787bd6` · Tier-2 archive 20261220 · E1571 external-only, report, inventory, arithmetic, Rule 3 note · d8f85e55af5f4ed3c41ff90da0e582d87056db204545567c24cdb0f35e787bd6 · f453d9b37306e39f315a6374926a20372f444aa0d10ea07bd1666a50663baf1f · 4fa8330ba8a8344f760ebfdbddcac47ce817a4ed9317eaa1f920a9e9c191cd91 · af3fdc572f8e6b58bb0a8f23ed698765b48df68830f9748602d8374338d08f2f · attacks/wave-20/ACTIVE_ERRATA.md#L1581
+
+#### CLM-W24-T85OWNERS-001 · R27GateC82 strict declaration inventory
+
+`[implication | unchecked | finite_test]` · `qualified` · r1 · 27
+
+**Hypotheses** — Count every physical occurrence separately from a logical name and its recorded owner. Scope the comparison to the exported graph.
+
+**Statement** — [unchecked] STRICT HOLD. Each route reaches 112 repeated names, including 49 congr_simp names. The export has 170 repeated names and 300 extra occurrences. Three pure-import barrels own zero constants.
+
+**Open Gap** — Independent occurrence audit and authorized adjudication pending. No dummy declarations, zero Rule 11 credit.
+
+**Scope / Witness** — The literal validator failed. Equal exported bodies and reconciled counts do not waive uniqueness. Outside the export 29 body comparisons differ.
+
+**Next Target** — Reproduce the failure and reconcile every occurrence without suppressing any difference.
+
+**Provenance / Audit** — `20261220/t82_constructions/r27_gatec_bind/run.0001/exact.0001/occurrences/summary.json @ Tier-2 archive 20261220 · SHA-256 6f95df9c85355e617961a192779dd5a0361c0af28fc1654c26fd2c380d9d807d` · Astra · Tier-2 archive 20261220 · T85OWNERS · 6f95df9c85355e617961a192779dd5a0361c0af28fc1654c26fd2c380d9d807d · b25419045624e644374f5022dd34a403cc5c4f018a9f46ca1c4bf8d31927604c · 3a0f51389f6313f5af94efecaab9f2665028968636e72da3f270026e035c23b6 · 0e1ae303ac4a332c87b8fdca75789e9ebf5015111d41c1591eaa997c2b6df454 · attacks/wave-20/ACTIVE_ERRATA.md#L1613
+
+#### CLM-W24-T85TIER-001 · Row 27 Rule 9 Vojta custody gap
+
+`[implication | unchecked | finite_test]` · `qualified` · r1 · 27
+
+**Hypotheses** — Compare paths and hashes from the binding schedule against the 114-entry trusted import manifest at 51c5e08a.
+
+**Statement** — [unchecked] STRICT HOLD. Seven of 1265 additional Main dependencies match. The other 1258 and the separately shared Statements.lean are absent. The deduplicated OAI scope has 1266 sources.
+
+**Open Gap** — No trusted import change authorized. Explicit operator freeze, manifest binding, external tag and acceptance remain required. Zero gate movement, zero Rule 11 credit.
+
+**Scope / Witness** — Comparator metadata does not admit Main. The shared Statements module must be counted once.
+
+**Next Target** — Use the exact missing-path inventory for operator review after independent replay.
+
+**Provenance / Audit** — `20261220/t82_constructions/r27_gatec_bind/run.0001/receipts/before.0002/brief_r27_gatec_bind.tsv @ Tier-2 archive 20261220 · SHA-256 11b2c8ff79a8cdb97a29b51c04d991529b8e2402bd0fc209a77d23ff8b401760` · Astra · Tier-2 archive 20261220 · T85TIER · 11b2c8ff79a8cdb97a29b51c04d991529b8e2402bd0fc209a77d23ff8b401760 · 0e1ae303ac4a332c87b8fdca75789e9ebf5015111d41c1591eaa997c2b6df454 · 791d812097736da3f24ef361c5aadd36ab0f71fabf2760c02759ba3f1b80ed1c · attacks/wave-20/ACTIVE_ERRATA.md#L1614
+
+#### CLM-W24-T85REPLAY-001 · R09T83 coordinator replay on the shared Trace80 base
+
+`[implication | unchecked | finite_test]` · `qualified` · r1 · 09
+
+**Hypotheses** — Three isolated environments per replay receipt. Each uses four Trace80 sources plus four new modules.
+
+**Statement** — [unchecked] Chart 484, Pairing 528, Blij 604 declarations. Each resolves 8/8 modules with 4/4 new. Six fresh leaves passed, zero legacy and unexpected axioms. DyadicPair, NormParity and VanDerBlij match the inputs to delivery on paper.
+
+**Open Gap** — All three remain single-lineage pending blind specification alignment, zero Rule 11 credit.
+
+**Scope / Witness** — The three components share a base. No joint FieldGoal proof was checked. ArithmeticFactors and balanced input remain separate.
+
+**Next Target** — Apply the actual projections of CHART to delivery followed by the Blij term in one environment.
+
+**Provenance / Audit** — `20261220/lean_r09_t83_coord_replay/replay.stdout @ Tier-2 archive 20261220 · SHA-256 d17b6879709cb583d7e2bef4585ebdfa3ee96c06cfbfd5373ee62b84c4e3f55e` · Astra · Tier-2 archive 20261220 · T85REPLAY · d17b6879709cb583d7e2bef4585ebdfa3ee96c06cfbfd5373ee62b84c4e3f55e · 9a7505f1140a5e6843d31f49f69761112fb23e9ace77e94a8f50a9d333b368f1 · e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 · attacks/wave-20/ACTIVE_ERRATA.md#L1616
 
 ### cross-wall · Shared structures
 
@@ -3182,7 +3243,7 @@ completion_record:
   audit_needed: "Compare formulae and scope against pinned proofs and active errata."
   next_attack: "Test the signed Toeplitz upper estimate on the matched packets."
   deliverables_sha256:
-    report: "attacks/wave-20/claims.jsonl ad60cdfeaabf3494ed38f8587422537dbc8a9632ae188595a9b14dcecb42e3e4"
+    report: "attacks/wave-20/claims.jsonl 7ed4bb7d03c0a70d71c010265baa2d1d2d0779b3c7d361bafd2dcc9d3d267604"
     verifier: "tools/claims.py 8024813b61df817bbc5eee2ffbde31093027d9db0954f0a5fa62bf777cfd6b30"
-    inbox: "attacks/wave-20/ACTIVE_ERRATA.md 4ba05544aed18dadf3b9fd8d4d6f05de480592ea7443ac0c5aa28cbaea5e8cf0"
+    inbox: "attacks/wave-20/ACTIVE_ERRATA.md e0dcadfa7f0b297dc1944620b527d0c527103d2c277046fcff1abfeb8596beb2"
 ```
