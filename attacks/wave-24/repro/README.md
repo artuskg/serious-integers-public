@@ -5,6 +5,7 @@ There are two Lean source collections with complete local imports and two source
 | Result | Evidence and limits |
 |---|---|
 | [A reached pencil](surface_frontier.md) | One plane meeting, two logarithmic charts and the remaining exceptional fibre. The joint application and the height input are open. |
+| [Dihedral reciprocity](fields/cubic_dihedral_reciprocity.md) | The ordinary rank of a marked quartic from a cubic arithmetic pairing. [Exact certificates](fields/check_cubic_dihedral.py) exhibit 43 fields and two different sign ranks for the same ordinary group. |
 | [Sharp trigonal bounds](fields/cubic_sharp_trigonal.md) | For a nontrivial ordinary mark, h ≤ min(4 h_K, 2 h_K⁺) and h_K⁺ = h⁺/2 in either signature. Includes the narrow character quotient, the alternating sign pairing, and [independent exact certificates](fields/check_cubic_trigonal_sharp.py) for both sharp constants. |
 | [Marked quartic comparison](fields/cubic_trigonal.md) | Given a full common roster and a nonidentity character, the cubic two-torsion count is at most 16 times the quartic count in real signature and 8 times it in mixed signature. Includes two dyadic counterexamples. |
 | [Twisted cubic models](fields/cubic_twists.md) | For either signature, $D^{0.26015+o(1)}$ for ordinary 2-torsion assuming G1–G5. A separate argument removes G5. The [exact checks](fields/check_cubic_twists.py) cover the numerical comparisons and three chord examples. |
@@ -54,6 +55,7 @@ From this directory in a checkout containing the original statements, use a shel
 ~~~bash
 set -o pipefail
 python3 -IBS replay.py --dry-run
+python3 -B -O fields/check_cubic_dihedral.py | diff -u fields/check_cubic_dihedral.expected.txt -
 python3 -B -O fields/check_cubic_trigonal_sharp.py | diff -u fields/check_cubic_trigonal_sharp.expected.txt -
 python3 -IBS fields/check_cubic_trigonal.py | diff -u fields/check_cubic_trigonal.expected.txt -
 python3 -IBS fields/check_cubic_examples.py | diff -u fields/check_cubic_examples.expected.txt -

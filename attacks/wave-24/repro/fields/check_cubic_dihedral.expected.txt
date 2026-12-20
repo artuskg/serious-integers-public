@@ -1,0 +1,6 @@
+D=-11003: norms 49,16; cross +1,-1; m=7 -> -35; sign -1
+Binary matrices in dimensions 1..3: 530 marked tests: 3634
+D=26569: Cl=C2 x C2; cross -1,+1; rank A=2
+D=76729: Cl=C2 x C2; cross -1,-1; rank A=0
+46 field discriminants; ordinary rank >=2 certified for 43 (32 S3, 11 C3)
+Lower bound only; no exhaustive field enumeration.
