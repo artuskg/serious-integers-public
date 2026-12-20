@@ -11,7 +11,7 @@ Archive SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a
 
 ## 41-Row Scoreboard
 
-144 executive cards of 1338 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
+165 executive cards of 1381 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
 
 Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FULL.md#row-02) [03](FIVE_BIN_FRONTIER_FULL.md#row-03) [04](FIVE_BIN_FRONTIER_FULL.md#row-04) [05](FIVE_BIN_FRONTIER_FULL.md#row-05) [06](FIVE_BIN_FRONTIER_FULL.md#row-06) [07](FIVE_BIN_FRONTIER_FULL.md#row-07) [08](FIVE_BIN_FRONTIER_FULL.md#row-08) [09](FIVE_BIN_FRONTIER_FULL.md#row-09) [10](FIVE_BIN_FRONTIER_FULL.md#row-10) [11](FIVE_BIN_FRONTIER_FULL.md#row-11) [12](FIVE_BIN_FRONTIER_FULL.md#row-12) [13](FIVE_BIN_FRONTIER_FULL.md#row-13) [14](FIVE_BIN_FRONTIER_FULL.md#row-14) [15](FIVE_BIN_FRONTIER_FULL.md#row-15) [16](FIVE_BIN_FRONTIER_FULL.md#row-16) [17](FIVE_BIN_FRONTIER_FULL.md#row-17) [18](FIVE_BIN_FRONTIER_FULL.md#row-18) [19](FIVE_BIN_FRONTIER_FULL.md#row-19) [20](FIVE_BIN_FRONTIER_FULL.md#row-20) [21](FIVE_BIN_FRONTIER_FULL.md#row-21) [22](FIVE_BIN_FRONTIER_FULL.md#row-22) [23](FIVE_BIN_FRONTIER_FULL.md#row-23) [24](FIVE_BIN_FRONTIER_FULL.md#row-24) [25](FIVE_BIN_FRONTIER_FULL.md#row-25) [26](FIVE_BIN_FRONTIER_FULL.md#row-26) [27](FIVE_BIN_FRONTIER_FULL.md#row-27) [28](FIVE_BIN_FRONTIER_FULL.md#row-28) [29](FIVE_BIN_FRONTIER_FULL.md#row-29) [30](FIVE_BIN_FRONTIER_FULL.md#row-30) [31](FIVE_BIN_FRONTIER_FULL.md#row-31) [32](FIVE_BIN_FRONTIER_FULL.md#row-32) [33](FIVE_BIN_FRONTIER_FULL.md#row-33) [34](FIVE_BIN_FRONTIER_FULL.md#row-34) [35](FIVE_BIN_FRONTIER_FULL.md#row-35) [36](FIVE_BIN_FRONTIER_FULL.md#row-36) [37](FIVE_BIN_FRONTIER_FULL.md#row-37) [38](FIVE_BIN_FRONTIER_FULL.md#row-38) [39](FIVE_BIN_FRONTIER_FULL.md#row-39) [40](FIVE_BIN_FRONTIER_FULL.md#row-40) [41](FIVE_BIN_FRONTIER_FULL.md#row-41)
 
@@ -421,9 +421,52 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-T80JOIN-001 | verified_kernel | decided_by: Partner-Astra@turn81 · E1534 · R27Join77 · Rule 11 accepted at component scope only, no archive admission. |
 | CLM-W24-T80HEIGHT-001 | verified_kernel | decided_by: Partner-Astra@turn81 · E1535 · R27Height77 · Rule 11 accepted at component scope only, no archive admission. |
 | CLM-W24-T80LOSS-001 | verified_kernel | decided_by: Partner-Astra@turn81 · E1536 · R27Loss77 · Rule 11 accepted at component scope only, no archive admission. |
-| CLM-W24-T81GRID-001 | qualified | decided_by: Partner-Astra@turn81 · E1541 · single lineage, no Rule 11 credit. |
-| CLM-W24-T81QUOTIENT-001 | qualified | decided_by: Partner-Astra@turn81 · E1542 · single lineage, no Rule 11 credit. |
-| CLM-W24-T81SWAP-001 | qualified | decided_by: Partner-Astra@turn81 · E1543 · single lineage, no Rule 11 credit. |
+| CLM-W24-T81GRID-001 | qualified | decided_by: Partner-Astra@turn83 · E1579 · mechanical receipt only, zero Rule 11 credit |
+| CLM-W24-T81QUOTIENT-001 | verified_kernel | decided_by: Partner-Astra@turn83 · E1573 · Rule 11 acceptance at exact component scope |
+| CLM-W24-T81SWAP-001 | verified_kernel | decided_by: Partner-Astra@turn83 · E1574 · Rule 11 acceptance at exact component scope |
+| CLM-W24-E5R22AUDIT-001 | qualified | decided_by: Partner-Astra@turn82 · E1528 · scoped only, S5 HOLD |
+| CLM-W24-E5R22LOCAL-001 | qualified | decided_by: Partner-Astra@turn82 · E1553 · scoped only, S5 HOLD |
+| CLM-W24-E5R22SYMBOL-001 | verified_2fam | decided_by: Partner-Astra@turn82 · E1554 · scoped only, S5 HOLD |
+| CLM-W24-E5R22RECIP-001 | verified_2fam | decided_by: Partner-Astra@turn82 · E1555 · scoped only, S5 HOLD |
+| CLM-W24-E5R22EDGE-001 | verified_2fam | decided_by: Partner-Astra@turn82 · E1556 · scoped only, S5 HOLD |
+| CLM-W24-E5R22TWIST-001 | verified_2fam | decided_by: Partner-Astra@turn82 · E1557 · scoped only, S5 HOLD |
+| CLM-W24-E5R22SIGN-001 | verified_2fam | decided_by: Partner-Astra@turn82 · E1558 · scoped only, S5 HOLD |
+| CLM-W24-E5R22RANK-001 | verified_2fam | decided_by: Partner-Astra@turn82 · E1559 · scoped only, S5 HOLD |
+| CLM-W24-E5R22CENSUS-001 | refuted | decided_by: Partner-Astra@turn82 · E1560 · literal refutation |
+| CLM-W24-E5R22ABSTRACT-001 | refuted | decided_by: Partner-Astra@turn82 · E1561 · literal refutation |
+| CLM-W24-E5R22SAMPLE-001 | verified_2fam | decided_by: Partner-Astra@turn82 · E1562 · scoped only, S5 HOLD |
+| CLM-W24-E5R22LIMIT-001 | qualified | decided_by: Partner-Astra@turn82 · E1563 · scoped only, S5 HOLD |
+| CLM-W24-T82TRACE-001 | verified_kernel | decided_by: Partner-Astra@turn83 · E1575 · Rule 11 acceptance at exact component scope |
+| CLM-W24-T82REPLAY-001 | qualified | decided_by: Partner-Astra@turn83 · E1576 · receipt index only |
+| CLM-W24-T82EDGE-001 | qualified | decided_by: Partner-Astra@turn83 · E1578 · mechanical receipt only, zero Rule 11 credit |
+| CLM-W24-T82PERIOD-001 | qualified | decided_by: Partner-Astra@turn83 · E1580 · external only, zero SI lineage |
+| CLM-W24-T82INDEX-001 | qualified | decided_by: Partner-Astra@turn83 · E1581 · external only, zero SI lineage |
+| CLM-W24-T82WL-001 | qualified | decided_by: Partner-Astra@turn82 · E1569 · external lead only |
+| CLM-W24-T83BOUNDARY-001 | qualified | decided_by: Partner-Astra@turn83 · E1577 · mechanical receipt only, zero Rule 11 credit |
+| CLM-W24-E5R23AUDIT-001 | qualified | decided_by: Partner-Astra@turn83 · E1547 · scoped finding, S5 HOLD |
+| CLM-W24-E5R23NORM-001 | verified_2fam | decided_by: Partner-Astra@turn83 · E1582 · scoped finding, S5 HOLD |
+| CLM-W24-E5R23REAL-001 | verified_2fam | decided_by: Partner-Astra@turn83 · E1583 · scoped finding, S5 HOLD |
+| CLM-W24-E5R23TRIPLE-001 | verified_2fam | decided_by: Partner-Astra@turn83 · E1584 · scoped finding, S5 HOLD |
+| CLM-W24-E5R23TWIST-001 | verified_2fam | decided_by: Partner-Astra@turn83 · E1585 · scoped finding, S5 HOLD |
+| CLM-W24-E5R23MARK-001 | qualified | decided_by: Partner-Astra@turn83 · E1586 · scoped finding, S5 HOLD |
+| CLM-W24-E5R23DATA-001 | verified_2fam | decided_by: Partner-Astra@turn83 · E1587 · scoped finding, S5 HOLD |
+| CLM-W24-E5R23TENSOR-001 | refuted | decided_by: Partner-Astra@turn83 · E1588 · literal refutation |
+| CLM-W24-E5R23UNIT-001 | refuted | decided_by: Partner-Astra@turn83 · E1589 · literal refutation |
+| CLM-W24-E5R23ROW-001 | refuted | decided_by: Partner-Astra@turn83 · E1590 · literal refutation |
+| CLM-W24-E5R24AUDIT-001 | qualified | decided_by: Partner-Astra@turn83 · E1572 · scoped finding, S5 HOLD |
+| CLM-W24-E5R24KERNEL-001 | verified_2fam | decided_by: Partner-Astra@turn83 · E1591 · scoped finding, S5 HOLD |
+| CLM-W24-E5R24ORDER-001 | verified_2fam | decided_by: Partner-Astra@turn83 · E1592 · scoped finding, S5 HOLD |
+| CLM-W24-E5R24RANK-001 | verified_2fam | decided_by: Partner-Astra@turn83 · E1593 · scoped finding, S5 HOLD |
+| CLM-W24-E5R24COUNT-001 | verified_2fam | decided_by: Partner-Astra@turn83 · E1594 · scoped finding, S5 HOLD |
+| CLM-W24-E5R24NORM-001 | qualified | decided_by: Partner-Astra@turn83 · E1595 · scoped finding, S5 HOLD |
+| CLM-W24-E5R24NARROW-001 | verified_2fam | decided_by: Partner-Astra@turn83 · E1596 · scoped finding, S5 HOLD |
+| CLM-W24-E5R24REAL-001 | verified_2fam | decided_by: Partner-Astra@turn83 · E1597 · scoped finding, S5 HOLD |
+| CLM-W24-E5R24DATA-001 | verified_2fam | decided_by: Partner-Astra@turn83 · E1598 · scoped finding, S5 HOLD |
+| CLM-W24-E5R24FULL-001 | refuted | decided_by: Partner-Astra@turn83 · E1599 · literal refutation |
+| CLM-W24-E5R24SQUARE-001 | refuted | decided_by: Partner-Astra@turn83 · E1600 · literal refutation |
+| CLM-W24-E5R24SIZE-001 | refuted | decided_by: Partner-Astra@turn83 · E1601 · literal refutation |
+| CLM-W24-E5R24CERT-001 | refuted | decided_by: Partner-Astra@turn83 · E1602 · literal refutation |
+| CLM-W24-E5R24FIRST-001 | refuted | decided_by: Partner-Astra@turn83 · E1603 · literal refutation |
 
 ## Bin 1 · LOAD-BEARING PROVED
 
@@ -1875,6 +1918,54 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Provenance / Audit** — `20261220/lean_r27_t77_coord_replay/R27Loss77Apply.lean @ Tier-2 archive 20261220 · replay source SHA-256 13ce39c860a04c68bb9b4b4aac47f6c70bc67056f7eff65bce872b3a88d4f7f7` · Astra, Carbon · Tier-2 archive 20261220 · previous E1526 report a57d05116d78558564e13df25f25fd9c9148f974cc986f99c8b26741d5e5f4d1 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply · d4d05332f4a15a7681e2fd374f67b1262b8cec2ade4d68a39387a6377152d2cb · fec431b5d9c0629ce9865f448b075fc82d795bcfe4ec5fed6a0063c671e4d824 · 44bbb0bacdb3912cf9003b22bb092989c0e3d943f6807b958813f66d2c236ee0 · 45dde724e7cc9f9675934c5949984ae0dcc0e495d0a7988a07b6f63e8b07ea87 · af4a352db9c455ad6684891336000077ff69b56749e12ff169fe18e3f1d74eb4 · e004815599bcf806b23025a21b3a6482f63907b1d2620bdd6b324fa767feb160 · 13ce39c860a04c68bb9b4b4aac47f6c70bc67056f7eff65bce872b3a88d4f7f7 · attacks/wave-20/ACTIVE_ERRATA.md#L1536
 
+#### CLM-W24-T81QUOTIENT-001 · R09Quotient80 conditional marked transfer
+
+`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 09
+
+**Hypotheses** — Use Classes and Data for one fixed ordinary mark, including normalized restriction, isotropic lifting, correction uniqueness and the common weighted identification where required.
+
+**Statement** — R09Quotient80 proves Delivery, inverse quotient homomorphisms via dualIso, characterCounts, the sharp 4/2 transfer, exactMass and trivialQuartics with cyclic weight three in the marked sum.
+
+**Open Gap** — The arithmetic dictionary and Data over actual cubic fields remain open, as does an effective bound on the marked sum.
+
+**Scope / Witness** — Edge equality alone misses the isotropic converse. One selected mark cannot replace all marks.
+
+**Next Target** — Realize the common arithmetic roster, including inertia and twoLines.
+
+**Provenance / Audit** — `20261220/lean_r09_t80_coord_replay/R09Quotient80Apply.lean @ Tier-2 archive 20261220 · SHA-256 6064c3c8443f61df54f4f5dc3b7efc20ab0e1d9d4a058b285e03353d0062c8e6` · Astra, Carbon · Tier-2 archive 20261220 · Rule 11 · 17 pins, stdout, 3/3 alignment, driver, Freeze, core, Apply, Audit · f3505ab5ee9f03367fb3162e78ff2513df633cdcbc2e4893d794004e75ebd3d2 · 94897f99c1a6fabb37b8e99d0ccb00befd1a482592e575109f00324c18b28790 · 8d2cb0fcefe0a44d3893bd12ddd7ea294c5545d1d2d0c11c404a32a160466244 · efcc4e08d12dcf7f007ca5f1bf966d5762785604dcbd9809e7472bc1a587e1af · 0eddbe1d8cf466ce2418d1ebe43f50c0a3737ebba67c9fa62fd2f62af85894b5 · 872690f24ec3d17dbafb49a5fd4a51739183855c5c713c6eb9d7f0bf9c6e1ea9 · 6064c3c8443f61df54f4f5dc3b7efc20ab0e1d9d4a058b285e03353d0062c8e6 · cc10f5d4fe35f677acd0a046ef0df6abb71c0a08cb91270ede99bcf2ef0071a7 · attacks/wave-20/ACTIVE_ERRATA.md#L1573
+
+#### CLM-W24-T81SWAP-001 · R09Swap80 affine transfer on a common finite quotient
+
+`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 09
+
+**Hypotheses** — Fix Marks and Bridge on the same finite action, cocycles, inertia and fixed real vertices.
+
+**Statement** — R09Swap80 proves Geometry, Calculus and Consumer. Corrected affine transposition preserves simultaneous inertia coboundaries and signs at fixed real vertices. It yields PairResult and a symmetric alternating Result of even rank with its radical count.
+
+**Open Gap** — The common Galois realization over actual marks is open. The competing paper proof retains its separate S5 hold.
+
+**Scope / Witness** — Naive exchange without the dot correction fails. No real common splitting field follows.
+
+**Next Target** — Build one simultaneous realization of the marked input.
+
+**Provenance / Audit** — `20261220/lean_r09_t80_coord_replay/R09Swap80Apply.lean @ Tier-2 archive 20261220 · SHA-256 2d4a6f88ce2483990c7c9208f00e1c37b664df3d36eae330921e085cdcc0c563` · Astra, Carbon · Tier-2 archive 20261220 · Rule 11 · 17 pins, stdout, 3/3 alignment, driver, Freeze, core, Apply, Audit · f3505ab5ee9f03367fb3162e78ff2513df633cdcbc2e4893d794004e75ebd3d2 · 94897f99c1a6fabb37b8e99d0ccb00befd1a482592e575109f00324c18b28790 · 8d2cb0fcefe0a44d3893bd12ddd7ea294c5545d1d2d0c11c404a32a160466244 · 5f7345596fa0829966a6f1c9e54cd6317f3044d0bab0c2ea6f0a81dccd550087 · 6e7be0210f6001cf5b9ed1ab8e2deb9083322e680647ac4b4caed5865da18e58 · 8b9f21d42279f742318e4bf7d92f3c762d710d441f97faaec87a691e272b2028 · 2d4a6f88ce2483990c7c9208f00e1c37b664df3d36eae330921e085cdcc0c563 · 151a8684180219ba62ee9b72c637eeee901db7a2557c7680a545d583582996d2 · attacks/wave-20/ACTIVE_ERRATA.md#L1574
+
+#### CLM-W24-T82TRACE-001 · R09Trace80 field norm and local signature law
+
+`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 09
+
+**Hypotheses** — Use the frozen dyadic data and genuine NumberField lattice definitions. For the final field implication take ArithmeticFactors and VanDerBlij. For fieldQuartic also supply the balanced different witness.
+
+**Statement** — R09Trace80 proves LocalLaw, NormLaw, TransportLaw, SignatureLaw, Quartic, characteristicExists, LatticeLaw, idealSquare, integralModel and normSquare. The field consumer is ArithmeticFactors → VanDerBlij → FieldGoal.
+
+**Open Gap** — The arithmetic decomposition with splitting character and the unimodular signature law remain open. A balanced β is separate.
+
+**Scope / Witness** — Dyadic corrections can cancel globally without vanishing locally. Modulo four alone is insufficient.
+
+**Next Target** — Construct the actual factorization at two and the mod-eight signature input independently.
+
+**Provenance / Audit** — `20261220/lean_r09_t80_coord_replay/R09Trace80Apply.lean @ Tier-2 archive 20261220 · SHA-256 be62cb89370523a6a04a4bb7e79ff61a84541fd079cefeced7b243745909c310` · Astra, Carbon · Tier-2 archive 20261220 · Rule 11 · 17 pins, stdout, 3/3 alignment, driver, Freeze, core, Apply, Audit · f3505ab5ee9f03367fb3162e78ff2513df633cdcbc2e4893d794004e75ebd3d2 · 94897f99c1a6fabb37b8e99d0ccb00befd1a482592e575109f00324c18b28790 · 8d2cb0fcefe0a44d3893bd12ddd7ea294c5545d1d2d0c11c404a32a160466244 · e6c5bbe988dab9a7b66d444c44905cf1e850bdac6891ef050d72e74e450c4a88 · 55c6e1f70bdea751dedc03a60ae47543a3028cd80613a9ab66335b3413b7e3b4 · a648f52803d22efca4d64812de115db2d46fdc67c9346acc87f4d16679aedf07 · be62cb89370523a6a04a4bb7e79ff61a84541fd079cefeced7b243745909c310 · 007cff351d53e3ed495606b199534fd1fed32e626524358c80805d22756a33de · attacks/wave-20/ACTIVE_ERRATA.md#L1575
+
 ### cross-wall · Shared structures
 
 #### CLM-X-001 · C1 · Klein–Kummer orientation class
@@ -2253,6 +2344,102 @@ $$
 
 **Provenance / Audit** — `20261220/lean_r09_t76_coord_replay/replay.stdout @ Tier-2 archive 20261220 · coordinator receipt SHA-256 9279474406bdef4be55a7e2e004213bba4b4462d1d210bb479551111a9d7dabf` · Astra, Carbon · Tier-2 archive 20261220 · replay only · 02a53143e11fec9dab42f8c3d31291be55f96c46fae91c5cc3d9a9aa751b5b05 · 9279474406bdef4be55a7e2e004213bba4b4462d1d210bb479551111a9d7dabf · c6cbf9608ba154b8c6eefb5f4ef7d47dfeafd0df0ebf36252102f7054c86613c · attacks/wave-20/ACTIVE_ERRATA.md#L1521
 
+#### CLM-W24-E5R22AUDIT-001 · e5r22 disposition and release boundary
+
+`[implication | independent_audit | finite_test]` · `qualified` · r1 · 09
+
+**Hypotheses** — The 39 decisions concern only the signed local and marked character statements, finite observations and identified stronger readings.
+
+**Statement** — E1528 records 24 PASS_2FAM_SCOPE, 13 QUALIFIED, 2 REFUTED and zero P0-KILL. The local twisting algebra must be defined over the completion.
+
+**Open Gap** — The two-family readings are scoped. Attribution was visible in the source. S5 HOLD under E1248/E1511 pending fresh third-family review.
+
+**Scope / Witness** — N2 omits cyclic fields. Q1 fails on equal ordinary groups. Q2 needs the arithmetic pullback.
+
+**Next Target** — Obtain an independent anonymized ruling on the exact repaired propositions.
+
+**Provenance / Audit** — `20261220/e5r22_audit_astra/astra63_e5r22_hostile_audit.md @ Tier-2 archive 20261220 · SHA-256 1072f353704048c74cd9193b45f543c9a894ea6a91533f04c193870718d14e9d` · Fable, Astra · Tier-2 archive 20261220 · E1528 · 39-item table L13–55 · fcbde765d7762b94590640211bd9e20394d922bb238a2dfc0914712870679bd3 · 1072f353704048c74cd9193b45f543c9a894ea6a91533f04c193870718d14e9d · 4f1f6b504847486b086daa0a521d6db7a18fd378c59b07219ef5282d7ab1cf5e · attacks/wave-20/ACTIVE_ERRATA.md#L1528
+
+#### CLM-W24-E5R22SAMPLE-001 · Finite marked-character comparison
+
+`[implication | independent_audit | finite_test]` · `verified_2fam` · r1 · 09
+
+**Hypotheses** — Use the specified 1227-field sample, retaining cyclic multiplicity and separate additional tests.
+
+**Statement** — There are 4617 unordered pairs of distinct nonidentity characters and 3889 marked quartics, giving 3845 isomorphism classes. Original local tallies aggregate above rational primes.
+
+**Open Gap** — Rerun stream agreement does not establish historical chronology. S5 HOLD under E1248/E1511 pending fresh third-family review.
+
+**Scope / Witness** — Not a population law. The 216 quotient tests use nonidentity cosets only. The main and extra cohorts are separate.
+
+**Next Target** — Separate per-place checks from prime totals.
+
+**Provenance / Audit** — `20261220/e5r22_sealed/fable52_w24_track2_e5r22.md @ Tier-2 archive 20261220 · SHA-256 fcbde765d7762b94590640211bd9e20394d922bb238a2dfc0914712870679bd3` · Fable, Astra · Tier-2 archive 20261220 · N1,N3,N5,N6,N8,E · N4,N7 limits · J107–199 · fcbde765d7762b94590640211bd9e20394d922bb238a2dfc0914712870679bd3 · 1072f353704048c74cd9193b45f543c9a894ea6a91533f04c193870718d14e9d · 4f1f6b504847486b086daa0a521d6db7a18fd378c59b07219ef5282d7ab1cf5e · attacks/wave-20/ACTIVE_ERRATA.md#L1562
+
+#### CLM-W24-E5R23AUDIT-001 · e5r23 scope and restrictions
+
+`[implication | independent_audit | finite_test]` · `qualified` · r1 · 09
+
+**Hypotheses** — The signed 38 decisions concern the norm formula, symmetry, twisting and finite comparisons.
+
+**Statement** — E1547 records 28 PASS_2FAM_SCOPE, 7 QUALIFIED, 3 REFUTED and zero P0-KILL. Preserve the eight-point algebra and the square-class hypotheses.
+
+**Open Gap** — Qualified findings 09,16,22–24,35,36 retain the ambiguity quotient, arithmetic pullback, marking and evidence limits. S5 HOLD E1248/E1511. No BUILD-ON or unlock pending fresh third-family review.
+
+**Scope / Witness** — 02 concerns dimension. 30 and 31 concern norm-negative units, leaving the rank-two pattern open.
+
+**Next Target** — Adjudicate the signed propositions and tests separately.
+
+**Provenance / Audit** — `20261220/e5r23_audit_astra/astra63_e5r23_hostile_audit.md @ Tier-2 archive 20261220 · SHA-256 33a808003e56e1599e8dbeaae1a321a04364d43b683cd86bcd63c9f4b25912df` · Fable, Astra · Tier-2 archive 20261220 · E1547 · 01–38 · manuscript, inventory, hostile reading, inventory · 4f0f3c2bf728220e420bdc8889654b71007889c7805d00f866efeb8c4fadf593 · f79b8c52c1392c3c6b6d4cc956b59e65b648f542472967366ab213d4742d595e · 33a808003e56e1599e8dbeaae1a321a04364d43b683cd86bcd63c9f4b25912df · cb938f8238d4bb72d5ec272a29c35eca6937600afb6a526d7532a7d34dba5f67 · attacks/wave-20/ACTIVE_ERRATA.md#L1547
+
+#### CLM-W24-E5R23DATA-001 · e5r23 finite twisting checks
+
+`[implication | independent_audit | finite_test]` · `verified_2fam` · r1 · 09
+
+**Hypotheses** — The comparisons use the documented ordinary and finite-unramified cohorts, support and mask conventions.
+
+**Statement** — 28481 Λ values agree, with 28238 main and 243 additional entries. Among 985 marked quartics there are 229 radical marks and 199 negative-norm units counted by mark. The rank-two pattern passes 66/66 in sample.
+
+**Open Gap** — Sample frequencies supply no general unit theorem. S5 HOLD E1248/E1511. No BUILD-ON or unlock pending fresh third-family review.
+
+**Scope / Witness** — The extra rank-three quartic driver covers six of seven classes. Basis completeness and exhaustive absence need their own certificates.
+
+**Next Target** — Separate search success, affirmative twist certificates and completeness.
+
+**Provenance / Audit** — `20261220/e5r23_sealed/fable52_w24_track2_e5r23.md @ Tier-2 archive 20261220 · SHA-256 4f0f3c2bf728220e420bdc8889654b71007889c7805d00f866efeb8c4fadf593` · Fable, Astra · Tier-2 archive 20261220 · E1547 · 25–29,32–38, M239–358 · manuscript, inventory, hostile reading, inventory · 4f0f3c2bf728220e420bdc8889654b71007889c7805d00f866efeb8c4fadf593 · f79b8c52c1392c3c6b6d4cc956b59e65b648f542472967366ab213d4742d595e · 33a808003e56e1599e8dbeaae1a321a04364d43b683cd86bcd63c9f4b25912df · cb938f8238d4bb72d5ec272a29c35eca6937600afb6a526d7532a7d34dba5f67 · attacks/wave-20/ACTIVE_ERRATA.md#L1587
+
+#### CLM-W24-E5R24AUDIT-001 · e5r24 scope and restrictions
+
+`[implication | independent_audit | finite_test]` · `qualified` · r1 · 09
+
+**Hypotheses** — The signed 32 findings distinguish ordinary and narrow towers, field counts, and empirical checks.
+
+**Statement** — E1572 records 22 PASS_2FAM_SCOPE, 5 QUALIFIED, 5 REFUTED and zero P0-KILL.
+
+**Open Gap** — M09, M12, M14, E07 and H01 retain the projection, imported comparisons, procedural limits and exploratory status. S5 HOLD E1248/E1511. No BUILD-ON or unlock pending fresh third-family review.
+
+**Scope / Witness** — X01–X05 concern full versus projected fields, square b, closure, certification and the use of sums.
+
+**Next Target** — Adjudicate the ordinary and real-restricted constructions independently.
+
+**Provenance / Audit** — `20261220/e5r24_audit_astra/astra63_e5r24_hostile_audit.md @ Tier-2 archive 20261220 · SHA-256 70fe04c1e47065be2e2df98abf9bba4a54b9da40d99cc49032a98130f508327d` · Fable, Astra · Tier-2 archive 20261220 · E1572 · M01–X05 · manuscript, inventory, hostile reading, inventory · 8d3d5913dfb23e5bee1e8c9039b7e0bbf5c97b699fd80cb7e945238abc40162f · fcb49d3d4a5cc38be592cd2a098bf653e730d7e936362f96ccbf49a968a2db95 · 70fe04c1e47065be2e2df98abf9bba4a54b9da40d99cc49032a98130f508327d · 568eaf23c36e7b85a8031cbfa1717f13a75ae1d37dbf8046824fa47b09cb66b7 · attacks/wave-20/ACTIVE_ERRATA.md#L1572
+
+#### CLM-W24-E5R24DATA-001 · e5r24 finite rank and order comparisons
+
+`[implication | independent_audit | finite_test]` · `verified_2fam` · r1 · 09
+
+**Hypotheses** — Compare the retained rows with the separately filled omissions. Keep rank agreement distinct from full invariant factors.
+
+**Statement** — 13214 rank comparisons comprise 7305 ordinary and 5909 narrow. The 3790 actions include 2129 ordinary and 1661 narrow.
+
+**Open Gap** — No uniform estimate or certification of every top field follows. S5 HOLD E1248/E1511. No BUILD-ON or unlock pending fresh third-family review.
+
+**Scope / Witness** — Some direct class-group assertions remain conditional. A common invertible recoding can preserve ranks while changing the functional.
+
+**Next Target** — Preserve solver failures and conditional numerical cases.
+
+**Provenance / Audit** — `20261220/e5r24_sealed/fable52_w24_track2_e5r24.md @ Tier-2 archive 20261220 · SHA-256 8d3d5913dfb23e5bee1e8c9039b7e0bbf5c97b699fd80cb7e945238abc40162f` · Fable, Astra · Tier-2 archive 20261220 · E1572 · E01–07, M247–344 · manuscript, inventory, hostile reading, inventory · 8d3d5913dfb23e5bee1e8c9039b7e0bbf5c97b699fd80cb7e945238abc40162f · fcb49d3d4a5cc38be592cd2a098bf653e730d7e936362f96ccbf49a968a2db95 · 70fe04c1e47065be2e2df98abf9bba4a54b9da40d99cc49032a98130f508327d · 568eaf23c36e7b85a8031cbfa1717f13a75ae1d37dbf8046824fa47b09cb66b7 · attacks/wave-20/ACTIVE_ERRATA.md#L1598
+
 ### O · Other archive targets
 
 #### CLM-B2-025 · Serre uniformity · residual polarized count
@@ -2527,6 +2714,38 @@ $$
 
 **Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L1090-L1091 @ 471a23aa15c934e62715b5b470f3c16059a8e7f9` · Astra, Fable · Pinned predecessor span. Current evidence · R27Surface59.lean 88758d121b0f8c1d28e19c75993477f67be9bde4b698fe02dc325649a088bad5 · R27Pencil59.lean 150ed0c5245bd12156cdc85d1d57d074a34cd527173d7a3e71a72e70bfe6f9c0 · R27Faces59.lean f68dcaee9325910c895ac8f97810cb794201a1cbb35a33b58157891a7d895703 · Faces59Proof.md 421b61ea3466786ee04ff56e6fbb2adeba51a366164b6807af7ba5b7a540984b · Coordinator replay 58744eb43ba359740c4c0b7d75bfcab43a073f1c58e5c7ac3a63147724a45af8 · Opus QUALIFIED 51980a0b88f02ce6ee54ff32f2ed5591720b6c90698c7aec37dd69b6404a5a68 · Fable lineage for specification only. Execution applies only to these modules. · attacks/wave-20/ACTIVE_ERRATA.md#L1114
 
+#### CLM-W24-T82REPLAY-001 · R09T80 coordinator replay receipt
+
+`[implication | independent_audit | finite_test]` · `qualified` · r2 · 09
+
+**Hypotheses** — R09T80 contains three isolated components over Mathlib.
+
+**Statement** — 12/12 strict modules, 6/6 fresh leaves, 987 declarations (340+227+420), zero legacy and unexpected axioms. Independent specification alignment passed 3/3, GAP LABELS NONE.
+
+**Open Gap** — Number-field consumers retain the predicates on their component cards.
+
+**Scope / Witness** — Acceptance attaches only to the three unchanged components. This receipt carries no fourth formal result.
+
+**Next Target** — Check any changed closure and specification afresh.
+
+**Provenance / Audit** — `20261220/lean_r09_t80_coord_replay/replay.stdout @ Tier-2 archive 20261220 · SHA-256 94897f99c1a6fabb37b8e99d0ccb00befd1a482592e575109f00324c18b28790` · Astra, Carbon · Tier-2 archive 20261220 · mechanical and independent receipts · 94897f99c1a6fabb37b8e99d0ccb00befd1a482592e575109f00324c18b28790 · f3505ab5ee9f03367fb3162e78ff2513df633cdcbc2e4893d794004e75ebd3d2 · 8d2cb0fcefe0a44d3893bd12ddd7ea294c5545d1d2d0c11c404a32a160466244 · attacks/wave-20/ACTIVE_ERRATA.md#L1576
+
+#### CLM-W24-T82INDEX-001 · D1 Skolem nonpositive-index reduction
+
+`[implication | unchecked | finite_test]` · `qualified` · r2 · 31
+
+**Hypotheses** — [EXTERNAL-HYP] E1571 concerns the external order-six b=1 example with α=1/4+arctan(1/7)/π.
+
+**Statement** — [unchecked] D1 reconstructs n=m qⱼ after reduction. The external inference m=1 fails first at 2q₄₉₇ with a₄₉₈=353 and gcd two. First negative q₁₄₉ survives. Below q₄₉₉ the negative indices are q₁₄₉, q₂₆₁, q₂₆₅, q₄₉₇ and 2q₄₉₇.
+
+**Open Gap** — No SI kill. Zero lineage credit. Independent review and any certificate route remain pending.
+
+**Scope / Witness** — REFUTED applies only to external D1-GCD. The b=1 and b=24 examples miss the tame guard. Strict diagonal comparison survives at positive indices.
+
+**Next Target** — Test the gcd and eventual threshold separately.
+
+**Provenance / Audit** — `20261220/t82_constructions/wl_d1/run.0001/report.md @ Tier-2 archive 20261220 · SHA-256 d8f85e55af5f4ed3c41ff90da0e582d87056db204545567c24cdb0f35e787bd6` · Tier-2 archive 20261220 · E1571 external-only, report, inventory, arithmetic, Rule 3 note · d8f85e55af5f4ed3c41ff90da0e582d87056db204545567c24cdb0f35e787bd6 · f453d9b37306e39f315a6374926a20372f444aa0d10ea07bd1666a50663baf1f · 4fa8330ba8a8344f760ebfdbddcac47ce817a4ed9317eaa1f920a9e9c191cd91 · af3fdc572f8e6b58bb0a8f23ed698765b48df68830f9748602d8374338d08f2f · attacks/wave-20/ACTIVE_ERRATA.md#L1581
+
 ### cross-wall · Shared structures
 
 #### CLM-W21-R2-002 · Warm R2 · Theorem D and joint law (6b qualified)
@@ -2737,6 +2956,166 @@ $$
 
 **Provenance / Audit** — `attacks/wave-24/repro/fields/cubic_ideals.md#L88-L105 @ 05bc9d3a1087c7f0f938cd72e7803e425c87d3b1` · Astra · fable52_w24_track2_dreaming_e5r14.md c69113a0ea8bb96b47a5a9461a74bab518974c02240b54c2167afdcb43fdcb83 · astra63_e5r14_hostile_audit.md 30e12aa23f4ae7752118fcbec909baffa4a6647e1907edd72117f5956b91ff9f · P0-KILL on the transfer only. Nine other literal refutations in E1186. · staged L88–105 file 6b49cf782abebea2cac4fe38d45d2664a826fb98d58bf98fea61dd3f0556bf02 span a52e794227cf114b7ed740216f5a8ae28aa9ff40850fde1875822d0ef538414a · Exact integer enumeration, check_cubic_examples.py SHA256 e3fdc600f8160ba30216857318a8e6c391c80cd3600365763d2894ae2359ab20 output c36d2f710ad75834b31af0c4d6df8c695bd705e609dd654f82ebccbdd6a99809. One refuting family. · attacks/wave-20/ACTIVE_ERRATA.md#L1185
 
+#### CLM-W24-E5R22CENSUS-001 · N2 omission in the totally real cubic count
+
+`[counterexample | refuted | instance]` · `refuted` · r1 · 09
+
+**Hypotheses** — Count all totally real cubic fields of ordinary 2-rank at least two and discriminant at most 600000.
+
+**Statement** — The proposed complete count 32 is false. Enumeration gives 32 noncyclic and 11 cyclic, hence 43. The cyclic example at 26569 alone defeats completeness of the noncyclic list.
+
+**Open Gap** — Enumeration completeness is relative to the specified field generator.
+
+**Scope / Witness** — The combined 1227-field sample already includes the eleven. The noncyclic count survives.
+
+**Next Target** — Retain the cyclic partition on every census comparison.
+
+**Provenance / Audit** — `20261220/e5r22_audit_astra/astra63_e5r22_hostile_audit.md @ Tier-2 archive 20261220 · SHA-256 1072f353704048c74cd9193b45f543c9a894ea6a91533f04c193870718d14e9d` · Astra · Tier-2 archive 20261220 · N2 · M335,428,462 · J216–219 · fcbde765d7762b94590640211bd9e20394d922bb238a2dfc0914712870679bd3 · 1072f353704048c74cd9193b45f543c9a894ea6a91533f04c193870718d14e9d · 4f1f6b504847486b086daa0a521d6db7a18fd378c59b07219ef5282d7ab1cf5e · attacks/wave-20/ACTIVE_ERRATA.md#L1560
+
+#### CLM-W24-E5R22ABSTRACT-001 · Q1 abstract group and signature are insufficient
+
+`[counterexample | refuted | instance]` · `refuted` · r1 · 09
+
+**Hypotheses** — Compare cyclic totally real cubics with Cl=C₂×C₂. Use ordinary Kummer representatives.
+
+**Statement** — At discriminants 26569 and 76729 the alternating ranks are respectively 2 and 0, so abstract group and signature alone cannot determine S.
+
+**Open Gap** — A bare abstract group omits the square-root ideal map.
+
+**Scope / Witness** — Both fields are cyclic. The formula using the actual arithmetic pairing survives.
+
+**Next Target** — Check both fields with exact class certification.
+
+**Provenance / Audit** — `20261220/e5r22_audit_astra/astra63_e5r22_hostile_audit.md @ Tier-2 archive 20261220 · SHA-256 1072f353704048c74cd9193b45f543c9a894ea6a91533f04c193870718d14e9d` · Astra · Tier-2 archive 20261220 · Q1 · M15,23,28,41,471 · J220–221 · fcbde765d7762b94590640211bd9e20394d922bb238a2dfc0914712870679bd3 · 1072f353704048c74cd9193b45f543c9a894ea6a91533f04c193870718d14e9d · 4f1f6b504847486b086daa0a521d6db7a18fd378c59b07219ef5282d7ab1cf5e · attacks/wave-20/ACTIVE_ERRATA.md#L1561
+
+#### CLM-W24-E5R23TENSOR-001 · Literal single tensor in the dependent case
+
+`[counterexample | refuted | instance]` · `refuted` · r1 · 09
+
+**Hypotheses** — F=ℚ(√−195), a=b=5, ξ=5+2√5 and t=1.
+
+**Statement** — The asserted single field tensor has dimension four but the étale algebra has dimension eight.
+
+**Open Gap** — Preserve the exact failed reading.
+
+**Scope / Witness** — Use 8/[D:F] copies of the field tensor. The unramifiedness test survives.
+
+**Next Target** — Use the stated replacement only.
+
+**Provenance / Audit** — `20261220/e5r23_audit_astra/astra63_e5r23_hostile_audit.md @ Tier-2 archive 20261220 · SHA-256 33a808003e56e1599e8dbeaae1a321a04364d43b683cd86bcd63c9f4b25912df` · Astra · Tier-2 archive 20261220 · E1547 · 02, M48 · manuscript, inventory, hostile reading, inventory · 4f0f3c2bf728220e420bdc8889654b71007889c7805d00f866efeb8c4fadf593 · f79b8c52c1392c3c6b6d4cc956b59e65b648f542472967366ab213d4742d595e · 33a808003e56e1599e8dbeaae1a321a04364d43b683cd86bcd63c9f4b25912df · cb938f8238d4bb72d5ec272a29c35eca6937600afb6a526d7532a7d34dba5f67 · attacks/wave-20/ACTIVE_ERRATA.md#L1588
+
+#### CLM-W24-E5R23UNIT-001 · Q alone on radical marks
+
+`[counterexample | refuted | instance]` · `refuted` · r1 · 09
+
+**Hypotheses** — Use the two radical marks 4 and 7 on the cubic of discriminant −17231.
+
+**Statement** — Both have Q=−1. Only the first marked quartic has a norm −1 unit.
+
+**Open Gap** — Preserve the exact failed reading.
+
+**Scope / Witness** — This defeats determination by Q even over one base. It leaves the implication from a negative unit to radical membership intact.
+
+**Next Target** — Use the stated replacement only.
+
+**Provenance / Audit** — `20261220/e5r23_audit_astra/astra63_e5r23_hostile_audit.md @ Tier-2 archive 20261220 · SHA-256 33a808003e56e1599e8dbeaae1a321a04364d43b683cd86bcd63c9f4b25912df` · Fable, Astra · Tier-2 archive 20261220 · E1547 · 30, M298 · manuscript, inventory, hostile reading, inventory · 4f0f3c2bf728220e420bdc8889654b71007889c7805d00f866efeb8c4fadf593 · f79b8c52c1392c3c6b6d4cc956b59e65b648f542472967366ab213d4742d595e · 33a808003e56e1599e8dbeaae1a321a04364d43b683cd86bcd63c9f4b25912df · cb938f8238d4bb72d5ec272a29c35eca6937600afb6a526d7532a7d34dba5f67 · attacks/wave-20/ACTIVE_ERRATA.md#L1589
+
+#### CLM-W24-E5R23ROW-001 · Rank-three unit-row implication
+
+`[counterexample | refuted | instance]` · `refuted` · r1 · 09
+
+**Hypotheses** — Take a radical mark whose row on unit forms is nonzero, in cubic ordinary rank three.
+
+**Statement** — Four of 33 lack a norm −1 unit, at −1333643, −1530104, −1592155 and −1762103.
+
+**Open Gap** — Preserve the exact failed reading.
+
+**Scope / Witness** — The rank-two observation remains a finite 66/66 only.
+
+**Next Target** — Use the stated replacement only.
+
+**Provenance / Audit** — `20261220/e5r23_audit_astra/astra63_e5r23_hostile_audit.md @ Tier-2 archive 20261220 · SHA-256 33a808003e56e1599e8dbeaae1a321a04364d43b683cd86bcd63c9f4b25912df` · Fable, Astra · Tier-2 archive 20261220 · E1547 · 31, M299 · manuscript, inventory, hostile reading, inventory · 4f0f3c2bf728220e420bdc8889654b71007889c7805d00f866efeb8c4fadf593 · f79b8c52c1392c3c6b6d4cc956b59e65b648f542472967366ab213d4742d595e · 33a808003e56e1599e8dbeaae1a321a04364d43b683cd86bcd63c9f4b25912df · cb938f8238d4bb72d5ec272a29c35eca6937600afb6a526d7532a7d34dba5f67 · attacks/wave-20/ACTIVE_ERRATA.md#L1590
+
+#### CLM-W24-E5R24FULL-001 · Same field for full lifts
+
+`[counterexample | refuted | instance]` · `refuted` · r1 · 09
+
+**Hypotheses** — Use F=ℚ(√−165), rank three, labels 6 and 14, twist 1 outside their plane.
+
+**Statement** — The full kernels coincide under a central shear. The projected degree-eight fields differ.
+
+**Open Gap** — Preserve the exact failed reading.
+
+**Scope / Witness** — The iff modulo the span belongs to projected lifts only.
+
+**Next Target** — Use the stated replacement only.
+
+**Provenance / Audit** — `20261220/e5r24_audit_astra/astra63_e5r24_hostile_audit.md @ Tier-2 archive 20261220 · SHA-256 70fe04c1e47065be2e2df98abf9bba4a54b9da40d99cc49032a98130f508327d` · Astra · Tier-2 archive 20261220 · E1572 · X01, M155–167 · manuscript, inventory, hostile reading, inventory · 8d3d5913dfb23e5bee1e8c9039b7e0bbf5c97b699fd80cb7e945238abc40162f · fcb49d3d4a5cc38be592cd2a098bf653e730d7e936362f96ccbf49a968a2db95 · 70fe04c1e47065be2e2df98abf9bba4a54b9da40d99cc49032a98130f508327d · 568eaf23c36e7b85a8031cbfa1717f13a75ae1d37dbf8046824fa47b09cb66b7 · attacks/wave-20/ACTIVE_ERRATA.md#L1599
+
+#### CLM-W24-E5R24SQUARE-001 · Narrow square-column endpoint
+
+`[counterexample | refuted | instance]` · `refuted` · r1 · 09
+
+**Hypotheses** — Take F=ℚ(√15), r⁺=2 and b=1.
+
+**Statement** — The unrestricted expression gives 3 while the unchanged field has narrow rank 2.
+
+**Open Gap** — Preserve the exact failed reading.
+
+**Scope / Witness** — Require nonsquare b as in the theorem.
+
+**Next Target** — Use the stated replacement only.
+
+**Provenance / Audit** — `20261220/e5r24_audit_astra/astra63_e5r24_hostile_audit.md @ Tier-2 archive 20261220 · SHA-256 70fe04c1e47065be2e2df98abf9bba4a54b9da40d99cc49032a98130f508327d` · Astra · Tier-2 archive 20261220 · E1572 · X02, M22,348 · manuscript, inventory, hostile reading, inventory · 8d3d5913dfb23e5bee1e8c9039b7e0bbf5c97b699fd80cb7e945238abc40162f · fcb49d3d4a5cc38be592cd2a098bf653e730d7e936362f96ccbf49a968a2db95 · 70fe04c1e47065be2e2df98abf9bba4a54b9da40d99cc49032a98130f508327d · 568eaf23c36e7b85a8031cbfa1717f13a75ae1d37dbf8046824fa47b09cb66b7 · attacks/wave-20/ACTIVE_ERRATA.md#L1600
+
+#### CLM-W24-E5R24SIZE-001 · Power-of-two size as a closure test
+
+`[counterexample | refuted | instance]` · `refuted` · r1 · 09
+
+**Hypotheses** — Use the four binary labels 0,1,2,4.
+
+**Statement** — The set omits 1 XOR 2 despite size four. Even the expected image rank can agree.
+
+**Open Gap** — Preserve the exact failed reading.
+
+**Scope / Witness** — Test actual addition. Later closure checks are separate evidence.
+
+**Next Target** — Use the stated replacement only.
+
+**Provenance / Audit** — `20261220/e5r24_audit_astra/astra63_e5r24_hostile_audit.md @ Tier-2 archive 20261220 · SHA-256 70fe04c1e47065be2e2df98abf9bba4a54b9da40d99cc49032a98130f508327d` · Astra · Tier-2 archive 20261220 · E1572 · X03, M249,270,290 · manuscript, inventory, hostile reading, inventory · 8d3d5913dfb23e5bee1e8c9039b7e0bbf5c97b699fd80cb7e945238abc40162f · fcb49d3d4a5cc38be592cd2a098bf653e730d7e936362f96ccbf49a968a2db95 · 70fe04c1e47065be2e2df98abf9bba4a54b9da40d99cc49032a98130f508327d · 568eaf23c36e7b85a8031cbfa1717f13a75ae1d37dbf8046824fa47b09cb66b7 · attacks/wave-20/ACTIVE_ERRATA.md#L1601
+
+#### CLM-W24-E5R24CERT-001 · Blanket original class-group certification
+
+`[counterexample | refuted | instance]` · `refuted` · r1 · 09
+
+**Hypotheses** — The original comparison table has 7304 complete ordinary rows.
+
+**Statement** — There were 9435 successes in 9436 certification calls. The remaining identity is unknown within the affected rank-three cubic family.
+
+**Open Gap** — Preserve the exact failed reading.
+
+**Scope / Witness** — A later timeout cannot identify the original failure. Completed numerical comparisons remain distinct.
+
+**Next Target** — Use the stated replacement only.
+
+**Provenance / Audit** — `20261220/e5r24_audit_astra/astra63_e5r24_hostile_audit.md @ Tier-2 archive 20261220 · SHA-256 70fe04c1e47065be2e2df98abf9bba4a54b9da40d99cc49032a98130f508327d` · Astra · Tier-2 archive 20261220 · E1572 · X04, M23,272,495 · manuscript, inventory, hostile reading, inventory · 8d3d5913dfb23e5bee1e8c9039b7e0bbf5c97b699fd80cb7e945238abc40162f · fcb49d3d4a5cc38be592cd2a098bf653e730d7e936362f96ccbf49a968a2db95 · 70fe04c1e47065be2e2df98abf9bba4a54b9da40d99cc49032a98130f508327d · 568eaf23c36e7b85a8031cbfa1717f13a75ae1d37dbf8046824fa47b09cb66b7 · attacks/wave-20/ACTIVE_ERRATA.md#L1602
+
+#### CLM-W24-E5R24FIRST-001 · First use of non-product sums
+
+`[counterexample | refuted | instance]` · `refuted` · r1 · 09
+
+**Hypotheses** — Consider the order formula and central relations over ℚ(√−30).
+
+**Statement** — The full kernel is already needed for Corollary 3.1 before quaternion counting.
+
+**Open Gap** — Preserve the exact failed reading.
+
+**Scope / Witness** — Among the three extension-count criteria only the quaternion criterion needs a non-product.
+
+**Next Target** — Use the stated replacement only.
+
+**Provenance / Audit** — `20261220/e5r24_audit_astra/astra63_e5r24_hostile_audit.md @ Tier-2 archive 20261220 · SHA-256 70fe04c1e47065be2e2df98abf9bba4a54b9da40d99cc49032a98130f508327d` · Astra · Tier-2 archive 20261220 · E1572 · X05, M169 · manuscript, inventory, hostile reading, inventory · 8d3d5913dfb23e5bee1e8c9039b7e0bbf5c97b699fd80cb7e945238abc40162f · fcb49d3d4a5cc38be592cd2a098bf653e730d7e936362f96ccbf49a968a2db95 · 70fe04c1e47065be2e2df98abf9bba4a54b9da40d99cc49032a98130f508327d · 568eaf23c36e7b85a8031cbfa1717f13a75ae1d37dbf8046824fa47b09cb66b7 · attacks/wave-20/ACTIVE_ERRATA.md#L1603
+
 ### O · Other archive targets
 
 #### CLM-W22-P6-018 · R6d · H1 without its cutoff
@@ -2803,7 +3182,7 @@ completion_record:
   audit_needed: "Compare formulae and scope against pinned proofs and active errata."
   next_attack: "Test the signed Toeplitz upper estimate on the matched packets."
   deliverables_sha256:
-    report: "attacks/wave-20/claims.jsonl df76470faa823d9c79b9b421c9fa31e31d20733aea6308eaaa7b53ef83dccace"
+    report: "attacks/wave-20/claims.jsonl ad60cdfeaabf3494ed38f8587422537dbc8a9632ae188595a9b14dcecb42e3e4"
     verifier: "tools/claims.py 8024813b61df817bbc5eee2ffbde31093027d9db0954f0a5fa62bf777cfd6b30"
-    inbox: "attacks/wave-20/ACTIVE_ERRATA.md 8d7a0f188e52be0840887fe3f53b3e2b48ced8bb0b33a9967cace03247989f57"
+    inbox: "attacks/wave-20/ACTIVE_ERRATA.md 4ba05544aed18dadf3b9fd8d4d6f05de480592ea7443ac0c5aa28cbaea5e8cf0"
 ```
