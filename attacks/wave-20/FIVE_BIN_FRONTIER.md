@@ -11,7 +11,7 @@ Archive SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a
 
 ## 41-Row Scoreboard
 
-131 executive cards of 1328 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
+144 executive cards of 1338 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
 
 Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FULL.md#row-02) [03](FIVE_BIN_FRONTIER_FULL.md#row-03) [04](FIVE_BIN_FRONTIER_FULL.md#row-04) [05](FIVE_BIN_FRONTIER_FULL.md#row-05) [06](FIVE_BIN_FRONTIER_FULL.md#row-06) [07](FIVE_BIN_FRONTIER_FULL.md#row-07) [08](FIVE_BIN_FRONTIER_FULL.md#row-08) [09](FIVE_BIN_FRONTIER_FULL.md#row-09) [10](FIVE_BIN_FRONTIER_FULL.md#row-10) [11](FIVE_BIN_FRONTIER_FULL.md#row-11) [12](FIVE_BIN_FRONTIER_FULL.md#row-12) [13](FIVE_BIN_FRONTIER_FULL.md#row-13) [14](FIVE_BIN_FRONTIER_FULL.md#row-14) [15](FIVE_BIN_FRONTIER_FULL.md#row-15) [16](FIVE_BIN_FRONTIER_FULL.md#row-16) [17](FIVE_BIN_FRONTIER_FULL.md#row-17) [18](FIVE_BIN_FRONTIER_FULL.md#row-18) [19](FIVE_BIN_FRONTIER_FULL.md#row-19) [20](FIVE_BIN_FRONTIER_FULL.md#row-20) [21](FIVE_BIN_FRONTIER_FULL.md#row-21) [22](FIVE_BIN_FRONTIER_FULL.md#row-22) [23](FIVE_BIN_FRONTIER_FULL.md#row-23) [24](FIVE_BIN_FRONTIER_FULL.md#row-24) [25](FIVE_BIN_FRONTIER_FULL.md#row-25) [26](FIVE_BIN_FRONTIER_FULL.md#row-26) [27](FIVE_BIN_FRONTIER_FULL.md#row-27) [28](FIVE_BIN_FRONTIER_FULL.md#row-28) [29](FIVE_BIN_FRONTIER_FULL.md#row-29) [30](FIVE_BIN_FRONTIER_FULL.md#row-30) [31](FIVE_BIN_FRONTIER_FULL.md#row-31) [32](FIVE_BIN_FRONTIER_FULL.md#row-32) [33](FIVE_BIN_FRONTIER_FULL.md#row-33) [34](FIVE_BIN_FRONTIER_FULL.md#row-34) [35](FIVE_BIN_FRONTIER_FULL.md#row-35) [36](FIVE_BIN_FRONTIER_FULL.md#row-36) [37](FIVE_BIN_FRONTIER_FULL.md#row-37) [38](FIVE_BIN_FRONTIER_FULL.md#row-38) [39](FIVE_BIN_FRONTIER_FULL.md#row-39) [40](FIVE_BIN_FRONTIER_FULL.md#row-40) [41](FIVE_BIN_FRONTIER_FULL.md#row-41)
 
@@ -362,10 +362,10 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-E5R19G4-001 | verified_2fam | decided_by: Partner-Astra@turn74 · E1372 · distinct two-family result, no E1248 unlock |
 | CLM-W24-T74COVER-001 | verified_kernel | decided_by: Partner-Astra@turn75 · E1384 · Rule 11 on the frozen finite or analytic theorem alone |
 | CLM-W24-T74STRIP-001 | verified_kernel | decided_by: Partner-Astra@turn75 · E1385 · Rule 11 on the frozen finite or analytic theorem alone |
-| CLM-W24-T74FRAMES-001 | verified_kernel | decided_by: Partner-Astra@turn76 · E1425 · accepted component only |
-| CLM-W24-T74SUPPLY-001 | verified_kernel | decided_by: Partner-Astra@turn76 · E1426 · accepted component only |
-| CLM-W24-T74ROOTS-001 | verified_kernel | decided_by: Partner-Astra@turn76 · E1427 · accepted component only |
-| CLM-W24-T74CHILDREN-001 | verified_kernel | decided_by: Partner-Astra@turn76 · E1428 · accepted component only |
+| CLM-W24-T74FRAMES-001 | verified_kernel | decided_by: Partner-Astra@turn81 · preserve the named T72 interface and point to the accepted T76 reduction. No change to proof, guards or dependencies. |
+| CLM-W24-T74SUPPLY-001 | verified_kernel | decided_by: Partner-Astra@turn81 · preserve the named T72 interface and point to the accepted T76 reduction. No change to proof, guards or dependencies. |
+| CLM-W24-T74ROOTS-001 | verified_kernel | decided_by: Partner-Astra@turn81 · preserve the named T72 interface and point to the accepted T76 reduction. No change to proof, guards or dependencies. |
+| CLM-W24-T74CHILDREN-001 | verified_kernel | decided_by: Partner-Astra@turn81 · preserve the named T72 interface and point to the accepted T76 reduction. No change to proof, guards or dependencies. |
 | CLM-W24-E5R20SPIN-001 | verified_3fam | decided_by: Partner-Astra@turn76 · E1410 · shared scope only |
 | CLM-W24-E5R20LOCAL-001 | verified_3fam | decided_by: Partner-Astra@turn76 · E1411 · shared scope only |
 | CLM-W24-E5R20TAME-001 | verified_3fam | decided_by: Partner-Astra@turn76 · E1412 · shared scope only |
@@ -377,9 +377,9 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-E5R20DYADIC-001 | refuted | decided_by: Partner-Astra@turn76 · E1418 · witness sustained |
 | CLM-W24-E5R20RESCALE-001 | verified_2fam | decided_by: Partner-Astra@turn76 · E1422 · separate §1.6 scope |
 | CLM-W24-E5R20PRIM-001 | verified_3fam | decided_by: Partner-Astra@turn77 · E1452 · third reading at the shared marked hypotheses |
-| CLM-W24-T75LOG-001 | verified_kernel | decided_by: Partner-Astra@turn77 · E1440 · Rule 11 at the frozen component |
-| CLM-W24-T75EXCLUDE-001 | verified_kernel | decided_by: Partner-Astra@turn77 · E1439 · Rule 11 at the frozen component |
-| CLM-W24-T75RIGID-001 | verified_kernel | decided_by: Partner-Astra@turn77 · E1438 · Rule 11 at the frozen component |
+| CLM-W24-T75LOG-001 | verified_kernel | decided_by: Partner-Astra@turn81 · E1533–1536 · downstream frontier only, T73 theorem and evidence unchanged. |
+| CLM-W24-T75EXCLUDE-001 | verified_kernel | decided_by: Partner-Astra@turn81 · E1533–1536 · downstream frontier only, T73 theorem and evidence unchanged. |
+| CLM-W24-T75RIGID-001 | verified_kernel | decided_by: Partner-Astra@turn81 · E1533–1536 · downstream frontier only, T73 theorem and evidence unchanged. |
 | CLM-W24-E5R20PROJECTIVE-001 | verified_2fam | decided_by: Partner-Astra@turn76 · E1419 · separate §1.6 scope |
 | CLM-W24-E5R20PARITY-001 | verified_3fam | decided_by: Partner-Astra@turn77 · E1451 · third reading at the shared marked hypotheses |
 | CLM-W24-E5R20MULT-001 | verified_2fam | decided_by: Partner-Astra@turn76 · E1421 · separate §1.6 scope |
@@ -408,12 +408,22 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-E5R21OCTIC-001 | refuted | decided_by: Partner-Astra@turn79 · E1508 · refuted · III.5 R5 |
 | CLM-W24-E5R21CERT-001 | refuted | decided_by: Partner-Astra@turn78 · E1476 · REFUTED |
 | CLM-W24-E5R21OVERLAP-001 | refuted | decided_by: Partner-Astra@turn78 · E1477 · REFUTED |
-| CLM-W24-T78PROJECTIVE-001 | qualified | decided_by: Partner-Astra@turn78 · E1484 · [unchecked] · single lineage |
-| CLM-W24-T78PARITY-001 | qualified | decided_by: Partner-Astra@turn78 · E1485 · [unchecked] · single lineage |
-| CLM-W24-T78SIGN-001 | qualified | decided_by: Partner-Astra@turn78 · E1486 · [unchecked] · single lineage |
-| CLM-W24-T78PIVOTS-001 | qualified | decided_by: Partner-Astra@turn78 · E1487 · [unchecked] · single lineage |
-| CLM-W24-T78ROOTS-001 | qualified | decided_by: Partner-Astra@turn78 · E1488 · [unchecked] · single lineage |
-| CLM-W24-T79APART-001 | qualified | decided_by: Partner-Astra@turn79 · E1509 · single-lineage partial [unchecked] |
+| CLM-W24-T78PROJECTIVE-001 | verified_kernel | decided_by: Partner-Astra@turn81 · E1529 · R09Projective76 · Rule 11 accepted at component scope only, no archive admission. |
+| CLM-W24-T78PARITY-001 | verified_kernel | decided_by: Partner-Astra@turn81 · E1530 · R09Parity76 · Rule 11 accepted at component scope only, no archive admission. |
+| CLM-W24-T78SIGN-001 | verified_kernel | decided_by: Partner-Astra@turn81 · E1531 · R09Sign76 · Rule 11 accepted at component scope only, no archive admission. |
+| CLM-W24-T78PIVOTS-001 | verified_kernel | decided_by: Partner-Astra@turn81 · E1537 · R31Pivots76 · Rule 11 accepted at component scope only, no archive admission. |
+| CLM-W24-T78ROOTS-001 | verified_kernel | decided_by: Partner-Astra@turn81 · E1538 · R31RootMoment76 · Rule 11 accepted at component scope only, no archive admission. |
+| CLM-W24-T79APART-001 | verified_kernel | decided_by: Partner-Astra@turn81 · E1539 · R31Apart76 · Rule 11 accepted at component scope only, no archive admission. |
+| CLM-W24-T80PRIMITIVE-001 | verified_kernel | decided_by: Partner-Astra@turn81 · E1532 · R09Primitive76 · Rule 11 accepted at component scope only, no archive admission. |
+| CLM-W24-T80REPLAY-001 | qualified | decided_by: Partner-Astra@turn81 · E1521 execution record only. See E1529–1532 for component acceptance. |
+| CLM-W24-T80CHILDREN-001 | verified_kernel | decided_by: Partner-Astra@turn81 · E1540 · R31Installed76 · Rule 11 accepted at component scope only, no archive admission. |
+| CLM-W24-T80FIBRE-001 | verified_kernel | decided_by: Partner-Astra@turn81 · E1533 · R27Fibre77 · Rule 11 accepted at component scope only, no archive admission. |
+| CLM-W24-T80JOIN-001 | verified_kernel | decided_by: Partner-Astra@turn81 · E1534 · R27Join77 · Rule 11 accepted at component scope only, no archive admission. |
+| CLM-W24-T80HEIGHT-001 | verified_kernel | decided_by: Partner-Astra@turn81 · E1535 · R27Height77 · Rule 11 accepted at component scope only, no archive admission. |
+| CLM-W24-T80LOSS-001 | verified_kernel | decided_by: Partner-Astra@turn81 · E1536 · R27Loss77 · Rule 11 accepted at component scope only, no archive admission. |
+| CLM-W24-T81GRID-001 | qualified | decided_by: Partner-Astra@turn81 · E1541 · single lineage, no Rule 11 credit. |
+| CLM-W24-T81QUOTIENT-001 | qualified | decided_by: Partner-Astra@turn81 · E1542 · single lineage, no Rule 11 credit. |
+| CLM-W24-T81SWAP-001 | qualified | decided_by: Partner-Astra@turn81 · E1543 · single lineage, no Rule 11 credit. |
 
 ## Bin 1 · LOAD-BEARING PROVED
 
@@ -1303,6 +1313,70 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Provenance / Audit** — `20261219/lean_r09_t74_coord_replay/R09Lattice74Apply.lean @ Tier-2 archive 20261219 · replay source SHA-256 7083482a4cab0d6861a9a7750fccd15011109270ecb72c546ed1dc2881893885` · Astra, Carbon · Tier-2 archive 20261219 · cb8b847887476b49c6f482557776f937d3e956411b257a145b6eee2f619fda5a · c1f6f135860162e102b262e800486efe925fc354d251da8161d2ea2055da96f2 · f0e11e3dc798ca350fa0193f28b10482b9f76bdae7e5e6303984c73eee0faf79 · 2b06c5765c514df1dbd6b7a84a62178658eb39f03acfee5475edfd94f15936d5 · 7083482a4cab0d6861a9a7750fccd15011109270ecb72c546ed1dc2881893885 · 27912616a19fb177b3cc54f6371b018df525d3b5cce1e186622bf504dfa7886b · report, inventory, Freeze, main, Apply and audit source. · Replay pins, stdout, axiom check, 20261220 alignment and accepted sources · 4029b96f1c5de5c9c20e51eb5d8a1db679b78852c468ba01eb8ab58206cb3189 · e1e13c780da56a12c3f9b77c955a7201025655b5dd7e8c7c7c8e699a02fb2282 · 9cde8ac593cc3aa8e73e11a3099e1470528504e9b2ed4c143da004b6286e7a2d · 74d5d323a8bf93f72cdd31b6e2ac58c84a326bfaf226735a2230181c4e9c9319 · f0e11e3dc798ca350fa0193f28b10482b9f76bdae7e5e6303984c73eee0faf79 · 2b06c5765c514df1dbd6b7a84a62178658eb39f03acfee5475edfd94f15936d5 · 7083482a4cab0d6861a9a7750fccd15011109270ecb72c546ed1dc2881893885 · 27912616a19fb177b3cc54f6371b018df525d3b5cce1e186622bf504dfa7886b · attacks/wave-20/ACTIVE_ERRATA.md#L1450
 
+#### CLM-W24-T78PROJECTIVE-001 · R09Projective76 projective recovery
+
+`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 09
+
+**Hypotheses** — Fix a characteristic-zero cubic Mark, normalized conic lifts and tensor data with the full matrix trace law. Ordinary uses one twist, a real embedding, positive faithful representatives and prime valuation fibres.
+
+**Statement** — R09.converse recovers both lifts from the same rational line for θ′=bθx², b∈ℚ×, x∈K×, up to the product sign. R09.separation and injectiveOrbits separate the distinct unordered labels of one roster.
+
+**Open Gap** — R09T76 does not instantiate the marked fields or construct a common roster.
+
+**Scope / Witness** — The assertion is projective. The lifts need not be integral. The tensor data and distinct labels are supplied.
+
+**Next Target** — Realize the full trace law on one marked cover.
+
+**Provenance / Audit** — `20261220/lean_r09_t76_coord_replay/R09Projective76Apply.lean @ Tier-2 archive 20261220 · replay source SHA-256 ec6bb68661559b241c2f2ce0a526a445fc3db17705b631fc9ce605729ead0536` · Astra, Carbon · Tier-2 archive 20261220 · previous E1484 report 9a6bc1622d1f323c6fdf272c43c326864699cb377a453b0752badb63766f6cd8 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply, Audit · 02a53143e11fec9dab42f8c3d31291be55f96c46fae91c5cc3d9a9aa751b5b05 · 9279474406bdef4be55a7e2e004213bba4b4462d1d210bb479551111a9d7dabf · 1dc39bec9f142edb7aa191aff7f743eec27a18f2864a06032da9238c41219498 · c6cbf9608ba154b8c6eefb5f4ef7d47dfeafd0df0ebf36252102f7054c86613c · 9c477cd3c36f8359a1ad6ca971622c413edad8db67db2c1f16676de3b4afb38f · c6f74fe7b06819a5ae671b076787b171c220c1aa7c50b95c7259cc0c7ca638aa · ec6bb68661559b241c2f2ce0a526a445fc3db17705b631fc9ce605729ead0536 · f4e4defe427ad0623276f42cef71f1abd9631c12159814e05e56d7476210c10b · attacks/wave-20/ACTIVE_ERRATA.md#L1529
+
+#### CLM-W24-T78PARITY-001 · R09Parity76 local parity and ideal square
+
+`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 09
+
+**Hypotheses** — R09T76 uses IntegralOn S D, the original prime labels and Presented at each p∈S, including an unramified base label with e=1 and δ=0. For the ideal result supply a rank-four Dedekind domain, ideal factorizations and absolute norm |Δ|².
+
+**Statement** — One positive squarefree m corrects parity simultaneously, including 2, 3 and index primes. R09Parity76.idealSquare and quarticRoot give (m)A=I² and absolute norm m²|Δ| for I.
+
+**Open Gap** — Concrete common local data and the sign interface remain open.
+
+**Scope / Witness** — Abstract labels alone do not provide coverage, the base label or the factorization in the actual quartic.
+
+**Next Target** — Transport the same correction to the localized roster.
+
+**Provenance / Audit** — `20261220/lean_r09_t76_coord_replay/R09Parity76Apply.lean @ Tier-2 archive 20261220 · replay source SHA-256 2e373f5d4b94d6fd7087e85c01c8663ea373274d811464fd7b786dd16b8a7545` · Astra, Carbon · Tier-2 archive 20261220 · previous E1485 report 3c328647d6a3deb66ba157eea8934e998abd529985e3640d08eb09222f56ff24 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply, Audit · 02a53143e11fec9dab42f8c3d31291be55f96c46fae91c5cc3d9a9aa751b5b05 · 9279474406bdef4be55a7e2e004213bba4b4462d1d210bb479551111a9d7dabf · 74eeb0d378ec7add4f19c832fe502b6f7d2c5f89dcbc3ec258f9093cffeb85d3 · c6cbf9608ba154b8c6eefb5f4ef7d47dfeafd0df0ebf36252102f7054c86613c · b000e2b293551ce410762a0ca31ab6a75916b43388347350ad13086096d501a7 · 40ed7d5632fb80f3f8c1a7ad36d3f800e5e34e47828032dec5d9c9d0daf4640f · 2e373f5d4b94d6fd7087e85c01c8663ea373274d811464fd7b786dd16b8a7545 · af004b6c08571aa31321f375a1eb00258a2d53ccca7a92515638d599ea334b63 · attacks/wave-20/ACTIVE_ERRATA.md#L1530
+
+#### CLM-W24-T78SIGN-001 · R09Sign76 localized comparison modulo signs
+
+`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 09
+
+**Hypotheses** — R09T76 uses a nontrivial ordinary mark, finite groups, exact divisor and unit Presentation, a common roster and corrected parity. The signed branch needs a real place, projective separation and positive multipliers.
+
+**Statement** — Sign76.fieldApplication at empty S yields h≤2^(r₁+r₂)h_K, hence 16h_K or 8h_K at signature sums four or three. With its own Ordinary input, ordinaryApplication gives h≤2^(1+r₁+r₂+|S|)h_K. The majorant handles h=1 separately.
+
+**Open Gap** — Instantiate Presentation and the corrected roster for every nontrivial mark.
+
+**Scope / Witness** — The sharp 4/2 is a distinct paper result. No signed free action on a totally complex cover is inferred.
+
+**Next Target** — Supply the unit and class localization comparison.
+
+**Provenance / Audit** — `20261220/lean_r09_t76_coord_replay/R09Sign76Apply.lean @ Tier-2 archive 20261220 · replay source SHA-256 0559141b14f4aee602cbb89b7f867450b47d03892790f3a920c07ef0680ee4e3` · Astra, Carbon · Tier-2 archive 20261220 · previous E1486 report 7fe0c4d93d72b4094903dac54aa22a33c2e5bac46ebc9743d33b3c20de54f646 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply, Audit · 02a53143e11fec9dab42f8c3d31291be55f96c46fae91c5cc3d9a9aa751b5b05 · 9279474406bdef4be55a7e2e004213bba4b4462d1d210bb479551111a9d7dabf · 9158f8cd625ba0f337b031546dfa491ba1a6d4a3c862398463fbeb778bfb0af0 · c6cbf9608ba154b8c6eefb5f4ef7d47dfeafd0df0ebf36252102f7054c86613c · af6d4426f082d7d2c46b65d9e81c961db907b9b6a47f3a81b53e570d0d9896d1 · 6495c027e3f87b470bb11c72eee473a83598552ff790cb53c90a250612f3303f · 0559141b14f4aee602cbb89b7f867450b47d03892790f3a920c07ef0680ee4e3 · 943879e320652d4f2c79913bdc7263628a0b20dd940469aeda6d71c050242167 · attacks/wave-20/ACTIVE_ERRATA.md#L1531
+
+#### CLM-W24-T80PRIMITIVE-001 · R09Primitive76 odd local primitive correction
+
+`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 09
+
+**Hypotheses** — Primitive76.Family supplies integral trace-dual Gram rows, local Reduction, normalized order laws, bilateral guards and Good, Total or Mixed cases at every odd prime.
+
+**Statement** — Primitive76.vanish excludes every odd correction bit, including wild 3. Primitive76.strongest gives a simultaneous positive squarefree m∈{1,2} with corrected parities.
+
+**Open Gap** — Realize the Reduction and identify its tables with the same Parity and Sign data.
+
+**Scope / Witness** — No vanishing at 2 is asserted. Local primitivity and the containment of the column images are required.
+
+**Next Target** — Construct the arithmetic inverse-different model.
+
+**Provenance / Audit** — `20261220/lean_r09_t76_coord_replay/R09Primitive76Apply.lean @ Tier-2 archive 20261220 · replay source SHA-256 754f1d4f4f12e9e0aba7a90dda606635632b9e4bf45d587b89bcd0522526759b` · Astra, Carbon · Tier-2 archive 20261220 · previous E1520 report 7f54a4b30d91714bd4021b49e8e4b36e1fffc3ffc064aa19d0b31e38b9fba7b2 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply, Audit · 02a53143e11fec9dab42f8c3d31291be55f96c46fae91c5cc3d9a9aa751b5b05 · 9279474406bdef4be55a7e2e004213bba4b4462d1d210bb479551111a9d7dabf · ba601ee7828a09239829b7737afb75ac883079699b140b85c90376b00e738415 · c6cbf9608ba154b8c6eefb5f4ef7d47dfeafd0df0ebf36252102f7054c86613c · e033a95c1f5f6736c8ac6fbd0f6da2817aac7af8f5ed637411a0723d09f18a96 · 2d7c433c95b3142c712e9f2bdfcbab1e477fabb1739f3e389c3c027e71fc31b6 · 754f1d4f4f12e9e0aba7a90dda606635632b9e4bf45d587b89bcd0522526759b · cf81219dc9e6daa5f61f396de59be58f9e096c778da285a3d4bc833b33ed5dbe · attacks/wave-20/ACTIVE_ERRATA.md#L1532
+
 ### O · Other archive targets
 
 #### CLM-O-001 · Cubic class groups
@@ -1563,13 +1637,13 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 #### CLM-W24-T74FRAMES-001 · One auxiliary list for a scheduled singular square
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 31
+`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 31
 
 **Hypotheses** — Actual scheduled singular square family, both orientations and every proper nonzero pivot on the common corrected list. Use the original prime and observation.
 
 **Statement** — R31Frames72 discharges SquareCase by one 369-row, 103-cone construction. Apply.actualSquare covers movingQ 1 and Apply.reduced gives R31Tail69.Supply ↔ Apply.Apart. Construction implies Frames.
 
-**Open Gap** — General histories outside SquareCase remain open.
+**Open Gap** — General histories outside SquareCase remain open. E1539 narrows the general case to R31Apart76.Residual after SingleShift.
 
 **Scope / Witness** — The square construction does not quantify over arbitrary generated histories. T72-FRAMES misses the registered universal test.
 
@@ -1579,13 +1653,13 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 #### CLM-W24-T74SUPPLY-001 · Simultaneous boundary frames and product pivots
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 31
+`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 31
 
 **Hypotheses** — Original guarded chart input, one number field, product row H⊗L of length N and its original ChartTest. Use the four boundary columns simultaneously.
 
 **Statement** — R31Supply72 builds simultaneous boundary frames and proves Guarded Pivots ↔ Guarded Supply, with 4N+1 sections for the product list.
 
-**Open Gap** — The original three-dimensional Guarded Pivots input remains open.
+**Open Gap** — The original three-dimensional Guarded Pivots input remains open. E1537 reduces this to R31Pivots76.Apply.Remaining.
 
 **Scope / Witness** — A multiaffine sample outside the guard cannot establish guarded supply. Existence of the input chart list remains essential.
 
@@ -1595,13 +1669,13 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 #### CLM-W24-T74ROOTS-001 · Root histories under translation and reflection
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 31
+`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 31
 
 **Hypotheses** — Generated root requests with one tuple for all pivots. In the reflected rectangle take m>0, nonzero aᵢ,b and a₀a₁(−b)^(2m) ≠ a₂a₃.
 
 **Statement** — R31Roots72 resolves translated displays, powers and reflected rectangles. The remaining live seeds satisfy the reflection and exclusion tests. Apply.iffOriginal reduces the root problem to OnRoots @Remaining with the translation Obstruction.
 
-**Open Gap** — Non-display reflected roots satisfying the obstruction remain open.
+**Open Gap** — Non-display reflected roots satisfying the obstruction remain open. E1538 narrows this to R31RootMoment76.Apply.Residual.
 
 **Scope / Witness** — The failure condition is per admissible tuple and translation. It is no global obstruction to resolution or unconditional root theorem.
 
@@ -1611,13 +1685,13 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 #### CLM-W24-T74CHILDREN-001 · Installed children and same-dimension torus transport
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 31
+`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 31
 
 **Hypotheses** — Installed parent and opened Euler child, with actual return, support and basis changes. Transport by a scaled coordinate permutation requires equal dimensions.
 
 **Statement** — R31Children72 proves installed Euler and Face transport and resolves the scaled permutation orbit of normalQ. The split is Residual ↔ OnChildren @Elsewhere. The five-to-four example concerns a component.
 
-**Open Gap** — Stuck installed children beyond that orbit remain open.
+**Open Gap** — Stuck installed children beyond that orbit remain open. E1540 splits it into both branches of R31Installed76.Outstanding.
 
 **Scope / Witness** — A component example is not a reached stuck child. The support change precludes a blanket one-row inference.
 
@@ -1627,51 +1701,179 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 #### CLM-W24-T75LOG-001 · Weighted degree on the selected generic fibre
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 27
+`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 27
 
 **Hypotheses** — Use tails67 and the selected connected stage with its actual two supports, weights, base map and regular stalks.
 
 **Statement** — R27LogBound73Apply.logBound and geometry establish LogBound and R27Balance69.Geometry on tails67. Two chart labels bound hits plus punctures by two on the same selected stage.
 
-**Open Gap** — The application still takes GeometricInput, TVSpec and plane Residual. A joint import remains to be checked.
+**Open Gap** — This older application takes GeometricInput, TVSpec and plane Residual. R27Height77Apply.direct takes only TVOne.
 
 **Scope / Witness** — The argument is for the selected leaf. The optional Tangent structure is not supplied.
 
-**Next Target** — Use the identical stage and both degree identities with the accepted numerical estimates.
+**Next Target** — Keep the selected-stage calculation for the separate fixed-level question.
 
 **Provenance / Audit** — `20261219/lean_r27_t73_coord_replay/R27LogBound73Apply.lean @ Tier-2 archive 20261219 · replay source SHA-256 ff3807752fb8664890c90f51fccc5b65bdb059d14c58a49ec7cfff15cd4a3935` · Astra, Carbon · Tier-2 archive 20261219 · 62519dd6abcb30601cc771fd2a5a900d69747086b90cef9030a08e573971872e · 8712d8100754d59cc5bade2271a11965e936595c59365a0aae8241cfc83e6655 · 95fe3ed4a1fc78259c5119b40a63e233495a570582eea4c3f20cb1a141efbd3f · ff3807752fb8664890c90f51fccc5b65bdb059d14c58a49ec7cfff15cd4a3935 · 67d4336861fbeacf29741439606c4419199f0b494bfb59028497b381067bd4f4 · 1935a0f244b9dabd9ff9654be293280539ea42854fe485859b83c9dacf6d1e5d · report, inventory and ordered clean sources. · Replay pins, stdout, axiom check, 20261219 alignment and accepted sources · 556c79b02c89bd2f49558b314be506174897132b1967745d62eca38d8b788e63 · d7cc3ec57a7d893bcd351f26e720384550435de17d7aa58406eadacdf755919c · 4c888f0a0cba20e2dea21c5ee0f79681cfaf6c5e245dd9b2be2e12b07bd234bf · 53622af60f21c0a468dcec064f0b4c75a7bb480cdb98c6b15db873f99dd88b56 · 1935a0f244b9dabd9ff9654be293280539ea42854fe485859b83c9dacf6d1e5d · 95fe3ed4a1fc78259c5119b40a63e233495a570582eea4c3f20cb1a141efbd3f · ff3807752fb8664890c90f51fccc5b65bdb059d14c58a49ec7cfff15cd4a3935 · attacks/wave-20/ACTIVE_ERRATA.md#L1440
 
 #### CLM-W24-T75EXCLUDE-001 · Horizontal exclusion on the marked sector
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 27
+`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 27
 
 **Hypotheses** — Keep the full sector prefix, selected pencil and level on tails67. Exceptional asks for exclusion in the rigid case with a whole fixed boundary component on that level.
 
 **Statement** — R27Exclude73.horizontalBranch proves OnHorizontal. Under the full prefix exactRemainder and exactTests give Exceptional ↔ Exclusion ↔ Degree70Apply.Tests.
 
-**Open Gap** — Exceptional remains open. A finite vertical set may contain the selected level.
+**Open Gap** — Exceptional is open without the height assumption. It is not a premise of the direct TVOne reduction. A finite set may contain the selected level.
 
 **Scope / Witness** — PositiveFibre ranges over every trace and atlas. Finiteness gives no exclusion. The comparison does not supply a composed example.
 
-**Next Target** — Exploit opposite orders and the positive ring missing from the terminal list on this very fibre.
+**Next Target** — Test the original selection through the simultaneous loss criterion.
 
 **Provenance / Audit** — `20261219/lean_r27_t73_coord_replay/R27Exclude73Apply.lean @ Tier-2 archive 20261219 · replay source SHA-256 d37234eef8424ffdfa6e9cf4a3d0905d7418c0171d6825f147af5b456503f39f` · Astra, Carbon · Tier-2 archive 20261219 · 8c43183ec181a11720a597d44500bdfb07d7bb14ab8fd4b3df4477a327424f3a · 3752f497185356407d92403980717065364f254a333af55aa65926f95b5d6432 · 1a7cf69a1035dbdb0bcae371227e7926e3bee094aefc7c09089c9a4c49dc1953 · 7a0ae72c36365937066774ff4e5a7e1aaeb827de484726325b6d0cbe0249b02b · report, inventory and ordered clean sources. · Replay pins, stdout, axiom check, 20261219 alignment and accepted sources · 556c79b02c89bd2f49558b314be506174897132b1967745d62eca38d8b788e63 · d7cc3ec57a7d893bcd351f26e720384550435de17d7aa58406eadacdf755919c · 4c888f0a0cba20e2dea21c5ee0f79681cfaf6c5e245dd9b2be2e12b07bd234bf · 53622af60f21c0a468dcec064f0b4c75a7bb480cdb98c6b15db873f99dd88b56 · 7a0ae72c36365937066774ff4e5a7e1aaeb827de484726325b6d0cbe0249b02b · 1a7cf69a1035dbdb0bcae371227e7926e3bee094aefc7c09089c9a4c49dc1953 · d37234eef8424ffdfa6e9cf4a3d0905d7418c0171d6825f147af5b456503f39f · attacks/wave-20/ACTIVE_ERRATA.md#L1439
 
 #### CLM-W24-T75RIGID-001 · Factorization on a single ordered plane meeting
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 27
+`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 27
 
 **Hypotheses** — Use tails67, original plane selection, natural slope, history, regularity, low and rigid guards. Choose the meeting before order, section and path conditions.
 
 **Statement** — R27Rigid73Apply.rigidOnly and escape establish RigidOnly and Escape R27Tails67.tails67. Ray, Leaf and Factor use the same meeting and the same pencil.
 
-**Open Gap** — The strongest consumer still needs Row27.TVSpec and R27Sector66.Frontier on tails67.
+**Open Gap** — The original application uses Row27.TVSpec and R27Sector66.Frontier. The newer R27Height77Apply.direct needs only Row27.TVOne.
 
 **Scope / Witness** — A ray alone is insufficient. The meeting precedes fixed order, absence of an adjoint, path bounds, GenericPair and RigidPole.
 
-**Next Target** — Combine lists and Escape at the same selection, then check the joint sector consumer.
+**Next Target** — Use the degree-one consumer for the archive target.
 
 **Provenance / Audit** — `20261219/lean_r27_t73_coord_replay/R27Rigid73Apply.lean @ Tier-2 archive 20261219 · replay source SHA-256 0ab39f0204faefae9cd8468bd86b08b8fe3e57d9f3b379968f2fb9a73e4c6e2c` · Astra, Carbon · Tier-2 archive 20261219 · 2417d227818d68a9546471645a2932baf2c6fb9c6d474069ef4407e08a81f364 · 5bce8791f8f2a22a8bbf52c5ad12db54672e0eb7b7533fc4fcd29655981fb1fb · 01aaa7b7e04972c3569320a1a2150d510fe4a8998a91a3b4aec846e7bdda657b · 0ab39f0204faefae9cd8468bd86b08b8fe3e57d9f3b379968f2fb9a73e4c6e2c · c0ad74d095ad3483f8b32fa997f99aaab87413432da8c0749696eb5c27f080f2 · report, inventory and ordered clean sources. · Replay pins, stdout, axiom check, 20261219 alignment and accepted sources · 556c79b02c89bd2f49558b314be506174897132b1967745d62eca38d8b788e63 · d7cc3ec57a7d893bcd351f26e720384550435de17d7aa58406eadacdf755919c · 4c888f0a0cba20e2dea21c5ee0f79681cfaf6c5e245dd9b2be2e12b07bd234bf · 53622af60f21c0a468dcec064f0b4c75a7bb480cdb98c6b15db873f99dd88b56 · c0ad74d095ad3483f8b32fa997f99aaab87413432da8c0749696eb5c27f080f2 · 01aaa7b7e04972c3569320a1a2150d510fe4a8998a91a3b4aec846e7bdda657b · 0ab39f0204faefae9cd8468bd86b08b8fe3e57d9f3b379968f2fb9a73e4c6e2c · attacks/wave-20/ACTIVE_ERRATA.md#L1438
+
+#### CLM-W24-T78PIVOTS-001 · R31Pivots76 guarded histories
+
+`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 31
+
+**Hypotheses** — Keep the dimension-three actual field, solver and stuck observation, Required and Bad, non-square and non-small box, one product list and map before all pivots.
+
+**Statement** — R31Pivots76 proves scalar collision necessity, line, pencil and horizontal graph families and all live phases of the witness. The [1] case gives width 28. Prepared with PresentedCusp gives width 112. Apply.Remaining ↔ Guarded @Pivots ↔ Guarded @Supply.
+
+**Open Gap** — Prove R31Pivots76.Apply.Remaining. The other three internal guards and solveSpec are separate.
+
+**Scope / Witness** — The nonseed cusp without PresentedCusp and the no-cusp AllCollide case remain. Neither adaptive rows nor one pivot suffice.
+
+**Next Target** — Derive local pivot certificates on the simultaneous collision locus.
+
+**Provenance / Audit** — `20261220/lean_r31_t76_coord_replay/R31Pivots76Apply.lean @ Tier-2 archive 20261220 · replay source SHA-256 752063780d3d5b31414c00940babc2b70e695f24134318bda7a48536e5502c6b` · Astra, Carbon · Tier-2 archive 20261220 · previous E1487 report 9fdea77180db7ef28d24ebbe66abcb1d6a76544bbcbc88b78fa8a3455a2c9f3f · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply · 5cb74b64eda58018eba071cdcbbcbdeaeaaf91b43503f8d1cc8ea4313ed771bd · 02b1c2acf693bb9a9d5006927d36b67f33261e74712a5eca18d1a9c6fcb7337c · 7934459b9fd1d5a0c46974efd846232feeb156012cb4cc09af954ffb77b1235f · 15f8efc1d13801e9a01b5d924251fab8baecd354e4937884ae1fcc2423d81381 · 452d06dd528d591ca83952a20169b3b4e646a0d4a27da70c1ffc010369c34c6b · e63996cbb4c9d27db60d2225ccd85217daa986635174ac8a2e3e6ccc6150423a · 752063780d3d5b31414c00940babc2b70e695f24134318bda7a48536e5502c6b · attacks/wave-20/ACTIVE_ERRATA.md#L1537
+
+#### CLM-W24-T78ROOTS-001 · R31RootMoment76 live root restrictions
+
+`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 31
+
+**Hypotheses** — Use the live seed, phase, fixed field and actual stuck request. In dimension four retain m>0, nonzero coefficients and nonzero shift on the decoded rectangle.
+
+**Statement** — R31RootMoment76 proves phase-conjugate coefficient reflection and excludes unbalanced determinant-zero rectangles, including the skew family. For the guarded rectangle Δ=a₀a₁(−b)^(2m)−a₂a₃, Δ≠0 iff RectCase iff Display. Apply.Exclusion ↔ Apply.Residual ↔ OnRoots @Remaining.
+
+**Open Gap** — Root exclusion on the live residual with Strong and the full obstruction is open.
+
+**Scope / Witness** — Balanced equality can pass reflection. The proposed 24n-row product is separate from a verified global covering.
+
+**Next Target** — Attack the balanced equality case using the actual coefficient restrictions.
+
+**Provenance / Audit** — `20261220/lean_r31_t76_coord_replay/R31RootMoment76Apply.lean @ Tier-2 archive 20261220 · replay source SHA-256 625efbd36975f0b0d3e09f542ccf4f7dbfe6c4d395c4d94b04f64a212b8f1bb1` · Astra, Carbon · Tier-2 archive 20261220 · previous E1488 report 623cf6216c5236b8be99f07765dd269dbef921d7f8d6d8a227f676619bbdac34 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply · 5cb74b64eda58018eba071cdcbbcbdeaeaaf91b43503f8d1cc8ea4313ed771bd · 02b1c2acf693bb9a9d5006927d36b67f33261e74712a5eca18d1a9c6fcb7337c · 7934459b9fd1d5a0c46974efd846232feeb156012cb4cc09af954ffb77b1235f · 15f8efc1d13801e9a01b5d924251fab8baecd354e4937884ae1fcc2423d81381 · 27357f729a97263a85ad525f884c6a35d90686adac7e96169b0caaa605613a3b · 2389761687734091a04f09b2f812e1c6aa77c80ef450e5be7414f3e3cffc939e · 625efbd36975f0b0d3e09f542ccf4f7dbfe6c4d395c4d94b04f64a212b8f1bb1 · attacks/wave-20/ACTIVE_ERRATA.md#L1538
+
+#### CLM-W24-T79APART-001 · R31Apart76 single-shift frames and retained boundary reduction
+
+`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 31
+
+**Hypotheses** — Retain Away, the stuck request, Required, Bad, dimension ≥4 and Split on the observed field. Exclude SquareCase. Choose one split list and graded preparation before schedules and a common correction before pivots.
+
+**Statement** — R31Apart76 supplies SingleShift frames. After that case, Residual ↔ Apart ↔ R31Tail69.Supply. Boundary → Residual via Retained.RowsTest requires a regular principal open at every eligible maximal Lost ideal with crossings through lower primes.
+
+**Open Gap** — General Residual remains open outside SquareCase and SingleShift.
+
+**Scope / Witness** — The synthetic cubic gives no reachable observation. Boundary is sufficient. No necessity is claimed.
+
+**Next Target** — Produce a compatible smooth chart with the lower-prime property for every eligible retained row.
+
+**Provenance / Audit** — `20261220/lean_r31_t76_coord_replay/R31Apart76Apply.lean @ Tier-2 archive 20261220 · replay source SHA-256 ac5aa50fc5ab7d1eb79fe5cec7e17a62d46c962564a69f97c331bf0074289812` · Astra, Carbon · Tier-2 archive 20261220 · previous E1509 report 56d6b6907cff96e6aa78d676fc7fa63e60d71f339fecdf89b7f8683b0faf678f · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply · 5cb74b64eda58018eba071cdcbbcbdeaeaaf91b43503f8d1cc8ea4313ed771bd · 02b1c2acf693bb9a9d5006927d36b67f33261e74712a5eca18d1a9c6fcb7337c · 7934459b9fd1d5a0c46974efd846232feeb156012cb4cc09af954ffb77b1235f · 15f8efc1d13801e9a01b5d924251fab8baecd354e4937884ae1fcc2423d81381 · bc7b046d0ec98658e3b2ac4217e57f1e6c3451682ce5995f901dc79842822001 · b8e17b26870bafff8593b783774142dfc7f1f97bfc2b44fca640ca7a64219926 · ac5aa50fc5ab7d1eb79fe5cec7e17a62d46c962564a69f97c331bf0074289812 · attacks/wave-20/ACTIVE_ERRATA.md#L1539
+
+#### CLM-W24-T80CHILDREN-001 · R31Installed76 selected Euler and Face children
+
+`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 31
+
+**Hypotheses** — Retain the guarded call, installed state, field, recipe, original track and payload at the actual return cut.
+
+**Statement** — R31Installed76.exactSplit gives Residual ↔ (Remains Derivative ∧ Remains Restriction). Euler loses active labels. Face loses dimension and rank. Integer affine separation yields simultaneous resolution. Outstanding ↔ OnChildren @Elsewhere.
+
+**Open Gap** — Both residual branches, three sibling guards and solveSpec remain open.
+
+**Scope / Witness** — The mixed Euler example proves the polynomial test only. Reachability requires the local norm guard. No universal contradiction follows from rank drop.
+
+**Next Target** — Test an integer circuit obstruction on the surviving terms at the selected cut.
+
+**Provenance / Audit** — `20261220/lean_r31_t76_coord_replay/R31Installed76Apply.lean @ Tier-2 archive 20261220 · replay source SHA-256 099bb24bb2b4f4e5222e6337a9401654a41b290d425f536117940381d2012a55` · Astra, Carbon · Tier-2 archive 20261220 · previous E1522 report 795e49a39b74af7d16b1cff5366e723a40a0b1a94722eec9c93d117969558a53 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply · 5cb74b64eda58018eba071cdcbbcbdeaeaaf91b43503f8d1cc8ea4313ed771bd · 02b1c2acf693bb9a9d5006927d36b67f33261e74712a5eca18d1a9c6fcb7337c · 7934459b9fd1d5a0c46974efd846232feeb156012cb4cc09af954ffb77b1235f · 15f8efc1d13801e9a01b5d924251fab8baecd354e4937884ae1fcc2423d81381 · 19e0fa68cda4ee4240e875a7cfb75371a470bd865f03b89635cf689f62c2d2cd · b3d48e2c6df730957d248871e21d67e7c3f2c9bc0c5e3fbc80529d00d2ebc937 · 099bb24bb2b4f4e5222e6337a9401654a41b290d425f536117940381d2012a55 · attacks/wave-20/ACTIVE_ERRATA.md#L1540
+
+#### CLM-W24-T80FIBRE-001 · R27Fibre77 common late fibre and arithmetic providers
+
+`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 27
+
+**Hypotheses** — For the providers use the original signed-sector prefix, reached state and one history. The construction chooses a strictly later level avoiding all three critical sets enlarged through the first level.
+
+**Statement** — R27Fibre77.build proves Seat58.Construction. R27Fibre77Apply.pencils and covers discharge PencilArithmetic and CoverArithmetic. Capture ↔ TVOne. R27Fibre77Apply.degreeOne gives TVOne → PolynomialValues.Statement and original takes TVSpec alone.
+
+**Open Gap** — Row27.TVOne remains open. TVSpec suffices by specialization. No unconditional archive conclusion.
+
+**Scope / Witness** — The later fibre cannot replace the selected level in Exceptional. Capture is internal to the providers. Neither Exceptional nor Provider is an extra premise of degreeOne.
+
+**Next Target** — Pay the uniform degree-one inequality with one exceptional set before choosing either height.
+
+**Provenance / Audit** — `20261220/lean_r27_t77_coord_replay/R27Fibre77Apply.lean @ Tier-2 archive 20261220 · replay source SHA-256 eaf797258d97de1b8d98c52f37152820b8e8b7020e4ad752e9aca17ecfff3aca` · Astra, Carbon · Tier-2 archive 20261220 · previous E1523 report bda0f9798c4ecbc02dd153b22cadf9d8bf1de5e92ae119afbac2870a48eec4e9 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply · d4d05332f4a15a7681e2fd374f67b1262b8cec2ade4d68a39387a6377152d2cb · fec431b5d9c0629ce9865f448b075fc82d795bcfe4ec5fed6a0063c671e4d824 · 44bbb0bacdb3912cf9003b22bb092989c0e3d943f6807b958813f66d2c236ee0 · 45dde724e7cc9f9675934c5949984ae0dcc0e495d0a7988a07b6f63e8b07ea87 · ebe9243153954a00f47e024db7a50cab310d884b401921d11256596cecd5ee97 · 9ca7bd73e36f50dc4c916e76fd81227f461f62d371b5922e92e9499184e5d86f · eaf797258d97de1b8d98c52f37152820b8e8b7020e4ad752e9aca17ecfff3aca · attacks/wave-20/ACTIVE_ERRATA.md#L1533
+
+#### CLM-W24-T80JOIN-001 · R27Join77 exact sector equivalence on the original selection
+
+`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 27
+
+**Hypotheses** — Keep tails67 and the original sector prefix including PositiveFibre. The trace, arc, level and pencil refer to one fixed choice.
+
+**Statement** — R27Join77.joint proves plane Residual and TransverseInput outright and identifies Exceptional ↔ Exclusion ↔ Tests ↔ GeometricInput ↔ Frontier ↔ Remaining ↔ SectorWork. R27Join77Apply.original accepts Exceptional and TVSpec.
+
+**Open Gap** — Unconditional Exceptional remains a separate question. The degreeOne and direct routes require only TVOne.
+
+**Scope / Witness** — No converse from the final statement. A new existential level cannot replace this choice.
+
+**Next Target** — Compare fixed-level evidence with the separate height argument without changing the level.
+
+**Provenance / Audit** — `20261220/lean_r27_t77_coord_replay/R27Join77Apply.lean @ Tier-2 archive 20261220 · replay source SHA-256 4c1faf47cf08e31486a62a56eb9781c43a89dac71b2d8367b172fc52379f09b3` · Astra, Carbon · Tier-2 archive 20261220 · previous E1524 report 69512d036bca87d2b5d924375b228ca13fe7c073aaadb109c07cfceddf40282b · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply · d4d05332f4a15a7681e2fd374f67b1262b8cec2ade4d68a39387a6377152d2cb · fec431b5d9c0629ce9865f448b075fc82d795bcfe4ec5fed6a0063c671e4d824 · 44bbb0bacdb3912cf9003b22bb092989c0e3d943f6807b958813f66d2c236ee0 · 45dde724e7cc9f9675934c5949984ae0dcc0e495d0a7988a07b6f63e8b07ea87 · 75ea6a29c8c830ea1a4a42815ae5fbb4242deb481d1b43c03f8b8d53e6bbc1ec · 78449430dae5c70d46a4d885d7dc1a3141bfa6b5e57c48059901cc59bb8f1697 · 4c1faf47cf08e31486a62a56eb9781c43a89dac71b2d8367b172fc52379f09b3 · attacks/wave-20/ACTIVE_ERRATA.md#L1534
+
+#### CLM-W24-T80HEIGHT-001 · R27Height77 degree-one height and covers
+
+`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 27
+
+**Hypotheses** — For every number field and admissible model and each ε>0 choose one proper closed Z containing the support before both Weil heights. One constant must work for all points and all field presentations of degree at most one off Z.
+
+**Statement** — R27Height77Apply.arithmetic proves PencilArithmetic and CoverArithmetic. Capture ↔ TVOne ↔ Grid at j and 1/j. R27Height77Apply.direct gives TVOne → PolynomialValues.Statement. TVSpec implies TVOne, so fromSpec also needs just one input.
+
+**Open Gap** — Row27.TVOne is unpaid. The selected-prefix contradiction under TVOne does not classify an isolated fibre.
+
+**Scope / Witness** — All three conjuncts use the original statement. Exceptional and Provider are not extra inputs. No converse to TVSpec and no unconditional height estimate.
+
+**Next Target** — Prove the degree-one estimate with Z independent of the metric pair.
+
+**Provenance / Audit** — `20261220/lean_r27_t77_coord_replay/R27Height77Apply.lean @ Tier-2 archive 20261220 · replay source SHA-256 153f68a16ca22cba830fd092b5f15f6882175d9d9775fbe4dbebaef57bc59832` · Astra, Carbon · Tier-2 archive 20261220 · previous E1525 report 14a91d68b1ab5aae19770838a3ac1843f918c820aee6e6152df4c5f144764330 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply · d4d05332f4a15a7681e2fd374f67b1262b8cec2ade4d68a39387a6377152d2cb · fec431b5d9c0629ce9865f448b075fc82d795bcfe4ec5fed6a0063c671e4d824 · 44bbb0bacdb3912cf9003b22bb092989c0e3d943f6807b958813f66d2c236ee0 · 45dde724e7cc9f9675934c5949984ae0dcc0e495d0a7988a07b6f63e8b07ea87 · 9c1e9a91c6665336d71e13f4d8c81e54f654f374a4b6179e64588deb5e2443c9 · cfca9974f9eb681ef71c0c6bad03cfee3a4e3e6bca573cd7728713ea2563e0de · 153f68a16ca22cba830fd092b5f15f6882175d9d9775fbe4dbebaef57bc59832 · attacks/wave-20/ACTIVE_ERRATA.md#L1535
+
+#### CLM-W24-T80LOSS-001 · R27Loss77 simultaneous fixed-cut rank loss
+
+`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 27
+
+**Hypotheses** — At the original selection fix the same surface, trace, atlas and squarefree g. Use positive degree and rigidity for the strict criterion.
+
+**Statement** — R27Loss77.work proves the joint quotient comparison Lⱼ+dim Wⱼ=dim Vⱼ, forced collisions and Provider → Exceptional. Noncomposition is equivalent to Lⱼ+1<dim Vⱼ for some j>0. The simultaneous lemma gives the double pole and fee constraints under its prefix.
+
+**Open Gap** — The fixed-level Provider is open independently of TVOne. It is unnecessary on the direct height route.
+
+**Scope / Witness** — Without squarefreeness the kernel is the intersection. Separate costs need not add. The rank identity includes j=0, the strict test excludes it.
+
+**Next Target** — Test the strict joint gap at a positive power on the given trace.
+
+**Provenance / Audit** — `20261220/lean_r27_t77_coord_replay/R27Loss77Apply.lean @ Tier-2 archive 20261220 · replay source SHA-256 13ce39c860a04c68bb9b4b4aac47f6c70bc67056f7eff65bce872b3a88d4f7f7` · Astra, Carbon · Tier-2 archive 20261220 · previous E1526 report a57d05116d78558564e13df25f25fd9c9148f974cc986f99c8b26741d5e5f4d1 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply · d4d05332f4a15a7681e2fd374f67b1262b8cec2ade4d68a39387a6377152d2cb · fec431b5d9c0629ce9865f448b075fc82d795bcfe4ec5fed6a0063c671e4d824 · 44bbb0bacdb3912cf9003b22bb092989c0e3d943f6807b958813f66d2c236ee0 · 45dde724e7cc9f9675934c5949984ae0dcc0e495d0a7988a07b6f63e8b07ea87 · af4a352db9c455ad6684891336000077ff69b56749e12ff169fe18e3f1d74eb4 · e004815599bcf806b23025a21b3a6482f63907b1d2620bdd6b324fa767feb160 · 13ce39c860a04c68bb9b4b4aac47f6c70bc67056f7eff65bce872b3a88d4f7f7 · attacks/wave-20/ACTIVE_ERRATA.md#L1536
 
 ### cross-wall · Shared structures
 
@@ -2034,6 +2236,22 @@ $$
 **Next Target** — Obtain an independent outward rational verification of each sign.
 
 **Provenance / Audit** — `attacks/wave-20/ACTIVE_ERRATA.md#L1318-L1319 @ cf025ee37ef75bc612c8dd75e9a966767ded03eb` · Astra, Carbon · 20261219/e5r18_audit_astra/proof_notes.md a5e3962dacc82ceb1ed8630012e507e9a3269487b4e6680707add066572c5da9 · 20261219/e5r18_audit_astra/intervals.txt ac20cfb05eb6f8684de9b8eb7ac513969475751a7d5e093e7173866ae97b364a · 20261219/t71_synthesis/t71_carbon_packet.txt efdc58cf7e5575d28ba5212df6b49230555c8e93bd0f226834a50e4bda192e0c · Tier-2 archive 20261219 · f430a12161ccf6c08f55fae80004415d29c794e84f0843d3287bcf09405b2d07 · §11 exact arithmetic. Reproduced certificate 792982146da6ba6498326ed7089cf87a414358ebcb302f339848f17bdd2944d5 · attacks/wave-20/ACTIVE_ERRATA.md#L1330
+
+#### CLM-W24-T80REPLAY-001 · R09T76 coordinator replay of four arithmetic components
+
+`[implication | independent_audit | finite_test]` · `qualified` · r2 · 09
+
+**Hypotheses** — Fixed Lean 4.34.1 environments for Projective, Parity, Sign and Primitive. Mechanical replay receipt only.
+
+**Statement** — 16/16 strict modules, 8/8 fresh leaves and 945 declarations across four components. KNOWN_LEGACY=0 and UNEXPECTED_AXIOMS=0. The common roster and the arithmetic realizations remain inputs.
+
+**Open Gap** — E1529–1532 accept the four component scopes. No further kernel result is counted for the receipt.
+
+**Scope / Witness** — Guarded 16/8 is distinct from the sharp 4/2 paper theorem. The replay supplies no additional mathematical lineage.
+
+**Next Target** — Check the common arithmetic realization and actual marked input.
+
+**Provenance / Audit** — `20261220/lean_r09_t76_coord_replay/replay.stdout @ Tier-2 archive 20261220 · coordinator receipt SHA-256 9279474406bdef4be55a7e2e004213bba4b4462d1d210bb479551111a9d7dabf` · Astra, Carbon · Tier-2 archive 20261220 · replay only · 02a53143e11fec9dab42f8c3d31291be55f96c46fae91c5cc3d9a9aa751b5b05 · 9279474406bdef4be55a7e2e004213bba4b4462d1d210bb479551111a9d7dabf · c6cbf9608ba154b8c6eefb5f4ef7d47dfeafd0df0ebf36252102f7054c86613c · attacks/wave-20/ACTIVE_ERRATA.md#L1521
 
 ### O · Other archive targets
 
@@ -2585,7 +2803,7 @@ completion_record:
   audit_needed: "Compare formulae and scope against pinned proofs and active errata."
   next_attack: "Test the signed Toeplitz upper estimate on the matched packets."
   deliverables_sha256:
-    report: "attacks/wave-20/claims.jsonl 99f295e2243352b65c46042683412d1a97b99000dead4267d06389cc659b247a"
+    report: "attacks/wave-20/claims.jsonl df76470faa823d9c79b9b421c9fa31e31d20733aea6308eaaa7b53ef83dccace"
     verifier: "tools/claims.py 8024813b61df817bbc5eee2ffbde31093027d9db0954f0a5fa62bf777cfd6b30"
-    inbox: "attacks/wave-20/ACTIVE_ERRATA.md dd3456f73280429ea7080e1d97bba9c3e1bb15acd2fc70537ef8aabbb3974573"
+    inbox: "attacks/wave-20/ACTIVE_ERRATA.md 8d7a0f188e52be0840887fe3f53b3e2b48ced8bb0b33a9967cace03247989f57"
 ```
