@@ -1,0 +1,18 @@
+-11003 (1, 14, 0) ordinary [4,2] narrow [4,2]
+565569 (1, -27, -24) ordinary [2,2] narrow [4,2]
+26569 (-1, -14, -11) ordinary [2,2] narrow [2,2]
+-11003 (-3, -5, -3, -1) ordinary [] narrow [2]
+-11003 (16, -17, 2, 0) ordinary [] narrow [2]
+-11003 (15, -7, -4, 0) ordinary [] narrow [2]
+565569 (5, -44, -27, -1) ordinary [] narrow [2]
+565569 (47, 4, -15, -1) ordinary [] narrow [2]
+565569 (36, -7, -15, 0) ordinary [] narrow [2]
+26569 (9, 2, -7, -1) ordinary [] narrow [2]
+-31 (1, 1, 0) ordinary [] narrow []
+-283 (-1, 4, 0) ordinary [2] narrow [2]
+-283 (-1, -1, 0, 0) ordinary [] narrow []
+16357 (-1, -16, 0) ordinary 2-rank 1 narrow 2-rank 2
+16357 (1, -1, -6, 0) ordinary [] narrow [2]
+dyadic valuations (1,1,2), relative discriminant norm 7552, bare ratio 3
+different sum -12, normalized -1
+affine laws on 192 labels, 13 involutions with negative fixed signs
