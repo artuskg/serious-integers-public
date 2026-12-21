@@ -1,0 +1,2786 @@
+{
+  "3669e21025191f13154a4dad42e6fa163718b86401d8c745a7afff082c0f50b6": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Cover72Freeze.lean",
+    "stored": "3669e21025191f13154a4dad42e6fa163718b86401d8c745a7afff082c0f50b6",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "a54b703561688c78c4bbfa3d985b0e3653c60e6389359e9faafd765a3a171a4b": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Cover72.lean",
+    "stored": "a54b703561688c78c4bbfa3d985b0e3653c60e6389359e9faafd765a3a171a4b",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "85e15dd9c255c2e51ec851365ab80e3e88a947fa14e50b0bf3dd24f230f616dc": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Cover72Apply.lean",
+    "stored": "85e15dd9c255c2e51ec851365ab80e3e88a947fa14e50b0bf3dd24f230f616dc",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "f0e11e3dc798ca350fa0193f28b10482b9f76bdae7e5e6303984c73eee0faf79": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Lattice74Freeze.lean",
+    "stored": "5eeef5fb4e105046937432d7d0922915d0b97e73ee737b842058a4a84249666e",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "2b06c5765c514df1dbd6b7a84a62178658eb39f03acfee5475edfd94f15936d5": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Lattice74.lean",
+    "stored": "238606ac9b95b019e6670ed6783422ed8cc63df5fe8e2b304c8ccb7c8e05a1db",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "7083482a4cab0d6861a9a7750fccd15011109270ecb72c546ed1dc2881893885": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Lattice74Apply.lean",
+    "stored": "49417f7d68f8a311b68d0e4496f4b69585ddc8bca06bbca80cbbe9f2963e05e1",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "84056a79b93b7697d5bae12c686a369d1655ed83a30b14e0f0cc2822970630b5": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Incidence81Freeze.lean",
+    "stored": "84056a79b93b7697d5bae12c686a369d1655ed83a30b14e0f0cc2822970630b5",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "c6af6656ddb7d97007a6f847ae521b63d3b3f109c536f13cebab0123a56734c4": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Incidence81.lean",
+    "stored": "c6af6656ddb7d97007a6f847ae521b63d3b3f109c536f13cebab0123a56734c4",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "831b24ffa670c24e48138349138712ab3a2c1362aa2d779825f53a2b50fa0d6e": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Incidence81Apply.lean",
+    "stored": "831b24ffa670c24e48138349138712ab3a2c1362aa2d779825f53a2b50fa0d6e",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "81acb7e31f47e76ab17a078b5a3def89ad62cd0d9611948b3475bf84505d86ec": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Incidence81Audit.lean",
+    "stored": "81acb7e31f47e76ab17a078b5a3def89ad62cd0d9611948b3475bf84505d86ec",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "f1a3577e5b340d63c932d88562d7e1d5762af2f0df6fc139e6926d2c1d22f39d": {
+    "path": "attacks/wave-24/repro/lean90/r09/CheckAxioms_R09Incidence81.lean",
+    "stored": "f1a3577e5b340d63c932d88562d7e1d5762af2f0df6fc139e6926d2c1d22f39d",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "6e7be0210f6001cf5b9ed1ab8e2deb9083322e680647ac4b4caed5865da18e58": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Swap80Freeze.lean",
+    "stored": "6e7be0210f6001cf5b9ed1ab8e2deb9083322e680647ac4b4caed5865da18e58",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "8b9f21d42279f742318e4bf7d92f3c762d710d441f97faaec87a691e272b2028": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Swap80.lean",
+    "stored": "8b9f21d42279f742318e4bf7d92f3c762d710d441f97faaec87a691e272b2028",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "2d4a6f88ce2483990c7c9208f00e1c37b664df3d36eae330921e085cdcc0c563": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Swap80Apply.lean",
+    "stored": "2d4a6f88ce2483990c7c9208f00e1c37b664df3d36eae330921e085cdcc0c563",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "151a8684180219ba62ee9b72c637eeee901db7a2557c7680a545d583582996d2": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Swap80Audit.lean",
+    "stored": "151a8684180219ba62ee9b72c637eeee901db7a2557c7680a545d583582996d2",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "933131386a63367f3d29a91927dee86e7997b4595dbb7b565dece3e9e4f6867a": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Descent84Freeze.lean",
+    "stored": "933131386a63367f3d29a91927dee86e7997b4595dbb7b565dece3e9e4f6867a",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "b1b74b26afce07c12bdb4685ce82f3e75ca692cbe01e5ca5734faa7c9e275234": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Descent84.lean",
+    "stored": "b1b74b26afce07c12bdb4685ce82f3e75ca692cbe01e5ca5734faa7c9e275234",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "6e1535108d303aa2ec8c3bd3bbc5b07eb207581babc24e0328002224776d5416": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Descent84Apply.lean",
+    "stored": "6e1535108d303aa2ec8c3bd3bbc5b07eb207581babc24e0328002224776d5416",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "f51fd0ea6d44ff8963e98ce47c17418a606ae101936701d49a0484ef4a76a143": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Descent84Audit.lean",
+    "stored": "f51fd0ea6d44ff8963e98ce47c17418a606ae101936701d49a0484ef4a76a143",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "5a08cf68ea931134f5c4e9ef4b21edb24ffa8b942b20cf3d03ef8fcb159a955e": {
+    "path": "attacks/wave-24/repro/lean90/r09/CheckAxioms_R09Descent84.lean",
+    "stored": "5a08cf68ea931134f5c4e9ef4b21edb24ffa8b942b20cf3d03ef8fcb159a955e",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "13d8d531d83ce8d2103823fd4d2563cbb579cc531928ddda542abbb330068f37": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Span84Freeze.lean",
+    "stored": "13d8d531d83ce8d2103823fd4d2563cbb579cc531928ddda542abbb330068f37",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "380bd8eecb439170af5ecdfb37ecf866b44cb34a81a4739dc732020569737253": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Span84.lean",
+    "stored": "380bd8eecb439170af5ecdfb37ecf866b44cb34a81a4739dc732020569737253",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "8c34a6c7f4dd6ccc2bb7020d860eaf7394b967436da7874c7a724421675eec78": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Span84Apply.lean",
+    "stored": "8c34a6c7f4dd6ccc2bb7020d860eaf7394b967436da7874c7a724421675eec78",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "f5dad6d2d15ea7cf69416f52e4f419385df1c76aafc77d7b9da21f7abd4cbb35": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Span84Audit.lean",
+    "stored": "f5dad6d2d15ea7cf69416f52e4f419385df1c76aafc77d7b9da21f7abd4cbb35",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "f7569ce6a7448f09563293b91f7bdc38309fbed478e0522ede5c11487e93250e": {
+    "path": "attacks/wave-24/repro/lean90/r09/CheckAxioms_R09Span84.lean",
+    "stored": "f7569ce6a7448f09563293b91f7bdc38309fbed478e0522ede5c11487e93250e",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "b4954a19ea020f69fde4bf68c8e57b12be14d40ab8e50e5693ad1f76a4f10bbf": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Wild88Freeze.lean",
+    "stored": "b4954a19ea020f69fde4bf68c8e57b12be14d40ab8e50e5693ad1f76a4f10bbf",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "3e357c340a794649efc1765a9fd62cab5c08c127b56310aa950015d4daa554ee": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Wild88.lean",
+    "stored": "3e357c340a794649efc1765a9fd62cab5c08c127b56310aa950015d4daa554ee",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "ea6eee071fd46c2bac06c299a9d3f556afd79d58b4f68c3c30662e62626849b5": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Wild88Apply.lean",
+    "stored": "ea6eee071fd46c2bac06c299a9d3f556afd79d58b4f68c3c30662e62626849b5",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "513b1a30599ff675905a73fb8d2e005b6714974132c8d289bb73ed5227f2acd6": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Wild88Audit.lean",
+    "stored": "513b1a30599ff675905a73fb8d2e005b6714974132c8d289bb73ed5227f2acd6",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "86fd780988d60bb5f8f091d4073e119e93017f68897169f8a08c0e0071edbcc2": {
+    "path": "attacks/wave-24/repro/lean90/r09/CheckAxioms_R09Wild88.lean",
+    "stored": "86fd780988d60bb5f8f091d4073e119e93017f68897169f8a08c0e0071edbcc2",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "d354dfbd3fbecd32f074da5291bb9b642f463c50a55f3ad24ce0c7504d61107a": {
+    "path": "statements_only/statements_only/PolynomialValues.lean",
+    "stored": "d354dfbd3fbecd32f074da5291bb9b642f463c50a55f3ad24ce0c7504d61107a",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "3ceeb58dc38e6800f5b726fb16a971051d50b0b2b64a5f67a2b867fb32e1004b": {
+    "path": "external/OAI/NumberTheory/Vojta/Statements.lean",
+    "stored": "3ceeb58dc38e6800f5b726fb16a971051d50b0b2b64a5f67a2b867fb32e1004b",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "03373bff4d4b0f3bfed78d535b67f19bdade46606d5c4099d1a4bf912f373c3f": {
+    "path": "attacks/wave-24/repro/values/DiscriminantsAndLevelCounts.lean",
+    "stored": "03373bff4d4b0f3bfed78d535b67f19bdade46606d5c4099d1a4bf912f373c3f",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "6803319e4ee276738c2c2a80691654b873c0e92cd7cda3ac144b0e870aca7799": {
+    "path": "attacks/wave-24/repro/values/ResidueSlices.lean",
+    "stored": "6803319e4ee276738c2c2a80691654b873c0e92cd7cda3ac144b0e870aca7799",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "22aa05af943b8e9a0a6b2229baa652d496c7fadc89ba5ee21b88a8d489174e89": {
+    "path": "attacks/wave-24/repro/values/BoxResidueLevels.lean",
+    "stored": "22aa05af943b8e9a0a6b2229baa652d496c7fadc89ba5ee21b88a8d489174e89",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "90d964c7e0c3132a1aaaf407afaae6dc6255034a8f9715da84e15016f270413e": {
+    "path": "attacks/wave-24/repro/values/Pencil.lean",
+    "stored": "90d964c7e0c3132a1aaaf407afaae6dc6255034a8f9715da84e15016f270413e",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "109a7474d16560633fdfca78478f8d4bd2771edc6645f31b35064eea45106b75": {
+    "path": "attacks/wave-24/repro/values/R27.lean",
+    "stored": "109a7474d16560633fdfca78478f8d4bd2771edc6645f31b35064eea45106b75",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "191152d0a9f3038a8ac2f26e0c4e05c8dd213c1b6163ded8fccac0e47d332a30": {
+    "path": "attacks/wave-24/repro/values/Split55.lean",
+    "stored": "191152d0a9f3038a8ac2f26e0c4e05c8dd213c1b6163ded8fccac0e47d332a30",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "174baf3ff75fe10e263704e2b0bcd259a29642dca04c180b289578d04d0dfe39": {
+    "path": "attacks/wave-24/repro/values/R27Cover56.lean",
+    "stored": "afb43e194af11ee52be96ec32464bc36812580254a220273b170ec0d1c900103",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "2f55eab43f553283af1c9be11a7d2cf1048e010fdc32176ebdd743ac3bde9402": {
+    "path": "attacks/wave-24/repro/values/R27Cusp56.lean",
+    "stored": "2f55eab43f553283af1c9be11a7d2cf1048e010fdc32176ebdd743ac3bde9402",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "29e6cd231b050fd3340d4d339f282e7874201d8197f7e3ca513a6bf463687ab6": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Surface57.lean",
+    "stored": "29e6cd231b050fd3340d4d339f282e7874201d8197f7e3ca513a6bf463687ab6",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "af1db277c6699668fba405f66eb1074317aea4eaf332d07eb355f158e59a853c": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Sieve57.lean",
+    "stored": "8ca11629326fbb4d48fdd0eaafddb0297b752965ced34cedc5fa2d91740814f0",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "af48687d523d33c294b6acf6139236db2d5c54ab2e17a8833a25a3c8f3b21c63": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Shears57.lean",
+    "stored": "af48687d523d33c294b6acf6139236db2d5c54ab2e17a8833a25a3c8f3b21c63",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "e2bc2de427f661730ee0bfaef47273a3b76db2a07d5bd2ba7efed2a9c96900ae": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Classification58.lean",
+    "stored": "e2bc2de427f661730ee0bfaef47273a3b76db2a07d5bd2ba7efed2a9c96900ae",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "0f0d3c26d73f8e01fa1ad16baeb09bcb4a098474ac23d1ed14521cde4452d01f": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Model58.lean",
+    "stored": "0f0d3c26d73f8e01fa1ad16baeb09bcb4a098474ac23d1ed14521cde4452d01f",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "68bc7d4148035d1157c13c89267695cb4a5198d2bc17db528bf488311cae4b21": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Area58.lean",
+    "stored": "68bc7d4148035d1157c13c89267695cb4a5198d2bc17db528bf488311cae4b21",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "88758d121b0f8c1d28e19c75993477f67be9bde4b698fe02dc325649a088bad5": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Surface59.lean",
+    "stored": "88758d121b0f8c1d28e19c75993477f67be9bde4b698fe02dc325649a088bad5",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "150ed0c5245bd12156cdc85d1d57d074a34cd527173d7a3e71a72e70bfe6f9c0": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Pencil59.lean",
+    "stored": "150ed0c5245bd12156cdc85d1d57d074a34cd527173d7a3e71a72e70bfe6f9c0",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "f68dcaee9325910c895ac8f97810cb794201a1cbb35a33b58157891a7d895703": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Faces59.lean",
+    "stored": "f68dcaee9325910c895ac8f97810cb794201a1cbb35a33b58157891a7d895703",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "54041e9c80d73effc06bdaf46a3a68c8eca6622dc8414a04e8e729fc5e662fa8": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Germs60.lean",
+    "stored": "54041e9c80d73effc06bdaf46a3a68c8eca6622dc8414a04e8e729fc5e662fa8",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "91c4eae47bcacda4f833039ae19d082baf71f45aa9e551b873049f4e28d63c53": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Blowup60.lean",
+    "stored": "91c4eae47bcacda4f833039ae19d082baf71f45aa9e551b873049f4e28d63c53",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "04bff3affe9e447a816c1b38b52a77461513a59807fb4d12a704b251c47929f0": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Fibre60.lean",
+    "stored": "04bff3affe9e447a816c1b38b52a77461513a59807fb4d12a704b251c47929f0",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "a70e36fc8b5605319f1d2b5ad77fe2a4c627c5da5d00167f21c177e204ff7e64": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Marked61.lean",
+    "stored": "a70e36fc8b5605319f1d2b5ad77fe2a4c627c5da5d00167f21c177e204ff7e64",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "a342b6f8c52e5542da00d753958ac97fe18c35d3af691868c1a0d6995f9c4bd6": {
+    "path": "attacks/wave-24/repro/lean90/r27/Frozen.lean",
+    "stored": "a342b6f8c52e5542da00d753958ac97fe18c35d3af691868c1a0d6995f9c4bd6",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "d185e288729fd2997dffa2b6afd432bc7dbe691f68904cfa507dbd73ca92fa68": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Count62.lean",
+    "stored": "d185e288729fd2997dffa2b6afd432bc7dbe691f68904cfa507dbd73ca92fa68",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "1ed45a86905f288e0ab9ff380bee4a0c1f3112d3da1d1964725cc4101b5c28ee": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Local62.lean",
+    "stored": "1ed45a86905f288e0ab9ff380bee4a0c1f3112d3da1d1964725cc4101b5c28ee",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "d08368e3ee7070bce7fa6c42c16c0c5c560704536c18b20c113bb51ddf8eced8": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Smooth62.lean",
+    "stored": "d08368e3ee7070bce7fa6c42c16c0c5c560704536c18b20c113bb51ddf8eced8",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "acbcf7f5f8c530514f175184a7cc789067483797409e4d3325756eb374bb87eb": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Line62.lean",
+    "stored": "acbcf7f5f8c530514f175184a7cc789067483797409e4d3325756eb374bb87eb",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "7a694792e8d3d1252a05bea972ffb5a79babe66c673f43321149632730d2acf9": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Charts62.lean",
+    "stored": "7a694792e8d3d1252a05bea972ffb5a79babe66c673f43321149632730d2acf9",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "0d27d66c3c4d445620d834c99380a1f60c1d7bd50fb5a8ca76737069313abf86": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Jets62.lean",
+    "stored": "0d27d66c3c4d445620d834c99380a1f60c1d7bd50fb5a8ca76737069313abf86",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "40eabc98cc3f9e9fb9e1d129be931878dce77c172a8db12b66495f87c528cd77": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Rees62.lean",
+    "stored": "40eabc98cc3f9e9fb9e1d129be931878dce77c172a8db12b66495f87c528cd77",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "e5a266ca5379902c37a70dfd8bebcd8587bfede7a4116d9dc2e0871a33a1f5c8": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Generic62.lean",
+    "stored": "e5a266ca5379902c37a70dfd8bebcd8587bfede7a4116d9dc2e0871a33a1f5c8",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "3da90d9f8c6619951e20e020d46d9574abe41950ca2d40a2f7c45f3cfb351fc1": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Cartier62.lean",
+    "stored": "3da90d9f8c6619951e20e020d46d9574abe41950ca2d40a2f7c45f3cfb351fc1",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "d0a61c480ac21cd67c0c6cf0516c5d8696b53d9243f1dd2c1a305d7caf9897bb": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Global62.lean",
+    "stored": "d0a61c480ac21cd67c0c6cf0516c5d8696b53d9243f1dd2c1a305d7caf9897bb",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "cc6bcec40ab3e35da0e1350594736d81c9fad037cccbf28b2526af7fbf1ed206": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Fibre62.lean",
+    "stored": "cc6bcec40ab3e35da0e1350594736d81c9fad037cccbf28b2526af7fbf1ed206",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "65919607613ffd2ee463d4b73ff06e58dde8d1fe724f4938f5b7b5e7c95b1ccc": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Origin62.lean",
+    "stored": "65919607613ffd2ee463d4b73ff06e58dde8d1fe724f4938f5b7b5e7c95b1ccc",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "af9967dc9e7258714912e954a541a475401394a11dcd70f106b7d2d5fccdb06b": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Boundary62.lean",
+    "stored": "af9967dc9e7258714912e954a541a475401394a11dcd70f106b7d2d5fccdb06b",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "8a9f7845ace1e4b788224f508b3588c5df3d234d2aa865bb6257ed5de6930b04": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Twist62.lean",
+    "stored": "8a9f7845ace1e4b788224f508b3588c5df3d234d2aa865bb6257ed5de6930b04",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "b11eb3864b911c79a11576250627af4d9b3880ae1a3e5e80ae57efb4aa0c46aa": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Projective62.lean",
+    "stored": "b11eb3864b911c79a11576250627af4d9b3880ae1a3e5e80ae57efb4aa0c46aa",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "d3173ed0344576133a047d4117285c19c9f27c3293cf7e2d3878b7f2c7c405f7": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Successor62.lean",
+    "stored": "d3173ed0344576133a047d4117285c19c9f27c3293cf7e2d3878b7f2c7c405f7",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "0092a2f590a8e930e4e11b681f0e8d5c438890b9798f59b3658936f2be9ae624": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Integral62.lean",
+    "stored": "0092a2f590a8e930e4e11b681f0e8d5c438890b9798f59b3658936f2be9ae624",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "3b0bb8a8ae1991b6871ef245b4f1f22fa91c2d1eab84cd12da78a395f36e13c2": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Division62.lean",
+    "stored": "3b0bb8a8ae1991b6871ef245b4f1f22fa91c2d1eab84cd12da78a395f36e13c2",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "36427968fc9e25f702d49273315f3a22bd55dcee7f9a91f06d6f16558510305c": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Residue62.lean",
+    "stored": "36427968fc9e25f702d49273315f3a22bd55dcee7f9a91f06d6f16558510305c",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "6f8ec2b72dbf066347a93775cd4af26f305d210d5887696224b93227c2450f62": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Point62.lean",
+    "stored": "6f8ec2b72dbf066347a93775cd4af26f305d210d5887696224b93227c2450f62",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "752842b0473ccee31929ed3825ffa7dcfdc87c8552cf62cd2c1e50744eadc8ce": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Successor63.lean",
+    "stored": "752842b0473ccee31929ed3825ffa7dcfdc87c8552cf62cd2c1e50744eadc8ce",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "57ffab1996b1422e15fa9a073f4afe6cfe4c074a618147417491fcd737e42114": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Prepare63.lean",
+    "stored": "57ffab1996b1422e15fa9a073f4afe6cfe4c074a618147417491fcd737e42114",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "5b59e5d23b719507b9c79c1d6d57d9feb65f14512b77eac53fba1e3d97360a0c": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Orbits63.lean",
+    "stored": "5b59e5d23b719507b9c79c1d6d57d9feb65f14512b77eac53fba1e3d97360a0c",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "41c0a669f243342b46c70e3b7acbcf37431bb4505ee93554f0cb6d3c43057820": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Terminal63Targets.lean",
+    "stored": "15b7909da51fc0701d3aa6e35bc5a25065e8bf2e4891e6289f2d7a81f971d218",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "84a4b30aedc032538edacd5c969f567482dc5c4b4dd601fe54b88b40e7096a23": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Terminal63.lean",
+    "stored": "dceda695f80abcabf48b01938adac94a34d9ff5c3a93d2499f12920b8ca6db76",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "9ea10b4cc07c4efdf8895462dcb61cc8ae055803529ae82626138f38d8c47053": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Terminal63Critical.lean",
+    "stored": "2f4cc1032c0d76ad47ada6b6a573732a9b30c5b9d88ed82ce532eb4b8708268c",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "4e3445ea12968a1b8f538d2eec6b8dc043173cdfc9cf7bbb3a9464dbd88a3212": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27LogCharts64Targets.lean",
+    "stored": "4e3445ea12968a1b8f538d2eec6b8dc043173cdfc9cf7bbb3a9464dbd88a3212",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "5c24d5d186d0301a0f206ee8cc084e5ce75d731ade5453862af0b2362e049601": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27LogCharts64.lean",
+    "stored": "5c24d5d186d0301a0f206ee8cc084e5ce75d731ade5453862af0b2362e049601",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "e14c6d88450e7df88187064cf35f744815abebeb6758627235777264a4941e4e": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27LogDriver64.lean",
+    "stored": "e14c6d88450e7df88187064cf35f744815abebeb6758627235777264a4941e4e",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "fddbab3c4135eb1c70d51924d3fbfbbbfcd6777df2f44923e08cf834cd7fdd83": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Charts64Gluing.lean",
+    "stored": "fddbab3c4135eb1c70d51924d3fbfbbbfcd6777df2f44923e08cf834cd7fdd83",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "9b2fd5fd9b4d05f78343d2862e6ab9faa5af26d1f1f4269fa7a0e1bb3f9ba3aa": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27EndCharts64.lean",
+    "stored": "9b2fd5fd9b4d05f78343d2862e6ab9faa5af26d1f1f4269fa7a0e1bb3f9ba3aa",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "29a20c5b15fbdf97554b36ea826acfa660c0f3fe416edc2a1aeddf4a0dee3cee": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Charts64Driver.lean",
+    "stored": "b7409417b995f8c05c02300fae14f93413d20feff604ff4b20270f50ef56d827",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "ffdc4737200717f25059790e8d8695f8d38a7e0d4c535e8da2a62b5925113070": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Canonical64Targets.lean",
+    "stored": "ffdc4737200717f25059790e8d8695f8d38a7e0d4c535e8da2a62b5925113070",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "ff281b479b5d4a1fe7a1f41d5b08b725db8f53bfab266009332004da73fcc57f": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Canonical64Charts.lean",
+    "stored": "ff281b479b5d4a1fe7a1f41d5b08b725db8f53bfab266009332004da73fcc57f",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "caca4fb573d69a604f2601e93ac63e5d33044672310bc0a783ee3029db71d0f2": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Canonical64Assembly.lean",
+    "stored": "caca4fb573d69a604f2601e93ac63e5d33044672310bc0a783ee3029db71d0f2",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "014a151131ad23a63071dc9d542c0e20057a9d550b83ed74d7f063ec1e2e0114": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Canonical64.lean",
+    "stored": "014a151131ad23a63071dc9d542c0e20057a9d550b83ed74d7f063ec1e2e0114",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "a8b6300d73bf74caa4d4ac17ed512d73fc3d9623af1dc2c323dad0f52358d775": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Canonical64Driver.lean",
+    "stored": "a8b6300d73bf74caa4d4ac17ed512d73fc3d9623af1dc2c323dad0f52358d775",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "664dc2855a3e489f4c0b99dda0447b41b30a692005b7f968e2dc90fcd8887083": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Tail65Targets.lean",
+    "stored": "664dc2855a3e489f4c0b99dda0447b41b30a692005b7f968e2dc90fcd8887083",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "55f0f4fd5079d09ac398fe3b70b04c54e73e141506f5aa7499c5df6ff2756fa5": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Tail65.lean",
+    "stored": "55f0f4fd5079d09ac398fe3b70b04c54e73e141506f5aa7499c5df6ff2756fa5",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "67fc33f458659959f75ee373db028d95fceccf8647db87eca67f8b57e23a6e87": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Line65Targets.lean",
+    "stored": "67fc33f458659959f75ee373db028d95fceccf8647db87eca67f8b57e23a6e87",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "47dacaf6e0504aee3b2caf396248cbac36082a4828b1dc240e562df0e1cd2f10": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Line65.lean",
+    "stored": "47dacaf6e0504aee3b2caf396248cbac36082a4828b1dc240e562df0e1cd2f10",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "61c7fdea2248b6048dc77e7e32da744562edd52c1189a3e826d0a8982ef7fba7": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Line65Driver.lean",
+    "stored": "61c7fdea2248b6048dc77e7e32da744562edd52c1189a3e826d0a8982ef7fba7",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "08761d22439c9760fa478993d846006f5af3cbee496fc061029900f4893836fa": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Plane65Targets.lean",
+    "stored": "08761d22439c9760fa478993d846006f5af3cbee496fc061029900f4893836fa",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "7d05ac2e40b6bbc50a663a180206857dc3544bd793501d3e49308796ebfcbbd9": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Plane65Germs.lean",
+    "stored": "7d05ac2e40b6bbc50a663a180206857dc3544bd793501d3e49308796ebfcbbd9",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "ee88b935800bfb6f96c2634d7a66587ac4d4b79abd73d70993592960828a5a41": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Plane65.lean",
+    "stored": "ee88b935800bfb6f96c2634d7a66587ac4d4b79abd73d70993592960828a5a41",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "20b138c8556339cb947c53c61e7087bef796a6222b12915a7beefeebde13a891": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Plane65Driver.lean",
+    "stored": "20b138c8556339cb947c53c61e7087bef796a6222b12915a7beefeebde13a891",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "0ef54cfdf0dfe0bfb6142e7136c51727cca00d3c16c1a42472018bd9e00b06b6": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Sector65Targets.lean",
+    "stored": "0ef54cfdf0dfe0bfb6142e7136c51727cca00d3c16c1a42472018bd9e00b06b6",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "5de2feec189c17d2d3b0bbd9b5df5c94816aedb54374ae00290f9d86bf31a5ea": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Sector65Primes.lean",
+    "stored": "5de2feec189c17d2d3b0bbd9b5df5c94816aedb54374ae00290f9d86bf31a5ea",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "a30aa0183544f5752535052df3188ad6d02f4956395153f111d92143d061b601": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Sector65Support.lean",
+    "stored": "a30aa0183544f5752535052df3188ad6d02f4956395153f111d92143d061b601",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "3d69d25f7188e72f10172999f6be4bcb18ce27abe433419dfdd4c95e0f51b2d7": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Sector65Restriction.lean",
+    "stored": "3d69d25f7188e72f10172999f6be4bcb18ce27abe433419dfdd4c95e0f51b2d7",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "47865d71acd6ebde3ac105df94e3ab775e05822fad2d57bdc7810950bce46b7e": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Sector65Boundary.lean",
+    "stored": "47865d71acd6ebde3ac105df94e3ab775e05822fad2d57bdc7810950bce46b7e",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "17e169f15eacfbec446ee00bcca2f59a9424e437b55e2e5ddb1400fac0832ef4": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Sector65.lean",
+    "stored": "17e169f15eacfbec446ee00bcca2f59a9424e437b55e2e5ddb1400fac0832ef4",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "d0923c4d1a88425d5e3c652690c503782587f7dbbf00b0b81e3aef65e5f9061c": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Sector65Controls.lean",
+    "stored": "d0923c4d1a88425d5e3c652690c503782587f7dbbf00b0b81e3aef65e5f9061c",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "9e65c061a943bc3af1b752eff08a4b53e4780728227d55ce55400b930378cd84": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Sector65Application.lean",
+    "stored": "9e65c061a943bc3af1b752eff08a4b53e4780728227d55ce55400b930378cd84",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "aed7e074cb9bf9ffb0ce07804abcfcd0c45c5cf30e4028c15220b6bba89a44a8": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Initial66Targets.lean",
+    "stored": "073432704f19fbef7d7a37024a3911d3889492745349962f10abf5101722996c",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "bd76e9600c0326d2eccbf7551b422ce8929cbdbe8e98f017e6d478fe5b0f2e5e": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Initial66.lean",
+    "stored": "bd76e9600c0326d2eccbf7551b422ce8929cbdbe8e98f017e6d478fe5b0f2e5e",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "c6d173146e8560f43823bdb66beac8ad1249ac7359d7f1c1668a0b0fe02080ab": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Initial66Driver.lean",
+    "stored": "c6d173146e8560f43823bdb66beac8ad1249ac7359d7f1c1668a0b0fe02080ab",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "7da62175bc98d1d874180dcc9932f8defa24f6dede5ece26687d07673ccead10": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Step66Targets.lean",
+    "stored": "daa525dc99c1404f7b0a96f8b15538ecec0ae22c44ed4f9186fcd1e36f8deb61",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "68d274f05441f7dacf16631cc72aa4706c60207df49a19d2fcc57e9db034fa35": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Step66.lean",
+    "stored": "68d274f05441f7dacf16631cc72aa4706c60207df49a19d2fcc57e9db034fa35",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "5b105a1015c94a6234208207ad6176ea0c8c86ef5ef7341a440fc2e4d9084816": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Step66Application.lean",
+    "stored": "5b105a1015c94a6234208207ad6176ea0c8c86ef5ef7341a440fc2e4d9084816",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "7c2a7566d253075078f44aa0eb311468192d776857952042390db766deb638bd": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Real66Freeze.lean",
+    "stored": "7c2a7566d253075078f44aa0eb311468192d776857952042390db766deb638bd",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "8eed5b8c686612037d514605254d74b233697b04ec8abccf982bf0aaf5c8f5b3": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Real66.lean",
+    "stored": "8eed5b8c686612037d514605254d74b233697b04ec8abccf982bf0aaf5c8f5b3",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "0ad21598c3f2e825b24eff8aa9a21e54d86941d849701ebdfe11052109732de5": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Real66Driver.lean",
+    "stored": "0ad21598c3f2e825b24eff8aa9a21e54d86941d849701ebdfe11052109732de5",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "bf544198f1013b541260cc354d4dd0b25a914728cbd7819ce029999643cfa4a3": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Sector66Targets.lean",
+    "stored": "bf544198f1013b541260cc354d4dd0b25a914728cbd7819ce029999643cfa4a3",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "0c35cb788aa1c9264046c448c1728ef5016688896670a6c6f72d95b651d5f06b": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Sector66.lean",
+    "stored": "0c35cb788aa1c9264046c448c1728ef5016688896670a6c6f72d95b651d5f06b",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "a885be15f670e4fad92e0cde098ef3d798967bf8a5474230ee9de98911d06a40": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Sector66Places.lean",
+    "stored": "a885be15f670e4fad92e0cde098ef3d798967bf8a5474230ee9de98911d06a40",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "a98b275ecebc6ffd8ec879416d59cd8641f3f1d218131f50d8b239989e6fdb41": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Sector66Driver.lean",
+    "stored": "a98b275ecebc6ffd8ec879416d59cd8641f3f1d218131f50d8b239989e6fdb41",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "89b0df5709f93d7496ab985e6a844692610b884e6ef8e92ebc957fd54540efc2": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Tails67FreezeB.lean",
+    "stored": "906e111c9334241bae414f8e8840aa41fec5263a8b0a30ea6d03d9662b18fbc4",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "f6614db468ffecfba5a6e7c2e02644225395d3262e91ec6163759d2ec2e0101f": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Tails67.lean",
+    "stored": "e7c54338c5ddca8cfe4d2aa2000116beeef42e30099898bf240b44408ceaadf2",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "19a0a95e79eb6c58def053ccedbe526af1fbd01d7530401109666a6272674918": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Apply67.lean",
+    "stored": "12b751743fc5de7f007aba8da0c222dd6017ca6b78827311561ed252feb8fcd3",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "09284cdd4dd790290c8efd73be875f44d08c9402afd7a549f40f24ac158f416a": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Lists67Data.lean",
+    "stored": "09284cdd4dd790290c8efd73be875f44d08c9402afd7a549f40f24ac158f416a",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "c7da00d2bf86e1598fb919fc75a795eb2e860a5815b688ac7f68cba9cae465bb": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Lists67Freeze.lean",
+    "stored": "c7da00d2bf86e1598fb919fc75a795eb2e860a5815b688ac7f68cba9cae465bb",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "d271334dd8e2bd9fe7219c453581235b9344ad35c64ac63ff8896d1cf77e08ff": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Lists67.lean",
+    "stored": "d271334dd8e2bd9fe7219c453581235b9344ad35c64ac63ff8896d1cf77e08ff",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "2cceada09cb5041420ac30e62f13fa8fc37ab6881a8907f7b29577d99ae69252": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Lists67ScalarFreeze.lean",
+    "stored": "2cceada09cb5041420ac30e62f13fa8fc37ab6881a8907f7b29577d99ae69252",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "94351638a7ab5a371210f547107d379517e70712eb4169b3fcc86d2831b97d9b": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Lists67BaseChange.lean",
+    "stored": "94351638a7ab5a371210f547107d379517e70712eb4169b3fcc86d2831b97d9b",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "79cbf1d026962cfbd5dc64b673ffcda6168ae6d1ca2dd1c7a914b7923aee64cb": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Lists67Driver.lean",
+    "stored": "79cbf1d026962cfbd5dc64b673ffcda6168ae6d1ca2dd1c7a914b7923aee64cb",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "3e61a563292c884a7a94f6f8cb07eb0efebb98b36a46b0156031c1cc98395acb": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Composed67Freeze.lean",
+    "stored": "3e61a563292c884a7a94f6f8cb07eb0efebb98b36a46b0156031c1cc98395acb",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "4776ea69fdf887b5e7ddca040b46733b22eff8a213a43d2e3048730da12ca093": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Composed67.lean",
+    "stored": "4776ea69fdf887b5e7ddca040b46733b22eff8a213a43d2e3048730da12ca093",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "f348cc6e5ced98b9723669e3e38f6203e75cd6ff9c9c42fa90f5442e2321b621": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Composed67Driver.lean",
+    "stored": "f348cc6e5ced98b9723669e3e38f6203e75cd6ff9c9c42fa90f5442e2321b621",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "c7640e01808a77d3c5db2a7f2257d19925b72c7957b9f533472b54b6692e72aa": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Transverse67Freeze.lean",
+    "stored": "c7640e01808a77d3c5db2a7f2257d19925b72c7957b9f533472b54b6692e72aa",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "8b7de7e3b783ab149c1941642f393829b0e7b40528232d547c2537e2833be0f5": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Transverse67.lean",
+    "stored": "8b7de7e3b783ab149c1941642f393829b0e7b40528232d547c2537e2833be0f5",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "a1143b26bd7c935ac6b4cdf71d528a7fcdc56868e4c476a79a6857b5a40a9ad1": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Transverse67Driver.lean",
+    "stored": "a1143b26bd7c935ac6b4cdf71d528a7fcdc56868e4c476a79a6857b5a40a9ad1",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "84bce42f94b49f8f9f0bd8d60d2daf591377915dfbb5eaef5194b1804a8cce67": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Transverse67Incidence.lean",
+    "stored": "84bce42f94b49f8f9f0bd8d60d2daf591377915dfbb5eaef5194b1804a8cce67",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "23a35f726daef75255709af45b3f78cc4623065a6bec0cc9e1f399fa7d0fc3af": {
+    "path": "attacks/wave-24/repro/lean90/r27/Growth68Freeze.lean",
+    "stored": "acc451ea765e96a290802a7744d1d5429e71bac4a5ece3fb9f2ee5fd6a2f3f83",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "b6125218c211df4cb7ab67cc97fc272db0a60f6438a268714a78d6813696a586": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Growth68.lean",
+    "stored": "dc8e96c38509a5e192b823b4f6dc3f3e487fd05ef4925e9532368057b39d1d16",
+    "lf": 2,
+    "suffixes": {
+      "108": "  "
+    }
+  },
+  "ce547117e8d9eba641e3f18f57ca62417f5eb276b3e21226c403b123bc86bc99": {
+    "path": "attacks/wave-24/repro/lean90/r27/Growth68Apply.lean",
+    "stored": "ce547117e8d9eba641e3f18f57ca62417f5eb276b3e21226c403b123bc86bc99",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "7819d467211e4c30d209a2833e6d9fdcb9ba1060da8fd410b57741746d3f7250": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Model68Freeze.lean",
+    "stored": "7819d467211e4c30d209a2833e6d9fdcb9ba1060da8fd410b57741746d3f7250",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "bf0ed0202e0212e4ba9b98170f4076f6c0476fb372272493e4083497874ee8d0": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Model68.lean",
+    "stored": "bf0ed0202e0212e4ba9b98170f4076f6c0476fb372272493e4083497874ee8d0",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "632069987ad7b3cf1c1268f915b48a5afd1fe8311127fd1884cccb723a1f6482": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Model68Driver.lean",
+    "stored": "632069987ad7b3cf1c1268f915b48a5afd1fe8311127fd1884cccb723a1f6482",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "4b600c341dff6fba5269d858f8f3140f7d4ce4ca6059fb137c8527830e1407c7": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Log68Lock.lean",
+    "stored": "2a50f85197bf7917b62362fdb7c6e9e2035a64a1a4e9989656345e1eae988687",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "8c5f01be4aa8844067a2a799cec598239a56fd458d89015a34d35a1aee5d2b32": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Log68.lean",
+    "stored": "b79de8868cacdd32689215fd3f69af942992922b28a9d41b5baf4ff0b3bc5999",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "5295abec825803e5884e1cc94f82c59ec6902b46669a4fdd813af495b1f6f906": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Log68Local.lean",
+    "stored": "5295abec825803e5884e1cc94f82c59ec6902b46669a4fdd813af495b1f6f906",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "397fbcc5f59c0b63d64f094cb32a4f28219daaa778600a91d2468c0a91fc99c0": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Log68Driver.lean",
+    "stored": "a28845478a80892c7898b25e4dfebddfb75448a7158a358e2f44b9cbcfc9936c",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "06c729458fc3542538757b772e2688a70eba0e9807bc2a1edb08479f90c065cc": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Intersection68Freeze.lean",
+    "stored": "06c729458fc3542538757b772e2688a70eba0e9807bc2a1edb08479f90c065cc",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "a21b8bdf977a10ce54724a15e51c86492ea14ff6b914a5f5a0b47328b4b91980": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Intersection68.lean",
+    "stored": "8d4544a7d31747d410e4e370b98009b0cd11c0716eaf649b9c2ff433220d8a40",
+    "lf": 3,
+    "suffixes": {}
+  },
+  "f34155b0dea38354c1308db4baf0e46bae30876607d552e3f0103ef56164dbee": {
+    "path": "attacks/wave-24/repro/lean90/r27/Adjoint69Freeze.lean",
+    "stored": "f34155b0dea38354c1308db4baf0e46bae30876607d552e3f0103ef56164dbee",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "849a38c47c71317e466b5ff256bd3a89dddb859de13dabd015c8595a5babc1e7": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Adjoint69.lean",
+    "stored": "849a38c47c71317e466b5ff256bd3a89dddb859de13dabd015c8595a5babc1e7",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "6859dccb6b814a43704cd07eb53e5c4471e99a1da17ce9d3ba2186c633e148cb": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Adjoint69Marks.lean",
+    "stored": "6859dccb6b814a43704cd07eb53e5c4471e99a1da17ce9d3ba2186c633e148cb",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "a7c28ad3fcd8e123205e156f646d58092ec57dcef09d9520539ab65331429260": {
+    "path": "attacks/wave-24/repro/lean90/r27/Adjoint69Apply.lean",
+    "stored": "a7c28ad3fcd8e123205e156f646d58092ec57dcef09d9520539ab65331429260",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "1feca5f0191205a9f77fc6fa75ce4ce90d783cf586356a21c2574fba5db429ca": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Refine69Freeze.lean",
+    "stored": "1feca5f0191205a9f77fc6fa75ce4ce90d783cf586356a21c2574fba5db429ca",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "02907a10781c535caf9a94ad2216aef637599871f7df4600cd75c7a8e22c4ce6": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Refine69.lean",
+    "stored": "02907a10781c535caf9a94ad2216aef637599871f7df4600cd75c7a8e22c4ce6",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "741c8c6d95e30e2b23d76664eeac53d0f45abfdeb8fa8fdf0dffa9af90dab210": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Refine69Paths.lean",
+    "stored": "741c8c6d95e30e2b23d76664eeac53d0f45abfdeb8fa8fdf0dffa9af90dab210",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "ba3413058ae995549691605db8a5b1ec796fcd8a291f911dc60c8fc2454fe252": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Refine69Driver.lean",
+    "stored": "ba3413058ae995549691605db8a5b1ec796fcd8a291f911dc60c8fc2454fe252",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "822f838d079072fa8b3f9bdfd4be2d49cbf576bf27b896c70fd1dbb2512173d5": {
+    "path": "attacks/wave-24/repro/lean90/r27/Marks69Freeze.lean",
+    "stored": "fc05a35300b392fad7d1a86623e1863ba0f0f06253752326c49fb40425689bcd",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "d47cd8b5f12a47960762e07be677981d8ee4cb02b67938093b67c8692d44c807": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Marks69.lean",
+    "stored": "d47cd8b5f12a47960762e07be677981d8ee4cb02b67938093b67c8692d44c807",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "e93274dd6f66e8a70cc1001b4be6d2a4b68d35d92b75d97012a60f3d8cb6a7e5": {
+    "path": "attacks/wave-24/repro/lean90/r27/Marks69Apply.lean",
+    "stored": "e93274dd6f66e8a70cc1001b4be6d2a4b68d35d92b75d97012a60f3d8cb6a7e5",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "100d09940a996d4955036049ca8d1d0ee55c5ceacf10d208c72a2fef5f08ed9a": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Balance69Freeze.lean",
+    "stored": "09291623d7f06e6e7cf854e7c9f5197df1f364e2ea74a22cd4fbdd869bc144b5",
+    "lf": 3,
+    "suffixes": {}
+  },
+  "4322a97e15dbf7aec453aba733ff7b8436b2502d20410646aa8cd8c30188d6b7": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Balance69.lean",
+    "stored": "e94a462c1783ed1a4263a88484f8c034c283e8cc485c7d1da87e99e71f60b357",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "1e178b9d97e0506a90488da1da93363fbe83d19ef41ec195af44212868a49822": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Balance69Apply.lean",
+    "stored": "1e178b9d97e0506a90488da1da93363fbe83d19ef41ec195af44212868a49822",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "1cca8c5f20093a2950c2abff71fed1ea8f8ddfa4bfb8c246b31c42d7d4856048": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Intersection68Controls.lean",
+    "stored": "d7087fb1e1548f0458c2b46bd840ae18b0c5ea7eec8685bbf9b0fd7293990af1",
+    "lf": 3,
+    "suffixes": {}
+  },
+  "dffb152a2ae076af83ba895c486839056012a32967603077dd8e97c20b73003f": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Intersection68Driver.lean",
+    "stored": "dffb152a2ae076af83ba895c486839056012a32967603077dd8e97c20b73003f",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "7e79651a6fa9bfbdae236bf09a61f66cd982c887d3e4dd73cb63529f6b28e860": {
+    "path": "attacks/wave-24/repro/lean90/r27/Maps70Freeze.lean",
+    "stored": "133067e97cfff0344ad43b3887ada4c076af55326705fe4bb0f5e7e884b5ea13",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "a187fb696345f4add2d30f6618bbeacdb5550c0e43b3a057e94d53aaf32fb3e9": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Maps70.lean",
+    "stored": "2a0864b91f09287c2e913abd771119bdb8c77c285749ab202caf446fc910604c",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "16c7ec57b130d6031f6ab9a1412e8299687ab4c189f53537f14a6e4aef9f62bf": {
+    "path": "attacks/wave-24/repro/lean90/r27/Maps70Apply.lean",
+    "stored": "16c7ec57b130d6031f6ab9a1412e8299687ab4c189f53537f14a6e4aef9f62bf",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "11be1cba22de1388758b800318892a0ff32d4289e88d5def1cc1ce25e010247e": {
+    "path": "attacks/wave-24/repro/lean90/r27/Degree70Freeze.lean",
+    "stored": "8fa7377842e727be869ef0a9dcc89666ff934035d505ee2b6872be23d52f0c2d",
+    "lf": 1,
+    "suffixes": {
+      "94": "    "
+    }
+  },
+  "7e5dc6ea60fe74a58f7959470883211fb475be3d71e8a26ac7eb1cb0c88ef584": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Degree70.lean",
+    "stored": "7e5dc6ea60fe74a58f7959470883211fb475be3d71e8a26ac7eb1cb0c88ef584",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "9f0bf116d5a03d5e41d08f1172ac9f5d6a3510132978b5907cef674250bfebaf": {
+    "path": "attacks/wave-24/repro/lean90/r27/Degree70Apply.lean",
+    "stored": "9f0bf116d5a03d5e41d08f1172ac9f5d6a3510132978b5907cef674250bfebaf",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "2127bb35ab34282c61907edca4342fa33a56e44a360140365f10a64e01ed7eb4": {
+    "path": "attacks/wave-24/repro/lean90/r27/Germs70Freeze.lean",
+    "stored": "2127bb35ab34282c61907edca4342fa33a56e44a360140365f10a64e01ed7eb4",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "d55bf50d4693037f6547bd43440ab831e97ca527033d92b6af54892b1df9cd78": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Germs70.lean",
+    "stored": "d55bf50d4693037f6547bd43440ab831e97ca527033d92b6af54892b1df9cd78",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "69d841d2ef61a3a996e3a2dfbf852b2855fc489c312c7c1194bf9c1dc7365cba": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Germs70Origin.lean",
+    "stored": "69d841d2ef61a3a996e3a2dfbf852b2855fc489c312c7c1194bf9c1dc7365cba",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "aaf189c16a10ffa6a5d8bb6fa2a976b4ed1376aa410624a72493cf83c37b7ff9": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Germs70Log.lean",
+    "stored": "0db50aba07d0f37a9d4d408e1bab04d4ec00b447a89eca67fffd817e54b680ef",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "de0a8330dfb3e7469ffcefbd6c375596957deb48344dadd70aeaca0594d84a5c": {
+    "path": "attacks/wave-24/repro/lean90/r27/Germs70Apply.lean",
+    "stored": "de0a8330dfb3e7469ffcefbd6c375596957deb48344dadd70aeaca0594d84a5c",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "a58cc65d2444f5ef08dad702639367431c5a6692c702ea879ebef0df44ead65c": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Trace70Freeze.lean",
+    "stored": "a0d081fecd72c256c573da20cf0533c2d971593d0bb9c26a71cf3f19aa52b72b",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "410233daeafe475b63157b2047c59b2171fcded8b073c6db4ebe0ab4f0fa642c": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Trace70.lean",
+    "stored": "410233daeafe475b63157b2047c59b2171fcded8b073c6db4ebe0ab4f0fa642c",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "8df39b42f1bd7431bbc06fc4a144344bfa5876eba5bc94790d9042169da0624c": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Rank70.lean",
+    "stored": "8df39b42f1bd7431bbc06fc4a144344bfa5876eba5bc94790d9042169da0624c",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "7f6b2ff4bb88e87a843e4d1a7c6cfdcda97ac51d3c41d8bbc8cf2edf2c8fb783": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Trace70Apply.lean",
+    "stored": "7f6b2ff4bb88e87a843e4d1a7c6cfdcda97ac51d3c41d8bbc8cf2edf2c8fb783",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "c5a032b6312eb0665dea699218367859a731c1a5c243ab7e84b49e5fd2f68c1e": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Reached71Freeze.lean",
+    "stored": "c5a032b6312eb0665dea699218367859a731c1a5c243ab7e84b49e5fd2f68c1e",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "dcd2cd13001c33b5b799953c6a34b18cbb926db9af1ee25d23b460dc3b7c7175": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Reached71.lean",
+    "stored": "dcd2cd13001c33b5b799953c6a34b18cbb926db9af1ee25d23b460dc3b7c7175",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "30be8a868e2b7819164c1e2af31b163cc777916c07d9dd2d9c4fc0eeae66c196": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Reached71Apply.lean",
+    "stored": "30be8a868e2b7819164c1e2af31b163cc777916c07d9dd2d9c4fc0eeae66c196",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "22ed6a0bfdfc3d80bc4903f4869c919ff4b6d812eb4d96510a8795c67f995dd5": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Projection71Freeze.lean",
+    "stored": "22ed6a0bfdfc3d80bc4903f4869c919ff4b6d812eb4d96510a8795c67f995dd5",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "399053d2eedd5b645320320660e697a5dd055b1b7363d693da23fe4cd9a8f36c": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Projection71.lean",
+    "stored": "399053d2eedd5b645320320660e697a5dd055b1b7363d693da23fe4cd9a8f36c",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "615e0f74b552d164c33a86244888890c7a23770bdde4d0ab163d8eeec8f54989": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Projection71Apply.lean",
+    "stored": "615e0f74b552d164c33a86244888890c7a23770bdde4d0ab163d8eeec8f54989",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "b80709bc4855f6fb5c30446ba6cee62f015e438a74889d363df0f5037bbbd366": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Marked71Freeze.lean",
+    "stored": "b80709bc4855f6fb5c30446ba6cee62f015e438a74889d363df0f5037bbbd366",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "8f30ea650fc92f8906d8341bee57f6d39c9655ea211b5b9a86e566b74d35dca9": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Marked71.lean",
+    "stored": "8f30ea650fc92f8906d8341bee57f6d39c9655ea211b5b9a86e566b74d35dca9",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "683d82caed8117216d06b0e13ee55700acfba5de8915ca605b8f06c457dbf474": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Marked71Apply.lean",
+    "stored": "683d82caed8117216d06b0e13ee55700acfba5de8915ca605b8f06c457dbf474",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "93d4d13a011548e76ddda402f9e5a0e0b576d47c9553ee4d238e2f00b0487636": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Connected71Freeze.lean",
+    "stored": "93d4d13a011548e76ddda402f9e5a0e0b576d47c9553ee4d238e2f00b0487636",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "e8c40149833546f168b00f27081afdd29adf60acc620b944acf3b5f00db083a1": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Connected71.lean",
+    "stored": "a7ab4ca96265c428bd42e25588b19108bfd7c7659fa2f749be2a006047907aad",
+    "lf": 1,
+    "suffixes": {
+      "85": " "
+    }
+  },
+  "670c82f73943f372638fd7db37d819aa866bfc502d5d07b8f7a24ac8da2171fb": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Connected71Apply.lean",
+    "stored": "670c82f73943f372638fd7db37d819aa866bfc502d5d07b8f7a24ac8da2171fb",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "c0ad74d095ad3483f8b32fa997f99aaab87413432da8c0749696eb5c27f080f2": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Rigid73Freeze.lean",
+    "stored": "c0ad74d095ad3483f8b32fa997f99aaab87413432da8c0749696eb5c27f080f2",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "01aaa7b7e04972c3569320a1a2150d510fe4a8998a91a3b4aec846e7bdda657b": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Rigid73.lean",
+    "stored": "01aaa7b7e04972c3569320a1a2150d510fe4a8998a91a3b4aec846e7bdda657b",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "0ab39f0204faefae9cd8468bd86b08b8fe3e57d9f3b379968f2fb9a73e4c6e2c": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Rigid73Apply.lean",
+    "stored": "0ab39f0204faefae9cd8468bd86b08b8fe3e57d9f3b379968f2fb9a73e4c6e2c",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "7a0ae72c36365937066774ff4e5a7e1aaeb827de484726325b6d0cbe0249b02b": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Exclude73Freeze.lean",
+    "stored": "7a0ae72c36365937066774ff4e5a7e1aaeb827de484726325b6d0cbe0249b02b",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "1a7cf69a1035dbdb0bcae371227e7926e3bee094aefc7c09089c9a4c49dc1953": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Exclude73.lean",
+    "stored": "1a7cf69a1035dbdb0bcae371227e7926e3bee094aefc7c09089c9a4c49dc1953",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "d37234eef8424ffdfa6e9cf4a3d0905d7418c0171d6825f147af5b456503f39f": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Exclude73Apply.lean",
+    "stored": "d37234eef8424ffdfa6e9cf4a3d0905d7418c0171d6825f147af5b456503f39f",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "1935a0f244b9dabd9ff9654be293280539ea42854fe485859b83c9dacf6d1e5d": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27LogBound73Freeze.lean",
+    "stored": "1935a0f244b9dabd9ff9654be293280539ea42854fe485859b83c9dacf6d1e5d",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "95fe3ed4a1fc78259c5119b40a63e233495a570582eea4c3f20cb1a141efbd3f": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27LogBound73.lean",
+    "stored": "95fe3ed4a1fc78259c5119b40a63e233495a570582eea4c3f20cb1a141efbd3f",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "ff3807752fb8664890c90f51fccc5b65bdb059d14c58a49ec7cfff15cd4a3935": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27LogBound73Apply.lean",
+    "stored": "ff3807752fb8664890c90f51fccc5b65bdb059d14c58a49ec7cfff15cd4a3935",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "ebe9243153954a00f47e024db7a50cab310d884b401921d11256596cecd5ee97": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Fibre77Freeze.lean",
+    "stored": "ebe9243153954a00f47e024db7a50cab310d884b401921d11256596cecd5ee97",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "9ca7bd73e36f50dc4c916e76fd81227f461f62d371b5922e92e9499184e5d86f": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Fibre77.lean",
+    "stored": "9ca7bd73e36f50dc4c916e76fd81227f461f62d371b5922e92e9499184e5d86f",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "eaf797258d97de1b8d98c52f37152820b8e8b7020e4ad752e9aca17ecfff3aca": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Fibre77Apply.lean",
+    "stored": "eaf797258d97de1b8d98c52f37152820b8e8b7020e4ad752e9aca17ecfff3aca",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "75ea6a29c8c830ea1a4a42815ae5fbb4242deb481d1b43c03f8b8d53e6bbc1ec": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Join77Freeze.lean",
+    "stored": "75ea6a29c8c830ea1a4a42815ae5fbb4242deb481d1b43c03f8b8d53e6bbc1ec",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "78449430dae5c70d46a4d885d7dc1a3141bfa6b5e57c48059901cc59bb8f1697": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Join77.lean",
+    "stored": "78449430dae5c70d46a4d885d7dc1a3141bfa6b5e57c48059901cc59bb8f1697",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "4c1faf47cf08e31486a62a56eb9781c43a89dac71b2d8367b172fc52379f09b3": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Join77Apply.lean",
+    "stored": "4c1faf47cf08e31486a62a56eb9781c43a89dac71b2d8367b172fc52379f09b3",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "9c1e9a91c6665336d71e13f4d8c81e54f654f374a4b6179e64588deb5e2443c9": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Height77Freeze.lean",
+    "stored": "9c1e9a91c6665336d71e13f4d8c81e54f654f374a4b6179e64588deb5e2443c9",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "cfca9974f9eb681ef71c0c6bad03cfee3a4e3e6bca573cd7728713ea2563e0de": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Height77.lean",
+    "stored": "cfca9974f9eb681ef71c0c6bad03cfee3a4e3e6bca573cd7728713ea2563e0de",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "153f68a16ca22cba830fd092b5f15f6882175d9d9775fbe4dbebaef57bc59832": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Height77Apply.lean",
+    "stored": "153f68a16ca22cba830fd092b5f15f6882175d9d9775fbe4dbebaef57bc59832",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "af4a352db9c455ad6684891336000077ff69b56749e12ff169fe18e3f1d74eb4": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Loss77Freeze.lean",
+    "stored": "af4a352db9c455ad6684891336000077ff69b56749e12ff169fe18e3f1d74eb4",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "e004815599bcf806b23025a21b3a6482f63907b1d2620bdd6b324fa767feb160": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Loss77.lean",
+    "stored": "e004815599bcf806b23025a21b3a6482f63907b1d2620bdd6b324fa767feb160",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "13ce39c860a04c68bb9b4b4aac47f6c70bc67056f7eff65bce872b3a88d4f7f7": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Loss77Apply.lean",
+    "stored": "13ce39c860a04c68bb9b4b4aac47f6c70bc67056f7eff65bce872b3a88d4f7f7",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "981eb4b376387b38f1e706de25138b00ea669494db1a7258bc8037495b743be0": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Grid80Freeze.lean",
+    "stored": "981eb4b376387b38f1e706de25138b00ea669494db1a7258bc8037495b743be0",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "7148234d3f1739e96d6e21659fe0494229492902a5c2913104ccd869749ab111": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Grid80.lean",
+    "stored": "7148234d3f1739e96d6e21659fe0494229492902a5c2913104ccd869749ab111",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "a9639c75d7b05eab4f3154ec8e351e4c2893d986427dd56beb72801ce6d1054f": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Grid80Apply.lean",
+    "stored": "a9639c75d7b05eab4f3154ec8e351e4c2893d986427dd56beb72801ce6d1054f",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "a0e40c0b0cc71e04e31b129b4f3b14f872fdce20207122e6fe0a6a3e0a6356f7": {
+    "path": "attacks/wave-24/repro/lean90/r27/CheckAxioms_R27Grid80.lean",
+    "stored": "a0e40c0b0cc71e04e31b129b4f3b14f872fdce20207122e6fe0a6a3e0a6356f7",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "dc8ac0989b2f120d53b1545b7132be840339a6f7ecf16e3ca7434733cc6f1359": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Locus81Freeze.lean",
+    "stored": "dc8ac0989b2f120d53b1545b7132be840339a6f7ecf16e3ca7434733cc6f1359",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "b02b93dec7c799bfb1d8470d25940192862c19e4839215bcc4efb443e1fb0bcf": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Locus81.lean",
+    "stored": "b02b93dec7c799bfb1d8470d25940192862c19e4839215bcc4efb443e1fb0bcf",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "9724f45feceb9fa71d0b572f22e576edff3abc805a74e1146523ae2934abba97": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Locus81Apply.lean",
+    "stored": "9724f45feceb9fa71d0b572f22e576edff3abc805a74e1146523ae2934abba97",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "850b1de9e9096e1637d97c2d307e3a7c23cfaecfce6cefa4ee645843e8f780f0": {
+    "path": "attacks/wave-24/repro/lean90/r27/CheckAxioms_R27Locus81.lean",
+    "stored": "850b1de9e9096e1637d97c2d307e3a7c23cfaecfce6cefa4ee645843e8f780f0",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "97060ae77b01d06b6c6a303d4213aaa9734f05067d0b78b5deaf54e3a1c069e7": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Metrics84Freeze.lean",
+    "stored": "97060ae77b01d06b6c6a303d4213aaa9734f05067d0b78b5deaf54e3a1c069e7",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "9db82b30664384faadc489a283c921b69550f05348519f6da2b7021f0976f690": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Metrics84.lean",
+    "stored": "9db82b30664384faadc489a283c921b69550f05348519f6da2b7021f0976f690",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "6c7297eedc1d359a7e5484487e170799c3b2f4b213124ca8f5bd634686bd15a8": {
+    "path": "attacks/wave-24/repro/lean90/r27/R27Metrics84Apply.lean",
+    "stored": "6c7297eedc1d359a7e5484487e170799c3b2f4b213124ca8f5bd634686bd15a8",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "1395345eb27e0d7bb50357b8b7b6c9e044a445ea7f8bec3834151d641b1810d6": {
+    "path": "attacks/wave-24/repro/lean90/r27/CheckAxioms_R27Metrics84.lean",
+    "stored": "1395345eb27e0d7bb50357b8b7b6c9e044a445ea7f8bec3834151d641b1810d6",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "f161819761171e2896a388ac30e9165dc46c8e72fcbc70c5ffc856c143c32fe7": {
+    "path": "statements_only/statements_only/SkolemPositivity.lean",
+    "stored": "f161819761171e2896a388ac30e9165dc46c8e72fcbc70c5ffc856c143c32fe7",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "5d3d15bb526d257a55ef4af8944cc6f3504c687b5dbe61eaac9ad7751c2879b7": {
+    "path": "attacks/wave-24/repro/skolem/Persistence.lean",
+    "stored": "5d3d15bb526d257a55ef4af8944cc6f3504c687b5dbe61eaac9ad7751c2879b7",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "81929ca8b1a1221c06e94d9c7fab2f004e154b8bc9e8f14f127f3eb508e95483": {
+    "path": "attacks/wave-24/repro/skolem/Frozen.lean",
+    "stored": "81929ca8b1a1221c06e94d9c7fab2f004e154b8bc9e8f14f127f3eb508e95483",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "3d0c07736124263c0a355c1a80d4673c05cebb37bffd7368eb409a97015b28b5": {
+    "path": "attacks/wave-24/repro/lean90/r31/EVDefinitions.lean",
+    "stored": "3d0c07736124263c0a355c1a80d4673c05cebb37bffd7368eb409a97015b28b5",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "67574c956bc9a6c7530079fa59eb84ba4a320236b0cb297f252d205675467098": {
+    "path": "attacks/wave-24/repro/lean90/r31/EVInterface.lean",
+    "stored": "67574c956bc9a6c7530079fa59eb84ba4a320236b0cb297f252d205675467098",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "f8721f7b7e425bbd3e3da756cfd19f0bafc457389cd89f7123b13e8273dc83b1": {
+    "path": "attacks/wave-24/repro/skolem/R31Effective.lean",
+    "stored": "f8721f7b7e425bbd3e3da756cfd19f0bafc457389cd89f7123b13e8273dc83b1",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "2c6faa9dbb027051d3c8d2f41a2bd9021f5e6b3188a1b0a818975681d5c5681e": {
+    "path": "attacks/wave-24/repro/skolem/R31Expand56.lean",
+    "stored": "83b7baa980c1799b9b9ca3066383b62b8470b77d9a6c27088dad715415426f50",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "5aee34348eab45624ffcbf2e6ca0072710e1bb708b1343852827c2b1e9fec1c2": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Plane56.lean",
+    "stored": "5aee34348eab45624ffcbf2e6ca0072710e1bb708b1343852827c2b1e9fec1c2",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "3422308cddb6ce61f73b8c23349966f6738efbb43161bddfac4260207a12f426": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Bounds56.lean",
+    "stored": "3422308cddb6ce61f73b8c23349966f6738efbb43161bddfac4260207a12f426",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "5a693d516404915e4f2fc92acead97aed37c0cde926229fb624917995f65172d": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Graph57.lean",
+    "stored": "553cbbd1161373f39627732f769eccdbdda27444d732961e0ff45103f31f2b0b",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "a4be142df4593a095aec50f0ec942f73cd2a0c48149614ab88a8d2d93ddf84b3": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Producer57.lean",
+    "stored": "a4be142df4593a095aec50f0ec942f73cd2a0c48149614ab88a8d2d93ddf84b3",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "896b1dea76e80a72cf0a9d03786e60a1d541f6b1403e97d55e36d46545f0b7ed": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Relations57.lean",
+    "stored": "896b1dea76e80a72cf0a9d03786e60a1d541f6b1403e97d55e36d46545f0b7ed",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "b7cb7c330e3c97a5adef296d2b04b1bb8d789446564249bf7b8907d74de6b0fc": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Places57.lean",
+    "stored": "b7cb7c330e3c97a5adef296d2b04b1bb8d789446564249bf7b8907d74de6b0fc",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "f9f84687a478a131b21078ad717de80e7dd0a1f25956ead93a8afc6bca296a36": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Gaps57.lean",
+    "stored": "f9f84687a478a131b21078ad717de80e7dd0a1f25956ead93a8afc6bca296a36",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "9a6bf5bd73c872182d3ecdf56db90b5aa58cbffa853e6124fc485094a9d032bb": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Finite57.lean",
+    "stored": "9a6bf5bd73c872182d3ecdf56db90b5aa58cbffa853e6124fc485094a9d032bb",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "1534334fe91ffe8ed746c7639604377b04dfebde11c22a64dca7c57c6a820ad6": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Pullback57.lean",
+    "stored": "1534334fe91ffe8ed746c7639604377b04dfebde11c22a64dca7c57c6a820ad6",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "24a84af742947aa5678c374e1fa3accdf0c677f0016b2b191ea6d1efdeeb2872": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Successors57.lean",
+    "stored": "24a84af742947aa5678c374e1fa3accdf0c677f0016b2b191ea6d1efdeeb2872",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "059cbbd91b1f03f9575219eefad6823e20d9ec876ac4b4564513df6683c78e4e": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Walk57.lean",
+    "stored": "059cbbd91b1f03f9575219eefad6823e20d9ec876ac4b4564513df6683c78e4e",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "d79c6aa41bd1f17d6f26f6578589855b129da91677ae28c681b4bdead305b749": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Roots57.lean",
+    "stored": "d79c6aa41bd1f17d6f26f6578589855b129da91677ae28c681b4bdead305b749",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "361e6b4de0a3220ddc3289ef895f4ed07922712293ec1dd642a0adf6fe940313": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Disc57.lean",
+    "stored": "361e6b4de0a3220ddc3289ef895f4ed07922712293ec1dd642a0adf6fe940313",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "d9de79db92f9c5a8c426154cabc0695dd70a43eb4630cdde06cfc49f662a6435": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Query57.lean",
+    "stored": "d9de79db92f9c5a8c426154cabc0695dd70a43eb4630cdde06cfc49f662a6435",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "895182c25672d4797ec58e4d40251175572be6c08ee80428d241e195255e8c56": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Target57.lean",
+    "stored": "b20b8ebe6746ec3fc6d4e8a7194a3ec41a7aa027aae5d3384c7ee80ecd5be947",
+    "lf": 1,
+    "suffixes": {
+      "215": " "
+    }
+  },
+  "92349f1e7facab8fb1121355b8cb86a387d6ea3402c6ffc60626b51351687438": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Recipes58.lean",
+    "stored": "92349f1e7facab8fb1121355b8cb86a387d6ea3402c6ffc60626b51351687438",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "3cc520f4a69f18dfa8edd1f2b1b92a4e53b9794092d0889541497528ccfd1047": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Realize58.lean",
+    "stored": "c22bd0ec954bb4f55d5815c6b197035593d7782c9a86bad384819272becd4aa9",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "43ab484d8e49982f0ffc30d8fec0dbaa9c3f221e012391e1bb28dfe6272c9718": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Atlas59.lean",
+    "stored": "7a3fc6e6117c071fde1dcdaf9a42dc8d2a871f9ca605adea887cf18d7b0c8d21",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "5003a807d801f5cf6ef05ab43970977678d7acdf9c4a59a674cfb06374735e4e": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Model59.lean",
+    "stored": "5003a807d801f5cf6ef05ab43970977678d7acdf9c4a59a674cfb06374735e4e",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "511b326f614634ed4892bc19f23b77268c099f5b509cd11caceed54aa730ba46": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Packet59.lean",
+    "stored": "511b326f614634ed4892bc19f23b77268c099f5b509cd11caceed54aa730ba46",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "d6f804ce3761f5255326dacb18e5922759e886e131f9e87d57c79f5a0a0d51a0": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Resolve60.lean",
+    "stored": "d6f804ce3761f5255326dacb18e5922759e886e131f9e87d57c79f5a0a0d51a0",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "10b1d33d568450001de1533aca4ae4c65bc0d57d8797f30681b3b8ebe5e8d56d": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Proj60.lean",
+    "stored": "10b1d33d568450001de1533aca4ae4c65bc0d57d8797f30681b3b8ebe5e8d56d",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "7989a8638ab929c84e97b0a202fc84600cd87f35400fa0d4c5072d7045e8af21": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Lines60.lean",
+    "stored": "7989a8638ab929c84e97b0a202fc84600cd87f35400fa0d4c5072d7045e8af21",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "bf781880ac2e826fcdc98a9d1c6c8804ad767bc593581deeacb7609bec20a95e": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Application60.lean",
+    "stored": "bf781880ac2e826fcdc98a9d1c6c8804ad767bc593581deeacb7609bec20a95e",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "bfbb3ce0f75dcc8af51e1abb1c48301721eebaae3dc11e204baec4f9c453fc6b": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Differentials61.lean",
+    "stored": "bfbb3ce0f75dcc8af51e1abb1c48301721eebaae3dc11e204baec4f9c453fc6b",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "0b55eebd7247995348445d3d5ca243c9cfa3f1e15a759bb805087330ecd099e7": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Dim62.lean",
+    "stored": "0b55eebd7247995348445d3d5ca243c9cfa3f1e15a759bb805087330ecd099e7",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "f962d7a30f74aa417c063cb6a362918f84cd6a3e2afd67db3de5121cf029042a": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Finsect62.lean",
+    "stored": "f962d7a30f74aa417c063cb6a362918f84cd6a3e2afd67db3de5121cf029042a",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "bceb86ee0262a5fc6ec5c1374083104a0253a332061fe544b5ea3ee71c337aec": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Construct62.lean",
+    "stored": "080bb870cea65c7745d5e270fbc0cb11c80b31720c20381f627bdfc764ccec8d",
+    "lf": 1,
+    "suffixes": {
+      "318": " "
+    }
+  },
+  "e43f01fef61cc309ae2d762089257cabd7d477af8644a9467fd92f780e4694d1": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31CornerJoin63.lean",
+    "stored": "e43f01fef61cc309ae2d762089257cabd7d477af8644a9467fd92f780e4694d1",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "206a20cbdb7423b0e2e30190dd6c8bbe8e8036c2b71fd6f1d2412a6fd538bab0": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Corner63.lean",
+    "stored": "206a20cbdb7423b0e2e30190dd6c8bbe8e8036c2b71fd6f1d2412a6fd538bab0",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "5b33ab26a16116bf6785d4c156a5eacb737ffbb5e1f3f1593d8b5dd8a3f9dec9": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Pivots63.lean",
+    "stored": "5b33ab26a16116bf6785d4c156a5eacb737ffbb5e1f3f1593d8b5dd8a3f9dec9",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "731f4debfa4002c1fe39dda997be36f60c48fa724477b99684e4b4bae08d5bb8": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Glue63.lean",
+    "stored": "5082f2ea17c5a1929fdae86294abceeb2db00191a303e6859ff7515cfda29083",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "f8fcbadcc639254a55a102185bb7a2eb0bf9316536d56ebec2ed98492e0542f0": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Plan64.lean",
+    "stored": "f8fcbadcc639254a55a102185bb7a2eb0bf9316536d56ebec2ed98492e0542f0",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "6b4302e85a46b108e3947a0e4a7d6e226734ae2993c8672e9ba0b7767066d607": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31General64.lean",
+    "stored": "6b4302e85a46b108e3947a0e4a7d6e226734ae2993c8672e9ba0b7767066d607",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "161bc7215a6ec9637e848c29287629df06676d88fd330cc33578402bafc08063": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31AssemblySpec64.lean",
+    "stored": "0a02fb0223877d30deac4085984a2c9ce84af67b5a6be33ea6b368e19ee4a297",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "a5f514c25ceea5598ef8892cad2577b28babd51c9b0da0d6a4fed97929cd6d20": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Assembly64.lean",
+    "stored": "ccf451ea8e6895afab86c1e25165bcc49eb950b53950d99e978befaf4fd50264",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "f0485b91d757b7d6a389b7a832e38e9ea45a8bb1ec1df61bab7257d5af913ffc": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31AssemblyDriver64.lean",
+    "stored": "ef9a8443d6f1900f4749dfc830608d38b2349830e5858cd5ffe2210a864379b2",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "8022dbaa90f995acb961f228861b64903638eedca5cbc7301924118c452cf341": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31T64Freeze.lean",
+    "stored": "8022dbaa90f995acb961f228861b64903638eedca5cbc7301924118c452cf341",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "07d888d9910a5d097bf48569da28719c1d194aad2d7338b660f9e8219a4c4059": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Transport64.lean",
+    "stored": "07d888d9910a5d097bf48569da28719c1d194aad2d7338b660f9e8219a4c4059",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "d86ad3d658b4b142d1c1323b8e8e46e4667426593acf63eb90a0c708ffba52ec": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31T64Driver.lean",
+    "stored": "d86ad3d658b4b142d1c1323b8e8e46e4667426593acf63eb90a0c708ffba52ec",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "bfb8ff16761485483a13676fdfde4a14d8328a6a779e53ceacdfbcf58b536e6e": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31JoinPlan65.lean",
+    "stored": "539898c4d21825f6185419376a64bdf72413aae019f126f6e7cc000ecaf74789",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "0dbf6b42ea075c1438bf5a8d20d6502f9052050077ac6d2733aeab84a6c8ea1c": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Join65.lean",
+    "stored": "0dbf6b42ea075c1438bf5a8d20d6502f9052050077ac6d2733aeab84a6c8ea1c",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "d99ce864082ad7ba2fa4bf90e0e844d5a1fd191f7acb3058088b34a9e1aa2f75": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31LiftSpec65.lean",
+    "stored": "d99ce864082ad7ba2fa4bf90e0e844d5a1fd191f7acb3058088b34a9e1aa2f75",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "0d3eab271183c68b19dafd607ad8002982dd1537643c42825761639bb4dbea3c": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Lift65.lean",
+    "stored": "0d3eab271183c68b19dafd607ad8002982dd1537643c42825761639bb4dbea3c",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "b6eb3bac215fabc6d283aa0c8d5aa3e09f766ca8aad3a484ce56c6c780ac73ba": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31LiftDriver65.lean",
+    "stored": "b6eb3bac215fabc6d283aa0c8d5aa3e09f766ca8aad3a484ce56c6c780ac73ba",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "54eb9dc7ea863f064bb6649e55197849e0005da925f5932408a6c1ed7cc8a29a": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31SeedB65Freeze.lean",
+    "stored": "54eb9dc7ea863f064bb6649e55197849e0005da925f5932408a6c1ed7cc8a29a",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "53f0b830281897f7094d7185cdfc23c2bf9c029caa8c1cc59fdef7f262662880": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31SeedB65.lean",
+    "stored": "53f0b830281897f7094d7185cdfc23c2bf9c029caa8c1cc59fdef7f262662880",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "1ef6aa6f0aa9df2832d19f4314d12a84d5debfbaf8c42d34745681c0ec35155b": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31SeedB65Driver.lean",
+    "stored": "1ef6aa6f0aa9df2832d19f4314d12a84d5debfbaf8c42d34745681c0ec35155b",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "0122825575974e6962072a3b80a2ffffd7ba5f40b02e24568c977b7ad39835bd": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31SeedAFreeze65.lean",
+    "stored": "0122825575974e6962072a3b80a2ffffd7ba5f40b02e24568c977b7ad39835bd",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "d5b9a31ad210dce5bb688dfdf8e1165c7bf16b5ae415313a291392f2ea54f2aa": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31SeedAGraph65.lean",
+    "stored": "d5b9a31ad210dce5bb688dfdf8e1165c7bf16b5ae415313a291392f2ea54f2aa",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "2e65cb9a688041476e6a15c3852e8666d2e062e9b99d57639a9cec834edb6eb7": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31SeedASite65.lean",
+    "stored": "2e65cb9a688041476e6a15c3852e8666d2e062e9b99d57639a9cec834edb6eb7",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "584aaf303ebb65ba32383e5d855334cee09633daa39a204f2969e5b254dada1b": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31SeedAJac65.lean",
+    "stored": "584aaf303ebb65ba32383e5d855334cee09633daa39a204f2969e5b254dada1b",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "c49beb8dd7c1bd59a4597f60947dbc83c0f09e37bd408c368d120b9161e14f58": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31SeedATest65.lean",
+    "stored": "c49beb8dd7c1bd59a4597f60947dbc83c0f09e37bd408c368d120b9161e14f58",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "e9fa2aaabd9ed747a59131e97e2dae88d894f4ab538d872be09f5f238d3ed5f9": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31SeedA65.lean",
+    "stored": "e9fa2aaabd9ed747a59131e97e2dae88d894f4ab538d872be09f5f238d3ed5f9",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "ef7bbcb3f875c77561a980d3725ae88c6918790cfbda94ee223962074da0f0a2": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31SeedADriver65.lean",
+    "stored": "ef7bbcb3f875c77561a980d3725ae88c6918790cfbda94ee223962074da0f0a2",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "b112dade8da8acfc2ee04825c05a195af1d2a379e2efeb73f52b61c49c73e271": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31NineFreeze66.lean",
+    "stored": "b112dade8da8acfc2ee04825c05a195af1d2a379e2efeb73f52b61c49c73e271",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "49e1edb5e0724a962bcad59fba8f953029eba078268f4f64377b9473fb90c055": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Nine66.lean",
+    "stored": "49e1edb5e0724a962bcad59fba8f953029eba078268f4f64377b9473fb90c055",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "c5368ac36fea6f93ae3b0d3b9132e0ecc8fcc33c054c4d49919468f776329e08": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31ShiftFreeze66.lean",
+    "stored": "704bd35642a240dad1a5776950b73dddba7868606220e908c4d9ae98eb78bab7",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "e80b4aee9d0cd40024f9acfcc213ef3f1ce67a0f7a7ec7bb7fbce66e52044580": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Shift66.lean",
+    "stored": "e80b4aee9d0cd40024f9acfcc213ef3f1ce67a0f7a7ec7bb7fbce66e52044580",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "4ecbb5ac002acb2649989500d128ebd4878532768af8ec04aee44c95bae0a3d5": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31FirstSpec66.lean",
+    "stored": "5e69f00d4fee1711ddc042caecaa0cae6dad5e94943d759e7dd10310f296ce91",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "86c5a6fd3baad47aaebb56f06838c0fa2961ea6285e4540eff18ed42eee3a678": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31First66.lean",
+    "stored": "6489a8cf7fdec94d76ae5c950973cd082c9756413fe7982c1348a3f2a0297e3e",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "3ca1e1bfe8ce57c669a26451b5ffe90905a2c89d6f9350057e941c655181976b": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31FacesFreeze66.lean",
+    "stored": "4a8dac5617717f92ac92b7381cba1e4c9fe96b513e9390473a2407e82eb9e1fa",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "2d22a308198b92a5b931482e3749d3fe51c90d83006ce3837cbcacdeae4e4526": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Faces66.lean",
+    "stored": "2d22a308198b92a5b931482e3749d3fe51c90d83006ce3837cbcacdeae4e4526",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "ab36343b5292487226eac70b1f95cd7848bd5905c03ca20e868b2afb6a2dd04b": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31FanData67.lean",
+    "stored": "ee98ffa2c0a56f7ca63252f9794f54491921b27db30580514034f38b767c2d22",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "2ef5041c0c217982eef25fda214f11bf69569f2754e3bb4f70fa1e56c1e21a5d": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31FanFreeze67.lean",
+    "stored": "b9fd85e495bff16671b6b5a65f970b1ef951132a2ea86547b2774803b2c8b58d",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "fb803713eb178ba1058731256973b1f418ab310d8ed5bf24255ae22ae742b931": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Fan67.lean",
+    "stored": "f363b86fbb7b8839148c070e6ca3830cb0d610b4235280dc9d1c3f8ef96ce6b4",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "c05e7fc51a1f037308416f32127a7b3034864273da817f631cbac554875f3bd5": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31NewtonFreeze67.lean",
+    "stored": "597710d91248686446005066d3d7546a5925036b6c7b155ed1cf30ff384408ad",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "d0237e19decac160c912eb8cdb9760cbb50c197f267fbeca10eb466769b286f9": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Endpoint67.lean",
+    "stored": "e2cb07b7078a0ba4990b13c2462505b7bac2beece29ed3e4e3a4f8a9819d2fcf",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "4a0ce09bd512369e1740fa26b321559a808f321136fdda6df0f5c6766a2e79dd": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Newton67.lean",
+    "stored": "a6e9aec1e19c0d32826ea956250b290c9cae33a644c19dc1fc8128db6798f9de",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "f810c8a171a8f63fa52f2a4da299ea8c8b53de1f106c5f024e882711db5d31b7": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31CentresTypes67.lean",
+    "stored": "e7a140828dd4a250213cf40ef58acee765b9160b365d9f24b916283786a987bd",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "5e14308e48666e63029f68dfab0d81408fc48c4ec88129c772fa1efe208195c4": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31CentresFreeze67.lean",
+    "stored": "f47e91f2e30d3f1dfe6606bcf89ee48cdd433d9f9e751717cf859f675ec6b46a",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "b0d5d7c306278322d86bfe088657d7c90ff37b91cdd1f54ef3b9043e95afc9d9": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Centres67.lean",
+    "stored": "61fb50c12f31cc773458d7b91a2dd1034416d9c55ebb9beb39e6585c68bc209e",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "4f8e6585b4aded6313719178a6050df98e120103fa1f13b7faf1fae2832a9488": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31RepairFreeze67.lean",
+    "stored": "6b998b4fe6a3052650476fc5a56a33d56e2ca9e9a31e9b24f23ac46c19176855",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "aba5348d3dde447af54fd52e82f72dee5626f059f093cafff971499fc61e9fe3": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Repair67.lean",
+    "stored": "03b3e85f682bc16599d9818e8ced32bac9f8a34ea7472308765f6cff701ba123",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "c8e86ed8f3bf9211e99c74ecfdf2f10a12c8df17b7a7c2f377198d399584d947": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31JoinFreeze68.lean",
+    "stored": "e1c01d0892ec325e349bd6701093edd887b63ae2f2aff2a22c08c2d981ff65c8",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "555de6719692c8062b2cf33697c367e7d8a957a56ab9f1b0da04e6cc8946a3f5": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31NewtonJoin68.lean",
+    "stored": "a6f65722acd7b8d0a730cdf40c344133e9653f78f638a9492becebc211a0d552",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "bc9727fefb3fc80703f46030cdb7b8b83eb7f0708a0f4fe249cf0f887364d83f": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Apply68.lean",
+    "stored": "69e50b921e638b0a6092c04a66fbe03792e3e86ec4c2d678cfe05d3de36aaf7f",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "5964993ab446fe6145e8d1a8722b8bcb40b9cd399e62229504fd80f997458e13": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31PlaneData68.lean",
+    "stored": "bc9df04f50666454b55217a05e4f86980c15c54007dc42389be2027b83facacd",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "92f957a858752bbf2efcfa5300cc19b1c5e3a8f3385a01232994af4fc8a476eb": {
+    "path": "attacks/wave-24/repro/lean90/r31/Plane68Freeze.lean",
+    "stored": "6b8fe1f58a0e4a9482e2bc5fab839004f911982959f019b2a88caddbadb4671d",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "5d5ac3b42a1bf5d620a55a78ea51aeff67631becdf79f58952add34bb72914a4": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Plane68.lean",
+    "stored": "82573fc64f6d37294ee6e61eea4c790f5c9cebc8859ff855b5e08ea128bf7951",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "87609cbd2d058851bb4326250ed68ebcd495410d3d4dc00837efe06fdf7c56d9": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31ArrangementTypes68.lean",
+    "stored": "c994ff1a464480e565f2c5368dd6d525173f81044928b0ebb9f6a09da333dbe6",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "a4dced2453175a22986e22603d976edc015a25a463de6a9b0f91a543c02b2212": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31ArrangementFreeze68.lean",
+    "stored": "5cd4eef6bc9df92ea5f4037a9a91dde7c075dbcc523643bad331278d5ca5f1e8",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "f1acb79374dde0d91d619d423bc44b243df401b8adeac06a7f544e0b73b675d4": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Arrangement68.lean",
+    "stored": "a6fdb71ac1abe0f14e9b70c90d91f3d809fffea2d218948b420b3ba3d1ca53d8",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "5529e7bbd5d718ff975ed4d52a2d4276dac835af43e0cec8b4f29a36afac2883": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31ArrangementControls68.lean",
+    "stored": "fbf5174fb43266457cfd16eaa81808d4ab0095342cb4f34961c645be68e0d965",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "16240c54d619e98f329987560595905999267dc8c48bd7dc7c68facf52698045": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31ImageFreeze68.lean",
+    "stored": "16240c54d619e98f329987560595905999267dc8c48bd7dc7c68facf52698045",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "b8ecb169aa41563dc163ddf5b8f1058c39063732a5c7af614af44d1ea5422408": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Image68.lean",
+    "stored": "b8ecb169aa41563dc163ddf5b8f1058c39063732a5c7af614af44d1ea5422408",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "c0826b06ff2a9d00418eb456f8f3a26460439eae124232f5288da04d13402888": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31ImageControl68.lean",
+    "stored": "c0826b06ff2a9d00418eb456f8f3a26460439eae124232f5288da04d13402888",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "e925283930ba03856594b638993b0eef7a9a06dbbfce2603396261fa8aeaabf9": {
+    "path": "attacks/wave-24/repro/lean90/r31/Tail69Freeze02.lean",
+    "stored": "a2f5755cc029c988072222db8d434ff4ee7314801b28c63987718b7cd4a6be78",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "ab159f064793a18998a6d9b3ebf0f89970e3afeeb027d037520c1bfdde7a70a9": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Tail69.lean",
+    "stored": "ab159f064793a18998a6d9b3ebf0f89970e3afeeb027d037520c1bfdde7a70a9",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "6f744f7c5328f6445e9c4b23a3b0befe134d01d3d014981698ee456e37bae858": {
+    "path": "attacks/wave-24/repro/lean90/r31/Tail69Use.lean",
+    "stored": "6f744f7c5328f6445e9c4b23a3b0befe134d01d3d014981698ee456e37bae858",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "9206b588dc0d4e98344494e5ca97bf1aab775a9ca81306660a4bbfa28a9532f1": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31RowsData69.lean",
+    "stored": "9206b588dc0d4e98344494e5ca97bf1aab775a9ca81306660a4bbfa28a9532f1",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "3ed77de75020302146d8dd68700ae6b5ca7255a3bc03717365087bd33d7058de": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31PlaneFreeze69.lean",
+    "stored": "3ed77de75020302146d8dd68700ae6b5ca7255a3bc03717365087bd33d7058de",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "c7e04adb7e79be0c386ee264f692f27bd655b92ac260828173761c44eed35061": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Rows69.lean",
+    "stored": "c7e04adb7e79be0c386ee264f692f27bd655b92ac260828173761c44eed35061",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "c9de5d135bb60a2a095ecd1e5e6602eae160eacd7e9597cfc3cd1bf85c8ee4f9": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31PlaneDriver69.lean",
+    "stored": "c9de5d135bb60a2a095ecd1e5e6602eae160eacd7e9597cfc3cd1bf85c8ee4f9",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "4673808e1189f563c80d5c6d265ad60d92b0b7affbe8a6646cc97bd5913bbd65": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31ModelData69.lean",
+    "stored": "4673808e1189f563c80d5c6d265ad60d92b0b7affbe8a6646cc97bd5913bbd65",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "359bff988daaf872913cd3d8568cf4ce05321d6b035786a6a1603783a74eb4e7": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31ModelFreeze69.lean",
+    "stored": "359bff988daaf872913cd3d8568cf4ce05321d6b035786a6a1603783a74eb4e7",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "07c7499f347d99975911bcdbf4fe7f6cfbd405841454196087086232301a3353": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Model69.lean",
+    "stored": "07c7499f347d99975911bcdbf4fe7f6cfbd405841454196087086232301a3353",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "0c915c3d66a05d6a48400ac3ffd0bf7a8d1aa5f69bfafa22e329257943a73c15": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31ModelApply69.lean",
+    "stored": "0c915c3d66a05d6a48400ac3ffd0bf7a8d1aa5f69bfafa22e329257943a73c15",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "0079db7dda78e76f1783d88bafa9cd426e9e84451ef8a732b2638c727a3f3d0d": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31ModelTests69.lean",
+    "stored": "0079db7dda78e76f1783d88bafa9cd426e9e84451ef8a732b2638c727a3f3d0d",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "0bdb0f1e05c25a610e0e6b524e89ffbaab52b0d845b179250aa9595f517d5807": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31SevenData70.lean",
+    "stored": "0bdb0f1e05c25a610e0e6b524e89ffbaab52b0d845b179250aa9595f517d5807",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "5d8e5635c343d80b3682782222ad159259bf65fc35eb20cb86f2b7204d418da5": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31SevenFreeze70.lean",
+    "stored": "5d8e5635c343d80b3682782222ad159259bf65fc35eb20cb86f2b7204d418da5",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "899793bc7980ca5ac24a3d1c88a04d1720ec027e010887e14cbe3f81084ea90f": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Seven70.lean",
+    "stored": "ce3918c107e7f2fbed9b05888a8b151b1b9451547bfdd8fc92bb97ff73326d68",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "807cb6f266300250d12ade816f927b3134873ac483c4682be0729c1b93000ed8": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31SevenApply70.lean",
+    "stored": "807cb6f266300250d12ade816f927b3134873ac483c4682be0729c1b93000ed8",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "2b60145ebd51758743b7ea46ca22fde6278c7e6398c555e7f5e1909fc2e079dc": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31GraphData70.lean",
+    "stored": "aae138e7bf558d4ccb2235d4abc0d0172831859f7e1216f847a11efcaaa4b242",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "760aafaf31878dae1cf18d067962cdd1ba3e210652df106df1f198a0fc0f3fbb": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31HistoryFreeze70.lean",
+    "stored": "ab9c0a3bcb6e9ca8e1e03655a6959eaf38f1a78967fe6c45e8fd51803d972a21",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "435bdf1a982d8947d3ec1dee1e595a737956ca46e777ec8b60f4ab304df878a3": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Histories70.lean",
+    "stored": "2a77b4f16260bc852ed347b2ccd8f8be6acc653ba92304bc8817275981071df3",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "bf44c9a07667f93a064d2e5acafabe692c2eaf8729ec87786a146f4c1d07ec70": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31HistoryApply70.lean",
+    "stored": "7873f528e70382a9cce68e0ae26ca08d13b2f82c3d47f618f79f079832d36567",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "4c2149161626a5f9884ee888c87f554bd71e390a6dceaf5c4a1828bf395c9ec6": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31RefineData70.lean",
+    "stored": "4c2149161626a5f9884ee888c87f554bd71e390a6dceaf5c4a1828bf395c9ec6",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "b5858e04741befa4998bd2d021876f4f6b05a168eb001383fc7cfd059e036648": {
+    "path": "attacks/wave-24/repro/lean90/r31/Refine70Freeze02.lean",
+    "stored": "b5858e04741befa4998bd2d021876f4f6b05a168eb001383fc7cfd059e036648",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "34fceda86e541a98082ea75ca64c8d11e759113c2588c7a55766b032705c3f1e": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Refine70.lean",
+    "stored": "34fceda86e541a98082ea75ca64c8d11e759113c2588c7a55766b032705c3f1e",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "61fd6b4209670e3d44cfbd1ff653d2646cab9d3bb2e206bc1e441bcdea4241ac": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31RefineAtlas70.lean",
+    "stored": "61fd6b4209670e3d44cfbd1ff653d2646cab9d3bb2e206bc1e441bcdea4241ac",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "a3f6e0f15d827d41cda0d77480d545b1b2646d6dfaac40a04bdb57c41b7f016d": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31RefineFrame70.lean",
+    "stored": "a3f6e0f15d827d41cda0d77480d545b1b2646d6dfaac40a04bdb57c41b7f016d",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "902c586cf50a48a17cdab61a61e34f45e6c8bd6e2add77faa35a6ae0df9f4f24": {
+    "path": "attacks/wave-24/repro/lean90/r31/Refine70Apply.lean",
+    "stored": "1240c2b32f046388b1218d452998cfd52ba635be8fe5fccc1946a80994953b79",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "a700e7d299b79a87e32da65866de372f259abd20cc9d0478e561a0a2b79d5853": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Resolve71Freeze.lean",
+    "stored": "a700e7d299b79a87e32da65866de372f259abd20cc9d0478e561a0a2b79d5853",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "d57cf52fa2b253dd4b40cada92d129b8860b720981535f0a56a341a454058ab1": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Resolve71.lean",
+    "stored": "d57cf52fa2b253dd4b40cada92d129b8860b720981535f0a56a341a454058ab1",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "ad0c8fdb817ff27c2997fee32835f10182f2f5fa2cf52f1155496b24801ad5a5": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Resolve71Apply.lean",
+    "stored": "ad0c8fdb817ff27c2997fee32835f10182f2f5fa2cf52f1155496b24801ad5a5",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "776ed758ba4afe218d449166027d0c29503e51ed0b2f725197952acec63ae5e6": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Bridge71Freeze.lean",
+    "stored": "776ed758ba4afe218d449166027d0c29503e51ed0b2f725197952acec63ae5e6",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "df2b7cdeb8189ffefd73e38db2f9e34eb669e67314a628b720658ce45b49de59": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Bridge71.lean",
+    "stored": "df2b7cdeb8189ffefd73e38db2f9e34eb669e67314a628b720658ce45b49de59",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "274f752ab445fdde17597364aa384ae69584a111860f16bb4419022aa47cbb9b": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Bridge71Apply.lean",
+    "stored": "274f752ab445fdde17597364aa384ae69584a111860f16bb4419022aa47cbb9b",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "1fa95ef3f00602370769b63669bd62afef5998b7e8c36220d8836fbb1f0ae5e2": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Incidence71Freeze.lean",
+    "stored": "1fa95ef3f00602370769b63669bd62afef5998b7e8c36220d8836fbb1f0ae5e2",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "54e4a759ec47c53b293e677020b70b002188be07317ffd8495ccf508d2be6a95": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Incidence71.lean",
+    "stored": "54e4a759ec47c53b293e677020b70b002188be07317ffd8495ccf508d2be6a95",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "3eaffbf39966b45dbe4295ef7b6c2b23c8c839a8e4008f12170876108857a0b1": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Incidence71Apply.lean",
+    "stored": "3eaffbf39966b45dbe4295ef7b6c2b23c8c839a8e4008f12170876108857a0b1",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "2d8ec58edcb17b1929c2e5e8321f57253567edc66185f5f649558a990e124280": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Frames72Freeze.lean",
+    "stored": "2d8ec58edcb17b1929c2e5e8321f57253567edc66185f5f649558a990e124280",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "ae0906db883ba098b3d037c6ce1aadfe0bfecc7bac2fc84b124df26fdf80ff80": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Frames72.lean",
+    "stored": "ae0906db883ba098b3d037c6ce1aadfe0bfecc7bac2fc84b124df26fdf80ff80",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "76494fb317ed78ccacd8a1d7476a404ef783c1f86fd0997cb13e91ec9f628214": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Frames72Apply.lean",
+    "stored": "76494fb317ed78ccacd8a1d7476a404ef783c1f86fd0997cb13e91ec9f628214",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "2ef67d1dab7554226c7db68a8a4f957e5065ce645af4530a26a9b59a1c3877f2": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Supply72Freeze.lean",
+    "stored": "2ef67d1dab7554226c7db68a8a4f957e5065ce645af4530a26a9b59a1c3877f2",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "17069059d03db1c13af64cbb28ad53a614ab3a5073cfd1f47f0f68b460f00b22": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Supply72.lean",
+    "stored": "17069059d03db1c13af64cbb28ad53a614ab3a5073cfd1f47f0f68b460f00b22",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "bee8e4280353971808708a8d65ca60b4cc19565b635d8e2cd4c185d7ce71c62f": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Supply72Apply.lean",
+    "stored": "bee8e4280353971808708a8d65ca60b4cc19565b635d8e2cd4c185d7ce71c62f",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "c9c2d9a4ccb47c70a1da1b95e90af15daf8bbe72418d657a5f7a26cb11672175": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Roots72Freeze.lean",
+    "stored": "c9c2d9a4ccb47c70a1da1b95e90af15daf8bbe72418d657a5f7a26cb11672175",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "1fcae9292db14977e10fd839c12915efb08e0c936ed923137c8295567ef2a286": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Roots72.lean",
+    "stored": "1fcae9292db14977e10fd839c12915efb08e0c936ed923137c8295567ef2a286",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "74e87d04f04911741aed60bf3e3540fb02e528e575f96c0c405575c0c8121aae": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Roots72Apply.lean",
+    "stored": "74e87d04f04911741aed60bf3e3540fb02e528e575f96c0c405575c0c8121aae",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "3f251f86a88f2423b6a912dc1f5597c7e08335aadcc94902ee42df8ac4108287": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Children72Freeze.lean",
+    "stored": "3f251f86a88f2423b6a912dc1f5597c7e08335aadcc94902ee42df8ac4108287",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "913b3412d8cb3b5fa503afd65754e9365e9ef4fe7bccb5ea7851b578321fbeaf": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Children72.lean",
+    "stored": "ae79c5e0c49093c5fc5bf8302393a0ffa7d4f3125f9bb884e51e53b6f492759f",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "ff4efa071969b15888985a8ed8c7e5e2e6cad2c7af2597da0142618ecb8a55d2": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Children72Apply.lean",
+    "stored": "ff4efa071969b15888985a8ed8c7e5e2e6cad2c7af2597da0142618ecb8a55d2",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "452d06dd528d591ca83952a20169b3b4e646a0d4a27da70c1ffc010369c34c6b": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Pivots76Freeze.lean",
+    "stored": "452d06dd528d591ca83952a20169b3b4e646a0d4a27da70c1ffc010369c34c6b",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "e63996cbb4c9d27db60d2225ccd85217daa986635174ac8a2e3e6ccc6150423a": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Pivots76.lean",
+    "stored": "e63996cbb4c9d27db60d2225ccd85217daa986635174ac8a2e3e6ccc6150423a",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "752063780d3d5b31414c00940babc2b70e695f24134318bda7a48536e5502c6b": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Pivots76Apply.lean",
+    "stored": "752063780d3d5b31414c00940babc2b70e695f24134318bda7a48536e5502c6b",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "27357f729a97263a85ad525f884c6a35d90686adac7e96169b0caaa605613a3b": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31RootMoment76Freeze.lean",
+    "stored": "27357f729a97263a85ad525f884c6a35d90686adac7e96169b0caaa605613a3b",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "2389761687734091a04f09b2f812e1c6aa77c80ef450e5be7414f3e3cffc939e": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31RootMoment76.lean",
+    "stored": "2389761687734091a04f09b2f812e1c6aa77c80ef450e5be7414f3e3cffc939e",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "625efbd36975f0b0d3e09f542ccf4f7dbfe6c4d395c4d94b04f64a212b8f1bb1": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31RootMoment76Apply.lean",
+    "stored": "625efbd36975f0b0d3e09f542ccf4f7dbfe6c4d395c4d94b04f64a212b8f1bb1",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "bc7b046d0ec98658e3b2ac4217e57f1e6c3451682ce5995f901dc79842822001": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Apart76Freeze.lean",
+    "stored": "bc7b046d0ec98658e3b2ac4217e57f1e6c3451682ce5995f901dc79842822001",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "b8e17b26870bafff8593b783774142dfc7f1f97bfc2b44fca640ca7a64219926": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Apart76.lean",
+    "stored": "b8e17b26870bafff8593b783774142dfc7f1f97bfc2b44fca640ca7a64219926",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "ac5aa50fc5ab7d1eb79fe5cec7e17a62d46c962564a69f97c331bf0074289812": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Apart76Apply.lean",
+    "stored": "ac5aa50fc5ab7d1eb79fe5cec7e17a62d46c962564a69f97c331bf0074289812",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "19e0fa68cda4ee4240e875a7cfb75371a470bd865f03b89635cf689f62c2d2cd": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Installed76Freeze.lean",
+    "stored": "19e0fa68cda4ee4240e875a7cfb75371a470bd865f03b89635cf689f62c2d2cd",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "b3d48e2c6df730957d248871e21d67e7c3f2c9bc0c5e3fbc80529d00d2ebc937": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Installed76.lean",
+    "stored": "b3d48e2c6df730957d248871e21d67e7c3f2c9bc0c5e3fbc80529d00d2ebc937",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "099bb24bb2b4f4e5222e6337a9401654a41b290d425f536117940381d2012a55": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Installed76Apply.lean",
+    "stored": "099bb24bb2b4f4e5222e6337a9401654a41b290d425f536117940381d2012a55",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "9e8e72c427faf86ce390f72f08e4cbe00db030521412bcae417ed7b7aff719c7": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Boundary80Freeze.lean",
+    "stored": "9e8e72c427faf86ce390f72f08e4cbe00db030521412bcae417ed7b7aff719c7",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "af3b3e6b4e1e5bc1783ae8a4daa24bfc71eceaf8ae64ad89e247890f261cf66f": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Boundary80.lean",
+    "stored": "af3b3e6b4e1e5bc1783ae8a4daa24bfc71eceaf8ae64ad89e247890f261cf66f",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "1a965b62a6e48e02e8c23dc20c2008b805c4b1ef3bf34e62c98728ec9e471315": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Boundary80Apply.lean",
+    "stored": "1a965b62a6e48e02e8c23dc20c2008b805c4b1ef3bf34e62c98728ec9e471315",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "b74f18d2a6f2597e08d6daaf7bd16dce608f467a2a992a15407461aa89548a76": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Edge80Freeze.lean",
+    "stored": "b74f18d2a6f2597e08d6daaf7bd16dce608f467a2a992a15407461aa89548a76",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "47299fffc2bfd936b0449d5a441e2cf7060ee206d9a76e0f3ea3f437d268a8d1": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Edge80.lean",
+    "stored": "47299fffc2bfd936b0449d5a441e2cf7060ee206d9a76e0f3ea3f437d268a8d1",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "4082190a88eba4402499ce9f63f5156baeeccc9a7a431dd7ea7d39801cc9cfc5": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Edge80Apply.lean",
+    "stored": "4082190a88eba4402499ce9f63f5156baeeccc9a7a431dd7ea7d39801cc9cfc5",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "d52eae9ffa92c58e425264fcf2f8f7d181a8b83531e0250e38cd38ace6623c5a": {
+    "path": "attacks/wave-24/repro/lean90/r31/CheckAxioms_R31T80.lean",
+    "stored": "d52eae9ffa92c58e425264fcf2f8f7d181a8b83531e0250e38cd38ace6623c5a",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "285939c8f478271a943d4c1a9072d0289b65350f492431ba91ee2ad62499c9e3": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Layers81Freeze.lean",
+    "stored": "285939c8f478271a943d4c1a9072d0289b65350f492431ba91ee2ad62499c9e3",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "20b9e9260aaa1facc51e3b5ce6944bbf809cb9025fa01947d5fcce159568659e": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Layers81.lean",
+    "stored": "20b9e9260aaa1facc51e3b5ce6944bbf809cb9025fa01947d5fcce159568659e",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "13a5c395ea3c1a334bfc08d0b0062dc0e04642d7de60d5c5a856f9c597148981": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Layers81Apply.lean",
+    "stored": "13a5c395ea3c1a334bfc08d0b0062dc0e04642d7de60d5c5a856f9c597148981",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "9bdf0369770734f9c064547c1c9beaad2a4e00f7a7b7145a74aeb146bfeef951": {
+    "path": "attacks/wave-24/repro/lean90/r31/CheckAxioms_R31Layers81.lean",
+    "stored": "9bdf0369770734f9c064547c1c9beaad2a4e00f7a7b7145a74aeb146bfeef951",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "22153a17512cedea2e55c749ddefba28ce25e58e62fc097e27417e68a6bd1e1c": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Three84Freeze.lean",
+    "stored": "22153a17512cedea2e55c749ddefba28ce25e58e62fc097e27417e68a6bd1e1c",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "04b0e474f4db9ded5b028d98ca6a8839ebbc90019d0642a8825cf8a969c5923a": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Three84.lean",
+    "stored": "04b0e474f4db9ded5b028d98ca6a8839ebbc90019d0642a8825cf8a969c5923a",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "7ef9db383c34c5c29b518d2e11b31ab5c39ade515c0e214adfc2ba7799be21cc": {
+    "path": "attacks/wave-24/repro/lean90/r31/R31Three84Apply.lean",
+    "stored": "7ef9db383c34c5c29b518d2e11b31ab5c39ade515c0e214adfc2ba7799be21cc",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "9abf0bb0f76b9f093a0685c81d51ff6f1b0b5f18096a30fd057d7263a1bcdab1": {
+    "path": "attacks/wave-24/repro/lean90/r31/CheckAxioms_R31Three84.lean",
+    "stored": "9abf0bb0f76b9f093a0685c81d51ff6f1b0b5f18096a30fd057d7263a1bcdab1",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "0804a4b5cd76d6b11a16b578342d3f67a210d43723e7ee9319aa9e99de0090b0": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Cover72Audit.lean",
+    "stored": "41e7483c910776c1152f4b1cd83f34bdecd47032ea88e21187ce6ac684954c12",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "ab42d77e37fa9d6be5108d132e836d233974b1137f47a20a5101676abda919d1": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Strip72Freeze.lean",
+    "stored": "ab42d77e37fa9d6be5108d132e836d233974b1137f47a20a5101676abda919d1",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "16a116ffe09e4d4f05febccb920285980a738ba6108da378deaddca5189e8dbe": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Strip72.lean",
+    "stored": "16a116ffe09e4d4f05febccb920285980a738ba6108da378deaddca5189e8dbe",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "d0be4877947d0dfb3389fdab6d882306385ca991b3bdc83149a83e9fe499a046": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Strip72Apply.lean",
+    "stored": "d0be4877947d0dfb3389fdab6d882306385ca991b3bdc83149a83e9fe499a046",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "6ce603829e9494cc72c096dab8c2b05920526ef0aed13375d699fe55f5071af7": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Strip72Audit.lean",
+    "stored": "65a4a937d45d183cd5bf16e84a47b99de1a66e691eb0a4c71d20666042eb5dec",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "f124110aa2e269be72339c425ecbcaae2f485968ac2f3ad92bdd71c42afcd319": {
+    "path": "attacks/wave-24/repro/lean90/r09/CheckAxioms_R09T72.lean",
+    "stored": "f124110aa2e269be72339c425ecbcaae2f485968ac2f3ad92bdd71c42afcd319",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "a7c72b631d7a47717e08d546c933053cdab3dffd52241b285fd35a72f8bf1f6a": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Content74Freeze.lean",
+    "stored": "a7c72b631d7a47717e08d546c933053cdab3dffd52241b285fd35a72f8bf1f6a",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "b8cd9f423f89eca1631b165b8e574155bdbbd5dbc35a7bd0655c5200449e83de": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Content74.lean",
+    "stored": "b8cd9f423f89eca1631b165b8e574155bdbbd5dbc35a7bd0655c5200449e83de",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "666b4405bf3cffff1c2697ae08402318f539735eec1e0c86beea2ffed38c3699": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Content74Apply.lean",
+    "stored": "666b4405bf3cffff1c2697ae08402318f539735eec1e0c86beea2ffed38c3699",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "59e6187c2f79ed6da5572b019fe334977f096663970d6652ff29d98653b1e6f9": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Content74Audit.lean",
+    "stored": "59e6187c2f79ed6da5572b019fe334977f096663970d6652ff29d98653b1e6f9",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "10cba30916a0bf8c69bd72170376a20a1d8adb2434c66b103b270fb31a0d6053": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Chord74Freeze.lean",
+    "stored": "10cba30916a0bf8c69bd72170376a20a1d8adb2434c66b103b270fb31a0d6053",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "958f0a3465482726c771b6dcc400d11c2047ca9e679a0f5536cc7759216bbe3b": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Chord74.lean",
+    "stored": "958f0a3465482726c771b6dcc400d11c2047ca9e679a0f5536cc7759216bbe3b",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "afbb321f3f5b1dd48ccf5cd2f6d57ea4026fcd5da34bbea9f6f2bec6b358abb6": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Chord74Apply.lean",
+    "stored": "afbb321f3f5b1dd48ccf5cd2f6d57ea4026fcd5da34bbea9f6f2bec6b358abb6",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "9d693eb9f2c67f9d1748ed81f29200362d2e758922b68ae97a83774a035034ac": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Chord74Audit.lean",
+    "stored": "9d693eb9f2c67f9d1748ed81f29200362d2e758922b68ae97a83774a035034ac",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "505411058a5b5a7d835c66723c0cf77132a233bc37270526a0b9a6e111276293": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Cap74Freeze.lean",
+    "stored": "505411058a5b5a7d835c66723c0cf77132a233bc37270526a0b9a6e111276293",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "e21b1ce619e520b2c5c92546f36c0eef9b433c5c081dfa581d85d195f2cb87fb": {
+    "path": "attacks/wave-24/repro/lean90/r09/FreezeTest.lean",
+    "stored": "e21b1ce619e520b2c5c92546f36c0eef9b433c5c081dfa581d85d195f2cb87fb",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "0c0be3e5643c7210e87eabac0622a58d718a279e704b2e8829c5b612959be7ab": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Cap74.lean",
+    "stored": "0c0be3e5643c7210e87eabac0622a58d718a279e704b2e8829c5b612959be7ab",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "8d7797de675196bf391a584c983caab6919aed117bfbfc49478630f0564dcde3": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Cap74Apply.lean",
+    "stored": "8d7797de675196bf391a584c983caab6919aed117bfbfc49478630f0564dcde3",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "715831721c56d6de40e025de0ca6a60e0d9f49cbcfecce4c2a1395bc0b10dce8": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Cap74Audit.lean",
+    "stored": "900db876e15f4ba334815a0d579a5002dff102ba364cd66ccbb17356745ec12b",
+    "lf": 1,
+    "suffixes": {
+      "17": " ",
+      "24": " ",
+      "30": " ",
+      "38": " ",
+      "44": " ",
+      "51": " ",
+      "63": " ",
+      "73": " ",
+      "75": " ",
+      "81": " ",
+      "87": " ",
+      "92": " ",
+      "94": " ",
+      "100": " ",
+      "102": " ",
+      "107": " ",
+      "109": " ",
+      "114": " ",
+      "125": " ",
+      "129": " ",
+      "131": " ",
+      "135": " ",
+      "139": " ",
+      "151": " ",
+      "162": " ",
+      "165": " ",
+      "170": " ",
+      "182": " ",
+      "188": " ",
+      "195": " ",
+      "205": " "
+    }
+  },
+  "42a74ef43df6e8dcef18795fc7672005fa0d6a681acb2eff04bb18abd4412cad": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09QuarticDet74Freeze.lean",
+    "stored": "42a74ef43df6e8dcef18795fc7672005fa0d6a681acb2eff04bb18abd4412cad",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "d9165bac57584980d31cc8d73cc764285376630655a28a6a80b9753c6ac4ff69": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09QuarticDet74.lean",
+    "stored": "d9165bac57584980d31cc8d73cc764285376630655a28a6a80b9753c6ac4ff69",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "e1b2039fee030fe231386ad743c995d548d8c032187b9d9a7b2541b7bbc6c0fd": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09QuarticDet74Apply.lean",
+    "stored": "e1b2039fee030fe231386ad743c995d548d8c032187b9d9a7b2541b7bbc6c0fd",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "e9d1394f8a5dd1aa0fc1f812056dd2c6d90fff017a93ab694eea61d0625a573c": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09QuarticDet74Audit.lean",
+    "stored": "e9d1394f8a5dd1aa0fc1f812056dd2c6d90fff017a93ab694eea61d0625a573c",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "27912616a19fb177b3cc54f6371b018df525d3b5cce1e186622bf504dfa7886b": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Lattice74Audit.lean",
+    "stored": "27912616a19fb177b3cc54f6371b018df525d3b5cce1e186622bf504dfa7886b",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "2717af0aa3a7dc640b45080fe02b11bd03b7604900070e3c5548c018d83bee96": {
+    "path": "attacks/wave-24/repro/lean90/r09/CheckAxioms_R09T74_Cap.lean",
+    "stored": "2717af0aa3a7dc640b45080fe02b11bd03b7604900070e3c5548c018d83bee96",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "f08e3027fdd756cef1c98f068ccac20ebba9a9b60db11ec5cfa924250e8e65cc": {
+    "path": "attacks/wave-24/repro/lean90/r09/CheckAxioms_R09T74_Chord.lean",
+    "stored": "f08e3027fdd756cef1c98f068ccac20ebba9a9b60db11ec5cfa924250e8e65cc",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "2c3693ece0d106ced2e2b2263276e1f589c76007cad8015e166dc9b1863e441a": {
+    "path": "attacks/wave-24/repro/lean90/r09/CheckAxioms_R09T74_Content.lean",
+    "stored": "2c3693ece0d106ced2e2b2263276e1f589c76007cad8015e166dc9b1863e441a",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "cfa01c8f6a831ddda8dd8906f291259b40f0c5b976f3f49386bd3ba0f22578e5": {
+    "path": "attacks/wave-24/repro/lean90/r09/CheckAxioms_R09T74_Det.lean",
+    "stored": "cfa01c8f6a831ddda8dd8906f291259b40f0c5b976f3f49386bd3ba0f22578e5",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "9cde8ac593cc3aa8e73e11a3099e1470528504e9b2ed4c143da004b6286e7a2d": {
+    "path": "attacks/wave-24/repro/lean90/r09/CheckAxioms_R09T74_Lattice.lean",
+    "stored": "9cde8ac593cc3aa8e73e11a3099e1470528504e9b2ed4c143da004b6286e7a2d",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "9c477cd3c36f8359a1ad6ca971622c413edad8db67db2c1f16676de3b4afb38f": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Projective76Freeze.lean",
+    "stored": "9c477cd3c36f8359a1ad6ca971622c413edad8db67db2c1f16676de3b4afb38f",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "c6f74fe7b06819a5ae671b076787b171c220c1aa7c50b95c7259cc0c7ca638aa": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Projective76.lean",
+    "stored": "c6f74fe7b06819a5ae671b076787b171c220c1aa7c50b95c7259cc0c7ca638aa",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "ec6bb68661559b241c2f2ce0a526a445fc3db17705b631fc9ce605729ead0536": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Projective76Apply.lean",
+    "stored": "ec6bb68661559b241c2f2ce0a526a445fc3db17705b631fc9ce605729ead0536",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "f4e4defe427ad0623276f42cef71f1abd9631c12159814e05e56d7476210c10b": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Projective76Audit.lean",
+    "stored": "f4e4defe427ad0623276f42cef71f1abd9631c12159814e05e56d7476210c10b",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "b000e2b293551ce410762a0ca31ab6a75916b43388347350ad13086096d501a7": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Parity76Freeze.lean",
+    "stored": "b000e2b293551ce410762a0ca31ab6a75916b43388347350ad13086096d501a7",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "40ed7d5632fb80f3f8c1a7ad36d3f800e5e34e47828032dec5d9c9d0daf4640f": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Parity76.lean",
+    "stored": "40ed7d5632fb80f3f8c1a7ad36d3f800e5e34e47828032dec5d9c9d0daf4640f",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "2e373f5d4b94d6fd7087e85c01c8663ea373274d811464fd7b786dd16b8a7545": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Parity76Apply.lean",
+    "stored": "2e373f5d4b94d6fd7087e85c01c8663ea373274d811464fd7b786dd16b8a7545",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "af004b6c08571aa31321f375a1eb00258a2d53ccca7a92515638d599ea334b63": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Parity76Audit.lean",
+    "stored": "dbc80714fd07aa95701129d52784e08815d9a19db443702d8ac0675e20367f3f",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "af6d4426f082d7d2c46b65d9e81c961db907b9b6a47f3a81b53e570d0d9896d1": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Sign76Freeze.lean",
+    "stored": "af6d4426f082d7d2c46b65d9e81c961db907b9b6a47f3a81b53e570d0d9896d1",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "6495c027e3f87b470bb11c72eee473a83598552ff790cb53c90a250612f3303f": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Sign76.lean",
+    "stored": "6495c027e3f87b470bb11c72eee473a83598552ff790cb53c90a250612f3303f",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "0559141b14f4aee602cbb89b7f867450b47d03892790f3a920c07ef0680ee4e3": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Sign76Apply.lean",
+    "stored": "0559141b14f4aee602cbb89b7f867450b47d03892790f3a920c07ef0680ee4e3",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "943879e320652d4f2c79913bdc7263628a0b20dd940469aeda6d71c050242167": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Sign76Audit.lean",
+    "stored": "943879e320652d4f2c79913bdc7263628a0b20dd940469aeda6d71c050242167",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "e033a95c1f5f6736c8ac6fbd0f6da2817aac7af8f5ed637411a0723d09f18a96": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Primitive76Freeze.lean",
+    "stored": "e033a95c1f5f6736c8ac6fbd0f6da2817aac7af8f5ed637411a0723d09f18a96",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "2d7c433c95b3142c712e9f2bdfcbab1e477fabb1739f3e389c3c027e71fc31b6": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Primitive76.lean",
+    "stored": "2d7c433c95b3142c712e9f2bdfcbab1e477fabb1739f3e389c3c027e71fc31b6",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "754f1d4f4f12e9e0aba7a90dda606635632b9e4bf45d587b89bcd0522526759b": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Primitive76Apply.lean",
+    "stored": "754f1d4f4f12e9e0aba7a90dda606635632b9e4bf45d587b89bcd0522526759b",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "cf81219dc9e6daa5f61f396de59be58f9e096c778da285a3d4bc833b33ed5dbe": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Primitive76Audit.lean",
+    "stored": "cf81219dc9e6daa5f61f396de59be58f9e096c778da285a3d4bc833b33ed5dbe",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "74eeb0d378ec7add4f19c832fe502b6f7d2c5f89dcbc3ec258f9093cffeb85d3": {
+    "path": "attacks/wave-24/repro/lean90/r09/CheckAxioms_R09T76_Parity.lean",
+    "stored": "74eeb0d378ec7add4f19c832fe502b6f7d2c5f89dcbc3ec258f9093cffeb85d3",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "ba601ee7828a09239829b7737afb75ac883079699b140b85c90376b00e738415": {
+    "path": "attacks/wave-24/repro/lean90/r09/CheckAxioms_R09T76_Primitive.lean",
+    "stored": "ba601ee7828a09239829b7737afb75ac883079699b140b85c90376b00e738415",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "1dc39bec9f142edb7aa191aff7f743eec27a18f2864a06032da9238c41219498": {
+    "path": "attacks/wave-24/repro/lean90/r09/CheckAxioms_R09T76_Projective.lean",
+    "stored": "1dc39bec9f142edb7aa191aff7f743eec27a18f2864a06032da9238c41219498",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "9158f8cd625ba0f337b031546dfa491ba1a6d4a3c862398463fbeb778bfb0af0": {
+    "path": "attacks/wave-24/repro/lean90/r09/CheckAxioms_R09T76_Sign.lean",
+    "stored": "9158f8cd625ba0f337b031546dfa491ba1a6d4a3c862398463fbeb778bfb0af0",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "0eddbe1d8cf466ce2418d1ebe43f50c0a3737ebba67c9fa62fd2f62af85894b5": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Quotient80Freeze.lean",
+    "stored": "0eddbe1d8cf466ce2418d1ebe43f50c0a3737ebba67c9fa62fd2f62af85894b5",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "872690f24ec3d17dbafb49a5fd4a51739183855c5c713c6eb9d7f0bf9c6e1ea9": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Quotient80.lean",
+    "stored": "872690f24ec3d17dbafb49a5fd4a51739183855c5c713c6eb9d7f0bf9c6e1ea9",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "6064c3c8443f61df54f4f5dc3b7efc20ab0e1d9d4a058b285e03353d0062c8e6": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Quotient80Apply.lean",
+    "stored": "6064c3c8443f61df54f4f5dc3b7efc20ab0e1d9d4a058b285e03353d0062c8e6",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "cc10f5d4fe35f677acd0a046ef0df6abb71c0a08cb91270ede99bcf2ef0071a7": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Quotient80Audit.lean",
+    "stored": "cc10f5d4fe35f677acd0a046ef0df6abb71c0a08cb91270ede99bcf2ef0071a7",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "55c6e1f70bdea751dedc03a60ae47543a3028cd80613a9ab66335b3413b7e3b4": {
+    "path": "attacks/wave-24/repro/fields/trace_field/R09Trace80Freeze.lean",
+    "stored": "55c6e1f70bdea751dedc03a60ae47543a3028cd80613a9ab66335b3413b7e3b4",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "a648f52803d22efca4d64812de115db2d46fdc67c9346acc87f4d16679aedf07": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Trace80.lean",
+    "stored": "07e875b997e50bb71d0325ea99c27bc400ccd9175dd073354c741fe415b46de6",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "be62cb89370523a6a04a4bb7e79ff61a84541fd079cefeced7b243745909c310": {
+    "path": "attacks/wave-24/repro/lean90/r09/R09Trace80Apply.lean",
+    "stored": "04d3ccd0bb992741227acedc2d19b69a97d516edff108c579a3263cc26582ada",
+    "lf": 2,
+    "suffixes": {}
+  },
+  "007cff351d53e3ed495606b199534fd1fed32e626524358c80805d22756a33de": {
+    "path": "attacks/wave-24/repro/fields/trace_field/R09Trace80Audit.lean",
+    "stored": "007cff351d53e3ed495606b199534fd1fed32e626524358c80805d22756a33de",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "efcc4e08d12dcf7f007ca5f1bf966d5762785604dcbd9809e7472bc1a587e1af": {
+    "path": "attacks/wave-24/repro/lean90/r09/CheckAxioms_R09T80_Quotient.lean",
+    "stored": "efcc4e08d12dcf7f007ca5f1bf966d5762785604dcbd9809e7472bc1a587e1af",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "5f7345596fa0829966a6f1c9e54cd6317f3044d0bab0c2ea6f0a81dccd550087": {
+    "path": "attacks/wave-24/repro/lean90/r09/CheckAxioms_R09T80_Swap.lean",
+    "stored": "5f7345596fa0829966a6f1c9e54cd6317f3044d0bab0c2ea6f0a81dccd550087",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "e6c5bbe988dab9a7b66d444c44905cf1e850bdac6891ef050d72e74e450c4a88": {
+    "path": "attacks/wave-24/repro/lean90/r09/CheckAxioms_R09T80_Trace.lean",
+    "stored": "e6c5bbe988dab9a7b66d444c44905cf1e850bdac6891ef050d72e74e450c4a88",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "4c888f0a0cba20e2dea21c5ee0f79681cfaf6c5e245dd9b2be2e12b07bd234bf": {
+    "path": "attacks/wave-24/repro/lean90/r27/CheckAxioms_R27T73.lean",
+    "stored": "4c888f0a0cba20e2dea21c5ee0f79681cfaf6c5e245dd9b2be2e12b07bd234bf",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "44bbb0bacdb3912cf9003b22bb092989c0e3d943f6807b958813f66d2c236ee0": {
+    "path": "attacks/wave-24/repro/lean90/r27/CheckAxioms_R27T77.lean",
+    "stored": "44bbb0bacdb3912cf9003b22bb092989c0e3d943f6807b958813f66d2c236ee0",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "c4ccf1174dacca642b23a4d5f56665612c8b94353a8ec6493a8cb0b13875eb9d": {
+    "path": "attacks/wave-24/repro/lean90/r31/CheckAxioms_R31T72.lean",
+    "stored": "c4ccf1174dacca642b23a4d5f56665612c8b94353a8ec6493a8cb0b13875eb9d",
+    "lf": 1,
+    "suffixes": {}
+  },
+  "7934459b9fd1d5a0c46974efd846232feeb156012cb4cc09af954ffb77b1235f": {
+    "path": "attacks/wave-24/repro/lean90/r31/CheckAxioms_R31T76.lean",
+    "stored": "7934459b9fd1d5a0c46974efd846232feeb156012cb4cc09af954ffb77b1235f",
+    "lf": 1,
+    "suffixes": {}
+  }
+}

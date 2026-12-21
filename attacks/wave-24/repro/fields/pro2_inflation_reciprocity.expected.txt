@@ -1,0 +1,16 @@
+reduced forms -20 -39 -95 counts 2 4 8
+central shear full kernel fixed and projected kernel moved
+size-four fibre fails addition and output rank loses labels
+Sym^2 nonzero products 6 and unique nonzero kernel vector 111
+mixed -17231 rank 2 radical 1 Q -1 minimum unit norm -1
+mixed -17231 rank 2 radical 1 Q -1 minimum unit norm 1
+mixed -1333643 rank 3 radical 1 unit bit 1 minimum unit norm 1
+mixed -1530104 rank 3 radical 1 unit bit 1 minimum unit norm 1
+mixed -1592155 rank 3 radical 1 unit bit 1 minimum unit norm 1
+mixed -1762103 rank 3 radical 1 unit bit 1 minimum unit norm 1
+diagonal -20 Q +1 no lift; -39 Q +1 lift; -95 cyclic 8
+dependent tensor dimensions 8 and 4; invariant class nontrivial
+unramified pair 6 14; twist 1 outside plane
+identity mark narrow rank 2 versus 3
+images [0, 1, 0] [1, 1, 0] [1, 0, 0]; index-two ranks 1 1 1; genus field [2]
+arithmetic complete
