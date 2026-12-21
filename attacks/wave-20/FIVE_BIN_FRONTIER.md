@@ -11,7 +11,7 @@ Archive SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a
 
 ## 41-Row Scoreboard
 
-195 executive cards of 1419 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
+196 executive cards of 1420 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
 
 Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FULL.md#row-02) [03](FIVE_BIN_FRONTIER_FULL.md#row-03) [04](FIVE_BIN_FRONTIER_FULL.md#row-04) [05](FIVE_BIN_FRONTIER_FULL.md#row-05) [06](FIVE_BIN_FRONTIER_FULL.md#row-06) [07](FIVE_BIN_FRONTIER_FULL.md#row-07) [08](FIVE_BIN_FRONTIER_FULL.md#row-08) [09](FIVE_BIN_FRONTIER_FULL.md#row-09) [10](FIVE_BIN_FRONTIER_FULL.md#row-10) [11](FIVE_BIN_FRONTIER_FULL.md#row-11) [12](FIVE_BIN_FRONTIER_FULL.md#row-12) [13](FIVE_BIN_FRONTIER_FULL.md#row-13) [14](FIVE_BIN_FRONTIER_FULL.md#row-14) [15](FIVE_BIN_FRONTIER_FULL.md#row-15) [16](FIVE_BIN_FRONTIER_FULL.md#row-16) [17](FIVE_BIN_FRONTIER_FULL.md#row-17) [18](FIVE_BIN_FRONTIER_FULL.md#row-18) [19](FIVE_BIN_FRONTIER_FULL.md#row-19) [20](FIVE_BIN_FRONTIER_FULL.md#row-20) [21](FIVE_BIN_FRONTIER_FULL.md#row-21) [22](FIVE_BIN_FRONTIER_FULL.md#row-22) [23](FIVE_BIN_FRONTIER_FULL.md#row-23) [24](FIVE_BIN_FRONTIER_FULL.md#row-24) [25](FIVE_BIN_FRONTIER_FULL.md#row-25) [26](FIVE_BIN_FRONTIER_FULL.md#row-26) [27](FIVE_BIN_FRONTIER_FULL.md#row-27) [28](FIVE_BIN_FRONTIER_FULL.md#row-28) [29](FIVE_BIN_FRONTIER_FULL.md#row-29) [30](FIVE_BIN_FRONTIER_FULL.md#row-30) [31](FIVE_BIN_FRONTIER_FULL.md#row-31) [32](FIVE_BIN_FRONTIER_FULL.md#row-32) [33](FIVE_BIN_FRONTIER_FULL.md#row-33) [34](FIVE_BIN_FRONTIER_FULL.md#row-34) [35](FIVE_BIN_FRONTIER_FULL.md#row-35) [36](FIVE_BIN_FRONTIER_FULL.md#row-36) [37](FIVE_BIN_FRONTIER_FULL.md#row-37) [38](FIVE_BIN_FRONTIER_FULL.md#row-38) [39](FIVE_BIN_FRONTIER_FULL.md#row-39) [40](FIVE_BIN_FRONTIER_FULL.md#row-40) [41](FIVE_BIN_FRONTIER_FULL.md#row-41)
 
@@ -505,6 +505,7 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-T92FIBRES-001 | verified_kernel | decided_by: Partner-Astra@turn92 · E1702 · Rule 11 · component only |
 | CLM-W24-T92PLANES-001 | qualified | decided_by: Partner-Astra@turn92 · E1703 · no acceptance credit |
 | CLM-W24-T92MULT-001 | qualified | decided_by: Partner-Astra@turn92 · E1705 · no acceptance credit |
+| CLM-W24-R27GATEC-001 | verified_kernel | Paper -> Gate C kernel closure (2/41) · decided_by: operator@2026-12-21T07:33Z · blind Carbon PASS |
 
 ## Bin 1 · LOAD-BEARING PROVED
 
@@ -941,6 +942,22 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 **Next Target** — Apply only with the corresponding rate and quantifier order.
 
 **Provenance / Audit** — `attacks/wave-23/astra63_w23_triage_p5.md @ e9ce0397` · Astra, Carbon · attacks/wave-20/ACTIVE_ERRATA.md#L400 · attacks/wave-20/ACTIVE_ERRATA.md#L400
+
+#### CLM-W24-R27GATEC-001 · Row 27 PolynomialValues.Statement kernel-closed at Gate C via Tier-1 truncated_height_inequality
+
+`[theorem | kernel_verified | universal]` · `verified_kernel` · r1 · 27
+
+**Hypotheses** — Lean 4.34.1 with operator-admitted Tier-1 [trusted_external_import | openai/math@0a7d702ba75db81ba09de7600adeefcd637588c1 | OAI.NumberTheory.Vojta.truncated_height_inequality] frozen at ec7f6949.
+
+**Statement** — Both viaHeight82 and viaFibre82 (and all six conjunct projections heightFew82, heightDegree82, heightPacking82, fibreFew82, fibreDegree82, fibrePacking82) prove unmodified PolynomialValues.Statement (FewValues and AnySector.DegreeTwo and SectorPacking.SectorPacking). Coordinator empty-kernel replay compiled 1,451/1,451 modules, passed 6/6 leanchecker -v --fresh checks, and verified KEY_ROOTS=12/12, SI_DECLS=166, UNEXPECTED_AXIOMS=0, SORRY_AX=0 using [propext, Classical.choice, Quot.sound] only. Blind Carbon Ultra B spec alignment passed with GAP LABELS NONE.
+
+**Open Gap** — Strict unconditional Gate D (zero external imports) remains open for Row 27.
+
+**Scope / Witness** — Both routes import OAI.NumberTheory.Vojta.truncated_height_inequality; this closes Gate C only and gives zero Gate D credit.
+
+**Next Target** — Develop an unconditional zero-import proof for Gate D or close additional archive rows under Gate C.
+
+**Provenance / Audit** — `attacks/wave-24/repro/values/gatec82/R27GateC82Apply.lean#L1-L36 @ c34e6471e7a82c7ffb94f262fc08485a84b58eff` · Lean-4.34.1, Astra, Carbon · Rule 11 + Rule 9 · ec7f6949 · c34e6471 · PINS_8_R27GATEC82.tsv · 8d7a46812505f8b87fd3eeb26ff88116bcbecb260707e2b49c454b42ae22a253 · blind Carbon spec alignment PASS · cffd4a3615a380d30414c2c5ee8008aaf1737900bd65669cbe0ef41f9d874253 · attacks/wave-20/ACTIVE_ERRATA.md#L1707
 
 ### W2 · Signed multiplicities
 
@@ -3700,7 +3717,7 @@ completion_record:
   audit_needed: "Compare formulae and scope against pinned proofs and active errata."
   next_attack: "Test the signed Toeplitz upper estimate on the matched packets."
   deliverables_sha256:
-    report: "attacks/wave-20/claims.jsonl b6eb767989eb5cb510eb474c283af4477ecf933f545346945bbfd3670f67b2bb"
+    report: "attacks/wave-20/claims.jsonl 734580f818b3df5b08c13add88e59e5e0167c0c8aa9e6a938c03161d070634b3"
     verifier: "tools/claims.py 0b55133a0141202a714fbbcaee6b2175999ea0286b1ed2c095bdaf464836435f"
-    inbox: "attacks/wave-20/ACTIVE_ERRATA.md 722b05f0f150998fe39ac06095a704384afdc353f778b0b4fdbd029b68e218e5"
+    inbox: "attacks/wave-20/ACTIVE_ERRATA.md c1d3573a8923b0a453a29b878407de9b7ede52506a8887551a46a868fc679d43"
 ```

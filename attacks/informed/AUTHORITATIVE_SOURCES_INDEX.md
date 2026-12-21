@@ -1,0 +1,358 @@
+# Authoritative Full-Lean Sources Index
+
+Authorized by operator (`2026-12-21T07:55Z`, Standing Rules 8 & 9). Both repositories are pinned read-only outside Git history, exposed via gitignored workspace symlinks (`external/`), excluded from `serious-integers-public`, and pinned in `trusted_imports/MANIFEST.json`. All usage must carry explicit provenance tags and respect `Apache-2.0` licensing. Never label imported or informed results as independent discovery.
+
+## 1. `external/openai-math` (`https://github.com/openai/math`)
+- **Commit:** `25d68c071b4859f800ddbe07a3d51f37830104d2` (`Apache-2.0`)
+- **Provenance tag:** `[trusted_external_import | openai/math@25d68c07]`
+- **Toolchain:** `leanprover/lean4:v4.34.1` (full Lean proofs & engines: `235,903` `.lean` files under `external/openai-math/lean/`)
+- **High-signal maps:** `CONTENTS.md` (756 manuscripts / 381 result families), `overview.tex`, `lean/formalization.yaml`, `lean/ComparatorChallenges/`, `lean/OAI/`, `lean/docs/` (`254` formalized result docs).
+- **Top-level `lean/OAI/NumberTheory/` directories:** `ABC`, `Adeles`, `Approximation`, `ArithmeticGroups`, `BSD`, `Beal`, `CMField`, `Catalan`, `Chromatic`, `ClassGroup`, `CubicGauss`, `CubicGram`, `CubicMoment`, `DirichletL`, `DuffinSchaeffer`, `DukePrimeDegree`, `EffectiveVojta`, `EgyptianFractions`, `EllipticRank`, `ExtendedRiemannHypothesis`, `GaussianMoat`, `HeckeWeil`, `Jacobsthal`, `JointDickman`, `NumberField`, `OrdinaryCorrelations`, `Ostmann`, `PadicHodge`, `Padics`, `PiExponent`, `PowerFree`, `PrimeGaps`, `PrimePackets`, `QuadraticForms`, `Quaternion`, `RankCircuits`, `ShaAV`, `ShaFiniteness`, `ShortEgyptian`, `SiegelZeros`, `SingleFold`, `Splitting`, `StrongArtin`, `TotientAsymptotic`, `TotientFibers`, `Transcendence`, `TwoPoint`, `TwoPointCorrelations`, `Vojta`, `ZetaFive`
+
+### Formalized Lean Docs (`external/openai-math/lean/docs/*.md`, 254 entries)
+- `003.md`: The quasi-Riemann hypothesis
+- `005.md`: Irrationality of Catalan’s constant
+- `007.md`: Ordinary two-point correlations and the corrected Elliott conjecture
+- `008.md`: The Deligne–Drinfeld conjecture
+- `009.md`: Function-field reconstruction from Milnor K-theory and Galois data
+- `012.md`: Independent largest prime factors of consecutive integers
+- `013.md`: Ostmann’s inverse Goldbach conjecture
+- `015.md`: Torus-packet equidistribution in prime, quartic, and sextic degrees
+- `017.md`: The irrationality exponent of <i>π</i> is 2
+- `020.md`: Squarefree quartics and power-free polynomial values
+- `021.md`: A quadratic bound for Jacobsthal’s function
+- `023.md`: Patterson's first moment for cubic Gauss sums
+- `024.md`: An asymptotic formula for the number of totients
+- `025.md`: Short Egyptian fractions
+- `026.md`: Positive lower density of large prime gaps
+- `027.md`: Potential integral density on curve character varieties
+- `028.md`: Uniformly bounded components of Gaussian-prime graphs
+- `032.md`: The rational Hodge conjecture for CM abelian varieties
+- `033.md`: Iitaka subadditivity, variation, and logarithmic additivity
+- `039.md`: Nagata’s conjecture and maximal Seshadri constants
+- `047.md`: Zariski cancellation and affine fibrations over the complex numbers
+- `049.md`: A stable-coordinate counterexample in four variables
+- `050.md`: A counterexample to Griffiths’ positivity conjecture
+- `052.md`: Tangent splittings and product decompositions
+- `058.md`: Semialgebraic universal covers and bounded domains
+- `066.md`: Bounded klt complements for Fano contractions
+- `071.md`: Koebe’s circle-domain conjecture
+- `072.md`: Brennan's conjecture and the integral-means spectrum
+- `073.md`: The Falconer distance conjecture
+- `075.md`: The $`L\log L`$ Fourier-convergence conjecture
+- `076.md`: Real ultraflat Littlewood polynomials and unbounded binary merit factors
+- `079.md`: Local smoothing for the Euclidean wave equation
+- `081.md`: Riesz transforms and rectifiability in higher codimension
+- `082.md`: Annular variation and dyadic absolute bounds for the triangular Hilbert transform
+- `083.md`: Hilbert transforms along Lipschitz directions
+- `084.md`: The geometric case of the Erdős similarity conjecture
+- `085.md`: Endpoint Sobolev regularity of centered disk averages
+- `087.md`: The Mahler conjectures, functional inequalities and polar-product symplectic width
+- `088.md`: Sharp projection-body inequalities and a counterexample to simplex maximization
+- `089.md`: Bounded-distortion <i>L</i><sub>1</sub> embeddings of planar and bounded-treewidth graphs
+- `090.md`: Triangular-lattice optimality, long-range Riesz and Coulomb energies, and spherical logarithmic energy
+- `091.md`: Logarithmic and <i>L</i><sub><i>p</i></sub> Brunn–Minkowski inequalities and the B-conjecture
+- `092.md`: The optimal order of convex-body covering density
+- `094.md`: Subpolynomial dimension reduction in <i>L</i><sub><i>p</i></sub>
+- `095.md`: Hyperbolicity cones without semidefinite lifts
+- `096.md`: The Gaussian propeller conjecture in every dimension
+- `097.md`: The Euclidean Steinitz–Bergström bound
+- `098.md`: Compact counterexamples to bi-Lipschitz dimension reduction
+- `099.md`: The sharp exponential scale of edit-distance distortion
+- `100.md`: Cylinder coverings below the half-area bound
+- `102.md`: The Unique Games Conjecture and optimal approximation thresholds
+- `103.md`: Exact derandomization of logarithmic space: $`\mathsf L=\mathsf{RL}=\mathsf{BPL}`$
+- `104.md`: Quasipolynomial algorithms for mean-payoff, stochastic and parity games
+- `105.md`: Perfect completeness for 2-to-1 games
+- `106.md`: Hardness of coloring three-colorable graphs
+- `107.md`: Exact square and rectangular matrix multiplication exponents over every field
+- `108.md`: A cubic permanent–determinant lower bound
+- `109.md`: Integer multiplication below $`n\log n`$
+- `110.md`: Optimal-order randomized <i>k</i>-server on arbitrary metrics
+- `111.md`: One-sample matroid prophet inequalities against an almighty adversary
+- `112.md`: Beyond the square-root exponent for depth-three circuits
+- `113.md`: Approximate counting and entropy of perfect matchings
+- `114.md`: Approximate counting of common integer polymatroid bases
+- `115.md`: Sampling and counting contingency tables with arbitrary margins
+- `116.md`: Uniform black-box noncommutative identity testing across characteristics
+- `117.md`: Uniform sparsest cut: hardness and semidefinite gaps
+- `118.md`: Bin packing and unbounded configuration-LP gaps
+- `119.md`: The Courtade–Kumar and Hellinger conjectures
+- `121.md`: Almost-linear approximation of edit distance
+- `122.md`: Quantitative trace-reconstruction bounds with a uniform decoder
+- `124.md`: Polynomial-time scheduling on three identical machines
+- `125.md`: The metric <i>k</i>-median approximation threshold and recovery
+- `126.md`: Exponential semidefinite complexity of perfect matching
+- `127.md`: Average sensitivity of polynomial threshold functions
+- `128.md`: A factor-two approximation for shortest common superstring
+- `129.md`: Exponential state costs for two-way automata
+- `130.md`: Exact Fourier transforms, batched circuits, and uniform algorithms
+- `131.md`: Rapid mixing of graph switches for every degree sequence
+- `132.md`: A superquadratic separation of sensitivity and block sensitivity
+- `133.md`: The computational complexity of Weisfeiler–Leman refinement
+- `134.md`: Generalized star height at most three
+- `135.md`: Homogeneous depth-five lower bounds for iterated matrix multiplication
+- `137.md`: One-tape time simulation in two-fifths-power space
+- `139.md`: Subpolynomial query complexity for log-concave sampling
+- `140.md`: Memory–sample lower bounds for noiseless Gaussian regression
+- `143.md`: Hilbert's sixteenth problem: uniform bounds for limit cycles
+- `144.md`: Banach’s simple Lebesgue-spectrum problem
+- `145.md`: Rokhlin’s multiple-mixing problem
+- `146.md`: Positive metric entropy for the standard map
+- `148.md`: The entropy-rate dimension formula for self-similar measures
+- `149.md`: Classwise permanence for weakly reversible mass-action systems
+- `150.md`: Weak mixing of triangular billiards with an irrational angle
+- `151.md`: A <i>C</i><sup>1</sup> counterexample to the entropy conjecture
+- `152.md`: Zero entropy does not guarantee a smooth positive-volume model
+- `155.md`: A counterexample to periodic tiling in dimension three
+- `156.md`: Borsuk's conjecture fails in dimension nine
+- `157.md`: Graph coloring, clique minors, and Colin de Verdière invariants
+- `158.md`: The Euclidean plane cannot be colored with five colors
+- `159.md`: Erdős’s reciprocal-sum conjecture and quasipolynomial Szemerédi bounds
+- `160.md`: Superexponential van der Waerden numbers
+- `161.md`: Counterexamples to Sidorenko’s conjecture and the forcing conjecture
+- `162.md`: Counterexamples to Ryser’s covering conjecture
+- `165.md`: The Harary–Hill and Zarankiewicz crossing-number formulas
+- `167.md`: Planar distinct distances and unit-distance bounds
+- `168.md`: Combinatorial invariance of Kazhdan–Lusztig polynomials
+- `169.md`: Shareshian–Wachs elementary positivity
+- `170.md`: Sharp logarithmic exponents for off-diagonal Ramsey numbers
+- `172.md`: Classification of finite Euclidean Ramsey configurations
+- `173.md`: Seymour’s second-neighborhood conjecture
+- `174.md`: Deterministic construction of strong thin spanning trees
+- `175.md`: Talagrand’s expectation thresholds, discrete convexity, and graph decompositions
+- `176.md`: The second Kahn–Kalai conjecture with an edge-count bound
+- `177.md`: Bounded-degree coboundary expanders
+- `179.md`: The circulant Hadamard and Barker-sequence conjectures
+- `180.md`: Barnette’s Hamiltonian-cycle conjecture
+- `181.md`: The Erdős–Gallai cycle-decomposition conjecture
+- `182.md`: Power savings for intersective polynomial differences and prime arguments
+- `183.md`: Power savings for planar halving lines and <i>k</i>-sets
+- `184.md`: Correspondence coloring with a fixed forbidden subgraph
+- `185.md`: Counterexamples to infinite matroid intersection and packing/covering
+- `186.md`: Uniform influence and sharp thresholds for graph and hypergraph properties
+- `187.md`: Snaky in 21 Maker moves
+- `188.md`: The sharp terminal leave in random triangle removal
+- `189.md`: Cycle–clique Ramsey numbers
+- `190.md`: Polynomial removal fails for ordered binary matrices
+- `191.md`: A power improvement in the Heilbronn triangle lower bound
+- `192.md`: Boolean functions violate the square-root degree bound by arbitrary factors
+- `194.md`: Lech’s multiplicity conjecture
+- `195.md`: A counterexample to the small Cohen–Macaulay module conjecture
+- `196.md`: A counterexample to Kaplansky’s zero-divisor conjecture
+- `197.md`: A torsion-free group algebra that is not directly finite
+- `198.md`: A counterexample to finitistic-dimension finiteness
+- `199.md`: Counterexamples to Auslander–Reiten, Tachikawa and related homological conjectures
+- `205.md`: Saxl’s conjecture and universal tensor squares
+- `206.md`: Finite lattice representation and undecidability
+- `207.md`: The ℓ¹-Bass conjecture for all discrete groups
+- `210.md`: Foulkes' conjecture for sixth powers and quadratic stabilization
+- `211.md`: The geometric phase diagram, diffusion, and spectra of random planar maps
+- `212.md`: Planar first-passage geometry and the absence of bigeodesics
+- `213.md`: Critical percolation on every quasi-transitive graph
+- `214.md`: The Benjamini–Schramm nonuniqueness conjecture
+- `215.md`: Canonical $`O(3)`$ continuum limit and exact $`O(4)`$ mass asymptotics
+- `218.md`: Conformal universality for weakly interacting and random-bond Ising models
+- `220.md`: Directional zero–one laws beyond iid environments and iid ballisticity
+- `221.md`: The Mézard–Parisi formula for diluted spin glasses
+- `222.md`: Perceptron free energies and microscopic jamming exponents
+- `227.md`: Critical SK autocorrelation processes and dynamics across the temperature transition
+- `228.md`: Continuum phase transitions for radial pair potentials
+- `229.md`: Exact three- and four-state reconstruction thresholds and four-state tree capacity
+- `230.md`: Exact Hausdorff gauges for SLE
+- `231.md`: The free uniform spanning forest is a factor of IID
+- `234.md`: All-temperature pressure of orthogonally invariant Ising spin glasses
+- `235.md`: Limiting random SAT thresholds, sharp variance and computability
+- `236.md`: The exact factor-of-IID threshold for free Ising spins on trees
+- `237.md`: The three-quarter exponent for honeycomb self-avoiding walk
+- `238.md`: Optimal logarithmic mixing of the Thorp shuffle
+- `240.md`: Shelah's eventual categoricity and the prescribed-threshold obstruction
+- `241.md`: Rigidity of the Turing degrees
+- `242.md`: Single-fold Diophantine representations and undecidability under an at-most-one-solution promise
+- `243.md`: Separating choiceless counting from polynomial time and witnessed choice
+- `244.md`: The Partition Principle does not imply Choice
+- `245.md`: Weak normalization implies strong normalization in pure type systems
+- `246.md`: Cannon's conjecture
+- `247.md`: An infinite finitely presented residually finite 2-group and a finitely presented nil algebra
+- `248.md`: Thompson's group <i>F</i> is nonamenable
+- `249.md`: A finitely generated Eilenberg–Ganea counterexample
+- `250.md`: Boone–Higman embeddings with higher finiteness
+- `251.md`: Amenability, unitarizability, and strong Ulam stability
+- `252.md`: A torsion-free hyperbolic group that is neither residually finite nor linear over any field
+- `253.md`: An infinite finitely presented simple amenable group
+- `254.md`: Classifying spaces and geometric obstructions for Artin groups
+- `255.md`: Quasi-isometric recognition of virtually polycyclic groups
+- `256.md`: Nonsingular systems of equations over arbitrary groups
+- `257.md`: A hyperbolic group without a geometric CAT(0) action
+- `260.md`: Spacetime Penrose inequalities: enclosing area, charge, rotation, and anti-de Sitter extensions
+- `261.md`: Localization and delocalization in the Anderson model
+- `262.md`: Sharp finite-matrix Lieb–Thirring inequalities and all equality cases
+- `263.md`: The ionization and generalized ionization conjectures
+- `266.md`: Exactly three mutually unbiased bases in dimension six
+- `267.md`: Positive-temperature Bose–Einstein condensation and exact quantum depletion
+- `269.md`: Uniform Laughlin gap and stability under bounded scalar disorder
+- `271.md`: Bloch's law, its lattice correction, and the spherical magnetization law
+- `272.md`: Entanglement without distillable secret key
+- `273.md`: The entropy photon-number inequality
+- `274.md`: Parity is not in QAC<sup>0</sup>
+- `275.md`: QMA-hardness of continuum Coulomb energy
+- `276.md`: Classical capacity of generalized amplitude damping
+- `277.md`: Threshold repetition for entangled games
+- `279.md`: Exact quantum factoring over a fixed finite gate set
+- `280.md`: Unitary vertex operator algebras and conformal nets
+- `281.md`: QAOA attains the SK optimum in the thermodynamic-first limit
+- `287.md`: Isomorphism of the free group factors
+- `288.md`: Kadison's similarity conjecture
+- `289.md`: Strong Kadison–Kastler stability and its spatial boundaries
+- `290.md`: Relative bicentralizers and modular spectral recovery
+- `291.md`: Cuntz comparison, nuclear dimension, and equivariant Jiang–Su stability
+- `292.md`: Kirchberg's $`\mathcal O_2`$ norm-ultrapower embedding problem
+- `293.md`: Invariant projections, hyperinvariant subspaces, and transitive algebras
+- `294.md`: Kaplansky's quasitrace conjecture and failure of tensor-product stable finiteness
+- `295.md`: The Kadison–Ringrose cohomology conjecture
+- `296.md`: The generator problem for finite factors
+- `297.md`: A ZFC counterexample to Naimark's problem
+- `298.md`: Two notions of free entropy differ even when both are finite
+- `299.md`: The Kirchberg–Rørdam character criterion and infinite tensor-power Jiang–Su stability
+- `301.md`: Trace cones and Razak–Jacelon stabilization
+- `303.md`: Weak pure infiniteness and Cuntz-algebra absorption
+- `307.md`: Failure of rational injectivity for maximal coarse assembly
+- `312.md`: The Grothendieck homotopy hypothesis
+- `317.md`: Thomason model structures in all strict higher dimensions
+- `322.md`: Tingley’s sphere-isometry problem
+- `323.md`: Independence of the separable quotient problem
+- `324.md`: Lipschitz equivalent Banach spaces need not be linearly isomorphic
+- `325.md`: The complete Crouzeix conjecture
+- `326.md`: The cotype–cotype conjecture under the approximation property
+- `327.md`: Markov type characterizes superreflexivity
+- `328.md`: Nonexpansive fixed points in reflexive Banach spaces
+- `329.md`: A counterexample to metric-entropy duality
+- `330.md`: A uniformly discrete counterexample to bounded approximation in Lipschitz-free spaces
+- `331.md`: Reflexive midpoint convexity and diamond distortion
+- `333.md`: Smooth isometric immersions of surfaces into ℝ<sup>4</sup>
+- `334.md`: A smooth surface metric with no local isometric immersion in ℝ<sup>3</sup>
+- `337.md`: Sharp Cartan–Hadamard isoperimetry and rigidity
+- `342.md`: Donaldson's tamed-to-compatible conjecture
+- `343.md`: Symplectic ball packing in higher dimensions
+- `347.md`: Counterexamples to stable-Morse and strong Arnold fixed-point bounds
+- `348.md`: Nonnegative-curvature Einstein classification and an <i>L</i><sup>2</sup> topological gap
+- `350.md`: Yau’s nodal bounds: surfaces and higher dimensions
+- `353.md`: Affine Bernstein rigidity through dimension nine and a smooth dimension-ten counterexample
+- `354.md`: The isoperimetric profile of the cubic three-torus
+- `356.md`: Gigli’s characterization of Alexandrov curvature
+- `358.md`: A three-manifold without conjugate points or nonpositive curvature
+- `359.md`: Negative Kähler curvature without bounded holomorphic coordinates
+- `360.md`: Weak MTW curvature gives convexity and regular optimal transport
+- `361.md`: Failure of integer-degree harmonic dimension comparison
+- `362.md`: Global smoothness for relativistic Vlasov–Maxwell
+- `363.md`: Nonuniqueness with local conservation for the hard-sphere Boltzmann equation
+- `365.md`: Joint metric and connection recovery from one boundary patch
+- `367.md`: The critical dimension for the one-phase Bernoulli problem
+- `369.md`: The hot spots conjecture for simply connected planar domains
+- `370.md`: The Lane–Emden and Hénon–Lane–Emden conjectures
+- `371.md`: Stable blowup for the defocusing Schrödinger equation
+- `372.md`: Global uniqueness in smooth isotropic elasticity
+- `373.md`: Nonattainment of the three-marginal Coulomb Monge problem
+- `374.md`: Sharp one-third stability of Brenier maps
+- `376.md`: Universal computation in forced Navier–Stokes flows
+- `378.md`: The Exponential Time Hypothesis is False
+- `379.md`: Euclidean tensor geometry and its applications to complexity and combinatorics
+- `380.md`: Strongly polynomial-time linear programming
+- `381.md`: Exotic four-spheres and the smooth Poincaré conjecture
+- `382.md`: Arithmetic tensor geometry, periods and transcendence
+- `383.md`: Diophantine problems
+- `384.md`: The extended Riemann hypothesis for Dedekind zeta functions
+- `385.md`: Beal’s conjecture and powerful progressions
+- `386.md`: The Birch and Swinnerton-Dyer rank conjecture and Tate–Shafarevich groups
+
+## 2. `external/alpoge-anon-claude` (`https://github.com/AndrewVSutherland/alpoge-anon-claude`)
+- **Commit:** `d4095ece07abc1a29b3b774a14932f72dc158b13` (`Apache-2.0`)
+- **Provenance tag:** `[authoritative_source | alpoge-anon-claude@d4095ece]`
+- **Toolchain:** `leanprover/lean4:v4.34.1` + Mathlib `d13f23b` across all `15` projects (`100,481` project `.lean` files under `external/alpoge-anon-claude/projects/`).
+- **High-signal maps:** `VERIFICATION.md` (`59` target theorems proving all `41` statements + `60` further standalone theorems, verified across `con-leche`, `con-ron`, `nanoda`, `leanchecker`, `leanchecker-paranoid`, `lean4lean`, `lake comparator`), `names/` (`directories.tsv`, `modules.tsv`, `final-modules.tsv`, `renames.tsv`, `identifiers.tsv`), `explorer/data/`, `further/theorems.tsv`, `further/bridges/`, `further/formal-conjectures/`.
+
+### Projects (`external/alpoge-anon-claude/projects/`)
+- `01-torsion-lang-silverman-shafarevich`: (see VERIFICATION.md)
+- `02-sharp-mordell-faltings-bmy`: (see VERIFICATION.md)
+- `03-effective-mordell-skolem-ridout`: (see VERIFICATION.md)
+- `04-bombieri-lang-heights-hypersurfaces`: (see VERIFICATION.md)
+- `05-szpiro-fueter-polya-faltings-cosets`: (see VERIFICATION.md)
+- `06-vojta`: (see VERIFICATION.md)
+- `07-polynomial-values`: (see VERIFICATION.md)
+- `08-uniform-mordell-count`: (see VERIFICATION.md)
+- `09-bombieri-lang-heights-explicit`: (see VERIFICATION.md)
+- `10-szpiro-over-rationals`: (see VERIFICATION.md)
+- `11-abc-roth-subspace-class-groups`: (see VERIFICATION.md)
+- `12-four-term-equation`: (see VERIFICATION.md)
+- `13-abc-number-fields`: (see VERIFICATION.md)
+- `14-l-function-zeros`: (see VERIFICATION.md)
+- `15-zilber-pink`: (see VERIFICATION.md)
+
+### Further Standalone Theorems (`external/alpoge-anon-claude/further/theorems.tsv`, 60 entries)
+- `statement	theorem	project	file	statement_lines	explorer_view	description`
+- `AbcConjecture	coprimeLeRadical	15-zilber-pink	projects/15-zilber-pink/src/Main.lean	19		For every ε > 0 there is K such that c ≤ K · rad(abc)^(1+ε) for all posi`
+- `AnchoredRationalDistance	Arithmetic.AckermannBounds.SquareValuesAndRationalDistances.anchoredRationalDistance	05-szpiro-fueter-polya-faltings-cosets	projects/05`
+- `AnchoredRationalDistanceHeight	Arithmetic.AckermannBounds.SquareValuesAndRationalDistances.anchoredLineCircleExceptionHeight	05-szpiro-fueter-polya-faltings-cos`
+- `AsymptoticFermat	Arithmetic.AckermannBounds.NatCastFloorEqFloorLeFloorTheory.asymptoticFermat	05-szpiro-fueter-polya-faltings-cosets	projects/05-szpiro-fueter-p`
+- `AsymptoticFermatCoefficients	Arithmetic.AckermannBounds.NatCastFloorEqFloorLeFloorTheory.asymptoticFermat_coeff	05-szpiro-fueter-polya-faltings-cosets	projects/`
+- `BuchiMultiplicationDefinable	Arithmetic.AckermannBounds.NatCastFloorEqFloorLeFloorTheory.mul_buchiDefinable	05-szpiro-fueter-polya-faltings-cosets	projects/05-s`
+- `BuchiSquaringDefinable	Arithmetic.AckermannBounds.NatCastFloorEqFloorLeFloorTheory.squaring_buchiDefinable	05-szpiro-fueter-polya-faltings-cosets	projects/05-sz`
+- `BuchiProblem	Arithmetic.AckermannBounds.SquareValuesAndRationalDistances.buchi_integerSquares	05-szpiro-fueter-polya-faltings-cosets	projects/05-szpiro-fueter-p`
+- `CubicSquareProgressions	Arithmetic.AckermannBounds.SquareValuesAndRationalDistances.separableCubic_noSquareProgression	05-szpiro-fueter-polya-faltings-cosets	pr`
+- `DynamicalHeightGap	SmallPointsDescent.heightGap	01-torsion-lang-silverman-shafarevich	projects/01-torsion-lang-silverman-shafarevich/src/P/ArithmeticDynamics/Un`
+- `EllipticPrimitiveDivisors	Arithmetic.AckermannBounds.NatCastFloorEqFloorLeFloorTheory.exists_ellipticPrimitiveDivisor	05-szpiro-fueter-polya-faltings-cosets	pro`
+- `EllipticTorsionPolynomialBound	ProjectiveLineBounds.ellipticTorsionPolyBound	01-torsion-lang-silverman-shafarevich	projects/01-torsion-lang-silverman-shafarevic`
+- `ExplicitAbcConsequences	Arithmetic.IntegerAbcCorollaries.ExplicitInequalitiesImpl.explicitAbcConsequences	05-szpiro-fueter-polya-faltings-cosets	projects/05-szp`
+- `FourTermMixedExponents	Arithmetic.SubIffFamCondition.fourTermMixedExponents_natAbs_le	12-four-term-equation	projects/12-four-term-equation/src/P/DiophantineAppl`
+- `FreyMazurNumberFields	freyMazurOverNumberFields	07-polynomial-values	projects/07-polynomial-values/src/P/EllipticGaloisImages/SerreUniformityAndFreyMazur/Number`
+- `FreyMazurRationals	freyMazurRatAbove	07-polynomial-values	projects/07-polynomial-values/src/P/EllipticGaloisImages/SerreUniformityAndFreyMazur/RationalTheorems.`
+- `GoormaghtighEquation	Arithmetic.AckermannBounds.OfNatLeAbsPosTheory.goormaghtigh_bounded	05-szpiro-fueter-polya-faltings-cosets	projects/05-szpiro-fueter-polya-`
+- `HeightGapFromSmallPoints	SmallPointsDescent.Z.heightGap	01-torsion-lang-silverman-shafarevich	projects/01-torsion-lang-silverman-shafarevich/src/P/Transcendence`
+- `HeightGapProjectiveLine	ProjectiveLineBounds.heightGapPolyBound	01-torsion-lang-silverman-shafarevich	projects/01-torsion-lang-silverman-shafarevich/src/P/Arith`
+- `IntegralMultiples	Arithmetic.AckermannBounds.NatCastFloorEqFloorLeFloorTheory.integralMultiples_natAbs_le	05-szpiro-fueter-polya-faltings-cosets	projects/05-szp`
+- `IntegralPointsCount	Arithmetic.ComputableAckLeAckTheory.integralPoints_card_le	07-polynomial-values	projects/07-polynomial-values/src/P/DiophantineApplications/`
+- `IntegralPointsNumberFields	Arithmetic.CurveAndDistanceBounds.nfIntegralPoints_card_le	03-effective-mordell-skolem-ridout	projects/03-effective-mordell-skolem-ri`
+- `LowGenusFermatCurves	Arithmetic.PlaneOctic.lowGenusFermatCurves_classification	12-four-term-equation	projects/12-four-term-equation/src/P/DiophantineApplication`
+- `ManyTermAbc	ExplicitBounds.SubspaceTheorem.manyTermAbc_computable	11-abc-roth-subspace-class-groups	projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomi`
+- `MonicPowerValues	Arithmetic.AckermannBounds.SquareValuesAndRationalDistances.eq_X_add_C_pow_of_rthPowerValues	05-szpiro-fueter-polya-faltings-cosets	projects/05`
+- `OcticEqualSums	Arithmetic.PlaneOctic.octicEqualSums_finite	12-four-term-equation	projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeights/`
+- `PerfectPowerProgressions	Arithmetic.AckermannBounds.OfNatLeAbsPosTheory.perfectPowerProgression_bounded	05-szpiro-fueter-polya-faltings-cosets	projects/05-szpir`
+- `PlaneOcticGeometry	Arithmetic.PlaneOctic.planeOctic_geometry	12-four-term-equation	projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeight`
+- `PowerFreeValuesBoxes	Arithmetic.AckermannBounds.PowerFreeBoxes.powerFreeValues_boxDensity	05-szpiro-fueter-polya-faltings-cosets	projects/05-szpiro-fueter-polya`
+- `PowerFreeValuesDyadic	Arithmetic.AckermannBounds.OfNatLeAbsPosTheory.exists_powerFreeValue_Ioc_two_mul	05-szpiro-fueter-polya-faltings-cosets	projects/05-szpiro`
+- `PowerFreeValuesPowerSaving	Arithmetic.PolynomialAbcCorollaries.ExplicitInequalitiesImpl.powerFreeValues_powerSaving	05-szpiro-fueter-polya-faltings-cosets	proje`
+- `PowerFreeValuesShortIntervals	Arithmetic.AckermannBounds.OfNatLeAbsPosTheory.powerFreeValues_shortIntervals	05-szpiro-fueter-polya-faltings-cosets	projects/05-s`
+- `PowerfulValues	Arithmetic.AckermannBounds.SquareValuesAndRationalDistances.monicSeparable_not_allPowerfulValues	05-szpiro-fueter-polya-faltings-cosets	projects/`
+- `PreperiodicFromSmallPoints	SmallPointsDescent.Z.uniform	01-torsion-lang-silverman-shafarevich	projects/01-torsion-lang-silverman-shafarevich/src/P/Transcendence`
+- `PreperiodicPointsProjectiveLine	ProjectiveLineBounds.preperiodicPolyBound	01-torsion-lang-silverman-shafarevich	projects/01-torsion-lang-silverman-shafarevich/s`
+- `RamanujanSystemTranscendence	UnlikelyIntersections.ArithmeticCondition_6.ramanujanTrdegSum	01-torsion-lang-silverman-shafarevich	projects/01-torsion-lang-silver`
+- `RationalDistanceSetsGeneralPosition	Arithmetic.CurveAndDistanceBounds.rationalDistance_generalPosition	03-effective-mordell-skolem-ridout	projects/03-effective-`
+- `RationalDistanceSetsGeneralPositionVariant	Arithmetic.CurveBounds.rationalDistance_generalPosition	08-uniform-mordell-count	projects/08-uniform-mordell-count/sr`
+- `RationalDistanceSetsLineOrCircle	Arithmetic.CurveAndDistanceBounds.rationalDistance_lineOrCircle	03-effective-mordell-skolem-ridout	projects/03-effective-mordel`
+- `RationalDistanceSetsLineOrCircleVariant	Arithmetic.CurveBounds.rationalDistance_lineOrCircle	08-uniform-mordell-count	projects/08-uniform-mordell-count/src/P/Di`
+- `RationalDistanceSetsNearLineOrCircle	Arithmetic.CurveAndDistanceBounds.rationalDistance_nearLineOrCircle	03-effective-mordell-skolem-ridout	projects/03-effectiv`
+- `RationalDistanceSetsNearLineOrCircleVariant	Arithmetic.CurveBounds.rationalDistance_nearLineOrCircle	08-uniform-mordell-count	projects/08-uniform-mordell-count/`
+- `ArtinGeneralizedRiemannHypothesis	ArtinLSeries.Unconditional.regularizedArtinGRH	14-l-function-zeros	projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHol`
+- `ArtinRegularizedHolomorphy	ArtinLSeries.Unconditional.regularizedArtinHolomorphy	14-l-function-zeros	projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHol`
+- `ResolutionOfSingularities	FunctorialResolution.strongResolutionOfSingularitiesCharZero	01-torsion-lang-silverman-shafarevich	projects/01-torsion-lang-silverman-`
+- `SIntegralMultiples	Arithmetic.AckermannBounds.NatCastFloorEqFloorLeFloorTheory.sIntegralMultiples_sq_le	05-szpiro-fueter-polya-faltings-cosets	projects/05-szpir`
+- `SIntegralPointsCount	Arithmetic.ComputableAckLeAckTheory.sIntegralPoints_card_le	07-polynomial-values	projects/07-polynomial-values/src/P/DiophantineApplication`
+- `SeparableSquareValues	Arithmetic.AckermannBounds.SquareValuesAndRationalDistances.separable_not_allSquareValues	05-szpiro-fueter-polya-faltings-cosets	projects/`
+- `SerreUniformityAndFreyMazur	Arithmetic.SubTranscendentalCondition.ToBlocksCondition.serreAndFreyMazurRatAbove	07-polynomial-values	projects/07-polynomial-values`
+- `SevenFullHeights	Arithmetic.PlaneOctic.sevenFull_isOnOctic_or_logHeight_le	12-four-term-equation	projects/12-four-term-equation/src/P/DiophantineApplications/Pl`
+- `SevenFullSums	Arithmetic.PlaneOctic.sevenFullSums_infinite_iff	12-four-term-equation	projects/12-four-term-equation/src/P/DiophantineApplications/PlaneOcticHeig`
+- `SmallPointsProjectiveLine	ProjectiveLineBounds.smallPointsPolyBound	01-torsion-lang-silverman-shafarevich	projects/01-torsion-lang-silverman-shafarevich/src/P/A`
+- `SquareValues	Arithmetic.AckermannBounds.SquareValuesAndRationalDistances.isSquare_of_squareValues	05-szpiro-fueter-polya-faltings-cosets	projects/05-szpiro-fuet`
+- `SquarefreeInShortIntervals	Arithmetic.AckermannBounds.OfNatLeAbsPosTheory.exists_squarefree_shortInterval	05-szpiro-fueter-polya-faltings-cosets	projects/05-szp`
+- `SquarefreeShortIntervals	Arithmetic.AckermannBounds.OfNatLeAbsPosTheory.squarefree_shortIntervals	05-szpiro-fueter-polya-faltings-cosets	projects/05-szpiro-fuet`
+- `SquarefreeValuesAtPrimes	Arithmetic.PolynomialAbcCorollaries.ExplicitInequalitiesImpl.infinite_prime_squarefree_eval	05-szpiro-fueter-polya-faltings-cosets	proj`
+- `AbelianVarietyEndomorphismRings	TorsionPoints.uniformEndRings	01-torsion-lang-silverman-shafarevich	projects/01-torsion-lang-silverman-shafarevich/src/P/Effecti`
+- `AbelianVarietyPeriodData	TorsionPoints.uniformPeriodData	01-torsion-lang-silverman-shafarevich	projects/01-torsion-lang-silverman-shafarevich/src/P/EffectiveAbe`
+- `UniformPreperiodicPoints	SmallPointsDescent.uniform	01-torsion-lang-silverman-shafarevich	projects/01-torsion-lang-silverman-shafarevich/src/P/ArithmeticDynamic`
+- `UniformSmallPoints	SmallPointsDescent.small	01-torsion-lang-silverman-shafarevich	projects/01-torsion-lang-silverman-shafarevich/src/P/ArithmeticDynamics/Unifor`
+
+## 3. `external/abc-lean` (`https://github.com/lsernau/abc-lean`)
+- **Commit:** `6b1a33c1a32933e35fb9584b09ac00f74f4eea16` (`Apache License`)
+- **Provenance tag:** `[authoritative_source | abc-lean@6b1a33c1]`
+- **Toolchain:** `leanprover/lean4:v4.36.0` (`2515` `.lean` files) — **readable authoritative reference only; NEVER mix v4.36.0 `.olean`s with our v4.34.1 Gate C kernel!**
+- **Top-level directories:** `src`, `third_party`, `tools`

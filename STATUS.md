@@ -13,11 +13,11 @@ The [evidence ledger](STRENGTH_LEDGER.md) lists the external assumptions. A loca
 
 ## Claim register
 
-**1419 active entries** include smaller lemmas, implications, failed approaches and corrections. A claim may concern several statements. AI reviews are internal assessments. They do not count as independent human review.
+**1420 active entries** include smaller lemmas, implications, failed approaches and corrections. A claim may concern several statements. AI reviews are internal assessments. They do not count as independent human review.
 
 | Recorded evidence or status | Entries | With direct source links |
 | --- | ---: | ---: |
-| Lean kernel check | 89 | 66 |
+| Lean kernel check | 90 | 67 |
 | Three AI families | 114 | 110 |
 | Two AI families | 436 | 329 |
 | Qualified | 600 | 438 |
@@ -27,7 +27,7 @@ The [evidence ledger](STRENGTH_LEDGER.md) lists the external assumptions. A loca
 | Refuted | 137 | 62 |
 | Approach set aside | 5 | 0 |
 
-The [public evidence index](CLAIMS.md) has **1011** exact source matches. An exact match identifies the cited text. It says nothing about whether the proof is correct. Some sources are summaries. Unmatched entries count towards the research totals only.
+The [public evidence index](CLAIMS.md) has **1012** exact source matches. An exact match identifies the cited text. It says nothing about whether the proof is correct. Some sources are summaries. Unmatched entries count towards the research totals only.
 
 ## All 41 statements
 
@@ -61,7 +61,7 @@ Select a statement for the original Lean definition. The last column links to ma
 | 24 | [Height Conjecture](statements_only/statements_only/HeightConjecture.lean) | Open | [1 / 18](CLAIMS.md#row-24) |
 | 25 | [Lang Silverman Conjecture](statements_only/statements_only/LangSilvermanConjecture.lean) | Open | [279 / 349](CLAIMS.md#row-25) |
 | 26 | [Mordell Plane Curves](statements_only/statements_only/MordellPlaneCurves.lean) | Open | [1 / 1](CLAIMS.md#row-26) |
-| 27 | [Polynomial Values](statements_only/statements_only/PolynomialValues.lean) | Paper-qualified under Tier-1 | [63 / 74](CLAIMS.md#row-27) |
+| 27 | [Polynomial Values](statements_only/statements_only/PolynomialValues.lean) | Paper-qualified under Tier-1 | [64 / 75](CLAIMS.md#row-27) |
 | 28 | [Serre Uniformity Question](statements_only/statements_only/SerreUniformityQuestion.lean) | Open | [58 / 63](CLAIMS.md#row-28) |
 | 29 | [Shafarevich Varieties](statements_only/statements_only/ShafarevichVarieties.lean) | Open | [1 / 1](CLAIMS.md#row-29) |
 | 30 | [Sharp Mordell Conjecture](statements_only/statements_only/SharpMordellConjecture.lean) | Open | [1 / 1](CLAIMS.md#row-30) |

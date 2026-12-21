@@ -1455,6 +1455,7 @@ Each entry shows its recorded status and a separate audit label. A qualified cla
 - [R27Grid80 complete bad rows and dense support](attacks/wave-24/repro/lean90/r27/R27Grid80Apply.lean#L1-L170) · Lean kernel check · audit kernel_verified · [CLM-W24-T81GRID-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T81GRID-001%22)
 - [R27Locus81 least closed exceptional locus](attacks/wave-24/repro/lean90/r27/R27Locus81Apply.lean#L1-L116) · Lean kernel check · audit kernel_verified · [CLM-W24-T84LOCUS-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T84LOCUS-001%22)
 - [84-R27-METRICS uniform comparison at one reference](attacks/wave-24/repro/lean90/r27/R27Metrics84Apply.lean#L1-L22) · Lean kernel check · audit kernel_verified · [CLM-W24-T87METRICS-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T87METRICS-001%22)
+- [Row 27 PolynomialValues.Statement kernel-closed at Gate C via Tier-1 truncated&#95;height&#95;inequality](attacks/wave-24/repro/values/gatec82/R27GateC82Apply.lean#L1-L36) · Lean kernel check · audit kernel_verified · [CLM-W24-R27GATEC-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-R27GATEC-001%22)
 
 ## Row 28
 
