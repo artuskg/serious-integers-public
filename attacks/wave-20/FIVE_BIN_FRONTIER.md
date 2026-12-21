@@ -11,7 +11,7 @@ Archive SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a
 
 ## 41-Row Scoreboard
 
-190 executive cards of 1413 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
+195 executive cards of 1419 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
 
 Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FULL.md#row-02) [03](FIVE_BIN_FRONTIER_FULL.md#row-03) [04](FIVE_BIN_FRONTIER_FULL.md#row-04) [05](FIVE_BIN_FRONTIER_FULL.md#row-05) [06](FIVE_BIN_FRONTIER_FULL.md#row-06) [07](FIVE_BIN_FRONTIER_FULL.md#row-07) [08](FIVE_BIN_FRONTIER_FULL.md#row-08) [09](FIVE_BIN_FRONTIER_FULL.md#row-09) [10](FIVE_BIN_FRONTIER_FULL.md#row-10) [11](FIVE_BIN_FRONTIER_FULL.md#row-11) [12](FIVE_BIN_FRONTIER_FULL.md#row-12) [13](FIVE_BIN_FRONTIER_FULL.md#row-13) [14](FIVE_BIN_FRONTIER_FULL.md#row-14) [15](FIVE_BIN_FRONTIER_FULL.md#row-15) [16](FIVE_BIN_FRONTIER_FULL.md#row-16) [17](FIVE_BIN_FRONTIER_FULL.md#row-17) [18](FIVE_BIN_FRONTIER_FULL.md#row-18) [19](FIVE_BIN_FRONTIER_FULL.md#row-19) [20](FIVE_BIN_FRONTIER_FULL.md#row-20) [21](FIVE_BIN_FRONTIER_FULL.md#row-21) [22](FIVE_BIN_FRONTIER_FULL.md#row-22) [23](FIVE_BIN_FRONTIER_FULL.md#row-23) [24](FIVE_BIN_FRONTIER_FULL.md#row-24) [25](FIVE_BIN_FRONTIER_FULL.md#row-25) [26](FIVE_BIN_FRONTIER_FULL.md#row-26) [27](FIVE_BIN_FRONTIER_FULL.md#row-27) [28](FIVE_BIN_FRONTIER_FULL.md#row-28) [29](FIVE_BIN_FRONTIER_FULL.md#row-29) [30](FIVE_BIN_FRONTIER_FULL.md#row-30) [31](FIVE_BIN_FRONTIER_FULL.md#row-31) [32](FIVE_BIN_FRONTIER_FULL.md#row-32) [33](FIVE_BIN_FRONTIER_FULL.md#row-33) [34](FIVE_BIN_FRONTIER_FULL.md#row-34) [35](FIVE_BIN_FRONTIER_FULL.md#row-35) [36](FIVE_BIN_FRONTIER_FULL.md#row-36) [37](FIVE_BIN_FRONTIER_FULL.md#row-37) [38](FIVE_BIN_FRONTIER_FULL.md#row-38) [39](FIVE_BIN_FRONTIER_FULL.md#row-39) [40](FIVE_BIN_FRONTIER_FULL.md#row-40) [41](FIVE_BIN_FRONTIER_FULL.md#row-41)
 
@@ -499,6 +499,12 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 | CLM-W24-T89WITT-001 | qualified | decided_by: Partner-Astra@turn90 · E1690 · Governance §6 L1 only · zero SI lineage |
 | CLM-W24-T89WINDOW-001 | qualified | decided_by: Partner-Astra@turn89 · E1677 · log only · zero SI lineage |
 | CLM-W24-T90WILD-001 | verified_kernel | decided_by: Partner-Astra@turn90 · E1682 · Rule 11 · component only |
+| CLM-W24-T91CUBICSIG-001 | verified_kernel | decided_by: Partner-Astra@turn91 · E1699 · Rule 11 · component only |
+| CLM-W24-T91QUARTIC-001 | verified_kernel | decided_by: Partner-Astra@turn91 · E1700 · Rule 11 · component only |
+| CLM-W24-T92LIFT-001 | verified_kernel | decided_by: Partner-Astra@turn92 · E1701 · Rule 11 · component only |
+| CLM-W24-T92FIBRES-001 | verified_kernel | decided_by: Partner-Astra@turn92 · E1702 · Rule 11 · component only |
+| CLM-W24-T92PLANES-001 | qualified | decided_by: Partner-Astra@turn92 · E1703 · no acceptance credit |
+| CLM-W24-T92MULT-001 | qualified | decided_by: Partner-Astra@turn92 · E1705 · no acceptance credit |
 
 ## Bin 1 · LOAD-BEARING PROVED
 
@@ -1278,7 +1284,7 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 #### CLM-W24-T74COVER-001 · Finite cover in ordered box coordinates
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 09
+`[theorem | kernel_verified | class]` · `verified_kernel` · r4 · 09
 
 **Hypotheses** — Real A≥B≥C≥9, W=ABC. For all positive integers up to 2√W let d bound the divisor count. Use the centered integer box and one common family of primitive normals.
 
@@ -1290,11 +1296,11 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Produce the same integral basis for the outer box, subset counts and pulled back normals.
 
-**Provenance / Audit** — `20261219/lean_r09_t72_coord_replay/R09Cover72Apply.lean @ Tier-2 archive 20261219 · replay source SHA-256 85e15dd9c255c2e51ec851365ab80e3e88a947fa14e50b0bf3dd24f230f616dc` · Astra, Carbon · Tier-2 archive 20261219 · builder report, inventory, Freeze, proof, Apply · bf9cf46d42b0e6c049d14dcd781aab6c39b1876a1d28dc79512f0d62fbade444 · 3b5834b0ea38abebc642d6dea19ae024d0d2766d03d7c1e4ce85d92f544455f7 · 3669e21025191f13154a4dad42e6fa163718b86401d8c745a7afff082c0f50b6 · a54b703561688c78c4bbfa3d985b0e3653c60e6389359e9faafd765a3a171a4b · 85e15dd9c255c2e51ec851365ab80e3e88a947fa14e50b0bf3dd24f230f616dc · Tier-2 archive 20261219 · 542459946f444786af3a04452d8e868f31037a0ea044a6d041d8e2002c24c393 · f18620af6d1ea74c584b222912fff195d413348aa7a8b566535b3ac269202de1 · f124110aa2e269be72339c425ecbcaae2f485968ac2f3ad92bdd71c42afcd319 · ee78b76468c3a6abdbd33c6e822e3e90e1b2f6bdebbf0220857c6ec05f6f0993 · strict 8 of 8, four fresh leaves, 258 declarations, no unexpected axioms. Rule 11 PASS. · attacks/wave-20/ACTIVE_ERRATA.md#L1384
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r09/R09Cover72Apply.lean#L1-L42 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261219 · builder report, inventory, Freeze, proof, Apply · bf9cf46d42b0e6c049d14dcd781aab6c39b1876a1d28dc79512f0d62fbade444 · 3b5834b0ea38abebc642d6dea19ae024d0d2766d03d7c1e4ce85d92f544455f7 · 3669e21025191f13154a4dad42e6fa163718b86401d8c745a7afff082c0f50b6 · a54b703561688c78c4bbfa3d985b0e3653c60e6389359e9faafd765a3a171a4b · 85e15dd9c255c2e51ec851365ab80e3e88a947fa14e50b0bf3dd24f230f616dc · Tier-2 archive 20261219 · 542459946f444786af3a04452d8e868f31037a0ea044a6d041d8e2002c24c393 · f18620af6d1ea74c584b222912fff195d413348aa7a8b566535b3ac269202de1 · f124110aa2e269be72339c425ecbcaae2f485968ac2f3ad92bdd71c42afcd319 · ee78b76468c3a6abdbd33c6e822e3e90e1b2f6bdebbf0220857c6ec05f6f0993 · strict 8 of 8, four fresh leaves, 258 declarations, no unexpected axioms. Rule 11 PASS. · E1695 · replay source SHA-256 85e15dd9c255c2e51ec851365ab80e3e88a947fa14e50b0bf3dd24f230f616dc · attacks/wave-20/ACTIVE_ERRATA.md#L1384
 
 #### CLM-W24-T74STRIP-001 · Equality in the original continuous strip
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 09
+`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 09
 
 **Hypotheses** — 1/4≤μ≤3/10, .23≤r≤.278, 1/6≤θ≤2μ and 0≤t≤μ. Use the original envelope max(θ−1/6,2θ−1/2) and clipped cosine.
 
@@ -1306,11 +1312,11 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Prove the fixed twisted window inequality on its two actual cell types.
 
-**Provenance / Audit** — `20261219/lean_r09_t72_coord_replay/R09Strip72Apply.lean @ Tier-2 archive 20261219 · replay source SHA-256 d0be4877947d0dfb3389fdab6d882306385ca991b3bdc83149a83e9fe499a046` · Astra, Carbon · Tier-2 archive 20261219 · builder report, inventory, Freeze, proof, Apply · 1d9dafc49e5c55c913fdeff431cbaf5d5c208db125476fef31e91ed6abe51555 · 10eeb7b8da290520d386218342d51da2196cec35d0d0618b3ddfc6cb66f729b4 · ab42d77e37fa9d6be5108d132e836d233974b1137f47a20a5101676abda919d1 · 16a116ffe09e4d4f05febccb920285980a738ba6108da378deaddca5189e8dbe · d0be4877947d0dfb3389fdab6d882306385ca991b3bdc83149a83e9fe499a046 · Tier-2 archive 20261219 · 542459946f444786af3a04452d8e868f31037a0ea044a6d041d8e2002c24c393 · f18620af6d1ea74c584b222912fff195d413348aa7a8b566535b3ac269202de1 · f124110aa2e269be72339c425ecbcaae2f485968ac2f3ad92bdd71c42afcd319 · ee78b76468c3a6abdbd33c6e822e3e90e1b2f6bdebbf0220857c6ec05f6f0993 · strict 8 of 8, four fresh leaves, 258 declarations, no unexpected axioms. Rule 11 PASS. · attacks/wave-20/ACTIVE_ERRATA.md#L1385
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r09/R09Strip72Apply.lean#L1-L24 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261219 · builder report, inventory, Freeze, proof, Apply · 1d9dafc49e5c55c913fdeff431cbaf5d5c208db125476fef31e91ed6abe51555 · 10eeb7b8da290520d386218342d51da2196cec35d0d0618b3ddfc6cb66f729b4 · ab42d77e37fa9d6be5108d132e836d233974b1137f47a20a5101676abda919d1 · 16a116ffe09e4d4f05febccb920285980a738ba6108da378deaddca5189e8dbe · d0be4877947d0dfb3389fdab6d882306385ca991b3bdc83149a83e9fe499a046 · Tier-2 archive 20261219 · 542459946f444786af3a04452d8e868f31037a0ea044a6d041d8e2002c24c393 · f18620af6d1ea74c584b222912fff195d413348aa7a8b566535b3ac269202de1 · f124110aa2e269be72339c425ecbcaae2f485968ac2f3ad92bdd71c42afcd319 · ee78b76468c3a6abdbd33c6e822e3e90e1b2f6bdebbf0220857c6ec05f6f0993 · strict 8 of 8, four fresh leaves, 258 declarations, no unexpected axioms. Rule 11 PASS. · E1695 · replay source SHA-256 d0be4877947d0dfb3389fdab6d882306385ca991b3bdc83149a83e9fe499a046 · attacks/wave-20/ACTIVE_ERRATA.md#L1385
 
 #### CLM-W24-T76CHORD-001 · Two chord denominators on one signed model
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 09
+`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 09
 
 **Hypotheses** — Use both outputs on one nonsingular integral short cubic, distinct input abscissae and the signed lift and cross-determinant data.
 
@@ -1322,11 +1328,11 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Realize the lifts and the oriented determinant on one pair.
 
-**Provenance / Audit** — `20261219/lean_r09_t74_coord_replay/R09Chord74Apply.lean @ Tier-2 archive 20261219 · replay source SHA-256 afbb321f3f5b1dd48ccf5cd2f6d57ea4026fcd5da34bbea9f6f2bec6b358abb6` · Astra, Carbon · Tier-2 archive 20261219 · 9c670c1384ea938a7811f018912b6cf086d1d8d8c56f159a54e1f255d028ec19 · bf549b7fc41081c0a654397dca38e7489e4fe27f0ef076cdebb1490f14112caa · 10cba30916a0bf8c69bd72170376a20a1d8adb2434c66b103b270fb31a0d6053 · 958f0a3465482726c771b6dcc400d11c2047ca9e679a0f5536cc7759216bbe3b · afbb321f3f5b1dd48ccf5cd2f6d57ea4026fcd5da34bbea9f6f2bec6b358abb6 · 9d693eb9f2c67f9d1748ed81f29200362d2e758922b68ae97a83774a035034ac · report, inventory, Freeze, main, Apply and audit source. · Replay pins, stdout, axiom check, 20261220 alignment and accepted sources · 4029b96f1c5de5c9c20e51eb5d8a1db679b78852c468ba01eb8ab58206cb3189 · e1e13c780da56a12c3f9b77c955a7201025655b5dd7e8c7c7c8e699a02fb2282 · f08e3027fdd756cef1c98f068ccac20ebba9a9b60db11ec5cfa924250e8e65cc · 74d5d323a8bf93f72cdd31b6e2ac58c84a326bfaf226735a2230181c4e9c9319 · 10cba30916a0bf8c69bd72170376a20a1d8adb2434c66b103b270fb31a0d6053 · 958f0a3465482726c771b6dcc400d11c2047ca9e679a0f5536cc7759216bbe3b · afbb321f3f5b1dd48ccf5cd2f6d57ea4026fcd5da34bbea9f6f2bec6b358abb6 · 9d693eb9f2c67f9d1748ed81f29200362d2e758922b68ae97a83774a035034ac · attacks/wave-20/ACTIVE_ERRATA.md#L1446
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r09/R09Chord74Apply.lean#L1-L8 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261219 · 9c670c1384ea938a7811f018912b6cf086d1d8d8c56f159a54e1f255d028ec19 · bf549b7fc41081c0a654397dca38e7489e4fe27f0ef076cdebb1490f14112caa · 10cba30916a0bf8c69bd72170376a20a1d8adb2434c66b103b270fb31a0d6053 · 958f0a3465482726c771b6dcc400d11c2047ca9e679a0f5536cc7759216bbe3b · afbb321f3f5b1dd48ccf5cd2f6d57ea4026fcd5da34bbea9f6f2bec6b358abb6 · 9d693eb9f2c67f9d1748ed81f29200362d2e758922b68ae97a83774a035034ac · report, inventory, Freeze, main, Apply and audit source. · Replay pins, stdout, axiom check, 20261220 alignment and accepted sources · 4029b96f1c5de5c9c20e51eb5d8a1db679b78852c468ba01eb8ab58206cb3189 · e1e13c780da56a12c3f9b77c955a7201025655b5dd7e8c7c7c8e699a02fb2282 · f08e3027fdd756cef1c98f068ccac20ebba9a9b60db11ec5cfa924250e8e65cc · 74d5d323a8bf93f72cdd31b6e2ac58c84a326bfaf226735a2230181c4e9c9319 · 10cba30916a0bf8c69bd72170376a20a1d8adb2434c66b103b270fb31a0d6053 · 958f0a3465482726c771b6dcc400d11c2047ca9e679a0f5536cc7759216bbe3b · afbb321f3f5b1dd48ccf5cd2f6d57ea4026fcd5da34bbea9f6f2bec6b358abb6 · 9d693eb9f2c67f9d1748ed81f29200362d2e758922b68ae97a83774a035034ac · E1695 · replay source SHA-256 afbb321f3f5b1dd48ccf5cd2f6d57ea4026fcd5da34bbea9f6f2bec6b358abb6 · attacks/wave-20/ACTIVE_ERRATA.md#L1446
 
 #### CLM-W24-T76CONTENT-001 · Indexed content and the same-sum saving
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 09
+`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 09
 
 **Hypotheses** — Use signed integral lift data with P=Z₊Z₋, positive reduced denominators, primitive index s and a=gcd(abs(k),g).
 
@@ -1338,11 +1344,11 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Construct the signed inputs from a trace dual and prove the square division there.
 
-**Provenance / Audit** — `20261219/lean_r09_t74_coord_replay/R09Content74Apply.lean @ Tier-2 archive 20261219 · replay source SHA-256 666b4405bf3cffff1c2697ae08402318f539735eec1e0c86beea2ffed38c3699` · Astra, Carbon · Tier-2 archive 20261219 · e2d6bf4f1a1978811a082aff0c2afda51cc8a4c7204602efe3125e3b4bd04fbc · c6227df198f9f02928124d7cb73b517392b211e3551cfb2e984a8f486dfcd438 · a7c72b631d7a47717e08d546c933053cdab3dffd52241b285fd35a72f8bf1f6a · b8cd9f423f89eca1631b165b8e574155bdbbd5dbc35a7bd0655c5200449e83de · 666b4405bf3cffff1c2697ae08402318f539735eec1e0c86beea2ffed38c3699 · 59e6187c2f79ed6da5572b019fe334977f096663970d6652ff29d98653b1e6f9 · report, inventory, Freeze, main, Apply and audit source. · Replay pins, stdout, axiom check, 20261220 alignment and accepted sources · 4029b96f1c5de5c9c20e51eb5d8a1db679b78852c468ba01eb8ab58206cb3189 · e1e13c780da56a12c3f9b77c955a7201025655b5dd7e8c7c7c8e699a02fb2282 · 2c3693ece0d106ced2e2b2263276e1f589c76007cad8015e166dc9b1863e441a · 74d5d323a8bf93f72cdd31b6e2ac58c84a326bfaf226735a2230181c4e9c9319 · a7c72b631d7a47717e08d546c933053cdab3dffd52241b285fd35a72f8bf1f6a · b8cd9f423f89eca1631b165b8e574155bdbbd5dbc35a7bd0655c5200449e83de · 666b4405bf3cffff1c2697ae08402318f539735eec1e0c86beea2ffed38c3699 · 59e6187c2f79ed6da5572b019fe334977f096663970d6652ff29d98653b1e6f9 · attacks/wave-20/ACTIVE_ERRATA.md#L1447
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r09/R09Content74Apply.lean#L1-L66 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261219 · e2d6bf4f1a1978811a082aff0c2afda51cc8a4c7204602efe3125e3b4bd04fbc · c6227df198f9f02928124d7cb73b517392b211e3551cfb2e984a8f486dfcd438 · a7c72b631d7a47717e08d546c933053cdab3dffd52241b285fd35a72f8bf1f6a · b8cd9f423f89eca1631b165b8e574155bdbbd5dbc35a7bd0655c5200449e83de · 666b4405bf3cffff1c2697ae08402318f539735eec1e0c86beea2ffed38c3699 · 59e6187c2f79ed6da5572b019fe334977f096663970d6652ff29d98653b1e6f9 · report, inventory, Freeze, main, Apply and audit source. · Replay pins, stdout, axiom check, 20261220 alignment and accepted sources · 4029b96f1c5de5c9c20e51eb5d8a1db679b78852c468ba01eb8ab58206cb3189 · e1e13c780da56a12c3f9b77c955a7201025655b5dd7e8c7c7c8e699a02fb2282 · 2c3693ece0d106ced2e2b2263276e1f589c76007cad8015e166dc9b1863e441a · 74d5d323a8bf93f72cdd31b6e2ac58c84a326bfaf226735a2230181c4e9c9319 · a7c72b631d7a47717e08d546c933053cdab3dffd52241b285fd35a72f8bf1f6a · b8cd9f423f89eca1631b165b8e574155bdbbd5dbc35a7bd0655c5200449e83de · 666b4405bf3cffff1c2697ae08402318f539735eec1e0c86beea2ffed38c3699 · 59e6187c2f79ed6da5572b019fe334977f096663970d6652ff29d98653b1e6f9 · E1695 · replay source SHA-256 666b4405bf3cffff1c2697ae08402318f539735eec1e0c86beea2ffed38c3699 · attacks/wave-20/ACTIVE_ERRATA.md#L1447
 
 #### CLM-W24-T76CAP-001 · Twisted bracket at the fixed rational window
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 09
+`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 09
 
 **Hypotheses** — Use the full continuous functional and the two specified planar regions with their admissible window.
 
@@ -1354,11 +1360,11 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Test the surviving off-line cells on one marked arithmetic population.
 
-**Provenance / Audit** — `20261219/lean_r09_t74_coord_replay/R09Cap74Apply.lean @ Tier-2 archive 20261219 · replay source SHA-256 8d7797de675196bf391a584c983caab6919aed117bfbfc49478630f0564dcde3` · Astra, Carbon · Tier-2 archive 20261219 · a5900d71c2b89df89e973101d0f7c8b1da96513f44c8eca499adafa86f11720b · 128e183fef6abd8d83b1c38ae268bb3d6938be09fd8341c56437791106920ede · 505411058a5b5a7d835c66723c0cf77132a233bc37270526a0b9a6e111276293 · 0c0be3e5643c7210e87eabac0622a58d718a279e704b2e8829c5b612959be7ab · 8d7797de675196bf391a584c983caab6919aed117bfbfc49478630f0564dcde3 · 715831721c56d6de40e025de0ca6a60e0d9f49cbcfecce4c2a1395bc0b10dce8 · report, inventory, Freeze, main, Apply and audit source. · Replay pins, stdout, axiom check, 20261220 alignment and accepted sources · 4029b96f1c5de5c9c20e51eb5d8a1db679b78852c468ba01eb8ab58206cb3189 · e1e13c780da56a12c3f9b77c955a7201025655b5dd7e8c7c7c8e699a02fb2282 · 2717af0aa3a7dc640b45080fe02b11bd03b7604900070e3c5548c018d83bee96 · 74d5d323a8bf93f72cdd31b6e2ac58c84a326bfaf226735a2230181c4e9c9319 · 505411058a5b5a7d835c66723c0cf77132a233bc37270526a0b9a6e111276293 · 0c0be3e5643c7210e87eabac0622a58d718a279e704b2e8829c5b612959be7ab · 8d7797de675196bf391a584c983caab6919aed117bfbfc49478630f0564dcde3 · 715831721c56d6de40e025de0ca6a60e0d9f49cbcfecce4c2a1395bc0b10dce8 · attacks/wave-20/ACTIVE_ERRATA.md#L1448
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r09/R09Cap74Apply.lean#L1-L18 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261219 · a5900d71c2b89df89e973101d0f7c8b1da96513f44c8eca499adafa86f11720b · 128e183fef6abd8d83b1c38ae268bb3d6938be09fd8341c56437791106920ede · 505411058a5b5a7d835c66723c0cf77132a233bc37270526a0b9a6e111276293 · 0c0be3e5643c7210e87eabac0622a58d718a279e704b2e8829c5b612959be7ab · 8d7797de675196bf391a584c983caab6919aed117bfbfc49478630f0564dcde3 · 715831721c56d6de40e025de0ca6a60e0d9f49cbcfecce4c2a1395bc0b10dce8 · report, inventory, Freeze, main, Apply and audit source. · Replay pins, stdout, axiom check, 20261220 alignment and accepted sources · 4029b96f1c5de5c9c20e51eb5d8a1db679b78852c468ba01eb8ab58206cb3189 · e1e13c780da56a12c3f9b77c955a7201025655b5dd7e8c7c7c8e699a02fb2282 · 2717af0aa3a7dc640b45080fe02b11bd03b7604900070e3c5548c018d83bee96 · 74d5d323a8bf93f72cdd31b6e2ac58c84a326bfaf226735a2230181c4e9c9319 · 505411058a5b5a7d835c66723c0cf77132a233bc37270526a0b9a6e111276293 · 0c0be3e5643c7210e87eabac0622a58d718a279e704b2e8829c5b612959be7ab · 8d7797de675196bf391a584c983caab6919aed117bfbfc49478630f0564dcde3 · 715831721c56d6de40e025de0ca6a60e0d9f49cbcfecce4c2a1395bc0b10dce8 · E1695 · replay source SHA-256 8d7797de675196bf391a584c983caab6919aed117bfbfc49478630f0564dcde3 · attacks/wave-20/ACTIVE_ERRATA.md#L1448
 
 #### CLM-W24-T76DET-001 · A common equation on a smooth residue class
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 09
+`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 09
 
 **Hypotheses** — Use primitive integral quartic rows in one smooth class in either base chart, A,B≥1, Z≥3 and a supplied prime p>4.2√(AB).
 
@@ -1370,11 +1376,11 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Control all smooth classes and exceptional reductions.
 
-**Provenance / Audit** — `20261219/lean_r09_t74_coord_replay/R09QuarticDet74Apply.lean @ Tier-2 archive 20261219 · replay source SHA-256 e1b2039fee030fe231386ad743c995d548d8c032187b9d9a7b2541b7bbc6c0fd` · Astra, Carbon · Tier-2 archive 20261219 · c2d52ebbc6f818178d7aa31bf87dd1ba03008dde8b5983368ed3b775c0042d10 · 01cd0904c752de1fda09eb4bb84f1e798738fdeb77ec75ed63e642f19ffe0fe2 · 42a74ef43df6e8dcef18795fc7672005fa0d6a681acb2eff04bb18abd4412cad · d9165bac57584980d31cc8d73cc764285376630655a28a6a80b9753c6ac4ff69 · e1b2039fee030fe231386ad743c995d548d8c032187b9d9a7b2541b7bbc6c0fd · e9d1394f8a5dd1aa0fc1f812056dd2c6d90fff017a93ab694eea61d0625a573c · report, inventory, Freeze, main, Apply and audit source. · Replay pins, stdout, axiom check, 20261220 alignment and accepted sources · 4029b96f1c5de5c9c20e51eb5d8a1db679b78852c468ba01eb8ab58206cb3189 · e1e13c780da56a12c3f9b77c955a7201025655b5dd7e8c7c7c8e699a02fb2282 · cfa01c8f6a831ddda8dd8906f291259b40f0c5b976f3f49386bd3ba0f22578e5 · 74d5d323a8bf93f72cdd31b6e2ac58c84a326bfaf226735a2230181c4e9c9319 · 42a74ef43df6e8dcef18795fc7672005fa0d6a681acb2eff04bb18abd4412cad · d9165bac57584980d31cc8d73cc764285376630655a28a6a80b9753c6ac4ff69 · e1b2039fee030fe231386ad743c995d548d8c032187b9d9a7b2541b7bbc6c0fd · e9d1394f8a5dd1aa0fc1f812056dd2c6d90fff017a93ab694eea61d0625a573c · attacks/wave-20/ACTIVE_ERRATA.md#L1449
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r09/R09QuarticDet74Apply.lean#L1-L95 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261219 · c2d52ebbc6f818178d7aa31bf87dd1ba03008dde8b5983368ed3b775c0042d10 · 01cd0904c752de1fda09eb4bb84f1e798738fdeb77ec75ed63e642f19ffe0fe2 · 42a74ef43df6e8dcef18795fc7672005fa0d6a681acb2eff04bb18abd4412cad · d9165bac57584980d31cc8d73cc764285376630655a28a6a80b9753c6ac4ff69 · e1b2039fee030fe231386ad743c995d548d8c032187b9d9a7b2541b7bbc6c0fd · e9d1394f8a5dd1aa0fc1f812056dd2c6d90fff017a93ab694eea61d0625a573c · report, inventory, Freeze, main, Apply and audit source. · Replay pins, stdout, axiom check, 20261220 alignment and accepted sources · 4029b96f1c5de5c9c20e51eb5d8a1db679b78852c468ba01eb8ab58206cb3189 · e1e13c780da56a12c3f9b77c955a7201025655b5dd7e8c7c7c8e699a02fb2282 · cfa01c8f6a831ddda8dd8906f291259b40f0c5b976f3f49386bd3ba0f22578e5 · 74d5d323a8bf93f72cdd31b6e2ac58c84a326bfaf226735a2230181c4e9c9319 · 42a74ef43df6e8dcef18795fc7672005fa0d6a681acb2eff04bb18abd4412cad · d9165bac57584980d31cc8d73cc764285376630655a28a6a80b9753c6ac4ff69 · e1b2039fee030fe231386ad743c995d548d8c032187b9d9a7b2541b7bbc6c0fd · e9d1394f8a5dd1aa0fc1f812056dd2c6d90fff017a93ab694eea61d0625a573c · E1695 · replay source SHA-256 e1b2039fee030fe231386ad743c995d548d8c032187b9d9a7b2541b7bbc6c0fd · attacks/wave-20/ACTIVE_ERRATA.md#L1449
 
 #### CLM-W24-T76LATTICE-001 · One integral basis before all sections
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 09
+`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 09
 
 **Hypotheses** — Compact convex origin-symmetric body with interior, invertible rank-three lattice chart and three independent lattice images inside. V counts all lattice points.
 
@@ -1386,11 +1392,11 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Instantiate the finite normal cover on the same box and transport its costs.
 
-**Provenance / Audit** — `20261219/lean_r09_t74_coord_replay/R09Lattice74Apply.lean @ Tier-2 archive 20261219 · replay source SHA-256 7083482a4cab0d6861a9a7750fccd15011109270ecb72c546ed1dc2881893885` · Astra, Carbon · Tier-2 archive 20261219 · cb8b847887476b49c6f482557776f937d3e956411b257a145b6eee2f619fda5a · c1f6f135860162e102b262e800486efe925fc354d251da8161d2ea2055da96f2 · f0e11e3dc798ca350fa0193f28b10482b9f76bdae7e5e6303984c73eee0faf79 · 2b06c5765c514df1dbd6b7a84a62178658eb39f03acfee5475edfd94f15936d5 · 7083482a4cab0d6861a9a7750fccd15011109270ecb72c546ed1dc2881893885 · 27912616a19fb177b3cc54f6371b018df525d3b5cce1e186622bf504dfa7886b · report, inventory, Freeze, main, Apply and audit source. · Replay pins, stdout, axiom check, 20261220 alignment and accepted sources · 4029b96f1c5de5c9c20e51eb5d8a1db679b78852c468ba01eb8ab58206cb3189 · e1e13c780da56a12c3f9b77c955a7201025655b5dd7e8c7c7c8e699a02fb2282 · 9cde8ac593cc3aa8e73e11a3099e1470528504e9b2ed4c143da004b6286e7a2d · 74d5d323a8bf93f72cdd31b6e2ac58c84a326bfaf226735a2230181c4e9c9319 · f0e11e3dc798ca350fa0193f28b10482b9f76bdae7e5e6303984c73eee0faf79 · 2b06c5765c514df1dbd6b7a84a62178658eb39f03acfee5475edfd94f15936d5 · 7083482a4cab0d6861a9a7750fccd15011109270ecb72c546ed1dc2881893885 · 27912616a19fb177b3cc54f6371b018df525d3b5cce1e186622bf504dfa7886b · attacks/wave-20/ACTIVE_ERRATA.md#L1450
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r09/R09Lattice74Apply.lean#L1-L275 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261219 · cb8b847887476b49c6f482557776f937d3e956411b257a145b6eee2f619fda5a · c1f6f135860162e102b262e800486efe925fc354d251da8161d2ea2055da96f2 · f0e11e3dc798ca350fa0193f28b10482b9f76bdae7e5e6303984c73eee0faf79 · 2b06c5765c514df1dbd6b7a84a62178658eb39f03acfee5475edfd94f15936d5 · 7083482a4cab0d6861a9a7750fccd15011109270ecb72c546ed1dc2881893885 · 27912616a19fb177b3cc54f6371b018df525d3b5cce1e186622bf504dfa7886b · report, inventory, Freeze, main, Apply and audit source. · Replay pins, stdout, axiom check, 20261220 alignment and accepted sources · 4029b96f1c5de5c9c20e51eb5d8a1db679b78852c468ba01eb8ab58206cb3189 · e1e13c780da56a12c3f9b77c955a7201025655b5dd7e8c7c7c8e699a02fb2282 · 9cde8ac593cc3aa8e73e11a3099e1470528504e9b2ed4c143da004b6286e7a2d · 74d5d323a8bf93f72cdd31b6e2ac58c84a326bfaf226735a2230181c4e9c9319 · f0e11e3dc798ca350fa0193f28b10482b9f76bdae7e5e6303984c73eee0faf79 · 2b06c5765c514df1dbd6b7a84a62178658eb39f03acfee5475edfd94f15936d5 · 7083482a4cab0d6861a9a7750fccd15011109270ecb72c546ed1dc2881893885 · 27912616a19fb177b3cc54f6371b018df525d3b5cce1e186622bf504dfa7886b · E1695 · replay source SHA-256 7083482a4cab0d6861a9a7750fccd15011109270ecb72c546ed1dc2881893885 · attacks/wave-20/ACTIVE_ERRATA.md#L1450
 
 #### CLM-W24-T78PROJECTIVE-001 · R09Projective76 projective recovery
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 09
+`[theorem | kernel_verified | class]` · `verified_kernel` · r4 · 09
 
 **Hypotheses** — Fix a characteristic-zero cubic Mark, normalized conic lifts and tensor data with the full matrix trace law. Ordinary uses one twist, a real embedding, positive faithful representatives and prime valuation fibres.
 
@@ -1402,11 +1408,11 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Realize the full trace law on one marked cover.
 
-**Provenance / Audit** — `20261220/lean_r09_t76_coord_replay/R09Projective76Apply.lean @ Tier-2 archive 20261220 · replay source SHA-256 ec6bb68661559b241c2f2ce0a526a445fc3db17705b631fc9ce605729ead0536` · Astra, Carbon · Tier-2 archive 20261220 · previous E1484 report 9a6bc1622d1f323c6fdf272c43c326864699cb377a453b0752badb63766f6cd8 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply, Audit · 02a53143e11fec9dab42f8c3d31291be55f96c46fae91c5cc3d9a9aa751b5b05 · 9279474406bdef4be55a7e2e004213bba4b4462d1d210bb479551111a9d7dabf · 1dc39bec9f142edb7aa191aff7f743eec27a18f2864a06032da9238c41219498 · c6cbf9608ba154b8c6eefb5f4ef7d47dfeafd0df0ebf36252102f7054c86613c · 9c477cd3c36f8359a1ad6ca971622c413edad8db67db2c1f16676de3b4afb38f · c6f74fe7b06819a5ae671b076787b171c220c1aa7c50b95c7259cc0c7ca638aa · ec6bb68661559b241c2f2ce0a526a445fc3db17705b631fc9ce605729ead0536 · f4e4defe427ad0623276f42cef71f1abd9631c12159814e05e56d7476210c10b · attacks/wave-20/ACTIVE_ERRATA.md#L1529
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r09/R09Projective76Apply.lean#L1-L45 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261220 · previous E1484 report 9a6bc1622d1f323c6fdf272c43c326864699cb377a453b0752badb63766f6cd8 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply, Audit · 02a53143e11fec9dab42f8c3d31291be55f96c46fae91c5cc3d9a9aa751b5b05 · 9279474406bdef4be55a7e2e004213bba4b4462d1d210bb479551111a9d7dabf · 1dc39bec9f142edb7aa191aff7f743eec27a18f2864a06032da9238c41219498 · c6cbf9608ba154b8c6eefb5f4ef7d47dfeafd0df0ebf36252102f7054c86613c · 9c477cd3c36f8359a1ad6ca971622c413edad8db67db2c1f16676de3b4afb38f · c6f74fe7b06819a5ae671b076787b171c220c1aa7c50b95c7259cc0c7ca638aa · ec6bb68661559b241c2f2ce0a526a445fc3db17705b631fc9ce605729ead0536 · f4e4defe427ad0623276f42cef71f1abd9631c12159814e05e56d7476210c10b · E1695 · replay source SHA-256 ec6bb68661559b241c2f2ce0a526a445fc3db17705b631fc9ce605729ead0536 · attacks/wave-20/ACTIVE_ERRATA.md#L1529
 
 #### CLM-W24-T78PARITY-001 · R09Parity76 local parity and ideal square
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 09
+`[theorem | kernel_verified | class]` · `verified_kernel` · r4 · 09
 
 **Hypotheses** — R09T76 uses IntegralOn S D, the original prime labels and Presented at each p∈S, including an unramified base label with e=1 and δ=0. For the ideal result supply a rank-four Dedekind domain, ideal factorizations and absolute norm |Δ|².
 
@@ -1418,11 +1424,11 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Transport the same correction to the localized roster.
 
-**Provenance / Audit** — `20261220/lean_r09_t76_coord_replay/R09Parity76Apply.lean @ Tier-2 archive 20261220 · replay source SHA-256 2e373f5d4b94d6fd7087e85c01c8663ea373274d811464fd7b786dd16b8a7545` · Astra, Carbon · Tier-2 archive 20261220 · previous E1485 report 3c328647d6a3deb66ba157eea8934e998abd529985e3640d08eb09222f56ff24 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply, Audit · 02a53143e11fec9dab42f8c3d31291be55f96c46fae91c5cc3d9a9aa751b5b05 · 9279474406bdef4be55a7e2e004213bba4b4462d1d210bb479551111a9d7dabf · 74eeb0d378ec7add4f19c832fe502b6f7d2c5f89dcbc3ec258f9093cffeb85d3 · c6cbf9608ba154b8c6eefb5f4ef7d47dfeafd0df0ebf36252102f7054c86613c · b000e2b293551ce410762a0ca31ab6a75916b43388347350ad13086096d501a7 · 40ed7d5632fb80f3f8c1a7ad36d3f800e5e34e47828032dec5d9c9d0daf4640f · 2e373f5d4b94d6fd7087e85c01c8663ea373274d811464fd7b786dd16b8a7545 · af004b6c08571aa31321f375a1eb00258a2d53ccca7a92515638d599ea334b63 · attacks/wave-20/ACTIVE_ERRATA.md#L1530
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r09/R09Parity76Apply.lean#L1-L162 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261220 · previous E1485 report 3c328647d6a3deb66ba157eea8934e998abd529985e3640d08eb09222f56ff24 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply, Audit · 02a53143e11fec9dab42f8c3d31291be55f96c46fae91c5cc3d9a9aa751b5b05 · 9279474406bdef4be55a7e2e004213bba4b4462d1d210bb479551111a9d7dabf · 74eeb0d378ec7add4f19c832fe502b6f7d2c5f89dcbc3ec258f9093cffeb85d3 · c6cbf9608ba154b8c6eefb5f4ef7d47dfeafd0df0ebf36252102f7054c86613c · b000e2b293551ce410762a0ca31ab6a75916b43388347350ad13086096d501a7 · 40ed7d5632fb80f3f8c1a7ad36d3f800e5e34e47828032dec5d9c9d0daf4640f · 2e373f5d4b94d6fd7087e85c01c8663ea373274d811464fd7b786dd16b8a7545 · af004b6c08571aa31321f375a1eb00258a2d53ccca7a92515638d599ea334b63 · E1695 · replay source SHA-256 2e373f5d4b94d6fd7087e85c01c8663ea373274d811464fd7b786dd16b8a7545 · attacks/wave-20/ACTIVE_ERRATA.md#L1530
 
 #### CLM-W24-T78SIGN-001 · R09Sign76 localized comparison modulo signs
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 09
+`[theorem | kernel_verified | class]` · `verified_kernel` · r4 · 09
 
 **Hypotheses** — R09T76 uses a nontrivial ordinary mark, finite groups, exact divisor and unit Presentation, a common roster and corrected parity. The signed branch needs a real place, projective separation and positive multipliers.
 
@@ -1434,11 +1440,11 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Supply the unit and class localization comparison.
 
-**Provenance / Audit** — `20261220/lean_r09_t76_coord_replay/R09Sign76Apply.lean @ Tier-2 archive 20261220 · replay source SHA-256 0559141b14f4aee602cbb89b7f867450b47d03892790f3a920c07ef0680ee4e3` · Astra, Carbon · Tier-2 archive 20261220 · previous E1486 report 7fe0c4d93d72b4094903dac54aa22a33c2e5bac46ebc9743d33b3c20de54f646 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply, Audit · 02a53143e11fec9dab42f8c3d31291be55f96c46fae91c5cc3d9a9aa751b5b05 · 9279474406bdef4be55a7e2e004213bba4b4462d1d210bb479551111a9d7dabf · 9158f8cd625ba0f337b031546dfa491ba1a6d4a3c862398463fbeb778bfb0af0 · c6cbf9608ba154b8c6eefb5f4ef7d47dfeafd0df0ebf36252102f7054c86613c · af6d4426f082d7d2c46b65d9e81c961db907b9b6a47f3a81b53e570d0d9896d1 · 6495c027e3f87b470bb11c72eee473a83598552ff790cb53c90a250612f3303f · 0559141b14f4aee602cbb89b7f867450b47d03892790f3a920c07ef0680ee4e3 · 943879e320652d4f2c79913bdc7263628a0b20dd940469aeda6d71c050242167 · attacks/wave-20/ACTIVE_ERRATA.md#L1531
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r09/R09Sign76Apply.lean#L1-L296 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261220 · previous E1486 report 7fe0c4d93d72b4094903dac54aa22a33c2e5bac46ebc9743d33b3c20de54f646 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply, Audit · 02a53143e11fec9dab42f8c3d31291be55f96c46fae91c5cc3d9a9aa751b5b05 · 9279474406bdef4be55a7e2e004213bba4b4462d1d210bb479551111a9d7dabf · 9158f8cd625ba0f337b031546dfa491ba1a6d4a3c862398463fbeb778bfb0af0 · c6cbf9608ba154b8c6eefb5f4ef7d47dfeafd0df0ebf36252102f7054c86613c · af6d4426f082d7d2c46b65d9e81c961db907b9b6a47f3a81b53e570d0d9896d1 · 6495c027e3f87b470bb11c72eee473a83598552ff790cb53c90a250612f3303f · 0559141b14f4aee602cbb89b7f867450b47d03892790f3a920c07ef0680ee4e3 · 943879e320652d4f2c79913bdc7263628a0b20dd940469aeda6d71c050242167 · E1695 · replay source SHA-256 0559141b14f4aee602cbb89b7f867450b47d03892790f3a920c07ef0680ee4e3 · attacks/wave-20/ACTIVE_ERRATA.md#L1531
 
 #### CLM-W24-T80PRIMITIVE-001 · R09Primitive76 odd local primitive correction
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 09
+`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 09
 
 **Hypotheses** — Primitive76.Family supplies integral trace-dual Gram rows, local Reduction, normalized order laws, bilateral guards and Good, Total or Mixed cases at every odd prime.
 
@@ -1450,7 +1456,7 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Construct the arithmetic inverse-different model.
 
-**Provenance / Audit** — `20261220/lean_r09_t76_coord_replay/R09Primitive76Apply.lean @ Tier-2 archive 20261220 · replay source SHA-256 754f1d4f4f12e9e0aba7a90dda606635632b9e4bf45d587b89bcd0522526759b` · Astra, Carbon · Tier-2 archive 20261220 · previous E1520 report 7f54a4b30d91714bd4021b49e8e4b36e1fffc3ffc064aa19d0b31e38b9fba7b2 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply, Audit · 02a53143e11fec9dab42f8c3d31291be55f96c46fae91c5cc3d9a9aa751b5b05 · 9279474406bdef4be55a7e2e004213bba4b4462d1d210bb479551111a9d7dabf · ba601ee7828a09239829b7737afb75ac883079699b140b85c90376b00e738415 · c6cbf9608ba154b8c6eefb5f4ef7d47dfeafd0df0ebf36252102f7054c86613c · e033a95c1f5f6736c8ac6fbd0f6da2817aac7af8f5ed637411a0723d09f18a96 · 2d7c433c95b3142c712e9f2bdfcbab1e477fabb1739f3e389c3c027e71fc31b6 · 754f1d4f4f12e9e0aba7a90dda606635632b9e4bf45d587b89bcd0522526759b · cf81219dc9e6daa5f61f396de59be58f9e096c778da285a3d4bc833b33ed5dbe · attacks/wave-20/ACTIVE_ERRATA.md#L1532
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r09/R09Primitive76Apply.lean#L1-L50 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261220 · previous E1520 report 7f54a4b30d91714bd4021b49e8e4b36e1fffc3ffc064aa19d0b31e38b9fba7b2 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply, Audit · 02a53143e11fec9dab42f8c3d31291be55f96c46fae91c5cc3d9a9aa751b5b05 · 9279474406bdef4be55a7e2e004213bba4b4462d1d210bb479551111a9d7dabf · ba601ee7828a09239829b7737afb75ac883079699b140b85c90376b00e738415 · c6cbf9608ba154b8c6eefb5f4ef7d47dfeafd0df0ebf36252102f7054c86613c · e033a95c1f5f6736c8ac6fbd0f6da2817aac7af8f5ed637411a0723d09f18a96 · 2d7c433c95b3142c712e9f2bdfcbab1e477fabb1739f3e389c3c027e71fc31b6 · 754f1d4f4f12e9e0aba7a90dda606635632b9e4bf45d587b89bcd0522526759b · cf81219dc9e6daa5f61f396de59be58f9e096c778da285a3d4bc833b33ed5dbe · E1695 · replay source SHA-256 754f1d4f4f12e9e0aba7a90dda606635632b9e4bf45d587b89bcd0522526759b · attacks/wave-20/ACTIVE_ERRATA.md#L1532
 
 ### O · Other archive targets
 
@@ -1712,7 +1718,7 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 #### CLM-W24-T74FRAMES-001 · One auxiliary list for a scheduled singular square
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 31
+`[theorem | kernel_verified | class]` · `verified_kernel` · r4 · 31
 
 **Hypotheses** — Actual scheduled singular square family, both orientations and every proper nonzero pivot on the common corrected list. Use the original prime and observation.
 
@@ -1724,11 +1730,11 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Resolve Apart with a schedule and list fixed before pivot choice.
 
-**Provenance / Audit** — `20261219/lean_r31_t72_coord_replay/R31Frames72Apply.lean @ Tier-2 archive 20261219 · replay source SHA-256 76494fb317ed78ccacd8a1d7476a404ef783c1f86fd0997cb13e91ec9f628214` · Astra, Carbon · Tier-2 archive 20261219 · builder report, inventory, Freeze, proof, Apply · 4126ad85046b31947510e2251399c35911231155bcdd53e1c34392739270f582 · 3fbc7df1138ead11e74fda89a19f9e14bee7f06d926ce31b317baa10de7ab4b4 · 2d8ec58edcb17b1929c2e5e8321f57253567edc66185f5f649558a990e124280 · ae0906db883ba098b3d037c6ce1aadfe0bfecc7bac2fc84b124df26fdf80ff80 · 76494fb317ed78ccacd8a1d7476a404ef783c1f86fd0997cb13e91ec9f628214 · ordered replay, stdout, check, alignment and source chain · ebdee99bf7c77bb48660adee5aea233a2eddbb67c2fb54b4e2e6bee8a886427f · d2035a5d225c64f82e8b9a18b48ea4d1d30d1824ff045cfe4adfadd4758676e6 · c4ccf1174dacca642b23a4d5f56665612c8b94353a8ec6493a8cb0b13875eb9d · b79720863e4e290a591660788db02f0e64c720549aa6a58504642913ef2dce1a · 2d8ec58edcb17b1929c2e5e8321f57253567edc66185f5f649558a990e124280 · ae0906db883ba098b3d037c6ce1aadfe0bfecc7bac2fc84b124df26fdf80ff80 · 76494fb317ed78ccacd8a1d7476a404ef783c1f86fd0997cb13e91ec9f628214 · attacks/wave-20/ACTIVE_ERRATA.md#L1425
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r31/R31Frames72Apply.lean#L1-L131 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261219 · builder report, inventory, Freeze, proof, Apply · 4126ad85046b31947510e2251399c35911231155bcdd53e1c34392739270f582 · 3fbc7df1138ead11e74fda89a19f9e14bee7f06d926ce31b317baa10de7ab4b4 · 2d8ec58edcb17b1929c2e5e8321f57253567edc66185f5f649558a990e124280 · ae0906db883ba098b3d037c6ce1aadfe0bfecc7bac2fc84b124df26fdf80ff80 · 76494fb317ed78ccacd8a1d7476a404ef783c1f86fd0997cb13e91ec9f628214 · ordered replay, stdout, check, alignment and source chain · ebdee99bf7c77bb48660adee5aea233a2eddbb67c2fb54b4e2e6bee8a886427f · d2035a5d225c64f82e8b9a18b48ea4d1d30d1824ff045cfe4adfadd4758676e6 · c4ccf1174dacca642b23a4d5f56665612c8b94353a8ec6493a8cb0b13875eb9d · b79720863e4e290a591660788db02f0e64c720549aa6a58504642913ef2dce1a · 2d8ec58edcb17b1929c2e5e8321f57253567edc66185f5f649558a990e124280 · ae0906db883ba098b3d037c6ce1aadfe0bfecc7bac2fc84b124df26fdf80ff80 · 76494fb317ed78ccacd8a1d7476a404ef783c1f86fd0997cb13e91ec9f628214 · E1695 · replay source SHA-256 76494fb317ed78ccacd8a1d7476a404ef783c1f86fd0997cb13e91ec9f628214 · attacks/wave-20/ACTIVE_ERRATA.md#L1425
 
 #### CLM-W24-T74SUPPLY-001 · Simultaneous boundary frames and product pivots
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 31
+`[theorem | kernel_verified | class]` · `verified_kernel` · r4 · 31
 
 **Hypotheses** — Original guarded chart input, one number field, product row H⊗L of length N and its original ChartTest. Use the four boundary columns simultaneously.
 
@@ -1740,11 +1746,11 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Construct the product charts at the original meeting for every pivot.
 
-**Provenance / Audit** — `20261219/lean_r31_t72_coord_replay/R31Supply72Apply.lean @ Tier-2 archive 20261219 · replay source SHA-256 bee8e4280353971808708a8d65ca60b4cc19565b635d8e2cd4c185d7ce71c62f` · Astra, Carbon · Tier-2 archive 20261219 · builder report, inventory, Freeze, proof, Apply · 450ca982cc91ed939db51eeb76e72e8d7bc9307ac5ef58c3eb444395ceca69e2 · 56926495a3fc475bbacb7f4ba3534ce1103192b57f2c1e7c0e4332208c3ae8c2 · 2ef67d1dab7554226c7db68a8a4f957e5065ce645af4530a26a9b59a1c3877f2 · 17069059d03db1c13af64cbb28ad53a614ab3a5073cfd1f47f0f68b460f00b22 · bee8e4280353971808708a8d65ca60b4cc19565b635d8e2cd4c185d7ce71c62f · ordered replay, stdout, check, alignment and source chain · ebdee99bf7c77bb48660adee5aea233a2eddbb67c2fb54b4e2e6bee8a886427f · d2035a5d225c64f82e8b9a18b48ea4d1d30d1824ff045cfe4adfadd4758676e6 · c4ccf1174dacca642b23a4d5f56665612c8b94353a8ec6493a8cb0b13875eb9d · b79720863e4e290a591660788db02f0e64c720549aa6a58504642913ef2dce1a · 2ef67d1dab7554226c7db68a8a4f957e5065ce645af4530a26a9b59a1c3877f2 · 17069059d03db1c13af64cbb28ad53a614ab3a5073cfd1f47f0f68b460f00b22 · bee8e4280353971808708a8d65ca60b4cc19565b635d8e2cd4c185d7ce71c62f · attacks/wave-20/ACTIVE_ERRATA.md#L1426
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r31/R31Supply72Apply.lean#L1-L889 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261219 · builder report, inventory, Freeze, proof, Apply · 450ca982cc91ed939db51eeb76e72e8d7bc9307ac5ef58c3eb444395ceca69e2 · 56926495a3fc475bbacb7f4ba3534ce1103192b57f2c1e7c0e4332208c3ae8c2 · 2ef67d1dab7554226c7db68a8a4f957e5065ce645af4530a26a9b59a1c3877f2 · 17069059d03db1c13af64cbb28ad53a614ab3a5073cfd1f47f0f68b460f00b22 · bee8e4280353971808708a8d65ca60b4cc19565b635d8e2cd4c185d7ce71c62f · ordered replay, stdout, check, alignment and source chain · ebdee99bf7c77bb48660adee5aea233a2eddbb67c2fb54b4e2e6bee8a886427f · d2035a5d225c64f82e8b9a18b48ea4d1d30d1824ff045cfe4adfadd4758676e6 · c4ccf1174dacca642b23a4d5f56665612c8b94353a8ec6493a8cb0b13875eb9d · b79720863e4e290a591660788db02f0e64c720549aa6a58504642913ef2dce1a · 2ef67d1dab7554226c7db68a8a4f957e5065ce645af4530a26a9b59a1c3877f2 · 17069059d03db1c13af64cbb28ad53a614ab3a5073cfd1f47f0f68b460f00b22 · bee8e4280353971808708a8d65ca60b4cc19565b635d8e2cd4c185d7ce71c62f · E1695 · replay source SHA-256 bee8e4280353971808708a8d65ca60b4cc19565b635d8e2cd4c185d7ce71c62f · attacks/wave-20/ACTIVE_ERRATA.md#L1426
 
 #### CLM-W24-T74ROOTS-001 · Root histories under translation and reflection
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 31
+`[theorem | kernel_verified | class]` · `verified_kernel` · r4 · 31
 
 **Hypotheses** — Generated root requests with one tuple for all pivots. In the reflected rectangle take m>0, nonzero aᵢ,b and a₀a₁(−b)^(2m) ≠ a₂a₃.
 
@@ -1756,11 +1762,11 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Resolve an actual residual support with a common tuple.
 
-**Provenance / Audit** — `20261219/lean_r31_t72_coord_replay/R31Roots72Apply.lean @ Tier-2 archive 20261219 · replay source SHA-256 74e87d04f04911741aed60bf3e3540fb02e528e575f96c0c405575c0c8121aae` · Astra, Carbon · Tier-2 archive 20261219 · builder report, inventory, Freeze, proof, Apply · 680de8908722826e836fd0bea45d36e2bf2c4d11045b44ba29ea65bdc16cd65b · bbada0d9e8b9588213dd7a5e51ac8317e2268a2dc1cfd44b8a08d8d32a7f0a31 · c9c2d9a4ccb47c70a1da1b95e90af15daf8bbe72418d657a5f7a26cb11672175 · 1fcae9292db14977e10fd839c12915efb08e0c936ed923137c8295567ef2a286 · 74e87d04f04911741aed60bf3e3540fb02e528e575f96c0c405575c0c8121aae · ordered replay, stdout, check, alignment and source chain · ebdee99bf7c77bb48660adee5aea233a2eddbb67c2fb54b4e2e6bee8a886427f · d2035a5d225c64f82e8b9a18b48ea4d1d30d1824ff045cfe4adfadd4758676e6 · c4ccf1174dacca642b23a4d5f56665612c8b94353a8ec6493a8cb0b13875eb9d · b79720863e4e290a591660788db02f0e64c720549aa6a58504642913ef2dce1a · c9c2d9a4ccb47c70a1da1b95e90af15daf8bbe72418d657a5f7a26cb11672175 · 1fcae9292db14977e10fd839c12915efb08e0c936ed923137c8295567ef2a286 · 74e87d04f04911741aed60bf3e3540fb02e528e575f96c0c405575c0c8121aae · attacks/wave-20/ACTIVE_ERRATA.md#L1427
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r31/R31Roots72Apply.lean#L1-L207 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261219 · builder report, inventory, Freeze, proof, Apply · 680de8908722826e836fd0bea45d36e2bf2c4d11045b44ba29ea65bdc16cd65b · bbada0d9e8b9588213dd7a5e51ac8317e2268a2dc1cfd44b8a08d8d32a7f0a31 · c9c2d9a4ccb47c70a1da1b95e90af15daf8bbe72418d657a5f7a26cb11672175 · 1fcae9292db14977e10fd839c12915efb08e0c936ed923137c8295567ef2a286 · 74e87d04f04911741aed60bf3e3540fb02e528e575f96c0c405575c0c8121aae · ordered replay, stdout, check, alignment and source chain · ebdee99bf7c77bb48660adee5aea233a2eddbb67c2fb54b4e2e6bee8a886427f · d2035a5d225c64f82e8b9a18b48ea4d1d30d1824ff045cfe4adfadd4758676e6 · c4ccf1174dacca642b23a4d5f56665612c8b94353a8ec6493a8cb0b13875eb9d · b79720863e4e290a591660788db02f0e64c720549aa6a58504642913ef2dce1a · c9c2d9a4ccb47c70a1da1b95e90af15daf8bbe72418d657a5f7a26cb11672175 · 1fcae9292db14977e10fd839c12915efb08e0c936ed923137c8295567ef2a286 · 74e87d04f04911741aed60bf3e3540fb02e528e575f96c0c405575c0c8121aae · E1695 · replay source SHA-256 74e87d04f04911741aed60bf3e3540fb02e528e575f96c0c405575c0c8121aae · attacks/wave-20/ACTIVE_ERRATA.md#L1427
 
 #### CLM-W24-T74CHILDREN-001 · Installed children and same-dimension torus transport
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 31
+`[theorem | kernel_verified | class]` · `verified_kernel` · r4 · 31
 
 **Hypotheses** — Installed parent and opened Euler child, with actual return, support and basis changes. Transport by a scaled coordinate permutation requires equal dimensions.
 
@@ -1772,11 +1778,11 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Use the parent track to classify or resolve another support family.
 
-**Provenance / Audit** — `20261219/lean_r31_t72_coord_replay/R31Children72Apply.lean @ Tier-2 archive 20261219 · replay source SHA-256 ff4efa071969b15888985a8ed8c7e5e2e6cad2c7af2597da0142618ecb8a55d2` · Astra, Carbon · Tier-2 archive 20261219 · builder report, inventory, Freeze, proof, Apply · 65413c0cd6fd3f7210e7683d1473cdcb77940b5ad04bbe2d104ff5fa45254902 · 8108a95a73656abd8c4709d636656c1fd3f8e7f22623bf47ac9bd6b9a2745427 · 3f251f86a88f2423b6a912dc1f5597c7e08335aadcc94902ee42df8ac4108287 · 913b3412d8cb3b5fa503afd65754e9365e9ef4fe7bccb5ea7851b578321fbeaf · ff4efa071969b15888985a8ed8c7e5e2e6cad2c7af2597da0142618ecb8a55d2 · ordered replay, stdout, check, alignment and source chain · ebdee99bf7c77bb48660adee5aea233a2eddbb67c2fb54b4e2e6bee8a886427f · d2035a5d225c64f82e8b9a18b48ea4d1d30d1824ff045cfe4adfadd4758676e6 · c4ccf1174dacca642b23a4d5f56665612c8b94353a8ec6493a8cb0b13875eb9d · b79720863e4e290a591660788db02f0e64c720549aa6a58504642913ef2dce1a · 3f251f86a88f2423b6a912dc1f5597c7e08335aadcc94902ee42df8ac4108287 · 913b3412d8cb3b5fa503afd65754e9365e9ef4fe7bccb5ea7851b578321fbeaf · ff4efa071969b15888985a8ed8c7e5e2e6cad2c7af2597da0142618ecb8a55d2 · attacks/wave-20/ACTIVE_ERRATA.md#L1428
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r31/R31Children72Apply.lean#L1-L50 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261219 · builder report, inventory, Freeze, proof, Apply · 65413c0cd6fd3f7210e7683d1473cdcb77940b5ad04bbe2d104ff5fa45254902 · 8108a95a73656abd8c4709d636656c1fd3f8e7f22623bf47ac9bd6b9a2745427 · 3f251f86a88f2423b6a912dc1f5597c7e08335aadcc94902ee42df8ac4108287 · 913b3412d8cb3b5fa503afd65754e9365e9ef4fe7bccb5ea7851b578321fbeaf · ff4efa071969b15888985a8ed8c7e5e2e6cad2c7af2597da0142618ecb8a55d2 · ordered replay, stdout, check, alignment and source chain · ebdee99bf7c77bb48660adee5aea233a2eddbb67c2fb54b4e2e6bee8a886427f · d2035a5d225c64f82e8b9a18b48ea4d1d30d1824ff045cfe4adfadd4758676e6 · c4ccf1174dacca642b23a4d5f56665612c8b94353a8ec6493a8cb0b13875eb9d · b79720863e4e290a591660788db02f0e64c720549aa6a58504642913ef2dce1a · 3f251f86a88f2423b6a912dc1f5597c7e08335aadcc94902ee42df8ac4108287 · 913b3412d8cb3b5fa503afd65754e9365e9ef4fe7bccb5ea7851b578321fbeaf · ff4efa071969b15888985a8ed8c7e5e2e6cad2c7af2597da0142618ecb8a55d2 · E1695 · replay source SHA-256 ff4efa071969b15888985a8ed8c7e5e2e6cad2c7af2597da0142618ecb8a55d2 · attacks/wave-20/ACTIVE_ERRATA.md#L1428
 
 #### CLM-W24-T75LOG-001 · Weighted degree on the selected generic fibre
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 27
+`[theorem | kernel_verified | class]` · `verified_kernel` · r4 · 27
 
 **Hypotheses** — Use tails67 and the selected connected stage with its actual two supports, weights, base map and regular stalks.
 
@@ -1788,11 +1794,11 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Keep the selected-stage calculation for the separate fixed-level question.
 
-**Provenance / Audit** — `20261219/lean_r27_t73_coord_replay/R27LogBound73Apply.lean @ Tier-2 archive 20261219 · replay source SHA-256 ff3807752fb8664890c90f51fccc5b65bdb059d14c58a49ec7cfff15cd4a3935` · Astra, Carbon · Tier-2 archive 20261219 · 62519dd6abcb30601cc771fd2a5a900d69747086b90cef9030a08e573971872e · 8712d8100754d59cc5bade2271a11965e936595c59365a0aae8241cfc83e6655 · 95fe3ed4a1fc78259c5119b40a63e233495a570582eea4c3f20cb1a141efbd3f · ff3807752fb8664890c90f51fccc5b65bdb059d14c58a49ec7cfff15cd4a3935 · 67d4336861fbeacf29741439606c4419199f0b494bfb59028497b381067bd4f4 · 1935a0f244b9dabd9ff9654be293280539ea42854fe485859b83c9dacf6d1e5d · report, inventory and ordered clean sources. · Replay pins, stdout, axiom check, 20261219 alignment and accepted sources · 556c79b02c89bd2f49558b314be506174897132b1967745d62eca38d8b788e63 · d7cc3ec57a7d893bcd351f26e720384550435de17d7aa58406eadacdf755919c · 4c888f0a0cba20e2dea21c5ee0f79681cfaf6c5e245dd9b2be2e12b07bd234bf · 53622af60f21c0a468dcec064f0b4c75a7bb480cdb98c6b15db873f99dd88b56 · 1935a0f244b9dabd9ff9654be293280539ea42854fe485859b83c9dacf6d1e5d · 95fe3ed4a1fc78259c5119b40a63e233495a570582eea4c3f20cb1a141efbd3f · ff3807752fb8664890c90f51fccc5b65bdb059d14c58a49ec7cfff15cd4a3935 · attacks/wave-20/ACTIVE_ERRATA.md#L1440
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r27/R27LogBound73Apply.lean#L1-L19 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261219 · 62519dd6abcb30601cc771fd2a5a900d69747086b90cef9030a08e573971872e · 8712d8100754d59cc5bade2271a11965e936595c59365a0aae8241cfc83e6655 · 95fe3ed4a1fc78259c5119b40a63e233495a570582eea4c3f20cb1a141efbd3f · ff3807752fb8664890c90f51fccc5b65bdb059d14c58a49ec7cfff15cd4a3935 · 67d4336861fbeacf29741439606c4419199f0b494bfb59028497b381067bd4f4 · 1935a0f244b9dabd9ff9654be293280539ea42854fe485859b83c9dacf6d1e5d · report, inventory and ordered clean sources. · Replay pins, stdout, axiom check, 20261219 alignment and accepted sources · 556c79b02c89bd2f49558b314be506174897132b1967745d62eca38d8b788e63 · d7cc3ec57a7d893bcd351f26e720384550435de17d7aa58406eadacdf755919c · 4c888f0a0cba20e2dea21c5ee0f79681cfaf6c5e245dd9b2be2e12b07bd234bf · 53622af60f21c0a468dcec064f0b4c75a7bb480cdb98c6b15db873f99dd88b56 · 1935a0f244b9dabd9ff9654be293280539ea42854fe485859b83c9dacf6d1e5d · 95fe3ed4a1fc78259c5119b40a63e233495a570582eea4c3f20cb1a141efbd3f · ff3807752fb8664890c90f51fccc5b65bdb059d14c58a49ec7cfff15cd4a3935 · E1695 · replay source SHA-256 ff3807752fb8664890c90f51fccc5b65bdb059d14c58a49ec7cfff15cd4a3935 · attacks/wave-20/ACTIVE_ERRATA.md#L1440
 
 #### CLM-W24-T75EXCLUDE-001 · Horizontal exclusion on the marked sector
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 27
+`[theorem | kernel_verified | class]` · `verified_kernel` · r4 · 27
 
 **Hypotheses** — Keep the full sector prefix, selected pencil and level on tails67. Exceptional asks for exclusion in the rigid case with a whole fixed boundary component on that level.
 
@@ -1804,11 +1810,11 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Test the original selection through the simultaneous loss criterion.
 
-**Provenance / Audit** — `20261219/lean_r27_t73_coord_replay/R27Exclude73Apply.lean @ Tier-2 archive 20261219 · replay source SHA-256 d37234eef8424ffdfa6e9cf4a3d0905d7418c0171d6825f147af5b456503f39f` · Astra, Carbon · Tier-2 archive 20261219 · 8c43183ec181a11720a597d44500bdfb07d7bb14ab8fd4b3df4477a327424f3a · 3752f497185356407d92403980717065364f254a333af55aa65926f95b5d6432 · 1a7cf69a1035dbdb0bcae371227e7926e3bee094aefc7c09089c9a4c49dc1953 · 7a0ae72c36365937066774ff4e5a7e1aaeb827de484726325b6d0cbe0249b02b · report, inventory and ordered clean sources. · Replay pins, stdout, axiom check, 20261219 alignment and accepted sources · 556c79b02c89bd2f49558b314be506174897132b1967745d62eca38d8b788e63 · d7cc3ec57a7d893bcd351f26e720384550435de17d7aa58406eadacdf755919c · 4c888f0a0cba20e2dea21c5ee0f79681cfaf6c5e245dd9b2be2e12b07bd234bf · 53622af60f21c0a468dcec064f0b4c75a7bb480cdb98c6b15db873f99dd88b56 · 7a0ae72c36365937066774ff4e5a7e1aaeb827de484726325b6d0cbe0249b02b · 1a7cf69a1035dbdb0bcae371227e7926e3bee094aefc7c09089c9a4c49dc1953 · d37234eef8424ffdfa6e9cf4a3d0905d7418c0171d6825f147af5b456503f39f · attacks/wave-20/ACTIVE_ERRATA.md#L1439
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r27/R27Exclude73Apply.lean#L1-L97 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261219 · 8c43183ec181a11720a597d44500bdfb07d7bb14ab8fd4b3df4477a327424f3a · 3752f497185356407d92403980717065364f254a333af55aa65926f95b5d6432 · 1a7cf69a1035dbdb0bcae371227e7926e3bee094aefc7c09089c9a4c49dc1953 · 7a0ae72c36365937066774ff4e5a7e1aaeb827de484726325b6d0cbe0249b02b · report, inventory and ordered clean sources. · Replay pins, stdout, axiom check, 20261219 alignment and accepted sources · 556c79b02c89bd2f49558b314be506174897132b1967745d62eca38d8b788e63 · d7cc3ec57a7d893bcd351f26e720384550435de17d7aa58406eadacdf755919c · 4c888f0a0cba20e2dea21c5ee0f79681cfaf6c5e245dd9b2be2e12b07bd234bf · 53622af60f21c0a468dcec064f0b4c75a7bb480cdb98c6b15db873f99dd88b56 · 7a0ae72c36365937066774ff4e5a7e1aaeb827de484726325b6d0cbe0249b02b · 1a7cf69a1035dbdb0bcae371227e7926e3bee094aefc7c09089c9a4c49dc1953 · d37234eef8424ffdfa6e9cf4a3d0905d7418c0171d6825f147af5b456503f39f · E1695 · replay source SHA-256 d37234eef8424ffdfa6e9cf4a3d0905d7418c0171d6825f147af5b456503f39f · attacks/wave-20/ACTIVE_ERRATA.md#L1439
 
 #### CLM-W24-T75RIGID-001 · Factorization on a single ordered plane meeting
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 27
+`[theorem | kernel_verified | class]` · `verified_kernel` · r4 · 27
 
 **Hypotheses** — Use tails67, original plane selection, natural slope, history, regularity, low and rigid guards. Choose the meeting before order, section and path conditions.
 
@@ -1820,11 +1826,11 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Use the degree-one consumer for the archive target.
 
-**Provenance / Audit** — `20261219/lean_r27_t73_coord_replay/R27Rigid73Apply.lean @ Tier-2 archive 20261219 · replay source SHA-256 0ab39f0204faefae9cd8468bd86b08b8fe3e57d9f3b379968f2fb9a73e4c6e2c` · Astra, Carbon · Tier-2 archive 20261219 · 2417d227818d68a9546471645a2932baf2c6fb9c6d474069ef4407e08a81f364 · 5bce8791f8f2a22a8bbf52c5ad12db54672e0eb7b7533fc4fcd29655981fb1fb · 01aaa7b7e04972c3569320a1a2150d510fe4a8998a91a3b4aec846e7bdda657b · 0ab39f0204faefae9cd8468bd86b08b8fe3e57d9f3b379968f2fb9a73e4c6e2c · c0ad74d095ad3483f8b32fa997f99aaab87413432da8c0749696eb5c27f080f2 · report, inventory and ordered clean sources. · Replay pins, stdout, axiom check, 20261219 alignment and accepted sources · 556c79b02c89bd2f49558b314be506174897132b1967745d62eca38d8b788e63 · d7cc3ec57a7d893bcd351f26e720384550435de17d7aa58406eadacdf755919c · 4c888f0a0cba20e2dea21c5ee0f79681cfaf6c5e245dd9b2be2e12b07bd234bf · 53622af60f21c0a468dcec064f0b4c75a7bb480cdb98c6b15db873f99dd88b56 · c0ad74d095ad3483f8b32fa997f99aaab87413432da8c0749696eb5c27f080f2 · 01aaa7b7e04972c3569320a1a2150d510fe4a8998a91a3b4aec846e7bdda657b · 0ab39f0204faefae9cd8468bd86b08b8fe3e57d9f3b379968f2fb9a73e4c6e2c · attacks/wave-20/ACTIVE_ERRATA.md#L1438
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r27/R27Rigid73Apply.lean#L1-L17 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261219 · 2417d227818d68a9546471645a2932baf2c6fb9c6d474069ef4407e08a81f364 · 5bce8791f8f2a22a8bbf52c5ad12db54672e0eb7b7533fc4fcd29655981fb1fb · 01aaa7b7e04972c3569320a1a2150d510fe4a8998a91a3b4aec846e7bdda657b · 0ab39f0204faefae9cd8468bd86b08b8fe3e57d9f3b379968f2fb9a73e4c6e2c · c0ad74d095ad3483f8b32fa997f99aaab87413432da8c0749696eb5c27f080f2 · report, inventory and ordered clean sources. · Replay pins, stdout, axiom check, 20261219 alignment and accepted sources · 556c79b02c89bd2f49558b314be506174897132b1967745d62eca38d8b788e63 · d7cc3ec57a7d893bcd351f26e720384550435de17d7aa58406eadacdf755919c · 4c888f0a0cba20e2dea21c5ee0f79681cfaf6c5e245dd9b2be2e12b07bd234bf · 53622af60f21c0a468dcec064f0b4c75a7bb480cdb98c6b15db873f99dd88b56 · c0ad74d095ad3483f8b32fa997f99aaab87413432da8c0749696eb5c27f080f2 · 01aaa7b7e04972c3569320a1a2150d510fe4a8998a91a3b4aec846e7bdda657b · 0ab39f0204faefae9cd8468bd86b08b8fe3e57d9f3b379968f2fb9a73e4c6e2c · E1695 · replay source SHA-256 0ab39f0204faefae9cd8468bd86b08b8fe3e57d9f3b379968f2fb9a73e4c6e2c · attacks/wave-20/ACTIVE_ERRATA.md#L1438
 
 #### CLM-W24-T78PIVOTS-001 · R31Pivots76 guarded histories
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 31
+`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 31
 
 **Hypotheses** — Keep the dimension-three actual field, solver and stuck observation, Required and Bad, non-square and non-small box, one product list and map before all pivots.
 
@@ -1836,11 +1842,11 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Derive local pivot certificates on the simultaneous collision locus.
 
-**Provenance / Audit** — `20261220/lean_r31_t76_coord_replay/R31Pivots76Apply.lean @ Tier-2 archive 20261220 · replay source SHA-256 752063780d3d5b31414c00940babc2b70e695f24134318bda7a48536e5502c6b` · Astra, Carbon · Tier-2 archive 20261220 · previous E1487 report 9fdea77180db7ef28d24ebbe66abcb1d6a76544bbcbc88b78fa8a3455a2c9f3f · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply · 5cb74b64eda58018eba071cdcbbcbdeaeaaf91b43503f8d1cc8ea4313ed771bd · 02b1c2acf693bb9a9d5006927d36b67f33261e74712a5eca18d1a9c6fcb7337c · 7934459b9fd1d5a0c46974efd846232feeb156012cb4cc09af954ffb77b1235f · 15f8efc1d13801e9a01b5d924251fab8baecd354e4937884ae1fcc2423d81381 · 452d06dd528d591ca83952a20169b3b4e646a0d4a27da70c1ffc010369c34c6b · e63996cbb4c9d27db60d2225ccd85217daa986635174ac8a2e3e6ccc6150423a · 752063780d3d5b31414c00940babc2b70e695f24134318bda7a48536e5502c6b · attacks/wave-20/ACTIVE_ERRATA.md#L1537
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r31/R31Pivots76Apply.lean#L1-L279 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261220 · previous E1487 report 9fdea77180db7ef28d24ebbe66abcb1d6a76544bbcbc88b78fa8a3455a2c9f3f · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply · 5cb74b64eda58018eba071cdcbbcbdeaeaaf91b43503f8d1cc8ea4313ed771bd · 02b1c2acf693bb9a9d5006927d36b67f33261e74712a5eca18d1a9c6fcb7337c · 7934459b9fd1d5a0c46974efd846232feeb156012cb4cc09af954ffb77b1235f · 15f8efc1d13801e9a01b5d924251fab8baecd354e4937884ae1fcc2423d81381 · 452d06dd528d591ca83952a20169b3b4e646a0d4a27da70c1ffc010369c34c6b · e63996cbb4c9d27db60d2225ccd85217daa986635174ac8a2e3e6ccc6150423a · 752063780d3d5b31414c00940babc2b70e695f24134318bda7a48536e5502c6b · E1695 · replay source SHA-256 752063780d3d5b31414c00940babc2b70e695f24134318bda7a48536e5502c6b · attacks/wave-20/ACTIVE_ERRATA.md#L1537
 
 #### CLM-W24-T78ROOTS-001 · R31RootMoment76 live root restrictions
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 31
+`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 31
 
 **Hypotheses** — Use the live seed, phase, fixed field and actual stuck request. In dimension four retain m>0, nonzero coefficients and nonzero shift on the decoded rectangle.
 
@@ -1852,11 +1858,11 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Attack the balanced equality case using the actual coefficient restrictions.
 
-**Provenance / Audit** — `20261220/lean_r31_t76_coord_replay/R31RootMoment76Apply.lean @ Tier-2 archive 20261220 · replay source SHA-256 625efbd36975f0b0d3e09f542ccf4f7dbfe6c4d395c4d94b04f64a212b8f1bb1` · Astra, Carbon · Tier-2 archive 20261220 · previous E1488 report 623cf6216c5236b8be99f07765dd269dbef921d7f8d6d8a227f676619bbdac34 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply · 5cb74b64eda58018eba071cdcbbcbdeaeaaf91b43503f8d1cc8ea4313ed771bd · 02b1c2acf693bb9a9d5006927d36b67f33261e74712a5eca18d1a9c6fcb7337c · 7934459b9fd1d5a0c46974efd846232feeb156012cb4cc09af954ffb77b1235f · 15f8efc1d13801e9a01b5d924251fab8baecd354e4937884ae1fcc2423d81381 · 27357f729a97263a85ad525f884c6a35d90686adac7e96169b0caaa605613a3b · 2389761687734091a04f09b2f812e1c6aa77c80ef450e5be7414f3e3cffc939e · 625efbd36975f0b0d3e09f542ccf4f7dbfe6c4d395c4d94b04f64a212b8f1bb1 · attacks/wave-20/ACTIVE_ERRATA.md#L1538
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r31/R31RootMoment76Apply.lean#L1-L118 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261220 · previous E1488 report 623cf6216c5236b8be99f07765dd269dbef921d7f8d6d8a227f676619bbdac34 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply · 5cb74b64eda58018eba071cdcbbcbdeaeaaf91b43503f8d1cc8ea4313ed771bd · 02b1c2acf693bb9a9d5006927d36b67f33261e74712a5eca18d1a9c6fcb7337c · 7934459b9fd1d5a0c46974efd846232feeb156012cb4cc09af954ffb77b1235f · 15f8efc1d13801e9a01b5d924251fab8baecd354e4937884ae1fcc2423d81381 · 27357f729a97263a85ad525f884c6a35d90686adac7e96169b0caaa605613a3b · 2389761687734091a04f09b2f812e1c6aa77c80ef450e5be7414f3e3cffc939e · 625efbd36975f0b0d3e09f542ccf4f7dbfe6c4d395c4d94b04f64a212b8f1bb1 · E1695 · replay source SHA-256 625efbd36975f0b0d3e09f542ccf4f7dbfe6c4d395c4d94b04f64a212b8f1bb1 · attacks/wave-20/ACTIVE_ERRATA.md#L1538
 
 #### CLM-W24-T79APART-001 · R31Apart76 single-shift frames and retained boundary reduction
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 31
+`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 31
 
 **Hypotheses** — Retain Away, the stuck request, Required, Bad, dimension ≥4 and Split on the observed field. Exclude SquareCase. Choose one split list and graded preparation before schedules and a common correction before pivots.
 
@@ -1868,11 +1874,11 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Produce a compatible smooth chart with the lower-prime property for every eligible retained row.
 
-**Provenance / Audit** — `20261220/lean_r31_t76_coord_replay/R31Apart76Apply.lean @ Tier-2 archive 20261220 · replay source SHA-256 ac5aa50fc5ab7d1eb79fe5cec7e17a62d46c962564a69f97c331bf0074289812` · Astra, Carbon · Tier-2 archive 20261220 · previous E1509 report 56d6b6907cff96e6aa78d676fc7fa63e60d71f339fecdf89b7f8683b0faf678f · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply · 5cb74b64eda58018eba071cdcbbcbdeaeaaf91b43503f8d1cc8ea4313ed771bd · 02b1c2acf693bb9a9d5006927d36b67f33261e74712a5eca18d1a9c6fcb7337c · 7934459b9fd1d5a0c46974efd846232feeb156012cb4cc09af954ffb77b1235f · 15f8efc1d13801e9a01b5d924251fab8baecd354e4937884ae1fcc2423d81381 · bc7b046d0ec98658e3b2ac4217e57f1e6c3451682ce5995f901dc79842822001 · b8e17b26870bafff8593b783774142dfc7f1f97bfc2b44fca640ca7a64219926 · ac5aa50fc5ab7d1eb79fe5cec7e17a62d46c962564a69f97c331bf0074289812 · attacks/wave-20/ACTIVE_ERRATA.md#L1539
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r31/R31Apart76Apply.lean#L1-L611 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261220 · previous E1509 report 56d6b6907cff96e6aa78d676fc7fa63e60d71f339fecdf89b7f8683b0faf678f · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply · 5cb74b64eda58018eba071cdcbbcbdeaeaaf91b43503f8d1cc8ea4313ed771bd · 02b1c2acf693bb9a9d5006927d36b67f33261e74712a5eca18d1a9c6fcb7337c · 7934459b9fd1d5a0c46974efd846232feeb156012cb4cc09af954ffb77b1235f · 15f8efc1d13801e9a01b5d924251fab8baecd354e4937884ae1fcc2423d81381 · bc7b046d0ec98658e3b2ac4217e57f1e6c3451682ce5995f901dc79842822001 · b8e17b26870bafff8593b783774142dfc7f1f97bfc2b44fca640ca7a64219926 · ac5aa50fc5ab7d1eb79fe5cec7e17a62d46c962564a69f97c331bf0074289812 · E1695 · replay source SHA-256 ac5aa50fc5ab7d1eb79fe5cec7e17a62d46c962564a69f97c331bf0074289812 · attacks/wave-20/ACTIVE_ERRATA.md#L1539
 
 #### CLM-W24-T80CHILDREN-001 · R31Installed76 selected Euler and Face children
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 31
+`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 31
 
 **Hypotheses** — Retain the guarded call, installed state, field, recipe, original track and payload at the actual return cut.
 
@@ -1884,11 +1890,11 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Test an integer circuit obstruction on the surviving terms at the selected cut.
 
-**Provenance / Audit** — `20261220/lean_r31_t76_coord_replay/R31Installed76Apply.lean @ Tier-2 archive 20261220 · replay source SHA-256 099bb24bb2b4f4e5222e6337a9401654a41b290d425f536117940381d2012a55` · Astra, Carbon · Tier-2 archive 20261220 · previous E1522 report 795e49a39b74af7d16b1cff5366e723a40a0b1a94722eec9c93d117969558a53 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply · 5cb74b64eda58018eba071cdcbbcbdeaeaaf91b43503f8d1cc8ea4313ed771bd · 02b1c2acf693bb9a9d5006927d36b67f33261e74712a5eca18d1a9c6fcb7337c · 7934459b9fd1d5a0c46974efd846232feeb156012cb4cc09af954ffb77b1235f · 15f8efc1d13801e9a01b5d924251fab8baecd354e4937884ae1fcc2423d81381 · 19e0fa68cda4ee4240e875a7cfb75371a470bd865f03b89635cf689f62c2d2cd · b3d48e2c6df730957d248871e21d67e7c3f2c9bc0c5e3fbc80529d00d2ebc937 · 099bb24bb2b4f4e5222e6337a9401654a41b290d425f536117940381d2012a55 · attacks/wave-20/ACTIVE_ERRATA.md#L1540
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r31/R31Installed76Apply.lean#L1-L69 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261220 · previous E1522 report 795e49a39b74af7d16b1cff5366e723a40a0b1a94722eec9c93d117969558a53 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply · 5cb74b64eda58018eba071cdcbbcbdeaeaaf91b43503f8d1cc8ea4313ed771bd · 02b1c2acf693bb9a9d5006927d36b67f33261e74712a5eca18d1a9c6fcb7337c · 7934459b9fd1d5a0c46974efd846232feeb156012cb4cc09af954ffb77b1235f · 15f8efc1d13801e9a01b5d924251fab8baecd354e4937884ae1fcc2423d81381 · 19e0fa68cda4ee4240e875a7cfb75371a470bd865f03b89635cf689f62c2d2cd · b3d48e2c6df730957d248871e21d67e7c3f2c9bc0c5e3fbc80529d00d2ebc937 · 099bb24bb2b4f4e5222e6337a9401654a41b290d425f536117940381d2012a55 · E1695 · replay source SHA-256 099bb24bb2b4f4e5222e6337a9401654a41b290d425f536117940381d2012a55 · attacks/wave-20/ACTIVE_ERRATA.md#L1540
 
 #### CLM-W24-T80FIBRE-001 · R27Fibre77 common late fibre and arithmetic providers
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 27
+`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 27
 
 **Hypotheses** — For the providers use the original signed-sector prefix, reached state and one history. The construction chooses a strictly later level avoiding all three critical sets enlarged through the first level.
 
@@ -1900,11 +1906,11 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Pay the uniform degree-one inequality with one exceptional set before choosing either height.
 
-**Provenance / Audit** — `20261220/lean_r27_t77_coord_replay/R27Fibre77Apply.lean @ Tier-2 archive 20261220 · replay source SHA-256 eaf797258d97de1b8d98c52f37152820b8e8b7020e4ad752e9aca17ecfff3aca` · Astra, Carbon · Tier-2 archive 20261220 · previous E1523 report bda0f9798c4ecbc02dd153b22cadf9d8bf1de5e92ae119afbac2870a48eec4e9 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply · d4d05332f4a15a7681e2fd374f67b1262b8cec2ade4d68a39387a6377152d2cb · fec431b5d9c0629ce9865f448b075fc82d795bcfe4ec5fed6a0063c671e4d824 · 44bbb0bacdb3912cf9003b22bb092989c0e3d943f6807b958813f66d2c236ee0 · 45dde724e7cc9f9675934c5949984ae0dcc0e495d0a7988a07b6f63e8b07ea87 · ebe9243153954a00f47e024db7a50cab310d884b401921d11256596cecd5ee97 · 9ca7bd73e36f50dc4c916e76fd81227f461f62d371b5922e92e9499184e5d86f · eaf797258d97de1b8d98c52f37152820b8e8b7020e4ad752e9aca17ecfff3aca · attacks/wave-20/ACTIVE_ERRATA.md#L1533
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r27/R27Fibre77Apply.lean#L1-L92 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261220 · previous E1523 report bda0f9798c4ecbc02dd153b22cadf9d8bf1de5e92ae119afbac2870a48eec4e9 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply · d4d05332f4a15a7681e2fd374f67b1262b8cec2ade4d68a39387a6377152d2cb · fec431b5d9c0629ce9865f448b075fc82d795bcfe4ec5fed6a0063c671e4d824 · 44bbb0bacdb3912cf9003b22bb092989c0e3d943f6807b958813f66d2c236ee0 · 45dde724e7cc9f9675934c5949984ae0dcc0e495d0a7988a07b6f63e8b07ea87 · ebe9243153954a00f47e024db7a50cab310d884b401921d11256596cecd5ee97 · 9ca7bd73e36f50dc4c916e76fd81227f461f62d371b5922e92e9499184e5d86f · eaf797258d97de1b8d98c52f37152820b8e8b7020e4ad752e9aca17ecfff3aca · E1695 · replay source SHA-256 eaf797258d97de1b8d98c52f37152820b8e8b7020e4ad752e9aca17ecfff3aca · attacks/wave-20/ACTIVE_ERRATA.md#L1533
 
 #### CLM-W24-T80JOIN-001 · R27Join77 exact sector equivalence on the original selection
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 27
+`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 27
 
 **Hypotheses** — Keep tails67 and the original sector prefix including PositiveFibre. The trace, arc, level and pencil refer to one fixed choice.
 
@@ -1916,11 +1922,11 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Compare fixed-level evidence with the separate height argument without changing the level.
 
-**Provenance / Audit** — `20261220/lean_r27_t77_coord_replay/R27Join77Apply.lean @ Tier-2 archive 20261220 · replay source SHA-256 4c1faf47cf08e31486a62a56eb9781c43a89dac71b2d8367b172fc52379f09b3` · Astra, Carbon · Tier-2 archive 20261220 · previous E1524 report 69512d036bca87d2b5d924375b228ca13fe7c073aaadb109c07cfceddf40282b · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply · d4d05332f4a15a7681e2fd374f67b1262b8cec2ade4d68a39387a6377152d2cb · fec431b5d9c0629ce9865f448b075fc82d795bcfe4ec5fed6a0063c671e4d824 · 44bbb0bacdb3912cf9003b22bb092989c0e3d943f6807b958813f66d2c236ee0 · 45dde724e7cc9f9675934c5949984ae0dcc0e495d0a7988a07b6f63e8b07ea87 · 75ea6a29c8c830ea1a4a42815ae5fbb4242deb481d1b43c03f8b8d53e6bbc1ec · 78449430dae5c70d46a4d885d7dc1a3141bfa6b5e57c48059901cc59bb8f1697 · 4c1faf47cf08e31486a62a56eb9781c43a89dac71b2d8367b172fc52379f09b3 · attacks/wave-20/ACTIVE_ERRATA.md#L1534
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r27/R27Join77Apply.lean#L1-L35 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261220 · previous E1524 report 69512d036bca87d2b5d924375b228ca13fe7c073aaadb109c07cfceddf40282b · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply · d4d05332f4a15a7681e2fd374f67b1262b8cec2ade4d68a39387a6377152d2cb · fec431b5d9c0629ce9865f448b075fc82d795bcfe4ec5fed6a0063c671e4d824 · 44bbb0bacdb3912cf9003b22bb092989c0e3d943f6807b958813f66d2c236ee0 · 45dde724e7cc9f9675934c5949984ae0dcc0e495d0a7988a07b6f63e8b07ea87 · 75ea6a29c8c830ea1a4a42815ae5fbb4242deb481d1b43c03f8b8d53e6bbc1ec · 78449430dae5c70d46a4d885d7dc1a3141bfa6b5e57c48059901cc59bb8f1697 · 4c1faf47cf08e31486a62a56eb9781c43a89dac71b2d8367b172fc52379f09b3 · E1695 · replay source SHA-256 4c1faf47cf08e31486a62a56eb9781c43a89dac71b2d8367b172fc52379f09b3 · attacks/wave-20/ACTIVE_ERRATA.md#L1534
 
 #### CLM-W24-T80HEIGHT-001 · R27Height77 degree-one height and covers
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 27
+`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 27
 
 **Hypotheses** — For every number field and admissible model and each ε>0 choose one proper closed Z containing the support before both Weil heights. One constant must work for all points and all field presentations of degree at most one off Z.
 
@@ -1932,11 +1938,11 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Prove the degree-one estimate with Z independent of the metric pair.
 
-**Provenance / Audit** — `20261220/lean_r27_t77_coord_replay/R27Height77Apply.lean @ Tier-2 archive 20261220 · replay source SHA-256 153f68a16ca22cba830fd092b5f15f6882175d9d9775fbe4dbebaef57bc59832` · Astra, Carbon · Tier-2 archive 20261220 · previous E1525 report 14a91d68b1ab5aae19770838a3ac1843f918c820aee6e6152df4c5f144764330 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply · d4d05332f4a15a7681e2fd374f67b1262b8cec2ade4d68a39387a6377152d2cb · fec431b5d9c0629ce9865f448b075fc82d795bcfe4ec5fed6a0063c671e4d824 · 44bbb0bacdb3912cf9003b22bb092989c0e3d943f6807b958813f66d2c236ee0 · 45dde724e7cc9f9675934c5949984ae0dcc0e495d0a7988a07b6f63e8b07ea87 · 9c1e9a91c6665336d71e13f4d8c81e54f654f374a4b6179e64588deb5e2443c9 · cfca9974f9eb681ef71c0c6bad03cfee3a4e3e6bca573cd7728713ea2563e0de · 153f68a16ca22cba830fd092b5f15f6882175d9d9775fbe4dbebaef57bc59832 · attacks/wave-20/ACTIVE_ERRATA.md#L1535
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r27/R27Height77Apply.lean#L1-L57 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261220 · previous E1525 report 14a91d68b1ab5aae19770838a3ac1843f918c820aee6e6152df4c5f144764330 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply · d4d05332f4a15a7681e2fd374f67b1262b8cec2ade4d68a39387a6377152d2cb · fec431b5d9c0629ce9865f448b075fc82d795bcfe4ec5fed6a0063c671e4d824 · 44bbb0bacdb3912cf9003b22bb092989c0e3d943f6807b958813f66d2c236ee0 · 45dde724e7cc9f9675934c5949984ae0dcc0e495d0a7988a07b6f63e8b07ea87 · 9c1e9a91c6665336d71e13f4d8c81e54f654f374a4b6179e64588deb5e2443c9 · cfca9974f9eb681ef71c0c6bad03cfee3a4e3e6bca573cd7728713ea2563e0de · 153f68a16ca22cba830fd092b5f15f6882175d9d9775fbe4dbebaef57bc59832 · E1695 · replay source SHA-256 153f68a16ca22cba830fd092b5f15f6882175d9d9775fbe4dbebaef57bc59832 · attacks/wave-20/ACTIVE_ERRATA.md#L1535
 
 #### CLM-W24-T80LOSS-001 · R27Loss77 simultaneous fixed-cut rank loss
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r2 · 27
+`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 27
 
 **Hypotheses** — At the original selection fix the same surface, trace, atlas and squarefree g. Use positive degree and rigidity for the strict criterion.
 
@@ -1948,7 +1954,7 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Test the strict joint gap at a positive power on the given trace.
 
-**Provenance / Audit** — `20261220/lean_r27_t77_coord_replay/R27Loss77Apply.lean @ Tier-2 archive 20261220 · replay source SHA-256 13ce39c860a04c68bb9b4b4aac47f6c70bc67056f7eff65bce872b3a88d4f7f7` · Astra, Carbon · Tier-2 archive 20261220 · previous E1526 report a57d05116d78558564e13df25f25fd9c9148f974cc986f99c8b26741d5e5f4d1 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply · d4d05332f4a15a7681e2fd374f67b1262b8cec2ade4d68a39387a6377152d2cb · fec431b5d9c0629ce9865f448b075fc82d795bcfe4ec5fed6a0063c671e4d824 · 44bbb0bacdb3912cf9003b22bb092989c0e3d943f6807b958813f66d2c236ee0 · 45dde724e7cc9f9675934c5949984ae0dcc0e495d0a7988a07b6f63e8b07ea87 · af4a352db9c455ad6684891336000077ff69b56749e12ff169fe18e3f1d74eb4 · e004815599bcf806b23025a21b3a6482f63907b1d2620bdd6b324fa767feb160 · 13ce39c860a04c68bb9b4b4aac47f6c70bc67056f7eff65bce872b3a88d4f7f7 · attacks/wave-20/ACTIVE_ERRATA.md#L1536
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r27/R27Loss77Apply.lean#L1-L191 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261220 · previous E1526 report a57d05116d78558564e13df25f25fd9c9148f974cc986f99c8b26741d5e5f4d1 · Rule 11 replay pins, stdout, driver, alignment, Freeze, core, Apply · d4d05332f4a15a7681e2fd374f67b1262b8cec2ade4d68a39387a6377152d2cb · fec431b5d9c0629ce9865f448b075fc82d795bcfe4ec5fed6a0063c671e4d824 · 44bbb0bacdb3912cf9003b22bb092989c0e3d943f6807b958813f66d2c236ee0 · 45dde724e7cc9f9675934c5949984ae0dcc0e495d0a7988a07b6f63e8b07ea87 · af4a352db9c455ad6684891336000077ff69b56749e12ff169fe18e3f1d74eb4 · e004815599bcf806b23025a21b3a6482f63907b1d2620bdd6b324fa767feb160 · 13ce39c860a04c68bb9b4b4aac47f6c70bc67056f7eff65bce872b3a88d4f7f7 · E1695 · replay source SHA-256 13ce39c860a04c68bb9b4b4aac47f6c70bc67056f7eff65bce872b3a88d4f7f7 · attacks/wave-20/ACTIVE_ERRATA.md#L1536
 
 #### CLM-W24-T81GRID-001 · R27Grid80 complete bad rows and dense support
 
@@ -1968,7 +1974,7 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 #### CLM-W24-T81QUOTIENT-001 · R09Quotient80 conditional marked transfer
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 09
+`[theorem | kernel_verified | class]` · `verified_kernel` · r4 · 09
 
 **Hypotheses** — Use Classes and Data for one fixed ordinary mark, including normalized restriction, isotropic lifting, correction uniqueness and the common weighted identification where required.
 
@@ -1980,11 +1986,11 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Realize the common arithmetic roster, including inertia and twoLines.
 
-**Provenance / Audit** — `20261220/lean_r09_t80_coord_replay/R09Quotient80Apply.lean @ Tier-2 archive 20261220 · SHA-256 6064c3c8443f61df54f4f5dc3b7efc20ab0e1d9d4a058b285e03353d0062c8e6` · Astra, Carbon · Tier-2 archive 20261220 · Rule 11 · 17 pins, stdout, 3/3 alignment, driver, Freeze, core, Apply, Audit · f3505ab5ee9f03367fb3162e78ff2513df633cdcbc2e4893d794004e75ebd3d2 · 94897f99c1a6fabb37b8e99d0ccb00befd1a482592e575109f00324c18b28790 · 8d2cb0fcefe0a44d3893bd12ddd7ea294c5545d1d2d0c11c404a32a160466244 · efcc4e08d12dcf7f007ca5f1bf966d5762785604dcbd9809e7472bc1a587e1af · 0eddbe1d8cf466ce2418d1ebe43f50c0a3737ebba67c9fa62fd2f62af85894b5 · 872690f24ec3d17dbafb49a5fd4a51739183855c5c713c6eb9d7f0bf9c6e1ea9 · 6064c3c8443f61df54f4f5dc3b7efc20ab0e1d9d4a058b285e03353d0062c8e6 · cc10f5d4fe35f677acd0a046ef0df6abb71c0a08cb91270ede99bcf2ef0071a7 · attacks/wave-20/ACTIVE_ERRATA.md#L1573
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r09/R09Quotient80Apply.lean#L1-L79 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261220 · Rule 11 · 17 pins, stdout, 3/3 alignment, driver, Freeze, core, Apply, Audit · f3505ab5ee9f03367fb3162e78ff2513df633cdcbc2e4893d794004e75ebd3d2 · 94897f99c1a6fabb37b8e99d0ccb00befd1a482592e575109f00324c18b28790 · 8d2cb0fcefe0a44d3893bd12ddd7ea294c5545d1d2d0c11c404a32a160466244 · efcc4e08d12dcf7f007ca5f1bf966d5762785604dcbd9809e7472bc1a587e1af · 0eddbe1d8cf466ce2418d1ebe43f50c0a3737ebba67c9fa62fd2f62af85894b5 · 872690f24ec3d17dbafb49a5fd4a51739183855c5c713c6eb9d7f0bf9c6e1ea9 · 6064c3c8443f61df54f4f5dc3b7efc20ab0e1d9d4a058b285e03353d0062c8e6 · cc10f5d4fe35f677acd0a046ef0df6abb71c0a08cb91270ede99bcf2ef0071a7 · E1695 · replay source SHA-256 6064c3c8443f61df54f4f5dc3b7efc20ab0e1d9d4a058b285e03353d0062c8e6 · attacks/wave-20/ACTIVE_ERRATA.md#L1573
 
 #### CLM-W24-T81SWAP-001 · R09Swap80 affine transfer on a common finite quotient
 
-`[theorem | kernel_verified | class]` · `verified_kernel` · r3 · 09
+`[theorem | kernel_verified | class]` · `verified_kernel` · r4 · 09
 
 **Hypotheses** — Fix Marks and Bridge on the same finite action, cocycles, inertia and fixed real vertices.
 
@@ -1996,7 +2002,7 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 
 **Next Target** — Build one simultaneous realization of the marked input.
 
-**Provenance / Audit** — `20261220/lean_r09_t80_coord_replay/R09Swap80Apply.lean @ Tier-2 archive 20261220 · SHA-256 2d4a6f88ce2483990c7c9208f00e1c37b664df3d36eae330921e085cdcc0c563` · Astra, Carbon · Tier-2 archive 20261220 · Rule 11 · 17 pins, stdout, 3/3 alignment, driver, Freeze, core, Apply, Audit · f3505ab5ee9f03367fb3162e78ff2513df633cdcbc2e4893d794004e75ebd3d2 · 94897f99c1a6fabb37b8e99d0ccb00befd1a482592e575109f00324c18b28790 · 8d2cb0fcefe0a44d3893bd12ddd7ea294c5545d1d2d0c11c404a32a160466244 · 5f7345596fa0829966a6f1c9e54cd6317f3044d0bab0c2ea6f0a81dccd550087 · 6e7be0210f6001cf5b9ed1ab8e2deb9083322e680647ac4b4caed5865da18e58 · 8b9f21d42279f742318e4bf7d92f3c762d710d441f97faaec87a691e272b2028 · 2d4a6f88ce2483990c7c9208f00e1c37b664df3d36eae330921e085cdcc0c563 · 151a8684180219ba62ee9b72c637eeee901db7a2557c7680a545d583582996d2 · attacks/wave-20/ACTIVE_ERRATA.md#L1574
+**Provenance / Audit** — `attacks/wave-24/repro/lean90/r09/R09Swap80Apply.lean#L1-L13 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Tier-2 archive 20261220 · Rule 11 · 17 pins, stdout, 3/3 alignment, driver, Freeze, core, Apply, Audit · f3505ab5ee9f03367fb3162e78ff2513df633cdcbc2e4893d794004e75ebd3d2 · 94897f99c1a6fabb37b8e99d0ccb00befd1a482592e575109f00324c18b28790 · 8d2cb0fcefe0a44d3893bd12ddd7ea294c5545d1d2d0c11c404a32a160466244 · 5f7345596fa0829966a6f1c9e54cd6317f3044d0bab0c2ea6f0a81dccd550087 · 6e7be0210f6001cf5b9ed1ab8e2deb9083322e680647ac4b4caed5865da18e58 · 8b9f21d42279f742318e4bf7d92f3c762d710d441f97faaec87a691e272b2028 · 2d4a6f88ce2483990c7c9208f00e1c37b664df3d36eae330921e085cdcc0c563 · 151a8684180219ba62ee9b72c637eeee901db7a2557c7680a545d583582996d2 · E1695 · replay source SHA-256 2d4a6f88ce2483990c7c9208f00e1c37b664df3d36eae330921e085cdcc0c563 · attacks/wave-20/ACTIVE_ERRATA.md#L1574
 
 #### CLM-W24-T82TRACE-001 · R09Trace80 field norm and local signature law
 
@@ -2269,6 +2275,70 @@ Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FUL
 **Next Target** — Construct a genuine local comparison, retaining β=1 and separating ramified places.
 
 **Provenance / Audit** — `attacks/wave-24/repro/lean90/r09/R09Wild88Apply.lean#L1-L38 @ db65070cd2a5ffbba3bca1644cd23de180f02901` · Astra, Carbon · Rule 11 · Tier-2 archive 20261220 · R09Wild88 · builder · 04c6adf598e3a3a26810e7c795e6fa75c945b4f829dca7c4fb849d4fbc467798 · PINS_7_R09WILD88.tsv · 6c570f93ca59f1077a7d34cf60a54f5db7b84c1c55062ed66cab8f393c0e4ecc · replay · 16c0ea85bcd3b25ef69f6ae5abc774092983b4c896d14568df6bd1ff20378069 · independent specification PASS · bad2b8e7f6ec901acc823da10b51ac55b2dcb63f9a92132a81b8fb6c3104b1a6 · attacks/wave-20/ACTIVE_ERRATA.md#L1682
+
+#### CLM-W24-T91CUBICSIG-001 · R09CubicSig88 fixes the nonempty real pair and isolates the empty case
+
+`[theorem | kernel_verified | class]` · `verified_kernel` · r1 · 09
+
+**Hypotheses** — Number field F with at most three real embeddings, δ≠0 and (δ)𝔇=I². Degree at most three suffices. Use FiniteUnramified twists.
+
+**Statement** — Every negative mask is empty or the same opposite pair. Square-principal adjustment preserves that pair. Live gives Fixed, Works and Adjusted at z=1. EmptyFamily needs Supply δ for simultaneous mixed signs. Three real places and Patterns suffice.
+
+**Open Gap** — No general supply theorem for totally real cubics, class-group realization or uniform bound.
+
+**Scope / Witness** — Over ℚ the family is empty and Supply fails at δ=1. Four places allow disjoint pairs in the finite model.
+
+**Next Target** — Construct a mixed different generator from an integral power basis and feed the same element to every twist.
+
+**Provenance / Audit** — `attacks/wave-24/repro/fields/trace_field/R09CubicSig88Apply.lean#L1-L134 @ a2aa27741a5027cb1dd60435a5c74fe9bc558616` · Astra, Carbon · Rule 11 · Tier-2 archive 20261221 · R09CubicSig88 · builder · ea474c39d98bbe3b61d1313c33405a62e2b169f9c3410800e4669c8d20c6c65e · PINS_27_R09CUBICSIG88.tsv · 2c3eab9355cb4b9a9f6a7ce671526dfac7fd3342636d3199e5ff96960904575e · replay · 2f7d4040e7c954726bef12f756158471f40141a474d0cc4c0a925f116ccac480 · independent specification PASS · f4b542fc2e58a68c424bd1e85682880bf3d3118cdd2d4c89c548ab2efe773b1c · attacks/wave-20/ACTIVE_ERRATA.md#L1699
+
+#### CLM-W24-T91QUARTIC-001 · R09Quartic88 gives balanced signs for a marked quartic and its twists
+
+`[theorem | kernel_verified | class]` · `verified_kernel` · r1 · 09
+
+**Hypotheses** — Degree four, a bijection to all four real embeddings, β≠0 and (β)𝔇=I². The triples p,q have zero sums, Aᵢ²=pᵢqᵢ and eⱼ(β)=cVⱼ(A) with one c>0.
+
+**Statement** — The sum of V is zero and its product is (p₀q₁−p₁q₀)². The marking forces nonzero entries and determinant. β and every βσ for FiniteUnramified σ have two positive and two negative embeddings and signature zero. The norm of σ is square.
+
+**Open Gap** — A common indexing, one positive scale and the actual different identity must be realized together. No isotropy or counting theorem.
+
+**Scope / Witness** — No construction of the marking or ideal square. The real identity alone allows a singular triple.
+
+**Next Target** — Build an arithmetic input with a trace-zero generator, then produce the real marking or recover balance directly.
+
+**Provenance / Audit** — `attacks/wave-24/repro/fields/trace_field/R09Quartic88Apply.lean#L1-L62 @ a2aa27741a5027cb1dd60435a5c74fe9bc558616` · Astra, Carbon · Rule 11 · Tier-2 archive 20261221 · R09Quartic88 · builder · 392beefcdc985717ead98d44d458864f7a2e472f580151254f8768d5543887e2 · PINS_27_R09QUARTIC88.tsv · b7bf9ff205b9c1fd89ae8eb7a51a42c522e33238bd8d41721d64a4084f8c834c · replay · fc74c145f234af0ced0490a5a94b23116329601f23f59ea2d046a4c5e6a50907 · independent specification PASS · 2cc16d78594b868895e385c8f10ef475539c1319fa9b57336851b0e6004a0e66 · attacks/wave-20/ACTIVE_ERRATA.md#L1700
+
+#### CLM-W24-T92LIFT-001 · R09Lift89 tests binary lifts on all two-torsion and counts cyclic kernels
+
+`[theorem | kernel_verified | class]` · `verified_kernel` · r1 · 09
+
+**Hypotheses** — Finite abelian G, X=Hom(G,C₂), b∈X. Finite binary S with linear π:S→G[2] and i:X→S.
+
+**Statement** — A C₄ lift exists iff b kills G[2]. L(s)=b(πs) vanishes on all S for a lift, with converse for onto π. Q=L(i b) is additive on the polar radical and Q=1 obstructs. Lifts form an X-torsor when nonempty. Equal kernels mean shifts by 0 or b. For liftable b≠0 all lifts are onto and 2·#kernels=card(X). The liftable count including zero is card(2G∩G[2]).
+
+**Open Gap** — Abstract additive groups only. No unramified arithmetic realization. Additive Q=0 corresponds to multiplicative +1.
+
+**Scope / Witness** — Q=0 alone fails on C₂ even on the radical. The zero character has no surjective lift.
+
+**Next Target** — Identify the actual torsion quotient and prove surjectivity before applying the converse.
+
+**Provenance / Audit** — `attacks/wave-24/repro/fields/lift89/R09Lift89Apply.lean#L1-L63 @ cb4a3017301619e40127db9361d20e4c2252318c` · Astra, Carbon · Rule 11 · Tier-2 archive 20261221 · R09Lift89 · builder · 8ebf0a30335e6c19621f6022f7afa6993a1177fd4a9904995a13b967812ba174 · PINS_7_R09LIFT89.tsv · 84c2d053bb2cceaa5c4fb207d5bba560fa840f4d95d15c9a192a07e3edd66c33 · replay · 8ed14fe89bc96db35f4d52c869c3fefc9e5b87a70428814ba208e091f73cb069 · independent specification PASS · 831ae4d3aa2f8734981540418fc1d14513e9192b9e7631fe23bdf9b76bd7b2a1 · attacks/wave-20/ACTIVE_ERRATA.md#L1701
+
+#### CLM-W24-T92FIBRES-001 · R09Fibres89 counts marked labels and missing quotient classes
+
+`[theorem | kernel_verified | class]` · `verified_kernel` · r1 · 09
+
+**Hypotheses** — Finite abelian G, X=Hom(G,C₂), h=card(X), d=dim X, linear j:X→G[2]. For each nonzero w require finite labels and a Valid relation with representatives for each label in the polar kernel, with equality exactly modulo ⟨w⟩.
+
+**Statement** — For polar rank s of Rⱼ, labels N and misses M, 4(N+M)=h((h−1)+(2^(d−s)−1)). M=0 iff Complete. Equality in 2N≤h(h−1) holds iff Complete and Rⱼ is symmetric. Rank plus deficit plus four-rank equals d. Positive low forces a radical mark. Shifts into D preserve the price ceiling.
+
+**Open Gap** — No arithmetic Valid relation or completeness supplied. The positive lower price also requires Complete and low>0.
+
+**Scope / Witness** — A deleted label can give M=1. Completeness alone need not give coarse equality.
+
+**Next Target** — Prove existence, polar membership and the two-way coset test for the same arithmetic representatives. Price any misses.
+
+**Provenance / Audit** — `attacks/wave-24/repro/fields/fibres89/R09Fibres89Apply.lean#L1-L122 @ cb4a3017301619e40127db9361d20e4c2252318c` · Astra, Carbon · Rule 11 · Tier-2 archive 20261221 · R09Fibres89 · builder · 028e42ee0ed3e79d2a69e9e7781bb9de3b33107b47a9981e455496db456961ce · PINS_15_R09FIBRES89.tsv · 1d4889312fa091d7e830f519b7228078b442d501c16f41019445c9e016d21f80 · replay · 0c3e197b35be74099f8c6704b334dc77e8edfc5aac8735307e8d34a3719af29e · independent specification PASS · d1c2eeb01848280ff89323fecb2517c7a8c52427bb938a659c67aec128e906e4 · attacks/wave-20/ACTIVE_ERRATA.md#L1702
 
 ### cross-wall · Shared structures
 
@@ -3148,19 +3218,19 @@ $$
 
 **Provenance / Audit** — `20261220/lite_1635z/carbon_lite_1635z_board_delta.md @ Tier-2 archive 20261220 · SHA-256 563419eeecc08ff2634887ef7643b1e6cb30494c9d3a231c7e2ffa85a4a3ec84` · Astra, Carbon · Tier-2 archive 20261220 · T87LITE · 563419eeecc08ff2634887ef7643b1e6cb30494c9d3a231c7e2ffa85a4a3ec84 · 2a0d4e65f97ad8c1d4ffa1040b2c1c7c3cc6e060dbd1f7c76846eb49ae058c60 · attacks/wave-20/ACTIVE_ERRATA.md#L1638
 
-#### CLM-W24-T87CUSTODY-001 · Zone-1 source custody for 29 accepted components
+#### CLM-W24-T87CUSTODY-001 · Zone-1 source custody for 29 accepted components at E1639
 
-`[implication | unchecked | finite_test]` · `qualified` · r1 · 09, 27, 31
+`[implication | unchecked | finite_test]` · `qualified` · r2 · 09, 27, 31
 
 **Hypotheses** — Count accepted components with date-prefixed proof paths at private 61a82604.
 
-**Statement** — [unchecked] 29 verified_kernel Apply sources rely on restricted replay directories. The earlier cut had 86 date paths across all statuses. The current count is 83.
+**Statement** — [unchecked] E1639 counted 29 verified_kernel Apply sources in restricted storage. After Trace80, E1695 binds the remaining 28 to Zone-1 spans in eight batches.
 
-**Open Gap** — Scope the full source closure, preserve protected statements and check rights before sanitized private landing. No publication or transfer authorized.
+**Open Gap** — The seven historical Row 27 closures still need the external Statements interface. No admission of Main.
 
 **Scope / Witness** — Acceptance and source availability are separate. A loose Apply file omits its required imports.
 
-**Next Target** — Compare paths, bytes and imports and replay a sanitized candidate in isolation.
+**Next Target** — Restore the final blank line of Lattice74Apply for replay. Verify stored spans separately.
 
 **Provenance / Audit** — `20261220/lite_1635z/carbon_lite_1635z_board_delta.md @ Tier-2 archive 20261220 · SHA-256 563419eeecc08ff2634887ef7643b1e6cb30494c9d3a231c7e2ffa85a4a3ec84` · Carbon · Tier-2 archive 20261220 · T87CUSTODY · 563419eeecc08ff2634887ef7643b1e6cb30494c9d3a231c7e2ffa85a4a3ec84 · attacks/wave-20/ACTIVE_ERRATA.md#L1639
 
@@ -3532,6 +3602,22 @@ $$
 
 **Provenance / Audit** — `attacks/wave-24/repro/fields/pro2_inflation_reciprocity.md#L195-L197 @ e5585ab41245bf83daf01543e926ce1c1b7bd682` · Astra, Carbon · Tier-2 archive 20261220 · E1572 · X05, M169 · manuscript, inventory, hostile reading, inventory · 8d3d5913dfb23e5bee1e8c9039b7e0bbf5c97b699fd80cb7e945238abc40162f · fcb49d3d4a5cc38be592cd2a098bf653e730d7e936362f96ccbf49a968a2db95 · 70fe04c1e47065be2e2df98abf9bba4a54b9da40d99cc49032a98130f508327d · 568eaf23c36e7b85a8031cbfa1717f13a75ae1d37dbf8046824fa47b09cb66b7 · #23 VII.7 only · exclude line 209 per E1653 · bfa6f69c33455736501d1154101a3ad50ec3c58e8fe8aa86b23a0f576ee34d4f · 8e27cb19260ddcb9b3c1612064b7bfd0e8e97f2fb89aa2a85d871bddd7fcaf69 · attacks/wave-20/ACTIVE_ERRATA.md#L1672
 
+#### CLM-W24-T89GLOSS-001 · Q alone decides unramified C₄ lifting on the radical
+
+`[counterexample | refuted | instance]` · `refuted` · r2 · 09
+
+**Hypotheses** — Ordinary b ≠ 1 on rad(q_(−1)). Q(b)=Λ(b,b)(b) tests one value.
+
+**Statement** — At D=−20 and −39 both ranks are one and both Q=+1. Cl=C₂ admits no lift and Cl=C₄ admits one. At −20 b=−1 and s=2 detects the obstruction.
+
+**Open Gap** — Qualify only line 209 of the review. The packet III.2, III.4 and V.3 and the trilinear and rank results survive. Zero SI P0.
+
+**Scope / Witness** — A lift exists iff Λ(b,b)(s)=+1 for every s∈S. Q=−1 obstructs. S=V is impossible since dim S−r=r₁+r₂>0.
+
+**Next Target** — Test a basis of S including the missing ideal directions.
+
+**Provenance / Audit** — `attacks/wave-24/repro/fields/pro2_inflation_reciprocity.md#L167-L169 @ e5585ab41245bf83daf01543e926ce1c1b7bd682` · Astra · Tier-2 archive 20261220 · T89GLOSS · d3f875ad0bda6d9d3af7c3f832515027fb7d10d80da8957d9f564a1685c80050 · 8e27cb19260ddcb9b3c1612064b7bfd0e8e97f2fb89aa2a85d871bddd7fcaf69 · bfa6f69c33455736501d1154101a3ad50ec3c58e8fe8aa86b23a0f576ee34d4f · attacks/wave-20/ACTIVE_ERRATA.md#L1653
+
 ### O · Other archive targets
 
 #### CLM-W22-P6-018 · R6d · H1 without its cutoff
@@ -3614,7 +3700,7 @@ completion_record:
   audit_needed: "Compare formulae and scope against pinned proofs and active errata."
   next_attack: "Test the signed Toeplitz upper estimate on the matched packets."
   deliverables_sha256:
-    report: "attacks/wave-20/claims.jsonl 4d5abce9c0dfadf92bdc55d2f6f203051939e0bb534fd8fb3afa1e6ebdcc48ba"
-    verifier: "tools/claims.py 8024813b61df817bbc5eee2ffbde31093027d9db0954f0a5fa62bf777cfd6b30"
-    inbox: "attacks/wave-20/ACTIVE_ERRATA.md 1105a3d441547ec1badf30c40f5d3ad408885c368fc37d7465a27fec7a3a4751"
+    report: "attacks/wave-20/claims.jsonl b6eb767989eb5cb510eb474c283af4477ecf933f545346945bbfd3670f67b2bb"
+    verifier: "tools/claims.py 0b55133a0141202a714fbbcaee6b2175999ea0286b1ed2c095bdaf464836435f"
+    inbox: "attacks/wave-20/ACTIVE_ERRATA.md 722b05f0f150998fe39ac06095a704384afdc353f778b0b4fdbd029b68e218e5"
 ```
