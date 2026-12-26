@@ -17,7 +17,7 @@ The [evidence ledger](STRENGTH_LEDGER.md) lists the external assumptions. A loca
 
 | Recorded evidence or status | Entries | With direct source links |
 | --- | ---: | ---: |
-| Lean kernel check | 90 | 67 |
+| Lean kernel check (7 equivalence, 21 implication, 62 theorem) | 90 | 67 |
 | Three AI families | 114 | 110 |
 | Two AI families | 436 | 329 |
 | Qualified | 600 | 438 |

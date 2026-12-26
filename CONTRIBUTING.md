@@ -13,7 +13,7 @@ A precise question about an unresolved step helps too. If a proof uses a stronge
 ## What to include
 
 - **New ideas.** Describe the first lemma or experiment that could settle whether the approach works. A failed approach can be worth sharing if you can show exactly why it fails.
-- **Computations.** Give the revision, command, versions and result. For a failed run, include the first error and what you expected. See the [worked examples](RESULTS.md).
+- **Computations.** Give the revision, command, versions and result. For a failed run, include the first error and what you expected. See the [worked examples](REPRODUCE.md).
 - **Lean.** Keep the original statement files unchanged. Include the target type, build command and axiom report. The [Lean guide](LEAN.md) explains how to check for dependencies on placeholders.
 - **AI assistance.** Say what the model did and what you checked yourself. Include the relevant calculation or argument. You can leave out the chat transcript. [Try a worked prompt](METHODS.md#try-it-in-a-fresh-chat).
 

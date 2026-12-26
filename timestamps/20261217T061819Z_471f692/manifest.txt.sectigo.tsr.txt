@@ -1,0 +1,19 @@
+Status info:
+Status: Granted.
+Status description: unspecified
+Failure info: unspecified
+
+TST info:
+Version: 1
+Policy OID: 1.3.6.1.4.1.6449.2.1.1
+Hash Algorithm: sha256
+Message data:
+    0000 - 3b 0d b2 42 99 80 8b 76-3b bb e2 72 25 d6 4f e2   ;..B...v;..r%.O.
+    0010 - fc d5 58 c4 f4 e2 9e 25-67 64 d9 25 1d b8 1e 90   ..X....%gd.%....
+Serial number: 0xAF846E0D8AA9931FC862DDE3A8801E36FE553E6C
+Time stamp: Dec 17 06:18:21 2026 GMT
+Accuracy: unspecified
+Ordering: no
+Nonce: 0xF341F9A6B7BB2934
+TSA: DirName:/C=GB/ST=Greater London/O=Sectigo Limited/CN=Sectigo Public Time Stamping Signer R37
+Extensions:

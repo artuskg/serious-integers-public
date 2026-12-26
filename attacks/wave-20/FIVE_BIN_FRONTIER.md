@@ -3718,6 +3718,6 @@ completion_record:
   next_attack: "Test the signed Toeplitz upper estimate on the matched packets."
   deliverables_sha256:
     report: "attacks/wave-20/claims.jsonl 734580f818b3df5b08c13add88e59e5e0167c0c8aa9e6a938c03161d070634b3"
-    verifier: "tools/claims.py b4653dda1cdb657ef36cfd276acc5753705bd0021efa6d873711227eca003930"
-    inbox: "attacks/wave-20/ACTIVE_ERRATA.md 6c9b41e20ede15039b37f7cadbc4044f05ebc990bd75e02f2f191f640ad99073"
+    verifier: "tools/claims.py ed5292ab544d04d7fc3c37283ca3655e26695d375f934d0ddd228218c626a154"
+    inbox: "attacks/wave-20/ACTIVE_ERRATA.md 9004c789225f9ecbe4244bc508b90963ee042bf161654b5cf8909c524bdd6860"
 ```

@@ -47,7 +47,7 @@ Consequently $\log y\le u\log(3C)$. Even the smaller threshold $\log y\ge2u(1+\l
 
 ## One missing relation
 
-The [Fermat septic computation](RESULTS.md#the-fermat-septic) uses 147 lines. Here is a small candidate witness you can check by hand. No intersection matrix is needed for this version.
+The [Fermat septic computation](REPRODUCE.md#the-fermat-septic) uses 147 lines. Here is a small candidate witness you can check by hand. No intersection matrix is needed for this version.
 
 ```text
 Use three 7-by-7 grids of formal basis vectors L(i,a,b), i=0,1,2,

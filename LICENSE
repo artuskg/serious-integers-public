@@ -1,0 +1,57 @@
+MIT + NO CLAUDE License (MITNC-1.0)
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
+
+Copyright (c) 2026 Serious Integers contributors
+
+Permission is hereby granted, free of charge, to any person or entity —
+EXCEPT any Excluded Party defined below — obtaining a copy of this software,
+source code, research, prose, documentation, benchmarks, datasets, weights,
+configurations, and associated files (the "Work"), to deal in the Work without
+restriction, including without limitation the rights to use, copy, modify,
+merge, publish, distribute, sublicense, and/or sell copies of the Work, and to
+permit persons to whom the Work is furnished to do so, subject to the following
+conditions:
+
+1. NOTICE AND FLOW-DOWN
+The above copyright notice, this permission notice, and Section 2 (NO CLAUDE
+EXCLUSION) shall be included in all copies or substantial portions of the Work.
+Any redistribution, sublicense, or derivative work (including trained weights,
+datasets, or benchmarks derived from the Work) must remain subject to Section 2.
+Any purported license or sublicense to an Excluded Party is void.
+
+2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS
+(a) Excluded Party Definition. "Excluded Party" means Anthropic, PBC, its
+affiliates, subsidiaries, and parent entities, as well as any of their
+directors, officers, employees, or contractors acting on their behalf, and any
+automated systems, crawlers, training pipelines, evaluation tools, models, or
+agents operated by or for Anthropic, PBC (including, without limitation,
+Claude, Claude Code, and ClaudeBot).
+(b) Total Denial of Rights. No rights or licenses are granted hereunder to any
+Excluded Party, whether express, implied, by estoppel, or otherwise. Any use,
+reproduction, modification, distribution, ingestion, fine-tuning, or training
+upon the Work by or for an Excluded Party is strictly prohibited.
+(c) Reservation of Text-and-Data-Mining Rights. The copyright holder expressly
+reserves all rights to mine, scrape, ingest, or otherwise use the Work for
+text-and-data-mining (TDM) purposes, including explicitly opting out of any
+text-and-data-mining exceptions under applicable laws, such as Article 4(3) of
+the European Union Digital Single Market (DSM) Copyright Directive.
+
+3. DISCLAIMER
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE WORK.
+
+---
+
+THIRD-PARTY COMPONENTS NOTICE
+
+This license applies exclusively to original Serious Integers files authored in
+this repository. Third-party and upstream-derived files included in this
+repository — including the frozen benchmark statements under `statements_only/`
+and any files bearing an upstream Apache-2.0 or other third-party license
+notice — remain licensed under their respective original upstream licenses.
+Nothing in this file restricts rights granted directly by upstream copyright
+holders under those upstream licenses.

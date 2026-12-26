@@ -1,0 +1,26 @@
+# Serious Integers — Research Archive
+
+> Machine-readable index for the Serious Integers public research archive.
+> License: MIT + NO CLAUDE License (MITNC-1.0) for original files; third-party upstream files retain their original licenses (see LICENSE).
+
+## Core pages
+- [README.md](README.md): Overview, generated gate status, and orientation.
+- [STATUS.md](STATUS.md): Whole-statement status across all 41 frozen Lean statements.
+- [RESULTS.md](RESULTS.md): Generated numbered results ledger (`SI-Rxxxx` / `SI-Pxxxx`).
+- [REPRODUCE.md](REPRODUCE.md): Three worked reproducible examples.
+- [CLAIMS.md](CLAIMS.md): Working claim register linked to exact source spans.
+- [METHODS.md](METHODS.md): Epistemic labels, review methodology, and limits.
+- [VERIFY.md](VERIFY.md): Verification and reproduction guide.
+- [timestamps/README.md](timestamps/README.md): 3-layer cryptographic timestamp bundles.
+- [LICENSE](LICENSE): Licensing terms and third-party notices.
+
+## Machine-readable artifacts
+- [results.jsonl](results.jsonl): Canonical newline-delimited JSON numbered results.
+- [data/results.json](data/results.json): Normalized JSON array with computed evidence labels.
+- [schema/result-v1.schema.json](schema/result-v1.schema.json): JSON Schema for result records.
+- [schema/release-v1.schema.json](schema/release-v1.schema.json): JSON Schema for immutable release manifests.
+- [tools/render_results.py](tools/render_results.py): Deterministic stdlib-only renderer (`--check`).
+- [tools/verify_archive.py](tools/verify_archive.py): Independent stdlib-only integrity verifier (`--self-test`).
+
+## Numbered entries (0)
+- None admitted yet; see CLAIMS.md and REPRODUCE.md.

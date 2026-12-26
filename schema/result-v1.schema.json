@@ -1,0 +1,206 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/artuskg/serious-integers-public/blob/main/schema/result-v1.schema.json",
+  "title": "Research Archive Result Record v1",
+  "description": "Portable contract for one permanently numbered research result (SI-Rxxxx) or declared external premise (SI-Pxxxx). Display fields under 'derived' are computed exclusively by the deterministic renderer and verified against pinned evidence.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "revision",
+    "project",
+    "source_claim",
+    "source_revision",
+    "kind",
+    "scope",
+    "title",
+    "statement",
+    "hypotheses",
+    "exclusions",
+    "statement_sha256",
+    "rows",
+    "provenance",
+    "upstream_pins",
+    "prior_art",
+    "triviality",
+    "requires",
+    "dependency_review",
+    "audits",
+    "lean",
+    "lifecycle",
+    "evidence",
+    "errata",
+    "derived"
+  ],
+  "properties": {
+    "schema_version": { "const": "result-v1" },
+    "id": { "type": "string", "pattern": "^[A-Z]{2,8}-[RP][0-9]{4}$" },
+    "revision": { "type": "integer", "minimum": 1 },
+    "project": { "type": "string", "pattern": "^[A-Z]{2,8}$" },
+    "source_claim": { "type": "string", "pattern": "^CLM-[A-Z0-9]+(?:-[A-Z0-9]+)*-[0-9]+$" },
+    "source_revision": { "type": "integer", "minimum": 1 },
+    "kind": {
+      "type": "string",
+      "enum": ["theorem", "implication", "equivalence", "obstruction", "counterexample", "premise"]
+    },
+    "scope": {
+      "type": "string",
+      "enum": ["universal", "class", "instance", "finite_test"]
+    },
+    "title": { "type": "string", "minLength": 1 },
+    "statement": { "type": "string", "minLength": 1 },
+    "hypotheses": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "exclusions": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "statement_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "rows": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "integer", "minimum": 1, "maximum": 41 }
+    },
+    "provenance": {
+      "type": "string",
+      "enum": ["original", "informed", "external_import", "reproduction"]
+    },
+    "upstream_pins": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["source", "commit"],
+        "properties": {
+          "source": { "type": "string", "minLength": 1 },
+          "commit": { "type": "string", "minLength": 7 },
+          "license": { "type": "string", "minLength": 1 },
+          "note": { "type": "string" }
+        }
+      }
+    },
+    "prior_art": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["state", "date"],
+      "properties": {
+        "state": { "type": "string", "enum": ["passed", "known_literature", "pending", "not_applicable"] },
+        "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "receipt": { "type": "string" },
+        "note": { "type": "string" }
+      }
+    },
+    "triviality": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["state", "date"],
+      "properties": {
+        "state": { "type": "string", "enum": ["passed", "narrower_statement", "pending", "not_applicable"] },
+        "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "receipt": { "type": "string" },
+        "note": { "type": "string" }
+      }
+    },
+    "requires": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "dependency_review": {
+      "type": "string",
+      "enum": ["complete", "partial", "unknown"]
+    },
+    "audits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["role", "family", "outcome", "date", "statement_sha256"],
+        "properties": {
+          "role": { "type": "string", "enum": ["originator", "ai_referee", "spec_alignment", "human_external"] },
+          "family": { "type": "string", "enum": ["Astra", "Fable", "Carbon", "Opus", "Human"] },
+          "outcome": { "type": "string", "enum": ["passed", "qualified", "refuted", "pending"] },
+          "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+          "statement_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "receipt_path": { "type": "string" },
+          "receipt_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+        }
+      }
+    },
+    "lean": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["replay_mode"],
+      "properties": {
+        "replay_mode": { "type": "string", "enum": ["publicly_replayable", "private_receipt", "none"] },
+        "declaration": { "type": "string" },
+        "file": { "type": "string" },
+        "toolchain": { "type": "string" },
+        "axioms": { "type": "array", "items": { "type": "string" } },
+        "receipt_path": { "type": "string" },
+        "receipt_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+      }
+    },
+    "lifecycle": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["state"],
+      "properties": {
+        "state": { "type": "string", "enum": ["active", "superseded", "refuted", "withdrawn"] },
+        "reason": { "type": "string" },
+        "superseded_by": { "type": "string" },
+        "erratum_ref": { "type": "string" }
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["path", "sha256"],
+        "properties": {
+          "path": { "type": "string", "minLength": 1 },
+          "span": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["start", "end"],
+            "properties": {
+              "start": { "type": "integer", "minimum": 1 },
+              "end": { "type": "integer", "minimum": 1 }
+            }
+          },
+          "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "kind": { "type": "string", "enum": ["proof", "script", "receipt", "lean", "erratum"] }
+        }
+      }
+    },
+    "errata": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "derived": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "evidence_label",
+        "review_label",
+        "conditional_on",
+        "audit_state",
+        "closure_credit",
+        "section"
+      ],
+      "properties": {
+        "evidence_label": {
+          "type": "string",
+          "enum": [
+            "Kernel verified · publicly replayable",
+            "Kernel verified · private receipt",
+            "Checked certificate",
+            "Paper argument",
+            "Premise",
+            "Pending"
+          ]
+        },
+        "review_label": { "type": "string", "minLength": 1 },
+        "conditional_on": { "type": "array", "items": { "type": "string" } },
+        "audit_state": { "type": "string", "enum": ["current", "statement_changed_since_audit", "unverified"] },
+        "closure_credit": { "type": "string", "minLength": 1 },
+        "section": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

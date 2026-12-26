@@ -30,7 +30,7 @@ ever enlarge the number field as it takes multiples? Either exhibit
 a gap with a calculation, or identify exactly which steps you verified.
 ```
 
-Now [compare the project’s solution](notes/why-eight.md#why-one-number-field-suffices). A map of elliptic curves can send the origin to a nonzero point. Check what happens after translating by that point’s negative. You can [test the doubling step](RESULTS.md#why-eight) separately.
+Now [compare the project’s solution](notes/why-eight.md#why-one-number-field-suffices). A map of elliptic curves can send the origin to a nonzero point. Check what happens after translating by that point’s negative. You can [test the doubling step](REPRODUCE.md#why-eight) separately.
 
 For a new problem, take one item from [open questions](QUESTIONS.md) or [verification requests](VERIFY.md). Replace the example with the exact definitions and one local goal. Follow a promising answer far enough to check one identity, locate a cited theorem, or pin down a missing assumption. [Send that finding](CONTRIBUTING.md) with a sentence about what you and the model each did.
 
@@ -44,4 +44,4 @@ For a new problem, take one item from [open questions](QUESTIONS.md) or [verific
 | AI review | Some research notes call agreement across model families “Cross-Family Verified”. This records an internal check. Models can share the same mistake. |
 | Independent review | Look for the precise step, revision and reasoning a reviewer checked. Reproducing a script and deriving its result independently are different contributions. |
 
-The [status table](STATUS.md) records the scope of each result and its external inputs. The [research index](wiki/INDEX.md) includes earlier attempts. Check the [errata](attacks/wave-20/ACTIVE_ERRATA.md) before reusing one. A useful example is the [septic calculation](RESULTS.md#the-fermat-septic), where a second computation exposed the difference between rational and integral generation.
+The [status table](STATUS.md) records the scope of each result and its external inputs. The [research index](wiki/INDEX.md) includes earlier attempts. Check the [errata](attacks/wave-20/ACTIVE_ERRATA.md) before reusing one. A useful example is the [septic calculation](REPRODUCE.md#the-fermat-septic), where a second computation exposed the difference between rational and integral generation.

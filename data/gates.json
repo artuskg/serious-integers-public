@@ -1,0 +1,26 @@
+{
+  "anchors": [
+    "ABC",
+    "ARTIN",
+    "AXD",
+    "DED",
+    "ERH",
+    "GEOM"
+  ],
+  "c_anchors": [
+    "ERH"
+  ],
+  "conditional": [
+    22,
+    23
+  ],
+  "d_anchors": [],
+  "d_files": [],
+  "kernel": [
+    20,
+    27
+  ],
+  "paper_only": [
+    31
+  ]
+}

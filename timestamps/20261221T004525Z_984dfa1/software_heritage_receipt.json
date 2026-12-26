@@ -1,0 +1,17 @@
+{
+  "from_webhook": false,
+  "id": 2786815,
+  "loading_task_id": 423064169,
+  "next_run": "2026-12-21T00:45:35.951499Z",
+  "note": "",
+  "origin_url": "https://github.com/artuskg/serious-integers-public",
+  "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2786815/",
+  "save_request_date": "2026-12-21T00:45:36.014662+00:00",
+  "save_request_status": "accepted",
+  "save_task_status": "pending",
+  "snapshot_swhid": null,
+  "visit_date": null,
+  "visit_status": null,
+  "visit_type": "git",
+  "webhook_origin": ""
+}

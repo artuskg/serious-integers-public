@@ -86,4 +86,4 @@ Differentiating the four simple poles once and twice gives degrees eight and twe
 
 ## What the computer checks
 
-The [reproduction instructions](../RESULTS.md#why-eight) cover the polynomial identity, pencil, invariants and doubling calculation. The fixed-field and meromorphic arguments still require the mathematical steps given here. A second [construction over a quadratic field](../attacks/wave-06/webui_audit_w6_05_07_carbon.md?plain=1#L66-L88) uses different coefficients.
+The [reproduction instructions](../REPRODUCE.md#why-eight) cover the polynomial identity, pencil, invariants and doubling calculation. The fixed-field and meromorphic arguments still require the mathematical steps given here. A second [construction over a quadratic field](../attacks/wave-06/webui_audit_w6_05_07_carbon.md?plain=1#L66-L88) uses different coefficients.

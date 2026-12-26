@@ -6,19 +6,21 @@
 
 A reference, a missing hypothesis or a counterexample can change the argument. [Comment on an issue](https://github.com/artuskg/serious-integers-public/issues) or [share a finding](CONTRIBUTING.md). No fork required.
 
-[Results](#results-you-can-check) · [Reproduce the checks](#reproduce-the-checks) · [Paper bounds and open steps](#paper-bounds-and-open-steps) · [Claim index](CLAIMS.md)
+[Results ledger](RESULTS.md) · [Reproduce examples](REPRODUCE.md) · [Paper bounds and open steps](#paper-bounds-and-open-steps) · [Claim index](CLAIMS.md) · [Machine index (`llms.txt`)](llms.txt)
 
 ## What counts as a solution?
 
+<!-- BEGIN:GENERATED_STATUS -->
 [Status by statement](STATUS.md) tracks these totals. Gate C allows only accepted Tier-1 Lean 4.34.1 imports. Gate D allows no external imports.
 
 | Evidence | Canonical anchors | Whole files |
 | --- | --- | --- |
-| **Gate C · kernel** | **1/6** (ERH) | **1/41** (Row 20) |
-| **Gate C · inclusive paper** | **1/6** | **3/41** (Row 20 kernel-closed, Rows 27 and 31 paper-qualified under Tier-1 with open arithmetic, Lean and import obligations) |
+| **Gate C · kernel** | **1/6** (ERH) | **2/41** (Row 20, Row 27) |
+| **Gate C · inclusive paper** | **1/6** | **3/41** (Row 20, Row 27 kernel-compiled; Row 31 paper-qualified under Tier-1 with open arithmetic, Lean and import obligations) |
 | **Gate D** | **0/6** | **0/41** |
 
-**40/41** files still lack whole-file kernel proofs. **38/41** are outside the paper tally. `CONDITIONAL-PREPRINT` deductions on Rows 22, 23 and the $g=1$ case of Row 25 earn **zero** credit.
+**39/41** files still lack whole-file kernel proofs. **38/41** are outside the paper tally. `CONDITIONAL-PREPRINT` deductions (Row 22, Row 23) earn **0** closure credit.
+<!-- END:GENERATED_STATUS -->
 
 **Row 20 · [ExtendedRiemannHypothesis.lean](statements_only/statements_only/ExtendedRiemannHypothesis.lean).** [`direct_erh`](attacks/wave-20/FIVE_BIN_FRONTIER.md?plain=1#L631-L643) proves the exact statement for regularized Dedekind zeta functions using Tier-1 zero location, continuation, boundary nonvanishing and nonzero residue. A proof without these imports remains open.
 
@@ -38,7 +40,7 @@ These quadrics cut out a smooth genus-one curve on $x_0^8+x_2^8=x_1^8+x_3^8$. Mu
 
 After a coordinate change over an algebraic closure, this is one of the 384 exceptional octics in [Sutherland’s `LowGenusFermatCurves` listing](notes/why-eight.md#where-this-curve-fits-in-the-classification). At every prime above 2, $e=v(2)=4v(\lambda)$. The separate `OcticEqualSums` statement requires some $e=1$, so there is no contradiction.
 
-[Follow the proof](notes/why-eight.md) or [check the identities and doubling calculation](RESULTS.md). You can also verify the [1,029 integral nonplanar sextics on the Fermat septic](RESULTS.md#the-fermat-septic) and the [conditional Lean deduction of sharp Szpiro from two abc hypotheses](RESULTS.md#two-abc-hypotheses-imply-sharp-szpiro).
+[Follow the proof](notes/why-eight.md) or [check the identities and doubling calculation](REPRODUCE.md). You can also verify the [1,029 integral nonplanar sextics on the Fermat septic](REPRODUCE.md#the-fermat-septic) and the [conditional Lean deduction of sharp Szpiro from two abc hypotheses](REPRODUCE.md#two-abc-hypotheses-imply-sharp-szpiro).
 
 ### Crossed wires · Rate one without finite attainment
 
@@ -168,4 +170,4 @@ The [excess collision bound](attacks/wave-20/FIVE_BIN_FRONTIER_FULL.md?plain=1#L
 
 ## Find the evidence
 
-[Status by statement](STATUS.md) · [Claim index](CLAIMS.md) · [Original statements](statements_only/statements_only/) · [Research index](wiki/INDEX.md) · [Detailed evidence](STRENGTH_LEDGER.md) · [Corrections](attacks/wave-20/ACTIVE_ERRATA.md)
+[Status by statement](STATUS.md) · [Numbered results](RESULTS.md) · [Reproduce examples](REPRODUCE.md) · [Claim index](CLAIMS.md) · [Original statements](statements_only/statements_only/) · [Research index](wiki/INDEX.md) · [Detailed evidence](STRENGTH_LEDGER.md) · [Corrections](attacks/wave-20/ACTIVE_ERRATA.md) · [License](LICENSE) · [`llms.txt`](llms.txt)

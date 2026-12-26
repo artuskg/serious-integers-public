@@ -1,0 +1,19 @@
+Status info:
+Status: Granted.
+Status description: unspecified
+Failure info: unspecified
+
+TST info:
+Version: 1
+Policy OID: tsa_policy1
+Hash Algorithm: sha256
+Message data:
+    0000 - 72 8b 4d 48 07 2e 3e f0-67 03 df 33 c5 b6 3f cc   r.MH..>.g..3..?.
+    0010 - 54 08 46 5b b1 f1 a4 1d-a8 66 b0 f3 dd 5f 21 80   T.F[.....f..._!.
+Serial number: 0x0B01EA86
+Time stamp: Dec 21 04:38:03.639 2026 GMT
+Accuracy: unspecified seconds, 0x01F4 millis, unspecified micros
+Ordering: no
+Nonce: 0x99086DD1558DB223
+TSA: DirName:/O=Free TSA/OU=TSA/description=This certificate digitally signs documents and time stamp requests made using the freetsa.org online services/CN=www.freetsa.org/emailAddress=busilezas@mailbox.org/L=Wuerzburg/C=DE/ST=Bayern
+Extensions:

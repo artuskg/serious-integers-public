@@ -1,0 +1,57 @@
+{
+  "git_commit_sha1": "6303f1d65af6cb92171928482512ceca886123ee",
+  "git_tree_sha1": "c0226e93711fab0e7de39f57e97a12b45392bb87",
+  "manifest_bytes": 403761,
+  "manifest_file": "manifest.txt",
+  "manifest_sha256": "ef3c114d56e2de258605356fa72b12a0203267fc736cd09dddd0cdba1c0307a8",
+  "opentimestamps": {
+    "calendars_accepted": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "calendars_failed": {},
+    "note": "Pending Bitcoin block confirmation (~1-2h); run `ots upgrade` + `ots verify` to lock offline Bitcoin header proof.",
+    "ots_bytes": 926,
+    "ots_file": "manifest.txt.ots",
+    "ots_sha256": "79573b365423a5a2d631155057b716f0f8585d13597cc10c983840a21f3bb46b",
+    "status": "ok"
+  },
+  "repository_url": "https://github.com/artuskg/serious-integers-public",
+  "rfc3161": {
+    "digicert": {
+      "status": "ok",
+      "timestamp": "Time stamp: Dec 21 10:54:01 2026 GMT",
+      "tsa_status": "Status: Granted.",
+      "tsa_url": "http://timestamp.digicert.com",
+      "tsr_file": "manifest.txt.digicert.tsr",
+      "tsr_sha256": "4de68b454d89fd15f395e3bc9e2f5144f147f3ac0b549791a832548f7215378c"
+    },
+    "freetsa": {
+      "status": "ok",
+      "timestamp": "Time stamp: Dec 21 10:54:04.091 2026 GMT",
+      "tsa_status": "Status: Granted.",
+      "tsa_url": "https://freetsa.org/tsr",
+      "tsr_file": "manifest.txt.freetsa.tsr",
+      "tsr_sha256": "f259ce50727ae6f2d96eb24ff2a46f7e579ab3483235d548f96e7a25d65ebe75"
+    },
+    "sectigo": {
+      "status": "ok",
+      "timestamp": "Time stamp: Dec 21 10:54:03 2026 GMT",
+      "tsa_status": "Status: Granted.",
+      "tsa_url": "http://timestamp.sectigo.com",
+      "tsr_file": "manifest.txt.sectigo.tsr",
+      "tsr_sha256": "2910d82015799b75bb9ca69462d1d01ff22daf9e6f616721aa9d36852c5f5057"
+    }
+  },
+  "software_heritage": {
+    "receipt_file": "software_heritage_receipt.json",
+    "save_request_date": "2026-12-21T10:54:11.224400+00:00",
+    "save_request_id": 2788214,
+    "save_request_status": "accepted",
+    "save_task_status": "pending",
+    "status": "ok"
+  },
+  "stamped_utc": "2026-12-21T10:54:01Z"
+}
