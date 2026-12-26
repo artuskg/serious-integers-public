@@ -1390,7 +1390,7 @@ Each entry shows its recorded status and a separate audit label. A qualified cla
 
 ## Row 27
 
-**[Polynomial Values](statements_only/statements_only/PolynomialValues.lean)** · Paper-qualified under Tier-1
+**[Polynomial Values](statements_only/statements_only/PolynomialValues.lean)** · Lean with imports
 
 - [Row 27 · outstanding pencil and cover suppliers](attacks/lean_direct/DirectArrow_Tier1_PolynomialValues_Row27_v2.lean#L2154-L2166) · Qualified · audit unchecked · [CLM-W24-T51R27-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T51R27-001%22)
 - [Bad levels from a uniform residue count](attacks/lean_direct/DirectArrow_Tier1_PolynomialValues_Row27_v2.lean#L2033-L2045) · Qualified · audit unchecked · [CLM-W24-T52BAD-001](https://github.com/artuskg/serious-integers-public/issues?q=is%3Aissue%20%22CLM-W24-T52BAD-001%22)

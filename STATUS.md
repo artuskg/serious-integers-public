@@ -5,7 +5,7 @@
 
 ## Whole statements
 
-**Gate C** allows the project's Tier-1 external Lean inputs. The kernel-compiled count is **1/6** anchors and **1/41** files. The inclusive paper tally is **3/41** files, including the kernel-compiled results. Rows 27, 31 are paper-qualified under Tier-1 with open arithmetic, Lean and import obligations. **38/41** lie outside this tally. **40/41** lack a whole-file kernel proof.
+**Gate C** allows the project's Tier-1 external Lean inputs. The kernel-compiled count is **1/6** anchors and **2/41** files. The inclusive paper tally is **3/41** files, including the kernel-compiled results. Rows 31 are paper-qualified under Tier-1 with open arithmetic, Lean and import obligations. **38/41** lie outside this tally. **39/41** lack a whole-file kernel proof.
 
 **CONDITIONAL-PREPRINT** results earn **0** closure credit. **Gate D** allows no external imports. It stands at **0/6** anchors and **0/41** files.
 
@@ -61,7 +61,7 @@ Select a statement for the original Lean definition. The last column links to ma
 | 24 | [Height Conjecture](statements_only/statements_only/HeightConjecture.lean) | Open | [1 / 18](CLAIMS.md#row-24) |
 | 25 | [Lang Silverman Conjecture](statements_only/statements_only/LangSilvermanConjecture.lean) | Open | [279 / 349](CLAIMS.md#row-25) |
 | 26 | [Mordell Plane Curves](statements_only/statements_only/MordellPlaneCurves.lean) | Open | [1 / 1](CLAIMS.md#row-26) |
-| 27 | [Polynomial Values](statements_only/statements_only/PolynomialValues.lean) | Paper-qualified under Tier-1 | [64 / 75](CLAIMS.md#row-27) |
+| 27 | [Polynomial Values](statements_only/statements_only/PolynomialValues.lean) | Lean with imports | [64 / 75](CLAIMS.md#row-27) |
 | 28 | [Serre Uniformity Question](statements_only/statements_only/SerreUniformityQuestion.lean) | Open | [58 / 63](CLAIMS.md#row-28) |
 | 29 | [Shafarevich Varieties](statements_only/statements_only/ShafarevichVarieties.lean) | Open | [1 / 1](CLAIMS.md#row-29) |
 | 30 | [Sharp Mordell Conjecture](statements_only/statements_only/SharpMordellConjecture.lean) | Open | [1 / 1](CLAIMS.md#row-30) |

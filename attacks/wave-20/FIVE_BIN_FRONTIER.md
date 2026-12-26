@@ -3,7 +3,7 @@
 
 [Full register](FIVE_BIN_FRONTIER_FULL.md) · [Executive view](FIVE_BIN_FRONTIER.md) · [Claim index](../../CLAIMS.md) · [Strength ledger](../../STRENGTH_LEDGER.md)
 
-- **Gate C** uses only Tier-1 Lean-checked `trusted_imports/`. Kernel-compiled anchors **1/6**, whole files **1/41** (Row 20). The inclusive paper tally is **3/41** including Row 20. Rows 27 and 31 are paper-qualified under Tier-1 with open arithmetic, Lean and import obligations. **38/41** lie outside this tally.
+- **Gate C** uses only Tier-1 Lean-checked `trusted_imports/`. Kernel-compiled anchors **1/6**, whole files **2/41** (Rows 20 and 27). The inclusive paper tally is **3/41** including Rows 20 and 27. Row 31 is paper-qualified under Tier-1 with open arithmetic, Lean and import obligations. **38/41** lie outside this tally.
 - **CONDITIONAL-PREPRINT** earns **0 Gate C credit**. Rows 22 and 23 are on this shelf. Conditional slices of other files do not change whole-file status.
 - **Gate D** allows no external imports. **0/6** anchors and **0/41** files.
 
@@ -11,7 +11,7 @@ Archive SHA-256 `fc095790bfb419eed8ba2c9802dffa07d5c4a53b69b90827090fd90c4ef594a
 
 ## 41-Row Scoreboard
 
-196 executive cards of 1420 active claims. 41/41 rows with claims, 0 without. Kernel closures **1** · additional paper-qualified files **2** · conditional files **2** · other open files **36**.
+196 executive cards of 1420 active claims. 41/41 rows with claims, 0 without. Kernel closures **2** · additional paper-qualified files **1** · conditional files **2** · other open files **36**.
 
 Active rows · [01](FIVE_BIN_FRONTIER_FULL.md#row-01) [02](FIVE_BIN_FRONTIER_FULL.md#row-02) [03](FIVE_BIN_FRONTIER_FULL.md#row-03) [04](FIVE_BIN_FRONTIER_FULL.md#row-04) [05](FIVE_BIN_FRONTIER_FULL.md#row-05) [06](FIVE_BIN_FRONTIER_FULL.md#row-06) [07](FIVE_BIN_FRONTIER_FULL.md#row-07) [08](FIVE_BIN_FRONTIER_FULL.md#row-08) [09](FIVE_BIN_FRONTIER_FULL.md#row-09) [10](FIVE_BIN_FRONTIER_FULL.md#row-10) [11](FIVE_BIN_FRONTIER_FULL.md#row-11) [12](FIVE_BIN_FRONTIER_FULL.md#row-12) [13](FIVE_BIN_FRONTIER_FULL.md#row-13) [14](FIVE_BIN_FRONTIER_FULL.md#row-14) [15](FIVE_BIN_FRONTIER_FULL.md#row-15) [16](FIVE_BIN_FRONTIER_FULL.md#row-16) [17](FIVE_BIN_FRONTIER_FULL.md#row-17) [18](FIVE_BIN_FRONTIER_FULL.md#row-18) [19](FIVE_BIN_FRONTIER_FULL.md#row-19) [20](FIVE_BIN_FRONTIER_FULL.md#row-20) [21](FIVE_BIN_FRONTIER_FULL.md#row-21) [22](FIVE_BIN_FRONTIER_FULL.md#row-22) [23](FIVE_BIN_FRONTIER_FULL.md#row-23) [24](FIVE_BIN_FRONTIER_FULL.md#row-24) [25](FIVE_BIN_FRONTIER_FULL.md#row-25) [26](FIVE_BIN_FRONTIER_FULL.md#row-26) [27](FIVE_BIN_FRONTIER_FULL.md#row-27) [28](FIVE_BIN_FRONTIER_FULL.md#row-28) [29](FIVE_BIN_FRONTIER_FULL.md#row-29) [30](FIVE_BIN_FRONTIER_FULL.md#row-30) [31](FIVE_BIN_FRONTIER_FULL.md#row-31) [32](FIVE_BIN_FRONTIER_FULL.md#row-32) [33](FIVE_BIN_FRONTIER_FULL.md#row-33) [34](FIVE_BIN_FRONTIER_FULL.md#row-34) [35](FIVE_BIN_FRONTIER_FULL.md#row-35) [36](FIVE_BIN_FRONTIER_FULL.md#row-36) [37](FIVE_BIN_FRONTIER_FULL.md#row-37) [38](FIVE_BIN_FRONTIER_FULL.md#row-38) [39](FIVE_BIN_FRONTIER_FULL.md#row-39) [40](FIVE_BIN_FRONTIER_FULL.md#row-40) [41](FIVE_BIN_FRONTIER_FULL.md#row-41)
 
@@ -3707,7 +3707,7 @@ $$
 
 ```yaml
 completion_record:
-  proved: "[implication | kernel_verified | universal] Under Tier-1 imports the full archive statement holds for Row 20. Conditional adapters cover Rows 27 and 31."
+  proved: "[implication | kernel_verified | universal] Under Tier-1 imports the full archive statement holds for Rows 20 and 27. Conditional adapters cover Row 31."
   open_assumptions: "ArithmeticCharts, PhaseTests, PencilArithmetic and CoverArithmetic remain open. Tier-2 inputs carry zero closure credit."
   hunches: "Test global orientation beyond Borel data and ground-field mass sensitive to the marked point."
   refuted: "Full-cube assembly at the charged norm fails from n=20. Universal unramified first-image mass fails over varying fields."
@@ -3718,6 +3718,6 @@ completion_record:
   next_attack: "Test the signed Toeplitz upper estimate on the matched packets."
   deliverables_sha256:
     report: "attacks/wave-20/claims.jsonl 734580f818b3df5b08c13add88e59e5e0167c0c8aa9e6a938c03161d070634b3"
-    verifier: "tools/claims.py 0b55133a0141202a714fbbcaee6b2175999ea0286b1ed2c095bdaf464836435f"
-    inbox: "attacks/wave-20/ACTIVE_ERRATA.md b26cc32971898d37d542ff6dc89cab3cf619892402571abbce9e2547723bbe43"
+    verifier: "tools/claims.py b4653dda1cdb657ef36cfd276acc5753705bd0021efa6d873711227eca003930"
+    inbox: "attacks/wave-20/ACTIVE_ERRATA.md 6c9b41e20ede15039b37f7cadbc4044f05ebc990bd75e02f2f191f640ad99073"
 ```
