@@ -18,20 +18,20 @@ Each manifest identifies a public Git commit, its tree and the SHA-256 digest of
 
 | Bundle | Public Commit | Stamped UTC | Manifest SHA-256 | RFC 3161 (DigiCert / Sectigo / FreeTSA) | OpenTimestamps | Software Heritage |
 |---|---|---|---|---|---|---|
-| [`20261210T222727Z_bcaa2c0`](20261210T222727Z_bcaa2c0/summary.json) | `bcaa2c0` | `2026-12-10T22:27:27Z` | `1eb55295e9bb4d7f...` | `verified` / `n/a` / `error` | `bitcoin_attested` | `archived` |
-| [`20261210T223657Z_b9dd6bd`](20261210T223657Z_b9dd6bd/summary.json) | `b9dd6bd` | `2026-12-10T22:36:57Z` | `aacd316875180e84...` | `verified` / `verified` / `error` | `bitcoin_attested` | `archived` |
-| [`20261211T042824Z_0a0458a`](20261211T042824Z_0a0458a/summary.json) | `0a0458a` | `2026-12-11T04:28:24Z` | `8808b873d948a346...` | `verified` / `verified` / `error` | `bitcoin_attested` | `archived` |
-| [`20261211T080956Z_d5d2a18`](20261211T080956Z_d5d2a18/summary.json) | `d5d2a18` | `2026-12-11T08:09:56Z` | `1e3895c62a9797f1...` | `verified` / `verified` / `error` | `bitcoin_attested` | `archived` |
-| [`20261211T113137Z_f513503`](20261211T113137Z_f513503/summary.json) | `f513503` | `2026-12-11T11:31:37Z` | `3a068638aefff7ef...` | `verified` / `verified` / `error` | `bitcoin_attested` | `archived` |
-| [`20261211T140618Z_b26bd82`](20261211T140618Z_b26bd82/summary.json) | `b26bd82` | `2026-12-11T14:06:18Z` | `9d66b7c739f32a88...` | `verified` / `verified` / `error` | `bitcoin_attested` | `archived` |
-| [`20261211T180456Z_9687d0e`](20261211T180456Z_9687d0e/summary.json) | `9687d0e` | `2026-12-11T18:04:56Z` | `5e50c92483e4e9e0...` | `verified` / `verified` / `error` | `bitcoin_attested` | `archived` |
-| [`20261211T230811Z_1a13809`](20261211T230811Z_1a13809/summary.json) | `1a13809` | `2026-12-11T23:08:11Z` | `3d31c8bc486d3bb0...` | `verified` / `verified` / `error` | `bitcoin_attested` | `archived` |
-| [`20261212T064034Z_9ff74d7`](20261212T064034Z_9ff74d7/summary.json) | `9ff74d7` | `2026-12-12T06:40:34Z` | `66287045f1429711...` | `verified` / `verified` / `error` | `bitcoin_attested` | `archived` |
-| [`20261212T101513Z_42a72cf`](20261212T101513Z_42a72cf/summary.json) | `42a72cf` | `2026-12-12T10:15:13Z` | `2b0b4a14a4aa7eaf...` | `verified` / `verified` / `error` | `bitcoin_attested` | `archived` |
-| [`20261212T182731Z_d9606e8`](20261212T182731Z_d9606e8/summary.json) | `d9606e8` | `2026-12-12T18:27:31Z` | `499b64eecbad5310...` | `verified` / `verified` / `error` | `bitcoin_attested` | `archived` |
-| [`20261212T190133Z_7c5b875`](20261212T190133Z_7c5b875/summary.json) | `7c5b875` | `2026-12-12T19:01:33Z` | `d4c693745929be55...` | `verified` / `verified` / `error` | `bitcoin_attested` | `archived` |
-| [`20261213T025222Z_0c1c2b7`](20261213T025222Z_0c1c2b7/summary.json) | `0c1c2b7` | `2026-12-13T02:52:22Z` | `ad480f7e2187d43d...` | `verified` / `verified` / `error` | `bitcoin_attested` | `archived` |
-| [`20261214T070716Z_b33710a`](20261214T070716Z_b33710a/summary.json) | `b33710a` | `2026-12-14T07:07:16Z` | `9bdfa740e6eed1b8...` | `verified` / `verified` / `error` | `bitcoin_attested` | `archived` |
+| [`20261210T222727Z_bcaa2c0`](20261210T222727Z_bcaa2c0/summary.json) | `bcaa2c0` | `2026-12-10T22:27:27Z` | `1eb55295e9bb4d7f...` | `verified` / `absent` / `absent` | `bitcoin_attested` | `archived` |
+| [`20261210T223657Z_b9dd6bd`](20261210T223657Z_b9dd6bd/summary.json) | `b9dd6bd` | `2026-12-10T22:36:57Z` | `aacd316875180e84...` | `verified` / `verified` / `absent` | `bitcoin_attested` | `archived` |
+| [`20261211T042824Z_0a0458a`](20261211T042824Z_0a0458a/summary.json) | `0a0458a` | `2026-12-11T04:28:24Z` | `8808b873d948a346...` | `verified` / `verified` / `absent` | `bitcoin_attested` | `archived` |
+| [`20261211T080956Z_d5d2a18`](20261211T080956Z_d5d2a18/summary.json) | `d5d2a18` | `2026-12-11T08:09:56Z` | `1e3895c62a9797f1...` | `verified` / `verified` / `absent` | `bitcoin_attested` | `archived` |
+| [`20261211T113137Z_f513503`](20261211T113137Z_f513503/summary.json) | `f513503` | `2026-12-11T11:31:37Z` | `3a068638aefff7ef...` | `verified` / `verified` / `absent` | `bitcoin_attested` | `archived` |
+| [`20261211T140618Z_b26bd82`](20261211T140618Z_b26bd82/summary.json) | `b26bd82` | `2026-12-11T14:06:18Z` | `9d66b7c739f32a88...` | `verified` / `verified` / `absent` | `bitcoin_attested` | `archived` |
+| [`20261211T180456Z_9687d0e`](20261211T180456Z_9687d0e/summary.json) | `9687d0e` | `2026-12-11T18:04:56Z` | `5e50c92483e4e9e0...` | `verified` / `verified` / `absent` | `bitcoin_attested` | `archived` |
+| [`20261211T230811Z_1a13809`](20261211T230811Z_1a13809/summary.json) | `1a13809` | `2026-12-11T23:08:11Z` | `3d31c8bc486d3bb0...` | `verified` / `verified` / `absent` | `bitcoin_attested` | `archived` |
+| [`20261212T064034Z_9ff74d7`](20261212T064034Z_9ff74d7/summary.json) | `9ff74d7` | `2026-12-12T06:40:34Z` | `66287045f1429711...` | `verified` / `verified` / `absent` | `bitcoin_attested` | `archived` |
+| [`20261212T101513Z_42a72cf`](20261212T101513Z_42a72cf/summary.json) | `42a72cf` | `2026-12-12T10:15:13Z` | `2b0b4a14a4aa7eaf...` | `verified` / `verified` / `absent` | `bitcoin_attested` | `archived` |
+| [`20261212T182731Z_d9606e8`](20261212T182731Z_d9606e8/summary.json) | `d9606e8` | `2026-12-12T18:27:31Z` | `499b64eecbad5310...` | `verified` / `verified` / `absent` | `bitcoin_attested` | `archived` |
+| [`20261212T190133Z_7c5b875`](20261212T190133Z_7c5b875/summary.json) | `7c5b875` | `2026-12-12T19:01:33Z` | `d4c693745929be55...` | `verified` / `verified` / `absent` | `bitcoin_attested` | `archived` |
+| [`20261213T025222Z_0c1c2b7`](20261213T025222Z_0c1c2b7/summary.json) | `0c1c2b7` | `2026-12-13T02:52:22Z` | `ad480f7e2187d43d...` | `verified` / `verified` / `absent` | `bitcoin_attested` | `archived` |
+| [`20261214T070716Z_b33710a`](20261214T070716Z_b33710a/summary.json) | `b33710a` | `2026-12-14T07:07:16Z` | `9bdfa740e6eed1b8...` | `verified` / `verified` / `absent` | `bitcoin_attested` | `archived` |
 | [`20261215T004412Z_3d60c78`](20261215T004412Z_3d60c78/summary.json) | `3d60c78` | `2026-12-15T00:44:12Z` | `9e1a34232ca6a47e...` | `verified` / `verified` / `verified` | `bitcoin_attested` | `archived` |
 | [`20261215T043621Z_78b6bb4`](20261215T043621Z_78b6bb4/summary.json) | `78b6bb4` | `2026-12-15T04:36:21Z` | `d8844280cbfe47bd...` | `verified` / `verified` / `verified` | `bitcoin_attested` | `archived` |
 | [`20261217T060458Z_511ee1c`](20261217T060458Z_511ee1c/summary.json) | `511ee1c` | `2026-12-17T06:04:58Z` | `bf42226408de754f...` | `verified` / `verified` / `verified` | `bitcoin_attested` | `archived` |
@@ -54,3 +54,4 @@ Each manifest identifies a public Git commit, its tree and the SHA-256 digest of
 | [`20261221T043800Z_4377c87`](20261221T043800Z_4377c87/summary.json) | `4377c87` | `2026-12-21T04:38:00Z` | `728b4d48072e3ef0...` | `verified` / `verified` / `verified` | `bitcoin_attested` | `archived` |
 | [`20261221T105401Z_6303f1d`](20261221T105401Z_6303f1d/summary.json) | `6303f1d` | `2026-12-21T10:54:01Z` | `ef3c114d56e2de25...` | `verified` / `verified` / `verified` | `bitcoin_attested` | `archived` |
 | [`20261226T102514Z_0f01572`](20261226T102514Z_0f01572/summary.json) | `0f01572` | `2026-12-26T10:25:14Z` | `76a5d86356eea169...` | `verified` / `verified` / `verified` | `calendar_pending` | `accepted` |
+| [`20261226T114326Z_006c398`](20261226T114326Z_006c398/summary.json) | `006c398` | `2026-12-26T11:43:26Z` | `02ee99ebca66cf13...` | `verified` / `verify_failed` / `verified` | `calendar_pending` | `accepted` |

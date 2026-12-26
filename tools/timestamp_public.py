@@ -23,6 +23,7 @@ import datetime as dt
 import hashlib
 import json
 import os
+import re
 import shutil
 import ssl
 import subprocess
@@ -92,6 +93,20 @@ def find_system_ca_file() -> Path:
     raise RuntimeError("No system CA bundle found for openssl ts -verify")
 
 
+_LOCAL_PATH_RE = re.compile(r"(?<![\w:/])/(?:[A-Za-z0-9._-]+/)+[A-Za-z0-9._@+-]+")
+
+
+def _sanitize_error_text(text: str, max_lines: int = 3) -> str:
+    """Strip OpenSSL config banners and local absolute filesystem paths from persisted errors."""
+    lines = []
+    for raw in text.splitlines():
+        ln = raw.strip()
+        if not ln or ln.startswith("Using configuration from "):
+            continue
+        lines.append(_LOCAL_PATH_RE.sub("<path>", ln))
+    return " | ".join(lines[:max_lines]) if lines else "error"
+
+
 def resolve_tsa_ca_file(tsa_name: str, base_dir: Path, ca_file: Path | None = None) -> Path:
     if tsa_name == "freetsa":
         for candidate in (base_dir / FREETSA_CA_REL, DEFAULT_OUT_DIR / FREETSA_CA_REL):
@@ -99,7 +114,7 @@ def resolve_tsa_ca_file(tsa_name: str, base_dir: Path, ca_file: Path | None = No
                 digest = hashlib.sha256(candidate.read_bytes()).hexdigest()
                 if digest != FREETSA_CA_SHA256:
                     raise RuntimeError(
-                        f"Pinned FreeTSA root CA digest mismatch at {candidate}: "
+                        f"Pinned FreeTSA root CA digest mismatch ({FREETSA_CA_REL}): "
                         f"got {digest}, expected {FREETSA_CA_SHA256}"
                     )
                 return candidate
@@ -124,7 +139,7 @@ def verify_rfc3161_file(
             "verified": False,
             "status": "ca_error",
             "tsr_file": tsr_path.name,
-            "error": str(exc),
+            "error": _sanitize_error_text(str(exc)),
         }
 
     proc = subprocess.run(
@@ -165,8 +180,8 @@ def verify_rfc3161_file(
         "ca_file": str(resolved_ca.name),
     }
     if not verified:
-        err = (proc.stderr or proc.stdout).strip().splitlines()
-        res["error"] = " | ".join(err[:3]) if err else f"rc={proc.returncode}"
+        cleaned = _sanitize_error_text(proc.stderr or proc.stdout)
+        res["error"] = cleaned if cleaned != "error" else f"rc={proc.returncode}"
     return res
 
 
@@ -252,7 +267,7 @@ def stamp_rfc3161(
                 "verified": False,
                 "status": "error",
                 "tsa_url": url,
-                "error": str(exc),
+                "error": _sanitize_error_text(str(exc)),
             }
     return results
 
