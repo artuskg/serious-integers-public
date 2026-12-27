@@ -12,14 +12,23 @@ This section is the live scientific scorecard for Serious Integers following the
   - **Gate C · kernel-compiled:** `1/6` anchors (`ANCHOR-ERH`) and `2/41` whole files (Row 20 `ExtendedRiemannHypothesis.lean` `CLM-W2-001`; Row 27 `PolynomialValues.lean` `CLM-W24-R27GATEC-001`, `E1707`).
   - **Gate C · inclusive paper:** `3/41` (Rows 20 & 27 kernel-closed; Row 31 `SkolemPositivity.lean` paper-qualified).
   - **Gate D · strict unconditional (zero external imports):** `0/6` anchors, `0/41` whole files.
-- **Post-Reset Gate C Record (as of `2026-12-27T05:10Z`, `E2044`): Post-Reset Gate C `5/41`, Gate D `0/41`; the frozen pre-reset record (`Rows 20, 27`) is kept separate and unchanged.**
-  - Closed under operator rulings `1A` (`Row 02`) and `C1` Batch 1 (`Rows 16, 26, 18, 09`) (`E2020`, `$0` cloud spend, `[authoritative_source | alpoge-anon-claude@d4095ece]`, each with hardened local Lean `4.34.1` build, dual live+sealed `leanchecker -v --fresh` Exit `0`, cross-namespace `Lean.Kernel.isDefEq` `true`, negative-control Exit `1`, strictly `{propext, Classical.choice, Quot.sound}`, unchanged `statements_only/` + TAR, and independent blind Carbon Rule-11 spec & harness audit `VERDICT: SURVIVED_HOSTILE_AUDIT | GAP LABELS: NONE`, `PASS_ALLOWLIST_ONLY`):
-    - **Row 02** `AbcInequalityRationals` (`GateC.S02`, `E2028`–`E2029`: `2,764/2,764` `0400`, blind Carbon `129/129`).
-    - **Row 16** `EffectiveRoth` (`GateC.S16`, `E2035` & `E2037`: `C1` Batch 1 `3,985/3,985` `0400`, blind Carbon `110/110`).
-    - **Row 26** `MordellPlaneCurves` (`GateC.S26`, `E2035` & `E2038`: blind Carbon `106/106`).
-    - **Row 18** `EffectiveSubspace` (`GateC.S18`, `E2035` & `E2039`: blind Carbon `118/118`, `0` outside reads).
-    - **Row 09** `ClassGroupsAndFields` (`GateC.S09`, `E2035` & `E2040`: blind Carbon `111/111`, `0` outside reads).
-  - **Scientific board sync pointer:** The live scientific cells in §0.1 below remain frozen at the Partner Turn-13 (`E2012`) snapshot pending the scientific chair's next ledger sync; authoritative Turn-14 through Turn-16 rulings (`Bridge #18` signed paper reach map `36/41` w/ `(F+)` / `35/41` w/o, 3-family `(D)` kill receipt, `ONE INPUT` withdrawn, `NO GRAND ATTACK`, and `E2041`/`E2043` audits of `E` queued for Turn 17) stand in *`PLAN.md` §0* *(private archive)* (`E2036`) and [`ACTIVE_ERRATA.md`](attacks/wave-20/ACTIVE_ERRATA.md) (`E2013`–`E2044`).
+- **Post-Reset Gate C Record (as of `2026-12-27T20:45Z`, `E2106`): Post-Reset Gate C `12/41`, Gate D `0/41`; the frozen pre-reset record (`Rows 20, 27`) is kept separate and unchanged.**
+  - Closed under operator rulings `1A` (`Row 02`), `C1` Batch 1 (`Rows 16, 26, 18, 09`), and `Order #4` `C1` Batch 2 (`Rows 15, 23, 32, 31, 19, 13, 24`) (`E2020`, `$0` cloud spend, `[authoritative_source | alpoge-anon-claude@d4095ece]`, each with hardened local Lean `4.34.1` build, dual live+sealed `leanchecker -v --fresh` Exit `0`, negative-control Exit `1`, strictly `{propext, Classical.choice, Quot.sound}`, unchanged `statements_only/` + TAR `fc095790bfb4`, and independent disjoint-family blind Rule-11 spec & harness audit):
+    - **Direct raw-`isDefEq` route (`10` rows):**
+      - **Row 02** `AbcInequalityRationals` (`GateC.S02`, `E2028`–`E2029`: `2,764/2,764` `0400`, blind Carbon `129/129`).
+      - **Row 16** `EffectiveRoth` (`GateC.S16`, `E2035` & `E2037`: `C1` Batch 1 `3,985/3,985` `0400`, blind Carbon `110/110`).
+      - **Row 26** `MordellPlaneCurves` (`GateC.S26`, `E2035` & `E2038`: blind Carbon `106/106`).
+      - **Row 18** `EffectiveSubspace` (`GateC.S18`, `E2035` & `E2039`: blind Carbon `118/118`, `0` outside reads).
+      - **Row 09** `ClassGroupsAndFields` (`GateC.S09`, `E2035` & `E2040`: blind Carbon `111/111`, `0` outside reads).
+      - **Row 15** `EffectiveRidout` (`GateC.S15`, `E2105`–`E2106`: `Order #4` `9,164/9,164` `9a0150885078`, blind Fable `GATE_C_SPEC_ALIGNED` `03d4dfcd976f` / `280a79248db6`).
+      - **Row 23** `FueterPolyaExplicit` (`GateC.S23`, `E2105`–`E2106`: `Order #4` direct, blind Fable `GATE_C_SPEC_ALIGNED` `280a79248db6`).
+      - **Row 32** `SkolemProblem` (`GateC.S32`, `E2105`–`E2106`: `Order #4` direct 7-tuple, alpha-equivalent `SkolemZeroSet`, blind Fable `GATE_C_SPEC_ALIGNED` `280a79248db6`).
+      - **Row 31** `SkolemPositivity` (`GateC.S31`, `E2105`–`E2106`: `Order #4` direct 10-tuple, blind Fable `GATE_C_SPEC_ALIGNED` `280a79248db6`).
+      - **Row 19** `ErdosSzemeredi` (`GateC.S19`, `E2105`–`E2106`: `Order #4` direct pair, blind Fable `GATE_C_SPEC_ALIGNED` `280a79248db6`).
+    - **Rebound nominal-wrapper route (`2` rows, annotated per Rule 9; frozen `Statement` constant kernel-checked, `EngineS13.lean`/`EngineS24.lean` byte-verified against pinned upstream, raw cross-namespace `isDefEq` impossible for freshly declared frozen structures):**
+      - **Row 13** `EffectiveMordell` (`GateC.S13`, `E2105`–`E2106`: `Order #4` rebound upstream wrapper, blind Fable `GATE_C_SPEC_ALIGNED` `280a79248db6`).
+      - **Row 24** `HeightConjecture` (`GateC.S24`, `E2105`–`E2106`: `Order #4` rebound upstream wrapper, kernel-anchored alignment, blind Fable `GATE_C_SPEC_ALIGNED` `280a79248db6`).
+  - **Scientific board sync pointer:** The live scientific cells in §0.1 below remain frozen at the Partner Turn-13 (`E2012`) snapshot pending the scientific chair's next ledger sync; authoritative Turn-14 through Turn-20 rulings (`36/41` signed paper reach under `(U, V, C, C♭)` / `35/41` under `(U, V, C)`, with **`C` charged only at rows `14` and `39`** and Row `03` carried from `C♭`, `NO GRAND ATTACK`, and Turn-20 orders) stand in *`PLAN.md` §0* *(private archive)* (`E2105`) and [`ACTIVE_ERRATA.md`](attacks/wave-20/ACTIVE_ERRATA.md) (`E2013`–`E2106`).
 
 ## 0.1 Live Post-Reset Scorecard (Ungameable 5-Column Board)
 
