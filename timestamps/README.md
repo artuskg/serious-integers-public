@@ -57,3 +57,4 @@ Each manifest identifies a public Git commit, its tree and the SHA-256 digest of
 | [`20261226T114326Z_006c398`](20261226T114326Z_006c398/summary.json) | `006c398` | `2026-12-26T11:43:26Z` | `02ee99ebca66cf13...` | `verified` / `verify_failed` / `verified` | `calendar_pending` | `accepted` |
 | [`20261226T151210Z_8e95913`](20261226T151210Z_8e95913/summary.json) | `8e95913` | `2026-12-26T15:12:10Z` | `73838b919752eaf8...` | `verified` / `verify_failed` / `verified` | `calendar_pending` | `accepted` |
 | [`20261226T155729Z_07ed679`](20261226T155729Z_07ed679/summary.json) | `07ed679` | `2026-12-26T15:57:29Z` | `5e27e28e2039bb03...` | `verified` / `verify_failed` / `verified` | `calendar_pending` | `accepted` |
+| [`20261226T201529Z_fe0b87c`](20261226T201529Z_fe0b87c/summary.json) | `fe0b87c` | `2026-12-26T20:15:29Z` | `f887e65b3cb67242...` | `verified` / `verify_failed` / `verified` | `calendar_pending` | `accepted` |

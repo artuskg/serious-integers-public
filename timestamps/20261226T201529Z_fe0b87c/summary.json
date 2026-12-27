@@ -1,0 +1,64 @@
+{
+  "git_commit_sha1": "fe0b87c7c75c8f08b142f3025e2b0d767f9e0168",
+  "git_tree_sha1": "e09a052ba1d689c5641e94eb5c37f6c7d1d905c5",
+  "manifest_bytes": 445092,
+  "manifest_file": "manifest.txt",
+  "manifest_sha256": "f887e65b3cb672425e148b5201e4a7037857d313ef3010a2dfe5e2a3b90aa1be",
+  "opentimestamps": {
+    "calendars_accepted": [
+      "https://a.pool.opentimestamps.org",
+      "https://b.pool.opentimestamps.org",
+      "https://a.pool.eternitywall.com",
+      "https://ots.btc.catallaxy.com"
+    ],
+    "calendars_failed": {},
+    "note": "Calendar submission only; Bitcoin confirmation takes ~1-2h. Use --verify --upgrade-ots to write an append-only manifest.txt.upgraded.ots.",
+    "ots_bytes": 786,
+    "ots_file": "manifest.txt.ots",
+    "ots_sha256": "b8f6b777947771b4a86c71e6ec6f28777440a76255ae794da0d3fd4c93239896",
+    "status": "calendar_pending"
+  },
+  "repository_url": "https://github.com/artuskg/serious-integers-public",
+  "rfc3161": {
+    "digicert": {
+      "ca_file": "cert.pem",
+      "status": "verified",
+      "timestamp": "Time stamp: Dec 26 20:15:30 2026 GMT",
+      "tsa_status": "Status: Granted.",
+      "tsa_url": "http://timestamp.digicert.com",
+      "tsr_file": "manifest.txt.digicert.tsr",
+      "tsr_sha256": "10a85f798034cf7d6ec30e341b7346d121770c07a4c71d981f3dc879aee5474f",
+      "verified": true
+    },
+    "freetsa": {
+      "ca_file": "freetsa_cacert.crt",
+      "status": "verified",
+      "timestamp": "Time stamp: Dec 26 20:15:32.495 2026 GMT",
+      "tsa_status": "Status: Granted.",
+      "tsa_url": "https://freetsa.org/tsr",
+      "tsr_file": "manifest.txt.freetsa.tsr",
+      "tsr_sha256": "b96fb8dd9137e032cb6b6a9db4116c64591a9f3153745482e0ef0ad92945ed0f",
+      "verified": true
+    },
+    "sectigo": {
+      "ca_file": "cert.pem",
+      "error": "C0593EEF01000000:error:1B000068:ESS routines:find:ess cert id not found:crypto/ess/ess_lib.c:322:",
+      "status": "verify_failed",
+      "timestamp": "Time stamp: Dec 26 20:15:31 2026 GMT",
+      "tsa_status": "Status: Granted.",
+      "tsa_url": "http://timestamp.sectigo.com",
+      "tsr_file": "manifest.txt.sectigo.tsr",
+      "tsr_sha256": "e503637ac5ac04c810a454109f67e1950fd2ae1b73007a772bc4adfd53588864",
+      "verified": false
+    }
+  },
+  "software_heritage": {
+    "receipt_file": "software_heritage_receipt.json",
+    "save_request_date": "2026-12-26T20:15:38.990265+00:00",
+    "save_request_id": 2812950,
+    "save_request_status": "accepted",
+    "save_task_status": "pending",
+    "status": "submitted"
+  },
+  "stamped_utc": "2026-12-26T20:15:29Z"
+}
