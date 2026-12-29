@@ -1,6 +1,6 @@
 # Standard Research-Lane Epistemic Output Format & Completion Record (v2)
 
-Every research, discovery, sparring, audit, or Web `6 Pro` deliverable must strictly separate **five epistemic buckets** so load-bearing mathematics is never contaminated by hunches or dead ends, while promising half-proofs and negative results are preserved cleanly for hindsight mining (`tools/build_hindsight_bundle.py`, `.ee/`).
+Separate the five evidence levels below in every major report. A sweep note may use plain text with provenance, scope, status and a falsifier. A dry sweep needs only its watermark.
 
 ---
 
@@ -10,8 +10,8 @@ Use these five distinct sections (or explicit subsection labels within List B / 
 
 1. **`LOAD-BEARING PROVED` (`PROVED-FULL | EXACT-COMPUTED | LEAN-CERTIFIED`):**
    - Exact theorem statement, exact quantifiers and hypotheses, exact proof/certificate/script binding, explicit `exec: false` (proof independent of script) vs `exec: true` (proof depends on finite computation) declaration, and **anti-Goodhart** disclosure of targeted non-vacuity/excluded/boundary tests (NEVER parade raw check or mutation counts as proof strength or set numeric check/mutation targets).
-   - **3-Axis Claim Tagging (recommended on every load-bearing entry):** record `[logical_type | verification_status | validity_scope]`, where:
-     - `logical_type`: `theorem | implication | equivalence | conjecture | counterexample`
+   - **3-Axis Claim Tagging (required on every load-bearing entry):** record `[logical_type | verification_status | validity_scope]`, where:
+     - `logical_type`: `theorem | implication | equivalence | obstruction | conjecture | counterexample`
      - `verification_status`: `unchecked | independent_audit | kernel_verified | refuted`
      - `validity_scope`: `universal | class | instance | finite_test`
    - **Rule:** Strictly proved or certified statements ONLY. A **verified implication** $A \Rightarrow B$ (e.g., `BMY => ABC` tagged `[implication | independent_audit | class]`) **belongs here** as a reliable inference rule — without ever claiming $A$ or $B$ is proved unconditionally. By contrast, an incomplete proof with an unproved intermediate step or missing lemma belongs strictly in Bucket 2. ONLY audited items in this bucket may be relied on as premises by downstream lanes.
@@ -23,7 +23,7 @@ Use these five distinct sections (or explicit subsection labels within List B / 
    - **Rule:** Never hide hunches inside prose or delete them; label them explicitly so they are searchable (`--bucket hunch`) without ever masquerading as proved results. **Explicitly write `none` (or `[]`) when no genuine hunch exists (especially on pure audits) — never invent filler intuitions.**
 4. **`FAILED / REFUTED / NEGATIVE REGISTER` (`REFUTED | BARRIER`):**
    - Exact failed claim or attempted mechanism, minimal counterexample or sharp obstruction, and **exact scope** (preventing both re-trying dead ends and over-generalizing refutations).
-   - **Rule:** Every material entry here triggers an immediate 1-row update to `attacks/wave-20/ACTIVE_ERRATA.md`.
+   - Notify the coordinator immediately of a witnessed refutation, strike or material qualification. Give the exact guard and GAP label. Before all seats close, only opaque warnings may enter shared files.
 5. **`DO-NOT-REDO & KILL CRITERIA`:**
    - Settled dead ends / retired constructions (1-line reason each) plus atomic `IF -> THEN` kill criteria governing the next round.
 
@@ -31,7 +31,7 @@ Use these five distinct sections (or explicit subsection labels within List B / 
 
 ## 2. Machine-Readable `completion_record` YAML Block (v2 — Backward-Compatible with 8-Field v1)
 
-End every major deliverable and handback with this 10-field YAML block (`hunches` and `do_not_redo` are required on all Wave 20+/21 deliverables; literal `none` or `[]` is valid whenever empty; legacy 8-field v1 records remain valid):
+End each new major report with all ten fields. Write `none` or `[]` for an empty optional bucket. Historical eight-field records remain readable.
 
 ```yaml
 completion_record:
@@ -44,13 +44,10 @@ completion_record:
   research_leverage: "VERY_HIGH | HIGH | MEDIUM | LOW — <1-line reason>"
   audit_needed: "<specific sections/lemmas requiring independent review, or none>"
   next_attack: "<single highest-leverage follow-up test or pivot>"
-  deliverables_sha256:
-    report: "<path> <sha256>"
-    verifier: "<path> <sha256>"
-    inbox: "<path> <sha256>"
+  deliverables_sha256: {manifest: SHA256SUMS}
 ```
 
-*(Web `6 Pro` runs emit the equivalent `=== CONTINUATION_STATE ===` block with `CLAIM REGISTER` [`PROVED-FULL | EXACT-COMPUTED | CONDITIONAL | SKETCH | NUMERIC | HUNCH/HEURISTIC | REFUTED | UNTOUCHED`], `HUNCHES & HALF-PROOFS`, `NEGATIVE REGISTER`, `DO-NOT-REDO LIST`, `A–E` kill criteria, and `GATE C`.)*
+For open work, hash the final report and scripts in a detached `SHA256SUMS`. Exclude the manifest itself. Never insert a recursive digest or zero-filled self-hash. The same convention applies to any sweep manifest.
 
 ---
 
@@ -75,4 +72,3 @@ A fresh-context, high-reasoning Coach session (rotating across model families, n
 3. Two consecutive stalled sparring rounds on a flagship lane (challenge the overall architecture).
 4. Cross-family mathematical contradiction (isolate the exact disputed lemma).
 5. Completion of a major persistent/BIG run (mine and rank surviving leads).
-6. Periodic 6–8 hour independent strategic zoom-out.
