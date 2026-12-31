@@ -1,0 +1,17 @@
+mode bridge OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.DimFinal P.Framework.TensorValuations.LiouvilleFlats.NonemptyLiouvilleFlatCertificate
+LOCK 723a83795d5021198cf35856bab4cd8bb940fd06cb3edb0ce786f786c14a1815 bridge
+work replay-cf4f34b5
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+replaying Frozen with --fresh
+replaying Proof with --fresh
+'Frozen.Statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.Consumer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.satisfier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.adapter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'frozenCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+NEGATIVE CONTROL OK
+Frozen 723a83795d5021198cf35856bab4cd8bb940fd06cb3edb0ce786f786c14a1815
+Proof 6ce5a0906179c1c9703193354de6d8a4506645c43ede0202be15cc4671528a1a
+REPLAY OK

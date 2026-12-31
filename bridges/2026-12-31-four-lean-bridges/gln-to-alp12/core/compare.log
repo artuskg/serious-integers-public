@@ -1,0 +1,7 @@
+native consumer 51428 constants 1792 modules #[propext, Classical.choice, Quot.sound]
+native application 62270 constants 2133 modules #[propext, Classical.choice, Quot.sound]
+native 5ab5cf92229779b92161ec9889c63d02461d045b48c8c71604d4ece8081c1c4d
+planar consumer 51428 constants 1792 modules #[propext, Classical.choice, Quot.sound]
+planar application 56604 constants 1912 modules #[propext, Classical.choice, Quot.sound]
+planar 4e84a5130691f68c0b9c0a0a037ef717422c2e2cc6623e8a2e5171ece4eeb105
+PASS identical consumer closure and disjoint supplier checks

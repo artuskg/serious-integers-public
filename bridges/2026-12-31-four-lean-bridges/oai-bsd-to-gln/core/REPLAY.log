@@ -1,0 +1,17 @@
+mode bridge OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.DimFinal GaussianModel.Foundations.CostComplexityMeasures.SupportingFunctionalsPrice.Main
+LOCK dbea44d57ccdb4d5c05f40019de1b16ccce80cdfd6078eacaf0d4d7bfe353f80 bridge
+work replay-tfibwzg0
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+replaying Frozen with --fresh
+replaying Proof with --fresh
+'Frozen.Statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.Consumer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.satisfier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.adapter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'frozenCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+NEGATIVE CONTROL OK
+Frozen dbea44d57ccdb4d5c05f40019de1b16ccce80cdfd6078eacaf0d4d7bfe353f80
+Proof ebc3a7b815085f7ef3645ab414d568471f9476d022c8cf88f7f6a812075a0916
+REPLAY OK

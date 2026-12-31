@@ -1,0 +1,249 @@
+Frozen.Statement : Prop
+def Frozen.Statement : Prop :=
+HasFlat (EuclideanSpace ℝ (Fin 2)) ℚ → ArithmeticProofFramework.DyadicCycleLowerBound
+Frozen.Consumer : Prop
+def Frozen.Consumer : Prop :=
+Nonempty ArithmeticProofFramework.LiouvilleFlatCertificate
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.final_hasFlat (n : ℕ) : HasFlat (EuclideanSpace ℝ (Fin n)) ℚ
+Dim.final_hasFlat 2 : HasFlat (EuclideanSpace ℝ (Fin 2)) ℚ
+ArithmeticProofFramework.DyadicCycleLowerBound.nonempty_liouvilleFlatCertificate
+  (h : ArithmeticProofFramework.DyadicCycleLowerBound) : Nonempty ArithmeticProofFramework.LiouvilleFlatCertificate
+Frozen.adapter : Frozen.Statement → Frozen.Consumer
+theorem Frozen.adapter : Frozen.Statement → Frozen.Consumer :=
+fun h => ArithmeticProofFramework.DyadicCycleLowerBound.nonempty_liouvilleFlatCertificate (h (Dim.final_hasFlat 2))
+Frozen.satisfier : Frozen.NontrivialCase Frozen.good ∧ Frozen.Hyp Frozen.good
+Frozen.excluded : ¬Frozen.Hyp Frozen.bad
+Frozen.boundary : ArithmeticProofFramework.HasDyadicCycleApproximation 1 1 (1 / 2) (1 / 4)
+Frozen.flatSatisfier : Frozen.goodFlat.Modular ∧ Frozen.goodFlat.dist = dist
+Frozen.scalarSupply : (Ten.scalar 2).Supplies 1
+Frozen.reversedPrice : Frozen.badFlat.toFun (Ten.scalar 2) < Frozen.badFlat.toFun 1
+Frozen.flatExcluded : ¬∀ {x t : Ten Frozen.Plane ℚ}, x.Supplies t → Frozen.badFlat.toFun t ≤ Frozen.badFlat.toFun x
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.HasFlat : (P K : Type) → [Dist P] → [Field K] → Prop :=
+fun P K [Dist P] [Field K] => ∃ F, F.Modular ∧ F.dist = dist
+structure OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF (P K : Type) [Field K] : Type 1
+number of parameters: 3
+fields:
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.toFun : Ten P K → WithBot ℝ
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.logVal : LogVal K
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.ne_bot_iff : ∀ (t : Ten P K), self.toFun t ≠ ⊥ ↔ t.NZ
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.scalar : ∀ (x : K), self.toFun (Ten.scalar x) = self.logVal.toFun x
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.mul : ∀ (t u : Ten P K),
+      self.toFun (t * u) = self.toFun t + self.toFun u
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.act_le : ∀ {b c : Box P} (k : Ker b c K),
+      (∀ (i : b.I) (j : c.I), self.logVal.toFun (k.val i j) ≤ 0) →
+        ∀ (u : b.I → K), self.toFun (c.tensor (k.act u)) ≤ self.toFun (b.tensor u)
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.add_bound : ∀ (s : Finset P),
+      ∃ C,
+        ∀ (b : Box P),
+          b.On s →
+            ∀ (u v : b.I → K),
+              self.toFun (b.tensor (u + v)) ≤ max (self.toFun (b.tensor u)) (self.toFun (b.tensor v)) + ↑C
+constructor:
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.mk {P K : Type} [Field K] (toFun : Ten P K → WithBot ℝ)
+    (logVal : LogVal K) (ne_bot_iff : ∀ (t : Ten P K), toFun t ≠ ⊥ ↔ t.NZ)
+    (scalar : ∀ (x : K), toFun (Ten.scalar x) = logVal.toFun x)
+    (mul : ∀ (t u : Ten P K), toFun (t * u) = toFun t + toFun u)
+    (act_le :
+      ∀ {b c : Box P} (k : Ker b c K),
+        (∀ (i : b.I) (j : c.I), logVal.toFun (k.val i j) ≤ 0) →
+          ∀ (u : b.I → K), toFun (c.tensor (k.act u)) ≤ toFun (b.tensor u))
+    (add_bound :
+      ∀ (s : Finset P),
+        ∃ C,
+          ∀ (b : Box P),
+            b.On s → ∀ (u v : b.I → K), toFun (b.tensor (u + v)) ≤ max (toFun (b.tensor u)) (toFun (b.tensor v)) + ↑C) :
+    TF P K
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.mk {P K : Type} [Field K] (toFun : Ten P K → WithBot ℝ)
+  (logVal : LogVal K) (ne_bot_iff : ∀ (t : Ten P K), toFun t ≠ ⊥ ↔ t.NZ)
+  (scalar : ∀ (x : K), toFun (Ten.scalar x) = logVal.toFun x)
+  (mul : ∀ (t u : Ten P K), toFun (t * u) = toFun t + toFun u)
+  (act_le :
+    ∀ {b c : Box P} (k : Ker b c K),
+      (∀ (i : b.I) (j : c.I), logVal.toFun (k.val i j) ≤ 0) →
+        ∀ (u : b.I → K), toFun (c.tensor (k.act u)) ≤ toFun (b.tensor u))
+  (add_bound :
+    ∀ (s : Finset P),
+      ∃ C,
+        ∀ (b : Box P),
+          b.On s → ∀ (u v : b.I → K), toFun (b.tensor (u + v)) ≤ max (toFun (b.tensor u)) (toFun (b.tensor v)) + ↑C) :
+  TF P K
+structure OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Modular {P K : Type} [Field K] (F : TF P K) : Prop
+number of parameters: 4
+fields:
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Modular.triv : F.Triv
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Modular.mono : ∀ {x t : Ten P K},
+      x.Supplies t → F.toFun t ≤ F.toFun x
+constructor:
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Modular.mk {P K : Type} [Field K] {F : TF P K} (triv : F.Triv)
+    (mono : ∀ {x t : Ten P K}, x.Supplies t → F.toFun t ≤ F.toFun x) : F.Modular
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Modular.mk {P K : Type} [Field K] {F : TF P K} (triv : F.Triv)
+  (mono : ∀ {x t : Ten P K}, x.Supplies t → F.toFun t ≤ F.toFun x) : F.Modular
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Modular.mono {P K : Type} [Field K] {F : TF P K} (self : F.Modular)
+  {x t : Ten P K} : x.Supplies t → F.toFun t ≤ F.toFun x
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Triv : {P K : Type} → [inst : Field K] → TF P K → Prop :=
+fun {P K} [Field K] F => F.logVal = LogVal.trivial K
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.dist : {P K : Type} → [inst : Field K] → TF P K → P → P → ℝ :=
+fun {P K} [Field K] F p q => F.real (Ten.wire K p q Bool) / Real.log 2
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ten.Supplies : {P K : Type} → [Field K] → Ten P K → Ten P K → Prop :=
+fun {P K} [Field K] x t =>
+  (t.NZ → x.NZ) ∧
+    ∀ (c : ℝ),
+      1 < c → ∀ (e : ℝ), 0 < e → ∀ᶠ (N : ℕ) in Filter.atTop, ∀ n ≤ N, Lift.Approx (x ^ n) (t ^ n) (c ^ N) (e ^ N)
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Approx : {P K : Type} →
+  [Field K] → Ten P K → Ten P K → ℝ → ℝ → Prop :=
+fun {P K} [Field K] x t D r => ∀ (s : K), Lift.Combo (Lift.Term x t.toBox) D r (s • t.val)
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Term : {P K : Type} →
+  [Field K] → Ten P K → (b : Box P) → (b.I → K) → Prop :=
+fun {P K} [Field K] x b u => ∃ k s, k.Digital ∧ u = s • k.act x.val
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Combo : {K : Type} →
+  [Field K] → {I : Type} → ((I → K) → Prop) → ℝ → ℝ → (I → K) → Prop :=
+fun {K} [Field K] {I} S D r u => ∃ J x f, ↑(Fintype.card J) ≤ D ∧ (∀ (j : J), S (f j)) ∧ Lift.Torus r (u - ∑ j, f j)
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Torus : {K : Type} →
+  [Field K] → {I : Type} → ℝ → (I → K) → Prop :=
+fun {K} [Field K] {I} r u => ∃ v, Lift.Whole (u - v) ∧ Lift.Small r v
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Small : {K : Type} →
+  [Field K] → {I : Type} → ℝ → (I → K) → Prop :=
+fun {K} [Field K] {I} r u => ∀ (i : I) (σ : K →+* ℂ), ‖σ (u i)‖ ≤ r
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Whole : {K : Type} → [Field K] → {I : Type} → (I → K) → Prop :=
+fun {K} [Field K] {I} u => ∀ (i : I), IsIntegral ℤ (u i)
+@[reducible] def Frozen.Plane : Type :=
+EuclideanSpace ℝ (Fin 2)
+def Frozen.goodFlat : TF Frozen.Plane ℚ :=
+Classical.choose Frozen.goodFlat._proof_1
+def Frozen.twoLog : LogVal ℚ :=
+{ toFun := fun x => if x = 0 then ⊥ else ↑(-↑(padicValRat 2 x)), map_zero := Frozen.twoLog._proof_1,
+  map_one := Frozen.twoLog._proof_2, map_mul := Frozen.twoLog._proof_3, map_add_le_max := Frozen.twoLog._proof_4 }
+def Frozen.peak : Ten Frozen.Plane ℚ → WithBot ℝ :=
+fun t => (full t.I).sup fun i => Frozen.twoLog.toFun (t.val i)
+def Frozen.badFlat : TF Frozen.Plane ℚ :=
+{ toFun := Frozen.peak, logVal := Frozen.twoLog, ne_bot_iff := Frozen.badFlat._proof_1,
+  scalar := Frozen.badFlat._proof_2, mul := Frozen.peak_mul, act_le := @Frozen.badFlat._proof_3,
+  add_bound := Frozen.badFlat._proof_4 }
+def ArithmeticProofFramework.DyadicCycleLowerBound : Prop :=
+∃ δ C,
+  0 < δ ∧
+    ∃ᶠ (N : ℕ) in Filter.atTop,
+      ∀ (J : ℕ),
+        ↑J ≤ 2 ^ (δ * ↑N) →
+          ¬ArithmeticProofFramework.HasDyadicCycleApproximation N J (1 / 2 ^ (C * N)) (1 / 2 ^ (2 * C * N))
+def ArithmeticProofFramework.HasDyadicCycleApproximation : ℕ → ℕ → ℝ → ℝ → Prop :=
+fun N J θ acc =>
+  ∃ t Z,
+    ∀ (x : Fin 4 → Fin (2 ^ N)),
+      |θ * ↑(ArithmeticProofFramework.oppositePairIndicator N x) - ∑ j, (t j).contract x - ↑(Z x)| ≤ acc
+structure ArithmeticProofFramework.DyadicFourCycleTable (N : ℕ) : Type
+number of parameters: 1
+fields:
+  ArithmeticProofFramework.DyadicFourCycleTable.p : ℕ
+  ArithmeticProofFramework.DyadicFourCycleTable.hp : self.p ≤ N
+  ArithmeticProofFramework.DyadicFourCycleTable.h : ℕ
+  ArithmeticProofFramework.DyadicFourCycleTable.table : Fin 4 →
+      Fin (2 ^ N) → Fin (2 ^ self.p) → Fin (2 ^ (N - self.p)) → SignType
+constructor:
+  ArithmeticProofFramework.DyadicFourCycleTable.mk {N : ℕ} (p : ℕ) (hp : p ≤ N) (h : ℕ)
+    (table : Fin 4 → Fin (2 ^ N) → Fin (2 ^ p) → Fin (2 ^ (N - p)) → SignType) :
+    ArithmeticProofFramework.DyadicFourCycleTable N
+ArithmeticProofFramework.DyadicFourCycleTable.mk {N : ℕ} (p : ℕ) (hp : p ≤ N) (h : ℕ)
+  (table : Fin 4 → Fin (2 ^ N) → Fin (2 ^ p) → Fin (2 ^ (N - p)) → SignType) :
+  ArithmeticProofFramework.DyadicFourCycleTable N
+def ArithmeticProofFramework.DyadicFourCycleTable.contract : {N : ℕ} →
+  ArithmeticProofFramework.DyadicFourCycleTable N → (Fin 4 → Fin (2 ^ N)) → ℝ :=
+fun {N} t x =>
+  (∑ hAbel,
+      ∑ i₂₃,
+        ∑ signType_10,
+          ∑ signType_9,
+            ↑(t.table 0 (x 0) hAbel signType_10) * ↑(t.table 1 (x 1) hAbel signType_9) *
+                ↑(t.table 2 (x 2) i₂₃ signType_9) *
+              ↑(t.table 3 (x 3) i₂₃ signType_10)) /
+    2 ^ t.h
+def ArithmeticProofFramework.oppositePairIndicator : (N : ℕ) → (Fin 4 → Fin (2 ^ N)) → ℤ :=
+fun N x => if x 0 = x 2 ∧ x 1 = x 3 then 1 else 0
+def Frozen.edgeTable : ArithmeticProofFramework.DyadicFourCycleTable 1 :=
+{ p := 0, hp := Frozen.edgeTable._proof_1, h := 4, table := fun a x x_1 x_2 => if a = 0 then -1 else 1 }
+@[reducible] def Frozen.Point : ℕ → Type :=
+fun n => Fin 4 → Fin (2 ^ n)
+def Frozen.good : Frozen.Point 1 → ℤ :=
+ArithmeticProofFramework.oppositePairIndicator 1
+def Frozen.bad : Frozen.Point 1 → ℤ :=
+fun x => 0
+def Frozen.NontrivialCase : (Frozen.Point 1 → ℤ) → Prop :=
+fun Z => (Z fun x => 0) = 1 ∧ Z ![0, 0, 1, 0] = 0 ∧ (Frozen.edgeTable.contract fun x => 0) < 0
+def Frozen.Hyp : (Frozen.Point 1 → ℤ) → Prop :=
+fun Z =>
+  ∀ (x : Fin 4 → Fin (2 ^ 1)),
+    |1 / 2 * ↑(ArithmeticProofFramework.oppositePairIndicator 1 x) - Frozen.edgeTable.contract x - ↑(Z x)| ≤ 1 / 4
+Frozen.edgeValue (x : Frozen.Point 1) : Frozen.edgeTable.contract x = -1 / 4
+Frozen.tight (x : Frozen.Point 1) :
+  |1 / 2 * ↑(ArithmeticProofFramework.oppositePairIndicator 1 x) - Frozen.edgeTable.contract x - ↑(Frozen.good x)| =
+    1 / 4
+structure ArithmeticProofFramework.LiouvilleFlatCertificate : Type 1
+number of parameters: 0
+fields:
+  ArithmeticProofFramework.LiouvilleFlatCertificate.K : Set ArithmeticProofFramework.Flat
+  ArithmeticProofFramework.LiouvilleFlatCertificate.closed : IsClosed self.K
+  ArithmeticProofFramework.LiouvilleFlatCertificate.homogeneous : ∀ G ∈ self.K, G.IsPositivelyHomogeneous
+  ArithmeticProofFramework.LiouvilleFlatCertificate.F : ArithmeticProofFramework.Flat
+  ArithmeticProofFramework.LiouvilleFlatCertificate.mem : self.F ∈ self.K
+  ArithmeticProofFramework.LiouvilleFlatCertificate.minimal : ∀ G ∈ self.K,
+      G.PointwiseLE self.F.toTensorValuation → G = self.F
+  ArithmeticProofFramework.LiouvilleFlatCertificate.liouville : ∀
+      (L : List (ArithmeticProofFramework.LabelledTensor ArithmeticProofFramework.EuclideanPlane)) (δ κ : ℝ),
+      (∀ l ∈ L, ∀ (v : l.V), ‖l.y v‖ ≤ 1) →
+        0 < δ →
+          0 < κ →
+            ∃ C,
+              ∀ (x : ArithmeticProofFramework.LabelledTensor ArithmeticProofFramework.EuclideanPlane) (N v s H : ℝ)
+                (S : Finset ℕ),
+                ArithmeticProofFramework.Integral x.T →
+                  x.T ≠ 0 →
+                    (∀ (u : x.V), ‖x.y u‖ ≤ 1) →
+                      1 ≤ N →
+                        x.SupportBoxLogCardLE N →
+                          (∀ p ∈ S, Nat.Prime p) →
+                            (∀ G ∈ self.K, (∀ l ∈ L, G.val l ≤ self.F.val l + δ) → v ≤ G.val x) →
+                              self.F.HasSAdicApproximations x S s H (C * N) → v - κ * N ≤ max s 0
+constructor:
+  ArithmeticProofFramework.LiouvilleFlatCertificate.mk (K : Set ArithmeticProofFramework.Flat) (closed : IsClosed K)
+    (homogeneous : ∀ G ∈ K, G.IsPositivelyHomogeneous) (F : ArithmeticProofFramework.Flat) (mem : F ∈ K)
+    (minimal : ∀ G ∈ K, G.PointwiseLE F.toTensorValuation → G = F)
+    (liouville :
+      ∀ (L : List (ArithmeticProofFramework.LabelledTensor ArithmeticProofFramework.EuclideanPlane)) (δ κ : ℝ),
+        (∀ l ∈ L, ∀ (v : l.V), ‖l.y v‖ ≤ 1) →
+          0 < δ →
+            0 < κ →
+              ∃ C,
+                ∀ (x : ArithmeticProofFramework.LabelledTensor ArithmeticProofFramework.EuclideanPlane) (N v s H : ℝ)
+                  (S : Finset ℕ),
+                  ArithmeticProofFramework.Integral x.T →
+                    x.T ≠ 0 →
+                      (∀ (u : x.V), ‖x.y u‖ ≤ 1) →
+                        1 ≤ N →
+                          x.SupportBoxLogCardLE N →
+                            (∀ p ∈ S, Nat.Prime p) →
+                              (∀ G ∈ K, (∀ l ∈ L, G.val l ≤ F.val l + δ) → v ≤ G.val x) →
+                                F.HasSAdicApproximations x S s H (C * N) → v - κ * N ≤ max s 0) :
+    ArithmeticProofFramework.LiouvilleFlatCertificate
+ArithmeticProofFramework.LiouvilleFlatCertificate.mk (K : Set ArithmeticProofFramework.Flat) (closed : IsClosed K)
+  (homogeneous : ∀ G ∈ K, G.IsPositivelyHomogeneous) (F : ArithmeticProofFramework.Flat) (mem : F ∈ K)
+  (minimal : ∀ G ∈ K, G.PointwiseLE F.toTensorValuation → G = F)
+  (liouville :
+    ∀ (L : List (ArithmeticProofFramework.LabelledTensor ArithmeticProofFramework.EuclideanPlane)) (δ κ : ℝ),
+      (∀ l ∈ L, ∀ (v : l.V), ‖l.y v‖ ≤ 1) →
+        0 < δ →
+          0 < κ →
+            ∃ C,
+              ∀ (x : ArithmeticProofFramework.LabelledTensor ArithmeticProofFramework.EuclideanPlane) (N v s H : ℝ)
+                (S : Finset ℕ),
+                ArithmeticProofFramework.Integral x.T →
+                  x.T ≠ 0 →
+                    (∀ (u : x.V), ‖x.y u‖ ≤ 1) →
+                      1 ≤ N →
+                        x.SupportBoxLogCardLE N →
+                          (∀ p ∈ S, Nat.Prime p) →
+                            (∀ G ∈ K, (∀ l ∈ L, G.val l ≤ F.val l + δ) → v ≤ G.val x) →
+                              F.HasSAdicApproximations x S s H (C * N) → v - κ * N ≤ max s 0) :
+  ArithmeticProofFramework.LiouvilleFlatCertificate
+'Frozen.flatSatisfier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.flatExcluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.adapter' depends on axioms: [propext, Classical.choice, Quot.sound]

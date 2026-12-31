@@ -1,0 +1,58 @@
+PASS A0 bit identity [x0=x2][x1=x3] = [x0=x3][x1=x2] + eps(x0,x1) eps(x2,x3) on all 16 bit patterns
+PASS A1 N=1: all 2 epsilon tables are SignType-valued with p = |S| <= N
+PASS A2 N=1: sum over the 2^N = 2 tables of the h=0 contraction equals oppositePairIndicator at all 16 points
+PASS A3 N=1 C=1: HasDyadicCycleApproximation 1 2 (1/2^1) (1/2^2) via h=1, Z=0 (max residual 0)
+PASS A4 N=1 C=1: J = 2^N passes the binder guard J <= 2^(delta N) for delta = 1, so the body fails there
+PASS A3 N=1 C=2: HasDyadicCycleApproximation 1 2 (1/2^2) (1/2^4) via h=2, Z=0 (max residual 0)
+PASS A4 N=1 C=2: J = 2^N passes the binder guard J <= 2^(delta N) for delta = 1, so the body fails there
+PASS A3 N=1 C=3: HasDyadicCycleApproximation 1 2 (1/2^3) (1/2^6) via h=3, Z=0 (max residual 0)
+PASS A4 N=1 C=3: J = 2^N passes the binder guard J <= 2^(delta N) for delta = 1, so the body fails there
+PASS A1 N=2: all 4 epsilon tables are SignType-valued with p = |S| <= N
+PASS A2 N=2: sum over the 2^N = 4 tables of the h=0 contraction equals oppositePairIndicator at all 256 points
+PASS A3 N=2 C=1: HasDyadicCycleApproximation 2 4 (1/2^2) (1/2^4) via h=2, Z=0 (max residual 0)
+PASS A4 N=2 C=1: J = 2^N passes the binder guard J <= 2^(delta N) for delta = 1, so the body fails there
+PASS A3 N=2 C=2: HasDyadicCycleApproximation 2 4 (1/2^4) (1/2^8) via h=4, Z=0 (max residual 0)
+PASS A4 N=2 C=2: J = 2^N passes the binder guard J <= 2^(delta N) for delta = 1, so the body fails there
+PASS A3 N=2 C=3: HasDyadicCycleApproximation 2 4 (1/2^6) (1/2^12) via h=6, Z=0 (max residual 0)
+PASS A4 N=2 C=3: J = 2^N passes the binder guard J <= 2^(delta N) for delta = 1, so the body fails there
+PASS A1 N=3: all 8 epsilon tables are SignType-valued with p = |S| <= N
+PASS A2 N=3: sum over the 2^N = 8 tables of the h=0 contraction equals oppositePairIndicator at all 4096 points
+PASS A3 N=3 C=1: HasDyadicCycleApproximation 3 8 (1/2^3) (1/2^6) via h=3, Z=0 (max residual 0)
+PASS A4 N=3 C=1: J = 2^N passes the binder guard J <= 2^(delta N) for delta = 1, so the body fails there
+PASS A3 N=3 C=2: HasDyadicCycleApproximation 3 8 (1/2^6) (1/2^12) via h=6, Z=0 (max residual 0)
+PASS A4 N=3 C=2: J = 2^N passes the binder guard J <= 2^(delta N) for delta = 1, so the body fails there
+PASS A3 N=3 C=3: HasDyadicCycleApproximation 3 8 (1/2^9) (1/2^18) via h=9, Z=0 (max residual 0)
+PASS A4 N=3 C=3: J = 2^N passes the binder guard J <= 2^(delta N) for delta = 1, so the body fails there
+PASS B0 number of realisable 2x2 Gram matrices <u_i, v_j> with u, v in {-1,0,1}^2 :: count=313
+PASS B1 literal contraction == Gram factorisation on 600 random full tables (p = 0 and p = 1)
+INFO N=1 C=1: h scanned 0..8 (analytic cut-off h >= 5), single-table witnesses=1152, min over witnesses of max residual=1/4, carry-free witnesses=80
+INFO N=1 C=2: h scanned 0..8 (analytic cut-off h >= 5), single-table witnesses=0, min over witnesses of max residual=None, carry-free witnesses=0
+INFO N=1 C=3: h scanned 0..9 (analytic cut-off h >= 6), single-table witnesses=0, min over witnesses of max residual=None, carry-free witnesses=0
+INFO N=1 C=4: h scanned 0..10 (analytic cut-off h >= 7), single-table witnesses=0, min over witnesses of max residual=None, carry-free witnesses=0
+PASS B2 N=1 C=1: single-table witnesses exist (the given boundary instance is satisfiable)
+PASS B3 N=1 C=1: EVERY single-table witness is tight: min over witnesses of max residual = 1/4 = acc exactly
+PASS B4 N=1 C=1: carry-free (Z = 0) single-table witnesses also exist (so `excluded` is about edgeTable, not the instance)
+PASS B5 N=1 C=2: NO single-table witness (not HasDyadicCycleApproximation 1 1 (1/2^2) (1/4^2))
+PASS B5 N=1 C=3: NO single-table witness (not HasDyadicCycleApproximation 1 1 (1/2^3) (1/4^3))
+PASS B5 N=1 C=4: NO single-table witness (not HasDyadicCycleApproximation 1 1 (1/2^4) (1/4^4))
+PASS B6 explicit carry-free boundary witness: all-(+1) table (p=0,h=4) has contract = +1/4 and residual 1/4 with Z = 0
+PASS C1 N=1 C=1: J = 0 never suffices (dist(theta, Z) = 1/2 > acc = 1/4 at any point with indicator 1)
+PASS C1 N=1 C=2: J = 0 never suffices (dist(theta, Z) = 1/4 > acc = 1/16 at any point with indicator 1)
+PASS C1 N=1 C=3: J = 0 never suffices (dist(theta, Z) = 1/8 > acc = 1/64 at any point with indicator 1)
+PASS C1 N=1 C=4: J = 0 never suffices (dist(theta, Z) = 1/16 > acc = 1/256 at any point with indicator 1)
+PASS C1 N=2 C=1: J = 0 never suffices (dist(theta, Z) = 1/4 > acc = 1/16 at any point with indicator 1)
+PASS C1 N=2 C=2: J = 0 never suffices (dist(theta, Z) = 1/16 > acc = 1/256 at any point with indicator 1)
+PASS C1 N=2 C=3: J = 0 never suffices (dist(theta, Z) = 1/64 > acc = 1/4096 at any point with indicator 1)
+PASS C1 N=2 C=4: J = 0 never suffices (dist(theta, Z) = 1/256 > acc = 1/65536 at any point with indicator 1)
+PASS C1 N=3 C=1: J = 0 never suffices (dist(theta, Z) = 1/8 > acc = 1/64 at any point with indicator 1)
+PASS C1 N=3 C=2: J = 0 never suffices (dist(theta, Z) = 1/64 > acc = 1/4096 at any point with indicator 1)
+PASS C1 N=3 C=3: J = 0 never suffices (dist(theta, Z) = 1/512 > acc = 1/262144 at any point with indicator 1)
+PASS C1 N=3 C=4: J = 0 never suffices (dist(theta, Z) = 1/4096 > acc = 1/16777216 at any point with indicator 1)
+PASS C2 N=0 C=0: theta = acc = 1 and J = 0, Z = indicator is a witness, so C = 0 can never witness the bound
+PASS C2 N=1 C=0: theta = acc = 1 and J = 0, Z = indicator is a witness, so C = 0 can never witness the bound
+PASS C2 N=2 C=0: theta = acc = 1 and J = 0, Z = indicator is a witness, so C = 0 can never witness the bound
+PASS C3 N=0: the single point has indicator 1 and theta = acc = 1 for every C (N = 0 is never a witness N)
+PASS C4 misreading control: Nat division would give theta = acc = 0 for C*N >= 1 and a trivial J = 0 witness
+PASS C5 real reading: theta = 1/2^(C N) > 0 and acc = theta^2 for C, N in 1..4
+------------------------------------------------------------------------
+check_own_instances.py: 52 checks, 52 passed, 0 failed

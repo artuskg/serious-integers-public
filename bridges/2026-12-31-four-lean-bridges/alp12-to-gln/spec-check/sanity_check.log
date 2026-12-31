@@ -1,0 +1,10 @@
+PASS: packet SHA256SUMS verified for CLAIM.md, Frozen.lean, TYPES.txt
+PASS: Frozen.satisfier verified (all 16 points in Point 1 attain exact error 1/4)
+PASS: Frozen.excluded verified (bad=0 fails at 0000 with error 3/4 > 1/4)
+PASS: Frozen.boundary verified (acc=1/4 is tight; unique Z=good for edgeTable)
+PASS: Custom N=2, C=1 bridge instance verified across all 256 points (IsSquare(2,2,2,2,1,4) == crossing(4); J=4 p=1 h=2 tables achieve 0 <= 1/16 error; constant J=1 ansatz lower-bounded by 1/8 > 1/16)
+PASS: packet SHA256SUMS verified for CLAIM.md, Frozen.lean, TYPES.txt
+PASS: Frozen.satisfier verified (all 16 points in Point 1 attain exact error 1/4)
+PASS: Frozen.excluded verified (bad=0 fails at 0000 with error 3/4 > 1/4)
+PASS: Frozen.boundary verified (acc=1/4 is tight; unique Z=good for edgeTable)
+PASS: Custom N=2, C=1 bridge instance verified across all 256 points (IsSquare(2,2,2,2,1,4) == crossing(4); J=4 p=1 h=2 tables achieve 0 <= 1/16 error; constant J=1 ansatz lower-bounded by 1/8 > 1/16)

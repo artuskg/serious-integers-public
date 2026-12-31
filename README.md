@@ -236,6 +236,7 @@ The packaged driver awaits its first independent end-to-end kernel run. Rows 27 
 - **The statements.** [All 41 Lean files](statements_only/statements_only/), unchanged.
 - **Where things stand.** [Status by statement](STATUS.md) · [Evidence ledger](STRENGTH_LEDGER.md) · [Claim index](CLAIMS.md) · [Numbered results](RESULTS.md), where no entry has a permanent number yet · [Corrections](attacks/wave-20/ACTIVE_ERRATA.md) · [Timestamps of the public commits](timestamps/README.md)
 - **Check something.** [Verification requests](VERIFY.md) · [Lean replay guide](LEAN.md) · [Reproduction bundle](attacks/wave-24/repro/)
+- **Cross-library Lean 4.34.1 bridges.** [Four Lean 4.34.1 bridges (31 Dec 2026)](bridges/2026-12-31-four-lean-bridges/README.md) (`constantterm/gln`, `alpoge-anon-claude`, `openai/math`)
 - **Try something new.** [Open questions](QUESTIONS.md) · [Research index](wiki/INDEX.md), which includes earlier attempts
 - **How we work.** [Methods](METHODS.md) · [Contributing](CONTRIBUTING.md)
 - **Reuse.** [`llms.txt`](llms.txt) for machine readers · [License](LICENSE)

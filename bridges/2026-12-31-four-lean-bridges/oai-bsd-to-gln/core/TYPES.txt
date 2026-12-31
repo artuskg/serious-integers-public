@@ -1,0 +1,321 @@
+Frozen.Statement : Prop
+def Frozen.Statement : Prop :=
+HasFlat (EuclideanSpace ℝ (Fin 2)) ℚ → GaussianFoundations.Seed.Claim
+Frozen.Consumer : Prop
+def Frozen.Consumer : Prop :=
+GaussianFoundations.Cost.SwapArrayLowerBound
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.final_hasFlat (n : ℕ) : HasFlat (EuclideanSpace ℝ (Fin n)) ℚ
+Dim.final_hasFlat 2 : HasFlat (EuclideanSpace ℝ (Fin 2)) ℚ
+GaussianFoundations.Cost.MonotoneAdditiveFunctionalsPrice.swapArrayLowerBound_of_claim
+  (h : GaussianFoundations.Seed.Claim) : GaussianFoundations.Cost.SwapArrayLowerBound
+Frozen.adapter : Frozen.Statement → Frozen.Consumer
+theorem Frozen.adapter : Frozen.Statement → Frozen.Consumer :=
+fun (h : Frozen.Statement) =>
+  GaussianFoundations.Cost.MonotoneAdditiveFunctionalsPrice.swapArrayLowerBound_of_claim (h (Dim.final_hasFlat 2))
+Frozen.satisfier : Frozen.NontrivialCase Frozen.good ∧ Frozen.Hyp Frozen.good
+Frozen.projected :
+  Frozen.bad.Modular ∧ Frozen.bad.dist Frozen.origin Frozen.east = 1 ∧ Frozen.bad.dist Frozen.origin Frozen.north = 0
+Frozen.excluded : ¬Frozen.Hyp Frozen.bad
+Frozen.oneBitSquare : GaussianFoundations.Seed.IsSquare 1 1 1 1 2 2 (GaussianFoundations.Seed.crossing 2)
+Frozen.boundary (C : ℝ) :
+  ∃ (S : Finset ((Fin 4 → Fin (2 ^ 1)) → ℤ)),
+    ↑S.card ≤ 2 ^ (1 * ↑1) ∧
+      (∀ F ∈ S, GaussianFoundations.Seed.IsThin 1 1 F) ∧
+        GaussianFoundations.Seed.ofInt ℚ (GaussianFoundations.Seed.crossing (2 ^ 1)) ∈
+          GaussianFoundations.Seed.nearSpan ℚ (2 ^ (-(C * ↑1))) S
+Frozen.boundary
+  1 : ∃ (S : Finset ((Fin 4 → Fin (2 ^ 1)) → ℤ)),
+  ↑S.card ≤ 2 ^ (1 * ↑1) ∧
+    (∀ F ∈ S, GaussianFoundations.Seed.IsThin 1 1 F) ∧
+      GaussianFoundations.Seed.ofInt ℚ (GaussianFoundations.Seed.crossing (2 ^ 1)) ∈
+        GaussianFoundations.Seed.nearSpan ℚ (2 ^ (-(1 * ↑1))) S
+@[reducible] def Frozen.Plane : Type :=
+EuclideanSpace ℝ (Fin 2)
+def Frozen.Hyp : TF Frozen.Plane ℚ → Prop :=
+fun (F : TF Frozen.Plane ℚ) => F.Modular ∧ F.dist = dist
+def Frozen.origin : Frozen.Plane :=
+!₂[0, 0]
+def Frozen.east : Frozen.Plane :=
+!₂[1, 0]
+def Frozen.north : Frozen.Plane :=
+!₂[0, 1]
+def Frozen.NontrivialCase : TF Frozen.Plane ℚ → Prop :=
+fun (F : TF Frozen.Plane ℚ) =>
+  F.dist Frozen.origin Frozen.east = 1 ∧ F.dist Frozen.origin Frozen.north = 1 ∧ F.dist Frozen.east Frozen.north = √2
+def Frozen.good : TF Frozen.Plane ℚ :=
+Classical.choose Frozen.good._proof_1
+Classical.choose (Dim.final_hasFlat 2) : TF (EuclideanSpace ℝ (Fin 2)) ℚ
+def Frozen.project : Frozen.Plane → Frozen.Plane :=
+fun (x : Frozen.Plane) => !₂[x.ofLp 0, 0]
+def Frozen.bad : TF Frozen.Plane ℚ :=
+Frozen.good.pull Frozen.project
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.HasFlat (P K : Type) [Dist P] [Field K] : Prop
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.HasFlat : (P K : Type) → [Dist P] → [Field K] → Prop :=
+fun (P K : Type) [Dist P] [Field K] => ∃ (F : TF P K), F.Modular ∧ F.dist = dist
+structure OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF (P K : Type) [Field K] : Type 1
+number of parameters: 3
+fields:
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.toFun : Ten P K → WithBot ℝ
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.logVal : LogVal K
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.ne_bot_iff : ∀ (t : Ten P K), self.toFun t ≠ ⊥ ↔ t.NZ
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.scalar : ∀ (x : K), self.toFun (Ten.scalar x) = self.logVal.toFun x
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.mul : ∀ (t u : Ten P K),
+      self.toFun (t * u) = self.toFun t + self.toFun u
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.act_le : ∀ {b c : Box P} (k : Ker b c K),
+      (∀ (i : b.I) (j : c.I), self.logVal.toFun (k.val i j) ≤ 0) →
+        ∀ (u : b.I → K), self.toFun (c.tensor (k.act u)) ≤ self.toFun (b.tensor u)
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.add_bound : ∀ (s : Finset P),
+      ∃ (C : ℝ),
+        ∀ (b : Box P),
+          b.On s →
+            ∀ (u v : b.I → K),
+              self.toFun (b.tensor (u + v)) ≤ max (self.toFun (b.tensor u)) (self.toFun (b.tensor v)) + ↑C
+constructor:
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.mk {P K : Type} [Field K] (toFun : Ten P K → WithBot ℝ)
+    (logVal : LogVal K) (ne_bot_iff : ∀ (t : Ten P K), toFun t ≠ ⊥ ↔ t.NZ)
+    (scalar : ∀ (x : K), toFun (Ten.scalar x) = logVal.toFun x)
+    (mul : ∀ (t u : Ten P K), toFun (t * u) = toFun t + toFun u)
+    (act_le :
+      ∀ {b c : Box P} (k : Ker b c K),
+        (∀ (i : b.I) (j : c.I), logVal.toFun (k.val i j) ≤ 0) →
+          ∀ (u : b.I → K), toFun (c.tensor (k.act u)) ≤ toFun (b.tensor u))
+    (add_bound :
+      ∀ (s : Finset P),
+        ∃ (C : ℝ),
+          ∀ (b : Box P),
+            b.On s → ∀ (u v : b.I → K), toFun (b.tensor (u + v)) ≤ max (toFun (b.tensor u)) (toFun (b.tensor v)) + ↑C) :
+    TF P K
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.mk {P K : Type} [Field K] (toFun : Ten P K → WithBot ℝ)
+  (logVal : LogVal K) (ne_bot_iff : ∀ (t : Ten P K), toFun t ≠ ⊥ ↔ t.NZ)
+  (scalar : ∀ (x : K), toFun (Ten.scalar x) = logVal.toFun x)
+  (mul : ∀ (t u : Ten P K), toFun (t * u) = toFun t + toFun u)
+  (act_le :
+    ∀ {b c : Box P} (k : Ker b c K),
+      (∀ (i : b.I) (j : c.I), logVal.toFun (k.val i j) ≤ 0) →
+        ∀ (u : b.I → K), toFun (c.tensor (k.act u)) ≤ toFun (b.tensor u))
+  (add_bound :
+    ∀ (s : Finset P),
+      ∃ (C : ℝ),
+        ∀ (b : Box P),
+          b.On s → ∀ (u v : b.I → K), toFun (b.tensor (u + v)) ≤ max (toFun (b.tensor u)) (toFun (b.tensor v)) + ↑C) :
+  TF P K
+structure OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Modular {P K : Type} [Field K] (F : TF P K) : Prop
+number of parameters: 4
+fields:
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Modular.triv : F.Triv
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Modular.mono : ∀ {x t : Ten P K},
+      x.Supplies t → F.toFun t ≤ F.toFun x
+constructor:
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Modular.mk {P K : Type} [Field K] {F : TF P K} (triv : F.Triv)
+    (mono : ∀ {x t : Ten P K}, x.Supplies t → F.toFun t ≤ F.toFun x) : F.Modular
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Modular.mk {P K : Type} [Field K] {F : TF P K} (triv : F.Triv)
+  (mono : ∀ {x t : Ten P K}, x.Supplies t → F.toFun t ≤ F.toFun x) : F.Modular
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Modular.mono {P K : Type} [Field K] {F : TF P K} (self : F.Modular)
+  {x t : Ten P K} : x.Supplies t → F.toFun t ≤ F.toFun x
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Triv : {P K : Type} → [inst : Field K] → TF P K → Prop :=
+fun {P K : Type} [Field K] (F : TF P K) => F.logVal = LogVal.trivial K
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.dist : {P K : Type} → [inst : Field K] → TF P K → P → P → ℝ :=
+fun {P K : Type} [Field K] (F : TF P K) (p q : P) => F.real (Ten.wire K p q Bool) / Real.log 2
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.real : {P K : Type} → [inst : Field K] → TF P K → Ten P K → ℝ :=
+fun {P K : Type} [Field K] (F : TF P K) (t : Ten P K) => WithBot.unbotD 0 (F.toFun t)
+structure OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.LogVal (K : Type) [Field K] : Type
+number of parameters: 2
+fields:
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.LogVal.toFun : K → WithBot ℝ
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.LogVal.map_zero : self.toFun 0 = ⊥
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.LogVal.map_one : self.toFun 1 = 0
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.LogVal.map_mul : ∀ (x y : K),
+      self.toFun (x * y) = self.toFun x + self.toFun y
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.LogVal.map_add_le_max : ∀ (x y : K),
+      self.toFun (x + y) ≤ max (self.toFun x) (self.toFun y)
+constructor:
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.LogVal.mk {K : Type} [Field K] (toFun : K → WithBot ℝ)
+    (map_zero : toFun 0 = ⊥) (map_one : toFun 1 = 0) (map_mul : ∀ (x y : K), toFun (x * y) = toFun x + toFun y)
+    (map_add_le_max : ∀ (x y : K), toFun (x + y) ≤ max (toFun x) (toFun y)) : LogVal K
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.LogVal.trivial : (K : Type) → [inst : Field K] → LogVal K :=
+fun (K : Type) [Field K] =>
+  { toFun := fun (x : K) => if x = 0 then ⊥ else 0, map_zero := LogVal.trivial._proof_1 K,
+    map_one := LogVal.trivial._proof_2 K, map_mul := fun (x y : K) => LogVal.trivial._proof_3 K x y,
+    map_add_le_max := fun (x y : K) => LogVal.trivial._proof_4 K x y }
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.pull {P Q K : Type} [Field K] (F : TF P K) (f : Q → P) : TF Q K
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.pull : {P Q K : Type} →
+  [inst : Field K] → TF P K → (Q → P) → TF Q K :=
+fun {P Q K : Type} [inst : Field K] (F : TF P K) (f : Q → P) =>
+  { toFun := fun (t : Ten Q K) => F.toFun (t.push f), logVal := F.logVal, ne_bot_iff := TF.pull._proof_4 F f,
+    scalar := TF.pull._proof_1 F f, mul := TF.pull._proof_2 F f, act_le := @TF.pull._proof_5 P Q K inst F f,
+    add_bound := fun (s : Finset Q) => TF.pull._proof_3 F f s }
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.pull_dist {P Q K : Type} [Field K] (F : TF P K) (f : Q → P) (x y : Q) :
+  (F.pull f).dist x y = F.dist (f x) (f y)
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Modular.pull {P Q K : Type} [Field K] {F : TF P K} (h : F.Modular)
+  (f : Q → P) : (F.pull f).Modular
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ten.Supplies : {P K : Type} → [Field K] → Ten P K → Ten P K → Prop :=
+fun {P K : Type} [Field K] (x t : Ten P K) =>
+  (t.NZ → x.NZ) ∧
+    ∀ (c : ℝ),
+      1 < c → ∀ (e : ℝ), 0 < e → ∀ᶠ (N : ℕ) in Filter.atTop, ∀ n ≤ N, Lift.Approx (x ^ n) (t ^ n) (c ^ N) (e ^ N)
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Approx : {P K : Type} →
+  [Field K] → Ten P K → Ten P K → ℝ → ℝ → Prop :=
+fun {P K : Type} [Field K] (x t : Ten P K) (D r : ℝ) => ∀ (s : K), Lift.Combo (Lift.Term x t.toBox) D r (s • t.val)
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Term : {P K : Type} →
+  [Field K] → Ten P K → (b : Box P) → (b.I → K) → Prop :=
+fun {P K : Type} [Field K] (x : Ten P K) (b : Box P) (u : b.I → K) =>
+  ∃ (k : Ker x.toBox b K) (s : K), k.Digital ∧ u = s • k.act x.val
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Combo : {K : Type} →
+  [Field K] → {I : Type} → ((I → K) → Prop) → ℝ → ℝ → (I → K) → Prop :=
+fun {K : Type} [Field K] {I : Type} (S : (I → K) → Prop) (D r : ℝ) (u : I → K) =>
+  ∃ (J : Type) (x : Fintype J) (f : J → I → K),
+    ↑(Fintype.card J) ≤ D ∧ (∀ (j : J), S (f j)) ∧ Lift.Torus r (u - ∑ j : J, f j)
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Torus : {K : Type} →
+  [Field K] → {I : Type} → ℝ → (I → K) → Prop :=
+fun {K : Type} [Field K] {I : Type} (r : ℝ) (u : I → K) => ∃ (v : I → K), Lift.Whole (u - v) ∧ Lift.Small r v
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Small : {K : Type} →
+  [Field K] → {I : Type} → ℝ → (I → K) → Prop :=
+fun {K : Type} [Field K] {I : Type} (r : ℝ) (u : I → K) => ∀ (i : I) (σ : K →+* ℂ), ‖σ (u i)‖ ≤ r
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Whole : {K : Type} → [Field K] → {I : Type} → (I → K) → Prop :=
+fun {K : Type} [Field K] {I : Type} (u : I → K) => ∀ (i : I), IsIntegral ℤ (u i)
+GaussianFoundations.Seed.Claim : Prop
+def GaussianFoundations.Seed.Claim : Prop :=
+¬GaussianFoundations.Seed.CrossingBuilt
+def GaussianFoundations.Seed.CrossingBuilt : Prop :=
+∀ (δ : ℝ),
+  0 < δ →
+    ∀ (C : ℝ),
+      ∀ᶠ (k : ℕ) in Filter.atTop,
+        ∃ (𝓕 : Finset ((Fin 4 → Fin (2 ^ k)) → ℤ)),
+          ↑𝓕.card ≤ 2 ^ (δ * ↑k) ∧
+            (∀ F ∈ 𝓕, GaussianFoundations.Seed.IsThin δ k F) ∧
+              GaussianFoundations.Seed.ofInt ℚ (GaussianFoundations.Seed.crossing (2 ^ k)) ∈
+                GaussianFoundations.Seed.nearSpan ℚ (2 ^ (-(C * ↑k))) 𝓕
+def GaussianFoundations.Seed.IsThin : ℝ → (k : ℕ) → ((Fin 4 → Fin (2 ^ k)) → ℤ) → Prop :=
+fun (δ : ℝ) (k : ℕ) (F : (Fin 4 → Fin (2 ^ k)) → ℤ) =>
+  ∃ (θ : ℝ) (ab : ℕ) (bc : ℕ) (cd : ℕ) (da : ℕ) (ac : ℕ) (bd : ℕ),
+    0 ≤ θ ∧
+      θ ≤ 1 ∧
+        GaussianFoundations.Seed.IsSquare ab bc cd da ac bd F ∧
+          ↑ab ≤ 2 ^ ((θ + δ) * ↑k) ∧
+            ↑cd ≤ 2 ^ ((θ + δ) * ↑k) ∧
+              ↑bc ≤ 2 ^ ((1 - θ + δ) * ↑k) ∧ ↑da ≤ 2 ^ ((1 - θ + δ) * ↑k) ∧ ↑ac ≤ 2 ^ (δ * ↑k) ∧ ↑bd ≤ 2 ^ (δ * ↑k)
+def GaussianFoundations.Seed.IsSquare : {N : ℕ} → ℕ → ℕ → ℕ → ℕ → ℕ → ℕ → ((Fin 4 → Fin N) → ℤ) → Prop :=
+fun {N : ℕ} (ab bc cd da ac bd : ℕ) (F : (Fin 4 → Fin N) → ℤ) =>
+  ∃ (A : Fin N → Fin da → Fin ab → Fin ac → Bool) (B : Fin N → Fin ab → Fin bc → Fin bd → Bool) (C :
+    Fin N → Fin bc → Fin cd → Fin ac → Bool) (D : Fin N → Fin cd → Fin da → Fin bd → Bool),
+    ∀ (x : Fin 4 → Fin N),
+      F x =
+        ∑ i : Fin ab,
+          ∑ j : Fin bc,
+            ∑ k : Fin cd,
+              ∑ l : Fin da,
+                ∑ p : Fin ac,
+                  ∑ q : Fin bd,
+                    if A (x 0) l i p = true ∧ B (x 1) i j q = true ∧ C (x 2) j k p = true ∧ D (x 3) k l q = true then 1
+                    else 0
+def GaussianFoundations.Seed.crossing : (N : ℕ) → (Fin 4 → Fin N) → ℤ :=
+fun (N : ℕ) (x : Fin 4 → Fin N) => if x 0 = x 2 ∧ x 1 = x 3 then 1 else 0
+def GaussianFoundations.Seed.nearSpan.{u_1, u_2} : {ι : Type u_1} →
+  (K : Type u_2) → [inst : Field K] → ℝ → Finset (ι → ℤ) → Submodule K (ι → K) :=
+fun {ι : Type u_1} (K : Type u_2) [Field K] (ε : ℝ) (𝓕 : Finset (ι → ℤ)) =>
+  Submodule.span K
+    (GaussianFoundations.Seed.ofInt K ''
+      {Z : ι → ℤ | GaussianFoundations.Seed.Near ε 𝓕 (GaussianFoundations.Seed.ofInt ℝ Z)})
+def GaussianFoundations.Seed.Near.{u_1} : {ι : Type u_1} → ℝ → Finset (ι → ℤ) → (ι → ℝ) → Prop :=
+fun {ι : Type u_1} (ε : ℝ) (𝓕 : Finset (ι → ℤ)) (v : ι → ℝ) =>
+  ∃ u ∈ Submodule.span ℝ (GaussianFoundations.Seed.ofInt ℝ '' ↑𝓕), ∀ (i : ι), |v i - u i| ≤ ε
+def GaussianFoundations.Seed.ofInt.{u_1, u_2} : {ι : Type u_1} → (K : Type u_2) → [IntCast K] → (ι → ℤ) → ι → K :=
+fun {ι : Type u_1} (K : Type u_2) [IntCast K] (Z : ι → ℤ) (i : ι) => ↑(Z i)
+GaussianFoundations.Seed.mem_nearSpan.{u_1, u_3} {ι : Type u_1} {ε : ℝ} {𝓕 : Finset (ι → ℤ)} {K : Type u_3} [Field K]
+  (hε : 0 ≤ ε) {F : ι → ℤ} (h : F ∈ 𝓕) : GaussianFoundations.Seed.ofInt K F ∈ GaussianFoundations.Seed.nearSpan K ε 𝓕
+GaussianFoundations.Cost.SwapArrayLowerBound : Prop
+def GaussianFoundations.Cost.SwapArrayLowerBound : Prop :=
+∃ c > 0,
+  ∀ ρ₀ > 0,
+    ∃ ρ ∈ Set.Ioo 0 ρ₀,
+      ∀ (x : ℝ),
+        GaussianFoundations.Cost.IsBuiltFromBoundedLadders ρ ρ (2 * Real.log 2 + x)
+            (GaussianFoundations.Cost.swapArray Bool) →
+          c * ρ ^ 2 ≤ x
+def GaussianFoundations.Cost.swapArray : (X : Type) → [DecidableEq X] → GaussianFoundations.Cost.Arr X X X X ℤ :=
+fun (X : Type) [DecidableEq X] => Matrix.of fun (i j : X × X) => if i = j.swap then 1 else 0
+def GaussianFoundations.Cost.IsBuiltFromBoundedLadders : {A B A' B' : Type} →
+  [Fintype A] →
+    [Fintype B] → [Fintype A'] → [Fintype B'] → ℝ → ℝ → ℝ → GaussianFoundations.Cost.Arr A B A' B' ℤ → Prop :=
+fun {A B A' B' : Type} [Fintype A] [Fintype B] [Fintype A'] [Fintype B'] (ρ ρ' x : ℝ)
+    (T : GaussianFoundations.Cost.Arr A B A' B' ℤ) =>
+  ∃ (C' : ℝ),
+    ∀ (C δ : ℝ),
+      δ > 0 →
+        ∀ᶠ (k : ℕ) in Filter.atTop,
+          GaussianFoundations.Cost.Shot ρ ρ' (Real.exp (C' * ↑k)) (Real.exp (C * ↑k)) (δ * ↑k) (x * ↑k)
+            (GaussianFoundations.Cost.power k T)
+def GaussianFoundations.Cost.Shot : {A B A' B' : Type} →
+  [Fintype A] →
+    [Fintype B] →
+      [Fintype A'] → [Fintype B'] → ℝ → ℝ → ℝ → ℝ → ℝ → ℝ → GaussianFoundations.Cost.Arr A B A' B' ℤ → Prop :=
+fun {A B A' B' : Type} [Fintype A] [Fintype B] [Fintype A'] [Fintype B'] (ρ ρ' b H d x : ℝ)
+    (T : GaussianFoundations.Cost.Arr A B A' B' ℤ) =>
+  ∃ (n : ℕ),
+    0 < n ∧
+      ↑n ≤ b ∧
+        ∃ (F : Finset (Matrix ((A' × Fin n) × B' × Fin n) ((A × Fin n) × B × Fin n) ℤ)),
+          GaussianFoundations.Cost.Near H F (GaussianFoundations.Cost.spare n T) ∧
+            ↑F.card ≤ Real.exp d ∧ ∀ f ∈ F, GaussianFoundations.Cost.Net 1 ρ ρ' b (x + 2 * Real.log ↑n + d) f
+def GaussianFoundations.Cost.power : {A B A' B' R : Type} →
+  [CommRing R] →
+    (k : ℕ) →
+      GaussianFoundations.Cost.Arr A B A' B' R →
+        GaussianFoundations.Cost.Arr (Fin k → A) (Fin k → B) (Fin k → A') (Fin k → B') R :=
+fun {A B A' B' R : Type} [CommRing R] (k : ℕ) (T : GaussianFoundations.Cost.Arr A B A' B' R) =>
+  Matrix.of fun (i : (Fin k → A') × (Fin k → B')) (j : (Fin k → A) × (Fin k → B)) =>
+    ∏ t : Fin k, T (i.1 t, i.2 t) (j.1 t, j.2 t)
+def GaussianFoundations.Cost.spare : {A B A' B' R : Type} →
+  [CommRing R] →
+    (n : ℕ) →
+      GaussianFoundations.Cost.Arr A B A' B' R →
+        GaussianFoundations.Cost.Arr (A × Fin n) (B × Fin n) (A' × Fin n) (B' × Fin n) R :=
+fun {A B A' B' R : Type} [CommRing R] (n : ℕ) (T : GaussianFoundations.Cost.Arr A B A' B' R) =>
+  GaussianFoundations.Cost.tens T 1
+def GaussianFoundations.Cost.tens : {A B A' B' C D C' D' R : Type} →
+  [CommRing R] →
+    GaussianFoundations.Cost.Arr A B A' B' R →
+      GaussianFoundations.Cost.Arr C D C' D' R → GaussianFoundations.Cost.Arr (A × C) (B × D) (A' × C') (B' × D') R :=
+fun {A B A' B' C D C' D' R : Type} [CommRing R] (T : GaussianFoundations.Cost.Arr A B A' B' R)
+    (S : GaussianFoundations.Cost.Arr C D C' D' R) =>
+  Matrix.of fun (i : (A' × C') × B' × D') (j : (A × C) × B × D) =>
+    T (i.1.1, i.2.1) (j.1.1, j.2.1) * S (i.1.2, i.2.2) (j.1.2, j.2.2)
+@[reducible] def GaussianFoundations.Cost.Arr : Type → Type → Type → Type → Type → Type :=
+fun (A B A' B' R : Type) => Matrix (A' × B') (A × B) R
+def GaussianFoundations.Cost.Near : {α β R : Type} →
+  [Fintype α] → [Fintype β] → [CommRing R] → ℝ → Finset (Matrix α β ℤ) → Matrix α β R → Prop :=
+fun {α β R : Type} [Fintype α] [Fintype β] [CommRing R] (H : ℝ) (F : Finset (Matrix α β ℤ)) (T : Matrix α β R) =>
+  ∀ (ℓ : Matrix α β ℤ),
+    GaussianFoundations.Cost.Bdd H ℓ →
+      (∀ f ∈ F, GaussianFoundations.Cost.pair ℓ f = 0) → GaussianFoundations.Cost.pair ℓ T = 0
+def GaussianFoundations.Cost.Bdd : {α β : Type} → ℝ → Matrix α β ℤ → Prop :=
+fun {α β : Type} (B : ℝ) (T : Matrix α β ℤ) => ∀ (i : α) (j : β), |↑(T i j)| ≤ B
+def GaussianFoundations.Cost.pair : {α β R : Type} →
+  [Fintype α] → [Fintype β] → [CommRing R] → Matrix α β ℤ → Matrix α β R → R :=
+fun {α β R : Type} [Fintype α] [Fintype β] [CommRing R] (ℓ : Matrix α β ℤ) (T : Matrix α β R) =>
+  ∑ i : α, ∑ j : β, ↑(ℓ i j) * T i j
+def GaussianFoundations.Cost.Net : {A B A' B' : Type} →
+  ℝ → ℝ → ℝ → ℝ → ℝ → GaussianFoundations.Cost.Arr A B A' B' ℤ → Prop :=
+fun {A B A' B' : Type} (τ ρ ρ' b x : ℝ) (T : GaussianFoundations.Cost.Arr A B A' B' ℤ) =>
+  ∃ (p : ℕ) (q : ℕ) (s : ℕ) (s' : ℕ),
+    0 < p ∧
+      0 < q ∧
+        0 < s ∧
+          0 < s' ∧
+            ↑p * ↑q * ↑s * ↑s' ≤ b ∧
+              GaussianFoundations.Cost.Ladder b p q s s' T ∧
+                τ * (Real.log ↑p + Real.log ↑q) + ρ * Real.log ↑s + ρ' * Real.log ↑s' ≤ x
+def GaussianFoundations.Cost.Ladder : {A B A' B' : Type} →
+  ℝ → ℕ → ℕ → ℕ → ℕ → GaussianFoundations.Cost.Arr A B A' B' ℤ → Prop :=
+fun {A B A' B' : Type} (b : ℝ) (p q s s' : ℕ) (T : GaussianFoundations.Cost.Arr A B A' B' ℤ) =>
+  ∃ (U : GaussianFoundations.Cost.Arr A B (Fin p) (Fin q) ℤ) (O : GaussianFoundations.Cost.Arr (Fin p) (Fin q) A' B' ℤ),
+    GaussianFoundations.Cost.HasTwoPartyFactorization b s U ∧
+      GaussianFoundations.Cost.HasTwoPartyFactorization b s' O ∧ T = O * U
+def GaussianFoundations.Cost.HasTwoPartyFactorization : {A B A' B' : Type} →
+  ℝ → ℕ → GaussianFoundations.Cost.Arr A B A' B' ℤ → Prop :=
+fun {A B A' B' : Type} (b : ℝ) (s : ℕ) (U : GaussianFoundations.Cost.Arr A B A' B' ℤ) =>
+  ∃ (f : Fin s → Matrix A' A ℤ) (g : Fin s → Matrix B' B ℤ),
+    (∀ (t : Fin s), GaussianFoundations.Cost.Bdd b (f t)) ∧
+      (∀ (t : Fin s), GaussianFoundations.Cost.Bdd b (g t)) ∧
+        ∀ (i : A' × B') (j : A × B), U i j = ∑ t : Fin s, f t i.1 j.1 * g t i.2 j.2

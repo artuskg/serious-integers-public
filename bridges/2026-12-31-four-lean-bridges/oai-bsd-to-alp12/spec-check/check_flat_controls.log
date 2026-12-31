@@ -1,0 +1,15 @@
+PASS twoLog: map_zero = bottom
+PASS twoLog: map_one = 0
+PASS twoLog: map_mul  twoLog(x*y) = twoLog x + twoLog y  (20000 random rational pairs, zeros included)
+PASS twoLog: map_add_le_max  twoLog(x+y) <= max(twoLog x, twoLog y)  (20000 random pairs, cancellation included)
+PASS reversedPrice: padicValRat 2 2 = 1, so twoLog 2 = -1 < 0 = twoLog 1
+PASS scalarSupply arithmetic: (1/2) * 2 = 1, i.e. the scalar 2 restricts to the scalar 1 on one site
+PASS flatExcluded: monotonicity along `scalar 2 supplies 1` would need twoLog 1 <= twoLog 2, which is false
+PASS badFlat is not Triv either: twoLog differs from the trivial log-valuation (0 on nonzero) at x = 2
+PASS badFlat.ne_bot_iff: peak t is not bottom iff some entry is nonzero (4000 random families)
+PASS badFlat.scalar: peak of a one-entry tensor equals twoLog of the entry
+PASS badFlat.mul (peak_mul): peak(t (x) u) = peak t + peak u on outer products (4000 random pairs)
+PASS badFlat.add_bound with C = 0: peak(u + v) <= max(peak u, peak v) (4000 random same-shape pairs)
+PASS badFlat.act_le: kernels with twoLog(entries) <= 0 do not raise the peak (4000 random actions)
+------------------------------------------------------------------------
+check_flat_controls.py: 13 checks, 13 passed, 0 failed

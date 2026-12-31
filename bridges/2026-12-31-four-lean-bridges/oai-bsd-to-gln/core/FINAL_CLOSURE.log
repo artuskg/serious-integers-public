@@ -1,0 +1,105 @@
+Closed application of the locked bridge
+LOCK dbea44d57ccdb4d5c05f40019de1b16ccce80cdfd6078eacaf0d4d7bfe353f80 bridge
+Replay folder [path withheld]
+Frozen.lean SHA-256 dbea44d57ccdb4d5c05f40019de1b16ccce80cdfd6078eacaf0d4d7bfe353f80
+Frozen.olean SHA-256 b2e3bf41a186aedfa91c1c78e732297443d824a0dbed4899f05a7d0170ccac75
+Proof.lean SHA-256 ebc3a7b815085f7ef3645ab414d568471f9476d022c8cf88f7f6a812075a0916
+Proof.olean SHA-256 0d6f373c48e4e20d6fcfb2f9374cb698f520b8e7062131ef34a5dada8865c45b
+REPLAY.log SHA-256 b5fb8370587122f95837f260c1cc56f85e1be406a7fc074d38c78932a91db8b1
+Checker SHA-256 824339dfc49a6d896a9684f572c4f7ac9b527b179aa97cfd251747d729e638ea
+Query folder [path withheld]
+FinalClosure.lean SHA-256 e2239767968a427d98d3808dbf5a5fa6c61dcd65031b0250f5171b802be7d182
+trace.tsv SHA-256 521d4a745180cc932cd6d00c93a1b1f0a756577e7be80f5448bd30682aada078
+driver.log SHA-256 7ef80ef67ebc16d7a9ea46e6fd38085d299a91e818ee59b43b8831d8e985f9a4
+Trace analysis SHA-256 1e84444493001ab3c8fdf475b16278abe6a201e30d36cf2ee99753cfdb9c4575 [path withheld]
+Gate 1 trace SHA-256 214d958e91c527c0160e903d9302cc411f2ea0e95ce8b85f93c27e5c4ccd8319
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+openai-math 0364b3e06d1c3b91010358658966a9ae79491f15 266 modules, Git blobs and .olean receipts verified
+  source list SHA-256 dfeceae015daa86e18cfc13980a8ada50e59ce620d25710956518c2e8350ebac
+  artifact list SHA-256 4bd82925c1aecee34dd2fd54692341ff74e02808c03e991e625fbfe14a54713f 1330 files including sidecars
+  library [path withheld]
+constantterm-gln 9924a353b78b2920c20fdf585ae0e302d6206451 13 modules, Git blobs and .olean receipts verified
+  source list SHA-256 63f12a76840eb55e8e4c44a74508772ce56bcbc251b887148fe50aa90899ff5a
+  artifact list SHA-256 2374117decabcd0e66ebda355d426bc656dd9262f6690105b07e887170fd67ec 13 files including sidecars
+  library [path withheld]
+Checker SHA-256 824339dfc49a6d896a9684f572c4f7ac9b527b179aa97cfd251747d729e638ea
+
+The checker transcript passed transcript() for these two sources. The Gate 1 and official mode, imports, lock and Frozen.olean match.
+Pre-elaborated Proof.olean identical to official object: True
+The query imports the official replay objects. Its local theorem checks the application in Lean and inspects the stored kernel terms with private declarations visible.
+FinalCheck.application = Frozen.adapter frozenCore : GaussianFoundations.Cost.SwapArrayLowerBound
+Frozen.adapter = fun h => GaussianFoundations.Cost.MonotoneAdditiveFunctionalsPrice.swapArrayLowerBound_of_claim (h (OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.final_hasFlat 2))
+consumer GaussianFoundations.Cost.MonotoneAdditiveFunctionalsPrice.swapArrayLowerBound_of_claim 42352 constants #[propext, Classical.choice, Quot.sound]
+supplier OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.final_hasFlat 51665 constants #[propext, Classical.choice, Quot.sound]
+adapter Frozen.adapter 64831 constants #[propext, Classical.choice, Quot.sound]
+core frozenCore 37239 constants #[propext, Classical.choice, Quot.sound]
+application FinalCheck.application 65096 constants #[propext, Classical.choice, Quot.sound]
+ConstantInfo.getUsedConstantsAsSet recursively follows kernel types, values including opaque values, constructor lists and recursor references. Counts include each root. FinalClosure owns only the local application.
+consumer GaussianFoundations.Cost.MonotoneAdditiveFunctionalsPrice.swapArrayLowerBound_of_claim 42352 constants 1530 modules #[propext, Classical.choice, Quot.sound]
+supplier OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.final_hasFlat 51665 constants 1700 modules #[propext, Classical.choice, Quot.sound]
+adapter Frozen.adapter 64831 constants 2101 modules #[propext, Classical.choice, Quot.sound]
+core frozenCore 37239 constants 1348 modules #[propext, Classical.choice, Quot.sound]
+application FinalCheck.application 65096 constants 2113 modules #[propext, Classical.choice, Quot.sound]
+
+The supplier, consumer and adapter match the Gate 1 rows exactly by module, name and direct-reference flag.
+Direct core references: AddCommMonoidWithOne.toAddMonoidWithOne AddMonoidWithOne.toNatCast ENNReal ENNReal.instAddCommMonoidWithOne EuclideanSpace Fin Fin.fintype Frozen.Statement Nat OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.HasFlat OfNat.ofNat PiLp.innerProductSpace._proof_1 PiLp.instDist PseudoMetricSpace.toDist Rat Rat.instField Real Real.pseudoMetricSpace _private.Proof.0.claimOfDyadic _private.Proof.0.dyadicOfFlat instOfNatAtLeastTwo instOfNatNat
+Direct application references: Frozen.adapter GaussianFoundations.Cost.SwapArrayLowerBound frozenCore
+The core uses both private implications, the local table definitions, Ten.supplies_of_liftable, TF.Modular.mono, TF.Modular.pull, Lift.error_rat and the near-span rounding lemmas.
+The core reaches neither endpoint theorem. The application uses no Frozen witness or control.
+Application closure equals the union of the core and adapter closures plus FinalCheck.application.
+REACHED OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.final_hasFlat in OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.DimFinal
+REACHED GaussianFoundations.Cost.MonotoneAdditiveFunctionalsPrice.swapArrayLowerBound_of_claim in GaussianModel.Foundations.CostComplexityMeasures.SupportingFunctionalsPrice.Main
+REACHED GaussianFoundations.Seed.Claim in GaussianModel.Foundations.PlanarCrossing.Defs
+REACHED GaussianFoundations.Cost.SwapArrayLowerBound in GaussianModel.Foundations.CostComplexityMeasures.Ladders.Defs
+External project modules loaded: 266 from openai-math and 13 from constantterm-gln. The environment equals Gate 1 plus Proof.
+ABSENT GaussianFoundations.Seed.claim in the environment and all five closures
+ABSENT GaussianModel.Foundations.PlanarCrossing.Main in the environment and all five closures
+ABSENT project-12 modules in the environment and all five closures. No P or Q root or ArithmeticProofFramework reference.
+
+Direct project references from the local declarations in each closure
+core ext:constantterm-gln@9924a353:GaussianModel/Foundations/PlanarCrossing/ApproximateSpans.lean 8 distinct references
+  Seed.Near.mono, Seed.Near.smul, Seed.Rounds.mono, Seed.Rounds.smul, Seed.Rounds.sum, Seed.nearSpan.eq_1, Seed.near_iff, Seed.ofInt_mem_nearSpan
+core ext:constantterm-gln@9924a353:GaussianModel/Foundations/PlanarCrossing/Defs.lean 12 distinct references
+  Seed.Claim, Seed.CrossingBuilt, Seed.IsSquare, Seed.IsThin, Seed.IsThin._proof_1, Seed.Near, Seed.Rounds, Seed.crossing, Seed.crossing._proof_1, Seed.nearSpan, Seed.ofInt, Seed.ofInt_apply
+core ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/BlockOps.lean 1 distinct references
+  Ten.diag_val
+core ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/Blocks.lean 9 distinct references
+  Box.Blocks, Box.Blocks.index, Box.Blocks.stack, Box.Blocks.stack_index, Box.Blocks.stack_of_not_mem, Ten.IsStack, Ten.add_nz, Ten.instAdd, Ten.isStack_add
+core ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/Cost.lean 4 distinct references
+  le_lse, lse, lse.congr_simp, lse_const
+core ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/Diagonal.lean 8 distinct references
+  TF.diag, TF.dist_nonneg, TF.dist_self, TF.width_nonneg, TF.wire, Ten.diag_nz, Ten.wire_nz, log_two_pos
+core ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/DirectSum.lean 1 distinct references
+  TF.add
+core ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/Geometry.lean 1 distinct references
+  TF.width_le_sum
+core ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/Kernel.lean 2 distinct references
+  Ker.act_apply, Ten.smul_le
+core ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/LiftAPI.lean 1 distinct references
+  Ten.supplies_of_liftable
+core ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/LiftDefs.lean 12 distinct references
+  HasFlat, Lift.Error, Lift.Liftable, Lift.Whole, Lift.error_rat, TF.Modular, TF.Modular.mono, Ten.Integral, Ten.Integral.mul, Ten.Integral.pow, Ten.Supplies, Ten.integral_wire
+core ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/Modular.lean 1 distinct references
+  TF.Modular.pull
+core ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/Operations.lean 4 distinct references
+  TF.Triv.monotone, TF.pow, TF.pull, TF.pull_dist
+core ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/Ordinary.lean 1 distinct references
+  TF.sum_le
+core ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/TF.lean 7 distinct references
+  TF, TF.Normalized, TF.Triv, TF.dist, TF.mul, TF.toFun, TF.width
+core ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/TensorDefs.lean 26 distinct references
+  Box, Box.I, Box.fmt, Box.leg, Box.on_full, Box.tensor, Ker, Ker.act, Ker.mk, Ker.val, Ten, Ten.NZ, Ten.NZ.mul, Ten.NZ.pow, Ten.diag, Ten.instMul, Ten.instPowNatOfCommMonoid, Ten.instSMulOfMul, Ten.pow_val, Ten.toBox, Ten.val, Ten.wire, Ten.wire_val, full, full_eq_univ, instLETenOfCommSemiring
+core ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/H/HFormat.lean 6 distinct references
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Format, OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Format.Local, OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Format.Local.sep, OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Format.Sep.mul, OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Format.agrees, OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Format.prod
+adapter ext:constantterm-gln@9924a353:GaussianModel/Foundations/CostComplexityMeasures/Ladders/Defs.lean 1 distinct references
+  Cost.SwapArrayLowerBound
+adapter ext:constantterm-gln@9924a353:GaussianModel/Foundations/CostComplexityMeasures/SupportingFunctionalsPrice/Main.lean 1 distinct references
+  Cost.MonotoneAdditiveFunctionalsPrice.swapArrayLowerBound_of_claim
+adapter ext:constantterm-gln@9924a353:GaussianModel/Foundations/PlanarCrossing/Defs.lean 1 distinct references
+  Seed.Claim
+adapter ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/Dim/DimFinal.lean 1 distinct references
+  Dim.final_hasFlat
+adapter ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/LiftDefs.lean 1 distinct references
+  HasFlat
+PASS Frozen.adapter frozenCore supplies GaussianFoundations.Cost.SwapArrayLowerBound

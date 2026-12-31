@@ -1,0 +1,49 @@
+Final consumer closure, Lean 4.34.1, official replay artifacts only
+TraceFinal.applied : Nonempty ArithmeticProofFramework.LiouvilleFlatCertificate := Frozen.adapter frozenCore
+Working directory [path withheld]
+Imported from [path withheld]
+Direct Lean flags -DautoImplicit=false -DwarningAsError=true -j5 -M32768 under memcap 36000
+Frozen.lean 723a83795d5021198cf35856bab4cd8bb940fd06cb3edb0ce786f786c14a1815
+Frozen.olean adefe8996723fb4136be0f47b5d64e935ace70fcbf45f40ecbe3a6f0bf4df28c
+Proof.lean 6ce5a0906179c1c9703193354de6d8a4506645c43ede0202be15cc4671528a1a
+Proof.olean 55de2c505804cb1359969f2818eba67f35492a3dc9ecfa5ec79646a22519a65f
+Verified with check_frozen_lean_core.transcript, LOCK 723a83795d5021198cf35856bab4cd8bb940fd06cb3edb0ce786f786c14a1815 bridge
+REPLAY.log 09cd7ff85b34dc48110984025e6f6e59d652678c0285a5b58ff91954e30d5e52
+FinalDeps.lean 6ba458d9e6511ddb25157fd47f630b9fe43aef86e17b9c5e7395d575a33076e8
+compare-final.py 2cb6f3213c4e3e79fa7cbf867d2afce36fc45532f355d8bb740dc70fdc34bf3a
+FinalDeps.01.tsv 64f7066a5f01e2c7e29bb0abbd307908a91c516f7b5197c28e3146b4b51657be
+Module absent GaussianModel.Foundations.PlanarCrossing.Main
+Module absent P.Framework.TensorValuations.DyadicCycleApproximation.DyadicCycleLowerBound
+Module absent P.GaussianGeometryExistence.Diophantine.BinaryGaussianModel
+Module present Frozen
+Module present OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.DimFinal
+Module present OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.LiftAPI
+Module present P.Framework.TensorValuations.LiouvilleFlats.NonemptyLiouvilleFlatCertificate
+Module present Proof
+  consumer 51428 constants 1792 owners #[propext, Classical.choice, Quot.sound]
+  adapter 70140 constants 2266 owners #[propext, Classical.choice, Quot.sound]
+  core 36930 constants 1339 owners #[propext, Classical.choice, Quot.sound]
+  application 70220 constants 2268 owners #[propext, Classical.choice, Quot.sound]
+GateDeps.01.tsv 3e1f1cb7f65ff1e1cbf5d1960122f79a7f9295822a30a78be7a6eac266de3178
+  consumer 51428 constants 1792 owners #[propext, Classical.choice, Quot.sound]
+  adapter 70140 constants 2266 owners #[propext, Classical.choice, Quot.sound]
+Gate 1 bare consumer rows by (owner, name, direct) 0 missing, 0 added
+Gate 1 adapter rows by (owner, name, direct) 0 missing, 0 added
+native.tsv 5ab5cf92229779b92161ec9889c63d02461d045b48c8c71604d4ece8081c1c4d
+  consumer 51428 constants 1792 owners #[propext, Classical.choice, Quot.sound]
+  application 62270 constants 2133 owners #[propext, Classical.choice, Quot.sound]
+planar.tsv 4e84a5130691f68c0b9c0a0a037ef717422c2e2cc6623e8a2e5171ece4eeb105
+  consumer 51428 constants 1792 owners #[propext, Classical.choice, Quot.sound]
+  application 56604 constants 1912 owners #[propext, Classical.choice, Quot.sound]
+B1 native bare consumer rows by (owner, name, direct) 0 missing, 0 added
+B1 planar bare consumer rows by (owner, name, direct) 0 missing, 0 added
+Positive controls found ArithmeticProofFramework.DyadicCycleBound.dyadicCycleLowerBound and GaussianFoundations.Seed.claim in their respective B1 applications.
+Application direct references ArithmeticProofFramework.LiouvilleFlatCertificate, Frozen.adapter, Nonempty, frozenCore
+Adapter direct references ArithmeticProofFramework.DyadicCycleLowerBound.nonempty_liouvilleFlatCertificate, Frozen.Consumer, Frozen.Statement, Nat, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.final_hasFlat, OfNat.ofNat, instOfNatNat
+Core reaches OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ten.supplies_of_liftable and OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Modular.mono without final_hasFlat or the consumer.
+Application closure equals the union of the adapter, the core and the local theorem by owner and constant.
+All 51428 consumer constants included.
+Frozen references Frozen.Consumer, Frozen.Plane, Frozen.Point, Frozen.Statement, Frozen.adapter
+ALP12 native application owners outside bare consumer 242 of which reached here 0
+Project-12 owners in this application outside bare consumer 0
+PASS identical consumer rows, final flat application, zero native dyadic lower-bound modules.

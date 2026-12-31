@@ -1,0 +1,22 @@
+Specification Instance Verification Output
+==========================================
+[1] Given satisfier (N=1, C=1, J=1, edgeTable, Z=good):
+    NontrivialCase(good) = True
+    edgeTable.contract(x) = -1/4 for all 16 points
+    min error = 1/4, max error = 1/4 <= eps = 1/4 (Hyp good = True)
+[2] Given excluded case (N=1, C=1, J=1, edgeTable, Z=bad=0):
+    violating points = 4/16: [(0, 0, 0, 0), (0, 1, 0, 1), (1, 0, 1, 0), (1, 1, 1, 1)]
+    error on diagonal-pair points = 3/4 > eps = 1/4, error off-diagonal = 1/4 (Hyp bad = False)
+[3] Given boundary case (N=1, C=1, lambda=1/2, eps=1/4):
+    J=0 minimax error over all Z in Z^16 = 1/2 > 1/4 (excluded)
+    J=1 with edgeTable minimax error over all Z in Z^16 = 1/4 == 1/4 (boundary satisfied; any eps < 1/4 excludes edgeTable)
+[4A] Custom instance — Exhaustive N=1, C=2, J=1 exclusion (lambda=1/4, eps=1/16):
+     achievable 2x2 factor matrices = 313 (covering all 3^32 SignType tables)
+     analytic tail for all h >= 6: error at (0,0,0,0) >= 1/4 - 4/2^h >= 3/16 > 1/16
+     exact global minimax error over all p in {0,1}, all h in Nat, all tables, all Z in Z^16 = 1/8 > eps = 1/16
+     attaining witness (p, h, A, B) = (0, 3, (1, 1, -1, 1), (1, -1, 1, 1)) -> HasDyadicCycleApproximation 1 1 (1/4) (1/16) = False
+[4B] Custom instance — Width N=2 ([4]^4, 256 labels) split p=1 & IsSquare check:
+     Walsh p=1 table (2^p=2, 2^(N-p)=2, h=4): exact indicator on 16/256 points, overlap with D_2 = 4/16 diagonal-pair points
+     Diagonal IsSquare (ab=bc=cd=da=1, ac=bd=4): matches crossing(4) on all 256/256 points (IsThin delta 2 holds iff 4 <= 2^(2*delta), i.e. delta >= 1)
+     Perimeter IsSquare (ab=cd=4, bc=da=ac=bd=1, theta=1, any delta>0): differs from crossing(4) on 24/256 points
+ALL CHECKS PASSED

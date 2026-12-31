@@ -1,0 +1,15 @@
+mode bridge GaussianModel.Foundations.PlanarCrossing.Main P.Framework.TensorValuations.LiouvilleFlats.NonemptyLiouvilleFlatCertificate
+LOCK 178922b498810c4723cac0568865a27c4351d385052ca06442d39309fdd43a60 bridge constantterm-gln@9924a353
+consumers constantterm-gln@9924a353 | advisory text census
+UNCOVERED P.Framework.TensorValuations.LiouvilleFlats.NonemptyLiouvilleFlatCertificate: no table here lists a file of its tree
+work replay-lm4weuhq
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+replaying Frozen with --fresh
+'Frozen.Statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.Consumer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.satisfier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.adapter' depends on axioms: [propext, Classical.choice, Quot.sound]
+Frozen 178922b498810c4723cac0568865a27c4351d385052ca06442d39309fdd43a60
+GATE 1 COMPILED

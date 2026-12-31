@@ -1,0 +1,215 @@
+Frozen.Statement : Prop
+def Frozen.Statement : Prop :=
+ArithmeticProofFramework.DyadicCycleLowerBound → GaussianFoundations.Seed.Claim
+Frozen.Consumer : Prop
+def Frozen.Consumer : Prop :=
+GaussianFoundations.Cost.SwapArrayLowerBound
+Frozen.adapter : Frozen.Statement → Frozen.Consumer
+ArithmeticProofFramework.DyadicCycleBound.dyadicCycleLowerBound : ArithmeticProofFramework.DyadicCycleLowerBound
+GaussianFoundations.Cost.MonotoneAdditiveFunctionalsPrice.swapArrayLowerBound_of_claim
+  (h : GaussianFoundations.Seed.Claim) : GaussianFoundations.Cost.SwapArrayLowerBound
+def ArithmeticProofFramework.DyadicCycleLowerBound : Prop :=
+∃ (δ : ℝ) (C : ℕ),
+  0 < δ ∧
+    ∃ᶠ (N : ℕ) in Filter.atTop,
+      ∀ (J : ℕ),
+        ↑J ≤ 2 ^ (δ * ↑N) →
+          ¬ArithmeticProofFramework.HasDyadicCycleApproximation N J (1 / 2 ^ (C * N)) (1 / 2 ^ (2 * C * N))
+def ArithmeticProofFramework.HasDyadicCycleApproximation : ℕ → ℕ → ℝ → ℝ → Prop :=
+fun (N J : ℕ) (θ acc : ℝ) =>
+  ∃ (t : Fin J → ArithmeticProofFramework.DyadicFourCycleTable N) (Z : (Fin 4 → Fin (2 ^ N)) → ℤ),
+    ∀ (x : Fin 4 → Fin (2 ^ N)),
+      |θ * ↑(ArithmeticProofFramework.oppositePairIndicator N x) - ∑ j : Fin J, (t j).contract x - ↑(Z x)| ≤ acc
+structure ArithmeticProofFramework.DyadicFourCycleTable (N : ℕ) : Type
+number of parameters: 1
+fields:
+  ArithmeticProofFramework.DyadicFourCycleTable.p : ℕ
+  ArithmeticProofFramework.DyadicFourCycleTable.hp : self.p ≤ N
+  ArithmeticProofFramework.DyadicFourCycleTable.h : ℕ
+  ArithmeticProofFramework.DyadicFourCycleTable.table : Fin 4 →
+      Fin (2 ^ N) → Fin (2 ^ self.p) → Fin (2 ^ (N - self.p)) → SignType
+constructor:
+  ArithmeticProofFramework.DyadicFourCycleTable.mk {N : ℕ} (p : ℕ) (hp : p ≤ N) (h : ℕ)
+    (table : Fin 4 → Fin (2 ^ N) → Fin (2 ^ p) → Fin (2 ^ (N - p)) → SignType) :
+    ArithmeticProofFramework.DyadicFourCycleTable N
+ArithmeticProofFramework.DyadicFourCycleTable.mk {N : ℕ} (p : ℕ) (hp : p ≤ N) (h : ℕ)
+  (table : Fin 4 → Fin (2 ^ N) → Fin (2 ^ p) → Fin (2 ^ (N - p)) → SignType) :
+  ArithmeticProofFramework.DyadicFourCycleTable N
+def ArithmeticProofFramework.DyadicFourCycleTable.contract : {N : ℕ} →
+  ArithmeticProofFramework.DyadicFourCycleTable N → (Fin 4 → Fin (2 ^ N)) → ℝ :=
+fun {N : ℕ} (t : ArithmeticProofFramework.DyadicFourCycleTable N) (x : Fin 4 → Fin (2 ^ N)) =>
+  (∑ hAbel : Fin (2 ^ t.p),
+      ∑ i₂₃ : Fin (2 ^ t.p),
+        ∑ signType_10 : Fin (2 ^ (N - t.p)),
+          ∑ signType_9 : Fin (2 ^ (N - t.p)),
+            ↑(t.table 0 (x 0) hAbel signType_10) * ↑(t.table 1 (x 1) hAbel signType_9) *
+                ↑(t.table 2 (x 2) i₂₃ signType_9) *
+              ↑(t.table 3 (x 3) i₂₃ signType_10)) /
+    2 ^ t.h
+def ArithmeticProofFramework.oppositePairIndicator : (N : ℕ) → (Fin 4 → Fin (2 ^ N)) → ℤ :=
+fun (N : ℕ) (x : Fin 4 → Fin (2 ^ N)) => if x 0 = x 2 ∧ x 1 = x 3 then 1 else 0
+def GaussianFoundations.Seed.Claim : Prop :=
+¬GaussianFoundations.Seed.CrossingBuilt
+def GaussianFoundations.Seed.CrossingBuilt : Prop :=
+∀ (δ : ℝ),
+  0 < δ →
+    ∀ (C : ℝ),
+      ∀ᶠ (k : ℕ) in Filter.atTop,
+        ∃ (𝓕 : Finset ((Fin 4 → Fin (2 ^ k)) → ℤ)),
+          ↑𝓕.card ≤ 2 ^ (δ * ↑k) ∧
+            (∀ F ∈ 𝓕, GaussianFoundations.Seed.IsThin δ k F) ∧
+              GaussianFoundations.Seed.ofInt ℚ (GaussianFoundations.Seed.crossing (2 ^ k)) ∈
+                GaussianFoundations.Seed.nearSpan ℚ (2 ^ (-(C * ↑k))) 𝓕
+def GaussianFoundations.Seed.IsThin : ℝ → (k : ℕ) → ((Fin 4 → Fin (2 ^ k)) → ℤ) → Prop :=
+fun (δ : ℝ) (k : ℕ) (F : (Fin 4 → Fin (2 ^ k)) → ℤ) =>
+  ∃ (θ : ℝ) (ab : ℕ) (bc : ℕ) (cd : ℕ) (da : ℕ) (ac : ℕ) (bd : ℕ),
+    0 ≤ θ ∧
+      θ ≤ 1 ∧
+        GaussianFoundations.Seed.IsSquare ab bc cd da ac bd F ∧
+          ↑ab ≤ 2 ^ ((θ + δ) * ↑k) ∧
+            ↑cd ≤ 2 ^ ((θ + δ) * ↑k) ∧
+              ↑bc ≤ 2 ^ ((1 - θ + δ) * ↑k) ∧ ↑da ≤ 2 ^ ((1 - θ + δ) * ↑k) ∧ ↑ac ≤ 2 ^ (δ * ↑k) ∧ ↑bd ≤ 2 ^ (δ * ↑k)
+def GaussianFoundations.Seed.IsSquare : {N : ℕ} → ℕ → ℕ → ℕ → ℕ → ℕ → ℕ → ((Fin 4 → Fin N) → ℤ) → Prop :=
+fun {N : ℕ} (ab bc cd da ac bd : ℕ) (F : (Fin 4 → Fin N) → ℤ) =>
+  ∃ (A : Fin N → Fin da → Fin ab → Fin ac → Bool) (B : Fin N → Fin ab → Fin bc → Fin bd → Bool) (C :
+    Fin N → Fin bc → Fin cd → Fin ac → Bool) (D : Fin N → Fin cd → Fin da → Fin bd → Bool),
+    ∀ (x : Fin 4 → Fin N),
+      F x =
+        ∑ i : Fin ab,
+          ∑ j : Fin bc,
+            ∑ k : Fin cd,
+              ∑ l : Fin da,
+                ∑ p : Fin ac,
+                  ∑ q : Fin bd,
+                    if A (x 0) l i p = true ∧ B (x 1) i j q = true ∧ C (x 2) j k p = true ∧ D (x 3) k l q = true then 1
+                    else 0
+def GaussianFoundations.Seed.crossing : (N : ℕ) → (Fin 4 → Fin N) → ℤ :=
+fun (N : ℕ) (x : Fin 4 → Fin N) => if x 0 = x 2 ∧ x 1 = x 3 then 1 else 0
+def GaussianFoundations.Seed.nearSpan.{u_1, u_2} : {ι : Type u_1} →
+  (K : Type u_2) → [inst : Field K] → ℝ → Finset (ι → ℤ) → Submodule K (ι → K) :=
+fun {ι : Type u_1} (K : Type u_2) [Field K] (ε : ℝ) (𝓕 : Finset (ι → ℤ)) =>
+  Submodule.span K
+    (GaussianFoundations.Seed.ofInt K ''
+      {Z : ι → ℤ | GaussianFoundations.Seed.Near ε 𝓕 (GaussianFoundations.Seed.ofInt ℝ Z)})
+def GaussianFoundations.Seed.Near.{u_1} : {ι : Type u_1} → ℝ → Finset (ι → ℤ) → (ι → ℝ) → Prop :=
+fun {ι : Type u_1} (ε : ℝ) (𝓕 : Finset (ι → ℤ)) (v : ι → ℝ) =>
+  ∃ u ∈ Submodule.span ℝ (GaussianFoundations.Seed.ofInt ℝ '' ↑𝓕), ∀ (i : ι), |v i - u i| ≤ ε
+def GaussianFoundations.Seed.ofInt.{u_1, u_2} : {ι : Type u_1} → (K : Type u_2) → [IntCast K] → (ι → ℤ) → ι → K :=
+fun {ι : Type u_1} (K : Type u_2) [IntCast K] (Z : ι → ℤ) (i : ι) => ↑(Z i)
+def GaussianFoundations.Cost.SwapArrayLowerBound : Prop :=
+∃ c > 0,
+  ∀ ρ₀ > 0,
+    ∃ ρ ∈ Set.Ioo 0 ρ₀,
+      ∀ (x : ℝ),
+        GaussianFoundations.Cost.IsBuiltFromBoundedLadders ρ ρ (2 * Real.log 2 + x)
+            (GaussianFoundations.Cost.swapArray Bool) →
+          c * ρ ^ 2 ≤ x
+def GaussianFoundations.Cost.swapArray : (X : Type) → [DecidableEq X] → GaussianFoundations.Cost.Arr X X X X ℤ :=
+fun (X : Type) [DecidableEq X] => Matrix.of fun (i j : X × X) => if i = j.swap then 1 else 0
+def GaussianFoundations.Cost.IsBuiltFromBoundedLadders : {A B A' B' : Type} →
+  [Fintype A] →
+    [Fintype B] → [Fintype A'] → [Fintype B'] → ℝ → ℝ → ℝ → GaussianFoundations.Cost.Arr A B A' B' ℤ → Prop :=
+fun {A B A' B' : Type} [Fintype A] [Fintype B] [Fintype A'] [Fintype B'] (ρ ρ' x : ℝ)
+    (T : GaussianFoundations.Cost.Arr A B A' B' ℤ) =>
+  ∃ (C' : ℝ),
+    ∀ (C δ : ℝ),
+      δ > 0 →
+        ∀ᶠ (k : ℕ) in Filter.atTop,
+          GaussianFoundations.Cost.Shot ρ ρ' (Real.exp (C' * ↑k)) (Real.exp (C * ↑k)) (δ * ↑k) (x * ↑k)
+            (GaussianFoundations.Cost.power k T)
+def GaussianFoundations.Cost.Shot : {A B A' B' : Type} →
+  [Fintype A] →
+    [Fintype B] →
+      [Fintype A'] → [Fintype B'] → ℝ → ℝ → ℝ → ℝ → ℝ → ℝ → GaussianFoundations.Cost.Arr A B A' B' ℤ → Prop :=
+fun {A B A' B' : Type} [Fintype A] [Fintype B] [Fintype A'] [Fintype B'] (ρ ρ' b H d x : ℝ)
+    (T : GaussianFoundations.Cost.Arr A B A' B' ℤ) =>
+  ∃ (n : ℕ),
+    0 < n ∧
+      ↑n ≤ b ∧
+        ∃ (F : Finset (Matrix ((A' × Fin n) × B' × Fin n) ((A × Fin n) × B × Fin n) ℤ)),
+          GaussianFoundations.Cost.Near H F (GaussianFoundations.Cost.spare n T) ∧
+            ↑F.card ≤ Real.exp d ∧ ∀ f ∈ F, GaussianFoundations.Cost.Net 1 ρ ρ' b (x + 2 * Real.log ↑n + d) f
+def GaussianFoundations.Cost.power : {A B A' B' R : Type} →
+  [CommRing R] →
+    (k : ℕ) →
+      GaussianFoundations.Cost.Arr A B A' B' R →
+        GaussianFoundations.Cost.Arr (Fin k → A) (Fin k → B) (Fin k → A') (Fin k → B') R :=
+fun {A B A' B' R : Type} [CommRing R] (k : ℕ) (T : GaussianFoundations.Cost.Arr A B A' B' R) =>
+  Matrix.of fun (i : (Fin k → A') × (Fin k → B')) (j : (Fin k → A) × (Fin k → B)) =>
+    ∏ t : Fin k, T (i.1 t, i.2 t) (j.1 t, j.2 t)
+def GaussianFoundations.Cost.spare : {A B A' B' R : Type} →
+  [CommRing R] →
+    (n : ℕ) →
+      GaussianFoundations.Cost.Arr A B A' B' R →
+        GaussianFoundations.Cost.Arr (A × Fin n) (B × Fin n) (A' × Fin n) (B' × Fin n) R :=
+fun {A B A' B' R : Type} [CommRing R] (n : ℕ) (T : GaussianFoundations.Cost.Arr A B A' B' R) =>
+  GaussianFoundations.Cost.tens T 1
+def GaussianFoundations.Cost.tens : {A B A' B' C D C' D' R : Type} →
+  [CommRing R] →
+    GaussianFoundations.Cost.Arr A B A' B' R →
+      GaussianFoundations.Cost.Arr C D C' D' R → GaussianFoundations.Cost.Arr (A × C) (B × D) (A' × C') (B' × D') R :=
+fun {A B A' B' C D C' D' R : Type} [CommRing R] (T : GaussianFoundations.Cost.Arr A B A' B' R)
+    (S : GaussianFoundations.Cost.Arr C D C' D' R) =>
+  Matrix.of fun (i : (A' × C') × B' × D') (j : (A × C) × B × D) =>
+    T (i.1.1, i.2.1) (j.1.1, j.2.1) * S (i.1.2, i.2.2) (j.1.2, j.2.2)
+@[reducible] def GaussianFoundations.Cost.Arr : Type → Type → Type → Type → Type → Type :=
+fun (A B A' B' R : Type) => Matrix (A' × B') (A × B) R
+def GaussianFoundations.Cost.Near : {α β R : Type} →
+  [Fintype α] → [Fintype β] → [CommRing R] → ℝ → Finset (Matrix α β ℤ) → Matrix α β R → Prop :=
+fun {α β R : Type} [Fintype α] [Fintype β] [CommRing R] (H : ℝ) (F : Finset (Matrix α β ℤ)) (T : Matrix α β R) =>
+  ∀ (ℓ : Matrix α β ℤ),
+    GaussianFoundations.Cost.Bdd H ℓ →
+      (∀ f ∈ F, GaussianFoundations.Cost.pair ℓ f = 0) → GaussianFoundations.Cost.pair ℓ T = 0
+def GaussianFoundations.Cost.Bdd : {α β : Type} → ℝ → Matrix α β ℤ → Prop :=
+fun {α β : Type} (B : ℝ) (T : Matrix α β ℤ) => ∀ (i : α) (j : β), |↑(T i j)| ≤ B
+def GaussianFoundations.Cost.pair : {α β R : Type} →
+  [Fintype α] → [Fintype β] → [CommRing R] → Matrix α β ℤ → Matrix α β R → R :=
+fun {α β R : Type} [Fintype α] [Fintype β] [CommRing R] (ℓ : Matrix α β ℤ) (T : Matrix α β R) =>
+  ∑ i : α, ∑ j : β, ↑(ℓ i j) * T i j
+def GaussianFoundations.Cost.Net : {A B A' B' : Type} →
+  ℝ → ℝ → ℝ → ℝ → ℝ → GaussianFoundations.Cost.Arr A B A' B' ℤ → Prop :=
+fun {A B A' B' : Type} (τ ρ ρ' b x : ℝ) (T : GaussianFoundations.Cost.Arr A B A' B' ℤ) =>
+  ∃ (p : ℕ) (q : ℕ) (s : ℕ) (s' : ℕ),
+    0 < p ∧
+      0 < q ∧
+        0 < s ∧
+          0 < s' ∧
+            ↑p * ↑q * ↑s * ↑s' ≤ b ∧
+              GaussianFoundations.Cost.Ladder b p q s s' T ∧
+                τ * (Real.log ↑p + Real.log ↑q) + ρ * Real.log ↑s + ρ' * Real.log ↑s' ≤ x
+def GaussianFoundations.Cost.Ladder : {A B A' B' : Type} →
+  ℝ → ℕ → ℕ → ℕ → ℕ → GaussianFoundations.Cost.Arr A B A' B' ℤ → Prop :=
+fun {A B A' B' : Type} (b : ℝ) (p q s s' : ℕ) (T : GaussianFoundations.Cost.Arr A B A' B' ℤ) =>
+  ∃ (U : GaussianFoundations.Cost.Arr A B (Fin p) (Fin q) ℤ) (O : GaussianFoundations.Cost.Arr (Fin p) (Fin q) A' B' ℤ),
+    GaussianFoundations.Cost.HasTwoPartyFactorization b s U ∧
+      GaussianFoundations.Cost.HasTwoPartyFactorization b s' O ∧ T = O * U
+def GaussianFoundations.Cost.HasTwoPartyFactorization : {A B A' B' : Type} →
+  ℝ → ℕ → GaussianFoundations.Cost.Arr A B A' B' ℤ → Prop :=
+fun {A B A' B' : Type} (b : ℝ) (s : ℕ) (U : GaussianFoundations.Cost.Arr A B A' B' ℤ) =>
+  ∃ (f : Fin s → Matrix A' A ℤ) (g : Fin s → Matrix B' B ℤ),
+    (∀ (t : Fin s), GaussianFoundations.Cost.Bdd b (f t)) ∧
+      (∀ (t : Fin s), GaussianFoundations.Cost.Bdd b (g t)) ∧
+        ∀ (i : A' × B') (j : A × B), U i j = ∑ t : Fin s, f t i.1 j.1 * g t i.2 j.2
+@[reducible] def Frozen.Point : ℕ → Type :=
+fun (n : ℕ) => Fin 4 → Fin (2 ^ n)
+def Frozen.edgeTable : ArithmeticProofFramework.DyadicFourCycleTable 1 :=
+{ p := 0, hp := Frozen.edgeTable._proof_1, h := 4,
+  table := fun (a : Fin 4) (x : Fin (2 ^ 1)) (x_1 : Fin (2 ^ 0)) (x_2 : Fin (2 ^ (1 - 0))) => if a = 0 then -1 else 1 }
+def Frozen.good : Frozen.Point 1 → ℤ :=
+ArithmeticProofFramework.oppositePairIndicator 1
+def Frozen.bad : Frozen.Point 1 → ℤ :=
+fun (x : Frozen.Point 1) => 0
+def Frozen.NontrivialCase : (Frozen.Point 1 → ℤ) → Prop :=
+fun (Z : Frozen.Point 1 → ℤ) =>
+  (Z fun (x : Fin 4) => 0) = 1 ∧ Z ![0, 0, 1, 0] = 0 ∧ (Frozen.edgeTable.contract fun (x : Fin 4) => 0) < 0
+def Frozen.Hyp : (Frozen.Point 1 → ℤ) → Prop :=
+fun (Z : Frozen.Point 1 → ℤ) =>
+  ∀ (x : Fin 4 → Fin (2 ^ 1)),
+    |1 / 2 * ↑(ArithmeticProofFramework.oppositePairIndicator 1 x) - Frozen.edgeTable.contract x - ↑(Z x)| ≤ 1 / 4
+Frozen.edgeValue (x : Frozen.Point 1) : Frozen.edgeTable.contract x = -1 / 4
+Frozen.tight (x : Frozen.Point 1) :
+  |1 / 2 * ↑(ArithmeticProofFramework.oppositePairIndicator 1 x) - Frozen.edgeTable.contract x - ↑(Frozen.good x)| =
+    1 / 4
+Frozen.satisfier : Frozen.NontrivialCase Frozen.good ∧ Frozen.Hyp Frozen.good
+Frozen.excluded : ¬Frozen.Hyp Frozen.bad
+Frozen.boundary : ArithmeticProofFramework.HasDyadicCycleApproximation 1 1 (1 / 2) (1 / 4)

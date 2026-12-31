@@ -1,0 +1,17 @@
+PASS edgeValue: edgeTable.contract x = -1/4 at all 16 points :: values=[Fraction(-1, 4)]
+PASS edgeValue is a real quotient (floor(-4/16) = -1 and trunc(-4/16) = 0 both differ from -1/4)
+PASS tight: residual with Z = good equals 1/4 at all 16 points :: values=[Fraction(1, 4)]
+PASS satisfier/NontrivialCase: good (fun _ => 0) = 1
+PASS satisfier/NontrivialCase: good ![0,0,1,0] = 0
+PASS satisfier/NontrivialCase: edgeTable.contract (fun _ => 0) < 0
+PASS satisfier/Hyp good holds
+PASS excluded: Hyp bad fails
+PASS excluded: the residual at the witness point (fun _ => 0) is 3/4 > 1/4
+PASS excluded: bad violates exactly at the 4 points with ind = 1 :: violations=[(0, 0, 0, 0), (0, 1, 0, 1), (1, 0, 1, 0), (1, 1, 1, 1)]
+PASS excluded (stronger): with edgeTable, Z = good is the unique function satisfying Hyp
+PASS boundary parameters are the binder's at N = C = 1: theta = 1/2, acc = 1/4
+PASS boundary: witness (t = fun _ => edgeTable, Z = good) satisfies the predicate body
+PASS boundary: the bound is attained with equality (max residual = acc exactly)
+PASS boundary: J = 1 is admitted by the binder guard for every delta > 0 (1 <= 2^(delta*1))
+------------------------------------------------------------------------
+check_given_controls.py: 15 checks, 15 passed, 0 failed

@@ -1,0 +1,42 @@
+Closed application and transitive kernel dependencies
+LOCK cf3b903bd50273311dca4b004a32a593ed0adcf487e3fcd4956f3a240c5d3b2b bridge
+Frozen.lean SHA-256 cf3b903bd50273311dca4b004a32a593ed0adcf487e3fcd4956f3a240c5d3b2b
+Frozen.olean SHA-256 50587985195f904041dc001b59cde72c419bc75687336a7e7513ac2aafe7d054
+Proof.lean SHA-256 086c2017cc1e198badd5a9e2113b9046eddc3cb704ed752a86e4a01c63e321fa
+Proof.olean SHA-256 2044554c6ab5fa00ca19dd24a7cf2d8c177c0d38ca5c0a1f2a96b82cec6ff8c8
+REPLAY.log SHA-256 5b63383736da1642bdcfcfd5154fa7ad14b93b9689499b1e9ec7dfd4ffce73b7
+FinalClosure.lean SHA-256 63d2ca478532ef8a8c59e204a8acd9ac8674e8c5fcf0bba5dfed2b8c63b7cd84
+Trace SHA-256 6171ea9c4b8a45af0a3d578750befade3c4c29d3364a92c0e95ed327527d8716
+Gate 1 trace SHA-256 6dd3cf24ae1b2f57861ec5e105231f572845823392e3648b778f50ad4c01180d
+Lean 4.34.1 5045d0056413266e57c625dcd7c365b10e377c52
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+constantterm-gln 9924a353b78b2920c20fdf585ae0e302d6206451
+alpoge-anon-claude d4095ece07abc1a29b3b774a14932f72dc158b13
+The official replay transcript matches the locked source and proof. Frozen.olean matches Gate 1 byte for byte.
+An auxiliary Lean module imports the successful replay and checks the stored types and applications.
+Each walk includes the root, all kernel types and values, and inductive and recursor references via ConstantInfo.getUsedConstantsAsSet.
+FinalCheck.application = Frozen.adapter frozenCore : GaussianFoundations.Cost.SwapArrayLowerBound
+Frozen.adapter = fun h => GaussianFoundations.Cost.MonotoneAdditiveFunctionalsPrice.swapArrayLowerBound_of_claim (h ArithmeticProofFramework.DyadicCycleBound.dyadicCycleLowerBound)
+consumer GaussianFoundations.Cost.MonotoneAdditiveFunctionalsPrice.swapArrayLowerBound_of_claim 42352 constants #[propext, Classical.choice, Quot.sound]
+adapter Frozen.adapter 65006 constants #[propext, Classical.choice, Quot.sound]
+core frozenCore 23815 constants #[propext, Classical.choice, Quot.sound]
+application FinalCheck.application 65103 constants #[propext, Classical.choice, Quot.sound]
+ROOT consumer GaussianFoundations.Cost.MonotoneAdditiveFunctionalsPrice.swapArrayLowerBound_of_claim 42352 constants 1530 modules #[propext, Classical.choice, Quot.sound]
+ROOT adapter Frozen.adapter 65006 constants 2207 modules #[propext, Classical.choice, Quot.sound]
+ROOT core frozenCore 23815 constants 934 modules #[propext, Classical.choice, Quot.sound]
+ROOT application FinalCheck.application 65103 constants 2210 modules #[propext, Classical.choice, Quot.sound]
+DIRECT adapter P.Framework.TensorValuations.DyadicCycleApproximation.DyadicCycleLowerBound ArithmeticProofFramework.DyadicCycleBound.dyadicCycleLowerBound
+DIRECT adapter Frozen Frozen.Consumer
+DIRECT adapter Frozen Frozen.Statement
+DIRECT adapter GaussianModel.Foundations.CostComplexityMeasures.SupportingFunctionalsPrice.Main GaussianFoundations.Cost.MonotoneAdditiveFunctionalsPrice.swapArrayLowerBound_of_claim
+DIRECT application Frozen Frozen.adapter
+DIRECT application GaussianModel.Foundations.CostComplexityMeasures.Ladders.Defs GaussianFoundations.Cost.SwapArrayLowerBound
+DIRECT application Proof frozenCore
+CORE UPSTREAM MODULE GaussianModel.Foundations.PlanarCrossing.ApproximateSpans
+CORE UPSTREAM MODULE GaussianModel.Foundations.PlanarCrossing.Defs
+CORE UPSTREAM MODULE P.Framework.TensorValuations.DyadicCycleApproximation.DyadicFourCycleTable
+The complete bare consumer and adapter rows match Gate 1 by owner, name and direct flag.
+frozenCore reaches the two pinned propositions, neither native proof, no native dyadic lower-bound module and no pricing theorem.
+The application reaches both the native ALP12 proof and the unchanged GLN consumer. It contains exactly the union of the adapter and core closures plus the local application root.
+GaussianFoundations.Seed.Claim is present. GaussianFoundations.Seed.claim and GaussianModel.Foundations.PlanarCrossing.Main are absent from the environment and every closure.
+PASS Frozen.adapter frozenCore supplies GaussianFoundations.Cost.SwapArrayLowerBound

@@ -1,0 +1,135 @@
+INFO | python 3.15.3 optimize=0
+INFO | packet dir [path withheld]
+PASS | inventory is exactly CLAIM.md, Frozen.lean, SHA256SUMS, TYPES.txt | found CLAIM.md,Frozen.lean,SHA256SUMS,TYPES.txt
+INFO | mode CLAIM.md 444 size 1136
+INFO | mode Frozen.lean 444 size 3537
+INFO | mode SHA256SUMS 444 size 229
+INFO | mode TYPES.txt 444 size 21285
+PASS | sha256 CLAIM.md matches packet SHA256SUMS | 37eee4781e4e904c071344a895a9ee25d6df8e562548ed61f4e204ddd2f2d37a
+PASS | sha256 Frozen.lean matches packet SHA256SUMS | dbea44d57ccdb4d5c05f40019de1b16ccce80cdfd6078eacaf0d4d7bfe353f80
+PASS | sha256 TYPES.txt matches packet SHA256SUMS | 87a6d28b88904396529c0d9029a569173e45ca7de5567190056a2d39a384e2fa
+PASS | CLAIM.md decodes as strict UTF-8
+PASS | CLAIM.md is NFC-normalised
+PASS | Frozen.lean decodes as strict UTF-8
+PASS | Frozen.lean is NFC-normalised
+PASS | TYPES.txt decodes as strict UTF-8
+PASS | TYPES.txt is NFC-normalised
+PASS | CLAIM.md: no invisible / combining / look-alike / control characters
+INFO | Frozen.lean non-ASCII U+00AC ¬ cat=Sm count=2 (NOT SIGN)
+INFO | Frozen.lean non-ASCII U+00B7 · cat=Po count=5 (MIDDLE DOT)
+INFO | Frozen.lean non-ASCII U+2115 ℕ cat=Lu count=2 (DOUBLE-STRUCK CAPITAL N)
+INFO | Frozen.lean non-ASCII U+211A ℚ cat=Lu count=13 (DOUBLE-STRUCK CAPITAL Q)
+INFO | Frozen.lean non-ASCII U+211D ℝ cat=Lu count=10 (DOUBLE-STRUCK CAPITAL R)
+INFO | Frozen.lean non-ASCII U+2124 ℤ cat=Lu count=2 (DOUBLE-STRUCK CAPITAL Z)
+INFO | Frozen.lean non-ASCII U+2190 ← cat=Sm count=1 (LEFTWARDS ARROW)
+INFO | Frozen.lean non-ASCII U+2192 → cat=Sm count=6 (RIGHTWARDS ARROW)
+INFO | Frozen.lean non-ASCII U+2194 ↔ cat=Sm count=1 (LEFT RIGHT ARROW)
+INFO | Frozen.lean non-ASCII U+2200 ∀ cat=Sm count=2 (FOR ALL)
+INFO | Frozen.lean non-ASCII U+2203 ∃ cat=Sm count=3 (THERE EXISTS)
+INFO | Frozen.lean non-ASCII U+2208 ∈ cat=Sm count=4 (ELEMENT OF)
+INFO | Frozen.lean non-ASCII U+2227 ∧ cat=Sm count=11 (LOGICAL AND)
+INFO | Frozen.lean non-ASCII U+2264 ≤ cat=Sm count=2 (LESS-THAN OR EQUAL TO)
+INFO | Frozen.lean non-ASCII U+27E8 ⟨ cat=Ps count=6 (MATHEMATICAL LEFT ANGLE BRACKET)
+INFO | Frozen.lean non-ASCII U+27E9 ⟩ cat=Pe count=6 (MATHEMATICAL RIGHT ANGLE BRACKET)
+PASS | Frozen.lean: no invisible / combining / look-alike / control characters
+INFO | TYPES.txt non-ASCII U+00AC ¬ cat=Sm count=2 (NOT SIGN)
+INFO | TYPES.txt non-ASCII U+00D7 × cat=Sm count=27 (MULTIPLICATION SIGN)
+INFO | TYPES.txt non-ASCII U+03B1 α cat=Ll count=23 (GREEK SMALL LETTER ALPHA)
+INFO | TYPES.txt non-ASCII U+03B2 β cat=Ll count=23 (GREEK SMALL LETTER BETA)
+INFO | TYPES.txt non-ASCII U+03B4 δ cat=Ll count=14 (GREEK SMALL LETTER DELTA)
+INFO | TYPES.txt non-ASCII U+03B5 ε cat=Ll count=8 (GREEK SMALL LETTER EPSILON)
+INFO | TYPES.txt non-ASCII U+03B8 θ cat=Ll count=7 (GREEK SMALL LETTER THETA)
+INFO | TYPES.txt non-ASCII U+03B9 ι cat=Ll count=22 (GREEK SMALL LETTER IOTA)
+INFO | TYPES.txt non-ASCII U+03C1 ρ cat=Ll count=18 (GREEK SMALL LETTER RHO)
+INFO | TYPES.txt non-ASCII U+03C3 σ cat=Ll count=2 (GREEK SMALL LETTER SIGMA)
+INFO | TYPES.txt non-ASCII U+03C4 τ cat=Ll count=2 (GREEK SMALL LETTER TAU)
+INFO | TYPES.txt non-ASCII U+1DA0 ᶠ cat=Lm count=3 (MODIFIER LETTER SMALL F)
+INFO | TYPES.txt non-ASCII U+2016 ‖ cat=Po count=2 (DOUBLE VERTICAL LINE)
+INFO | TYPES.txt non-ASCII U+2022 • cat=Po count=2 (BULLET)
+INFO | TYPES.txt non-ASCII U+2080 ₀ cat=No count=2 (SUBSCRIPT ZERO)
+INFO | TYPES.txt non-ASCII U+2082 ₂ cat=No count=4 (SUBSCRIPT TWO)
+INFO | TYPES.txt non-ASCII U+2102 ℂ cat=Lu count=1 (DOUBLE-STRUCK CAPITAL C)
+INFO | TYPES.txt non-ASCII U+2113 ℓ cat=Ll count=6 (SCRIPT SMALL L)
+INFO | TYPES.txt non-ASCII U+2115 ℕ cat=Lu count=39 (DOUBLE-STRUCK CAPITAL N)
+INFO | TYPES.txt non-ASCII U+211A ℚ cat=Lu count=16 (DOUBLE-STRUCK CAPITAL Q)
+INFO | TYPES.txt non-ASCII U+211D ℝ cat=Lu count=71 (DOUBLE-STRUCK CAPITAL R)
+INFO | TYPES.txt non-ASCII U+2124 ℤ cat=Lu count=41 (DOUBLE-STRUCK CAPITAL Z)
+INFO | TYPES.txt non-ASCII U+2191 ↑ cat=Sm count=44 (UPWARDS ARROW)
+INFO | TYPES.txt non-ASCII U+2192 → cat=Sm count=271 (RIGHTWARDS ARROW)
+INFO | TYPES.txt non-ASCII U+2194 ↔ cat=Sm count=3 (LEFT RIGHT ARROW)
+INFO | TYPES.txt non-ASCII U+2200 ∀ cat=Sm count=61 (FOR ALL)
+INFO | TYPES.txt non-ASCII U+2203 ∃ cat=Sm count=21 (THERE EXISTS)
+INFO | TYPES.txt non-ASCII U+2208 ∈ cat=Sm count=12 (ELEMENT OF)
+INFO | TYPES.txt non-ASCII U+220F ∏ cat=Sm count=1 (N-ARY PRODUCT)
+INFO | TYPES.txt non-ASCII U+2211 ∑ cat=Sm count=10 (N-ARY SUMMATION)
+INFO | TYPES.txt non-ASCII U+221A √ cat=Sm count=1 (SQUARE ROOT)
+INFO | TYPES.txt non-ASCII U+2227 ∧ cat=Sm count=44 (LOGICAL AND)
+INFO | TYPES.txt non-ASCII U+2260 ≠ cat=Sm count=3 (NOT EQUAL TO)
+INFO | TYPES.txt non-ASCII U+2264 ≤ cat=Sm count=37 (LESS-THAN OR EQUAL TO)
+INFO | TYPES.txt non-ASCII U+22A5 ⊥ cat=Sm count=6 (UP TACK)
+INFO | TYPES.txt non-ASCII U+1D4D5 𝓕 cat=Lu count=11 (MATHEMATICAL BOLD SCRIPT CAPITAL F)
+PASS | TYPES.txt: no invisible / combining / look-alike / control characters
+PASS | CLAIM.md is pure ASCII
+PASS | Frozen.lean has exactly one `def Statement : Prop :=` | HasFlat (EuclideanSpace ℝ (Fin 2)) ℚ → GaussianFoundations.Seed.Claim
+PASS | TYPES.txt prints Frozen.Statement | HasFlat (EuclideanSpace ℝ (Fin 2)) ℚ → GaussianFoundations.Seed.Claim
+PASS | CLAIM.md states exactly one implication in backticks | HasFlat (EuclideanSpace R (Fin 2)) Q -> GaussianFoundations.Seed.Claim
+PASS | Statement body in Frozen.lean is the expected token string
+PASS | Statement body: Frozen.lean == TYPES.txt #print
+PASS | Statement body: Frozen.lean == CLAIM.md (R->U+211D, Q->U+211A, '->'->U+2192)
+PASS | Statement body non-ASCII is only U+211D, U+211A, U+2192
+PASS | Statement body has exactly one arrow and no binder
+PASS | TYPES.txt: Frozen.Statement : Prop (closed proposition, no parameters)
+PASS | Frozen.lean: Consumer := GaussianFoundations.Cost.SwapArrayLowerBound
+PASS | TYPES.txt: Frozen.Consumer unfolds to GaussianFoundations.Cost.SwapArrayLowerBound
+PASS | adapter term is `fun h => ...swapArrayLowerBound_of_claim (h (Dim.final_hasFlat 2))` | fun h => GaussianFoundations.Cost.MonotoneAdditiveFunctionalsPrice.swapArrayLowerBound_of_claim (h (Dim.final_hasFlat 2))
+PASS | adapter term uses its hypothesis h (Statement is consumed, not discarded)
+PASS | TYPES.txt: Frozen.adapter : Frozen.Statement -> Frozen.Consumer
+PASS | TYPES.txt: swapArrayLowerBound_of_claim takes Seed.Claim, returns SwapArrayLowerBound
+PASS | TYPES.txt: Dim.final_hasFlat 2 : HasFlat (EuclideanSpace R (Fin 2)) Q
+PASS | TYPES.txt: final_hasFlat is stated for every n (plane is the n = 2 instance)
+PASS | Frozen.lean does not mention Seed.claim (lower-case c)
+PASS | Frozen.lean does not mention PlanarCrossing
+PASS | Frozen.lean imports are Mathlib + one OAI module + one GaussianModel module | Mathlib,OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.DimFinal,GaussianModel.Foundations.CostComplexityMeasures.SupportingFunctionalsPrice.Main
+PASS | Frozen.lean has no sorry/axiom/variable/instance/notation/macro/set_option/... keyword
+PASS | Frozen.lean has no block comments and no `open ... in` / `omit` / `include`
+PASS | Frozen.lean opens exactly the Flat namespace (before Statement) and Seed (after the tests section) | OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat ; GaussianFoundations.Seed
+PASS | `open GaussianFoundations.Seed` comes after Statement, Consumer and adapter
+INFO | Frozen.lean declarations: Statement, Consumer, adapter, Plane, Hyp, origin, east, north, NontrivialCase, good, satisfier, project, bad, projected, excluded, oneBitSquare, boundary
+PASS | Frozen.lean does not redeclare HasFlat, TF, Claim, CrossingBuilt, IsThin, IsSquare, crossing, nearSpan
+PASS | TYPES.txt: HasFlat P K := exists F : TF P K, F.Modular /\ F.dist = dist, classes [Dist P] [Field K]
+PASS | Frozen.lean: `example : HasFlat Plane Q <-> exists F, Hyp F := Iff.rfl` present
+PASS | TYPES.txt: Seed.Claim := not CrossingBuilt
+INFO | CrossingBuilt body: ∀ (δ : ℝ), 0 < δ → ∀ (C : ℝ), ∀ᶠ (k : ℕ) in Filter.atTop, ∃ (𝓕 : Finset ((Fin 4 → Fin (2 ^ k)) → ℤ)), ↑𝓕.card ≤ 2 ^ (δ * ↑k) ∧ (∀ F ∈ 𝓕, GaussianFoundations.Seed.IsThin δ k F) ∧ GaussianFoundations.Seed.ofInt ℚ (GaussianFoundations.Seed.crossing (2 ^ k)) ∈ GaussianFoundations.Seed.nearSpan ℚ (2 ^ (-(C * ↑k))) 𝓕
+PASS | CrossingBuilt binder order: forall delta, 0 < delta, forall C, eventually k, exists family, card, thin, nearSpan | [0, 11, 19, 30, 58, 102, 137, 257]
+PASS | CrossingBuilt family type is Finset ((Fin 4 -> Fin (2 ^ k)) -> Z) and target is crossing (2 ^ k) over Q
+PASS | `Frozen.boundary C` is verbatim the CrossingBuilt body at delta = 1, k = 1 | instantiated: ∃ (S : Finset ((Fin 4 → Fin (2 ^ 1)) → ℤ)), ↑S.card ≤ 2 ^ (1 * ↑1) ∧ (∀ F ∈ S, GaussianFoundations.Seed.IsThin 1 1 F) ∧ GaussianFoundations.Seed.ofInt ℚ (GaussianFoundations.Seed.crossing (2 ^ 1)) ∈ GaussianFoundations.Seed.nearSpan ℚ (2 ^ (-(C * ↑1))) S
+INFO | arith line 25: GaussianFoundations.Seed.nearSpan ℚ (2 ^ (-(C * ↑1))) S
+INFO | arith line 31: GaussianFoundations.Seed.nearSpan ℚ (2 ^ (-(1 * ↑1))) S
+INFO | arith line 118: fun {P K : Type} [Field K] (F : TF P K) (p q : P) => F.real (Ten.wire K p q Bool) / Real.log 2
+INFO | arith line 167: ↑(Fintype.card J) ≤ D ∧ (∀ (j : J), S (f j)) ∧ Lift.Torus r (u - ∑ j : J, f j)
+INFO | arith line 170: fun {K : Type} [Field K] {I : Type} (r : ℝ) (u : I → K) => ∃ (v : I → K), Lift.Whole (u - v) ∧ Lift.Small r v
+INFO | arith line 188: GaussianFoundations.Seed.nearSpan ℚ (2 ^ (-(C * ↑k))) 𝓕
+INFO | arith line 197: ↑bc ≤ 2 ^ ((1 - θ + δ) * ↑k) ∧ ↑da ≤ 2 ^ ((1 - θ + δ) * ↑k) ∧ ↑ac ≤ 2 ^ (δ * ↑k) ∧ ↑bd ≤ 2 ^ (δ * ↑k)
+INFO | arith line 222: ∃ u ∈ Submodule.span ℝ (GaussianFoundations.Seed.ofInt ℝ '' ↑𝓕), ∀ (i : ι), |v i - u i| ≤ ε
+PASS | TYPES.txt: no Nat.sub / Nat.div / pred / toNat / natAbs / floor / ceil
+INFO | CLAIM.md names `Frozen.Consumer`: in Frozen.lean=False, in TYPES.txt=True
+INFO | CLAIM.md names `GaussianFoundations.Cost.SwapArrayLowerBound`: in Frozen.lean=True, in TYPES.txt=True
+INFO | CLAIM.md names `Frozen.adapter`: in Frozen.lean=False, in TYPES.txt=True
+INFO | CLAIM.md names `GaussianFoundations.Cost.MonotoneAdditiveFunctionalsPrice.swapArrayLowerBound_of_claim`: in Frozen.lean=True, in TYPES.txt=True
+INFO | CLAIM.md names `GaussianFoundations.Seed.Claim`: in Frozen.lean=True, in TYPES.txt=True
+INFO | CLAIM.md names `GaussianFoundations.Seed.claim`: in Frozen.lean=False, in TYPES.txt=False
+INFO | CLAIM.md names `GaussianModel.Foundations.PlanarCrossing.Main`: in Frozen.lean=False, in TYPES.txt=False
+INFO | CLAIM.md names `Frozen.satisfier`: in Frozen.lean=False, in TYPES.txt=True
+INFO | CLAIM.md names `Frozen.excluded`: in Frozen.lean=False, in TYPES.txt=True
+INFO | CLAIM.md names `Frozen.boundary`: in Frozen.lean=False, in TYPES.txt=True
+INFO | CLAIM.md names `C`: in Frozen.lean=True, in TYPES.txt=True
+PASS | CLAIM.md name `GaussianFoundations.Seed.Claim` is used by Frozen.lean
+PASS | CLAIM.md name `GaussianFoundations.Cost.SwapArrayLowerBound` is used by Frozen.lean
+PASS | CLAIM.md name `GaussianFoundations.Cost.MonotoneAdditiveFunctionalsPrice.swapArrayLowerBound_of_claim` is used by Frozen.lean
+PASS | CLAIM.md name `Dim.final_hasFlat 2` is used by Frozen.lean
+PASS | CLAIM.md control `Frozen.satisfier` exists in Frozen.lean and TYPES.txt
+PASS | CLAIM.md control `Frozen.excluded` exists in Frozen.lean and TYPES.txt
+PASS | CLAIM.md control `Frozen.boundary` exists in Frozen.lean and TYPES.txt
+PASS | CLAIM.md control `Frozen.Consumer` exists in Frozen.lean and TYPES.txt
+PASS | CLAIM.md control `Frozen.adapter` exists in Frozen.lean and TYPES.txt
+SUMMARY | 55 checks, 0 failed

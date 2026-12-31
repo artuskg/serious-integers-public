@@ -1,0 +1,34 @@
+PASS sha256 of CLAIM.md matches SHA256SUMS
+PASS sha256 of Frozen.lean matches SHA256SUMS
+PASS sha256 of TYPES.txt matches SHA256SUMS
+PASS CLAIM.md quotes the Frozen.lean hash and it equals the hash of the staged bytes
+INFO CLAIM.md non-ASCII code points:
+PASS CLAIM.md: no format/control/combining/odd-space characters (categories present: ) :: risky=[] ctrl=[]
+INFO Frozen.lean non-ASCII code points: U+00AC(NOT SIGN) U+00B7(MIDDLE DOT) U+00B9(SUPERSCRIPT ONE) U+2022(BULLET) U+207B(SUPERSCRIPT MINUS) U+2115(DOUBLE-STRUCK CAPITAL N) U+211A(DOUBLE-STRUCK CAPITAL Q) U+211D(DOUBLE-STRUCK CAPITAL R) U+2124(DOUBLE-STRUCK CAPITAL Z) U+2190(LEFTWARDS ARROW) U+2191(UPWARDS ARROW) U+2192(RIGHTWARDS ARROW) U+2200(FOR ALL) U+2203(THERE EXISTS) U+2227(LOGICAL AND) U+2260(NOT EQUAL TO) U+2264(LESS-THAN OR EQUAL TO) U+22A5(UP TACK) U+27E8(MATHEMATICAL LEFT ANGLE BRACKET) U+27E9(MATHEMATICAL RIGHT ANGLE BRACKET)
+PASS Frozen.lean: no format/control/combining/odd-space characters (categories present: Lu,No,Pe,Po,Ps,Sm) :: risky=[] ctrl=[]
+INFO TYPES.txt non-ASCII code points: U+00AC(NOT SIGN) U+03B4(GREEK SMALL LETTER DELTA) U+03B8(GREEK SMALL LETTER THETA) U+03BA(GREEK SMALL LETTER KAPPA) U+03C3(GREEK SMALL LETTER SIGMA) U+1DA0(MODIFIER LETTER SMALL F) U+2016(DOUBLE VERTICAL LINE) U+2022(BULLET) U+2082(SUBSCRIPT TWO) U+2083(SUBSCRIPT THREE) U+2102(DOUBLE-STRUCK CAPITAL C) U+2115(DOUBLE-STRUCK CAPITAL N) U+211A(DOUBLE-STRUCK CAPITAL Q) U+211D(DOUBLE-STRUCK CAPITAL R) U+2124(DOUBLE-STRUCK CAPITAL Z) U+2191(UPWARDS ARROW) U+2192(RIGHTWARDS ARROW) U+2194(LEFT RIGHT ARROW) U+2200(FOR ALL) U+2203(THERE EXISTS) U+2208(ELEMENT OF) U+2211(N-ARY SUMMATION) U+2227(LOGICAL AND) U+2260(NOT EQUAL TO) U+2264(LESS-THAN OR EQUAL TO) U+22A5(UP TACK)
+PASS TYPES.txt: no format/control/combining/odd-space characters (categories present: Ll,Lm,Lu,No,Po,Sm) :: risky=[] ctrl=[]
+PASS Frozen.lean (comments stripped) uses none of: sorry/admit/axiom/notation/macro/instance/variable/attribute/set_option/... :: hits=[]
+INFO declarations in Frozen.lean: Statement, Consumer, adapter, edgeTable, Point, good, bad, NontrivialCase, Hyp, edgeValue, tight, satisfier, excluded, boundary, Plane, goodFlat, flatSatisfier, twoLog, peak, entry, peak_le, peak_mul, badFlat, scalarSupply, reversedPrice, flatExcluded
+PASS no local declaration shadows a name used by Statement / Consumer / adapter :: overlap=[]
+PASS declarations are unique
+PASS the only `open` in scope for Statement/Consumer/adapter is the OAI Flat namespace :: ['open OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat']
+PASS exactly three imports
+PASS Frozen.lean source of Statement :: def Statement : Prop := HasFlat (EuclideanSpace ℝ (Fin 2)) ℚ → ArithmeticProofFramework.DyadicCycleLowerBound
+PASS TYPES.txt prints the same elaborated Statement, a closed Prop with no parameters
+PASS TYPES.txt: Consumer is exactly Nonempty ArithmeticProofFramework.LiouvilleFlatCertificate
+PASS TYPES.txt: the upstream theorem at 2 has literally the Statement's hypothesis as its type
+PASS TYPES.txt: the downstream lemma's only hypothesis is the Statement's conclusion
+PASS TYPES.txt: adapter term is  fun h => <downstream lemma> (h (Dim.final_hasFlat 2))
+PASS TYPES.txt: HasFlat resolves to the OAI constant and unfolds to  exists F, F.Modular and F.dist = dist
+PASS TYPES.txt: full name of the upstream theorem is in the OAI Flat.Dim namespace
+PASS TYPES.txt: axiom footprints printed are the three standard axioms only (no sorryAx) :: ["'Frozen.flatSatisfier' depends on axioms: [propext, Classical.choice, Quot.sound]", "'Frozen.flatExcluded' depends on axioms: [propext, Classical.choice, Quot.sound]", "'Frozen.adapter' depends on axioms: [propext, Classical.choice, Quot.sound]"]
+INFO declarations WITHOUT a printed axiom footprint: Statement's proof (not in packet), satisfier, excluded, boundary
+PASS CLAIM.md names exactly these objects (R, Q are the ASCII spellings of the Lean file's reals and rationals)
+PASS CLAIM.md hypothesis, after R->ℝ and Q->ℚ, is character-identical to the Statement's hypothesis
+PASS number of claims in the packet is one (C1)
+INFO tree label: CLAIM.md says alp-tree@d4095ece, Frozen.lean comment says alpoge-anon-claude@d4095ece (same short hash: True)
+INFO module of definition of DyadicCycleLowerBound (CLAIM: P.Framework.TensorValuations.DyadicCycleApproximation) is named as a module path in TYPES.txt/Frozen.lean: False
+INFO binder line as printed (binder types of δ and C are not printed): ['∃ δ C,']
+------------------------------------------------------------------------
+scan_packet_text.py: 24 checks, 24 passed, 0 failed

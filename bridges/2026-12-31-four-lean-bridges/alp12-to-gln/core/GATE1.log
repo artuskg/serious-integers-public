@@ -1,0 +1,13 @@
+mode bridge GaussianModel.Foundations.CostComplexityMeasures.SupportingFunctionalsPrice.Main P.Framework.TensorValuations.DyadicCycleApproximation.DyadicCycleLowerBound
+LOCK cf3b903bd50273311dca4b004a32a593ed0adcf487e3fcd4956f3a240c5d3b2b bridge
+work replay-r0kpk63b
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+replaying Frozen with --fresh
+'Frozen.Statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.Consumer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.satisfier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.adapter' depends on axioms: [propext, Classical.choice, Quot.sound]
+Frozen cf3b903bd50273311dca4b004a32a593ed0adcf487e3fcd4956f3a240c5d3b2b
+GATE 1 COMPILED
