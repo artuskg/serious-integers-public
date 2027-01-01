@@ -1,0 +1,6 @@
+'appliedGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'appliedGridAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.squareTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.positiveExcluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.Hierarchy.grid_witness_of_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]

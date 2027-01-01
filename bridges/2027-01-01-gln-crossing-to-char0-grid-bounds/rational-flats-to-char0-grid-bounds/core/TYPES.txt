@@ -1,0 +1,411 @@
+Frozen.Statement : Prop
+def Frozen.Statement : Prop :=
+Frozen.RationalFlats →
+  ∀ (F : Type) [inst : Field F] [CharZero F] (G : OAI.Hierarchy.IncidenceGraph) [Nonempty G.E] (C : Finset (Finset G.V))
+    (b k : ℕ),
+    (∀ U ∈ C, b ≤ (G.boundaryEdges U).card) →
+      ↑k + 1 < √↑b →
+        ∃ (N : ℕ),
+          ∀ n ≥ N,
+            ∀ (t : ℕ),
+              (OAI.Hierarchy.equalityWireRaw G.E F n).coeff ∈
+                  OAI.LinearAlgebra.SpectralBooks.affineZariskiClosure
+                    (OAI.Hierarchy.ABPFirstCut.rankSumsOn
+                      (fun (U : ↥C) => OAI.Hierarchy.ABPFirstCut.legsOfCut G.portOwner ↑U) t) →
+                n ^ k < t
+def Frozen.RationalFlats : Prop :=
+∀ (N : ℕ), OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.HasFlat (EuclideanSpace ℝ (Fin N)) ℚ
+Frozen.Consumer : Prop
+def Frozen.Consumer : Prop :=
+Frozen.RationalFlats →
+  ∀ (K : Type) [inst : Field K] [CharZero K],
+    OAI.Hierarchy.FixedGridCircuitHardness K ∧
+      OAI.Computability.VPVNP.IsVNP (OAI.Hierarchy.contractionFamily K OAI.Hierarchy.SquareGrid.graph) ∧
+        ¬OAI.Computability.VPVNP.IsVP (OAI.Hierarchy.contractionFamily K OAI.Hierarchy.SquareGrid.graph) ∧
+          ¬OAI.Hierarchy.GraphFamily.PolynomialBorderCircuit OAI.Hierarchy.SquareGrid.graph K
+Frozen.adapter : Frozen.Statement → Frozen.Consumer
+Frozen.cutForField.{u} (h : Frozen.Statement) (supply : Frozen.RationalFlats) (F : Type u) [Field F] [CharZero F]
+  (G : OAI.Hierarchy.IncidenceGraph) [Nonempty G.E] (C : Finset (Finset G.V)) (b k : ℕ)
+  (crosses : ∀ U ∈ C, b ≤ (G.boundaryEdges U).card) (slope : ↑k + 1 < √↑b) :
+  ∃ (N : ℕ),
+    ∀ n ≥ N,
+      ∀ (t : ℕ),
+        (OAI.Hierarchy.equalityWireRaw G.E F n).coeff ∈
+            OAI.LinearAlgebra.SpectralBooks.affineZariskiClosure
+              (OAI.Hierarchy.ABPFirstCut.rankSumsOn (fun (U : ↥C) => OAI.Hierarchy.ABPFirstCut.legsOfCut G.portOwner ↑U)
+                t) →
+          n ^ k < t
+Frozen.gridHard.{u} (h : Frozen.Statement) (supply : Frozen.RationalFlats) (F : Type u) [Field F] [CharZero F] :
+  OAI.Hierarchy.FixedGridCircuitHardness F
+Frozen.gridForField.{u} (h : Frozen.Statement) (supply : Frozen.RationalFlats) (K : Type u) [Field K] [CharZero K] :
+  OAI.Hierarchy.FixedGridCircuitHardness K ∧
+    OAI.Computability.VPVNP.IsVNP (OAI.Hierarchy.contractionFamily K OAI.Hierarchy.SquareGrid.graph) ∧
+      ¬OAI.Computability.VPVNP.IsVP (OAI.Hierarchy.contractionFamily K OAI.Hierarchy.SquareGrid.graph) ∧
+        ¬OAI.Hierarchy.GraphFamily.PolynomialBorderCircuit OAI.Hierarchy.SquareGrid.graph K
+Frozen.factorLabels.{u} (F : Type u) [Field F] [CharZero F] {I : Type} [Fintype I] [DecidableEq I] (n t : ℕ)
+  (U : Finset I) (T : (I → Fin n) → F) (ht : (OAI.Hierarchy.ABPFirstCut.flatten U T).rank ≤ t) :
+  ∃ (P : (I → Fin n) → MvPolynomial F ℚ),
+    (∀ (a : F → ℚ), (OAI.Hierarchy.ABPFirstCut.flatten U fun (x : I → Fin n) => (MvPolynomial.eval a) (P x)).rank ≤ t) ∧
+      ∀ (x : I → Fin n), (MvPolynomial.aeval id) (P x) = T x
+Frozen.extendEquation.{u} (F : Type u) [Field F] [CharZero F] {I J : Type} [Fintype I] [DecidableEq I] [Fintype J]
+  (n t : ℕ) (cuts : J → Finset I) (q : MvPolynomial (I → Fin n) ℚ)
+  (hq : ∀ Y ∈ OAI.Hierarchy.ABPFirstCut.rankSumsOn cuts t, (MvPolynomial.eval Y) q = 0) (Y : (I → Fin n) → F) :
+  Y ∈ OAI.Hierarchy.ABPFirstCut.rankSumsOn cuts t → (MvPolynomial.eval Y) ((MvPolynomial.map (algebraMap ℚ F)) q) = 0
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.HasFlat : (P K : Type) → [Dist P] → [Field K] → Prop :=
+fun (P K : Type) [Dist P] [Field K] => ∃ (F : TF P K), F.Modular ∧ F.dist = dist
+structure OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Modular {P K : Type} [Field K] (F : TF P K) : Prop
+number of parameters: 4
+fields:
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Modular.triv : F.Triv
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Modular.mono : ∀ {x t : Ten P K},
+      x.Supplies t → F.toFun t ≤ F.toFun x
+constructor:
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Modular.mk {P K : Type} [Field K] {F : TF P K} (triv : F.Triv)
+    (mono : ∀ {x t : Ten P K}, x.Supplies t → F.toFun t ≤ F.toFun x) : F.Modular
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Modular.mk {P K : Type} [Field K] {F : TF P K} (triv : F.Triv)
+  (mono : ∀ {x t : Ten P K}, x.Supplies t → F.toFun t ≤ F.toFun x) : F.Modular
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Triv : {P K : Type} → [inst : Field K] → TF P K → Prop :=
+fun {P K : Type} [Field K] (F : TF P K) => F.logVal = LogVal.trivial K
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.dist : {P K : Type} → [inst : Field K] → TF P K → P → P → ℝ :=
+fun {P K : Type} [Field K] (F : TF P K) (p q : P) => F.real (Ten.wire K p q Bool) / Real.log 2
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.width : {P K : Type} → [inst : Field K] → TF P K → Finset P → ℝ :=
+fun {P K : Type} [Field K] (F : TF P K) (s : Finset P) => F.real (Ten.diag K s Bool) / Real.log 2
+structure OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF (P K : Type) [Field K] : Type 1
+number of parameters: 3
+fields:
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.toFun : Ten P K → WithBot ℝ
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.logVal : LogVal K
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.ne_bot_iff : ∀ (t : Ten P K), self.toFun t ≠ ⊥ ↔ t.NZ
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.scalar : ∀ (x : K), self.toFun (Ten.scalar x) = self.logVal.toFun x
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.mul : ∀ (t u : Ten P K),
+      self.toFun (t * u) = self.toFun t + self.toFun u
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.act_le : ∀ {b c : Box P} (k : Ker b c K),
+      (∀ (i : b.I) (j : c.I), self.logVal.toFun (k.val i j) ≤ 0) →
+        ∀ (u : b.I → K), self.toFun (c.tensor (k.act u)) ≤ self.toFun (b.tensor u)
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.add_bound : ∀ (s : Finset P),
+      ∃ (C : ℝ),
+        ∀ (b : Box P),
+          b.On s →
+            ∀ (u v : b.I → K),
+              self.toFun (b.tensor (u + v)) ≤ max (self.toFun (b.tensor u)) (self.toFun (b.tensor v)) + ↑C
+constructor:
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.mk {P K : Type} [Field K] (toFun : Ten P K → WithBot ℝ)
+    (logVal : LogVal K) (ne_bot_iff : ∀ (t : Ten P K), toFun t ≠ ⊥ ↔ t.NZ)
+    (scalar : ∀ (x : K), toFun (Ten.scalar x) = logVal.toFun x)
+    (mul : ∀ (t u : Ten P K), toFun (t * u) = toFun t + toFun u)
+    (act_le :
+      ∀ {b c : Box P} (k : Ker b c K),
+        (∀ (i : b.I) (j : c.I), logVal.toFun (k.val i j) ≤ 0) →
+          ∀ (u : b.I → K), toFun (c.tensor (k.act u)) ≤ toFun (b.tensor u))
+    (add_bound :
+      ∀ (s : Finset P),
+        ∃ (C : ℝ),
+          ∀ (b : Box P),
+            b.On s → ∀ (u v : b.I → K), toFun (b.tensor (u + v)) ≤ max (toFun (b.tensor u)) (toFun (b.tensor v)) + ↑C) :
+    TF P K
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.mk {P K : Type} [Field K] (toFun : Ten P K → WithBot ℝ)
+  (logVal : LogVal K) (ne_bot_iff : ∀ (t : Ten P K), toFun t ≠ ⊥ ↔ t.NZ)
+  (scalar : ∀ (x : K), toFun (Ten.scalar x) = logVal.toFun x)
+  (mul : ∀ (t u : Ten P K), toFun (t * u) = toFun t + toFun u)
+  (act_le :
+    ∀ {b c : Box P} (k : Ker b c K),
+      (∀ (i : b.I) (j : c.I), logVal.toFun (k.val i j) ≤ 0) →
+        ∀ (u : b.I → K), toFun (c.tensor (k.act u)) ≤ toFun (b.tensor u))
+  (add_bound :
+    ∀ (s : Finset P),
+      ∃ (C : ℝ),
+        ∀ (b : Box P),
+          b.On s → ∀ (u v : b.I → K), toFun (b.tensor (u + v)) ≤ max (toFun (b.tensor u)) (toFun (b.tensor v)) + ↑C) :
+  TF P K
+structure OAI.Hierarchy.IncidenceGraph : Type 1
+number of parameters: 0
+fields:
+  OAI.Hierarchy.IncidenceGraph.V : Type
+  OAI.Hierarchy.IncidenceGraph.E : Type
+  OAI.Hierarchy.IncidenceGraph.vertexFinite : Fintype self.V
+  OAI.Hierarchy.IncidenceGraph.edgeFinite : Fintype self.E
+  OAI.Hierarchy.IncidenceGraph.left : self.E → self.V
+  OAI.Hierarchy.IncidenceGraph.right : self.E → self.V
+  OAI.Hierarchy.IncidenceGraph.loopless : ∀ (e : self.E), self.left e ≠ self.right e
+constructor:
+  OAI.Hierarchy.IncidenceGraph.mk (V E : Type) [vertexFinite : Fintype V] [edgeFinite : Fintype E] (left right : E → V)
+    (loopless : ∀ (e : E), left e ≠ right e) : IncidenceGraph
+OAI.Hierarchy.IncidenceGraph.mk (V E : Type) [vertexFinite : Fintype V] [edgeFinite : Fintype E] (left right : E → V)
+  (loopless : ∀ (e : E), left e ≠ right e) : IncidenceGraph
+def OAI.Hierarchy.IncidenceGraph.boundaryEdges : (G : IncidenceGraph) → Finset G.V → Finset G.E :=
+fun (G : IncidenceGraph) (S : Finset G.V) => {e : G.E | ¬(G.left e ∈ S ↔ G.right e ∈ S)}
+def OAI.Hierarchy.IncidenceGraph.portOwner : (G : IncidenceGraph) → G.E × Bool → G.V :=
+fun (G : IncidenceGraph) (p : G.E × Bool) => G.toPortGraph.vertex p.1 p.2
+def OAI.Hierarchy.IncidenceGraph.toPortGraph : (G : IncidenceGraph) → PortGraph G.V G.E :=
+fun (G : IncidenceGraph) => { tail := G.left, head := G.right }
+def OAI.LinearAlgebra.SpectralBooks.PortGraph.vertex.{u_1, u_2} : {V : Type u_1} →
+  {E : Type u_2} → PortGraph V E → E → Bool → V :=
+fun {V : Type u_1} {E : Type u_2} (G : PortGraph V E) (e : E) (x : Bool) =>
+  match x with
+  | false => G.tail e
+  | true => G.head e
+structure OAI.LinearAlgebra.SpectralBooks.SiteTensor.Raw.{v, u, w} (I : Type u) (K : Type w) :
+  Type (max (max u (v + 1)) w)
+number of parameters: 2
+fields:
+  OAI.LinearAlgebra.SpectralBooks.SiteTensor.Raw.Leg : I → Type v
+  OAI.LinearAlgebra.SpectralBooks.SiteTensor.Raw.finiteLeg : (i : I) → Fintype (self.Leg i)
+  OAI.LinearAlgebra.SpectralBooks.SiteTensor.Raw.coeff : ((i : I) → self.Leg i) → K
+constructor:
+  OAI.LinearAlgebra.SpectralBooks.SiteTensor.Raw.mk.{v, u, w} {I : Type u} {K : Type w} (Leg : I → Type v)
+    (finiteLeg : (i : I) → Fintype (Leg i)) (coeff : ((i : I) → Leg i) → K) : SiteTensor.Raw I K
+OAI.LinearAlgebra.SpectralBooks.SiteTensor.Raw.mk.{v, u, w} {I : Type u} {K : Type w} (Leg : I → Type v)
+  (finiteLeg : (i : I) → Fintype (Leg i)) (coeff : ((i : I) → Leg i) → K) : SiteTensor.Raw I K
+def OAI.Hierarchy.equalityWireRaw.{u_1} : (E : Type) →
+  [Fintype E] → (F : Type u_1) → [Field F] → ℕ → SiteTensor.Raw (E × Bool) F :=
+fun (E : Type) [Fintype E] (F : Type u_1) [Field F] (q : ℕ) =>
+  { Leg := fun (x : E × Bool) => Fin q, finiteLeg := fun (x : E × Bool) => inferInstance,
+    coeff := fun (x : E × Bool → Fin q) => ∏ e : E, if x (e, false) = x (e, true) then 1 else 0 }
+def OAI.Hierarchy.ABPFirstCut.legsOfCut : {V P : Type} →
+  [Fintype P] → [DecidableEq V] → (P → V) → Finset V → Finset P :=
+fun {V P : Type} [Fintype P] [DecidableEq V] (owner : P → V) (U : Finset V) => {p : P | owner p ∈ U}
+def OAI.Hierarchy.ABPFirstCut.rankSumsOn.{u_1, u_2} : {V : Type} →
+  {τ : V → Type} →
+    {F : Type u_1} →
+      [Field F] →
+        [DecidableEq V] →
+          [Fintype V] →
+            [(v : V) → Fintype (τ v)] → {C : Type u_2} → [Fintype C] → (C → Finset V) → ℕ → Set (((v : V) → τ v) → F) :=
+fun {V : Type} {τ : V → Type} {F : Type u_1} [Field F] [DecidableEq V] [Fintype V] [(v : V) → Fintype (τ v)]
+    {C : Type u_2} [Fintype C] (cuts : C → Finset V) (s : ℕ) =>
+  {T : ((v : V) → τ v) → F |
+    ∃ (t : C → ((v : V) → τ v) → F),
+      (∀ (a : (v : V) → τ v), T a = ∑ c : C, t c a) ∧ ∀ (c : C), (flatten (cuts c) (t c)).rank ≤ s}
+@[reducible] def OAI.Hierarchy.ABPFirstCut.Inside.{u_1, u_4} : {V : Type u_1} →
+  (V → Type u_4) → Finset V → Type (max u_1 u_4) :=
+fun {V : Type u_1} (τ : V → Type u_4) (U : Finset V) => (i : ↥U) → τ ↑i
+@[reducible] def OAI.Hierarchy.ABPFirstCut.Outside.{u_1, u_4} : {V : Type u_1} →
+  (V → Type u_4) → Finset V → Type (max u_4 u_1) :=
+fun {V : Type u_1} (τ : V → Type u_4) (U : Finset V) => (i : { i : V // i ∉ U }) → τ ↑i
+def OAI.Hierarchy.ABPFirstCut.join.{u_1, u_2} : {V : Type u_1} →
+  {τ : V → Type u_2} → [DecidableEq V] → (U : Finset V) → Inside τ U → Outside τ U → (i : V) → τ i :=
+fun {V : Type u_1} {τ : V → Type u_2} [DecidableEq V] (U : Finset V) (x : Inside τ U) (y : Outside τ U) (i : V) =>
+  if hi : i ∈ U then x ⟨i, hi⟩ else y ⟨i, hi⟩
+def OAI.Hierarchy.ABPFirstCut.flatten.{u_1, u_2, u_3} : {V : Type u_1} →
+  {τ : V → Type u_2} →
+    {F : Type u_3} → [DecidableEq V] → (U : Finset V) → (((i : V) → τ i) → F) → Matrix (Inside τ U) (Outside τ U) F :=
+fun {V : Type u_1} {τ : V → Type u_2} {F : Type u_3} [DecidableEq V] (U : Finset V) (T : ((i : V) → τ i) → F)
+    (x : Inside τ U) (y : Outside τ U) =>
+  T (join U x y)
+def Matrix.rank.{um, un, uR} : {m : Type um} →
+  {n : Type un} → {R : Type uR} → [Fintype n] → [CommSemiring R] → Matrix m n R → ℕ :=
+fun {m : Type um} {n : Type un} {R : Type uR} [Fintype n] [CommSemiring R] (A : Matrix m n R) =>
+  Module.finrank R ↥A.mulVecLin.range
+def OAI.LinearAlgebra.SpectralBooks.affineZariskiClosure.{u_1, u_2} : {K : Type u_1} →
+  {ι : Type u_2} → [Field K] → Set (ι → K) → Set (ι → K) :=
+fun {K : Type u_1} {ι : Type u_2} [Field K] (S : Set (ι → K)) =>
+  {x : ι → K | ∀ (p : MvPolynomial ι K), (∀ y ∈ S, (MvPolynomial.eval y) p = 0) → (MvPolynomial.eval x) p = 0}
+def OAI.Computability.BorderVNP.imageClosure.{u_1, u_2} : {ι : Type u_1} →
+  {K : Type u_2} → [Field K] → Set (ι → K) → Set (ι → K) :=
+fun {ι : Type u_1} {K : Type u_2} [Field K] (S : Set (ι → K)) =>
+  {x : ι → K | ∀ (q : MvPolynomial ι K), (∀ y ∈ S, (MvPolynomial.eval y) q = 0) → (MvPolynomial.eval x) q = 0}
+def OAI.Hierarchy.FixedGridCircuitHardness.{u_1} : (K : Type u_1) → [Field K] → Prop :=
+fun (K : Type u_1) [Field K] =>
+  ∀ (k : ℕ),
+    ∃ (h : ℕ) (N : ℕ), ∀ n ≥ N, ¬GraphBorderAtMost (circuitModel (AlgebraicClosure K)) (SquareGrid.graph h) n (n ^ k)
+def OAI.Hierarchy.GraphBorderAtMost.{u_1} : {F : Type u_1} →
+  [inst : Field F] → SizeModel (AlgebraicClosure F) → IncidenceGraph → ℕ → ℕ → Prop :=
+fun {F : Type u_1} [Field F] (model : SizeModel (AlgebraicClosure F)) (G : IncidenceGraph) (n s : ℕ) =>
+  DegreeBorderAtMost (model (G.TableVar n)) (Fintype.card G.V) s (G.contraction F n)
+@[reducible] def OAI.Hierarchy.circuitModel.{u_1} : (K : Type u_1) → [inst : Field K] → SizeModel K :=
+fun (K : Type u_1) [Field K] (x : Type) (x_1 : Fintype x) => HasCircuit
+@[reducible] def OAI.Hierarchy.HasCircuit.{u_1, u_2} : {σ : Type u_1} →
+  {F : Type u_2} → [inst : Field F] → ℕ → MvPolynomial σ F → Prop :=
+fun {σ : Type u_1} {F : Type u_2} [Field F] (s : ℕ) (f : MvPolynomial σ F) => circuitSize f ≤ s
+def OAI.Hierarchy.DegreeBorderAtMost.{u_1, u_2} : {σ : Type u_1} →
+  {F : Type u_2} →
+    [inst : Field F] → (ℕ → MvPolynomial σ (AlgebraicClosure F) → Prop) → ℕ → ℕ → MvPolynomial σ F → Prop :=
+fun {σ : Type u_1} {F : Type u_2} [Field F] (model : ℕ → MvPolynomial σ (AlgebraicClosure F) → Prop) (d s : ℕ)
+    (f : MvPolynomial σ F) =>
+  Computability.BorderVNP.coeffVector d ((MvPolynomial.map (algebraMap F (AlgebraicClosure F))) f) ∈
+    degreeModelClosure model d s
+def OAI.Hierarchy.degreeModelClosure.{u_1, u_3} : {σ : Type u_1} →
+  {K : Type u_3} →
+    [inst : Field K] →
+      (ℕ → MvPolynomial σ K → Prop) → (d : ℕ) → ℕ → Set (Computability.BorderVNP.DegreeMonomial σ d → K) :=
+fun {σ : Type u_1} {K : Type u_3} [Field K] (model : ℕ → MvPolynomial σ K → Prop) (d s : ℕ) =>
+  Computability.BorderVNP.imageClosure (Computability.BorderVNP.coeffVector d '' {q : MvPolynomial σ K | model s q})
+def OAI.Computability.BorderVNP.coeffVector.{u_1, u_2} : {σ : Type u_1} →
+  {K : Type u_2} →
+    [inst : CommSemiring K] → (d : ℕ) → MvPolynomial σ K → Computability.BorderVNP.DegreeMonomial σ d → K :=
+fun {σ : Type u_1} {K : Type u_2} [CommSemiring K] (d : ℕ) (p : MvPolynomial σ K)
+    (i : Computability.BorderVNP.DegreeMonomial σ d) =>
+  p.coeff ↑i
+def OAI.Hierarchy.SquareGrid.graph : ℕ → IncidenceGraph :=
+fun (n : ℕ) =>
+  { V := Fin n × Fin n, E := Fin n × Fin (n - 1) ⊕ Fin n × Fin (n - 1), vertexFinite := instFintypeProd (Fin n) (Fin n),
+    edgeFinite := instFintypeSum (Fin n × Fin (n - 1)) (Fin n × Fin (n - 1)),
+    left :=
+      Sum.elim (fun (e : Fin n × Fin (n - 1)) => (e.1, (IncidenceGraph.path n).left e.2))
+        fun (e : Fin n × Fin (n - 1)) => ((IncidenceGraph.path n).left e.2, e.1),
+    right :=
+      Sum.elim (fun (e : Fin n × Fin (n - 1)) => (e.1, (IncidenceGraph.path n).right e.2))
+        fun (e : Fin n × Fin (n - 1)) => ((IncidenceGraph.path n).right e.2, e.1),
+    loopless := SquareGrid.graph._proof_1 n }
+def OAI.Hierarchy.CircuitSlot.balancedFamily : (V : Type) → [Fintype V] → Finset (Finset V) :=
+fun (V : Type) [Fintype V] => {U : Finset V | Fintype.card V < 3 * U.card ∧ 3 * U.card ≤ 2 * Fintype.card V}
+def OAI.Hierarchy.balancedCircuitTerms : ℕ → ℕ → ℕ :=
+fun (d s : ℕ) => (3 * s + 1) * (d + 1)
+OAI.Hierarchy.SquareGrid.balanced_cut {n : ℕ} (S : Finset (SquareGrid.graph n).V) (low : n ^ 2 ≤ 3 * S.card)
+  (high : n ^ 2 ≤ 3 * Sᶜ.card) : n ≤ 3 * ((SquareGrid.graph n).boundaryEdges S).card
+OAI.Hierarchy.IncidenceGraph.border_circuit_wire_cut_sums.{u_1} (G : IncidenceGraph) [DecidableEq G.V] [DecidableEq G.E]
+  (F : Type u_1) [Field F] {q s : ℕ} (hd : 2 ≤ Fintype.card G.V)
+  (small :
+    DegreeBorderAtMost (fun (t : ℕ) (f : MvPolynomial (G.TableVar q) (AlgebraicClosure F)) => circuitSize f ≤ t)
+      (Fintype.card G.V) s (G.contraction F q)) :
+  (equalityWireRaw G.E (AlgebraicClosure F) q).coeff ∈
+    Computability.BorderVNP.imageClosure
+      (rankSumsOn (fun (U : ↥(CircuitSlot.balancedFamily G.V)) => legsOfCut G.portOwner ↑U)
+        (balancedCircuitTerms (Fintype.card G.V) s))
+OAI.Hierarchy.grid_witness_of_fixed.{u_1} (F : Type u_1) [Field F] (hard : FixedGridCircuitHardness ↥⊥) :
+  IsVNP (contractionFamily F SquareGrid.graph) ∧
+    ¬IsVP (contractionFamily F SquareGrid.graph) ∧ ¬GraphFamily.PolynomialBorderCircuit SquareGrid.graph F
+def OAI.Hierarchy.contractionFamily.{u_1} : (F : Type u_1) →
+  [inst : CommSemiring F] → (G : ℕ → IncidenceGraph) → Family F fun (n : ℕ) => (G n).TableVar n :=
+fun (F : Type u_1) [CommSemiring F] (G : ℕ → IncidenceGraph) (n : ℕ) => (G n).contraction F n
+def OAI.Hierarchy.IncidenceGraph.contraction.{u_1} : (G : IncidenceGraph) →
+  (F : Type u_1) → [inst : CommSemiring F] → (q : ℕ) → MvPolynomial (G.TableVar q) F :=
+fun (G : IncidenceGraph) (F : Type u_1) [CommSemiring F] (q : ℕ) => ∑ a : G.E → Fin q, G.assignmentMonomial F a
+@[reducible] def OAI.Hierarchy.IncidenceGraph.TableVar : IncidenceGraph → ℕ → Type :=
+fun (G : IncidenceGraph) (q : ℕ) => (v : G.V) × (G.Incident v → Fin q)
+def OAI.Computability.VPVNP.IsVNP.{u_1} : {F : Type u_1} →
+  [inst : Field F] → {σ : ℕ → Type} → [(n : ℕ) → Fintype (σ n)] → Family F σ → Prop :=
+fun {F : Type u_1} [Field F] {σ : ℕ → Type} [(n : ℕ) → Fintype (σ n)] (p : Family F σ) =>
+  PFamily p ∧
+    ∃ (W : ℕ → Type) (inst_2 : (n : ℕ) → Fintype (W n)) (g : Family F fun (n : ℕ) => σ n ⊕ W n),
+      (PolynomiallyBounded fun (n : ℕ) => Fintype.card (W n)) ∧
+        IsVP g ∧ ∀ (n : ℕ), p n = ∑ y : W n → Bool, (witnessValue y) (g n)
+def OAI.Computability.VPVNP.IsVP.{u_1} : {F : Type u_1} →
+  [inst : Field F] → {σ : ℕ → Type} → [(n : ℕ) → Fintype (σ n)] → Family F σ → Prop :=
+fun {F : Type u_1} [Field F] {σ : ℕ → Type} [(n : ℕ) → Fintype (σ n)] (p : Family F σ) =>
+  PFamily p ∧ PolynomiallyBounded fun (n : ℕ) => circuitSize (p n)
+def OAI.Computability.VPVNP.PFamily.{u_1} : {F : Type u_1} →
+  [inst : Field F] → {σ : ℕ → Type} → [(n : ℕ) → Fintype (σ n)] → Family F σ → Prop :=
+fun {F : Type u_1} [Field F] {σ : ℕ → Type} [(n : ℕ) → Fintype (σ n)] (p : Family F σ) =>
+  (PolynomiallyBounded fun (n : ℕ) => Fintype.card (σ n)) ∧ PolynomiallyBounded fun (n : ℕ) => (p n).totalDegree
+def OAI.Computability.VPVNP.PolynomiallyBounded : (ℕ → ℕ) → Prop :=
+fun (f : ℕ → ℕ) => ∃ (A : ℕ) (d : ℕ) (N : ℕ), ∀ n ≥ N, f n ≤ A * n ^ d
+def OAI.Hierarchy.GraphFamily.PolynomialBorderCircuit.{u_1} : GraphFamily → (F : Type u_1) → [Field F] → Prop :=
+fun (G : GraphFamily) (F : Type u_1) [Field F] =>
+  ∃ (s : ℕ → ℕ),
+    PolynomiallyBounded s ∧
+      ∀ (n : ℕ),
+        DegreeBorderAtMost (fun (t : ℕ) (p : MvPolynomial ((G n).TableVar n) (AlgebraicClosure F)) => circuitSize p ≤ t)
+          (Fintype.card (G n).V) (s n) ((G n).contraction F n)
+def Frozen.oneCut.{u} : (F : Type u) → [Field F] → (G : IncidenceGraph) → Finset G.V → ℕ → ℕ → Prop :=
+fun (F : Type u) [Field F] (G : IncidenceGraph) (U : Finset G.V) (n t : ℕ) =>
+  (equalityWireRaw G.E F n).coeff ∈ affineZariskiClosure (rankSumsOn (fun (S : ↥{U}) => legsOfCut G.portOwner ↑S) t)
+@[reducible] def Frozen.parallel : (E : Type) → [Fintype E] → IncidenceGraph :=
+fun (E : Type) [inst : Fintype E] =>
+  { V := Bool, E := E, vertexFinite := Bool.fintype, edgeFinite := inst, left := fun (x : E) => false,
+    right := fun (x : E) => true, loopless := fun (x : E) => Bool.false_ne_true }
+def Frozen.leftVertex : (E : Type) → [inst : Fintype E] → Finset (Frozen.parallel E).V :=
+fun (E : Type) [Fintype E] => {false}
+@[reducible] def Frozen.good : Type :=
+ℚ
+@[reducible] def Frozen.bad : Type :=
+ZMod 2
+def Frozen.NontrivialCase.{u} : (F : Type u) → [Field F] → Prop :=
+fun (F : Type u) [Field F] =>
+  ((equalityWireRaw (Fin 9) F 2).coeff fun (x : Fin 9 × Bool) => 0) = 1 ∧
+    ((equalityWireRaw (Fin 9) F 2).coeff fun (p : Fin 9 × Bool) => if p.2 = true then 1 else 0) = 0
+def Frozen.CutData.{u} : (F : Type u) → [Field F] → Prop :=
+fun (F : Type u) [Field F] =>
+  Nonempty (Frozen.parallel (Fin 9)).E ∧
+    (∀ U ∈ {Frozen.leftVertex (Fin 9)}, 9 ≤ ((Frozen.parallel (Fin 9)).boundaryEdges U).card) ∧
+      1 + 1 < √9 ∧ ∀ (n : ℕ), 2 ≤ n → Frozen.oneCut F (Frozen.parallel (Fin 9)) (Frozen.leftVertex (Fin 9)) n (n ^ 9)
+def Frozen.Hyp.{u} : (F : Type u) → [Field F] → Prop :=
+fun (F : Type u) [Field F] => CharZero F ∧ Frozen.CutData F
+Frozen.oneMenu.{u} (F : Type u) [Field F] (G : IncidenceGraph) (U : Finset G.V) (n t : ℕ) :
+  rankSumsOn (fun (S : ↥{U}) => legsOfCut G.portOwner ↑S) t =
+    {T : (G.E × Bool → Fin n) → F | (flatten (legsOfCut G.portOwner U) T).rank ≤ t}
+Frozen.fullMinor.{u} (F : Type u) [Field F] {I A : Type} [Fintype I] [DecidableEq I] [Fintype A] [DecidableEq A]
+  (n t : ℕ) (U : Finset I) (r : A → Inside (fun (x : I) => Fin n) U) (c : A → Outside (fun (x : I) => Fin n) U)
+  (T : (I → Fin n) → F) (mem : T ∈ affineZariskiClosure {Y : (I → Fin n) → F | (flatten U Y).rank ≤ t})
+  (unit : (flatten U T).submatrix r c = 1) : Fintype.card A ≤ t
+Frozen.atPort (G : IncidenceGraph) (U : Finset G.V) (p : G.E × Bool) : p ∈ legsOfCut G.portOwner U ↔ G.portOwner p ∈ U
+Frozen.allCross (G : IncidenceGraph) (U : Finset G.V) (h : ∀ (e : G.E), G.left e ∈ U ∧ G.right e ∉ U) :
+  G.boundaryEdges U = Finset.univ
+Frozen.alignedRank.{u} (F : Type u) [Field F] (E : Type) [Fintype E] (n t : ℕ) (U : Finset (E × Bool))
+  (ports : ∀ (e : E) (z : Bool), (e, z) ∈ U ↔ z = false) :
+  (equalityWireRaw E F n).coeff ∈ affineZariskiClosure {T : (E × Bool → Fin n) → F | (flatten U T).rank ≤ t} ↔
+    n ^ Fintype.card E ≤ t
+Frozen.boundary.{u} (F : Type u) [Field F] (E : Type) [Fintype E] (n t : ℕ) :
+  Frozen.oneCut F (Frozen.parallel E) (Frozen.leftVertex E) n t ↔ n ^ Fintype.card E ≤ t
+Frozen.testData.{u} (F : Type u) [Field F] : Frozen.NontrivialCase F ∧ Frozen.CutData F
+Frozen.satisfier : Frozen.NontrivialCase Frozen.good ∧ Frozen.Hyp Frozen.good
+Frozen.positiveExcluded.{u} (F : Type u) [Field F] (p : ℕ) [CharP F p] (hp : 0 < p) : ¬Frozen.Hyp F
+Frozen.excluded : ¬Frozen.Hyp Frozen.bad
+def OAI.LinearAlgebra.SpectralBooks.coordinatePower.{u_1, u_2} : {K : Type u_1} →
+  {ι : Type u_2} → [Field K] → (n : ℕ) → (ι → K) → (Fin n → ι) → K :=
+fun {K : Type u_1} {ι : Type u_2} [Field K] (n : ℕ) (x : ι → K) (w : Fin n → ι) => ∏ j : Fin n, x (w j)
+Frozen.squareTest :
+  (fun (x : Unit) => -1) ∈ affineZariskiClosure (Set.range fun (z : ℂ) (x : Unit) => z ^ 2) ∧
+    (¬∃ (q : ℚ), q ^ 2 = -1) ∧
+      ∀ (m : ℕ), (coordinatePower m fun (x : Unit) => -1) = (-1) ^ m • coordinatePower m fun (x : Unit) => 1 ^ 2
+@[instance_reducible] def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Box.legs : {P L : Type} →
+  [Finite L] → (L → P) → (ι : L → Type) → [∀ (l : L), Finite (ι l)] → Box P :=
+fun {P L : Type} [Finite L] (x : L → P) (ι : L → Type) [∀ (l : L), Finite (ι l)] =>
+  Box.of (NumberTheory.BirchSwinnertonDyer.BSD.H.Format.legs x)
+@[instance_reducible] def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ten.wire : {P : Type} →
+  (K : Type) → [Zero K] → [One K] → P → P → (I : Type) → [Finite I] → Ten P K :=
+fun {P : Type} (K : Type) [Zero K] [One K] (p q : P) (I : Type) [Finite I] =>
+  ((Box.leg p I).prod (Box.leg q I)).tensor fun (x : ((Box.leg p I).prod (Box.leg q I)).I) => if x.1 = x.2 then 1 else 0
+structure OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ker {P : Type} (b c : Box P) (K : Type) [CommMonoid K] : Type
+number of parameters: 5
+fields:
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ker.val : b.I → c.I → K
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ker.sep : (b.fmt.prod c.fmt).Sep fun (z : b.I × c.I) => self.val z.1 z.2
+constructor:
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ker.mk {P : Type} {b c : Box P} {K : Type} [CommMonoid K]
+    (val : b.I → c.I → K) (sep : (b.fmt.prod c.fmt).Sep fun (z : b.I × c.I) => val z.1 z.2) : Ker b c K
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ker.mk {P : Type} {b c : Box P} {K : Type} [CommMonoid K]
+  (val : b.I → c.I → K) (sep : (b.fmt.prod c.fmt).Sep fun (z : b.I × c.I) => val z.1 z.2) : Ker b c K
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ker.act : {P K : Type} →
+  {b c : Box P} → [inst : CommSemiring K] → Ker b c K → (b.I → K) → c.I → K :=
+fun {P K : Type} {b c : Box P} [CommSemiring K] (k : Ker b c K) (u : b.I → K) (j : c.I) => ∑ᶠ (i : b.I), u i * k.val i j
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.tensor_zero {P K : Type} [Field K] (F : TF P K) (b : Box P) :
+  F.toFun (b.tensor 0) = ⊥
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.mul {P K : Type} [Field K] (self : TF P K) (t u : Ten P K) :
+  self.toFun (t * u) = self.toFun t + self.toFun u
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.pi {P K L : Type} [Field K] (F : TF P K) [Finite L] (t : L → Ten P K) :
+  F.toFun (Ten.pi t) = ∑ᶠ (l : L), F.toFun (t l)
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.pow {P K : Type} [Field K] (F : TF P K) (t : Ten P K) (n : ℕ) :
+  F.toFun (t ^ n) = n • F.toFun t
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.apply_smul {P K : Type} [Field K] (F : TF P K) (x : K) (t : Ten P K) :
+  F.toFun (x • t) = F.logVal.toFun x + F.toFun t
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Triv.monotone {P K : Type} [Field K] {F : TF P K} (h : F.Triv) :
+  Monotone F.toFun
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.iso {P K : Type} [Field K] (F : TF P K) {t u : Ten P K} (e : t.Iso u) :
+  F.toFun t = F.toFun u
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.wire {P K : Type} [Field K] (F : TF P K) (p q : P) (L : Type)
+  [Finite L] [Nonempty L] : F.toFun (Ten.wire K p q L) = ↑(F.dist p q * Real.log ↑(Nat.card L))
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.teleport {P K L : Type} [Finite L] {I : Type} [Finite I]
+  {f g : NumberTheory.BirchSwinnertonDyer.BSD.H.Format P I} {A : L → Type} [∀ (l : L), Finite (A l)] {x y : L → P}
+  [Field K] (F : TF P K) (a : I → (l : L) → A l) (ha : Function.Injective a)
+  (hx : f.Morph (NumberTheory.BirchSwinnertonDyer.BSD.H.Format.legs x) a)
+  (hy : g.Morph (NumberTheory.BirchSwinnertonDyer.BSD.H.Format.legs y) a) (u : I → K) :
+  F.on g u ≤ F.on f u + ↑(∑ᶠ (l : L), F.dist (x l) (y l) * Real.log ↑(Nat.card (A l)))
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.real_legs_le {P K L : Type} [Finite L] {A : L → Type}
+  [∀ (l : L), Finite (A l)] [Field K] (F : TF P K) (x y : L → P) (u : ((l : L) → A l) → K) :
+  F.real ((Box.legs y A).tensor u) ≤
+    F.real ((Box.legs x A).tensor u) + ∑ᶠ (l : L), F.dist (x l) (y l) * Real.log ↑(Nat.card (A l))
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Box.On.pow {P : Type} {b : Box P} {s : Finset P} (h : b.On s) (n : ℕ) :
+  (b ^ n).On s
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.finsum_le_lse {P K L : Type} [Field K] {b : Box P} {s : Finset P}
+  [Finite L] (F : TF P K) (hb : b.On s) (u : L → b.I → K) :
+  F.toFun (b.tensor (∑ᶠ (l : L), u l)) ≤ lse (F.width s) fun (l : L) => F.toFun (b.tensor (u l))
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.finsum_le {P K L : Type} [Field K] {b : Box P} {s : Finset P}
+  [Finite L] (F : TF P K) (hb : b.On s) (u : L → b.I → K) {x : WithBot ℝ}
+  (h : ∀ (l : L), F.toFun (b.tensor (u l)) ≤ x) :
+  F.toFun (b.tensor (∑ᶠ (l : L), u l)) ≤ x + ↑(F.width s * Real.log ↑(Nat.card L))
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.exists_finsum_le {P K L : Type} [Field K] {b : Box P} {s : Finset P}
+  [Finite L] (F : TF P K) [Nonempty L] (hb : b.On s) (u : L → b.I → K) :
+  ∃ (i : L), F.toFun (b.tensor (∑ᶠ (l : L), u l)) ≤ F.toFun (b.tensor (u i)) + ↑(F.width s * Real.log ↑(Nat.card L))
+OAI.Hierarchy.IncidenceGraph.norm_orthogonal_cut (G : IncidenceGraph) (U : Finset G.V) {w : ℝ} (hw : 0 ≤ w) :
+  ‖∑ p : G.E × Bool with G.portOwner p ∈ U, w • G.orthogonalSite p‖ = w * √↑(G.boundaryEdges U).card

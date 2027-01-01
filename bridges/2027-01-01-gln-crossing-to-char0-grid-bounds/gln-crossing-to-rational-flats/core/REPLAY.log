@@ -1,0 +1,17 @@
+mode bridge GaussianModel.Foundations.PlanarCrossing.Main OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.ClassTF.Geometry OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Mesh OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Placement OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Cataly.Assemble.Planner OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.API OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Bid.Stress OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Init.Setup OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Shuffle.ReadShrink OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Layer.Box OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Layer.Kit.Material.Protocol OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Layer.Kit.Planner OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Layer.Kit.Play OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Layer.Stock OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.MomentImpl.MomentImpl OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Params.Fold OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Params.Front OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Params.Static OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.RadixAPI OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.ReflAPI OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Splice.SpliceAPI
+LOCK 8e8fb74fdfcf3cdeca5271666e7b66b604f675d5e52e16433fc5ead4ad85a5e9 bridge
+work replay-knlkjdtf
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+REPLAY FORMAT 2
+replaying Proof with --fresh
+'Frozen.Statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.Consumer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.satisfier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.adapter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'frozenCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+NEGATIVE CONTROL OK
+Frozen 8e8fb74fdfcf3cdeca5271666e7b66b604f675d5e52e16433fc5ead4ad85a5e9
+Proof 3c3c117d96ea5f961070b9983645fdeff01d87a96a3eed3c2403cbc8e5de2b75
+REPLAY OK
