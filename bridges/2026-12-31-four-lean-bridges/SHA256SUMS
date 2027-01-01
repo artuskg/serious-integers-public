@@ -7,7 +7,7 @@ c17cad4200c5ac66d9b544ca046207138575601ae9618fda574a034dd3322536  alp12-to-gln/c
 5b63383736da1642bdcfcfd5154fa7ad14b93b9689499b1e9ec7dfd4ffce73b7  alp12-to-gln/core/REPLAY.log
 d688095f5b3224ce0f273d2fb3b4766d416e1ef049f4ea5e619f6b9425273ae4  alp12-to-gln/core/REPORT.md
 a1844b3001fc9c8d7b15d4ca69e4ed5f661383fbc8672be2c13b2eb30a06c8b1  alp12-to-gln/core/TYPES.txt
-db0ea8cde0a4acdc96f5301e2a1fb2675d617ed09a4e84dbecf6afc672ee299c  alp12-to-gln/spec-check/REPORT.md
+3a89f33f2a081c86f290979be48b1b8e17d7439a0332cce71ba9ee0879520b63  alp12-to-gln/spec-check/REPORT.md
 c30868bf9fa360561b10a4ff7448001d9dac8446d4435a3f33491a3aed09a723  alp12-to-gln/spec-check/sanity_check.log
 6b7f608df026a3d659d0356545459f97273dc9e599b9a4d043aa9f8452502bcc  alp12-to-gln/spec-check/sanity_check.py
 178922b498810c4723cac0568865a27c4351d385052ca06442d39309fdd43a60  gln-to-alp12/core/Frozen.lean
