@@ -1,0 +1,580 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\U}{\mathcal U}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Ht}{\operatorname{ht}}
+\newcommand{\Tr}{\operatorname{tr}}
+\newcommand{\Av}{\operatorname{Avg}}
+\newcommand{\Mor}{\operatorname{Mor}}
+\newcommand{\flagvec}{\operatorname{Vec}}
+\newcommand{\Bdd}{\operatorname{Bdd}}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\title{Countable tables for arithmetic shtukas\\with sharp spectral and depth bounds}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+In the Gaussian flag model of \emph{constantterm/gln}, one countable table
+of representatives suffices for all indices and scales. The number of
+spectral values and the number of flags used across depths can grow
+independently, arbitrarily slowly. Both must diverge. We round without
+increasing total height, impose a prescribed subexponential saving
+on actual height and bound the effect of omitting primes and renormalizing
+in the construction. The result assumes the arithmetic and flag laws of
+that model.
+\end{abstract}
+
+\section{Statement and arithmetic hypotheses}
+
+We use the anonymous authors' \href{https://github.com/constantterm/gln/tree/9924a353b78b2920c20fdf585ae0e302d6206451}{\emph{constantterm/gln} (GLN, \texttt{9924a353})}.
+We assume its Chebotarev window law, \texttt{HeightAverageLaws},
+\texttt{StateTheory}, \texttt{ElementFunctorNoiseTheory},
+\texttt{Nakayama} and \texttt{ShortTheorem}, and fix one heighted place
+system $W$ with GLN scaling (\emph{Shtuka/Main}, lines 12--22).
+This choice precedes all representations. Given the GLN base, one can
+take the predicate identically true in
+\emph{Motives/AbelianVarieties/Model/Main}, lines 14--21,
+to choose such a $W$. We use these inputs throughout.
+
+Let $\ell$ be prime, $R=\Z_\ell$, $F$ a number field and
+$\rho:G_F\to\mathrm{GL}(V)$ a continuous semisimple representation on a
+nonzero finite-dimensional $\Q_\ell$-space, unramified outside a finite set.
+For fixed $C\in\R$, $\theta\ge0$, assume that at all but finitely many
+finite places $u$ every arithmetic Frobenius has integer trace bounded
+in absolute value by $C(\mathrm Nu)^\theta$. Put
+\[
+ O=R[\rho(G_F)]\subset\operatorname{End}_{\Q_\ell}V,\qquad
+ r=\operatorname{rank}_R O,\qquad M_n=M/\ell^nM.
+\]
+The order $O$ is finite free, $r>0$, and the actual linear trace restricts
+to $\Tr:O\to R$ by GLN's \texttt{exists\_rep}.
+Our entries $Z(s,n,t)$ are flags on $O_n$, for $s>0$ and integers
+$0\le t\le n$. A flag $Y$ is a decreasing family of cuts in the model's
+rank lattice, with $\operatorname{rk}(Y(v))=\Pr(X\ge v)$ for a
+square-integrable scalar law. A level is a value in its support. Write
+$\norm Y=\norm X_2$ and $H(Y)=\int_\R\Ht(Y(v))\,dv$.
+
+\begin{theorem}\label{main}
+Let $K_n,D_n$ be arbitrary positive integers tending to infinity and
+$b_n\ge0$ with $b_n=o(n)$. Fix $x_n>1$ with $\log x_n=o(n)$ and
+$\log x_n/\log n\to\infty$. In each construction average one may prescribe
+deletion of $o(x_n/\log x_n)$ rational primes in $[x_n,e^{1/2}x_n]$,
+uniformly over the cells at width $n$. After these choices, the
+construction with renormalization gives a single countable table and a
+solution of all seven conditions below, with trace $\Tr$, for every index
+and every positive scale sequence. At width $n$ a common alphabet of
+at most $K_n$ levels works for all scales and depths, and at each scale
+at most $D_n$ flags occur across depths. Every cut has finite height and
+\[
+                     H(Z(s,n,t))\le s e^{-b_n}.
+\]
+All prime tests remain in force. Conversely either cap, even at one fixed positive scale,
+must tend to infinity for a solution.
+\end{theorem}
+
+\paragraph{The seven conditions.}
+We spell out GLN's \emph{ShtukaOf}
+(\emph{Statement/RepresentationHasShtuka}, lines 15--54,
+and \emph{Fibre/Defs}, lines 56--134).
+An index consists of a set with ultrafilter $\U$ and gauge
+$U\ge1$ tending to infinity along $\U$. Costs and size exponents are
+real constants. Other test variables are sequences unless specified
+otherwise. A width satisfies $n=O(U)$
+eventually. Write $\lambda(m)\le a$ if for every real $b>a$,
+$|m|\le e^{bU}$ eventually. A sequence is moderate if this holds for
+some $a$. Write $m\sim_0 1$ for eventual positivity and
+$\log m=o(U)$.
+
+For two flags the model gives a joint scalar law with
+$\Pr(X\ge v,X'\ge w)=\operatorname{rk}(Y(v)\wedge Y'(w))$,
+normalized to total rank one. The distance is $d=\norm{X-X'}_2$
+and the pairing is $\langle Y,Y'\rangle=\E XX'$.
+Generic equality means $d=o(\sqrt U)$. In the fibre $(\omega,\Delta)$
+one requires for every $\epsilon>0$, for all sufficiently small $c>0$,
+eventually $d\le\epsilon\sqrt U$ after reduction at $(\omega,c\Delta)$.
+Fibre pairing takes the ultralimit of the reduced pairings divided by $U$,
+then the limit as $c\downarrow0$. Generic reduction is the identity.
+
+In either fibre $\Mor(Y,Y';f)$ means equality of $Y\oplus Y'$ with
+its transport by $(u,v)\mapsto(u,v+f(u))$. For arrays $A,B$,
+$\Bdd(A,B;f,a)$ requires this morphism on residues at every width
+from $A(n,t)$ to $B(n,t')$ for all legal depths with
+$\lambda(\ell^t/\ell^{t'})\le-a$.
+Write $\flagvec(A;x,a)$ for $\Bdd(\beta,A;u\mapsto ux,a)$,
+where $\beta(n,t)$ on $R_n$ is the GLN chart with coefficients
+$(-1,0)$ on the low $t$ digits and the remaining digits.
+
+A lattice requires boxes at each $(n,t)$ for the kernel of $M_n\to M_t$,
+$\Bdd(A,A;m\,\mathrm{id},a)$ for every integer sequence $m$ with
+$\lambda(m)\le a$, and morphisms under projection $M_n\to M_{n'}$
+at $t\le n'\le n$. A box is a GLN state satisfying
+\[
+ (Y,Y)+2(Y,\Lambda)+(\Lambda,\Lambda)=0,
+\]
+where parentheses denote fibre pairings and $\Lambda$ reads the cosets
+of the kernel. A state has moderate finite sample size and for every
+$\epsilon>0$ some $B>0$ makes the distance to its clipping at
+$\pm B\sqrt U$ eventually at most $\epsilon\sqrt U$. It has mean
+$o(\sqrt U)$, identity morphisms
+$Y\to Y$, $0\to Y$, $Y\to W_{-b}$ for some $b>0$, and
+$(Y,W_1)+(Y,W_{-1})=0$. The whole flag $W_c$ is the single chart
+of coefficient $c$ on the equality partition. A low lattice at $s$
+is a generic lattice with, at each cell and for every $m\sim_0 1$,
+a generically equal representative of height eventually at most
+$s\sqrt U/m$.
+
+Identify $G_F$ with its image in $\Gamma=G_\Q$ via GLN's fixed embedding.
+A good prime is $p>3$ prime to the field discriminant, with trivial
+inertia image at every place over $p$. A lift $(\omega,g)$ requires
+$p=\operatorname{char}(\omega)$ moderate and eventually good, and
+$g\in G_F$ mapping eventually to $W$'s Frobenius at $\omega$.
+An \emph{at-primes} assertion means that for every eventually good
+sequence $p$ and every real $a$ with $\lambda(p)\le a$, for nearly all
+$\omega$ above $p$, it holds for every lift. Nearly means that there
+are exceptional sets of measure tending to zero for the measures above
+$p_i$, and the assertion holds for all sequences eventually avoiding
+those sets. Write $Z_s$ for the array obtained by evaluating at $s_i>0$.
+\begin{enumerate}
+\setlength{\itemsep}{1pt}
+\item $Z_s$ is a low lattice at $s$.
+\item $Z_{ms}$ equals $Z_s$ generically cell by cell for every $m\sim_0 1$.
+\item For every lift, $Z_s$ is a lattice in $(\omega,\Delta)$ for every
+real sequence $\Delta$.
+\item For every lift and every sequence of natural numbers $j=(j_i)$,
+conjugation by $\rho(g^j)$
+from $Z_{p^j s}$ to $Z_s$ and inverse conjugation back are bounded
+at cost zero in $(\omega,s)$.
+\item At primes, $\flagvec(Z_s;\rho(g),\theta a)$ in $(\omega,s)$.
+\item Every low lattice at $s$ satisfying condition 5 equals $Z_s$
+generically at every cell.
+\item At primes, in $(\omega,s)$ the unit is a vector of cost zero,
+products of vectors of costs $a',b'$ have cost $a'+b'$, and for all
+$x$ in $O$ varying with the index and all real $c$,
+\[
+ \flagvec(Z_s;x,c)\ \Longleftrightarrow\
+ \Bdd(Z_s,\beta;u\mapsto\Tr(ux),c).
+\]
+Here all vectors and their costs are quantified after the nearly set and lift.
+\end{enumerate}
+All equalities of arrays here test every admissible width and legal depth.
+Values outside the stated domain may be set to zero.
+
+\section{Reference flags and a smaller uniqueness test}
+
+We recall the precise GLN inputs. Throughout, the names of source files
+refer to the public GLN revision above, under
+\emph{Motives/AbelianVarieties/Shtukas} or its \emph{Shtuka}
+subdirectory; names beginning with \emph{Motives} or
+\emph{GaussianModel} are paths from the repository root.
+Write $\Sigma$ for the finite set of bad
+primes. A frame of exponent $f\in\mathbb N$ consists of $g_1,\ldots,g_r\in G_F$
+whose images span an $R$-module containing $\ell^f O$. Such a frame
+exists since the image spans $O$ and one may clear denominators in a
+basis over $\Q_\ell$. Let $A$ be the union of their classes in $G_F$
+modulo the kernel of $\rho\bmod\ell^{f+1}$. Over each rational prime
+use the distribution of an algebraic prime $v$ obtained by Haar
+translation of a fixed one. Use counting measure on the rational primes.
+For $x>0$ normalize the density
+\[
+ \frac{\log p}{p}\,
+ \mathbf{1}_{\{p\notin\Sigma,\ x\le p\le e^{1/2}x,\ \mathrm{Frob}_v\in A\}},
+ \qquad p=p(v),
+\]
+to a probability density $w$ when its integral is positive.
+
+The mark $C_v$ is $r$ times the flag $\beta(n,t)$ carried along
+$u\mapsto \rho(\mathrm{Frob}_v)\otimes u$ on residues in
+$(O\otimes_R R)_n$. This uses the first factor of a splitting followed
+by transport. On the support the image element is a unit, so marking
+before dilation preserves distance and norm and commutes with clipping
+and dilation (\emph{Marks}, lines 21--29, 74--95). Set marks to zero
+off support. Let $P$ transport by $O\otimes_R R\simeq O$. The full
+spread at parameter $a>0$ is
+\[
+ P\Av_{w,a}(C),\qquad
+ \Av_{w,a}(C)=a^{-1}\cdot\operatorname{HN}_W\big(v\mapsto
+                  (a w(v))\cdot C_v\big),
+\]
+using GLN's flag dilation and Harder--Narasimhan operation.
+Use zero for vanishing mass.
+
+Take the reference $Z^0_s$ from GLN's Theorem D
+(\emph{RepresentationHasShtuka}, lines 51--97). It is the full spread
+at $a=s$ with GLN's fixed minimal-exponent frame
+and $x=\exp((\log n)^2)$, taking $\log 0=0$ in this formula
+(\emph{RepresentationVirtualLattice}, lines 55--81).
+It satisfies $\norm{Z^0(s,n,t)}\le r\sqrt{t\log\ell}$ by
+\emph{AverageOfMarks}, lines 34--45 and \emph{Chart/BetaFlags}, line 97.
+
+We deduce this from the GLN results.
+\texttt{exists\_rep} (\emph{RepresentationHasShtuka}, lines 17--47)
+gives the integral order, exact trace and GLN smallness for every
+constant sequence of this representation. The digit chart $\beta$ has
+height zero and is a low lattice at every scale (\emph{Vectors},
+lines 11--12). GLN scaling gives the crossing input and the short theorem
+gives the short input (\emph{FrobeniusTranslation}, line 141 and
+\emph{ShortCondition}, line 12). Thus the tensor theorem applies to
+$\beta$ (\emph{Existence}, lines 304--332). Its low and scale conclusions,
+transported by $P$, give conditions 1 and 2, taking $a=ms$ in the latter.
+Call $x$ admissible if
+$\log x=o(U)$ and $x\ge U^k$ eventually for each fixed $k\in\mathbb N$.
+For any such $x$, any sequence of frames of one fixed exponent and
+$a/s\sim_0 1$, the full spread is generically equal to $Z_s^0$ at
+every cell. This is \texttt{Core.spread} (\emph{Defs}, lines 31--36,
+\emph{Lemmas}, lines 270--277).
+
+Each lift gives a good place with Frobenius in $G_F$ eventually.
+The preceding smallness, neutrality and two low lattice assertions
+are the hypotheses of \emph{EveryPrimeRank}, lines 155--159.
+Thus the every-place lattice theorem (\emph{EveryPrime}, lines 91--125)
+gives 3 for all $\Delta$. The shift theorem
+(\emph{ChangeOfColourDefs}, lines 84--88, \emph{HorizontalShift},
+lines 210--243) with $\Delta=s$ gives 4 for arbitrary $j$, since the lift
+identifies the conjugating elements.
+
+Apply GLN's local criterion (\emph{Corollaries}, lines 214--243,
+\emph{Defs}, lines 100--105, \emph{Lemmas}, lines 289--303) at $\Delta=s$.
+Nearly above each moderate good prime sequence, being a vector,
+bounded left multiplication and boundedness of $u\mapsto\Tr(ux)$ are
+equivalent at the same cost, simultaneously for all $x$ and costs.
+The generic unit vector there has cost zero, hence also in the fibre.
+Composing left multiplication by $x$ with the vector $y$ adds costs
+by \emph{Noise/IntegralMaps}, lines 318--324, using the lattice of 3
+at a lift. This proves 7.
+
+For 5 enlarge $C$ to at least one more than every rational prime below
+an exceptional place and at least one. Above this threshold a Frobenius
+in $G_F$ at a good rational prime comes from a place of norm $p$
+(\emph{Galois/Frobenius}, lines 259--260, 274--277), so the integer
+trace bound holds with the enlarged constant. Hence GLN's
+Frobenius covector theorem (\emph{Corollaries}, lines 76--84) applies
+at $\Delta=s$, giving cost $\theta a$ nearly on the degree-one part
+for every tested $p$, including bounded sequences. Intersect these
+nearly sets with those of the local criterion before taking a lift.
+The lift identifies the covector with $u\mapsto\Tr(u\rho(g))$,
+proving 5. We prove 6 in a stronger form.
+
+\begin{proposition}\label{onewindow}
+In condition 6 it suffices to test a competing low lattice $Y$ on one
+admissible window off one sequence of prime sets whose $\sum\log p/p$ in the window tends
+to zero. For every sequence eventually in the good part of that window
+outside the set, require, nearly above it and for every lift, only
+the morphisms $\beta(n,t)\to Y(n,t)$ given by $u\mapsto u\rho(g)$
+at equal depths in $(\omega,s)$.
+\end{proposition}
+\begin{proof}
+Fix a cell. On the part where $W$'s Frobenius eventually belongs to $G_F$,
+choose a lift there and use the identity elsewhere. Nearly above $p$
+the characteristic is eventually $p$, and $\lambda(p)\le0$, so this
+is a lift in the required sense. The local map is the mark map followed
+by the right unitor. Apply GLN's \texttt{Core.mor\_out}
+(\emph{OutgoingMorphisms}, lines 57--72) to $\beta$, target the
+competitor cell, with both parameters $s$ and output map the right
+unitor. This lemma takes exactly the preceding window morphisms on the
+degree-one part, the target box and its lowness. It yields the generic
+morphism from the reference tensor cell to the competitor.
+Transporting the source by $P$ gives the identity morphism from $Z_s^0$
+to $Y$. For boxes of the same kernel this implies equality
+(\emph{Lemmas}, lines 217--231 and \emph{ProjectionToDivisor},
+lines 146--150). The original test implies this one by taking
+$x=e^{\sqrt U}$, no omissions and $a=0$. Any solution equals $Z_s^0$
+by condition 6 for the reference.
+\end{proof}
+
+\section{Uniform transfer and necessity of the bounds}
+
+\begin{lemma}\label{transfer}
+For any solution $Z$ and any other family $B$ with the same trace,
+put $d_n=\sup_{s>0,\ 0\le t\le n}d(B(s,n,t),Z(s,n,t))$.
+Then $B$ is a solution if and only if every $d_n$ is finite, including
+$d_0$, and $d_n=o(\sqrt n)$.
+\end{lemma}
+\begin{proof}
+For $n\le C_0U$, the normalized distance at widths $n\ge N>0$ is at most
+$\sqrt{C_0}\sup_{j\ge N}d_j/\sqrt j$. Below $N$ it is at most
+$\max_{j<N} d_j/\sqrt U$. Thus the conditions give generic equality
+for every scale sequence. Reductions contract distance, so equality
+also holds in every fibre. GLN's congruence laws for morphisms in
+both arguments and for boxes (\emph{State/Basic}, lines 129--134,
+325--326 and \emph{State/Defs}, lines 418--421) now transfer bounded
+maps, vectors, scalar multiplication and projection, since $n'\le n$
+is again a width. Lowness uses the same height witnesses. Compare at
+both $ms$ and $s$ for condition 2, changing any nonpositive terms off
+a large set. Compare at $p^js$ and $s$ for condition 4, without any bound
+on $j\log p$. Keep the same nearly sets before quantifying over lifts,
+vectors and costs in conditions 5 and 7. Uniqueness follows by transitivity.
+
+Conversely apply condition 6 of $Z$ to $B$. If some $d_n$ is infinite,
+choose cells of that fixed width at distance at least $k$ and use a free
+ultrafilter on the positive integers with $U=k$. If the tail fails,
+choose widths $n_k\to\infty$ with cells at distance at least
+$\epsilon\sqrt{n_k}$ for some $\epsilon>0$ and take $U=n_k$.
+Both contradict generic equality.
+\end{proof}
+
+For example, shifting only the width-one flags by $|\log s|$ preserves
+the tail estimate but gives $d_1=\infty$. The joint law of the original
+and shifted flags is that of $(X,X+|\log s|)$.
+In a generic lattice, if $|t-q|=o(U)$ then scalar multiplication by
+$1$ gives identity morphisms both ways, since both depth ratios have
+size at most zero. GLN's \texttt{Mor.same} (\emph{State/Defs},
+lines 343--346) gives equality. Together with condition 2, this gives
+uniform distance $o(\sqrt n)$ for changes of a solution with
+$|\log(s'/s)|+|t-q|=o(n)$ uniformly. Otherwise take $U=n$ on a
+violating sequence.
+
+\paragraph{Opposition.}
+Let $(X,L)$ have the joint law of $Y$ and the quotient reading
+$\Lambda=\Lambda(n,t)$ on $O_n$. Its second marginal is
+$N(0,\sigma_t^2)$ with $\sigma_t^2=rt\log\ell$, including the zero
+variance case. Indeed the completed coset chart has coefficients
+$(1,0)$ and the quotient has $\ell^{rt}$ elements
+(\emph{Chart/ReadingFlags}, lines 94--95, 172 and
+\emph{Basic/Adic}, line 342). Put
+\[
+ E_t(Y)^2=\norm{X+L}_2^2
+         =\norm Y^2+2\langle Y,\Lambda\rangle+\sigma_t^2.
+\]
+For every solution $Z$,
+\begin{equation}\label{opposition}
+ \sup_{s>0,\ t\le n} E_t(Z(s,n,t))=o(\sqrt n).
+\end{equation}
+Indeed take $U=n$ along any violating sequence. The state tail condition
+gives $\norm{Z}=O(\sqrt U)$ by clipping, and $\sigma_t=O(\sqrt U)$.
+By Cauchy--Schwarz the three terms divided by $U$ are bounded. Their
+ultralimits are exactly the generic pairings
+(\emph{State/Basic}, lines 302--304), whose combination vanishes by the
+box condition. This contradicts the violation. In particular
+$|\norm{Y}-\sigma_t|\le E_t(Y)$ by the reverse triangle inequality.
+
+At most $K$ levels give
+\[
+ E_t(Y)^2\ \ge\
+ \frac{2 e^{-1/2}}{3\sqrt{2\pi}}\frac{\sigma_t^2}{K^2}.
+\]
+For $\sigma_t>0$ project $-L$ to a nearest level. Its density before
+projection on $[-\sigma_t,\sigma_t]$ is at least
+$e^{-1/2}/(\sigma_t\sqrt{2\pi})$. Each Voronoi interval there of length
+$h$ contributes at least $h^3/12$ before weighting, by centering at its
+midpoint. Convexity and $\sum h=2\sigma_t$ give the bound. At $t=n$
+this forces $K_n\to\infty$. If $D_n\le D$ along a subsequence, take
+$t_j=\lfloor nj^2/D^2\rfloor$, $0\le j\le D$. At any fixed $s$, the
+norms divided by $\sqrt n$ tend to the $D+1$ distinct numbers
+$j\sqrt{r\log\ell}/D$, which precludes reuse of $D$ flags.
+Likewise replacing depths $t$ by $q(s,n,t)\le n$ in a solution works
+exactly when $\sup_{s,t}|t-q|=o(n)$. Sufficiency follows from the depth
+estimate and Lemma~\ref{transfer}, since at each fixed width a solution
+has bounded norm by comparison to $Z^0$. For necessity compare the two
+norm profiles and use $|\sqrt t-\sqrt q|\ge |t-q|/(2\sqrt n)$.
+
+\section{Rounding by cut height}
+
+\begin{lemma}\label{round}
+Suppose $H(Y)<\infty$, $S>0$, $S\ge\sigma_t$, $m\ge1$ an integer
+and $M=m+1$. One can round $Y$ to $Y'$ on the alphabet
+\[
+             0,\qquad \pm S j/(M-j)\quad(1\le j\le m)
+\]
+with finite height at every cut, $H(Y')\le H(Y)$ and
+\[
+            d(Y',Y)\le 6E_t(Y)+32\sqrt2\,S/M .
+\]
+\end{lemma}
+\begin{proof}
+For each consecutive pair $a<b$ choose $\tau\in(a,b)$ such that
+\[
+          (b-a)\Ht(Y(\tau))\le\int_a^b\Ht(Y(v))\,dv .
+\]
+The measurable nonnegative integrand cannot be strictly above its finite
+average everywhere inside (\emph{Average/Height}, lines 18--24).
+Round from $a$ up to $b$ at $\tau$, including equality, and saturate at
+the extremes. This gives a bounded monotone function $Q$ with closed
+upper level sets. Its composition with the flag has cut $Y(\tau)$
+throughout $(a,b]$, and elsewhere beyond the grid the top and bottom
+cuts have height zero. Summation proves the height assertions.
+GLN's joint law substitution gives $d(Y',Y)=\norm{Q(X)-X}_2$
+(\emph{GaussianModel/Foundations/Flag}, \emph{JointLaw}, lines 69--85, 129--148,
+and \emph{MonotoneFunctions}, lines 82--117).
+
+Write $Q_1(x)=Q(Sx)/S$ and $w=|x|$. For either half of the grid,
+when $w$ is between consecutive magnitudes the gap is
+\[
+ \frac{M}{(M-j)(M-j-1)}
+ \le\frac{2(1+w)^2}{M}\qquad(0\le j\le M-2).
+\]
+Indeed $1+w\ge M/(M-j)$. On the tail $w\ge m$ the same bound covers
+$w-m$. Also $|Q_1(x)-x|\le3w+2/M$. The first gap is $1/m\le 2/M$,
+and for $j\ge1$ the gap divided by the smaller magnitude is
+$M/[j(M-j-1)]\le M/(M-2)\le3$.
+Thus for any real $y$,
+\[
+ |Q_1(x)-x|\le 6|x-y|+8(1+|y|)^2/M.
+\]
+Use the quadratic bound for $w\le 2|y|$, and otherwise $w\le2|x-y|$.
+Set $x=X/S$, $y=-L/S$ and take $L^2$ norms. The Gaussian fourth
+moment gives $\E[(1+|L|/S)^4]\le 8(1+3)=32$. This proves the estimate
+without a fourth moment assumption on $X$. The same substitution
+couples $Q(X)$ with $L$, so $E_t(Y')\le 7E_t(Y)+32\sqrt2\,S/M$.
+\end{proof}
+
+\section{Construction and proof of Theorem \ref{main}}
+
+For $n=0$, $K_n<3$ or $D_n<2$ use only zero. At other widths put
+$D=D_n-1$, $h=n/D$, and use the grid
+\[
+ k=\left\lfloor\frac{\log s}{h}\right\rfloor,\qquad
+ q=\left\lfloor\frac nD\left\lfloor\frac{tD}{n}\right\rfloor\right\rfloor,
+ \qquad a_k=\frac{\exp(kh-b_n)}{4n^2}.
+\]
+There are at most $D+1$ depth labels and countably many scale labels $k\in\Z$.
+Even for $\log s<0$, the floor gives
+\[
+ 0\le t-q\le h+1,\qquad
+ 0\le\log(s/a_k)\le h+b_n+\log(4n^2)=o(n),\qquad
+ 4n^2a_k\le se^{-b_n}.
+\]
+
+\paragraph{Mass after deletion.}
+Choose a frame of one fixed exponent $f$ for each $(n,k,q)$.
+The classes are disjoint cosets of the open subgroup
+$H_f=\ker(\rho\bmod\ell^{f+1})\le G_F$.
+Indeed in an $R$-basis the column matrix $B$ of the frame is invertible
+over $\Q_\ell$ and $\ell^fB^{-1}$ is integral by the span condition.
+Two congruent columns modulo $\ell^{f+1}$ would make the difference
+of two coordinate vectors divisible by $\ell$. Write $d_f=[\Gamma:H_f]$.
+The Haar mass of $A$ is $r/d_f$ and $H_f$ is unramified outside $\Sigma$
+(\emph{GaloisLevels}, lines 113--137, 307--316).
+
+We use exactly GLN's Chebotarev window law (\emph{Galois/Defs},
+lines 13--29). For an open subgroup of index $d$ unramified outside
+$\Sigma$, a set of Haar mass $\alpha$ stable under right multiplication
+by that subgroup and $0<\epsilon\le1$,
+the integral $J$ of the unnormalized prime density differs from
+$\alpha/2$ by at most $\epsilon$ whenever
+\[
+ x\ge \left(C_{\rm Ch}d\left(1+\sum_{p\in\Sigma}\log p\right)
+                          /\epsilon\right)^{12}
+\]
+for its absolute constant $C_{\rm Ch}$. The integral equals the weighted
+sum of Frobenius shares by disintegration over $p$
+(\emph{GaloisLevels}, lines 432--441).
+At $x=x_n$, $\epsilon=r/(4d_f)$, this gives $J\ge r/(4d_f)$ uniformly
+for large $n$. If $B_{n,k,q}$ is the prescribed set of deleted primes in
+the interval, their probability under $w$ satisfies
+\[
+ \mu\le\frac{4d_f}{r}\frac{1+\log x_n}{x_n}\,\#B_{n,k,q}=o(1),
+\]
+since the share at a rational prime is at most one. Use zero if the
+retained integral vanishes. This happens only at bounded widths.
+
+\paragraph{Actual entries.}
+Use the marks at depth $q$, retained density
+$w'=w\mathbf{1}_{\rm kept}/(1-\mu)$, and form
+\[
+ Y_{n,k,q}=P\Av_{w',a_k}\big(\operatorname{clip}_{[-n,n]}C\big).
+\]
+All marks and weights are legitimate. They have finite prime support
+and are invariant under the open kernel at level $\max(n,f+1)$,
+since the action preserves $p$, conjugates unramified Frobenius in
+the image and hence preserves the required residues
+(\emph{GaloisLevels}, lines 222--234, 426--430).
+The height law and transport invariance give
+$H(Y_{n,k,q})\le 4a_kn^2$.
+
+Let $T_{n,k,q}$ be the full uncut spread with the same frame, $x_n$,
+$a_k$ and $q$. We use GLN's bounds and reweighting identity
+(\emph{Average/Defs}, lines 461--463, 490--492, 504--506 and
+\emph{Average/Height}, lines 67--69). Squared distance of averages
+with the same weights and parameter is bounded by the mean squared
+distance of marks. For clipping under $w'$ this last quantity is at most
+\[
+ \E\big[(|rG|-n)_+^2\big]\le \E\big[(rG)^4\big]/n^2
+       =3r^4(q\log\ell)^2/n^2,\qquad G\sim N(0,q\log\ell),
+\]
+by the unit mark identities and the law of $\beta(n,q)$
+(\emph{Chart/BetaFlags}, lines 68--69, 97).
+Before clipping, reweighting is exactly multiplication of the marks
+under $w$ by $\mathbf{1}_{\rm kept}/(1-\mu)$. Its mean squared deviation
+from one is $\mu/(1-\mu)$ and the mark norm is $r\sqrt{q\log\ell}$.
+Dilation along a fixed flag scales its scalar reading, so the triangle
+inequality gives uniformly
+\[
+ d(Y_{n,k,q},T_{n,k,q})
+ \le \sqrt3\,r^2 q\log\ell/n+
+ r\sqrt{q\log\ell}\sqrt{\mu/(1-\mu)}=o(\sqrt n).
+\]
+
+\paragraph{Comparison before rounding.}
+For any sequence of requested cells with $n\to\infty$, use $U=n$ and
+a free ultrafilter. Now $x_n$ is admissible and $a_k/s\sim_0 1$.
+The spread comparison gives generic equality at depth $q$ with
+$Z^0(s,n,q)$. Replacing $q$ there by $t$ costs $o(\sqrt n)$ by the
+depth estimate. A sequence violating uniformity would contradict this
+argument, so
+\[
+ d(Y_{n,k,q},Z^0(s,n,t))=o(\sqrt n)
+\]
+uniformly. We also need comparison for the table entry itself.
+Use the very same spread at depth $q$ with $s_k=e^{kh}$. The comparison
+applies directly at $q$, without rounding $q$ again, and gives
+$d(Y_{n,k,q},Z^0(s_k,n,q))=o(\sqrt n)$ uniformly in $k,q$.
+Rounding twice could change the label. For $n=5,D=3$ the depth map
+sends $2$ to $1$ and $1$ to $0$.
+
+For $Y=Y_{n,k,q}$ and $Z=Z^0(s_k,n,q)$ the pairing estimate
+$|\langle Y,\Lambda\rangle-\langle Z,\Lambda\rangle|
+ \le d(Y,Z)\norm{\Lambda}$
+ (\emph{GaussianModel/FiniteCovers/Algebraicity/Flags/Basic},
+lines 24--25, applied in \emph{EveryPrimeRank}, lines 44--49)
+implies
+\[
+ |E_q(Y)^2-E_q(Z)^2|
+ \le d(Y,Z)(\norm Y+\norm Z+2\sigma_q)=o(n).
+\]
+Here $\Lambda=\Lambda(n,q)$ and the norm bound for $Z$ also bounds
+$\norm Y$ up to $o(\sqrt n)$. Hence \eqref{opposition} gives
+$\sup_{k,q} E_q(Y_{n,k,q})=o(\sqrt n)$.
+
+\paragraph{The table.}
+Round each entry by Lemma~\ref{round} with
+$m=\lfloor(K_n-1)/2\rfloor$ and $S=\sqrt{rn\log\ell}$, making all
+choices once. Denoting the resulting entry by $Y'_{n,k,q}$, set
+$Z(s,n,t)=Y'_{n,k(s),q(t)}$ at each such width.
+The alphabet and depth counts follow from $2m+1\le K_n$
+and $D+1=D_n$. Height is at most $4a_kn^2\le se^{-b_n}$.
+Each grid gap is at least $S/m$, so even an individual selected cut has
+height at most $(m/S)se^{-b_n}$. The rounding error is uniformly
+$o(\sqrt n)$ since $m\to\infty$. At each fixed width the output norm
+is at most $mS$ or zero, while the reference norm is uniformly bounded
+in $s$. Lemma~\ref{transfer} gives all seven conditions, including for
+widths negligible compared with the gauge. This proves Theorem~\ref{main}.
+\hfill$\square$
+
+\paragraph{Comparison and limits.}
+GLN already supplies the exact trace, the family before the index
+and the normalized spread. The scalar $K^{-2}$ squared error order
+is classical in quantization, as in the work of
+\href{https://doi.org/10.1109/JRPROC.1951.230419}{Panter and Dite}
+and \href{https://doi.org/10.1109/TIT.1982.1056490}{Zador}.
+The point here is that thresholds chosen by cut height keep this
+rounding estimate relative to the existing opposition error, and that
+one table meets both caps and all the original tests.
+\href{https://github.com/openai/math/tree/a2bbc6fd79ca59f967fa6599169d1e688ca75185}{OpenAI's \emph{math}, \texttt{a2bbc6fd}},
+\emph{ArithmeticShtukas/Pulse/Source}, lines 22--56,
+formulates simultaneous lower weights on finite prime sets under
+a cofinite predicate. The present deletion estimate concerns a
+prescribed moving set in each construction average. It gives no
+fixed positive deletion allowance, no effective rate for
+\eqref{opposition} and no finite algorithm for computing GLN averages.
+\end{document}

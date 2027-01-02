@@ -1,0 +1,402 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newcommand{\gln}{\mathsf G}
+\newcommand{\alp}{\mathsf A}
+\newcommand{\plane}{\mathsf P}
+\newcommand{\ns}{\mathcal N}
+\newcommand{\dict}{\mathcal F}
+\DeclareMathOperator{\spn}{span}
+\newcommand{\corelink}[1]{\href{https://github.com/artuskg/serious-integers-public/tree/5c1c3d48a56331732443b0eb27ca0538336f3c77/bridges/2026-12-31-four-lean-bridges/#1/core}{\texttt{#1}}}
+\title{Thin squares and signed dyadic cycles}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We convert witnesses between the GLN planar crossing problem and the
+dyadic cycle problem in project 12 of the Alp\"oge development.
+One dyadic approximation gives two integer generators for a rational
+near-span. In reverse, we approximate every real multiple with explicit
+losses in precision and table count. A related construction turns a
+hypothetical family of approximations into a single lift contradicted
+by an OpenAI modular flat on the Euclidean plane.
+\end{abstract}
+
+\section{Two ways to approximate a crossing}
+
+Let \(\mathbb N\) include zero. At width \(n\in\mathbb N\), each of
+\(x_a,x_b,x_c,x_d\) takes \(2^n\) possible values in a common alphabet.
+Write \(D_n(x)=\mathbf 1_{\{x_a=x_c,\ x_b=x_d\}}\).
+The four sites are in cyclic order. All errors use the maximum norm
+over the \(2^{4n}\) inputs.
+
+\paragraph{Thin squares.}
+Give \(ab,bc,cd,da,ac,bd\) index sets of respective sizes
+\(s_{ab},s_{bc},s_{cd},s_{da},s_{ac},s_{bd}\) in \(\mathbb N\).
+A square is the integer array
+\[
+ F(x)=\sum_{i,j,k,\ell,r,s}
+ f_a(x_a,\ell,i,r) f_b(x_b,i,j,s)
+ f_c(x_c,j,k,r) f_d(x_d,k,\ell,s),
+\]
+with Boolean factors taking values in \(\{0,1\}\). The six indices run
+over the edges in the order above. For slack \(\eta>0\) set \(u=2^{\eta n}\).
+The square is thin if it has such a presentation with some
+\(\theta\in[0,1]\) satisfying
+\[
+ s_{ab},s_{cd}\le u2^{\theta n},\qquad
+ s_{bc},s_{da}\le u2^{(1-\theta)n},\qquad s_{ac},s_{bd}\le u .
+\]
+Different squares may use different splits. For a finite set \(\dict\)
+of squares, put
+\[
+ \ns_\epsilon(\dict)=\spn_{\mathbb Q}
+ \{Y\text{ integral}\mid
+ \exists V\in\spn_{\mathbb R}\dict,\ \|Y-V\|_\infty\le\epsilon\}.
+\]
+In particular, the generators can have arbitrarily large entries.
+GLN's \(\gln\) (\texttt{Seed.Claim}) is the negation of the following
+statement. For every \(\eta>0\) and every real \(B\), at all sufficiently
+large \(n\) there exists a set \(\dict\) of at most \(2^{\eta n}\) squares
+thin at slack \(\eta\) with \(D_n\in\ns_{2^{-Bn}}(\dict)\).
+
+\paragraph{Signed tables.}
+A table has its own \(p,h\in\mathbb N\), with \(p\le n\) and no bound on
+\(h\). The indices \(i,k\) have size \(2^p\) and \(j,\ell\) have size
+\(2^{n-p}\). With factors in \(\{-1,0,1\}\) its value is
+\[
+ T(x)=2^{-h}\sum_{i,j,k,\ell}
+ t_a(x_a,i,\ell)t_b(x_b,i,j)t_c(x_c,k,j)t_d(x_d,k,\ell).
+\]
+A \(J\)-table approximation at multiplier \(\mu\) and error \(e\) means
+that there are \(J\) such tables and an integer array \(Z\) with
+\begin{equation}\label{approx}
+ \|\mu D_n-L-Z\|_\infty\le e,\qquad L=\sum_{j=1}^J T_j .
+\end{equation}
+Project 12's \(\alp\) (\texttt{DyadicCycleLowerBound}) asserts that
+there exist a real \(\delta>0\) and \(C\in\mathbb N\) such that for
+arbitrarily large \(n\), every \(J\in\mathbb N\) with \(J\le 2^{\delta n}\)
+fails to give \eqref{approx} at \((\mu,e)=(2^{-Cn},2^{-2Cn})\).
+Both bounds are inclusive, and \(J=0\) is allowed.
+
+\section{Finite conversions}
+
+\begin{theorem}\label{main}
+The obstructions \(\gln\) and \(\alp\) are equivalent. The following
+conversions hold at fixed width for each \(\eta>0\).
+\begin{enumerate}
+\item If \(n\ge1\), \(q=2^{Cn}\) for \(C\in\mathbb N\) and
+\eqref{approx} holds at \((1/q,1/q^2)\), there are at most \(16J\)
+thin squares with \(D_n\) in their rational near-span at tolerance \(2/q\).
+\item Suppose \(\epsilon\ge0\), \(|\dict|\le u\), all squares in \(\dict\)
+are thin and \(D_n\in\ns_\epsilon(\dict)\).
+For each \(\mu\in\mathbb R\) and \(H\in\mathbb N\), there is an
+approximation \eqref{approx} with
+\begin{equation}\label{budget}
+ J\le36Hu^7,\qquad
+ e=2^{4n}\epsilon/2+2^{2n}u^7\,2^{-H}.
+\end{equation}
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\emph{Recovering two integer points.}
+Write each signed factor as the indicator of \(+1\) minus the indicator
+of \(-1\). A zero entry contributes to neither. Expanding the product
+shows that \(T\) is a real linear combination of at most sixteen squares,
+with coefficients \(\pm2^{-h}\). The side indices stay in place, with
+the two arguments at \(a,c\) reordered as in the displayed formulas.
+Both diagonal indices have size one. Take \(\theta=p/n\).
+All squares are thin, and their union over the tables spans \(L\) over
+\(\mathbb R\). This same span contains the approximants in
+\[
+ \|Z-(-L)\|_\infty\le q^{-1}+q^{-2},\qquad
+ \|(D_n-qZ)-qL\|_\infty\le q^{-1}.
+\]
+The first bound uses \(\|D_n\|_\infty=1\), and the second follows by
+multiplying \eqref{approx} by \(q\). Thus both \(Z\) and \(D_n-qZ\) are
+integral generators at tolerance \(2/q\). Their integral combination
+\((D_n-qZ)+qZ\) recovers the crossing with no bound on the carry \(Z\).
+
+\emph{Rounding before expanding.}
+For the converse, view the rational representation in the real vector
+space of arrays. Extract independent near integer points \(Y_i\) spanning
+\(D_n\), so \(D_n=\sum_{i=1}^m a_iY_i\) with \(m\le2^{4n}\).
+Choose \(V_i\in\spn_{\mathbb R}\dict\) within \(\epsilon\) of \(Y_i\).
+Subtract a nearest integer \(b_i\) from \(\mu a_i\). For
+\(V=\sum_i(\mu a_i-b_i)V_i=\sum_{F\in\dict} c_F F\) we have
+\[
+ \Big\|\mu D_n-\sum_i b_iY_i-V\Big\|_\infty
+ \le \sum_i|\mu a_i-b_i|\epsilon\le 2^{4n}\epsilon/2 .
+\]
+In particular, neither a large multiplier nor a large denominator
+affects this part of the error.
+
+\emph{Paying for all six indices.}
+For each \(F\), take \(p=\lfloor\theta n\rfloor\).
+Break the \(ab,cd\) indices into blocks of size \(2^p\), and \(bc,da\)
+into blocks of size \(2^{n-p}\), padding with zero factors. The ratios
+of the allowed lengths to these block sizes are at most \(2u\) and \(u\),
+respectively. Use the same block and offset at both ends of each edge.
+Fixing the four block labels and both diagonal indices leaves exactly a
+table numerator. Summing restores each original summand once, as unused
+offsets vanish. This also covers empty index sets. There are at most
+\[
+ \lceil2u\rceil^2\lceil u\rceil^2 u^2\le (3u)^2(2u)^2u^2=36u^6
+\]
+numerators. Separately, multiplying the six original size bounds gives
+\(\|F\|_\infty\le2^{2n}u^6\).
+
+Add \(\sum_F\lfloor c_F\rfloor F\) to the integer carry \(\sum_i b_iY_i\).
+Truncate each fractional part to \(H\) binary places. At digit \(h\)
+use the block numerators with height \(h\) for a one and zero tables for
+a zero. At \(H=0\) the empty sum suffices. Each square incurs error
+at most \(2^{-H}\|F\|_\infty\) and costs at most \(36Hu^6\) tables.
+Summing over at most \(u\) squares proves \eqref{budget}.
+
+\emph{Passing to the quantifiers.}
+If \(\alp\) fails, fix any \(\eta>0\) and \(B\in\mathbb R\).
+With \(\delta=\eta/2\) and an integer \(C>\max(B+1,0)\), an allowed
+approximation exists for every sufficiently large \(n\).
+Then \(16J\le2^{\eta n}\) once \(\eta n\ge8\), and \(2/q\le2^{-Bn}\)
+for \(n\ge1\). Part 1 gives the construction negated by \(\gln\).
+
+Conversely suppose \(\alp\) holds with \(\delta,C\) and \(\gln\) fails.
+Use the eventual dictionaries with
+\[
+ \eta=\delta/8,\qquad B=2C+5,\qquad
+ H=\lceil(2C+2+7\eta)n\rceil+1 .
+\]
+For \(\mu=2^{-Cn}\), each error term in \eqref{budget} is at most
+\(2^{-2Cn}/2\). Since \(H\) grows linearly and \(\delta-7\eta>0\),
+eventually \(36H\le 2^{(\delta-7\eta)n}\).
+Part 2 now contradicts \(\alp\) at an arbitrarily large forbidden width.
+This estimate also covers \(C=0\).
+\end{proof}
+
+\paragraph{Two checks on the witnesses.}
+At \(n=C=J=1,\ p=0,\ h=4\), a constant \(-1\) at one site and \(+1\)
+elsewhere give \(L=-4/16\). Taking \(Z=D_1\) gives error \(1/4\)
+everywhere. Setting \(Z=0\) costs \(3/4\) on the crossing.
+This failure concerns the fixed table only. With all signs positive
+one gets \(L=1/4\) and \(Z=0\) works. As a check on the edge convention,
+the adjacent matching \(x_a=x_b,\ x_c=x_d\) uses
+\(s_{ab}=s_{cd}=2^n\), the other four sizes one and \(\theta=1\).
+Each endpoint tests its own label against its shared index, so the two
+equalities are independent.
+
+\section{A modular flat on the plane}
+
+Write \(\plane\) for OpenAI's BSD hypothesis
+\(\texttt{HasFlat}(\mathbb R^2,\mathbb Q)\) with the Euclidean metric.
+It supplies one modular tensor functional on the entire plane whose
+wire distances are Euclidean. The scalar field is \(\mathbb Q\).
+We give the construction relative to the following results of that
+development, using natural logarithms.
+
+\paragraph{Functional and lifting laws.}
+On a set of sites consider finite rational tensors with coordinates
+at the sites. A restriction applies a separable kernel, a product of
+local factors in the input and output coordinates, summed against the
+input. A functional here has trivial scalar valuation. It is finite on
+nonzero tensors, equals \(-\infty\) at zero, vanishes on nonzero scalars,
+adds on tensor products and is monotone under restrictions. For ordinary
+sums in one format on a fixed finite set of sites, it satisfies a binary
+maximum bound up to a constant depending only on that set.
+
+In the BSD definition, \(X\) supplies \(T\) if \(T\ne0\) implies
+\(X\ne0\) and the following condition holds. For all real \(b>1,e>0\),
+all sufficiently large \(k\), every \(n\le k\) and every rational multiple
+of \(T^{\otimes n}\), there is an approximation modulo integers to
+error \(e^k\) by at most \(b^k\) rationally weighted restrictions of
+\(X^{\otimes n}\) with kernel entries in \(\{0,1,-1\}\).
+Modularity requires \(F(T)\le F(X)\) under supply. Pullback along a
+map of sites preserves modularity and pulls back distances.
+
+On four sites, an equality wire with alphabet size \(l\ge1\) joining
+\(i,j\) has value \(d_F(i,j)\log l\). The all-equal binary diagonal
+\(\Delta\) has value \(w_F\log2\), where the full width satisfies
+\(0\le w_F\le\sum_j d_F(i,j)\) for any \(i\). The value of a direct
+sum is at least the larger value, and for equal values \(v\) it is
+\(v+w_F\log2\). An ordinary sum of \(J>0\) arrays of value at most \(v\)
+has value at most \(v+w_F\log J\). Normalization here means trivial
+scalar valuation and \(w_F=1\).
+
+We use OpenAI's diagonal lifting theorem (\texttt{LiftAPI}, lines
+43--46). For integral tensors \(X,T\) on four sites with \(X\ne0\), the
+following suffices for supply. For all positive integers \(c,j\), find
+\(n\ge j\), a rational array \(U\) in the format of \(T^{\otimes n}\),
+an integral array \(Y\) and a positive integer \(d\) such that
+\begin{align*}
+ \|T^{\otimes n}-U-2^{cn}Y\|_\infty &\le 2^{-cn},
+ &d^j&\le2^{n^2},\qquad dU\text{ integral},\\
+ F(U)&\le F(X^{\otimes n})
+ &&\text{for every normalized modular } F .
+\end{align*}
+Crucially the same \(U\) must work for all these \(F\).
+
+\begin{theorem}\label{flat}
+The hypothesis \(\plane\) implies \(\alp\), and hence \(\gln\).
+\end{theorem}
+\begin{proof}
+Let \(A,B\) be the products of binary equality wires on the two side
+matchings \(ab,cd\) and \(ad,bc\), respectively. Set
+\[
+ X=(A^{\otimes33}\oplus B^{\otimes33})\otimes\Delta,\qquad
+ T=D_{32}.
+\]
+Both are nonzero integral tensors. Pull the given flat back to the
+vertices of a unit square in cyclic order, obtaining \(G\).
+Here \(G(A)=G(B)=2\log2\) and \(w_G\le2+\sqrt2\le4\). Thus
+\[
+ G(X)=(66+2w_G)\log2\le74\log2
+ <64\sqrt2\log2=G(T).
+\]
+In particular \(X\) cannot supply \(T\).
+
+Suppose \(\alp\) fails. Given \(c,j\) as above, take
+\(\delta=1/64,\ C=32c+1\). For all sufficiently large \(N\) there are
+allowed approximations. Take \(n\ge\max\{j,32(2C+2)j\}\) large enough
+that one exists at \(N=32n\). Then \(J\le2^{n/2}\le2^n\).
+A common bijection from words of \(n\) letters of 32 bits to the
+\(2^N\) labels at each site identifies \(T^{\otimes n}\) with \(D_N\).
+
+Put \(m=CN,\ H=2m+2N\). Multiply \eqref{approx} at width \(N\)
+by \(2^m\), and form \(U\) from the scaled tables by retaining heights
+\(h\le H\) and zeroing the other terms. Each numerator has absolute
+value at most \(2^{2N}\) by counting its summands. Each discarded
+scaled table therefore contributes at most \(2^{-m}\) in norm.
+With \(Y=2^{m-cn}Z\) this gives
+\[
+ \|D_N-U-2^{cn}Y\|_\infty
+ \le(1+J)2^{-m}\le2^{-cn},
+\]
+since \(m=(1024c+32)n\ge n+1+cn\). Taking \(d=2^H\) clears the
+denominators and \(Hj=32(2C+2)nj\le n^2\).
+
+For any normalized modular \(F\), put \(M=\max\{F(A),F(B)\}\ge0\).
+Each numerator is a restriction of the two side matchings on alphabets
+of sizes \(2^p,2^{N-p}\). Indeed the four table factors form the kernel,
+each reading just its two incident endpoints and its output label.
+The equality wires identify the two ends of every edge, giving exactly
+the four sums defining the numerator. A rational scalar can be absorbed
+at one site. Each term therefore costs at most
+\(pF(A)+(N-p)F(B)\le NM\).
+For \(J>0\) this gives
+\[
+ F(U)\le NM+\log J\le32nM+n\log2
+ \le n(33M+\log2)\le F(X^{\otimes n}).
+\]
+For \(J=0\) the value is \(-\infty\). This verifies the lifting criterion
+uniformly, contradicting the strict inequality on the square.
+Theorem~\ref{main} gives the second implication.
+\end{proof}
+
+\section{Formal statements and scope}
+
+The \href{https://github.com/artuskg/serious-integers-public/tree/5c1c3d48a56331732443b0eb27ca0538336f3c77/bridges/2026-12-31-four-lean-bridges}{public release at \texttt{5c1c3d48}}
+contains the following separate Lean 4.34.1 checks with Mathlib
+\texttt{d13f23b7}. Each link leads to the specification, proof and
+logs for one implication. The numbers locate \texttt{frozenCore} in
+\texttt{Proof.lean} and the checks in \texttt{REPLAY.log}.
+
+\begin{center}
+\begin{tabular}{@{}lllll@{}}
+Implication & Public directory & Proof & Replay & Application\\ \hline
+\(\gln\Rightarrow\alp\) & \corelink{gln-to-alp12} & 193--225 & 6--19 & certificate\\
+\(\alp\Rightarrow\gln\) & \corelink{alp12-to-gln} & 447--456 & 4--17 & swap bound\\
+\(\plane\Rightarrow\alp\) & \corelink{oai-bsd-to-alp12} & 492--498 & 4--17 & certificate\\
+\(\plane\Rightarrow\gln\) & \corelink{oai-bsd-to-gln} & 993--994 & 4--17 & swap bound
+\end{tabular}
+\end{center}
+
+Each log records fresh kernel replay of \texttt{Frozen} and \texttt{Proof},
+rejection of a negative control, and only \texttt{propext},
+\texttt{Classical.choice} and \texttt{Quot.sound} in all seven axiom
+queries, including the implication and its adapter. These are archived
+checks in separate environments. There was no joint replay.
+
+The implications take their premises as arguments. The first uses
+local definitions. The GLN premise agrees by
+reduction, and any imported dyadic approximation is repacked with the
+same split, split bound, height, table entries and carry. This transfers
+the exclusion to project 12 (\texttt{Frozen.lean}, lines 121--139).
+The second uses both native propositions directly and neither native proof.
+The last proof uses a local dyadic intermediate, adapting the third and
+second proofs so that it imports no project 12 modules.
+
+The first application starts with GLN's \texttt{Seed.claim}.
+The second starts with project 12's \texttt{dyadicCycleLowerBound}.
+The last two start with OpenAI's \texttt{Dim.final\_hasFlat} at dimension two.
+The certificate applications use the original theorem giving
+\texttt{Nonempty LiouvilleFlatCertificate} from \(\alp\), omitting the native
+dyadic proof. The swap cases derive \texttt{Cost.SwapArrayLowerBound}
+by GLN's \texttt{swapArrayLowerBound\_of\_claim}, omitting the native crossing
+proof. See \texttt{compare.log}, lines 1--7 and the accompanying
+dependency comparison, lines 45--70, for the first row, and
+\texttt{FINAL\_CLOSURE.log}, lines 35--42, 38--49 and 45--58,
+respectively, for the others. The plane's existence and the two
+downstream theorems remain imported results.
+
+\section*{Sources and comparison}
+
+\paragraph{Native definitions.}
+The anonymous \href{https://github.com/constantterm/gln/tree/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations}{GLN development (\texttt{9924a353})}
+gives the squares and crossing theorem in \texttt{PlanarCrossing},
+\texttt{Defs} 7--39 and \texttt{Main} 17--20.
+Its \texttt{ApproximateSpans} 91--131 already rounds by floors and
+recovers near-span membership from rounding at every multiplier.
+Its \texttt{Trees/CrossingHypothesis} 15--17, 79--140 already splits
+six indices and handles integer multipliers modulo bounded denominators.
+Here one scale suffices for recovery, and the reverse estimate targets
+signed dyadic tables for all real multipliers.
+For the table definitions see Levent Alp\"oge and an anonymous
+collaborator, with assistance from Anthropic software,
+project 12 in Andrew V. Sutherland's readable edition,
+\texttt{d4095ece}, \texttt{DyadicFourCycleTable} 11--30.
+The native proof is \texttt{DyadicCycleLowerBound} 10--11.
+The original applications use
+\texttt{NonemptyLiouvilleFlatCertificate} 13--14 in that project and
+\texttt{SupportingFunctionalsPrice/Main} 68--115 in GLN.
+
+\paragraph{OpenAI inputs.}
+See \href{https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15/lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat}{OpenAI, BSD, Flat, \texttt{0364b3e0}},
+\texttt{TF} 87--123, \texttt{LiftDefs} 34--77, 160--181,
+\texttt{LiftAPI} 43--46 and \texttt{Dim/DimFinal} 14--15.
+The functional laws used above are in \texttt{Modular} 31--32,
+\texttt{Operations} 129--130, 228--232, \texttt{Diagonal} 226--249,
+\texttt{Geometry} 158--166, \texttt{DirectSum} 215--218,
+\texttt{Cost} 143--168 and \texttt{Ordinary} 81--85.
+
+\paragraph{Related work.}
+Jonathan Washburn, \emph{One Obstruction Under Two Proofs}
+(\href{https://doi.org/10.67347/pith.preprint.2026.000119}{Pith 2026.000119}, p.~6),
+reports a Lean equivalence and exchanges in both directions for OpenAI's
+Transcendence \texttt{NoCrossing} and the dyadic bound. His report
+already gives the general exchange idea. The GLN rational near-span
+and the BSD plane used here are distinct inputs.
+In the Alp\"oge framework, chrisjlui27 proves the equivalence of the
+dyadic bound, non-tree valuations and flats for two threshold classes,
+then derives a certificate from a flat
+(\href{https://github.com/chrisjlui27/absolute-shtuka-extract/blob/657bcf1d387aab9580670f062e50d97b347afd7f/existence-equivalence/ExistenceEquivalence.lean}{\texttt{ExistenceEquivalence}, lines 47--73}).
+
+Tokuhiro Eto compares arithmetic preorders on integral tensors and
+relates geometric inputs to modularity
+(\href{https://hexagonmath.org/pdf/2612.04265v4}{Hexagon 2612.04265v4},
+Theorems 4.3 and 5.15, Proposition 5.16 and Corollary 5.17).
+His \href{https://hexagonmath.org/pdf/2701.00281v1}{Hexagon 2701.00281v1},
+Proposition 3.5 and \S6.2, discusses admissible prices and the
+approximate crossing question. We retain the BSD modular-flat hypothesis
+without identifying it with admissibility. Baiying Liu,
+\href{https://hexagonmath.org/pdf/2612.13317v1}{Hexagon 2612.13317v1},
+Theorem J.5, relates a strict quartet to the realization of every finite
+planar placement of positive diameter by a scaled modular point.
+The results here concern the
+specific witness conversions and their formal applications. We make
+no priority claim for the equivalence or for exchanging proofs.
+\end{document}

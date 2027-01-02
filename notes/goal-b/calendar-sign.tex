@@ -1,0 +1,482 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Ind}{\operatorname{Ind}}
+\title{An arithmetic calendar for the ALP14 sign test}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+OpenAI's arithmetic calendar permits one colour at each chosen time,
+with a prescribed perturbation of the interval and a compulsory interval
+at zero. We use this inequality to prove the complex positivity condition
+in the explicit formula of project 14 of the Alp\"oge collaboration
+(ALP14). The construction keeps both pole terms until after polarization.
+A uniform approximation then permits a common random phase and independent
+choices of a colour or omission. The sign theorem assumes an analytic
+matrix and zero total order at the centre. Its application retains, in
+particular, a zero-free continuation hypothesis for every number field.
+\end{abstract}
+
+\section{The sign to be supplied}
+
+Let \(M/\Q\) be finite Galois, \(G=\Gal(M/\Q)\), \(d=|G|\).
+At a rational prime \(p\) unramified in \(M\), let \(s_p(g)\) be the
+fraction of primes of \(M\) above \(p\) with arithmetic Frobenius \(g\).
+At ramified primes put \(s_p(g)=0\). Set
+\(a_{p,j}(c)=\sum_{g^j=c}s_p(g)\).
+
+An ALP14 matrix for these weights \cite{alp} consists of finitely many
+entire functions \(f_k\), coefficients \(D_{ck}\in\C\) with
+\(D_{c^{-1}k}=\overline{D_{ck}}\), and common bounds \(C>0\), \(B\in\R\).
+The functions have no zeros in \(\re s>1/2\) and satisfy
+\[
+ |f_k(s)|\le C(1+|s|)^B\quad(\re s\ge0),\qquad
+ |f_k(2+it)|\ge 1/C\quad(t\in\R).
+\]
+For each \(c\in G\) we require on \(\re s>1\) the identity
+\[
+ \sum_{p,\,j\ge1} (\log p)a_{p,j}(c)p^{-js}
+ =\frac{1}{d(s-1)}-\sum_k D_{ck}\frac{f'_k(s)}{f_k(s)}.
+\]
+Here \(p\) ranges over rational primes. Define
+\[
+ \theta_t(c)=\sum_k D_{ck}\ord_{1/2+it} f_k,\qquad
+ R_c(\phi)=\sum_{\tau\in G}\phi(c\tau)\overline{\phi(\tau)}.
+\]
+Write \(\mathcal P(\eta)\) for the condition
+\(\re\sum_c\eta(c)R_c(\phi)\ge0\) for every \(\phi:G\to\C\).
+
+\begin{theorem}\label{thm:sign}
+For every such matrix, \(\sum_c\theta_0(c)=0\) implies
+\(\mathcal P(\theta_\gamma)\) for every real \(\gamma\), including zero.
+\end{theorem}
+
+The condition tests left multiplication on arbitrary complex vectors.
+Its proof will use no assumption on the signs of the totals at other
+ordinates. The matrix already contains substantial zero-location data.
+
+\section{The arithmetic inequality in the required normalization}
+
+For a real test \(F=(F_\tau)_{\tau\in G}\) of bounded variation supported
+in \([0,T]\), \(T>0\), put \(y=j\log p\) in each summand and write
+\[
+ P_\delta(F)=\sum_{p,\,j\ge1}(\log p)e^{-(1/2+\delta)y}
+ \sum_{c,\tau}a_{p,j}(c)
+ \int_{\R} F_\tau(r)F_{c\tau}(r+y)\,dr .
+\]
+Only \(p^j\le e^T\) contributes. This is ALP14's damped prime form
+with cutoff zero on the test \(e^{r/2}F_\tau(r)\). Indeed, changing
+variables to \(z=r+y\) gives the twist
+\(e^{(z-y)/2}e^{z/2}e^{-z}=e^{-y/2}\).
+
+At \(\delta=0\) this is also \(d\) times the calendar's prime sum
+after excluding ramified primes \cite{op}. To see the exact match,
+a finite place above \(p\) corresponds to its prime ideal, since
+containing \(p\) forces contraction to the maximal ideal \((p)\) in
+\(\mathbb Z\). The discriminant criterion excludes precisely the ramified
+primes. Elsewhere the place law for power \(j\) is the point mass at
+\(g^j\), since inertia is trivial and both Frobenius conventions act
+by \(z\mapsto z^p\) on the residue field. Thus the cut expectation of
+any function \(h\) equals \(\sum_g s_p(g)h(g^j)\), even for \(j=0\).
+The uniform average over the starting colour contributes \(1/d\).
+This argument applies also to signed tests.
+
+For \(0\le u\le1/100\) let \(I_u=(\log(1-u),\log(3/2+u))\) and put
+\[
+ b_u(r)=\ind_{I_u}(r)e^{-r/2},\qquad
+ \ell_u=|I_u|,\qquad q_u=\frac1{1-u}-\frac1{3/2+u}.
+\]
+The calendar theorem \cite{op} gives \(T_0\ge1536d\), \(C_0>0\)
+and a colour-independent choice \(u(t,n)\in(0,1/100]\),
+\(u(t,n)<e^{-5t}\), for \(t\ge T_0\) and powers of two \(n\ge t^3\)
+with \(a=ne^{-t/2}\le2\). Choose any finite list of such times in
+increasing order, separated by at least \(3\), with any eligible
+multiplicities and colours \(g_i\). Include the anchor
+\((t_0,n_0,a_0,u_0,g_0)=(0,1,1,0,1)\). For \(u_i=u(t_i,n_i)\) at moving
+times, let \(F\) be the sum of the tests \(a_i b_{u_i}(r-t_i)\) in
+colour \(g_i\). In this notation the imported bound is
+\[
+ P_0(F)-\frac1d\sum_i L_i\sum_{j\ne i}\mu_j
+ \le (C_0+22)\left(1+\sum_{i>0}t_i a_i^2\right).
+\]
+Here \(L_i=a_i e^{t_i/2}\ell_{u_i}\) and
+\(\mu_i=a_i e^{-t_i/2}q_{u_i}\) are the multiplicity times the
+log length and the difference of reciprocal endpoints, respectively,
+of \(e^{t_i}(1-u_i,3/2+u_i)\).
+In particular \(\mu_0=1/3\).
+
+For \(x\ge0\) define the mixed term per unit product of amplitudes by
+\begin{align*}
+ J_c^{uv}(x)={}&\sum_{p,\,j\ge1}(\log p)e^{-y/2}a_{p,j}(c)
+       \int_{\R} b_u(r)b_v(r+y-x)\,dr\\
+ &-\frac{q_u\ell_v e^{x/2}+\ell_u q_v e^{-x/2}}{d}.
+\end{align*}
+Every \(I_u\) lies in an interval of length
+\(\log(151/99)<\log2\). A prime shift cannot stay in a band or
+go backwards. From \(g_i\) to \(g_j\) the left multiplier is
+\(g_jg_i^{-1}\). For \(x=t_j-t_i>0\), \(\mu_i L_j\) gives the growing
+term and \(L_i\mu_j\) the decaying one. Expanding thus gives exactly
+\begin{equation}\label{eq:budget}
+ \sum_{0\le i<j}a_i a_j J_{g_jg_i^{-1}}^{u_i u_j}(t_j-t_i)
+ \le (C_0+22)\left(1+\sum_{i>0}t_i a_i^2\right).
+\end{equation}
+In particular, replacing an early width by zero here would put its
+error next to a factor growing exponentially in the gap.
+
+\section{A uniform approximation before choosing the times}
+
+Put \(B_u(t)=\int_{\R} b_u(r)e^{itr}\,dr\) and
+\(W_{uv}(t)=\overline{B_u(t)}B_v(t)\).
+The endpoint formula for \(B_u\) gives both
+\(|B_u(t)|\le36/(1+|t|)\) \cite{op} and \(B_0(t)\ne0\).
+Indeed the two terms in the numerator at \(u=0\) have moduli
+\(1\) and \(\sqrt{2/3}\).
+
+\begin{lemma}\label{lem:uniform}
+For each \(c\), \(\sum_{t\in\R}|\theta_t(c)|/(1+|t|)^2<\infty\).
+Given a finite \(A\subset\R\) and \(\varepsilon>0\), there are a
+finite symmetric \(S\supseteq A\cup\{0\}\) and \(X\ge3\) such that
+\begin{equation}\label{eq:uniform}
+ \left|J_c^{uv}(x)+
+     \sum_{t\in S}\theta_t(c)W_{uv}(t)e^{itx}\right|\le\varepsilon
+\end{equation}
+for every \(c\), \(u,v\in[0,1/100]\) and \(x\ge X\).
+\end{lemma}
+
+\begin{proof}
+Use unit bands \(U,V\) at times \(1,1+x\) in colours \(1,c\) and
+of widths \(u,v\). They are supported in \([0,x+2]\).
+Write \(\Delta Q=Q(U+V)-Q(U)-Q(V)\) and
+\[
+ A_\delta^\pm(F)=\sum_\tau\int F_\tau(r)e^{\pm(1/2-\delta)r}\,dr,
+ \qquad J_\delta=\Delta\left(P_\delta-A_\delta^-A_\delta^+/d\right).
+\]
+For fixed \(x\ge0\), \(J_\delta\to J_c^{uv}(x)\) as \(\delta\downarrow0\)
+by finite support and the two mass products just computed. Even if
+the bands overlap, a shift of at least \(\log 2\) excludes the reverse
+prime term.
+
+Set \(Z(t)=W_{uv}(t)e^{itx}\),
+\(L_{k,\delta}(t)=\re(f'_k/f_k)(1/2+\delta+it)\), and
+\(P^*_\delta(t)=(1/2-\delta)/((1/2-\delta)^2+t^2)\).
+For \(0<\delta\le1/4\), polarization of the ALP14 explicit formula
+\cite{alp} gives
+\[
+ J_\delta=-\frac1\pi\left(
+   \frac1d\int_{\R} P^*_\delta(t)\re Z(t)\,dt+
+   \sum_k\int_{\R} L_{k,\delta}(t)\re(D_{ck} Z(t))\,dt\right).
+\]
+Indeed the positive Fourier exponent gives transforms
+\(e^{it}B_u(t)\) and \(e^{it(1+x)}B_v(t)\). The square in the pole
+term gives \(2\re Z\), with coefficient
+\(\re\big[(1/2+\delta+it-1)^{-1}\big]=-P^*_\delta(t)\).
+The other cross terms are \(D_{ck} Z+\overline{D_{ck} Z}\) by
+inverse-colour conjugation, also for \(c=1\). Both factors of two
+cancel the \(2\) in \(1/(2\pi)\). The prime hypothesis of the imported
+formula holds since the weights are nonnegative, have total at most
+one and total one away from the finitely many ramified primes.
+
+Write \(w(t)=(1+|t|)^{-2}\). ALP14's unit-interval estimate
+\cite{alp} gives
+\(\int_n^{n+1}|L_{k,\delta}(t)|\,dt\ll_D\log(2+|n|)\)
+uniformly for the indicated \(\delta\). Consequently the tails of
+\(w|L_{k,\delta}|\) tend to zero uniformly by summing over integers.
+The same holds for \(wP^*_\delta\) since \(P^*_\delta\le4\), and
+\(|Z|\le1296w\).
+
+Take \([-R,R]\) with neither endpoint a zero ordinate of any
+\(f_k\). These functions are nonzero at \(2\), so there are only
+finitely many zeros on this segment of the critical line. With
+\(m_k(t)=\ord_{1/2+it}f_k\), local factorization gives
+\[
+ L_{k,\delta}(t)=
+ \sum_{\substack{|\lambda|<R\\m_k(\lambda)>0}}
+ m_k(\lambda)\frac{\delta}{\delta^2+(t-\lambda)^2}+r_{k,\delta}(t).
+\]
+After subtraction of the simple principal parts, the logarithmic
+derivative extends holomorphically across a neighbourhood of this
+compact segment. Thus \(r_{k,\delta}\) converges uniformly there.
+Each displayed kernel converges against continuous tests to mass
+\(\pi\) at \(\lambda\), by substituting \(t=\lambda+\delta z\) and
+dominating by a constant times \((1+z^2)^{-1}\).
+For the nonnegative sum \(P\) of these kernels with multiplicity,
+\(\big||P+r_{k,\delta}|-P\big|\le|r_{k,\delta}|\).
+Since \(P\to0\) almost everywhere, the limit of
+\(\int_{-R}^R w|L_{k,\delta}|\) is at least
+\(\pi\sum_{|\lambda|<R}m_k(\lambda)w(\lambda)\).
+Exhaustion and the uniform integral bound give the asserted summability.
+
+Choose \(R\) large enough to contain \(A\) in its interior and make
+the omitted tails in the formula smaller than \(\varepsilon/2\).
+Pass to the damping limit at fixed \(x\). The atoms give the negative
+real part of the sum in \eqref{eq:uniform}, taking \(S\) to include
+all the zero ordinates in the segment, \(A\), zero and their negatives.
+By continuation, the real prime coefficients give conjugate symmetry
+of the combined meromorphic logarithmic derivative. Taking residues
+gives \(\theta_{-t}(c)=\overline{\theta_t(c)}\). The band transforms
+have the same symmetry, so the sum is real.
+The regular integrals, including the pole integral, tend to zero
+as \(x\to\infty\) by Riemann--Lebesgue. This convergence is uniform
+because the amplitudes depend continuously in \(L^1[-R,R]\) on the
+compact width square, so a finite net suffices. Taking a common
+threshold over finitely many colours proves the claim.
+\end{proof}
+
+\section{Selecting a complex test with one colour per time}
+
+\begin{proof}[Proof of Theorem~\ref{thm:sign}]
+Suppose the sign fails at \(\gamma\), and scale a violating \(\phi\)
+so that \(\max|\phi|\le1\). Write \(b(t)=|B_0(t)|^2\) and
+\[
+ \beta=-\frac{b(\gamma)}{8d^2}
+    \re\sum_c\theta_\gamma(c)R_c(\phi)>0.
+\]
+Apply Lemma~\ref{lem:uniform} with \(A=\{\gamma\}\) and
+\(\varepsilon=\beta/2\). Since \(S\) is now finite, continuity
+allows \(W_{uv}(t)\) to be replaced by \(b(t)\) with total error
+in \eqref{eq:uniform} at most \(\beta\) for sufficiently small
+\(u,v\). The resulting estimate also bounds \(J\) by a constant
+on this range of widths and gaps.
+
+Fix a sufficiently large \(h\ge\max(X,T_0)\) such that
+\(e^{i\nu h}\ne1\) for each nonzero
+\(\nu\in S\cup(S-\gamma)\). The excluded spacings form a finite
+union of discrete sets. Use times \(t_k=kh\), \(1\le k\le N\),
+and let \(n_k\) be the least power of two at least
+\(e^{t_k/2}/t_k\). With \(w_k=1/t_k\) we have
+\(w_k\le a_k<2w_k\). Increasing the lower bound on \(h\) beforehand
+ensures \(e^{t/2}\ge t^4\) for \(t\ge h\), hence eligibility, and
+ensures \(e^{-5h}\) is small enough for the approximation. These
+choices fix the widths before any colours are selected.
+
+Choose one uniform \(\omega\in\{1,-1,i,-i\}\) for the entire list.
+Conditional on \(\omega\), independently at each \(t_k\) choose
+colour \(\tau\) with probability
+\[
+ \frac{w_k}{a_k}\,p_\tau(t_k),\qquad
+ p_\tau(t)=\frac{1+\re(\omega\phi(\tau)e^{-i\gamma t})}{2d},
+\]
+and omit that time with the remaining probability. This is legal
+since \(0\le p_\tau\le1/d\). Always keep the anchor.
+For \(x=t_j-t_i>0\) with \(i>0\), the expected contribution of
+this pair to \eqref{eq:budget} is
+\[
+ w_iw_j\re\sum_c Z_c(x)J_c^{u_i u_j}(x),\qquad
+ Z_c(x)=\frac1{4d}+\frac{e^{-i\gamma x}R_c(\phi)}{8d^2}.
+\]
+Indeed \(\sum_\tau\mathbb E_\omega[p_\tau(t_i)p_{c\tau}(t_j)]
+=\re Z_c(x)\) by \(\mathbb E\omega=\mathbb E\omega^2=0\)
+and \(|\omega|=1\). The reality of \(J\) permits using the
+complex coefficient before taking the real part.
+
+As \(|R_c(\phi)|\le d\), we have \(\sum_c|Z_c(x)|\le3/8\).
+After division by \(w_iw_j\) the expected contribution is therefore
+within \(\beta/2\) of
+\[
+ -\re\sum_{t\in S} b(t)\left(
+   \frac{e^{itx}}{4d}\sum_c\theta_t(c)+
+   \frac{e^{i(t-\gamma)x}}{8d^2}\sum_c\theta_t(c)R_c(\phi)\right).
+\]
+The first constant term vanishes by the central total and the
+second equals \(\beta\), also when \(\gamma=0\).
+For every remaining frequency \(\nu\), geometric sums are bounded
+by \(2/|1-e^{i\nu h}|\). Summation by parts against the decreasing
+\(w_j\) bounds \(\big|\sum_{j=i+1}^N w_j e^{i\nu(t_j-t_i)}\big|\)
+by this constant times \(w_{i+1}\). Thus each oscillatory double
+sum is bounded independently of \(N\) since \(\sum_iw_iw_{i+1}<\infty\).
+
+With \(H=\sum_{k=1}^N w_k\), the expected sum from moving pairs
+is at least \(\beta H^2/4-O(1)\), using \(\sum_kw_k^2=O(1)\).
+The anchor contributes \(O(H)\) in absolute value by the same
+uniform bound on \(J\) and \(a_k<2w_k\). The right side of
+\eqref{eq:budget} is \(O(1+H)\) for every outcome since
+\(t_k a_k^2\le4w_k\). As \(H\to\infty\) this is impossible.
+\end{proof}
+
+This selection argument uses only the calendar constraints,
+\eqref{eq:budget}, the finite approximation \eqref{eq:uniform}
+and zero central total. In particular it applies to a real kernel
+and complex coefficients satisfying these conditions without a
+separate reflection hypothesis.
+
+\section{The conditional application in ALP14}
+
+Here are the seven universal hypotheses of the receiving theorem
+\texttt{expEqPow\_2} \cite{alp}. For a number field \(K\) of signature
+\((r_1,r_2)\), a modulus datum consists of a nonzero integral ideal
+\(\mathfrak f\), a set \(E\) of real places and a completely multiplicative
+function \(a\) on integral ideals, with \(a(1)=1\), \(|a|\le1\).
+For \(I\ne0\), \(a(I)=0\) exactly when \(I+\mathfrak f\ne\mathcal O_K\).
+For nonzero integral \(\alpha\equiv1\bmod\mathfrak f\)
+we require \(a((\alpha))=\prod_{v\in E}\operatorname{sgn}v(\alpha)\).
+Write \(L_a(s)=\sum_{I\ne0}a(I)(NI)^{-s}\) and, using the usual
+real and complex gamma factors, put
+\[
+ G_E(s)=\Gamma_{\R}(s)^{r_1-|E|}
+    \Gamma_{\R}(s+1)^{|E|}\Gamma_{\C}(s)^{r_2}.
+\]
+All continuations below must agree with the given formula on \(\re s>1\).
+\begin{enumerate}
+\item For all such data, \(s(s-1)G_E(s)L_a(s)\) extends to an
+entire function vanishing at \(0,1\) if \(a\) is nontrivial on
+nonzero coprime ideals. Also \((s-1)L_a(s)\) has an entire extension
+of polynomial growth on \(\re s\ge-1/2\).
+\item For every finite Galois extension \(L/K\) of number fields
+and every one-dimensional character \(\psi\) of its group, such
+data realize the local character values. At the prime below any
+prime of \(L\), \(a\) takes the value of \(\psi\) on arithmetic
+Frobenius if \(\psi\) is trivial on inertia and zero otherwise.
+The real places in \(E\) are exactly those with nontrivial
+\(\psi\) on complex conjugation.
+\item For every \(K\), with discriminant \(\Delta_K\),
+\(s(s-1)|\Delta_K|^{s/2}G_{\varnothing}(s)\zeta_K(s)\)
+extends to an entire function invariant under \(s\mapsto1-s\).
+\item For every \(K\), \((s-1)\zeta_K(s)\) has a holomorphic
+nowhere-zero continuation to \(\re s>1/2\).
+\end{enumerate}
+For the last three hypotheses take any finite group \(P\), subgroup
+\(U\), one-dimensional character \(\psi\) of \(U\), and \(g,\sigma\in P\).
+Write \(I_U(\psi)=\Ind_U^P\psi\), \(V=\langle\sigma\rangle\).
+\begin{enumerate}
+\setcounter{enumi}{4}
+\item \(\sum_{j=0}^{\ord(\psi)-1} I_U(\psi^j)=I_{\ker\psi}(1)\).
+\item \(\sum_{\xi\in\widehat V}\overline{\xi(\sigma)}I_V(\xi)(g)
+       = |C_P(\sigma)|\,\ind_{\{g\text{ conjugate to }\sigma\}}\).
+\item \(|P|^{-1}\sum_g I_U(\psi)(g)=\ind_{\{\psi=1\}}\).
+\end{enumerate}
+
+Return to \(G=\Gal(M/\Q)\). For \(j\ge1\), let \(A_{p,j}(\chi)\)
+be the average of \(\chi(g)\) over pairs \((\mathfrak p,g)\)
+where \(\mathfrak p\mid p\) in \(M\) and \(g(z)\equiv z^{p^j}
+\bmod\mathfrak p\) for every algebraic integer \(z\) of \(M\).
+Here ramified primes are included. Put
+\(\mathcal L_\chi(s)=\sum_{p,\,j\ge1}A_{p,j}(\chi)p^{-js}/j\).
+
+\begin{corollary}
+Assume the seven hypotheses. Let
+\(\chi=\sum_i n_i\Ind_{U_i}^G\psi_i\) be a finite sum with integral
+coefficients and one-dimensional characters of subgroups. Suppose
+\(d^{-1}\sum_g\chi(g)=m\in\mathbb Z_{\ge0}\) and
+\(\re\sum_g\eta(g)\chi(g)\ge0\) whenever \(\mathcal P(\eta)\) holds.
+There is an entire \(f\) such that
+\[
+ \exp\mathcal L_\chi(s)=f(s)/(s-1)^m\quad(\re s>1),\qquad
+ f(s)=0,\ \re s>0\ \Longrightarrow\ \re s=1/2 .
+\]
+\end{corollary}
+
+\begin{proof}
+The remaining input \texttt{hE} to \texttt{expEqPow\_2} asks for
+Theorem~\ref{thm:sign} with the extra premise
+\(\re\sum_c\theta_t(c)\ge0\) for all \(t\). Apply the theorem
+ignoring this premise. ALP14 constructs the matrix under the seven
+hypotheses, identifies its total with the order for the regularized
+trivial character, and proves that this order vanishes at the centre.
+It applies \texttt{hE} to that matrix and then tests the result
+against \(\chi\) to obtain
+\(\re\sum_c\theta_\gamma(c)\chi(c)\ge0\).
+Thus all arguments of the unchanged theorem are supplied.
+\end{proof}
+
+\section{Comparison and formal verification}
+
+OpenAI proves the calendar inequality with the constant
+\(C_0+22\), displays both pole products in a two-band estimate and obtains
+nonnegative signed orders by a cone argument \cite{op}.
+ALP14 already proves the complex sign via a prime grid
+\cite{alp}. Its outer proof names the implication from matrix
+existence to the grid condition \texttt{hQ}. We supply a different
+argument for \texttt{hE} at the inner call. We prove neither the
+grid condition nor hypothesis~4, and make no unconditional Artin
+holomorphy claim.
+
+Eto \cite{eto} describes the passage from the packet inequality
+to zero estimates and compares the internal zeta functions for
+\(\Q\) and Galois fields with the classical ones. Liu
+\cite{liu} permits arbitrary nonnegative heights for intervals
+disjoint within a colour, uses random starts with omission in
+the first proof, and uses phases \(1,i\) shared across
+colours in the second. Sernau \cite{ser} uses four rotations,
+independent labels, harmonic weights and cancellation by the central
+zeta order in a bound allowing arbitrary positive amplitudes.
+Here a change of multiplicity can change the band itself. We keep
+the calendar's widths through the exact pole subtraction and uniform
+spectral estimate, then modulate the probabilities of admissible
+choices. This gives the ALP14 sign directly on the supplied matrix.
+
+\paragraph{Replay record.}
+The historical Lean 4.34.1 run (Mathlib \texttt{d13f23b7}) recorded
+fresh kernel replays of the statement module with its adapter and
+of the proof module. The negative control was rejected. The axiom
+checks for \texttt{frozenCore} and \texttt{Frozen.adapter}, and
+the dependency trace of their application, report only
+\texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
+The trace includes the unchanged \texttt{expEqPow\_2} and excludes
+the prior sign proofs and individual Artin holomorphy proofs.
+The following SHA-256 digests identify the replayed sources and
+transcript.
+\begin{center}
+\small
+\begin{tabular}{@{}ll@{}}
+Locked statement & \texttt{cedeba4be203a71e71acbb490da2d00739a40b579fd61dde5ccfca29ba9e2a97}\\
+Proof & \texttt{0c12bfebc73dc78702633fcae472d5573dbf2f243d596ecb23aa3c84a83c68af}\\
+Replay & \texttt{4ca90b45b180c3c12358bd64a687c9804b348e8944974bb1c62de55ab3476a82}
+\end{tabular}
+\end{center}
+
+\begin{thebibliography}{9}
+\small
+\bibitem{alp}
+Levent Alp\"oge and an anonymous collaborator, with assistance
+from Anthropic software. Readable Lean edition by Andrew V.~Sutherland, project~14,
+\(L\)-function zeros, commit \texttt{d4095ece}.
+\emph{ExplicitFormula}, Matrix 16--39, Target 16--47, IicExpEqExp 101--109,
+FinitePlaceLeLog 181--185, AevalIdentity 22--26.
+\emph{ArtinLSeriesFactorization}, ExistsDifferentiableExp
+87--147 and PrimeDiscr 23--35. Hypotheses in
+\emph{ArtinHolomorphy}, Coeff 15--59 and NumberFieldIsGaloisCondition
+14--22, \emph{BrauerInduction}, ArtinLSeriesCondition 20--53,
+and \emph{RiemannHypothesisReductions}, the definition of zero-free
+regularized zeta continuation, lines 11--17. \emph{GaloisRepresentations},
+ArtinConjecture 26--49.
+
+\bibitem{op}
+OpenAI. \href{https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15}{\emph{Math}},
+commit \texttt{0364b3e0}, BSD, part~1.
+Bands, Calendar 12--39, 108--126, 249--267, Weil 86--99, 186--204.
+BandsTransform 51--76. Location, Sign 83--123.
+
+\bibitem{eto}
+Tokuhiro Eto. \href{https://hexagonmath.org/pdf/2612.05339v1}
+{\emph{A Riemann hypothesis inside OpenAI's BSD rank proof}}.
+Hexagon 2612.05339v1, \S\S5--6, (15), Propositions 6.1--6.2.
+
+\bibitem{liu}
+Baiying Liu. \href{https://hexagonmath.org/pdf/2612.02665v2}
+{\emph{Two alternative proofs of Artin holomorphy and the extended
+Riemann hypothesis, with applications}}.
+Hexagon 2612.02665v2, Theorems 2.1 and 6.1, \S\S4, 8.
+
+\bibitem{ser}
+Luke Sernau, with assistance from Anthropic software.
+\href{https://github.com/lsernau/abc-lean/tree/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/New/Zeta}{\emph{abc-lean}},
+commit \texttt{6b1a33c1}, a simplification of the proofs of
+Alp\"oge and collaborators. ErrorTerms 42--64 and
+Artin, Positivity 106--159, 169--210, 290--327.
+\end{thebibliography}
+\end{document}

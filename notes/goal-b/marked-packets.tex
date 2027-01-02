@@ -1,0 +1,429 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Fr}{\operatorname{Fr}}
+\newcommand{\pos}{\operatorname{pos}}
+\newcommand{\ph}{\operatorname{ph}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\GQ}{G_{\Q}}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\ZZ}{\mathcal Z}
+\newcommand{\AAc}{\mathcal A}
+\newcommand{\EE}{\mathcal E}
+\newcommand{\BB}{\mathcal B}
+\title{From marked Frobenius packets to regularized Artin products}
+\author{Serious Integers}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A single sequence of flow elements can give both a truncated determinant
+product and arithmetic Frobenius classes. We show how the marked covers of
+GLN supply such sequences and how to use them with two deductions from
+project 14 of Alp\"oge and collaborators. Finite corrections on inertia
+invariants, induction with the original invariant dimension and holomorphic
+gluing give the two existing Artin and Dedekind zeta conclusions in their
+precise Lean formulations. The construction uses GLN's zero-location input,
+whose supplied proof already uses the Riemann hypothesis over \(\Q\).
+\end{abstract}
+
+\section{The two conclusions and the shared input}
+
+Write \(\HH_a=\{s\in\C:\Re s>a\}\) and
+\(\ell=\{s\in\C:\Re s=1/2\}\). All infinite products below mean convergence
+of the net over finite subsets of the indicated index set, as in Lean's
+\texttt{HasProd}. For a family \(D_i(s)\) and integer \(r\geq0\), write
+\(R_r(D)\) if there exists a holomorphic \(F\) on \(\HH_0\) such that
+\begin{equation}\label{eq:R}
+  \{s\in\HH_0:F(s)=0\}\subseteq\ell,\qquad
+  \prod_iD_i(s)=\frac{F(s)}{(s-1)^r}\quad(s\in\HH_1).
+\end{equation}
+The distinction between a numerator on \(\HH_0\) and an entire numerator
+is essential here.
+
+Let \(L/K\) be any Galois extension of number fields, with the given
+\(K\)-algebra structure on \(L\). Let \(\rho\) be any finite-dimensional
+complex representation of \(G=\Gal(L/K)\) on \(V\), including \(V=0\).
+Set \(r=\dim_{\C}V^G\). For each nonzero prime ideal \(v\) of
+\(\mathcal O_K\), put \(q_v=|\mathcal O_K/v|\). An admissible family
+consists of functions \(P_v:\C\to\C\) such that for each \(v\) there are
+a prime \(w\) above \(v\), an element \(\sigma\in G\) and an endomorphism
+\(T_v\) of the inertia invariants \(V^{I_w}\) satisfying
+\[
+ \sigma x\equiv x^{q_v}\pmod{w}\quad(x\in\mathcal O_L),\qquad
+ T_v y=\rho(\sigma)y\quad(y\in V^{I_w}),\qquad
+ P_v(z)=\det(1-zT_v).
+\]
+Write \(D_v(s)=P_v(q_v^{-s})^{-1}\). The following assertions use the
+quantifiers of project 14 (ALP14) \cite{alp}. In Lean the fields and
+vector spaces range over \texttt{Type}.
+
+\begin{itemize}
+\item \(\AAc\) asserts that for every such \(K,L,V,\rho\) and
+\emph{every} admissible family, \eqref{eq:R} holds with \(F\) entire.
+\item \(\EE\) asserts that for every number field \(K\) there is an entire
+\(Z_K\) equal to \((s-1)\zeta_K(s)\) on \(\HH_1\), with every zero in
+\(\HH_0\) on \(\ell\).
+\item \(\ZZ\) asks for a holomorphic, nowhere-zero \(Z_K\) on
+\(\HH_{1/2}\) with the same agreement on \(\HH_1\), for every \(K\).
+\item \(\BB\) uses the same universal quantifiers as \(\AAc\). It gives
+entire \(f,g\) with \(g\) nonzero somewhere, all zeros of \(g\) in
+\(\C\) on \(\ell\), and all zeros of \(f\) in \(\HH_0\) on \(\ell\).
+It requires \(g\equiv1\) if \(\dim V=1\), and
+\[
+  \prod_v D_v(s)=\frac{f(s)}{g(s)(s-1)^r}\qquad(s\in\HH_1).
+\]
+\end{itemize}
+
+\section{The marked packet hypothesis}
+
+We specify the GLN structures by their definitions in \cite{gln}.
+Put \(\GQ=\Gal(\overline{\Q}/\Q)\) with its Krull topology. A Frobenius
+at \(p\) is a \(\sigma\in\GQ\) acting by the \(p\)-th power modulo some
+prime of the algebraic integers of \(\overline{\Q}\) above \(p\).
+A GLN flow \(Y\) is a group with a proper bi-invariant metric, an additive
+\(1\)-Lipschitz position map \(\pos:Y\to\R\) with compact kernel \(Y^0\),
+and a central isometric homomorphic section \(i:\R\to Y\). Put
+\(\ph(y)=i(-\pos(y))y\in Y^0\). The product flow
+\(X=\R\times\GQ\) has position the first coordinate.
+
+Take a GLN \texttt{Lin} object \(\mathcal M\) with \texttt{World},
+\texttt{Sheaves}, \texttt{Places} and \texttt{Integers.Large}, a theta
+object \(\Theta\) on it and a cover \(N\) of \(\Theta\) by \(X\).
+The hypothesis \(\mathcal P(N)\), called \texttt{ArithmeticPackets} in
+Lean, uses one slope-preserving extension
+\(\phi:\mathcal M\to\mathcal M'\) into a \texttt{Lin} object with the
+first three structures and with swaps for the neutral class. It requires
+a prime divisor family \(D'\) there with \(D'_p=\phi_{\rm div}(\Theta_p)\)
+for every prime \(p\), where \(\Theta_p\) denotes the theta prime divisor.
+
+For every continuous surjective position-preserving homomorphism
+\(q:X\to Y\) to a flow with no small subgroups, there must then be a
+quotient cover \(M\), generators \(A\), a code \(\theta\), a cutoff
+\(k\in\mathbb N\) and a \emph{single} sequence \(\Fr:\mathbb N\to Y\)
+satisfying the following conditions together.
+\begin{enumerate}
+\item The field of \(M\) is the fixed field of \(\ker q\) in \(N\),
+with induced action. The family \(A\) of subobjects on a singleton,
+indexed by \(Y\), generates it over the constants. We require
+\(M(u)A(z)=A(zu)\) and finite height for \(A\).
+The class data \(\theta\) over the theta primes satisfy
+GLN's \texttt{IsCode} for \(A\) and \texttt{Full}.
+\item A curve over \(\mathcal M'\) for \(Y\) has generators
+\(\phi(A(z))\) and its class contains \(\phi(B)\) for every neutral
+object \(B\) of finite index type. It satisfies GLN's
+\texttt{ClosedOrbits} for \(D',k,\Fr\). Thus
+\(\pos(\Fr(n))=\log n\) for all \(n\in\mathbb N\) (with \(\log 0=0\)).
+For every prime \(p\ge k\) a periodic point has period \(\Fr(p)\)
+and every periodic point of position \(\log p\) is equivalent to it.
+The \(D'_p\)-measure of places lacking a periodic point of that position
+tends to zero along the cofinite prime filter.
+\item On the original theta fibres the \(\Theta_p\)-measure of places
+having no \(M\)-period conjugate to \(\Fr(p)\) also tends to zero along
+that filter. A period here preserves the valuation of every object of
+the cover field. The measures in both clauses are GLN's probability
+measures \texttt{placesOver}.
+\item For every \(d\in\mathbb N\) and every continuous monoid homomorphism
+\(\pi:Y^0\to\operatorname{Mat}_d(\C)\), set
+\[
+  r_\pi=\dim_{\C}\bigcap_{y\in Y^0}\ker(\pi(y)-1),\qquad
+  B_p(s)=\det(1-p^{-s}\pi(\ph(\Fr(p))))^{-1}.
+\]
+Require \(R_{r_\pi}((B_p)_{p\ {\rm prime},\,p\ge k})\).
+\item For each group \(H\) in \texttt{Type} and homomorphisms \(a:\GQ\to H\),
+\(b:Y\to H\) with \(\ker a\) a neighbourhood of \(1\) and
+\(bq=a\operatorname{pr}_2\), for cofinitely many primes \(p\) there is
+a Frobenius \(\sigma\) at \(p\) with \(b(\Fr(p))\) conjugate to
+\(a(\sigma)\). The exceptional set may depend on this projection.
+\end{enumerate}
+
+\begin{theorem}\label{thm:main}
+For every \(\mathcal M,\Theta,N\) as above, the three hypotheses
+\[
+   \mathcal P(N),\qquad \ZZ\Longrightarrow\BB,\qquad
+   \ZZ\Longrightarrow\EE
+\]
+imply \(\AAc\land\EE\).
+\end{theorem}
+
+\section{Proof of the implication}
+
+\begin{proof}
+\emph{Finite quotients.}
+Fix a surjective homomorphism \(a:\GQ\to H\) with \(H\) finite and
+\(\ker a\) open.
+It is continuous for \(H\) discrete, since its fibres are open cosets.
+The map \(q(t,\sigma)=(t,a(\sigma))\) onto \(\R\times H\) is eligible.
+Indeed \((-1,1)\times\{1\}\) contains no nontrivial subgroup.
+Use clauses 4 and 5, with \(b=\operatorname{pr}_2\), and put
+\(g_p=b(\Fr(p))\). Lifting a conjugator through \(a\) and conjugating
+the prime above \(p\) gives \(g_p=a(\sigma_p)\) for an arithmetic
+Frobenius at each of cofinitely many \(p\).
+
+For every complex representation \(\tau\) of \(H\) on a finite-dimensional
+\(W\), choose a basis and compose its matrix representation with
+\(b|_{Y^0}\), where \(Y=\R\times H\). Since \(b(Y^0)=H\), the common
+fixed space in these coordinates is the image of \(W^H\).
+Phase leaves the second coordinate unchanged. Invariance of determinants
+under change of basis and insertion of factors \(1\) give \(R_{\dim W^H}(B)\)
+on all rational primes for
+\[
+ B_p(s)=
+ \begin{cases}
+ \det(1-p^{-s}\tau(g_p))^{-1} & p\ge k,\\
+ 1 & p<k .
+ \end{cases}
+\]
+Both \(k\) and the sequence \(g_p\) were chosen before \(\tau\).
+
+\emph{The exceptional primes.}
+Take a finite Galois number field \(E/\Q\), embed it in \(\overline{\Q}\)
+and let \(a\) be restriction to \(H=\Gal(E/\Q)\). Extension of embeddings
+gives surjectivity and the subgroup fixing \(E\) is open. Index the
+prime ideals of \(\mathcal O_{\Q}\) by their norms \(p\). Outside a finite
+set we have \(p\ge k\), \(p\nmid\operatorname{disc}(E)\), and the preceding
+Frobenius identity. Contracting the prime of \(\overline{\Q}\) to \(E\)
+shows that \(g_p\) acts by the \(p\)-th power there. Inertia is trivial.
+In ALP14's residue-power criterion \cite{alp}, taking \(j=0\) identifies
+every inertia element with \(g_p^0=1\). Hence the full determinant in
+\(B_p\) gives an admissible factor at these places.
+
+Choose genuine Euler polynomials for \(\tau\) on inertia invariants at
+every remaining prime, using ALP14's existence theorem \cite{alp}.
+Let \(C_p(s)\) be the resulting inverse factors at all primes. Both
+\(B_p\) and \(C_p\) are holomorphic units on \(\HH_0\). Indeed the
+endomorphism induced by \(\sigma\) on inertia invariants has
+\(T^{\operatorname{ord}(\sigma)}=1\), by computing powers in the
+ambient space. The full action also has finite order. Thus every
+eigenvalue has absolute value one, whereas \(|p^{-s}|<1\) on \(\HH_0\).
+If \(F\) witnesses \(R_{\dim W^H}(B)\), replace it by
+\begin{equation}\label{eq:corr}
+   F^+(s)=F(s)\prod_{p\in S}\frac{C_p(s)}{B_p(s)},
+\end{equation}
+where \(S\) is a finite set containing all exceptions.
+This preserves the zeros on \(\HH_0\). In the net of partial products
+every finite set containing \(S\) gives precisely this correction.
+Consequently \(R_{\dim W^H}(C)\) holds, including all ramified primes.
+
+\emph{Induction and the original family.}
+Return to arbitrary \(K,L,V,\rho,P\). Choose \(E\) Galois over \(\Q\)
+containing the tower \(L/K\) compatibly, put \(J=\Gal(E/K)\), and
+inflate \(\rho\) to \(\widetilde\rho\) on \(J\) by restriction to \(L\).
+Use a representation \(\tau\) of \(H\) with the induced character
+\[
+ \chi_\tau(h)=\frac1{|J|}
+   \sum_{\substack{x\in H\\x^{-1}hx\in J}}
+       \chi_{\widetilde\rho}(x^{-1}hx).
+\]
+ALP14's \texttt{characterEqFinrank} with
+\texttt{submoduleCharacterIdentity} gives this representation and the
+rank equality \(\dim W^H=r\). Indeed averaging the displayed formula
+over \(H\) gives the average of \(\chi_{\widetilde\rho}\) over \(J\).
+A group average projects onto invariants, and \(J\to G\) is onto because
+\(L/K\) is Galois.
+
+For clarity, the ALP14 induction identity used here is for the
+absolutely convergent logarithmic series
+\[
+  \mathcal L_{L/K}(\rho,s)=
+  \sum_{v}\sum_{j\ge1}
+       \frac{\tr(T_v^j)}{j}\,q_v^{-js}\qquad(s\in\HH_1).
+\]
+In the library the trace is the average of \(\chi_\rho(\sigma)\)
+over pairs \((w,\sigma)\) with \(w\) above \(v\) and \(\sigma\) acting
+modulo \(w\) by the \(q_v^j\)-th power.
+For fixed \(w\) the lifts form the coset \(\sigma_w^j I_w\) for a
+Frobenius lift \(\sigma_w\). The average of their operators is
+\(\rho(\sigma_w)^j\) times the projection
+\(|I_w|^{-1}\sum_{u\in I_w}\rho(u)\) onto \(V^{I_w}\). Its trace is
+\(\tr(T_v^j)\), unchanged on replacing \(w\) by a conjugate.
+The product and induction theorems of \cite{alp} give
+\begin{equation}\label{eq:ind}
+ \prod_v D_v(s)=\exp\mathcal L_{L/K}(\rho,s)
+    =\exp\mathcal L_{E/\Q}(\tau,s)=\prod_p C_p(s)
+    \qquad(s\in\HH_1).
+\end{equation}
+Here the middle identity holds already before exponentiation and includes
+ramification. The outer identities hold for any admissible choices.
+Thus \eqref{eq:corr} supplies \eqref{eq:R} for the original family
+with precisely \(r\).
+
+\emph{Producing \(\ZZ\) and removing the denominator.}
+Set \(L=K\) and take the trivial complex line. The invariant rank and
+character are both one, and the exponential in \eqref{eq:ind} is
+\(\zeta_K(s)\) by \texttt{expEqDedekindZeta}. Hence \(F^+\) agrees with
+\((s-1)\zeta_K(s)\) on \(\HH_1\) and is nowhere zero on \(\HH_{1/2}\).
+This proves \(\ZZ\), so the two given implications give \(\BB\) and
+\(\EE\).
+
+For the original \(\rho,P\) take \(f,g\) from \(\BB\).
+On \(\HH_1\), uniqueness of the product and nonvanishing of
+\(g(s)(s-1)^r\) imply \(f=F^+g\). By analytic identity on the
+connected open half-plane \(\HH_0\), the equality holds throughout it.
+Since \(g\) vanishes only on \(\ell\), the two open sets
+\(\HH_0\) and \(\{g\ne0\}\) cover \(\C\). The functions \(F^+\) and
+\(f/g\) agree on their overlap and glue to an entire function.
+It takes the value of \(F^+\) even at common zeros of \(f,g\), and
+inherits \eqref{eq:R}. This gives \(\AAc\).
+\end{proof}
+
+\section{Why the inputs fit together}
+
+\begin{corollary}
+The marked cover supplied by GLN and the two classical deductions
+of ALP14 instantiate Theorem~\ref{thm:main}, giving \(\AAc\land\EE\).
+\end{corollary}
+
+\begin{proof}
+GLN's \texttt{Fields.exists\_trueFrobenius} gives a large model, a theta
+object and a cover \(N\) with the following marking. For each neighbourhood
+\(U\) of \(1\) in \(\GQ\), except on a set of original fibre measure tending
+to zero, there is a Frobenius \(\sigma\) at \(p\) such that
+\[
+  \sigma^{-1}\operatorname{pr}_2(w)\in U
+  \quad\text{for every \(N\)-period \(w\) there with \(\pos(w)=\log p\).}
+\]
+Apply the universal part of \texttt{Integers.fieldOfIntegers} to that
+same model and theta object. Its cover clause chooses the common
+extension and divisors. For each \(q\), GLN's
+\texttt{exists\_quotient} provides \(M\) with the required fixed field and
+action. The cover clause for \(M\) gives the geometric conditions and
+clause 4 by the product, holomorphy and zero-location fields of
+\texttt{IsLFunction}.
+
+To obtain clause 5, use \(U=\ker a\). On each sufficiently large prime
+fibre the marking and clause 3 hold together somewhere, since the sum
+of their failure measures tends to zero. Pick an \(M\)-period \(u\)
+there conjugate to \(\Fr(p)\). GLN's \texttt{Restricts.lift} lifts
+\(u\) to an \(N\)-period \(w\) at the same place. Position is constant
+on conjugacy classes and preserved by \(q\), so \(\pos(w)=\log p\).
+Consequently
+\[
+ b(u)=b(q(w))=a(\operatorname{pr}_2(w))=a(\sigma).
+\]
+This proves the required conjugacy with the very sequence in the
+product. The implications \(\ZZ\Rightarrow\BB\) and
+\(\ZZ\Rightarrow\EE\) are ALP14's \texttt{cardGalDeduction} and
+\texttt{deductionInProof\_7}. Applying Theorem~\ref{thm:main} finishes
+the proof.
+\end{proof}
+
+\section{Scope, comparison and formal record}
+
+ALP14 already proves both \(\AAc\) and \(\EE\) \cite{alp}. Its direct
+\texttt{deductionInProof\_4} takes \(\ZZ\) and a power-series condition
+for Frobenius weights conditional on matrix existence. Here the packet
+products give \(\ZZ\) and the right-half-plane numerators. The quotient
+deduction then suffices for gluing. The transfer bypasses the power-series
+condition and makes no claim to prove it. It gives no
+functional equation or assertion about zeros in \(\Re s\le0\).
+GLN supplies stronger completed data, of which only the uncompleted
+analytic fields enter the transfer. The closed application still uses
+GLN's Hecke theory. In particular its curve theory invokes
+\texttt{Curve.hasZeros} with the rational Riemann hypothesis obtained
+from \texttt{Join.weilBound} and \texttt{WeilBound.zeta} \cite{gln}.
+
+Sernau's rewriting \cite{sernau} already states the regularized product
+with the invariant exponent for arbitrary finite-dimensional representations.
+Liu \cite{liu} gives two arguments via Frobenius correlations for the
+nontrivial irreducible case, with completed zero location, and the
+Dedekind zeta result in the strip. Raum \cite{raum} exhibits a nonsplit
+\(3\)-adic representation and its semisimplification with identical
+characteristic polynomials but different inertia-fixed dimensions at \(2\).
+That example lies outside the finite-image complex setting here.
+In \eqref{eq:corr} we compute the exceptional factors from the actual
+inertia spaces. The contribution is the checked passage between these
+two libraries, with the original Euler-factor quantifier intact. The corollary is no
+independent proof of either conclusion. Every analytic input is a
+theorem of GLN or of ALP14.
+
+\paragraph{Formal record.}
+Lean declares \texttt{frozenCore} of type
+\texttt{Frozen.Statement} and \texttt{Frozen.adapter} taking that
+statement to \texttt{Frozen.Consumer}. The latter proposition pairs
+\texttt{RegularizedArtinGRH} with
+\texttt{NumberFieldDifferentiableCondition\_3}.
+In the two implications, \(\ZZ\) is
+\texttt{AllRegularized\allowbreak ZetaZeroFree\allowbreak RightOfHalf} and \(\BB\) is
+\texttt{NumberFieldIsGaloisCondition\_32}.
+The historical Lean 4.34.1 replay (Lean \texttt{5045d005}, Mathlib
+\texttt{d13f23b7}) checked the fixed interface and proof afresh using
+cached dependencies. The core, adapter, statement, conclusion and three
+controls each reported exactly \texttt{propext}, \texttt{Classical.choice}
+and \texttt{Quot.sound}. The controls included a line quotient with
+\(\Fr(2)\ne1\), rejection of the constant identity sequence and a
+zero-dimensional representation with exponent zero. A separate test
+rejected a hidden \texttt{sorry}. The following SHA-256 digests identify
+the two Lean sources and replay transcript. This receipt concerns this
+construction and does not certify a new build of the upstream projects.
+\begin{center}
+\footnotesize
+\begin{tabular}{@{}ll@{}}
+Interface & \texttt{a8ec65fe659a77cfa07324cd5ab49cbd6ce6f9ae4f9a99e682482489793ef787}\\
+Proof & \texttt{6adf70a58c6f9da7755257a8ab5294cc4b494b5bdee259b2dcad3b24f45f349d}\\
+Replay & \texttt{4123ff5c3659bc76dc6b6a94055ef686c085e49da1d5269bb115a5af078af651}
+\end{tabular}
+\end{center}
+
+\begin{thebibliography}{9}
+\small
+\bibitem{gln}
+Anonymous, \href{https://github.com/constantterm/gln/tree/9924a353b78b2920c20fdf585ae0e302d6206451}{\emph{GLN}},
+revision \texttt{9924a353}, GaussianModel Foundations.
+See Flow \emph{Defs} lines 7--22, 79--95, Statement \emph{Codes}
+13, 29--101, \emph{FieldOfIntegers} 20--36, 65--66, and Zeros
+\emph{Statement} 13--25.
+For the marking see Motives, NumberFields \emph{Statement} 10--12 and
+\emph{Main} 21--26, GaloisCurves \emph{Covers} 12--14, 50--58, 86--95,
+and Integers \emph{PrimeIntervals} 37--39, 79--93.
+For the analytic dependency see Integers \emph{Theorems} 83--101 and
+\emph{Main} 32--42, Zeros \emph{Main} 126--128 and Hecke \emph{Main}
+16--18.
+
+\bibitem{alp}
+Levent Alp\"oge and an anonymous collaborator, with assistance from
+Anthropic software, Lean proofs, readable edition by
+Andrew V.~Sutherland, revision \texttt{d4095ece}, project 14.
+For \(\ZZ\) see ClassFieldTheory, RiemannHypothesisReductions,
+\emph{HasZeroFreeRegularizedZetaContinuation} 11--17.
+In ArtinLFunctions, GaloisRepresentations, see
+\emph{IsFrobeniusAt} 25--38, \emph{RegularizedArtinGRH} 13--38,
+\emph{ExistsIsEulerFactor} 16--18, \emph{HasProdGtIdeal} 41--76,
+\emph{MulIdentity} 46--65 and \emph{ExtendedRiemannHypothesis} 23--73.
+See also BrauerInduction \emph{Invariants} 178--182 and
+ArtinLSeriesFactorization \emph{PowIff} 16--19, \emph{PrimeDiscr} 23--39,
+\emph{LinearMapIdentity} 161--166, \emph{NormLeC} 171--174 and
+\emph{ExpEqDedekindZeta2} 110--111.
+In ArtinHolomorphy see \emph{ArtinConjecture} 7--23,
+\emph{RegularizedArtinHolomorphy} 10--11 and
+\emph{ExtendedRiemannHypothesis} 11--16.
+
+\bibitem{sernau}
+Luke Sernau, with assistance from Anthropic software,
+\href{https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/Theorems/Artin.lean}{\emph{abc-lean}},
+revision \texttt{6b1a33c1}, a simplification of the proofs of
+Alp\"oge and collaborators, Theorems, \emph{Artin}, lines 43--60.
+
+\bibitem{liu}
+Baiying Liu, \emph{Two alternative proofs of Artin holomorphy and the
+extended Riemann hypothesis, with applications},
+\href{https://hexagonmath.org/pdf/2612.02665v2}{Hexagon 2612.02665v2},
+Theorem 1.1 and Parts I and II.
+
+\bibitem{raum}
+Martin Raum, \emph{Langlands reciprocity and related conjectures in the
+Lean repository constantterm/gln},
+\href{https://hexagonmath.org/pdf/2612.12112v1}{Hexagon 2612.12112v1},
+\S4.4.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,496 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Ord}{\mathcal O}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\htb}{\operatorname{ht}}
+\newcommand{\en}{\mathcal E}
+\newcommand{\mass}{\mathrm m}
+\newcommand{\co}{\mathrm q}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\win}{\mathcal P}
+\title{Prime windows and escape from lists of Frobenius traces}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Consider a semisimple $\ell$-adic representation with polynomially
+bounded integral Frobenius traces outside finitely many places.
+For infinite image of congruence dimension $h$, a positive weight
+of degree-one Frobenius traces escapes every list of size at most
+$c(x/(1+\log x)^2)^{1/h}$ in each large window $[x,e^{1/4}x]$.
+We combine a translated orbit in the image with a refinement of the
+GLN prime estimate. A second estimate integrates all crossing depths
+against the local tail of a single sum of sheaves.
+\end{abstract}
+
+\section{Lists in every window}
+
+Let $K\subset\overline{\Q}$ be a number field of degree $g$,
+$\Gamma=\operatorname{Gal}(\overline{\Q}/\Q)$ and
+$H_0=\operatorname{Gal}(\overline{\Q}/K)$. Let $\ell$ be prime and
+$\rho$ a continuous semisimple representation of $H_0$ on a nonzero
+finite-dimensional $\Q_\ell$-space, unramified outside finitely many places.
+At all but finitely many finite places $v$ of $K$ suppose the arithmetic
+Frobenius trace $a_v$ is an integer with $|a_v|\le C(Nv)^\theta$,
+where $Nv$ is the residue field size and $\theta\ge0$.
+Fix a finite set $S$ of rational primes containing $2,3$, the primes
+ramifying in $K$ and those under ramification of $\rho$.
+Write $\win_d(x)$ for the primes outside $S$ in $[x,e^d x]$.
+
+Put $P=\rho(H_0)$, $\Ord=\Z_\ell[P]$ in the endomorphism algebra,
+$r=\operatorname{rank}_{\Z_\ell}\Ord$ and $P_n=P\cap(1+\ell^n\Ord)$
+for $n\ge1$. We use the GLN arithmetic inputs in Sections 2--4,
+including the total prime estimate for lower bounds.
+
+\begin{theorem}\label{lists}
+If $P$ is finite it embeds modulo $\ell^2\Ord$, so $|P|\le\ell^{2r}$.
+Otherwise $h=\lim_n\dim_{\F_\ell}(P_n/P_{n+1})$ exists and
+$1\le h\le r$. There are constants $c,\kappa>0$ depending on the
+representation such that for every sufficiently large $x$ and every
+list $B\subset\Z$ of at most $c(x/(1+\log x)^2)^{1/h}$ elements,
+\[
+ \frac1g\sum_{p\in\win_{1/4}(x)}\frac{\log p}{p}
+ \#\{v\text{ of }K\mid Nv=p,\ a_v\notin B\}
+ \ \ge\ \kappa .
+\]
+In particular $\theta\ge1/h$, and even
+$|a_v|=o((p/(1+\log p)^2)^{1/h})$ along degree-one places is impossible.
+\end{theorem}
+
+\section{The index in the prime estimate}
+
+In Sections 2 and 3 let $S$ be any finite set of rational primes.
+Let $H\le\Gamma$ be open of index $D$ and contain every inertia group
+above primes outside $S$. So does its normal core $N$.
+Write $E=\overline{\Q}^{\,N}$, $G=\Gamma/N$ and $\eta=1/D$.
+For $A\subset\Gamma$ with $AH=A$ let $a$ be its normalized Haar measure.
+Use the same letters for $A,H$ in $G$. For $p\notin S$ and an
+arithmetic Frobenius $\sigma_p$ in $G$ put
+\[
+ s_p(A)=\frac{1}{|G|}\sum_{\gamma\in G}
+             \one_A(\gamma\sigma_p\gamma^{-1}),\qquad
+ T_A(F)=\sum_{p\in F}\frac{\log p}{p}s_p(A).
+\]
+Thus a nonnormal subgroup causes no choice of Frobenius representative.
+Put $L=\sum_{p\in S}\log p$ and
+$g_E=1+\log|\operatorname{disc} E|/[E:\Q]$. Define
+\[
+ M=1+C_0(1+\log |G|+L),\qquad G_d=1+C_0(g_E+\log(1/d)).
+\]
+Here $C_0\ge0$ is the absolute value of the GLN strip constant.
+Write $R(x)=C_2x^{-1/4}+L/x$ with the absolute prime-weight
+constant $C_2$ below.
+
+\begin{theorem}\label{windows}
+For $0<\delta\le1/4$ and $x\ge D M^2\delta^{-4}$,
+\begin{align}
+ T_A(F)&\le a/4+10\delta &&(F\subseteq\win_{1/4}(x)),\label{quarter}\\
+ T_A(\win_{1/4}(x))&\ge a/4-10\delta-R(x),\label{lower}\\
+ |T_A(\win_{1/2}(x))-a/2|&\le 20\delta+R(x).\label{half}
+\end{align}
+For $x\ge4D$, $J\ge1$ integral and $w=2^{-J-1}$, a separate upper bound is
+\begin{equation}\label{overlap}
+ T_A(F)\le a(1/2+w)+6(2J+1)G_w\sqrt{aD/x}
+ \qquad(F\subseteq\win_{1/2}(x)).
+\end{equation}
+\end{theorem}
+
+For $0<\varepsilon\le1$, take $\delta=\varepsilon/21$.
+The error in \eqref{half} is at most $\varepsilon$ once
+\[
+ x\ge \max\{D M^2\delta^{-4},(2C_2/\delta)^4,2L/\delta\}.
+\]
+Indeed $R(x)\le\delta$ then. The coset action embeds $G$ in the
+symmetric group on $D$ letters. Thus $\log |G|\le D\log D\le2D^{3/2}$
+and $M\le(1+3C_0)D^{3/2}(1+L)$. A sufficient condition is
+$x\ge(C_3 D(1+L)/\varepsilon)^4$ with
+$C_3=21\max\{1+3C_0,2C_2,2\}$. This replaces the power $12$ in
+GLN's \emph{Chebotarev.window} \cite{gln} even for its full range
+of finite sets of natural numbers. Discarding nonprimes leaves the
+window and inertia condition unchanged and can only decrease the log
+sum, with $\log 0=0$ in GLN's convention. The application to lists
+needs the first, more precise threshold.
+
+\subsection*{Arithmetic inputs and energy of a union}
+We state the GLN inputs explicitly. Use the number-field tower from
+\emph{Fourth.main}, as in \emph{IntervalBounds}, and its finite curve
+for $G$ \cite{gln}. Its group has an additive position $u$ and a
+multiplicative colour $c$ in $G$. In position and colour the measure
+is Lebesgue times uniform probability by \emph{mass\_colours} on
+intervals and translation by elements of identity colour.
+At $p\notin S$ the probability measure $\mu_p$ on places over $p$
+gives Frobenius $\Theta$ of position $\log p$. Its colour has
+conjugation-invariant law supported on the class of $\sigma_p$
+by \emph{NumberFieldBound}. This gives $s_p(A)$, also the algebraic
+prime share by \emph{Unram.volume\_frob}.
+
+For an open band profile $f$ write $\mass_f=\int f$ and
+$\co_f=\int e^u f$. The tower's energy $\en$ scales by $t^2 e^y$
+under multiplication by $t>0$ and translation through $y$ with
+identity colour. For a unit-height strip on one colour and $0<u<d$,
+$0<d\le1/2$, the strip bound gives
+$\en(f)\le C_0(g_E+\log(1/d))\co_f$, and $1\le g_E\le1+\log|G|+L$
+by GLN's \emph{genus\_le}. For a union of colours of fraction $b$
+on this interval we get
+\begin{equation}\label{bands}
+ \mass_f=bd,\qquad \co_f=b(e^d-1),\qquad
+ \en(f)\le G_d\co_f,\qquad \en(f)\le3Mb .
+\end{equation}
+Indeed $\en(f)-\mass_f\co_f$ is submodular on finite-energy profiles,
+with finiteness preserved under maxima and minima
+\cite[Trace, \emph{rest\_submodular}]{gln}. The minimum of disjoint
+strips is zero, of zero energy. Hence the difference for the union
+is bounded by the sum of the singleton energies. Restore
+$\mass_f\co_f\le\co_f$ for the first bound. For the second,
+$\log(1/d)\le1/d-1$ gives a singleton coefficient at most $M/d$.
+Thus $\en(f)\le(M+d^2)e^d b\le3Mb$. Retaining $b$ here will allow
+a strip of fraction $\eta$ to have correspondingly small energy.
+
+\subsection*{Two bands for a quarter window}
+The GLN finite-cover Weil inequality \cite[Chebotarev, \emph{weil}]{gln}
+for disjoint nonnegative open profiles $\psi,\alpha$ of finite energy,
+total mass below one and $\alpha$ supported in a position interval of
+length at most $1/2$, gives
+\begin{equation}\label{cost}
+ H_* \mass_\alpha T_A(F)\le
+ \mass_\psi\co_\alpha+\mass_\alpha\co_\psi+\en(\psi)+\en(\alpha)=:Q
+\end{equation}
+if $H_*>0$ and
+$\alpha(z)+H_*e^{-u(z)}\le\psi(z\Theta^{-1})$
+wherever $\alpha(z)>0$, for every $\Theta$ of colour in $A$
+and position $\log p$, $p\in F$.
+
+Set $y=\log x+1/4$, $X=e^y$, $t=\sqrt{D/X}\le\delta^2/M$.
+Take $\psi$ of height one on $A^{-1}$ over $(0,1/4+\delta)$
+and $\alpha$ of height $t$ on $H^{-1}$ over $(y,y+\delta)$.
+Since $x\ge256$ the strips are disjoint, and their mass sum is at most
+$1/2+t\eta\delta<1$. Take $H_*=(1-t)X$. At a tested $z$ the translated
+position is strictly between $0$ and $1/4+\delta$, even at either
+prime endpoint. The inverse colour is $c(\Theta)c(z)^{-1}\in AH=A$,
+and $t+H_*e^{-u(z)}\le1$.
+
+Using \eqref{bands}, $\co_\psi\le e^{1/2}/2<1$ and
+$t^2X\eta=1$ gives
+\[
+ (1-t)Xt\eta\delta\,T_A(F)
+ \le a(1/4+\delta)tX e^\delta\eta\delta+t\eta\delta
+       +3M(a+t^2X\eta).
+\]
+Divide by $Xt\eta\delta=\delta/t$. Since $e^\delta\le1+2\delta$,
+the right side after division is at most
+$a/4+2\delta+\delta^4+6Mt/\delta\le a/4+9\delta$.
+Now $t(a/4+10\delta)\le\delta$, proving \eqref{quarter}.
+
+For the lower bounds the additional GLN input is
+\emph{PrimeWeights}, obtained there from Hecke RH for the trivial
+character of $\Q$ \cite{gln}. On a log interval $[u,v]$, with
+either endpoint optionally omitted, the sum of $\log p/p$ over all
+primes differs from $v-u$ by at most $C_2 e^{-u/4}$.
+Removing $S$ costs at most $L/x$ for $u=\log x$.
+Apply \eqref{quarter} to the complement and subtract to get
+\eqref{lower}. On a half window split the upper estimate into two
+quarters, assigning the common endpoint only once, and apply the
+same complement argument to the full interval. This gives \eqref{half}.
+
+\section{Integrating the tail of one sum of sheaves}
+
+We prove \eqref{overlap} without the total prime estimate. Fix
+$0<d\le1/4$, $\log x\le y\le \log x+1/2$, $X=e^y$, $0<t\le1/2$.
+Use the same inverse colours and heights as before, now over
+$(0,d)$ and $(y,y+d)$. The profiles are disjoint and their combined
+mass is at most $3/8$. We will count each translated overlap with
+its actual exponential weight
+\[
+ k_d(v)=\frac{1}{e^d-1}\int_{\{0<s<d,\ 0<s-v<d\}}e^s\,ds .
+\]
+Write $T(k_d)$ for $T_A(F)$ with the extra factor $k_d(\log p-y)$
+in each summand.
+
+\paragraph{Global cost.}
+Here are the local and global GLN facts used in addition to the strip
+estimate \cite{gln}. At parameter one an open profile $f$ of mass below
+one and finite energy defines a bundle $K(f)$ of rank $1-\mass_f$
+and height $(1-\mass_f)\co_f+\en(f)$. The assignment reverses order
+and exchanges maximum and minimum with meet and join when the maximum
+has mass below one. Also $K(0)$ is the full space. The slopes bound
+gives height at least $\co_f$ times rank on subbundles of $K(f)$.
+
+Put $U=K(\psi)$, $V=K(\alpha)$ and let $\mathcal F$ be the sum of
+their associated sheaves. Its saturation is $U\vee V=K(0)$, of
+corank zero. Its height equals
+$\htb U+\htb V-\htb(U\wedge V)$ by \emph{height\_sheaf\_sup}.
+Apply the slopes bound to $U\wedge V=K(\max(\psi,\alpha))$.
+This subtracts at least
+$(1-\mass_\psi-\mass_\alpha)(\co_\psi+\co_\alpha)$, so the
+height of $\mathcal F$ is at most $Q$ of \eqref{cost}.
+
+For a sheaf of corank zero let $\tau_{\mathcal F}(v,b)$ be the mass
+above $b$ in its local elementary divisor law at $v$.
+The local length $l(v)=\int_0^\infty\tau_{\mathcal F}(v,b)\,db$
+is nonnegative and integrable. Its global integral is height minus
+nonnegative hidden degree. With $o_p(v)>0$ the local order of the
+prime divisor at $\mu_p$-almost every $v$, the GLN local comparison
+therefore gives
+\[
+ \sum_{p\in F}\int \frac{l(v)}{o_p(v)}\,d\mu_p(v)
+ \le\int l(v)\,dv\le Q .
+\]
+Indeed $\mu_p$ has density $o_p$ against the global place measure
+and different prime divisors have disjoint positive orders almost
+everywhere. The integral defining $l$ exists almost everywhere also
+for $\mu_p$ by absolute continuity.
+
+\paragraph{Simultaneous comparison at every depth.}
+At almost every place over a good $p$, put
+$\lambda=o_p(v)\log p/p$. GLN's curve crossing law and
+\emph{le\_tail\_of\_reductionLE} have the following joint consequence.
+For a short open substrip $\alpha'\le\alpha$ of finite energy,
+if $H_*>0$ and
+\[
+ \alpha'(z)+H_* e^{-u(z)}\le\psi(z\Theta^{-1})
+ \quad\text{on }\{\alpha'>0\},
+\]
+the crossing gives reduction from $U$ to $K(\alpha')$ at depth
+$H_*\lambda$. The tail of the sum of their sheaves at every
+$0\le b<H_*\lambda$ is at least $1-\rk K(\alpha')=\mass_{\alpha'}$.
+As $V\le K(\alpha')$, monotonicity of the associated sheaf and
+antitonicity of the tail under inclusion give this same lower bound
+for $\tau_{\mathcal F}(v,b)$. The crossing law quantifies over the
+profiles and heights \emph{after} the exceptional set of places
+is discarded.
+
+Suppose $c(\Theta)\in A$. At depth $b\ge0$ restrict $\alpha$ to
+\[
+ 0<u-\log p<d,\qquad b+\epsilon<(1-t)\lambda e^u,\qquad \epsilon>0 .
+\]
+This is an open subinterval of its band, hence of finite energy
+by \eqref{bands} and translation. For an empty interval the lower
+bound is zero. Otherwise $H_*=(b+\epsilon)/\lambda$ works by the
+same colour calculation as before. Let $\epsilon$ decrease to zero
+and use continuity from below of the masses. Integrating in $b$
+and using Tonelli's theorem gives
+\begin{align*}
+ l(v)&\ge t\eta
+ \int_{\{y<u<y+d,\ 0<u-\log p<d\}}(1-t)\lambda e^u\,du\\
+ &=t\eta(1-t)\lambda X(e^d-1)k_d(\log p-y).
+\end{align*}
+All depths have been charged to the same $\mathcal F$. Dividing by
+$o_p(v)$ and integrating now yields
+\[
+ (1-t)Xt\eta(e^d-1)T(k_d)\le Q
+ \le (e^d-1)\big[ad\,tX\eta+t\eta d\,a+G_d(a+t^2X\eta)\big].
+\]
+For $a=0$ the result is immediate. Otherwise choose
+$t=\sqrt{aD/X}\le1/2$, so $t^2X\eta=a$. Then
+$(1-t)T(k_d)\le ad+ad/X+2G_dt$ and, since $a/X\le t$,
+\begin{equation}\label{kernel}
+ T(k_d)\le ad+6G_d\sqrt{aD/x}.
+\end{equation}
+
+\paragraph{A positive partition including the endpoints.}
+The kernel vanishes off $[-d,d]$ and has integral $d$ by Fubini.
+Its numerator is $e^{d+v}-1$ on $[-d,0]$ and $e^d-e^v$ on $[0,d]$.
+In particular it peaks at one and its pieces are affine in $e^v$.
+
+Work on $[0,1/2]$ after subtracting $\log x$. Start with width
+$d_1=1/4$ centred at $1/4$. For $j=2,\ldots,J$ put
+$d_j=2^{-j-1}$ and add kernels of width $d_j$ centred at $d_j$
+and $1/2-d_j$, each with coefficient equal to the current deficit
+from one at its centre. Inductively the sum is one on
+$[d_j,1/2-d_j]$ and interpolates from zero at each endpoint to
+one on the adjacent edge, affinely in the exponential. Indeed each
+old edge is bisected and on each new piece both endpoint values
+determine the sum. Thus all coefficients are in $[0,1]$.
+Finally add width $w=d_J$ at both endpoints with coefficient one.
+This covers the closed interval exactly and leaves two exterior
+halves with combined integral $w$. Hence the $2J+1$ terms have
+weighted sum of widths $1/2+w$. Apply \eqref{kernel} with the
+centres shifted back by $\log x$ and $G_{d_j}\le G_w$.
+This proves \eqref{overlap} and finishes Theorem~\ref{windows}.
+
+\section{One translated orbit}
+
+\begin{proof}[Proof of Theorem~\ref{lists}]
+Return to the exceptional set $S$ of Section 1.
+Use the integral order and trace of GLN's \emph{exists\_rep} and
+\emph{Order.tr\_nondeg} \cite{gln}. Under our representation
+hypotheses $\Ord$ is finite free over $\Z_\ell$, and the ordinary
+trace is integral on it with nondegenerate pairing $(b,z)\mapsto\tr(bz)$.
+Set $H_n=\rho^{-1}(P_n)$, $D_n=[\Gamma:H_n]$ for $n\ge1$.
+These are open subgroups containing all inertia groups outside $S$.
+Indeed such inertia fixes $K$ since $p$ is unramified there, and
+acts trivially under $\rho$.
+
+\paragraph{The congruence dimension.}
+For $n\ge2$, the map $1+\ell^n X\mapsto X\bmod\ell\Ord$
+on $P_n$ is additive under multiplication, with kernel $P_{n+1}$.
+Its image is an $\F_\ell$-subspace of $\Ord/\ell\Ord$. The binomial
+expansion gives
+\[
+ \frac{(1+\ell^n X)^\ell-1}{\ell^{n+1}}
+ \equiv X\pmod{\ell^{n-1}\Ord}.
+\]
+Intermediate terms use $\ell\mid\binom{\ell}{k}$ for $1<k<\ell$,
+and the last has exponent $n(\ell-1)-1\ge n-1$, including $\ell=2$.
+The images are therefore nested and stabilize from some $n_0$ onward.
+If the limiting dimension is zero, the filtration is eventually
+constant, hence trivial by separation. This forces $P$ finite.
+Conversely any nonidentity element of $P_2$ has successive
+$\ell$-powers of strictly increasing finite depth, so finite $P$
+embeds modulo $\ell^2\Ord$. For infinite $P$ we obtain
+\[
+ 1\le h\le r,\qquad D_n=D_m\ell^{h(n-m)}
+ \quad(n\ge m\ge n_0).
+\]
+
+\paragraph{Allowing a nonunit determinant.}
+The elements of $P$ span $\Ord$ since they are closed under
+multiplication. Select an integral basis $b_1,\dots,b_r$ from $P$
+by reducing modulo $\ell$. The map $X\mapsto(\tr(b_j X))_j$
+has determinant of finite valuation $c_0$ in this basis.
+For $X\notin\ell\Ord$ some coordinate has valuation at most $c_0$,
+by the adjugate identity.
+Fix $m\ge\max(n_0,c_0+2,2)$, choose $z=1+\ell^m X\in P_m$
+with $X\notin\ell\Ord$, and take $b=b_j$ with
+$c'=\operatorname{ord}_\ell\tr(bX)\le c_0$.
+
+For every $y\in P_m$ and $i>j\ge0$,
+\begin{equation}\label{valuation}
+ \operatorname{ord}_\ell\big(\tr(bz^iy)-\tr(bz^jy)\big)
+ =m+c'+\operatorname{ord}_\ell(i-j).
+\end{equation}
+Indeed write $i-j=\ell^s u$ with $\ell\nmid u$. Iterating the
+binomial congruence and then taking the $u$-th power shows that
+$(z^{i-j}-1)/\ell^{m+s}$ equals $uX$ modulo $\ell^{c_0+1}\Ord$.
+The other factors in $bz^j(z^{i-j}-1)y$ satisfy
+$z^j,y\equiv1$ modulo the same ideal. The normalized trace is
+therefore congruent to $u\tr(bX)$, proving \eqref{valuation}
+without commuting $y$ with $z$.
+
+\paragraph{Counting the missed cosets.}
+Put $\Delta=D_m$ and work in a lift of $b$ times $H_m$.
+Its $H_n$-cosets correspond to $bP_m/P_n$. Before multiplying
+by $b$, partition $P_m/P_n$ into orbits under left multiplication
+by $z$. The preceding power calculation gives exact orbit size
+$\ell^{n-m}$. For $n>m+c'$, two exponents give the same trace
+modulo $\ell^n$ precisely when congruent modulo $\ell^{n-m-c'}$
+by \eqref{valuation}. Each attained residue thus has $\ell^{c'}$
+preimages per orbit. Any list of at most $\ell^{n-m-c'}/2$ traces
+misses, even modulo $\ell^n$, a union $A$ of $H_n$-cosets with
+$a\ge1/(2\Delta)$. In particular $A\subset H_0$.
+
+Since $H_n$ is normal in $H_0$, its core is the intersection of at
+most $g$ conjugates. Cosets of the intersection inject into the
+product of their coset sets, giving core index at most $D_n^g$. Set
+\[
+ M_n=1+C_0(1+g\log D_n+L),\qquad
+ \delta=(160\Delta)^{-1},\qquad x_n=\delta^{-4}D_n M_n^2 .
+\]
+For $x\ge x_n$ and $n$ sufficiently large, $R(x)\le1/(32\Delta)$.
+Equation \eqref{lower} gives
+\[
+ T_A(\win_{1/4}(x))\ge
+ \frac1{8\Delta}-10\delta-\frac1{32\Delta}=\frac1{32\Delta}.
+\]
+To interpret the share, take a Frobenius lift at $p$ and conjugate
+by a Haar-random $\gamma\in\Gamma$. Membership in $H_0$ means the
+coset $H_0\gamma$ is fixed by right multiplication by the lift.
+The decomposition group acts through Frobenius on these cosets
+since inertia acts trivially. Its orbits correspond to places of
+$K$ over $p$, with lengths the residue degrees. Thus each fixed
+coset represents one degree-one place with weight $1/g$, and
+the conjugated lift there has trace $a_v$. The event of lying in
+$A$ forces this trace outside the list.
+
+For every sufficiently large $x$ choose the largest $n$ with
+$x_n\le x$. Then $D_n\le x$, and $x<x_{n+1}$ gives
+\[
+ D_n>
+ \frac{x\delta^4}
+ {\ell^h[1+C_0(1+g(\log x+h\log\ell)+L)]^2}.
+\]
+For large $x$ we can absorb $L\le\log x$ in this estimate.
+The list allowance $(D_n/\Delta)^{1/h}/(2\ell^{c'})$
+therefore suffices for a fixed $c>0$ as claimed, with
+$\kappa=1/(32\Delta)$. Finally all degree-one traces here are
+eventually integers of size at most $Ce^{\theta/4}x^\theta$.
+For $\theta<1/h$ the whole interval of possible integers fits in
+the list. The same holds under the stated little-oh bound since
+$p/x$ stays bounded. Both contradict the positive weight.
+\end{proof}
+
+\section{Comparison and scope}
+
+The ordinary exponent consequence for $h\ge2$ already follows from
+GLN purity \cite[Integral Representations, \emph{IsPure}]{gln}.
+Indeed after extending scalars to $\overline{\Q_\ell}$ our cofinite
+bound supplies the density-one hypothesis. GLN identifies the least
+such exponent with half the largest nonnegative integral constituent
+weight. If $\theta<1/2$, every weight is zero. At every good place
+away from $\ell$ the Frobenius roots then have complex absolute
+value one under every embedding, and the integral trace is bounded
+by the dimension. Chebotarev density over $K$ and continuity put
+all image traces in the same finite set. Since the tuple
+$(\tr(b_j z))_j$ separates $z\in P$, and $b_jz\in P$, this forces
+$P$ finite. That deduction alone gives neither the $h=1$ threshold
+nor the uniform assertion for lists in individual windows.
+The list argument allows an ordinary $O(p^{1/h})$ bound at equality.
+
+There are close precedents for the dependence on $aD$.
+Bella\"iche's Theorem~1, equation~(2) \cite{bell}, under GRH and
+Artin holomorphy on the spectral support, bounds the prime-count
+error using the Littlewood norm. For the conjugacy average of
+$\one_A$ this norm is at most $\sqrt{aD}$. Indeed for each irreducible
+unitary $\pi$ let $B_\pi=|G|^{-1}\sum_{s\in A}\pi(s)$. Right stability
+gives $B_\pi=B_\pi\operatorname{proj}_{\pi^H}$. Thus
+$|\tr B_\pi|\le\sqrt{\dim\pi^H}\,\|B_\pi\|_{\rm HS}$.
+Sum with weights $\dim\pi$ and use Cauchy--Schwarz, Plancherel
+and $\sum_\pi\dim\pi\dim\pi^H=D$ from the coset representation.
+Baiying Liu's interval inequality \cite[Theorem~2.1, (1)]{liu}
+controls related exponential Frobenius correlations, with primes
+above a cutoff at least as large as every ramified prime.
+Here the specific refinements are the retention of subgroup mass
+in the GLN estimate and the integrated tail comparison for a closed
+window. We claim no optimal logarithmic factors. Both theorems are
+proved from the cited GLN results, which are not proved again here.
+The lower bounds use GLN's prime-weight estimate, which GLN derives
+from its Riemann hypothesis for $\Q$.
+
+\begin{thebibliography}{9}
+\bibitem{gln}
+Anonymous, \emph{GLN},
+\href{https://github.com/constantterm/gln/tree/9924a353b78b2920c20fdf585ae0e302d6206451}{constantterm/gln, revision 9924a353}.
+See \emph{MotivesFromCodes}, \emph{Towers} (Curve and Tower),
+\emph{Comparison/Chebotarev} (IntervalBounds, NumberFieldBound,
+WeilInequality and StepanovComplement), and the finite-cover
+\emph{WeilInequality}, lines 15--51.
+For the local calculation see \emph{Reductions/Curve}, lines 30--43,
+\emph{PolynomialValues/ExactBound}, lines 20--25,
+\emph{Sheaves/Basic}, line 140, \emph{Places/Tail}, lines 120--139,
+and \emph{Reductions/Liouville}, lines 15--32.
+For arithmetic see \emph{ClassicalTheorems/PrimeWeights}, line 95,
+\emph{Shtukas/Galois} (Defs, Frobenius and Order),
+\emph{RepresentationHasShtuka}, lines 17--47,
+\emph{GaloisLevels}, lines 136--139 and 169--179,
+\emph{IntegralRepresentations/Statement}, lines 89--106 and 145--157,
+and \emph{Results/Main}, lines 146--149.
+
+\bibitem{bell}
+Jo\"el Bella\"iche, \emph{Th\'eor\`eme de Chebotarev et complexit\'e
+de Littlewood}, \href{https://arxiv.org/abs/1308.1022v1}{arXiv:1308.1022v1}.
+
+\bibitem{liu}
+Baiying Liu, \emph{Two alternative proofs of Artin holomorphy and the
+extended Riemann hypothesis, with applications},
+\href{https://hexagonmath.org/pdf/2612.02665v2}{Hexagon 2612.02665v2}.
+\end{thebibliography}
+\end{document}

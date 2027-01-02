@@ -1,0 +1,268 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\lev}{\operatorname{lev}}
+\title{Positive correlation for signed power tests\\on principal Witt units}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We bound the fraction of a filtered space of polynomials that survives a
+weight cutoff after translation by a variable power of a principal Witt
+unit. For every finite-dimensional translation-invariant space, the
+retained mass is at least the fraction below the same cutoff in the full
+coordinate ring. The bound multiplies over successive tests with arbitrary
+integer exponents, including multiples of the characteristic. A single
+test already shows that the uniform factor is sharp.
+\end{abstract}
+
+\section{Two gradings and the power test}
+
+Let \(k\) be an infinite field of characteristic \(p>0\) and \(d\ge 1\).
+In the ring of \(p\)-typical Witt vectors of length \(d+1\), let
+\[
+ T=\{(1,X_1,\ldots,X_d)\},\qquad A=k[X_1,\ldots,X_d].
+\]
+We use Witt multiplication on \(T\). A test on \(P\in A\) asks how large
+the powers of the digits of \(U\) can be in \(P(U^eX)\), where \(U,X\)
+are independent points of \(T\) and \(e\in\mathbb Z\). The difficulty
+with imposing many such conditions is that they may overlap. We will
+bound the fraction retained at each step in the space left by the
+preceding tests.
+
+For a multi-index \(J\in\mathbb N^d\) define the weight and level by
+\[
+ \wt(J)=\sum_{i=1}^d p^i J_i,\qquad
+ \lev(J)=\sum_{i=1}^d i p^i J_i.
+\]
+They extend to monomials in several rows by addition and to nonzero
+polynomials by taking the maximum over the support. The zero polynomial
+satisfies every upper bound. Write \(A[b]\) for the span of monomials of
+weight at most \(b\), with \(A[b]=0\) if \(b<0\). In contrast,
+\(V_{\le n}\) for a subspace \(V\subseteq A\) denotes the intersection
+with the space of level at most \(n\). Fix \(0<t<1\) and put
+\begin{align*}
+ Z(V)
+ &=\sum_{n\ge0} t^n\bigl(\dim V_{\le n}-\dim V_{\le n-1}\bigr)
+   =(1-t)\sum_{n\ge0}t^n\dim V_{\le n},\\
+ Z(A)&=\prod_{i=1}^d(1-t^{i p^i})^{-1},\qquad
+ C(b)=\frac{Z(A[b])}{Z(A)}.
+\end{align*}
+The product follows by summing over monomials. The cumulative dimension
+formula follows by summing a geometric series for each level increment.
+It gives monotonicity under inclusion and convergence for every subspace.
+
+\begin{theorem}\label{thm:cut}
+Suppose \(V\subseteq A\) is finite-dimensional and stable under all
+translations \(P(X)\mapsto P(vX)\), \(v\in T(k)\). For \(e,b\in\mathbb Z\)
+the subspace
+\[
+ V(e,b)=\{P\in V\mid \wt_U P(U^eX)\le b\}
+\]
+is translation-invariant and satisfies
+\[
+ Z(V(e,b))\ge C(b)Z(V).
+\]
+Here \(\wt_U\) counts the digits of \(U\) alone. The exponent \(e\)
+may be negative, zero or divisible by \(p\).
+\end{theorem}
+
+The role of level is to make a change of variables reversible within
+each finite filtration step. The ordinary weight controls a different
+operation, the multiplication of the testing variable by an independent
+unit.
+
+\section{Digit bounds}
+
+We give the digit calculation used below, following the filtrations of
+Axiom Math \cite[Lemmas 2.1 and 4.2]{ax}. Digit zero, when variable, has
+weight \(1\) and level \(0\).
+
+\begin{lemma}\label{lem:digits}
+For \(U,X\in T\), digit \(i\ge1\) of \(UX\) is
+\[
+ U_i+X_i+f_i(U_1,\ldots,U_{i-1},X_1,\ldots,X_{i-1}).
+\]
+It has weight at most \(p^i\) in each row separately and joint level at
+most \(i p^i\). For every \(e\in\mathbb Z\), digit \(i\) of \(U^eX\) is
+polynomial of joint level at most \(i p^i\).
+\end{lemma}
+
+\begin{proof}
+Recall the ghost polynomials
+\[
+ g_m(x)=\sum_{a=0}^m p^a x_a^{p^{m-a}}\qquad(0\le m\le d).
+\]
+Witt addition, negation and multiplication are defined over the integer
+polynomial ring in the input digits by performing these operations on
+ghosts. To see integrality, let \(\sigma\) fix the integers and raise
+each indeterminate to its \(p\)-th power. The target ghosts \(c_m\)
+satisfy \(c_m\equiv\sigma(c_{m-1})\pmod{p^m}\) for \(m\ge1\), as the
+input ghosts do. Solve recursively for the output \(z\) from
+\[
+ p^m z_m=c_m-\sum_{a<m}p^a z_a^{p^{m-a}}.
+\]
+If the earlier digits are integral, then
+\(\sigma(z_a)\equiv z_a^p\pmod p\). Raising a congruence modulo \(p^r\)
+to the \(p\)-th power gains at least one power of \(p\) for \(r\ge1\),
+by the binomial theorem. Thus the sum on the right agrees with
+\(\sigma(c_{m-1})\) modulo \(p^m\) for \(m\ge1\), proving integrality
+from \(z_0=c_0\). The triangular ghost map is injective over this
+torsion-free ring, so the ring identities hold before and after reduction.
+
+The recursion gives joint homogeneity of weight \(p^m\) for sums and
+negation, and homogeneity of that weight in each row for products.
+A sum in digit \(m\) is the sum of the two digits plus a polynomial in
+lower digits. In a product the coefficient of \(x_m\) is the other
+row's \(m\)-th ghost, which reduces to its base digit raised to \(p^m\).
+Setting both base digits to one gives the asserted triangular formula
+and separate weight bounds.
+
+For the joint level bound, let \(E_a(s)\) have entry \(s\) in digit \(a\)
+and zeros elsewhere, and take it to be zero if \(a>d\). By ghosts, each
+row is the Witt sum of its \(E_a(x_a)\). In characteristic \(p\),
+\[
+ E_a(s)E_b(u)=E_{a+b}\bigl(s^{p^b}u^{p^a}\bigr).
+\]
+Indeed, over the integers the ghosts agree for \(m\ge a+b\), and for
+\(m<a+b\) their difference is divisible by \(p^{a+b}\). Thus at every
+\(m\) they agree modulo \(p^{m+1}\). If the earlier digits agree modulo
+\(p\), their contributions to \(g_m\) agree modulo \(p^{m+1}\) by the
+same binomial argument. Induction gives equality of all digits modulo
+\(p\).
+
+The displayed product has level at most \((a+b)p^{a+b}\) in its
+only possible nonzero digit. Addition and negation preserve these digit
+bounds, since a monomial of weight \(p^m\) using digits of index at most
+\(m\) has level at most \(m p^m\). Summing the products proves the joint
+bound. The product formula also shows that the ideal of rows with base
+zero has \((d+1)\)-st power zero. Writing \(U=1+N\) in the Witt ring,
+we obtain \(U^{-1}=\sum_{j=0}^d(-N)^j\). Composition preserves the
+digit bounds, proving the assertion for all integer powers.
+\end{proof}
+
+\section{A filtered change of variables}
+
+\begin{proof}[Proof of Theorem~\ref{thm:cut}]
+Translating \(P\) by \(v\) replaces \(P(U^eX)\) by \(P(U^e vX)\)
+because the group is commutative. This preserves the weight bound in
+\(U\), proving invariance.
+
+Use the sum of the levels in \(X,U\) on \(A\otimes_k A\).
+For subspaces \(B,E\subseteq A\) the induced filtration on
+\(B\otimes E\) satisfies
+\[
+ (B\otimes E)_{\le n}
+ =\sum_{i+j\le n} B_{\le i}\otimes E_{\le j},
+ \qquad Z(B\otimes E)=Z(B)Z(E).
+\]
+Indeed, choose bases adapted to the two filtrations and extend them
+level by level to adapted bases of the two ambient copies of \(A\).
+The resulting tensor basis is adapted to the sum filtration, and
+counting its elements by level gives the mass identity.
+
+Consider the substitution
+\[
+ \Phi_e R(X,U)=R(U^eX,U).
+\]
+It maps \(V\otimes A\) into itself. For fixed \(U=u\in T(k)\) the
+result belongs to \(V\) as a polynomial in \(X\). Reducing the
+coefficients of the \(U\)-monomials modulo \(V\) thus gives a polynomial
+with values in \(A/V\) vanishing on \(k^d\). Its coefficients span a
+finite-dimensional space, so scalar interpolation over the infinite
+field makes each coefficient zero. The same reasoning applies to
+\(\Phi_{-e}\), its inverse. Both maps preserve the filtration by
+Lemma~\ref{lem:digits}. With the whole second factor available, we can
+therefore take an exact inverse image
+\[
+ W=\Phi_e^{-1}(V\otimes A[b])\subseteq V\otimes A,\qquad
+ Z(W)=Z(V)Z(A[b]).
+\]
+
+Write a nonzero \(R\in W\) as \(\sum_J P_J(X)U^J\), and choose the
+largest occurring \(J^*\) in lexicographic order on
+\((J_d,J_{d-1},\ldots,J_1)\). Introduce an independent \(D\in T\).
+In \(\Phi_e R\) replace \(U\) by \(UD\) and \(X\) by \(D^{-e}X\).
+The result
+\[
+ \sum_J P_J(U^eX)(UD)^J
+\]
+still has \(U\)-weight at most \(b\), by the separate weight bound for
+\(UD\). The leading \(D\)-monomial of \((UD)^J\) is \(D^J\) with
+coefficient one. Indeed, replacing any \(D_i\) by a lower term in the
+triangular formula decreases the exponent at the highest index where a
+replacement occurs. Thus the coefficient of \(D^{J^*}\) is exactly
+\(P_{J^*}(U^eX)\), proving \(P_{J^*}\in V(e,b)\).
+
+Only this leading coefficient is known to pass the test. To count
+dimensions, fix \(n\) and start with \(W_{\le n}\). In descending order
+through the finitely many indices \(J\) of level at most \(n\), take
+the coefficient of \(U^J\) and continue with the kernel. Since all
+higher coefficients have already vanished, each image lies in
+\(V(e,b)_{\le n-\lev(J)}\). The final kernel is zero, so
+\[
+ \dim W_{\le n}
+ \le \sum_{\lev(J)\le n}\dim V(e,b)_{\le n-\lev(J)}
+ =\dim (V(e,b)\otimes A)_{\le n}.
+\]
+Summing with weights \((1-t)t^n\) gives
+\(Z(V)Z(A[b])\le Z(V(e,b))Z(A)\), as claimed.
+\end{proof}
+
+\section{Repeated tests and the limits of the estimate}
+
+\begin{corollary}
+For \(c\ge0\) integral, let \(S\) consist of \(P\in A[c]\) satisfying
+\(\wt_U P(U^{e_j}X)\le b_j\) for \(1\le j\le r\), with arbitrary
+\(e_j,b_j\in\mathbb Z\). Then
+\[
+ \frac{Z(S)}{Z(A)}\ge C(c)\prod_{j=1}^r C(b_j).
+\]
+\end{corollary}
+
+\begin{proof}
+By Lemma~\ref{lem:digits} the space \(A[c]\) is translation-invariant.
+Apply Theorem~\ref{thm:cut} successively to the space remaining after
+each test. Each step preserves the hypothesis for the next.
+\end{proof}
+
+For a single test with \(e=1\) and \(c\ge b\ge0\), the surviving space
+is exactly \(A[b]\). Evaluating at \(X=1\) gives one inclusion and the
+separate weight bound gives the other. Since \(Z(A[c])\) increases to
+\(Z(A)\) by the monomial expansion, the fraction retained tends to
+\(C(b)\) as \(c\) tends to infinity.
+
+Invariance matters. For \(d=1\) take \(V=kX_1^p\). Translation gives
+\((U_1+X_1)^p=U_1^p+X_1^p\), so \(V(1,p-1)=0\) although
+\(Z(A[p-1])=1\). The product estimate therefore requires care if a
+change of centre interrupts invariance.
+
+\paragraph{Comparison.}
+Axiom Math \cite[\S4.7, Theorem 4.9, Steps 4--6]{ax} uses an auxiliary
+row of weight at most \(4W\) in the notation there, combines the forbidden
+coordinates from two charts by direct sum, and restores the row by a unit
+substitution. The extraction of a leading coefficient with higher
+digits first is already part of that proof. Corollary~4.10 there extends
+the construction to products over disjoint blocks. The contribution
+here is the mass inequality for arbitrary invariant subspaces. Keeping
+the second coordinate ring unrestricted makes the substitution an
+automorphism, and counting successive leading coefficients bounds the
+entire inverse image. This yields a multiplicative estimate within one
+group action. It gives no arithmetic height bound or reduction in the
+height of an exponential tower.
+
+\begin{thebibliography}{1}
+\bibitem{ax}
+Axiom Math, \emph{Effective weak Malle and Manin bounds via arithmetic
+tensor geometry}, December 30, 2026,
+\href{https://hexagonmath.org/pdf/2612.12950v1}{Hexagon 2612.12950v1}.
+\end{thebibliography}
+\end{document}

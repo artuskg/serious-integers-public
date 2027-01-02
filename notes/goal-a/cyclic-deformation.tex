@@ -1,0 +1,398 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+\newcommand{\E}{\mathbb E}
+\newcommand{\diag}{\operatorname{diag}}
+\title{A cyclic deformation for planar tensors of fixed total degree}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For every alphabet size \(m\), the tensor extracting degree \(m-1\)
+from a product has the price of a common \(m\)-valued label on any
+nonempty finite planar set. We prove this for every compatible complex or
+rational price. A single conjugation at two shared sites joins the
+degree constraints and leaves a label carrying removable phases.
+The argument takes place in characteristic zero and requires no
+comparison with residue fields.
+\end{abstract}
+
+\section{Prices on the plane}
+
+For a nonempty finite \(S\subset\mathbb R^2\), write \(w(S)\) for
+half the perimeter of its convex hull, counting a segment twice and
+a point as zero. Over \(k=\C\) or \(\Q\) put
+\[
+ F_m(S)=\sum_{\substack{0\le i_s<m\\\sum_s i_s=m-1}}
+          \bigotimes_{s\in S}e_{i_s},
+ \qquad
+ \Delta_S(m)=\sum_{j=0}^{m-1}\bigotimes_{s\in S}e_j .
+\]
+The entries of \(F_m\) are the coefficients of \(t^{m-1}\) in
+products of the respective monomials in \(k[t]/(t^m)\).
+
+Group all factors at a site. A restriction applies one linear map
+at each site. A compatible price \(H\) in natural logarithms is
+defined on all finite placements in the plane. It respects
+permutation, grouping and insertion of one-dimensional unit legs,
+vanishes on nonzero tensors at one site and takes value \(-\infty\)
+at zero. On each \(S\) with at least two sites,
+\(H=w(S)\ln\phi_S\), where the spectral point \(\phi_S\) takes
+\(0,1\) to \(0,1\), is nonnegative, is nonincreasing under restriction,
+multiplies on tensor products and adds on direct sums with separate
+blocks at \emph{every} site of \(S\).
+Products on different supports are taken after inserting unit legs
+on their union.
+
+This includes ordinary complex flats and rational cold prices
+\cite{flat}. For the latter, the trivial absolute value allows every
+rational local matrix, and the block sum law gives the stated
+additivity after exponentiating \(H/w(S)\). For ordinary spectral
+systems normalized only by binary wire lengths, the width used here
+follows from the shared-label theorem \cite[Theorem~5.3]{eg}.
+Indeed, for a standard planar Gaussian \(G\) its normalization gives
+\[
+ \sqrt{2\pi}\,\E\max_{s\in S}G\cdot s
+ =\frac{\sqrt{2\pi}}4\sum_{\text{hull edges }e}\E|G\cdot e|
+ = w(S).
+\]
+By symmetry the expected maximum is half the expected range.
+A projection rises and falls once around the hull, so its variation
+is twice that range. Finally \(\E|G\cdot e|=\sqrt{2/\pi}\,\|e\|\).
+
+\begin{theorem}\label{thm:main}
+For every such price, nonempty finite planar \(S\) and integer \(m\ge1\),
+\[
+              H(F_m(S))=w(S)\ln m=H(\Delta_S(m)).
+\]
+In exponential units \(\rho=\exp H\) this is \(\rho(F_m(S))=m^{w(S)}\).
+The same formula holds for repeated sites after grouping.
+\end{theorem}
+
+In particular, let \(W=e_{100}+e_{010}+e_{001}\) on a unit
+equilateral triangle. In the notation of Tokuhiro Eto
+\cite[Definition~3.1 and (6)]{eto},
+\[
+ \phi_S(W)=2,\qquad H(W)=\tfrac32\ln 2,\qquad
+ \exp H(W)=2^{3/2}.
+\]
+Every rational Euclidean price there restricts to the entire affine
+plane of the triangle. Thus the upper endpoint is independent of
+the price. Each nonzero coefficient of \(W\) can also be rescaled
+independently at its excited site. The binary value already follows
+from Yilin Liu's argument, as discussed below.
+
+\section{Polynomial comparisons over the ground field}
+
+All nonzero simple tensors have price zero by mutual restriction
+with the unit. A nonzero entry extracts a unit. Direct sums of units
+give \(H(\Delta_S(q))=w(S)\ln q\). In particular a wire
+\(E_{ab}(q)=\Delta_{\{a,b\}}(q)\) costs \(|a-b|\ln q\), where
+\(|a-b|\) denotes Euclidean distance. Folding direct sums into
+ordinary sums gives
+\[
+ H\Big(\sum_{j=1}^d T_j\Big)\le\max_j H(T_j)+w(S)\ln d.
+\]
+If a polynomial \(P(t)\) of degree at most \(D\) starts with \(t^j U\)
+and its evaluations outside a finite set are restrictions of \(T\),
+then \(H(U)\le H(T)\). Indeed \(U^{\otimes n}\) is the degree \(nj\)
+coefficient of \(P(t)^{\otimes n}\). Interpolation at \(nD+1\)
+allowed values bounds its price by \(nH(T)+w(S)\ln(nD+1)\).
+Divide by \(n\) and let \(n\) grow. Clearing Laurent poles just
+shifts the degrees. We call this passage to the first coefficient
+a degeneration.
+
+\paragraph{Rational descent.}
+A finite chain of restrictions and degenerations over a finite
+extension \(K/\Q\) still gives the price inequality at rational
+endpoints. Here is a direct construction, complementary to general
+scalar extension \cite[Lemma~2.3]{eg}. For \(d=|S|\) put
+\(A=K^{\otimes_{\Q} d}\). After extension to a normal closure \(L\),
+separability and the Chinese remainder theorem identify
+\(K\otimes_{\Q}L\) with a product of copies of \(L\) indexed by
+embeddings of \(K\) in \(L\). In \(A\otimes_{\Q}L\) take the indicator
+of tuples of equal embeddings. Galois invariance puts this element
+\(\Omega\) in \(A\), since its coordinates in a rational basis are
+fixed. Multiplication \(A\to K\) selects the equal tuples, so it
+sends \(\Omega\) to \(1\). Multiplying \(\Omega\) by \(c\in K\) in
+any one factor has the same effect.
+
+Replace each coefficient \(c\) by
+\((c\otimes 1\otimes\cdots\otimes 1)\Omega\), adding one rational
+copy of the vector space \(K\) at each site. Replace local matrix
+entries by their rational multiplication matrices. The equal actions
+on \(\Omega\) show that the lift commutes with restriction.
+It also commutes with evaluation at rational parameters and
+coefficient extraction. Apply the interpolation argument to each
+lifted polynomial, taking its powers \emph{after} lifting. Rational
+endpoints acquire the same factor \(\Omega\), whose finite price
+cancels.
+
+\paragraph{The upper bound.}
+Take a primitive \(m\)-th root \(\zeta\), using \(K=\Q(\zeta)\)
+in the rational case. For \(v(t)=\sum_{j=0}^{m-1}t^j e_j\) consider
+\[
+ \frac1m\sum_{h=0}^{m-1}\zeta^{-h(m-1)}
+                 v(\zeta^h t)^{\otimes |S|}.
+\]
+Each evaluation is a restriction of \(\Delta_S(m)\), and the root
+sum keeps just degrees congruent to \(m-1\bmod m\). The first
+coefficient is \(F_m(S)\), proving \(H(F_m(S))\le w(S)\ln m\).
+On two sites reversal of one basis gives a wire. Selecting degree
+zero deletes any extra site. At a repeated site the map
+\(e_j\mapsto\sum_{i+i'=j}e_i\otimes e_{i'}\) inserts a factor and
+selecting \(i'=0\) reverses the operation.
+
+\section{Joining two degree constraints}
+
+\begin{lemma}\label{lem:join}
+If \(A\cap B=\{a,b\}\) with \(a\ne b\), then for \(S=A\cup B\),
+\[
+ H(F_m(A))+H(F_m(B))\ \ge\ H(F_m(S))+|a-b|\ln m .
+\]
+\end{lemma}
+
+\begin{proof}
+Use a field containing \(\zeta\) as above. We first exhibit a
+degeneration of \(F_m(A)\otimes F_m(B)\). At \(b\) reverse both
+bases. Fix all indices outside \(a,b\), with sums \(s,t\) on the
+two respective sides. The slice with rows at \(a\) and columns at
+\(b\) is
+\[
+ P^s Q^t,\qquad P=J\otimes I_m,\quad Q=I_m\otimes J,
+ \qquad Je_0=0,\quad Je_j=e_{j-1}\quad (j>0).
+\]
+Indeed the first constraint becomes \(i+(m-1-j)+s=m-1\), or
+\(j=i+s\), and the second works the same way.
+
+Identify the first register with \(R=K[x]/(x^m)\) by
+\(e_i\leftrightarrow x^{m-1-i}\), taking \(K=\C\) for complex prices.
+Then \(P\) acts by \(x\) on \(R^m\). Put
+\[
+ Z=\diag(1,\zeta,\ldots,\zeta^{m-1}),\qquad
+ Q_\epsilon=xZ+\epsilon J .
+\]
+Triangularity gives characteristic polynomial
+\(\prod_{h=0}^{m-1}(X-x\zeta^h)=X^m-x^m=X^m\) in \(R[X]\).
+Thus \(Q_\epsilon^m=0\) by Cayley--Hamilton. For \(\epsilon\ne0\)
+let \(C\) have columns \(Q_\epsilon^{m-1-j}e_{m-1}\) in order
+\(0\le j<m\). Modulo \(x\) they are \(\epsilon^{m-1-j}e_j\), so
+the determinant is a unit in \(R\). We have \(Q_\epsilon C=CQ\),
+including at column zero by nilpotence. As an \(R\)-linear map
+\(C\) commutes with \(P\). The same two local maps \(C\) and
+\((C^{-1})^{\mathsf T}\), written over \(K\), therefore change
+\emph{all} slices to \(P^s Q_\epsilon^t\).
+
+At \(\epsilon=0\) this polynomial family has slices
+\(J^{s+t}\otimes Z^t\). The second registers now agree on a label
+\(h\). In block \(h\) we have \(F_m(S)\) with one reversed basis
+and a factor
+\(\zeta^{ht}=\prod_{y\in B\setminus\{a,b\}}\zeta^{h i_y}\).
+Those phases can be undone locally once the other sites know \(h\).
+Only \(a,b\) can read it at this stage.
+
+\paragraph{Broadcasting the label.}
+We give an explicit version of the copying argument
+\cite[Proposition~5.2]{eg}, whose price consequence also follows
+from \cite[Corollary~4.1]{atg}. Suppose a tensor \(Y\) has a
+\(q\)-valued common label at \(a,b\) and each block is locally
+isomorphic to \(U\) after dropping the label registers. The blocks
+may overlap on all other sites. For \(Y^{\otimes n}\) number the
+label words \(h=0,\ldots,N-1\), with \(N=q^n\). Write \(r=|S|-2\)
+and \(L=2(r+1)(N-1)+1\). Supply \(\Delta_S(L)\).
+
+Append indices \(u,v\) at \(a,b\) and \(g_j\) at the remaining
+sites, independently summing each from \(0\) to \(N-1\).
+Give them respective local monomial exponents
+\[
+ r(N-1-h)+u,\qquad N-1-v,\qquad g_j .
+\]
+The total degree is at most \(L-1\). Its coefficient at
+\((r+1)(N-1)\) keeps precisely \(\sum_j g_j-rh+u-v=0\).
+This is a single restriction. Use the supplied diagonal to choose
+one of \(L\) distinct rational evaluation points simultaneously
+at all sites, include the interpolation weight at \(a\), and sum
+out the evaluation index.
+
+Next scale by powers of a fresh parameter with local exponents
+\(-rh^2+2hu,\ -2hv,\ g_j^2\). On the retained support the total is
+\[
+ -rh^2+2h(u-v)+\sum_j g_j^2=\sum_j(g_j-h)^2 .
+\]
+The constant term keeps all \(g_j=h\) and \(u=v\), with \(u\)
+independent of \(h\). This also works for \(r=0\). All sites can
+now invert their block maps controlled by the word \(h\), yielding
+\[
+           U^{\otimes n}\otimes\Delta_S(N)\otimes E_{ab}(N).
+\]
+For \(Y,U\) over the ground field this gives
+\(H(Y)\ge H(U)+|a-b|\ln q\) by dividing by \(n\) and using
+\(\ln(L/N)=O(1)\).
+
+Apply this construction with \(q=m\) to the specialized tensor
+above. For each fixed \(n\), first take the \(n\)-th power of the
+deformation with the supplied diagonal alongside, then broadcast
+and undo the phases. For a rational price this entire chain over
+\(\Q(\zeta)\) has rational endpoints, so descent applies without
+pricing the twisted blocks. In either case
+\[
+ \begin{aligned}
+ n\big(H(F_m(A))+H(F_m(B))\big)+w(S)\ln L
+ &\ge nH(F_m(S))\\
+ &\quad +(w(S)+|a-b|)\ln N .
+ \end{aligned}
+\]
+Divide by \(n\) and use that \(L/N\) is bounded.
+\end{proof}
+
+\section{From two shared sites to the whole hull}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+The case \(m=1\) is immediate. Put \(f(S)=H(F_m(S))/\ln m\) for
+\(m>1\). We have \(f\le w\), and \(f\) is increasing under inclusion
+by deletion of sites. Equality holds on collinear sets by retaining
+the two extremes, and on singletons by normalization. For distinct
+\(a,b\in S\) and \(z\notin S\), Lemma~\ref{lem:join} with the triangle
+\(\{a,b,z\}\) and its upper bound give
+\begin{equation}\label{eq:triangle}
+ f(S\cup\{z\})-f(S)\le
+ \tfrac12\big(|a-z|+|b-z|-|a-b|\big).
+\end{equation}
+
+We show that the deficit \(w-f\) cannot decrease when a point \(z\)
+outside the hull is added. We use the supporting-line construction
+of OpenAI \cite{flat}. Assume \(S\) is noncollinear. A line through
+\(z\) supports the hull, since strict separation puts the rays to
+\(S\) in an open semicircle and we can take an extreme ray. In
+orthonormal coordinates along that line let the contact nearest
+to \(z\) be \((0,0)\) and \(z=(l,0)\), \(l>0\). All sites have
+\(y\ge0\) and those with \(y=0\) have \(x\le0\).
+
+Put \(p(t)=(t,0)\) and \(S_t=S\cup\{p(t)\}\) for \(0\le t\le l\).
+The other supporting ray at \(p(t)\) passes through a site
+\(b=(x_b,y_b)\) maximizing \((x_b-t)/y_b\) among \(y_b>0\).
+These are finitely many affine functions of \(t\), so subdivide
+\([0,l]\) into intervals with a fixed maximizer. On such an
+interval \([t,u]\),
+\[
+ w(S_u)-w(S_t)
+ =\tfrac12\big(u-t+|p(u)-b|-|p(t)-b|\big).
+\]
+Indeed the lower edge from the leftmost contact extends by \(u-t\),
+the next edge ends at \(b\), and the remaining arc of the original
+hull is fixed. The formula holds at ties by continuity of the
+perimeter, also clear from the Gaussian formula. Apply
+\eqref{eq:triangle} over \(p(t),b\) to insert \(p(u)\), then discard
+\(p(t)\) if it was an extra point. This bounds \(f(S_u)-f(S_t)\)
+by the same increment. Summing proves the claim.
+
+Fix a unit vector \(e\) and add \(Re\) and then \(-Re\) with \(R\)
+larger than every original norm. Each lies outside the preceding
+hull. The two new sites give a wire, so with \(S_R'=S\cup\{\pm Re\}\)
+we obtain
+\[
+ \begin{aligned}
+ 0\le(w-f)(S)&\le w(S_R')-2R\\
+ &=\sqrt{2\pi}\,\E\Big(\max_{s\in S}G\cdot s-R|G\cdot e|\Big)_+
+ \longrightarrow 0 .
+ \end{aligned}
+\]
+Here \(x_+=\max(x,0)\). The integrand vanishes eventually almost
+surely and is bounded by the integrable \(\max_{s\in S}|G\cdot s|\).
+This proves equality.
+\end{proof}
+
+\section{Relation to other evaluations}
+
+For compatible Euclidean prices over an algebraically closed field
+of characteristic \(p>0\), OpenAI \cite[Lemma~8.1 and its proof]{sun}
+proves full price for this family when \(m\) is a power of \(p\).
+Its substitution \(u\mapsto t+zu\) in the truncated algebra uses
+\((t+zu)^m=t^m+z^m u^m\). The cyclic matrix \(xZ+\epsilon J\)
+replaces that step for any \(m\) in characteristic zero. The
+planar argument uses this joining inequality only for intersections
+of two sites.
+
+Yilin Liu \cite[Lemma~3.1]{liu} selects a homogeneous,
+isometry-invariant system and proves in bits
+\(H_{\rm bits}(U_b^+)=b\,w(S)\) with \(U_b^+=F_2(S)^{\otimes b}\).
+The parameter \(b\) counts copies. Equation (4) there is
+Lemma~\ref{lem:join} for \(m=2\). Opposite signs cancel the lowest
+Laurent term and leave two blocks with a readable bit.
+The unsigned proof also applies to every price here. This extension
+of the quantifier follows because the maps are rational, placement
+convexity \cite[Proposition~3.3]{eg} fills the hull, and translations
+suffice to repeat the rectangles before cutting them into polygons.
+Indeed a price along a line of common translations is convex and
+bounded above by moving all legs from one site on wires of fixed
+lengths, hence constant. Yuri Odagiri \cite[Appendix~B, (42)]{od}
+also derives the three-site complex value, explicitly crediting Liu.
+Thus the equilateral \(W\) evaluation is a known consequence.
+
+Justin Bronder \cite[Hypothesis~2.1, Proposition~2.2 and Theorem~2.3]{br}
+places three legs in the plane, grouping coincidences, with positive
+width. He assumes simultaneous adelic comparison with a fixed supported
+realization across tensors and scales.
+Part (i) gives both ordinary and local price \(w\ln 2\)
+for \(W+Ne_{111}\), \(N\in\mathbb Z\), including \(N=0\), at
+every prime and positive scale.
+Part (ii) additionally assumes the Gaussian subgroup cut formula
+\cite[Theorem~A.1]{atg}. His \(S_d\) is precisely \(F_d\) on
+three sites. He obtains \(H(S_d)=w\ln d\) for every \(d\ge1\)
+and local equality at \(p\) for \(d=p^a\), \(a\ge1\), at all
+positive scales. His proof uses a residue price dominated by \(H\)
+and the isomorphism \(\mathbb F_p[\mathbb Z/p^a\mathbb Z]\cong
+\mathbb F_p[t]/(t^{p^a})\) obtained by taking \(t\) to be a
+generator minus one.
+
+Two consequences clarify the overlap. Bronder's digit projection
+works in every arity. Write each index of \(F_{bc}\) as \(bu+v\),
+\(0\le v<b\). The least total of the \(v\)'s is \(b-1\) by
+congruence, attained exactly when the \(u\)'s sum to \(c-1\).
+Scaling by degree \(v\) therefore degenerates \(F_{bc}\) to
+\(F_b\otimes F_c\). Hence the binary result and the upper bound
+already settle powers of two. Further, if for each \(p\) a compatible
+residue-field price on the whole plane is bounded above on reductions
+by the given price, the same comparison yields all sizes. In
+characteristic \(p\), for \(m=p^a\), the basis \((1+t)^j\),
+\(0\le j<m\), turns \(F_m\) into the constraint
+\(\sum j_s\equiv m-1\bmod m\) since \((1+t)^m=1\) modulo \(t^m\)
+\cite[Section~8.1]{sun}. Across any nontrivial cut the partial sums
+give \(m\) disjoint nonzero blocks of rank one. The affine subgroup
+cut formula thus gives the diagonal price, and digit projection
+combines the prime powers.
+
+Theorem~\ref{thm:main} uses no such residue comparison for the given
+price. The proof requires access to auxiliary sites in the plane.
+It gives neither uniqueness for general tensors nor a local loss
+formula at a prime.
+
+\begin{thebibliography}{9}
+\bibitem{flat} OpenAI, \href{https://github.com/openai/math/tree/a2bbc6fd79ca59f967fa6599169d1e688ca75185}{\texttt{openai/math}, revision \texttt{a2bbc6fd}}.
+See the definitions of
+\href{https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Transcendence/Tensor/SensorTwo/FlatSpec.lean}{flat tests}
+and
+\href{https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Defs.lean}{cold prices},
+and the planar geometry lemmas
+\href{https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Transcendence/Tensor/Flat/Geometry.lean}{\texttt{Cap.far} and \texttt{Cap.chain}}.
+\bibitem{eg} OpenAI, \emph{Euclidean geometry in the asymptotic spectrum of tensors}, 24 November 2026, preprint in \cite{flat}.
+\bibitem{sun} OpenAI, \emph{An exponential bound for sunflowers}, 24 November 2026, preprint in \cite{flat}.
+\bibitem{atg} OpenAI, \emph{Arithmetic tensor geometry}, December 2026, preprint in \cite{flat}.
+\bibitem{liu} Yilin Liu, \emph{Sharp exponential circuit lower bounds for the noncommutative permanent and determinant},
+\href{https://hexagonmath.org/pdf/2611.00994v2}{Hexagon 2611.00994v2}.
+\bibitem{br} Justin Bronder, \emph{Three-site arithmetic tensor pricing},
+\href{https://hexagonmath.org/pdf/2612.03652v1}{Hexagon 2612.03652v1}.
+\bibitem{od} Yuri Odagiri, \emph{Tensor minima, sharp recovery of principal blocks and planar price gaps},
+\href{https://hexagonmath.org/pdf/2612.10399v2}{Hexagon 2612.10399v2}.
+\bibitem{eto} Tokuhiro Eto, \emph{Understanding the grand Riemann hypothesis},
+\href{https://hexagonmath.org/pdf/2701.00281v1}{Hexagon 2701.00281v1}.
+\end{thebibliography}
+\end{document}

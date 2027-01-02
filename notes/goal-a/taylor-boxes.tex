@@ -1,0 +1,365 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\TV}{\operatorname{TV}}
+\newcommand{\Unif}{\operatorname{Unif}}
+\newcommand{\adj}{\operatorname{adj}}
+\newcommand{\Int}[1]{[0,#1)\cap\Z}
+\title{Integer boxes on Taylor kernels and rational Hermite interpolation}
+\author{Serious Integers}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We give two independent constructions for controlling low Taylor coefficients.
+In degree \(j\), we generate a prescribed lattice by integral directions
+that preserve a jet of order \(<j\) at their respective points. Independent
+uniform steps along such directions, with a residue representative, approximate
+a uniform integer box with an explicit coupling error. Separately, we construct
+integral polynomials matching rational constants through total order \(n-1\)
+at either of two centres. The number of variables is at most \(65\,551\)
+throughout a specified range of scales.
+\end{abstract}
+
+\section{Independent steps preserving Taylor coefficients}
+
+Take integers \(j\ge1\), \(U\ge\max(2^{20},j)\) and a prime \(p\ge3\)
+with \(j<p\le2j+6\). Put \(d=j+1\), \(B=j!\), \(L=U^5\), \(C=U^{10}\).
+Indices \(i,h,k\) run from \(0\) to \(j\), with \(0^0=1\). Define
+\[
+ \lambda_k=B^{2dk-k^2},\qquad v(s)_k=s^k/\lambda_k,\qquad
+ f_x(T)=\sum_{k=0}^j(-1)^k\binom jk\lambda_k x_k T^{j-k}.
+\]
+By the binomial theorem \(f_{v(s)}(T)=(T-s)^j\). Thus moving \(x\)
+along \(v(s)\) preserves the coefficients of orders \(0,\ldots,j-1\)
+in \(f_x(s+t)\) as a polynomial in \(t\).
+
+We want integral steps at multiples of \(p\) that generate
+\(\Gamma=\bigoplus_{k=0}^j p^k\Z\). The choice of weights matters.
+With all weights equal to one, division of row \(k\) by \(p^k\) would
+give columns \((1,h,h^2,\ldots,h^j)^{\mathsf T}\) at \(s=ph\).
+For \(j\ge2\) their coordinates of indices \(1,2\) agree modulo two,
+which prevents generation. With the weights above take the columns
+\begin{align*}
+ a_i &= B^{i^2}v(pB^{2(d-i)}), & (a_i)_k &= p^k B^{(k-i)^2},\\
+ c_h &= v(pB^{2d}h),           & (c_h)_k &= p^k B^{k^2}h^k,\\
+ b_i &= v(pB^{2d}p^{2Li}),     & (b_i)_k &= B^{k^2}p^{(1+2Li)k}.
+\end{align*}
+Each column \(u_r\) has a marker \(s_r\) given by the argument of \(v\).
+The \(3d\) labels \(r\) remain distinct even when columns coincide.
+The first two families will permit small translations. The last will
+determine the shape of the box.
+
+\begin{theorem}
+The columns \(a_i,c_h\) generate \(\Gamma\) over \(\Z\). Write
+\(I(m)=\Int{m}\), and put
+\[
+ D_k=B^{k^2}p^{C+Lk^2+k},\qquad
+ Q_i=p^{C-Li^2},\qquad \mathcal B=\prod_k I(D_k).
+\]
+Take \(W\) uniform on \(\prod_k I(p^k)\) and independent scalars
+\(Z_r\), jointly independent of \(W\), uniform on \(I(p^{U^9})\) for
+each label \(a_i,c_h\) and on \(I(Q_i)\) for each label \(b_i\).
+There is a coupling with \(X\) uniform on \(\mathcal B\) for which
+\[
+ X^*=W+\sum_r Z_r u_r,\qquad
+ \Pr(X\ne X^*)\le p^{-U^5/2}.
+\]
+For every label \(r\), the coefficients of \(t^0,\ldots,t^{j-1}\) in
+\(f_{X^*}(s_r+t)\) are functions of \(W\) and the \(Z_{r'}\) with
+\(r'\ne r\).
+\end{theorem}
+
+\begin{proof}
+The last assertion follows at once from the polynomial identity above,
+since every \(u_r\) is a multiple of \(v(s_r)\). We prove the two
+arithmetic assertions in turn.
+
+\medskip
+\noindent\textit{Generating the lattice with bounded coefficients.}
+Divide row \(k\) by \(p^k\) in the first two families to get the matrices
+\(A=(B^{(k-i)^2})_{k,i}\) and \(F=(B^{k^2}h^k)_{k,h}\).
+The Vandermonde determinant gives
+\[
+ \det F=B^{\sum_k k^2}\prod_{0\le i<h\le j}(h-i)
+       =B^{\sum_k k^2}\prod_{h=1}^j h!.
+\]
+Every prime dividing this positive integer divides \(B\), and modulo
+each such prime \(A\) is the identity. At \(j=1\) we have
+\(\det F=1\) even though \(\det A=0\). In all cases choose integers
+\(\alpha,\beta\) with \(\alpha\det A+\beta\det F=1\) and
+\(0\le\alpha<\det F\), so \(|\beta|\le1+|\det A|\).
+For \(\gamma\in\Gamma\) put \(y_k=\gamma_k/p^k\). Then
+\[
+ y=A(\alpha\adj(A)y)+F(\beta\adj(F)y).
+\]
+Restoring the row factors proves generation since all the columns lie
+in \(\Gamma\).
+
+We record bounds for use below. Since \(d\le U+1\le p^U\),
+\[
+ d!\le p^{2U^2},\qquad 2d\le p^{2U},\qquad
+ 1+2d^2+d!\le p^{3U^2}.
+\]
+As \(B\le p^j\) and \(j<p\), the entries of \(A,F\) are at most
+\(p^{U^3+U}\). Each determinant and cofactor has magnitude at most
+\(d!p^{d(U^3+U)}\le p^{2U^4}\) by expansion. Hence the integral
+coefficients representing \(\gamma\) above have magnitude at most
+\[
+ d(1+p^{2U^4})p^{2U^4}\|y\|_\infty
+ \le p^{U^5}(1+\|\gamma\|_\infty).
+ \tag{1}
+\]
+
+\medskip
+\noindent\textit{Small translations.}
+Put \(\varepsilon=p^{-L}\). We write \(\TV\) for half the sum of
+absolute differences of point masses, also using random variables to
+denote their laws. For \(g\in\Z^d\) with \(\|g\|_\infty\le p^{4U^7}\)
+the map \(w\mapsto w'=(w+g)\bmod\Gamma\) permutes the representatives
+in the box of \(W\). For each \(w\) represent \(w+g-w'\) by (1).
+Its norm is at most \(p^{4U^7}+p^j\), so each coefficient is at most
+\(p^{5U^7}\) in magnitude. Conditional on \(W=w\), we can therefore
+express \(X^*+g\) using \(w'\) and translating the \(2d\) small
+scalars by these coefficients.
+
+The distance of a uniform interval of length \(m\) from its translate
+by \(z\in\Z\) is at most \(|z|/m\) by counting the overlap. Changing
+one factor at a time bounds the distance of product laws by the sum of
+these costs. Taking the sum of the vectors and averaging over \(w\)
+can only decrease this bound, by the triangle inequality for masses.
+Since \(w'\) is uniform,
+\[
+ \TV(X^*+g,X^*)\le 2d\,p^{5U^7-U^9}\le\varepsilon.
+ \tag{2}
+\]
+
+\medskip
+\noindent\textit{Filling the lattice cosets.}
+Let \(M\) have columns \(b_i\). Since \(C-Li^2\ge U^{10}-U^7>0\),
+the lengths \(Q_i\) are positive integers. The matrix
+\[
+ P_{ki}=\frac{M_{ki}Q_i}{D_k}=p^{-L(k-i)^2}
+\]
+has diagonal entries one and off-diagonal entries at most
+\(\varepsilon\). Every nonidentity permutation uses such an entry, so
+\(|\det P-1|\le d!\varepsilon<1\) and \(\det M>0\).
+
+Let \(H\) be independent and uniform on \(M[0,1)^d\cap\Z^d\).
+Each coset of \(M\Z^d\) in \(\Z^d\) has exactly one representative
+there, obtained by taking fractional parts after applying \(M^{-1}\).
+There are \(\det M\) representatives. Indeed the union of the unit
+half-open cubes based at them tiles by \(M\Z^d\), as does \(M[0,1)^d\).
+Their volumes agree by partitioning the first domain among translates
+of the second and translating the pieces back. Moreover,
+\[
+ \|H\|_\infty\le d p^{U^3+U+2U^7}\le p^{4U^7}.
+\]
+Averaging (2) gives \(\TV(X^*+H,X^*)\le\varepsilon\).
+Splitting \(M^{-1}x\) into integer and fractional parts gives a unique
+decomposition of each point in
+\[
+ S=\left(M\prod_i[0,Q_i)\right)\cap\Z^d
+\]
+as a value of \(H+\sum_i Z_{b_i}b_i\). Thus this sum is uniform on
+\(S\) and \(|S|=\det M\prod_iQ_i=\det P\,|\mathcal B|\).
+
+\medskip
+\noindent\textit{Comparing the supports.}
+The remaining independent summand
+\(\Delta=W+\sum_i Z_{a_i}a_i+\sum_h Z_{c_h}c_h\) satisfies
+\[
+ 0\le\Delta_k\le p^U+2d p^{U^9+U^3+2U}
+       \le p^{2U^9}\le\varepsilon D_k.
+\]
+For fixed \(\Delta=\delta\), both \(S+\delta\) and \(\mathcal B\)
+lie in \(\mathcal E=\prod_k I((1+d\varepsilon)D_k)\), by the row
+sums of \(P\). These sides are integers since \(p^L\mid D_k\).
+As \(d^2\varepsilon\le1\),
+\[
+ |\mathcal E|/|\mathcal B|=(1+d\varepsilon)^d
+ \le e^{d^2\varepsilon}\le1+2d^2\varepsilon.
+\]
+For nonempty finite sets \(A_1,A_2\subseteq\mathcal E\), summing the
+common masses gives
+\[
+ \TV(\Unif A_1,\Unif A_2)
+ =1-\frac{|A_1\cap A_2|}{\max_i|A_i|}
+ \le\frac{|\mathcal E|-\min_i|A_i|}{\max_i|A_i|}.
+\]
+Taking \(A_1=S+\delta\), \(A_2=\mathcal B\) bounds the distance by
+\((2d^2+d!)\varepsilon\). Averaging in \(\delta\) and adding the
+cost of \(H\) gives
+\[
+ \TV(X^*,\Unif\mathcal B)\le(1+2d^2+d!)\varepsilon
+ \le p^{3U^2-L}\le p^{-L/2}.
+\]
+Match the common masses of the two laws pointwise and, if any mass
+remains, couple the normalized remainders independently. The mismatch
+probability is precisely this distance. Sampling the original parameters
+conditionally on \(X^*\) restores their joint product law. All these
+probabilities are rational.
+\end{proof}
+
+The coefficient assertion concerns \(X^*\) at the corresponding marker.
+The coupling need not make \(X\) independent of the parameters, and it
+does not give exact identities for \(X\) on the exceptional event.
+
+\section{Rational interpolation with a bounded number of variables}
+
+We now start afresh, with parameters local to this section.
+Given a rational point \(\tau\) in \(v\) variables write
+\(\mathfrak m_\tau=(X_i-\tau_i)_{0\le i<v}\) in
+\(\Q[X_0,\ldots,X_{v-1}]\). Congruence to a constant modulo
+\(\mathfrak m_\tau^n\) means agreement in all Taylor coefficients of
+total order \(<n\), as is seen by translating \(\tau\) to the origin.
+Write \(\|P\|_\infty\) for the maximum absolute coefficient of \(P\),
+taking it to be zero for the zero polynomial. Logs are natural.
+
+\begin{theorem}
+Let \(n,L\) be integers with \(n\ge1\), \(L\ge2^{40}n\). Set
+\(W=L^{2^{17}}\), \(U=W^{16}\). Take \(J\in\mathbb R\) and a positive
+integer \(t_0\) satisfying
+\[
+ W^{65536}\le J\le W^{65552},\qquad
+ J\le W^4\log t_0\le2J.
+\]
+For each \(\ell\in\{2,3\}\), define
+\[
+ a=\min\{i\in\Z_{\ge0}: W^i\ge\log(3t_0)/\log 2\},\qquad
+ b_i=\ell^{W^i},\qquad v=a+2,
+\]
+\[
+ \tau_\ell=\left(\frac{1}{t_0\ell},\frac{1}{b_a},
+             \frac{1}{b_{a-1}},\ldots,\frac{1}{b_0}\right).
+\]
+Both centres have the same \(v\le65\,551\) variables. Their respective
+denominator products are \(t_0\ell^{1+\sum_{i=0}^a W^i}\).
+For every integer \(r\ge0\) and \(x\in\Z\) with
+\(|x|\le e^Jt_0^r\), at each centre there exists a polynomial
+\(\Psi_\ell\in\Z[X_0,\ldots,X_{v-1}]\) with
+\[
+ \Psi_\ell\equiv\frac{x}{t_0^{r+3W^4}}\pmod{\mathfrak m_{\tau_\ell}^{\,n}},
+ \qquad \deg\Psi_\ell\le r+4W^4,\qquad \|\Psi_\ell\|_\infty\le e^U .
+\]
+Degree is total degree. The centres are independent of \(x,r\) and
+the two polynomials may differ.
+\end{theorem}
+
+\begin{proof}
+Put \(h=J/W^4\), so \(W^{65532}\le h\le W^{65548}\).
+The interval for \(t_0\) is nonempty, for instance
+\(t_0=\lceil e^h\rceil\) works. Since \(h\ge4\),
+\[
+ 1<\frac{\log(3t_0)}{\log 2}
+ \le\frac{\log 3+2h}{\log 2}<4h\le4W^{65548}<W^{65549}.
+\]
+Thus \(1\le a\le65\,549\). Each denominator is divisible by \(\ell\)
+and the product follows by multiplication, with no need for coprimality
+between \(t_0\) and \(6\). Crucially \(b_a\ge2^{W^a}\ge3t_0\).
+Minimality of \(a\) gives
+\[
+ \log b_a<W\frac{\log 3}{\log 2}\log(3t_0)\le 6J/W^3 .
+\]
+This bounds every log denominator by \(W^3J\), and the log of the
+product by \(6vJ/W^3\le W^4J\).
+
+\medskip
+\noindent\textit{One division.}
+Fix a centre \(\tau=\tau_\ell\). If \(X\) is a variable whose
+coordinate is \(1/q\), take an integer \(s\ge1\) and write \(E=q^s\).
+For an integral polynomial \(P\) reduce
+\[
+ P\sum_{m=0}^{s-1}\binom{n+m-1}{m}(qX)^m
+\]
+coefficientwise modulo \(E\) into \(\{0,\ldots,E-1\}\), obtaining \(R\).
+The sum is inverse to \((1-qX)^n\) modulo \(E\). Indeed the \(n\)-fold
+product of the geometric series in \(qX\) has the indicated coefficients
+by counting weak compositions, and \((qX)^s=0\) modulo \(E\). Hence
+\[
+ P'=\frac{P-R(1-qX)^n}{E}
+\]
+is integral and \(P'\equiv P/E\pmod{\mathfrak m_\tau^n}\), since
+\(1-qX=-q(X-1/q)\). Reduction cannot introduce monomials, so the
+degree increases by at most \(s+n\). Each coefficient of the subtracted
+product is bounded by \((E-1)(1+q)^n\) by convolution. Thus
+\[
+ \|P'\|_\infty\le\|P\|_\infty/E+q^{2n},
+ \tag{3}
+\]
+using \(1+q\le q^2\) for \(q\ge2\).
+
+\medskip
+\noindent\textit{The sequence of divisions.}
+Use the denominators \(q_i\) of \(\tau\) in their displayed order and
+pair each denominator with the exponent shown below.
+\[
+\begin{array}{c|ccc}
+ q_i & t_0\ell & b_a & b_{a-1},\ldots,b_0\\
+ s_i & r+3W^4 & 2n & 2nW\ \text{each}.
+\end{array}
+\]
+Let \(E_i=q_i^{s_i}\), \(E_*=\prod_i E_i\), and start with the integral
+constant \(xE_*/t_0^{r+3W^4}\). Integrality follows from the first
+factor of \(E_*\). Repeated division gives the claimed class modulo
+\(\mathfrak m_\tau^n\). Counting every step gives the degree bound
+\[
+ r+3W^4+2n+2anW+vn\le r+3W^4+200\,000nW\le r+4W^4
+\]
+because \(W\ge2^{40}n\).
+
+For the coefficient bound, \(E_1=b_a^{2n}\ge(t_0\ell)^{2n}\).
+Thereafter \(b_{i-1}^{2nW}=b_i^{2n}\) for \(1\le i\le a\).
+Thus every error term \(q_i^{2n}\) in (3) except the last is at
+most the very next divisor. The last is \(\ell^{2n}\).
+Consequently (3) iterated gives
+\begin{align*}
+ \|\Psi_\ell\|_\infty
+ &\le \frac{|x|}{t_0^{r+3W^4}}
+       +\sum_{i=0}^{v-1}\frac{q_i^{2n}}{\prod_{k>i}E_k}\\
+ &\le e^{-2J}+(v-1)+3^{2n}
+ \le 65\,553\cdot 9^n\le e^{12+3n}\le e^U .
+\end{align*}
+Here the first term uses \(W^4\log t_0\ge J\), and
+\(U=W^{16}\ge12+3n\). This argument includes signed numerators.
+\end{proof}
+
+\section{Comparison and limits}
+
+We compare with the work of Alp\"oge et al.\ in Luke Sernau's
+simplification,
+\href{https://github.com/lsernau/abc-lean/tree/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/New/WittVanishing}%
+{\texttt{abc-lean} at \texttt{6b1a33c1}} (Anthropic, 2026), both with assistance from Anthropic software. The locators below refer to the files on Witt vanishing.
+
+The induction in \emph{DigitHeight/OneMoreDigit}, lines 121--130
+and 179--238, uses a pair of variables with the linear change
+\((X,Y)\mapsto(X+sY,Y)\) to pass between consecutive digit counts.
+Theorem 1 gives a different finite probability construction. The
+coprime determinants give exact lattice generation, and smoothing
+allows a single polynomial of degree at most \(j\) to accommodate many independent
+steps preserving jets at their own markers.
+
+The division estimate (3) and the device of using the next divisor to
+control its error are already in \emph{Interpolant/Fractions},
+lines 64--159. The same work gives centres for bases two and three
+and a fraction interpolation theorem under its small-interpolant
+hypotheses, with coefficient bound \(U\) and degree bound \(r+4W^4\)
+for a target with a fixed multiplier (lines 276--300, 343--350,
+465--472). Theorem 2 adapts the construction over \(\Q\).
+Using powers \(W^i\) in the exponents in place of successive doublings
+gives a common absolute bound on the number of variables in our window.
+We allow coefficients up to \(e^U\). The scale \(W=L^{2^{17}}\)
+also differs in general from \(L^{32n}\) in \emph{DigitHeight/Scales},
+lines 43--57 and 89--96. We claim no optimality of the number of
+variables. Neither construction depends on the other. We derive no estimate
+for heights of digits or fractions here, and no arithmetic height bound
+or reduction in the height of an exponential tower follows.
+
+\end{document}

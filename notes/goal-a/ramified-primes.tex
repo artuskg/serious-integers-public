@@ -1,0 +1,340 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\E}{\mathbb E}
+\newcommand{\disc}{\operatorname{disc}}
+\title{Ramified primes beyond the width of a coefficient box}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For \(f=f_0+BP\) with \(f_0,B\) fixed and the \(n\) coefficients of
+\(P\) varying independently, we sieve for a multiple root modulo \(p\)
+where \(f\) has valuation exactly one. This certifies ramification in the
+root field of a primitive irreducible \(f\). With side length \(X\) in the range
+below, the primes run from \(X^a\) to \(X^{n/2^{16}}\), and at most a
+fraction \(2^{26}a/n\) of the box lacks such a witness. Short polynomials
+give simultaneous control of values modulo \(p^2\) and derivatives
+modulo \(p\) for the collections of residues needed in a second moment.
+\end{abstract}
+
+\section{The box and the local condition}
+
+Let \(d,n,X\) be integers and \(a\) real, with
+\[
+ d\ge 2^{62},\qquad d/2\le n\le d+1,\qquad X\ge d^{128d},
+ \qquad 1\le a<A:=n/2^{16}.
+\]
+Write \(\mathcal P\) for the primes in the closed interval
+\([X^a,X^A]\). Fix \(f_0,B\in\Z[T]\) with
+\(\deg f_0\le d\), \(\deg B+n-1\le d\), and \(B\) nonzero as a
+polynomial modulo each \(p\in\mathcal P\). We use \(\deg 0=-\infty\).
+Give each \(b_j\) an arbitrary
+interval of \(X\) consecutive integers and use the uniform measure on
+their product. Set
+\[
+ P(T)=\sum_{j=0}^{n-1}b_jT^j,\qquad f=f_0+BP.
+\]
+
+\begin{theorem}\label{thm:box}
+Outside a fraction at most \(2^{26}a/n\) of this box there are
+\(p\in\mathcal P\) and \(r\in\Z\) such that
+\begin{equation}\label{eq:local}
+ p\mid f(r),\qquad p\mid f'(r),\qquad p^2\nmid f(r).
+\end{equation}
+If such an \(f\) is primitive and irreducible of degree \(d\), then
+\(p\) ramifies in \(K=\Q[T]/(f)\). In particular the fraction of the
+whole box yielding primitive irreducible polynomials of degree \(d\)
+with \(\log|\disc K|<a\log X\) is at most \(2^{26}a/n\).
+\end{theorem}
+
+The bound is informative when \(a<n/2^{26}\). For example, take
+\(B=2T(T-1)\) and \(n=d-2\). Lift a monic irreducible polynomial of
+degree \(d\) over \(\mathbb F_2\) to a monic \(f_0\) with
+\(f_0(0)=f_0(1)=1\). Such a polynomial over \(\mathbb F_2\) is obtained
+from a generator of \(\mathbb F_{2^d}^{\times}\). Both values are
+nonzero modulo \(2\), so after fixing the constant term one can adjust
+the linear coefficient by an even number. Every \(f\) in this box is
+monic of degree \(d\) and irreducible modulo \(2\). For any root \(x\),
+both \(x\) and \(1-x\) are units since their norms are
+\((-1)^d f(0)\) and \(f(1)\). Thus the field
+conclusion applies off the exceptional set in this entire family.
+
+\paragraph{Why the second digit matters.}
+The polynomials \(T^2-10\) and \(T^2-50\) both have a double root at
+zero modulo \(5\). Only the first satisfies \eqref{eq:local} there.
+The second defines \(\Q(\sqrt2)\), where the lattice spanned by
+\(1,\sqrt2\) has discriminant \(8\). The field discriminant divides
+this by the integral change of basis formula, so \(5\) is unramified.
+
+To prove the field assertion, write \(f(r+U)=\sum_j c_jU^j\).
+Primitivity gives a first \(k\) with \(p\nmid c_k\), and
+\eqref{eq:local} gives \(k\ge2\) and \(v_p(c_0)=1\), with \(v_p(p)=1\).
+At radius \(\rho=p^{-1/k}\) the maximum of
+\(|c_j|_p\rho^j\) is \(p^{-1}\), attained at \(0\) and \(k\).
+Factor over \(\overline{\Q_p}\). If every root had absolute value
+different from \(\rho\), each linear factor would have a unique
+largest term at that radius. Their product would have one too, since
+the unique largest product of terms cannot cancel. Hence some root
+\(u\) has valuation \(1/k\). This uses no unit condition on the leading
+coefficient.
+
+Sending \(T\) to \(r+u\) embeds \(K\) in \(\overline{\Q_p}\).
+At the induced prime \(\mathfrak p\) the valuation on \(K\) is
+\(\operatorname{ord}_{\mathfrak p}/e_{\mathfrak p}\), since the
+exponent of \(\mathfrak p\) in \(p\mathcal O_K\) is
+\(e_{\mathfrak p}\). Thus \(k\mid e_{\mathfrak p}\).
+For completeness, the factor \(\mathcal O_K/\mathfrak p^{e_{\mathfrak p}}\)
+in the Chinese remainder decomposition of \(\mathcal O_K/p\mathcal O_K\)
+then supplies a nonzero nilpotent. Its product with any element has
+nilpotent multiplication matrix and trace zero. The trace form is
+therefore singular modulo \(p\), so \(p\mid\disc K\) and
+\(\log|\disc K|\ge a\log X\).
+
+\section{Short polynomials at a residue}
+
+For a polynomial let \(\|\cdot\|_\infty\) and \(\|\cdot\|_1\) denote
+the maximum and sum of the absolute coefficients. Fix \(p\in\mathcal P\)
+and represent residues by \(0\le r<p\). Discard the zeros of \(B\)
+modulo \(p\). For each \(1\le m\le n\) also discard the roots modulo
+\(p\) of all nonzero integral polynomials of degree at most \(m\) with
+coefficient maximum at most
+\[
+ \tau_m=\tfrac14 p^{m/(m+1)^2}.
+\]
+Indeed \(1<\tau_m<p\), since \(p^{1/(n+1)}\ge d^{64}\) and
+\(m/(m+1)^2\ge 1/(2(n+1))\). Each of the at most \((3\tau_m)^{m+1}\)
+polynomials at level \(m\) stays nonzero modulo \(p\), hence has at
+most \(m\) roots there. The discarded proportion is at most
+\begin{equation}\label{eq:discard}
+ \frac d p+\sum_{m=1}^n\frac{m(3\tau_m)^{m+1}}p
+ \le \frac d p+n^2 p^{-1/(n+1)}.
+\end{equation}
+
+\begin{lemma}\label{lem:packing}
+For every retained \(r\) and every \(1\le m\le n\), the integral
+polynomials \(Q\) of degree at most \(m\) with
+\[
+ Q(r)\equiv0\pmod p,\qquad
+ \|Q\|_\infty\le H_m:=\left\lceil16^m p^{2/(m+1)}\right\rceil
+\]
+span the space of polynomials of degree at most \(m\) over \(\Q\).
+\end{lemma}
+\begin{proof}
+Among coefficient vectors in \(\{0,\ldots,H_m\}^{m+1}\) at least
+\((H_m+1)^{m+1}/p\) give the same value modulo \(p\).
+Subtract one of these vectors from all of them. The resulting points
+satisfy the two conditions and their pairwise distances in maximum
+norm exceed \(\tau_m\). If their span had dimension at most \(m\),
+disjoint balls there of radius \(\tau_m/2\) would fit in the ball
+of radius \(H_m+\tau_m/2\). Comparing volumes in the span bounds
+their number by
+\[
+ (1+2H_m/\tau_m)^m\le (3H_m/\tau_m)^m.
+\]
+This contradicts the lower bound because
+\(H_m>p(3/\tau_m)^m=12^m p^{(2m+1)/(m+1)^2}\).
+The rank of the integer vectors is the same over \(\Q\) and over
+\(\mathbb R\).
+\end{proof}
+
+\section{Joint probabilities for large primes}
+
+Let \(\mathcal I\) be the set of retained pairs \(i=(p,r)\).
+Write \(Z_i\) for the indicator of \eqref{eq:local} at this pair and put
+\[
+ \mu_i=\frac{p-1}{p^3},\qquad
+ w_i=\sqrt{\frac{\log p}{\log X}},\qquad
+ w(S)=\sum_{i\in S}w_i,\qquad L=\frac{\sqrt n}{16}.
+\]
+The square root in \(w_i\) balances the degree used at \(i\) against
+the size of its coefficients.
+
+\begin{lemma}\label{lem:joint}
+For every \(S\subseteq\mathcal I\) with \(w(S)\le2L\),
+\[
+ \left|\E\prod_{i\in S} Z_i-\prod_{i\in S}\mu_i\right|
+ \le X^{-1/3}\prod_{i\in S}\mu_i .
+\]
+\end{lemma}
+\begin{proof}
+Consider the homomorphism on the full coefficient lattice \(\Z^n\)
+given by
+\[
+ P\longmapsto
+ \big(P(r)\bmod p^2,\ P'(r)\bmod p\big)_{(p,r)\in S}.
+\]
+It is onto. At one prime with \(q\) selected residues, prescribe the
+values and derivatives modulo \(p\) by the Chinese remainder theorem
+for the coprime factors \((T-r)^2\) over \(\mathbb F_p\).
+Lift the resulting polynomial of degree \(<2q\), then add \(p\) times
+a polynomial of degree \(<q\) interpolating the corrections to the
+second value digits. Since \(w_i\ge1\), we have \(2q\le4L<n\).
+Combine the primes by coefficientwise congruences modulo \(p^2\).
+Passing from \(P\) to \(f\) permutes the target by an affine triangular
+map, since \(B(r)\) is a unit modulo \(p\). In each factor exactly
+\(p-1\) of the \(p^3\) outputs satisfy \eqref{eq:local}.
+
+To control this map on the box, take \(m_i=\lceil 2\sqrt n\,w_i\rceil\).
+Then
+\[
+ 2\sum_{i\in S}m_i\le n/2+\sqrt n/4<n.
+\]
+For each \(i\) choose two polynomials from Lemma~\ref{lem:packing} at
+degree \(m_i\), multiply them, and multiply over \(i\in S\).
+At each selected residue the two vanishing factors give value zero
+modulo \(p^2\) and derivative zero modulo \(p\). The products span all
+degrees through \(2\sum_i m_i\) over \(\Q\), since each monomial in
+that range factors into monomials within the individual degree bounds.
+Multiplying by powers of \(T\) up to the remaining degree allowance
+preserves the congruences and gives a spanning set through degree \(n-1\).
+
+The logarithm of the coefficient one-norm of each nonzero product is
+at most
+\[
+ \begin{aligned}
+ &\sum_{i=(p,r)\in S}
+ \left(2\log(2(m_i+1))+2m_i\log16+\frac{4\log p}{m_i+1}\right)\\
+ &\hspace{2em}\le 6n+\frac{2\log X}{\sqrt n}w(S)
+ \le \tfrac12\log X .
+ \end{aligned}
+\]
+Here the one-norm is submultiplicative,
+\(2\log(2(m+1))\le3m\) for \(m\ge1\), and \(6n\le(\log X)/4\).
+Shifts leave the norm unchanged. Thus the kernel contains \(n\)
+independent vectors of maximum norm at most \(\sqrt X\).
+
+Let \(\Lambda\) be their integral span. Its half-open fundamental
+parallelepiped has displacements of maximum norm at most \(n\sqrt X\)
+from the base vertex. In each coset of \(\Lambda\), attach such a
+cell to every point in the given half-open real box of side \(X\).
+Their union contains the box shrunk by \(n\sqrt X\) on each face
+and lies in the similarly enlarged box, up to boundaries. The count
+in that coset thus differs from \(X^n/\det\Lambda\) by relative error
+at most
+\[
+ (1+2n/\sqrt X)^n-1\le 4n^2/\sqrt X\le X^{-1/3}.
+\]
+The first inequality follows from \(e^t-1\le2t\) for \(0\le t\le1\).
+Every fibre comprises the same number of cosets because \(\Lambda\)
+has full rank in the kernel. Summing proves the lemma.
+\end{proof}
+
+\section{The weighted second moment}
+
+For \(t\ge3\) put \(D(t)=\prod_{p\le t}(1-1/p)^{-1}\). We use
+\[
+ \log t\le D(t)\le128\log t,\quad
+ \sum_{p\le t}\frac{\log p}{p}\le2\log t,\quad
+ \sum_{p\le t}\frac{\sqrt{\log p}}p\le4\sqrt{\log t}.
+\]
+The lower bound retains the harmonic sum through \(\lfloor t\rfloor\)
+in the product expansion. For \(N=\lfloor t\rfloor\), each prime
+\(p\le t\) occurs at least \(\lfloor N/p\rfloor\ge N/(2p)\) times
+in \(N!\), giving the middle estimate. Partial summation with
+\((\log t)^{-1/2}\) gives the last one, using the same middle estimate
+from \(t=2\). For the upper bound on \(D(t)\), replace \(1/p\) by
+\(p^{-1-1/\log t}\). The new product is at most \(1+\log t\)
+by comparison with the full series and integration. The decrease in
+its logarithm is at most
+\(\sum_{p\le t}(\log p)/((p-1)\log t)\le4\), by
+\(1-e^{-u}\le u\) and \(\log(1+u)\le u\) for \(u\ge0\).
+Thus \(D(t)\le e^4(1+\log t)<128\log t\).
+
+Put \(R=\prod_{p\in\mathcal P}(1-1/p)^{-1}\) and
+\(M=\sum_{i\in\mathcal I}\mu_i\). Including the possible prime at
+the lower endpoint gives
+\[
+ \frac{A}{128a}\le R\le\frac{128A}{a}(1-1/X)^{-1},
+ \qquad M\le\sum_{p\in\mathcal P}1/p\le\log R\le\log d .
+\]
+Before discarding residues the mass at \(p\) is \(1/p-1/p^2\).
+Using \eqref{eq:discard} and
+\(-\log(1-1/p)-1/p\le2/p^2\) gives
+\[
+ 0\le\log R-M
+ \le\left(\frac{d+3}{X}+n^2X^{-1/(n+1)}\right)\log R
+ \le 6d^{-62}\log d<\tfrac12 .
+\]
+Consequently, for \(z_i=\mu_i/(1-\mu_i)\),
+\[
+ J=\prod_i(1+z_i)\ge e^M\ge A/(256a).
+\]
+
+Now truncate the product expansion at weight \(L\). Define
+\[
+ J_0=\sum_{w(S)\le L}\prod_{i\in S}z_i,\qquad
+ Y_i=\frac{\mu_i-Z_i}{1-\mu_i},\qquad
+ V=\sum_{w(S)\le L}\prod_{i\in S}Y_i .
+\]
+Both sums include the empty subset. Dividing the unrestricted weights
+\(\prod_{i\in S}z_i\) by \(J\) gives the law of independent inclusion
+with probabilities \(\mu_i\). The mean weight is bounded by
+\[
+ \sum_i w_i\mu_i\le\sum_{p\in\mathcal P}
+ \frac{\sqrt{\log p}}{p\sqrt{\log X}}\le4\sqrt A=L/4.
+\]
+Thus \(J_0\ge3J/4\) by Markov's inequality. Under independent Bernoulli
+variables \(Z_i\) of means \(\mu_i\), the \(Y_i\) are centred with
+second moments \(z_i\). Products for distinct subsets are orthogonal,
+so the independent second moment of \(V\) is \(J_0\).
+
+For the box measure, each pair of subsets in \(V^2\) has union of
+weight at most \(2L\). Expand in the \(Z_i\), reducing \(Z_i^2=Z_i\).
+By Lemma~\ref{lem:joint} the error per monomial is at most \(X^{-1/3}\)
+times its independent mean times the absolute coefficient. An index \(i\) in
+just one subset contributes \(2z_i\) to the sum of these absolute
+weights, for either choice of subset. In both subsets it contributes
+\(z_i\), since
+\[
+ Y_i^2=\frac{\mu_i^2+(1-2\mu_i)Z_i}{(1-\mu_i)^2}
+\]
+has nonnegative coefficients. Dropping the cutoffs in this error bound
+therefore gives
+\[
+ |\E V^2-J_0|
+ \le X^{-1/3}\prod_i(1+5z_i)
+ \le X^{-1/3}e^{8M}<1 ,
+\]
+using \(\mu_i\le1/4\), \(M\le\log d\) and \(X\ge d^{128d}\).
+If no retained pair satisfies \eqref{eq:local}, then \(V=J_0\).
+As \(J_0\ge1\), the probability of this event is at most
+\[
+ \frac{J_0+1}{J_0^2}\le\frac2{J_0}\le\frac8{3J}
+ \le\frac{8\cdot256}{3}\frac aA\le2^{26}\frac an .
+\]
+This proves Theorem~\ref{thm:box}.
+
+\section{Comparison and limits}
+
+The local implication is classical. Compare Dedekind's discriminant
+theorem in Luke Sernau's presentation of the work of Levent Alp\"oge and
+collaborators, both with assistance from Anthropic software
+(\href{https://github.com/lsernau/abc-lean/tree/6b1a33c1a32933e35fb9584b09ac00f74f4eea16}{\texttt{abc-lean}, revision \texttt{6b1a33c1a329}},
+\href{https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/Lib/NumberField/Discriminant/Bounds.lean\#L141-L154}{Bounds.lean, lines 141--154}).
+The same source bounds the discriminant exponent from below by the
+index of an inertia permutation
+(\href{https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/Lib/NumberField/Discriminant/Index.lean\#L29-L35}{Index.lean, lines 29--35}).
+It also bounds the number of fields of degree at most \(d\) and
+absolute discriminant at most \(Y\ge1\) by
+\(C_{d,\varepsilon}Y^{1+\varepsilon}\) for every \(\varepsilon>0\)
+(\href{https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/Theorems/NumberFields.lean\#L50-L62}{NumberFields.lean, lines 50--62}).
+Here the short polynomial construction and the weighted sieve count
+coefficient vectors and locate a ramifying prime in a prescribed range
+for the primitive irreducible members outside the exceptional set.
+
+The fraction is unconditional on height, discriminant or irreducibility.
+A subfamily cut out by any such restriction could lie wholly inside the
+exceptional set. In particular this argument gives no uniform pointwise
+improvement below \(2\) for the discriminant coefficient in the
+all-degree \(abc\) height inequality with slope \(2+\varepsilon\)
+(\href{https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/Theorems/AbcNumberField.lean\#L90-L99}{AbcNumberField.lean, lines 90--99}).
+\end{document}

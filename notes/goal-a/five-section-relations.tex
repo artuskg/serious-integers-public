@@ -1,0 +1,410 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem*{lemma}{Lemma}
+\DeclareMathOperator{\ord}{ord}
+\newcommand{\dl}{\mathrm{d}\log}
+\newcommand{\Q}{\mathbb{Q}}
+\title{Multiplicative relations and contact at the\\five-section Wronskian bound}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+At equality in the degree bound for five sections, two complementary
+Wronskians and Weil reciprocity exclude every two-against-two
+multiplicative relation and a specified class of three-against-two
+relations. Independently of rank, we bound the contact of a projected
+logarithmic map by the zeros of four determinants outside the marked set.
+Both arguments work in characteristic zero in every genus.
+\end{abstract}
+
+\section{The setting and the two restrictions}
+
+Let $C$ be a smooth integral projective curve of genus $g$ over an
+algebraically closed field of characteristic zero. Five sections $F_i$
+generate a line bundle $\mathcal L$ of degree $d>0$, sum to zero, and
+any four are linearly independent. Write $S$ for the union of their zero
+sets, $\omega=K_C(S)$, $\chi=\deg\omega=2g-2+|S|$, and
+$m_i(P)=\ord_P F_i$. Here we use $\deg K_C=2g-2$ from Riemann--Roch.
+We call $i$ a unit at $P$ if $m_i(P)=0$.
+The Wronskian bound is $d\le 6\chi$. Call equality \emph{saturation}.
+
+\begin{theorem}\label{rel}
+Label the five columns of the order matrix $I,J,K,H,L$ in any order.
+If there is a rowwise rational relation
+\[
+  \alpha I+\varepsilon H+\delta L=\beta J+\gamma K,\qquad
+  \alpha\ge\max(\beta,\gamma),\quad \beta,\gamma>0,\quad
+  \varepsilon,\delta\ge0,
+\]
+then $d<6\chi$.
+\end{theorem}
+
+Every column sums to $d$, so the coefficient sums agree. Clearing
+denominators gives a monomial in the sections of degree zero with trivial
+divisor, hence a constant. Conversely such identities give column
+relations. For a two-against-two relation put a largest coefficient in
+absolute value on the left and give the fifth label coefficient zero.
+For a full three-against-two relation the triple must contain a largest
+coefficient, with ties allowed.
+
+At saturation each row consists of two zeros and three distinct positive
+orders. Write $\ell(P)$ for the least positive one and put
+\[
+ p_{ij}=\sum_{P\in S}\min(m_i(P),m_j(P)),\qquad
+ h_{ij}=\sum_{\substack{P\in S\\m_i(P)=m_j(P)=0}}\ell(P).
+\]
+For distinct labels $a,b$, let $T$ be the other three, and set
+\[
+ \gamma_b=[A_j]_{j\in T},\qquad A_j=\dl(F_j/F_a)\in H^0(C,\omega).
+\]
+These forms define a rational map to $\mathbb P^2$, which extends
+across common zeros by removing the common local power of a parameter.
+Changing $a$ just changes projective coordinates by taking differences.
+At a mark where $b$ is a unit the four remaining orders are distinct,
+so all three residues are nonzero. In an affine chart let $e_b(P)$ be
+the minimum vanishing order of the coordinates minus their values at
+$P$. This is intrinsic, being the order of the pullback of the maximal
+ideal of the image point. We prove below that $\gamma_b$ is nonconstant.
+
+\begin{theorem}\label{joint}
+At saturation, for every ordered pair $a\ne b$,
+\[
+ p_{ab}+\sum_{j\in T}h_{aj}
+       +\sum_{\substack{P\in S\\m_b(P)=0}} e_b(P)\ \le\ 6\chi .
+\]
+In particular the last sum can be replaced by the number of its terms.
+\end{theorem}
+
+\paragraph{Predecessors.}
+Goel \cite[\S2.1, (2.1)]{goel} gives the coordinate Wronskian bounds
+and the distinct orders at equality. His Theorem~4 gives $d\le5\chi$
+when the ratios generate a group of rank at most two modulo constants.
+This rank equals the affine dimension of the columns over $\Q$, by
+taking divisors. A single relation can leave rank three.
+Goel \cite[\S\S2--3, Theorem~2(1)]{tree} also couples three overlaps
+on a triangle using repeated local ratios. On the projective line,
+H{\o}ystad \cite{split} treats ramification and exterior zeros of a pair sum
+against its complementary triple. Here we use values of a quotient
+of two tight minors in Theorem~\ref{rel}. Theorem~\ref{joint} couples a
+triple determinant with three pair determinants sharing a reference label.
+
+\section{Orders of the determinants}
+
+For an ordered list $B$ of $r$ sections use
+$W(B)=\det(D^i F_j)_{0\le i<r,\ j\in B}$ in local frames, where $D$
+is dual to a frame of $\omega$. At marks use $D=z\,\mathrm d/\mathrm dz$
+in a parameter $z$, elsewhere $\mathrm d/\mathrm dz$. Triangular row
+changes under rescaling $D$ or changing the line bundle frame give
+$W(B)$ values in $\mathcal L^r\omega^{\binom r2}$. For independent
+columns it is nonzero. Indeed, elimination at an unmarked point gives
+a basis of distinct orders, whose leading determinant is a Vandermonde
+in those orders since the falling factorials are monic. At a mark the
+order is at least the sum of the orders, with equality precisely when
+they are distinct, by the Vandermonde in ordinary powers.
+
+The four-column determinants agree up to sign by the sum relation.
+There are at least two units at each mark by generation and cancellation.
+Omitting one gives order at least $\sigma=\sum_i m_i$ for the common
+determinant. Thus $5d\le4d+6\chi$. At equality there are no exterior
+zeros, the order is exactly $\sigma$, and the remaining orders after a
+unit omission are distinct, as asserted.
+
+Assume saturation from now on. The determinant $W$ on the complement
+of $i,j$ has order exactly $\sigma-\max(m_i,m_j)$ at a mark.
+Indeed, if both omitted orders are positive, replace one unit column
+by the sum of the triple, $-F_i-F_j$. Its order is $\min(m_i,m_j)$
+and the resulting orders are distinct. Otherwise the original three
+orders are distinct. Similarly $\dl(F_i/F_j)$ has order zero in $\omega$
+unless both are units, by its residue. In that case $1+F_i/F_j$ has
+order $\ell(P)$ by the sum relation, so the logarithmic form has that
+same order. All these forms are nonzero since ratios of different
+sections are nonconstant in characteristic zero. Comparing degrees yields
+\begin{equation}\label{bounds}
+  p_{ij}\le3\chi=d/2,\qquad h_{ij}\le\chi=d/6 .
+\end{equation}
+The two deficits count zeros off $S$, with multiplicity, of the triple
+determinant divided by its three sections and of the logarithmic form.
+Thus Theorem~\ref{joint} requires the sum of four such exterior counts
+to be at least the total contact at the marks where $b$ is a unit.
+
+\section{Two tight triples}
+
+Write each capital letter also for the order in one row. Let
+$X=W(J,H,L)$ and $Y=W(K,H,L)$, with labels standing for sections
+inside $W$.
+
+\begin{lemma}
+If $\min(I,J)+\min(I,K)=I$ in every row, then for some $t\in\Q^\times$
+\begin{equation}\label{max}
+ \max(I,J)-\max(I,K)=t(H-L)
+\end{equation}
+in every row.
+\end{lemma}
+\begin{proof}
+Summing forces $p_{IJ}=p_{IK}=d/2$, so $X,Y$ have no exterior zeros.
+In common local frames one has
+\[
+ W(X,Y)=W(J,K,H,L)W(H,L).
+\]
+Indeed differentiating a three-column determinant changes only its
+last row to derivative order three. Over the function field eliminate
+the first two entries of columns $J,K$ using the invertible top block
+of $H,L$. Both sides become the square of that block's determinant
+times the remaining two-by-two determinant. Consequently
+\[
+ \dl(X/Y)=\frac{W(J,K,H,L) F_H F_L}{XY}\,\dl(F_H/F_L).
+\]
+The multiplier has no exterior zeros or poles. Its order at a mark is
+$I-\min(I,J)-\min(I,K)=0$, so it is a nonzero constant.
+Taking residues gives \eqref{max}. Some $H-L$ is nonzero since
+$F_H/F_L$ is nonconstant, hence the constant is rational.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{rel}]
+Divide the relation by $\alpha$ and keep the coefficient names, so
+$\alpha=1$ and $1+\varepsilon+\delta=\beta+\gamma$.
+We have $I\le J+K$ and hence
+$\min(I,J)+\min(I,K)\ge I$. Summing and using \eqref{bounds}
+forces equality everywhere. Interchange $H,L$ and their coefficients
+if necessary so that $t>0$ in \eqref{max}.
+
+If $I,J,K$ are positive, both $J,K$ must be smaller than $I$ and
+$I=J+K$. Otherwise for $I>0$ exactly one of $J,K$ is positive and
+it exceeds $I$. For $I=0$ at least one is positive. Thus the sign in
+\eqref{max} gives the following complete list. The second column lists
+exactly the positive entries.
+\[
+\begin{array}{ccll}
+ A&I,J,H&J=I+tH&(\beta t-\varepsilon)H=(1-\beta)I\\
+ B&I,K,L&K=I+tL&(\gamma t-\delta)L=(1-\gamma)I\\
+ C&J,H,L&J=t(H-L)&(\beta t-\varepsilon)H=(\beta t+\delta)L\\
+ D&K,H,L&K=t(L-H)&(\gamma t-\delta)L=(\gamma t+\varepsilon)H\\
+ E&J,K,H&J-K=tH&(\varepsilon-\beta t)H=(\beta+\gamma)K\\
+ F&J,K,L&K-J=tL&(\delta-\gamma t)L=(\beta+\gamma)J\\
+ G&I,J,K&I=J+K&\beta=\gamma=1
+\end{array}
+\]
+The final column follows by substitution. Write $I_A$ for the sum
+of $I$ on type $A$ divided by $d$, and similarly throughout.
+Each column now totals one. The bounds for overlap and for the sum of
+least orders with fixed unit pair are $1/2$ and $1/6$ respectively.
+
+\paragraph{No row of type $G$.}
+Tightness gives $I_A=I_B=1/2$. Thus $A,B$ occur, excluding $E,F$
+by the last column. Set $u=H_A$, $v=L_B$. Then
+\[
+ J_C=\tfrac12-tu,\qquad K_D=\tfrac12-tv,\qquad
+ L_C+H_D=1-u-J_C/t=1-\tfrac1{2t}.
+\]
+The last sum is the $H,L$ overlap, so $t\le1$. If $t<1$, then
+$\min(J,H)>tH$ on $A$ and $\min(J,H)=J$ on $C$. This gives
+overlap greater than $tu+J_C=1/2$. Thus $t=1$.
+
+On $A$ the ratio $H/I$ is fixed unless $\beta=\varepsilon=1$.
+In that case balance gives $\gamma=1+\delta$, so $\delta=0$ and
+$\gamma=1$, impossible on $B$ since $L>0$. The symmetric argument
+fixes $L/I$ on $B$. Hence the sum of least orders on $A$ is
+$\min(u,1/2)\le1/6$, and likewise $v\le1/6$.
+Now $J_C,K_D\ge1/3$. On $C$ we have $H=J+L$ and
+$(\beta-\varepsilon)J=(\delta+\varepsilon)L$.
+Thus $\delta+\varepsilon>0$ and $J/L$ is fixed. Likewise $K/H$
+is fixed on $D$. Applying the least-order bound to each gives
+$L_C,H_D\le1/6$, contradicting $L_C+H_D=1/2$.
+
+\paragraph{A row of type $G$ occurs.}
+Now $\beta=\gamma=1$ and $\delta+\varepsilon=1$. According as
+$t=\varepsilon$, $t>\varepsilon$ or $t<\varepsilon$, only $A$, $C$
+or $E$ is possible among those three. The same holds for $B,D,F$
+with $\delta$.
+
+If $E$ occurs without $F$, then $J$ occurs only on $E,G$ and
+$J<H$ on $E$ since $J+K=\varepsilon H$. Thus
+$\min(J,I)+\min(J,H)=J$ everywhere. Applying the lemma again gives
+\[
+ \max(J,I)-\max(J,H)=t'(K-L).
+\]
+On $G$ this forces $t'=1$, impossible on $E$ where the two sides
+have opposite signs. Symmetry excludes $F$ without $E$.
+
+If neither occurs, then $J_G,K_G\le1/2$ by the overlaps with $I$.
+Consequently one of $A,C$ and one of $B,D$ occur.
+In the presence of $C$, we have $J=\delta L+\varepsilon H<H$ there
+by $H>L$ and distinctness. Again $J$ occurs only on $C,G$, so the
+same lemma gives $J-H=-L$ on $C$, forcing $t=1$. Likewise $D$
+forces $t=1$. With $A,D$ this would give $\varepsilon=1$ on $A$
+and $K=H$ on $D$. The pair $C,B$ is symmetric. With $C,D$ all
+of $I$ lies on $G$, so $J_G=K_G=1/2$ and $J_C=K_D=1/2$.
+Substitution gives $L=\delta J$ on $C$ and $H=\varepsilon K$ on
+$D$. Both coefficients are positive and sum to one, so these are
+the least orders. Their sums total $1/2$, exceeding $2/6$.
+With $A,B$ we have $t=\delta=\varepsilon=1/2$ and all $H$ lies on
+$A$, where $\min(J,H)>H/2$, also impossible.
+
+\paragraph{The last three types and reciprocity.}
+Thus $E,F,G$ occur alone, with $t<\min(\delta,\varepsilon)$. Put
+$u=(\varepsilon+t)/2$, $v=(\varepsilon-t)/2$, so $0<v<u<1/2$.
+The orders $(J,K)$ are $(u,v)H$ on $E$ and
+$(1/2-u,1/2-v)L$ on $F$. Consider
+\[
+ s=F_H/F_L,\qquad R=\frac{F_JY}{F_KX}.
+\]
+There are no exterior zeros or poles. At marks,
+$\ord R=\min(I,J)-\min(I,K)$, so its divisor lies on $G$, where
+$s=-1$ by the sum relation. The zeros and poles of $s$ lie on $E$
+and $F$ respectively. Weil reciprocity for these disjoint divisors gives
+\begin{equation}\label{rec}
+ \prod_{P\in E} R(P)^{H(P)}=\prod_{P\in F} R(P)^{L(P)}.
+\end{equation}
+Indeed the norm of $R$ along the finite map $s$ has divisor the
+pushforward of $\operatorname{div} R$, supported at $-1$ of degree
+zero, so it is constant. Its values at zero and infinity are the two
+products. To see both norm rules, over the local ring of a target point
+take the determinant of multiplication on the finite free algebra of the
+source (finite torsion-free over a discrete valuation ring). For a
+regular multiplier the valuation is the cokernel length, the sum of
+its orders over the fiber. Taking quotients gives the divisor rule.
+For a unit, reduction on each local fiber of length $e$ gives the
+residue raised to $e$ by the filtration by powers of the maximal ideal.
+
+Write $f=F_J/F_L$ and $h=F_K/F_L$. Taking $F_L$ as frame and
+differentiating with respect to $s$ in the function field, the
+determinants of $(h,s,1)$ and $(f,s,1)$ give
+\[
+ R=\frac{h''/h}{f''/f}.
+\]
+For $x=\ord_P f/\ord_P s$ at a zero or pole of $s$, the value of
+$s^2 f''/f$ is $x(x-1)$. Indeed $s\,\mathrm d/\mathrm ds$ is
+$z\,\mathrm d/\mathrm dz$ times a unit with value $1/\ord_P s$,
+so applying its square minus itself gives the stated coefficient.
+The exponent pairs for $f,h$ are $(u,v)$ on $E$ and
+$(1/2+u,1/2+v)$ on $F$. Thus the constant values there satisfy
+\[
+ 0<R_E=\frac{v(1-v)}{u(1-u)}<1
+   <R_F=\frac{1/4-v^2}{1/4-u^2}.
+\]
+These are comparisons of rational numbers. The two exponent sums in
+\eqref{rec} are both $d$, contradicting $R_E^d=R_F^d$ in characteristic
+zero.
+\end{proof}
+
+\section{One contact estimate for four determinants}
+
+\begin{proof}[Proof of Theorem~\ref{joint}]
+Order $T$ as $1,2,3$, put $r_j=F_j/F_a$, and form
+\[
+ B=\frac{W(r_1,r_2,r_3)}{r_1r_2r_3},\qquad
+ Q=\frac{W(1,r_1,r_2,r_3)}{r_1r_2r_3},\qquad
+ M=B A_1 A_2 A_3 .
+\]
+Simultaneous scaling of all columns cancels after division. Thus
+$B$ is a section of $\omega^3$ and $Q,M$ of $\omega^6$.
+By the determinant orders above, $Q$ has zero divisor that of $F_b$,
+and $\ord_P B=\min(m_a,m_b)$ at marks.
+
+We first show that $Q-M$ is nonzero. At a zero of $F_b$ write
+$w=\ord_P M$. If $m_a>0$, then $w=\min(m_a,m_b)$.
+If $m_a=0$ exactly one $A_j$ vanishes there, so $w=\ell(P)$.
+In either case $w\le m_b$. Only equality could allow cancellation.
+There are two such possibilities.
+
+\begin{itemize}
+\item If $m_a>m_b$, the orders on $T$ are $0,0,c$ in some order.
+Use the original section columns for both determinants. In each
+numerator replace one of the two units in $T$ by $-F_a-F_b$ by
+adding the other two columns of $T$. Its leading term is that of
+$-F_b$. The quotient $Q/B$ therefore has leading value
+$(-m_a)(m_b-m_a)(c-m_a)$ by adjoining the first column to the
+Vandermonde. The product of residues of the $A_j$ is
+$(-m_a)^2(c-m_a)$. Hence $(M/Q)(P)=m_a/(m_a-m_b)>1$.
+
+\item If $m_a=0$ and $m_b=\ell(P)=m$, order $T$ with its unit
+first and other orders $u,v>m$. Write $F_b/F_a=\lambda z^m+\cdots$.
+Then $r_1=-1-\lambda z^m+\cdots$, so $A_1$ begins with
+$m\lambda z^m$ in the logarithmic frame. In the numerator of $Q$
+replace $r_1$ by $-F_b/F_a$ using the other columns. After division,
+$Q$ begins with $\lambda z^m$ times the Vandermonde on $(0,m,u,v)$,
+whereas $B$ starts with the Vandermonde on $(0,u,v)$.
+Thus $(M/Q)(P)=uv/((u-m)(v-m))>1$.
+\end{itemize}
+
+Again the inequalities are rational. Hence $Q-M$ has order exactly
+$w$ at every zero of $F_b$, and such a zero exists since $d>0$.
+
+To compute contact, let $D$ be a local logarithmic derivation as above
+and $a_j=Dr_j/r_j$. The divided jet entries
+$c_{ij}=D^i r_j/r_j$ obey $c_{0j}=1$ and
+$c_{i+1,j}=D c_{ij}+a_jc_{ij}$.
+If $\gamma_b$ were constant, rescaling $D$ over the function field
+to set $a_1=1$ would make all $a_j$ constant. The entries would be
+$a_j^i$, giving $Q=M$ by expansion along the first column.
+Thus $\gamma_b$ is nonconstant.
+
+At a mark with $m_b=0$ the same rescaling is by a unit. Modulo
+$z^{e_b(P)}$ all $a_j$ are now constant and $D$ preserves the ideal.
+The recursion therefore gives $c_{ij}\equiv a_j^i$ modulo this power.
+The Vandermonde on $(0,a_1,a_2,a_3)$ factors as the one on
+$(a_1,a_2,a_3)$ times $a_1a_2a_3$, so $Q-M$ vanishes to order
+at least $e_b(P)$. Summing these orders and the $w$ above proves
+the result since $\deg\omega^6=6\chi$.
+\end{proof}
+
+\paragraph{A numerical distinction.}
+For a formal order array take $g=1$ and for each cyclic permutation
+$(j,k,l)$ of $(2,3,4)$ use the following rows with multiplicities.
+The second table sums the contributions, with $j,k$ distinct in
+$\{2,3,4\}$ and $N$ the number of marks with the indicated unit pair.
+\[
+\begin{array}{c|rrrrr}
+ \text{copies}&0&1&j&k&l\\ \hline
+ 5&0&5&0&10&17\\
+ 1&0&5&0&4&23\\
+ 6&0&5&0&17&10\\
+ 5&15&12&3&0&0\\
+ 3&15&0&0&2&5
+\end{array}
+\qquad
+\begin{array}{c|rrr}
+ \text{pair}&p&h&N\\ \hline
+ 01&180&0&0\\
+ 0j&36&59&12\\
+ 1j&134&6&3\\
+ jk&120&15&5
+\end{array}
+\]
+There are $60$ rows and each column sums to $360$. The separate
+bounds \eqref{bounds} hold. Even the triangle inequality of
+\cite[Theorem~2(1)]{tree} holds numerically. Its three $h$ terms
+total at most $59+59+15$, and the largest multiplicity of a repeated
+local ratio is at most the sum of the corresponding $N$'s, at most
+$36$, giving less than $3\chi=180$. Yet for $(a,b)=(0,1)$ the
+unit-count version of Theorem~\ref{joint} gives a left side of
+$180+3\cdot59+9=366>360$. Reversing the pair gives
+$180+3\cdot6+36=234$. This is a test on integers alone.
+
+The arguments require neither birationality nor rationality of the
+marks. They leave open general strictness, including the full
+rank-three question. In particular Theorem~\ref{rel} does not treat
+a full three-against-two relation whose largest coefficients lie
+exclusively on the pair, or a singleton opposed to three or four labels.
+
+\begin{thebibliography}{9}
+\bibitem{goel} Dave Goel,
+\href{https://hexagonmath.org/pdf/2612.02917v2}{\emph{Spanning Curves
+Break the Wronskian Barrier That Traps Universal Logarithmic Jets}},
+Hexagon 2612.02917v2.
+\bibitem{tree} Dave Goel,
+\href{https://hexagonmath.org/pdf/2612.02920v2}{\emph{Berkovich Trees
+Rule Out the Extremal Wronskian Models That Survive Every Local Test}},
+Hexagon 2612.02920v2.
+\bibitem{split} Sigurd H{\o}ystad,
+\href{https://github.com/saasom/five-term-symmetry/tree/c5c98c27860f529d377f745b9f189c36342de81f}{\emph{Symmetry
+in five-term identities}}, revision \texttt{c5c98c2},
+\texttt{Ramification.lean}, lines 99--131, and
+\texttt{Split.lean}, lines 126--144.
+\end{thebibliography}
+\end{document}

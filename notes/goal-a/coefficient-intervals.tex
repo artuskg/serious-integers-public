@@ -1,0 +1,1040 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\hc}{h_{\mathrm c}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\disc}{\operatorname{disc}}
+\title{Field discriminants and short intervals of coefficients}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Assuming three explicit number-field \(abc\) inequalities, we obtain
+coefficient \(3/2\) on the sum of the radical and logarithmic root
+discriminant for a fixed number of coefficient intervals of slowly
+growing width. The outer rational scalars are unrestricted.
+We compare two derivative resultants and turn order-one contacts at
+possibly singular fibres into lower bounds for the field different.
+A separate two-conjugate argument for a family of units uses only
+the two single-variable inequalities.
+\end{abstract}
+
+\section{Statements and inputs}
+
+Use natural logarithms and absolute logarithmic Weil height \(h\).
+Write \(\hc\) for the projective height of the coefficient vector,
+using the local maximum norm. For \(z\ne0,1\) in a number field \(D\)
+of degree \(l\) put
+\[
+ R_D(z)=\frac1l\sum_{\mathfrak p}\log N\mathfrak p,\qquad
+ \delta_D=\frac{\log|\disc D|}{l}.
+\]
+The sum is over finite primes where \(z\) or \(1-z\) is a nonunit.
+Throughout, \(x\ne0,1\) is algebraic,
+\(K=\Q(x)\), \(d=[K:\Q]\), \(\ell=1+\log d\), and
+\(T_0=R_K(x)+\delta_K\).
+
+We use the following hypotheses from the work of Alp\"oge et al.,
+in Sernau's formulation \cite{abc}. Set
+\[
+ B_j=2^{18j+40},\quad C_j=2^{2^{12j+89}},\quad E_j=2^{6j+31},
+ \qquad F_0(l)=2^{2^{9((l+3)!)^{160}}}.
+\]
+For \(z,D,l\) as above assume, for integers \(j\ge0\),
+\begin{align}
+ h(z)&\le (1+1/(j+1))R_D(z)+B_j\delta_D+C_j(1+\log l)^{E_j},
+ \tag{U}\label{uni}\\
+ h(z)&\le \tfrac32(R_D(z)+\delta_D)+F_0(l).
+ \tag{F}\label{fix}
+\end{align}
+For a zero sum of \(n+1\) nonzero elements of \(D\), \(n\ge1\),
+with no nonempty proper zero subsum, let \(R_\Delta\) count primes
+where the orders are not all equal, with the same weights as \(R_D\).
+For integers \(g\ge(n+5)^{n+5}\), \(\kappa\ge2^{2^{160}g^{19}}\),
+assume the projective height of the summands satisfies
+\begin{equation}
+ (1-1/g)h_{\rm proj}\le
+ \left(\tbinom n2+1/g\right)R_\Delta+
+ g2^\kappa\big((1+\log l)^\kappa+\delta_D\big).
+ \tag{M}\label{many}
+\end{equation}
+
+\begin{theorem}[Coefficient intervals]\label{interval}
+Assume \eqref{uni}, \eqref{fix} and \eqref{many}. For each fixed integer
+\(k\ge2\), take the explicit \(\theta_k>0,C_*,E_*\) in
+Section~\ref{scales}. Suppose a nonzero rational polynomial vanishing
+at \(x\) is a sum of at most \(k\) terms \(c_iX^{n_i}P_i(X)\), where
+\(c_i\in\Q\), \(0\ne P_i\in\Q[X]\), \(n_i\) are nonnegative integers,
+and some integer \(1\le W\le\max(1,\min(d,h(x)))^{\theta_k}\) satisfies
+\[
+ \deg P_i\le W,\qquad n_i+\deg P_i\le d+W,\qquad
+ \hc(P_i)\le W(1+h(x)).
+\]
+Then
+\[
+ h(x)\le\tfrac32 T_0+C_*\ell^{E_*}.
+\]
+There is no bound on the \(c_i\). In particular \(W=1\) suffices for
+any minimal polynomial with at most \(k\) nonzero coefficients.
+One may replace \(K\) in \(T_0\) by any ambient number field, or test a
+permutation of the three marks \(0,1,\infty\) and add \(1\) to \(C_*\).
+\end{theorem}
+
+This and the next theorem give full proofs of the results announced
+in \cite{below}, Theorems B and A, respectively. The fixed-degree
+estimate \eqref{fix} already has coefficient \(3/2\), with a cost
+depending on \(d\) through a factorial. The all-degree alternatives in
+\cite{abc} give either \eqref{uni} or a common coefficient
+\(2+\varepsilon\). Our deduction with a polynomial in \(\log d\)
+uses the restrictions on the relation. It gives no uniform saving
+below two for arbitrary algebraic numbers or for growing \(k\).
+
+The reason for counting ramification directly is the index in
+\(\disc\mathbb Z[y]=[\mathcal O_{\Q(y)}:\mathbb Z[y]]^2\disc\Q(y)\)
+for integral \(y\). Ramification estimates such as the inertia
+permutation bound in \cite{inertia} concern the field itself.
+Here the extra information comes from the local distances to a
+contact, whose total order we control even at a singular point.
+
+\paragraph{Field and height conventions.}
+At a prime of relative ramification index \(e_0\), a marked root
+contributes \(1/e_0\) per local embedding to the extended radical
+in units of the base prime's normalized weight. The relative different
+contributes at least \(1-1/e_0\), by the different exponent bound
+\(e_0-1\). Indeed the unramified part has trivial different and the
+derivative of an Eisenstein equation for a uniformizer has order at
+least \(e_0-1\). This proves monotonicity of \(R+\delta\) in extensions.
+A mark permutation preserves \(R\) and changes \(h\) by at most
+\(\log 2\), by the six linear fractional formulas.
+
+Relative differents divide the extended old different under base
+change, on each field factor. Locally the integer ring is generated by
+a lift of a separable residue generator plus a uniformizer. Hensel
+iteration in the complete local order recovers the lift as a root
+of its unramified polynomial, hence also the uniformizer. After base
+change the new monic minimal polynomial divides the old one integrally,
+so its derivative at the generator divides the old derivative.
+The field different divides this new derivative by trace duality
+(the divided-difference argument below also proves this).
+Thus a compositum of \(a\) conjugate copies of \(K\) has degree
+at most \(d^a\) and log root discriminant at most \(a\delta_K\)
+by the tower formula. The union of the corresponding sets of marked
+primes has normalized weight at most \(aR_K(x)\), since extension
+can only decrease the radical.
+
+For a polynomial \(A\ne0\) let \(\Sigma(A)\) be the sum of heights
+of its roots with multiplicities. This equals the global sum of
+logarithmic Gauss norms at finite places and logarithmic Mahler
+measures at infinity, by factorization, Jensen's formula and the
+product formula for the leading coefficient. In particular
+\(\Sigma(A)\le\hc(A)+\log(\#\mathrm{terms})\).
+
+\section{A family with two free parameters}
+
+\begin{theorem}\label{pair}
+Assume \eqref{uni} and \eqref{fix}. Let \(n=3^a\), \(a\ge2\) integral,
+\(d=2n\), \(t>d\) even, and \(t\le v\le 2t\) integral. For any root
+\(x\) of
+\[
+ f=X^d-X^n+1+tX(X-1)(X^{d-3}+1)+tvX^2(X-1)
+\]
+we have \([K:\Q]=d\), \(R_K(x)=0\), and, with
+\((B,C,E)=(B_3,C_3,E_3)\),
+\[
+ 2\log t\le\tfrac32\log|\disc K|+
+ d\big(F_0(40B)+150+20C\,2^E\big)\ell^E .
+\]
+In particular \(h(x)\le\tfrac32\delta_K+
+\big(F_0(40B)+152+20C\,2^E\big)\ell^E\).
+If \(d\ge40B\) and \(\log t\ge2d\), then
+\(2\log t\le 40B\delta_K+140+20C(2\ell)^E\).
+\end{theorem}
+
+\begin{proof}
+Modulo \(2\) this is the cyclotomic polynomial of order \(3^{a+1}\),
+irreducible since \(2\) has order \(2\cdot3^a\) there. Indeed cubing
+raises the \(3\)-adic order of \(4^{3^i}-1\) by one at each step.
+Monicity and \(f(0)=f(1)=1\) give both units. Write \(H=\log t\),
+\(m=d-4\). The coefficient \(tv\) of \(X^3\) is at most \(2^d\)
+times the Mahler measure. The coefficient one-norm is at most
+\(3+4t+2tv\le5t^2\). Hence
+\[
+ 2H-d\log2\le d h(x)\le2H+\log5.
+\]
+
+Suppose \(H\ge2d\). In the annulus with radii
+\(r_-=(v/2)^{1/m}\), \(r_+=(2v)^{1/m}\), we have \(r=|X|\ge2\) and
+\[
+ \left|\frac{f(X)}{tX^2(X-1)}-X^m-v\right|
+ \le r^{-1}+4r^{m+1}/t\le17r_+<v/4.
+\]
+The last inequality follows from \(m\ge14,\ v\ge\exp(36)\).
+On either boundary \(|X^m+v|\ge v/2\). Rouch\'e's theorem after
+clearing the denominator gives \(3\) roots inside the inner circle
+and \(m+3=d-1\) inside the outer one. Exactly one root lies outside.
+If two roots had equal \(m\)-th powers, transitivity would send one
+to that outer root and the other outside too.
+
+For distinct roots \(x_i,x_j\) put \(z=(x_i/x_j)^m\ne1\) and
+\(D=\Q(x_i,x_j)\). Each marginal is uniform, so at least \(1-8/d\)
+of the embeddings put both roots in the annulus. There
+\(|1-z|\le68r_+/v\le136v^{-1+1/m}\).
+Since \(z\) is a unit, the normalized log norm of \(1-z\)
+bounds \(R_D(z)\). Using
+\(\log|1-z|\le\log^+|z|+\log2\) elsewhere gives
+\[
+ R_D(z)\le h(z)+6-(1-8/d)(1-1/m)H,\qquad
+ h(z)\le2m h(x)\le4H+4 .
+\]
+For \(d\ge96\) the factor of \(H\) is at least \(9/10\).
+Divide \eqref{uni} at \(j=3\) by \(5/4\) to get
+\[
+ \tfrac9{10}H\le h(z)/5+6+2B\delta_K+C(2\ell)^E .
+\]
+This gives the stronger bound, and \(40B\delta_K\le\log|\disc K|\)
+when \(d\ge40B\). For \(H<2d\) the stated error suffices.
+For \(d<40B\) use \eqref{fix} with the lower height estimate.
+\end{proof}
+
+\section{The two derivative resultants}\label{res}
+
+The rest of the paper proves Theorem~\ref{interval}. To separate two
+exponent scales we will write a polynomial as \(G(U,U^m)\).
+Suppose over a number field \(M\) that
+\[
+ G=\sum_{i=1}^s c_i U^{b_i}V^{a_i},\quad
+ r=\deg_U G<m,\quad L=\deg_VG\ge1,\quad G(U,0)\ne0,
+\]
+with distinct terms, \(c_i\ne0\), \(m\) a positive integer and \(G\)
+squarefree in \(V\) over \(\overline{\Q}(U)\).
+Set \(D=U\partial_U\) in this section and use degree \(L\) in both
+slots of the resultants
+\[
+ P=\Res_V(G,DG+mVG_V),\qquad Q=\Res_V(G,VG_V).
+\]
+At \(u\ne0\) remove the largest common power \((U-u)^{a_u}\) from
+the coefficients of \(G\) in \(V\), writing \(G=(U-u)^{a_u}G_u\).
+For each distinct nonzero root \(v\) of \(G_u(u,V)\) put
+\[
+ \gamma=\frac v{u^m},\qquad
+ l_{uv}=\ord_{V=v}G_u(u,V),\qquad
+ e_{uv}=\ord_{Y=0}G_u(u+Y,\gamma(u+Y)^m).
+\]
+\begin{proposition}\label{comp}
+Both resultants are nonzero. For any integer \(D_0\ge\deg G(U,U^m)\),
+put \(J_0=10^6(s+L+1)^6(1+\log D_0)\). Then
+\[
+ \hc(Q)\le\hc(P)+J_0,\qquad
+ \Sigma(Q)\le\Sigma(P)+2J_0.
+\]
+For \(u\ne0\), writing \(\nu_u\) for order at \(u\), we have
+\begin{equation}\label{orders}
+ \nu_u(P)-\nu_u(Q)=\sum_v e_{uv}-L .
+\end{equation}
+\end{proposition}
+\begin{proof}
+Put \(n_i=b_i+ma_i\). They are distinct in \([0,D_0]\), and
+\(mL\le\max n_i\le mL+r\). Thus \(s\le D_0+1\).
+A polynomial with \(s\) terms has multiplicity at most \(s-1\)
+at a nonzero root, by the Vandermonde matrix of its exponents
+using successive Euler derivatives. In particular
+\(a_u+e_{uv}\le s-1\) and \(l_{uv}\le s-1\).
+
+For a root \(z\) of \(G(U,V)\) in \(V\), put \(w_z=Dz/z-m\).
+Squarefreeness and \(G(U,0)\ne0\) give \(Q\ne0\). Implicit
+differentiation and the resultant formula give
+\[
+ P/Q=\prod_z(-w_z),\qquad \deg P,\deg Q\le b=2rL\le2D_0.
+\]
+A zero \(w_z\) identically would give \(z=cU^m\), impossible by
+distinctness of the \(n_i\). Indeed differentiating the monic minimal
+polynomial of a constant of the derivation shows its coefficients
+are constant as well.
+
+Expand the roots at \(u\) in fractional powers of \(Y=U-u\).
+This is possible since over algebraically closed constants of
+characteristic zero a finite extension of the Laurent series field is
+totally tamely ramified, and extracting a root of a unit adjusts a
+uniformizer to a root of \(Y\). If \(z/U^m\) tends to \(0\) or infinity,
+\(w_z\) has order \(-1\). At a nonzero finite limit \(\gamma\)
+its order is \(\ord_Y(z/U^m-\gamma)-1\). The positive orders
+\(\ord_Y(z/U^m-\gamma)\) at that limit sum to \(e_{uv}\).
+Indeed homogenize \(G_u\) in \(V\), factor into primitive linear forms
+over the extension, and substitute \(V=\gamma U^m\) in the affine
+chart. The scalar has order zero by Gauss's lemma, and precisely
+the factors reducing to the prescribed root contribute. Summing
+proves \eqref{orders} even at a singular fibre.
+
+\paragraph{Finite places.}
+Use an extension of the Gauss norm to the splitting field. The
+operator norm of \(D\) there is at most \(C_0=|L!|^{-2}\).
+To prove this, first adjoin the \(L!\)-th roots of unity to the local
+constant field and complete the rational function field for its
+Gauss norm. On this field \(D\) has norm at most one by the quotient
+rule and continuity. In the Galois splitting extension, of degree
+dividing \(L!\), lift a simple generator of the maximal separable
+residue subextension by a monic lift of its minimal polynomial.
+This gives an unramified intermediate field with an orthonormal power
+basis by reduction. Implicit differentiation, with unit denominator,
+keeps the operator norm at most one there.
+
+The remaining group acts trivially on the purely inseparable residue
+extension. For a uniformizer \(\pi\) the character
+\(\sigma\mapsto\overline{\sigma(\pi)/\pi}\) has cyclic image and its
+kernel acts trivially on the valuation graded pieces. This kernel
+is a \(p\)-group in residue characteristic \(p\). Otherwise take
+\(\sigma\) of prime order \(l\ne p\) in it and a nonzero
+\(\sigma y-y\). The sum of its \(l\) translates is zero, contrary
+to the first graded piece being multiplied by \(l\).
+Hence this group is solvable and one can ascend by prime cyclic steps.
+In a step of degree \(l\) take an eigenvector \(\theta\) of a generator
+for a primitive character, possible by diagonalization. Then
+\(\theta^l\) is in the lower field. If the preceding bound is \(C'\),
+then \(|D\theta/\theta|\le C'/|l|\). Character projection bounds
+each summand of \(\sum_{i<l}a_i\theta^i\) by the norm of the sum
+divided by \(|l|\). Differentiation thus costs at most \(C'/|l|^2\).
+Multiplication proves the bound including wild primes.
+
+Let \(M_i=c_iU^{b_i}z^{a_i}\), so \(DM_i=(n_i+a_iw_z)M_i\).
+For \(1\le j<s\),
+\[
+ |D^jM_i-n_i^j M_i|\le |w_z|C_0^{j-1}|M_i|
+\]
+by differentiating the previous error and adding \(n_i^{j-1}a_iw_zM_i\).
+Since \(\sum_i D^jM_i=0\), the Vandermonde matrix \((n_i^j)_{j,i}\)
+for \(0\le j<s\) sends \((M_i)_i\) to a vector of norm at most
+\(|w_z|C_0^s\max_i|M_i|\). Its integral adjugate gives
+\(|w_z|\ge|\Delta|C_0^{-s}\) for
+\(\Delta=\prod_{i<j}(n_j-n_i)\ne0\). The sum over finite places
+of \(\log(\|Q\|/\|P\|)\), with absolute weights, is therefore at most
+\begin{equation}\label{fin}
+ L\big(\log|\Delta|+2s\log(L!)\big).
+\end{equation}
+
+\paragraph{Complex places.}
+Set \(B=b+1\). Consider a disk of centre \(u_0\) and radius
+\(0<\rho\le1/4\) avoiding \(0\) and all zeros of \(PQ\), with
+\(|U|\le2\) there. Since \(Q\) is up to sign the leading and constant
+coefficients times the discriminant in \(V\), the \(L\) roots and
+\(w_z\) are holomorphic and nonzero on the disk. A nonconstant \(w_z\)
+takes any generic value \(\lambda\) at most \(b\) times. The equation
+is detected by \(P\) with \(m\) replaced by \(m+\lambda\), of degree
+at most \(b\) and identically zero for only finitely many \(\lambda\),
+by the product formula for \(P/Q\).
+
+On the half disk one has \(|w_z'/w_z|\le 2^{11}(B+1)/\rho\).
+Here is a proof. For \(g\) holomorphic on \(|u|<R\) with \(g'(0)\ne0\)
+the image contains a disk of radius \(R|g'(0)|/32\).
+Maximize \((R/2-|u|)|g'(u)|\) at \(a\), and put \(v=R/2-|a|\).
+Within \(v/2\) of \(a\), \(|g'|\le2|g'(a)|\). Cauchy's coefficient
+bounds on \(g'\), integrated to radius \(v/8\), give an error from
+the linear part at most \(|g'(a)|v/24\), since
+\(2\sum_{j\ge1}4^{-j}/(j+1)\le1/3\). Rouch\'e gives the disk
+of radius \(|g'(a)|v/16\). Apply this to \(\log w_z\) on disks of
+radius \(\rho/2\). An image disk of radius \(>2\pi(B+1)\) would
+contain more than \(B\) logarithms of some generic value.
+
+Put \(\tau=\rho/(10^5(B+1))\) and \(T=100(s+1)(D_0+1)^2/\tau\).
+Within \(\tau\) of \(u_0\), \(|w_z|\le2|w_z(u_0)|\). When
+\(|w_z(u_0)|<1\), set \(E_{ij}=D^jM_i/M_i-n_i^j\). Then
+\[
+ E_{i0}=0,\qquad E_{i,j+1}=DE_{ij}+(n_i+a_iw_z)E_{ij}+n_i^j a_iw_z .
+\]
+On nested radii \(\tau(1-j/(2s))\), Cauchy's estimate costs at most
+\(4s/\tau\) for \(D\). Induction gives
+\(|E_{ij}|\le|w_z(u_0)|T^j\) on the \(j\)-th disk for \(j<s\).
+At \(u_0\) the same Vandermonde argument, with adjugate row sums
+at most \(s!(D_0+1)^{s^2}\) and \(|\Delta|\ge1\), gives in all cases
+\[
+ |w_z(u_0)|\ge \big(s\,s!(D_0+1)^{s^2}T^s\big)^{-1}.
+\]
+
+For coefficient norms choose \(|u_*|=1\) with
+\(|Q(u_*)|\ge\|Q\|\) by Fourier integration. On the disk of radius
+\(r_0=1/(20B^2)\) about \(u_*\), summing the derivatives of the
+monomials gives \(|Q'|\le 2B^2\|Q\|\), so \(|Q|\ge\|Q\|/2\).
+Take \(\rho=r_0/(10B)\) and choose \(u_0\) within \(r_0/2\) of
+\(u_*\) with its \(\rho\)-disk avoiding the zeros of \(P\), possible
+since the excluded area is at most \(b\pi\rho^2\). Now
+\(|P(u_0)|\le3B\|P\|\). The local log loss is at most
+\[
+ \log(6B)+L\log\big(s\,s!(D_0+1)^{s^2}T^s\big).
+\]
+For Mahler measures use the pointwise bound for \(\log|Q/P|\)
+on the unit circle away from the zeros of \(PQ\). Take \(\rho\)
+to be the smaller of \(1/4\) and half the distance to the nearest
+such zero, with \(\rho=1/4\) if \(PQ\) is constant. The mean of
+\(\log(1/\rho)\) is at most \(10(1+\log D_0)\). Indeed for
+\(y>\log4\) the fraction with \(\rho<e^{-y}\) is at most
+\(\min(1,16Be^{-y})\) by covering arcs about at most \(2b\) points.
+Integrate this tail. In either application \(\log T\), pointwise
+for coefficients and in mean for Mahler measures, costs at most
+\(100(1+\log D_0)\). Adding \eqref{fin}, using
+\(|\Delta|\le D_0^{s(s-1)/2}\), \(B\le 2D_0+1\),
+\(s\le D_0+1\), \(L\le D_0\), gives the asserted bounds.
+\end{proof}
+
+\section{A relative polynomial and its test values}\label{relative}
+
+Retain the hypotheses of Section~\ref{res}. Let \(F\subseteq K\),
+\(q=[K:F]\), \(M\supseteq F\), \([M:\Q]\le d^a\) with \(a\ge1\).
+For the entire monic minimal polynomial \(f\) of \(x\) over \(F\),
+assume
+\begin{equation}\label{present}
+ G(U,U^m)=cU^j f(U/t)I(U),\qquad q\le\deg G(U,U^m)\le2q .
+\end{equation}
+Here \(c,t\in M^\times\), \(j\ge0\) is integral,
+\(I\in M[U]\), \(I(0)\ne0\), \(\nu=\deg I\).
+The field \(M\) can meet \(K\) arbitrarily, and \(I\) may have repeated
+factors or share roots with \(f(U/t)\). Write
+\[
+ \begin{aligned}
+ H&=\hc(G),& B&=B_{15},\quad C=C_{15},\quad E=E_{15},\\
+ Z&=(s+1)^2L(r+1)(H+\ell+\delta_M+h(t)),&
+ J&=2\cdot10^6(s+L+1)^6\ell .
+ \end{aligned}
+\]
+\begin{theorem}\label{relativebound}
+Under \eqref{uni}, the presentation \eqref{present} gives
+\begin{equation}\label{mainrel}
+ \begin{aligned}
+ \tfrac{15}{17}q h(x)\le{}&qT_0+10^7 BZ+20\nu(H+\ell+h(t))\\
+ &{}+2mJ+100 Cq\big((a+8)\ell\big)^E .
+ \end{aligned}
+\end{equation}
+\end{theorem}
+
+We first prove two unconditional estimates. The linear dependence
+of \(Z\) on \(L(r+1)\) will allow the choice of \(m\) in the final
+argument. Normalize one coefficient of \(G\) to \(1\), put
+\(B_0=H+\ell\), \(b=2rL\le4q\), and define two lists of pairs
+\((u,v)\) as in Section~\ref{res} with positive weights \(w\).
+\begin{enumerate}
+\item Take \(u=t\) with every nonzero \(v\) as there, weighted by
+\(w=e_{tv}\).
+\item For \(u\ne0,t\) with \(p_u=\nu_u(P)-\nu_u(Q)>0\) use the pairs
+with \(e_{uv}>l_{uv}\) and weights
+\[
+ w=p_u\frac{e_{uv}-l_{uv}}{\sum_{v'}(e_{uv'}-l_{uv'})_+}.
+\]
+\end{enumerate}
+By \eqref{orders} and \(\sum_v l_{uv}\le L\), each second weight
+is at most \(e_{uv}-l_{uv}\), and they sum to \(p_u\) over \(u\)'s
+fibre. The two lists have mass at most \(Ls\) and \(b\) respectively.
+The combined mass \(n_0\le L+2b\le10q\), by \eqref{orders} at \(t\).
+Use \(\sum_1,\sum_2\) for sums on the lists and an unadorned sum over
+both. They include every conjugate over \(M\).
+
+\begin{lemma}\label{testing}
+The weighted sum \(\mathcal S=\sum w h(\gamma)\) satisfies
+\(\mathcal S\ge qh(x)-2mJ-100Z\).
+\end{lemma}
+\begin{proof}
+Distinct exponents preserve the coefficients on substituting \(V=U^m\).
+Each conjugate \(x_i\) over \(F\) satisfies
+\(h(t x_i)\ge|h(t)-h(x)|\). Mahler measure gives
+\begin{equation}\label{heights}
+ q|h(t)-h(x)|+\Sigma(I)\le H+\log s,\qquad
+ \sum_2 w h(u)\le\Sigma(P)\le30L B_0 .
+\end{equation}
+For the last bound expand the Sylvester determinant. At infinity
+there are at most \((2L)!\) products of \(2L\) entries with coefficient
+one-norm at most \(s(2d+1)\|G\|\) each. At finite places take
+Gauss norms without multipliers. This gives coefficient height at
+most \(24LB_0\), and the root sum adds at most \(\log(b+1)\).
+
+The other projection satisfies
+\begin{equation}\label{projection}
+ \sum_1 w h(v)\le s\big(H+r h(t)+(2s+4)\ell\big),\qquad
+ \sum_2 w h(v)\le30sr B_0 .
+\end{equation}
+For the first bound \(G_t(t,V)=[Y^{a_t}]G(t+Y,V)\).
+Use the binomial multipliers at order \(a_t\le s-1\), the coefficient
+one-norm bound for Mahler measure, and \(w\le s\).
+
+For the second bound \(r=0\) gives an empty list. Otherwise take a
+nonzero minor of generic rank of the Sylvester matrix in \(U\)
+of \(G\) and \(UG_U+mVG_V\), with both slots of degree \(r\).
+Over \(\overline{\Q}(V)\) only vertical factors can be common,
+since \(P\ne0\). At a vertical root \(u\ne0\) the generic common
+multiplicity is \(a_u-1\), and at zero the full vertical multiplicity
+persists. There is no generic common root at infinity. Specializing
+to a second-list \(v\) increases the common multiplicity at each
+corresponding \(u\) by at least one. If \(a_u=0\), both polynomials
+vanish by \(e_{uv}\ge2\). Otherwise the coefficient of
+\((U-u)^{a_u-1}\) in the derivative vanishes by \(G_u(u,v)=0\).
+The other common factors persist.
+
+The homogeneous Sylvester corank is the degree of the common divisor,
+as follows by dividing out the gcd in a relation of the two forms
+with multipliers of degree \(r-1\). The two specialized forms cannot
+both be zero, since \(v\ne0\) would then be a repeated root of
+\(G\) over \(\overline{\Q}(U)\).
+Thus the minor vanishes to order at least the number of such distinct
+\(u\)'s, by multilinearity after constant row operations. Its degree
+is at most \(2rL\), and the preceding determinant estimate with
+\(2r\) slots gives height at most \(24rB_0\). Use \(w\le s\) to
+obtain \eqref{projection}. Taking a minor allows the full resultant
+in \(U\) to vanish identically.
+
+By \eqref{orders}, omitting negative differences away from \(t\),
+and Proposition~\ref{comp} at \(D_0=2d\),
+\[
+ \sum w h(u)\ge Lh(t)+\Sigma(P)-\Sigma(Q)\ge Lh(t)-2J .
+\]
+Hence \(\mathcal S\ge mL h(t)-2mJ-\sum w h(v)\).
+Since \(q-mL\le r\),
+\(mLh(t)\ge qh(x)-H-\log s-rh(t)\) by \eqref{heights}.
+Now apply \eqref{projection}.
+\end{proof}
+
+\section{Singular contacts and the field different}\label{contact}
+
+Test \(\gamma=v/u^m\) in \(D_{uv}=M(u,v)\). Write \(l=l_{uv}\),
+\(e=e_{uv}\) locally, and set
+\[
+ A_l=[Z^l]G_u(u,v+Z),\qquad
+ B_e'=[Y^e]G_u(u+Y,v(1+Y/u)^m).
+\]
+Retain only primes with \(G\) integral and \(t,u,v,A_l,B_e'\) units.
+For the second list impose further exclusions as follows. Write
+\[
+ C_{ij}(U,V)=[Y^i Z^j]G(U(1+Y),V(1+Y)^m(1+Z)),\qquad E'=a_u+e .
+\]
+At \((u,v)\) the first nonzero \(C_{i0}\) occurs at \(i=E'\)
+and equals \(u^{E'}B_e'\). Also \(C_{a_u,l}(u,v)=u^{a_u}v^lA_l\).
+Choose a maximizing pair \((i,j)\) of least \(j\) in
+\[
+ \lambda=\max_{\substack{i<E',\ j>0\\ C_{ij}(u,v)\ne0}}
+                   \frac{E'-i}{j}\ \ge\ e/l>1 .
+\]
+Require \(u-t,E'j,C_{ij}(u,v)\) to be units as well.
+
+Omit \(\gamma=1\) from all prime counts. Write \(R_i\) for the sum
+of \(wR_{D_{uv}}(\gamma)\) over list \(i\). With the same weights
+and normalization let \(A_1^*,A_2^+\) count retained primes where
+\(1-\gamma\) has positive order on lists one and two respectively.
+Let \(A_2^*\) count only retained primes of order exactly one on
+list two. Orders here are discrete in \(D_{uv}\).
+
+\begin{proposition}\label{local}
+Over each retained first-list contact the mark and relative different
+contribute at least \(e\) in total over the corresponding local roots.
+Over each retained order-one second-list contact the different alone
+contributes at least \(e-l\). Globally,
+\begin{align}
+ A_1^*+A_2^*&\le qT_0+20\nu(H+\ell+h(t)),\label{payment}\\
+ R_1-A_1^*+R_2-A_2^+&\le10^5Z,\qquad
+ \sum w\delta_{D_{uv}}\le10^5Z.\label{excluded}
+\end{align}
+\end{proposition}
+\begin{proof}
+\textbf{Separation.}
+In the second list \(1\le j<E'\le s-1\). The polynomials
+\(C_{E'-1,0},C_{i,j-1}\) both vanish at the pair. In directions
+\(U\partial_U+mV\partial_V,V\partial_V\), their Jacobian matrix
+is triangular with diagonal \(E'C_{E',0},j C_{ij}\).
+Indeed the derivative of \(C_{ij}\) in the first direction
+gives \(iC_{ij}+(i+1)C_{i+1,j}\) and in the second gives
+\(jC_{ij}+(j+1)C_{i,j+1}\), by the binomial multipliers
+\(\binom{n_h}{i}\binom{a_h}{j}\) on the \(h\)-th term.
+The zero off the diagonal follows from
+\(i+1+\lambda(j-1)<E'\). The coordinate change has determinant
+\(uv\), a unit.
+
+The defining rules recover \(E',i,j\) from the residue pair, since
+the selected nonzero coefficients survive and earlier zeros persist.
+Two retained pairs with equal residues therefore solve the same
+equations with unit Jacobian and coincide by Hensel uniqueness.
+Inertia fixes each such pair. For list one, \(u=t\) is fixed and
+\(G_t(t,V)\) is integral by monic division. Dividing by \((V-v)^l\)
+leaves the unit \(A_l\) at \(v\), so no other root reduces to \(v\).
+This again fixes the pair under inertia. In particular all retained
+centre fields are locally unramified over \(M\). At contacts the
+residue of \(v\) equals that of \(u^m\), so the residue disks in \(U\)
+are disjoint, also between lists since \(u-t\) is a unit on list two.
+
+\textbf{Counting local roots.}
+Work over a completion of \(M\), normalizing its uniformizer to have
+order one. At a retained contact,
+\(G_u(u+Y,(u+Y)^m)\) reduces to a polynomial of order exactly \(e\)
+at zero by the unit \(B_e'\). Thus \(e\) roots counted with
+multiplicities have positive distance order from \(u\), by the
+Newton polygon or primitive linear factorization. They are among
+the roots of \(f(U/t)I(U)\), since the centres are units and
+vertical division only removes roots.
+
+On list one every such root \(y\) satisfies \(y/t\equiv1\).
+It cannot equal \(t\) itself, since then \(t^m\) would be a root
+of \(G_t(t,V)\) distinct from the tested \(v\) but with the same
+reduction. The mark contributes \(1/e_0\) and the relative different
+at least \(1-1/e_0\) per embedding for ramification index \(e_0\)
+of the local root field over \(M\).
+On list two at an order-one contact, \(G_u(u,u^m)\) has order
+exactly \(l\), by \(A_l\) and \(\ord(u^m-v)=1\).
+The sum of the \(e\) positive distance orders is therefore \(l\).
+Each is at least \(1/e_0\), since adjoining the centre is unramified.
+Consequently the sum of the different contributions is at least
+\(e-l\ge w\). No smoothness of the fibre or maximality of the
+power order was used.
+
+For each orbit of pairs over \(M\), summing the normalized counts
+over the orbit cancels the factor \([D_{uv}:M]\) in the denominator.
+At a prime \(\mathfrak p\) of \(M\) the residue degrees thus count
+the embeddings of the unramified centres, each with weight
+\(\log N\mathfrak p/[M:\Q]\) before multiplication by \(w\).
+The disjoint disks ensure no repeated use of a local embedding.
+For roots from \(f\), sum over the factors of \(M\otimes_F K\)
+weighted by their degrees over \(M\), whose sum is \(q\).
+The field conventions above bound the radical by \(qR_K(x)\) and the
+relative different by \(q(\delta_K-\delta_F)\), even if the tensor
+product splits.
+
+For an extra root \(y\ne t\) the mark costs at most
+\(h(y)+h(t)+\log2\), by \(1-y/t\). A root \(y=t\) meets neither
+count. The relative log discriminant per root of degree \(a'\) over
+\(M\) is at most \(2(a'-1)h(y)+\log a'\). Indeed at each finite
+place scale its minimal polynomial to be primitive with coefficients
+\(c_{a'},\dots,c_0\). The lattice with basis \(1\) and
+\(c_{a'}y^i+\cdots+c_{a'-i+1}y\), \(1\le i<a'\), is integral.
+At a nonintegral conjugate the equation rewrites these elements
+using nonpositive powers. Triangular change of basis gives exactly
+the polynomial discriminant for this lattice. At infinity use
+Hadamard's inequality on the Vandermonde matrix with row norms
+at most \(\sqrt{a'}\max(1,|y_i|)^{a'-1}\) at the conjugates.
+By the product formula on the original discriminant, the finite
+scalings contribute \(2a'-2\) times the finite log Gauss norms.
+Together with the leading coefficient at infinity this gives
+\((2a'-2)\Sigma(\text{minimal polynomial})+a'\log a'\)
+before division by \(a'\). This proves the bound. Count each extra
+factor with multiplicity. For \(\nu>0\), its total over all extra
+roots including marks is at most
+\[
+ (1+2\nu)(H+\log s)+\nu(h(t)+\log2+\log\nu)
+ \le20\nu(H+\ell+h(t))
+\]
+by \eqref{heights}. This proves \eqref{payment}.
+
+\textbf{Cost of exclusions and centre fields.}
+Each nonzero scalar \(z\) has normalized weight of nonunits at most
+\(2h(z)\). Outside the exclusions the \(\gamma\)'s are units.
+The heights of \(A_l,u^{E'}B_e'\) and the selected \(C_{ij}(u,v)\),
+where \(E'=a_u+e\) also on list one, are at most
+\[
+ H+r h(u)+L h(v)+10(s+1)\ell .
+\]
+For \(A_l\) use the Taylor coefficient of orders \(a_u,l\) in \(G\).
+For the others use the binomial multipliers above, with indices
+at most \(s\) and \(n_h\le2d\). Nonintegrality of \(G\) costs at
+most \(H\), by normalization. All these costs, including the remaining
+unit tests, are at most \(20D(u,v)\) per pair, where
+\[
+ D(u,v)=H+\delta_M+(r+1)h(u)+Lh(v)+h(t)+30(s+1)\ell .
+\]
+By \eqref{heights}, \eqref{projection} and the two mass bounds,
+\(\sum wD(u,v)\le500Z\). Indeed the \(h(u)\) contribution is at most
+\((r+1)(Ls h(t)+30LB_0)\), the \(h(v)\) contribution is bounded
+by \(L\) times the sum in \eqref{projection}, and the remaining
+terms use \(n_0\le L(s+2r)\). This proves the radical bound.
+
+We show \(\delta_{D_{uv}}\le 2D(u,v)\). For the second list use
+the two Taylor equations above, of bidegrees at most \((r,L)\),
+with ordinary Jacobian \(J'\ne0\). At a finite place invert each
+nonintegral coordinate, clearing to the common bidegree. Scale both
+polynomials by a base scalar of modulus \(\|G\|^{-1}\), making them
+integral. The different divides the new Jacobian. In fact for the
+new pair \(z\) and column of equations \(P_0\) write
+\[
+ P_0(X)-P_0(z)=A(X,z)(X-z)
+\]
+by integral divided differences. Then \(\det A(z,z)\) is the
+Jacobian, and \(\det A(z',z)=0\) for each other local conjugate
+\(z'\). For \(y\) in the inverse different,
+\(\sum_\sigma\det A(\sigma z,z)\sigma y\) is integral by expanding
+in monomials and using the trace definition. It equals the Jacobian
+times \(y\), proving divisibility.
+
+At a common zero, inversion of \(u\) multiplies \(J'\) by
+\(-u^{2-2r}\), with the analogous factor for \(v\).
+The product formula for \(J'\) bounds the remaining finite sum of
+\(-\log|J'|\) by its archimedean sum. At infinity each equation
+has coefficient norm at most \(\exp(10(s+1)\ell)\|G\|\).
+The determinant costs the product of these bounds times
+\(2rL((r+1)(L+1))^2\max(1,|u|)^{2r}\max(1,|v|)^{2L}\).
+Summing over the disjoint sets of places gives
+\[
+ \delta_{D_{uv}}-\delta_M\le
+ 2H+2r h(u)+2L h(v)+30(s+1)\ell .
+\]
+On list one take the Taylor derivative of order \(l-1\) of
+\(G_t(t,V)\), with simple root \(v\).
+The same proof in one variable uses one coefficient norm and
+inversion exponent \(2-\deg\) of the equation. Its coefficient
+bound comes from orders \(a_t,l-1\) in \(G\), giving an increase
+at most \(H+r h(t)+Lh(v)+30(s+1)\ell\). In degree one the extension
+is trivial. Summing proves \eqref{excluded}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{relativebound}]
+Every test has \([D_{uv}:M]\le8d^2\), since \(u=t\) or \(P(u)=0\),
+and \(v\) has degree at most \(L\) over \(M(u)\).
+At \(\gamma\ne1\), \eqref{uni} gives
+\[
+ R_{D_{uv}}(\gamma)\ge
+ \tfrac{16}{17}h(\gamma)-B\delta_{D_{uv}}-C((a+8)\ell)^E .
+\]
+The omitted tests have height zero. For integral \(i\ge0\),
+\(\mathbf1_{i=1}\ge2\mathbf1_{i>0}-i\).
+The total normalized positive order of \(1-\gamma\) is at most
+\(h(\gamma)+\log2\). Thus on list two we can double the positive
+count and subtract this last bound to estimate the order-one count
+from below. The height coefficient becomes \(2(16/17)-1=15/17\).
+Using list one directly and applying \eqref{payment}--\eqref{excluded}
+gives
+\[
+ \tfrac{15}{17}\mathcal S\le qT_0+20\nu(H+\ell+h(t))
+       +10^6 B Z+2C n_0((a+8)\ell)^E .
+\]
+Here \(n_0\log2\) is absorbed using \(n_0\le L(s+2r)\).
+Apply Lemma~\ref{testing} and \(n_0\le10q\).
+\end{proof}
+
+Under \eqref{uni}, for example, if \(I=1,\ a\le10,\ s,L\le100\ell\) and
+\[
+ 10^9 B(s+1)^2L(r+1)(H+\delta_M+h(x))\le qh(x)/20 ,
+\]
+then
+\[
+ h(x)\le\tfrac54T_0+10^{40}(1+B+C32^E)\ell^E .
+\]
+Indeed for \(h(x)>0\) the hypothesis bounds \((s+1)^2L(r+1)\)
+by \(q/(20\cdot10^9 B)\). Using \eqref{heights} gives
+\(10^7 BZ\le qh(x)/20+q\ell\), while
+\(2mJ\le8\cdot10^6 q(201\ell)^6\ell\).
+Now \(15/17-1/20>4/5\).
+
+\section{Eliminating the outer scalars}\label{scales}
+
+We give the constants for Theorem~\ref{interval} and then prove it.
+Keep \(B,C,E\) from Section~\ref{relative}. Define
+\[
+ \begin{aligned}
+ g&=(k!+5)^{k!+5}, &\kappa&=2^{2^{160}g^{19}},\\
+ A&=4kg2^\kappa k^\kappa,& N&=(k!)^{2k},\\
+ T&=N^2+N(k!)^2+1,& V_0&=4T^2.
+ \end{aligned}
+\]
+For a formal variable \(W\) use the following polynomials with
+nonnegative coefficients,
+\[
+ \begin{aligned}
+ S&=k(W+1),&c_0&=10^8 k^4 N A W,\\
+ R(c)&=100k!\,c,&Y(c)&=10^{15}B(S+1)^3R(c),\\
+ L_0(c)&=Y(c)^k,&\Phi(c)&=10^9N^2V_0 c R(c)L_0(c),\\
+ c_{i+1}&=\Phi(c_i)\quad(0\le i\le T),&
+ L_{\max}&=L_0(c_{T+1}).
+ \end{aligned}
+\]
+Finally let
+\[
+ \begin{aligned}
+ D_*(W)&=10^{10}N^3(S+L_{\max}+c_{T+1}+1)^{12},&
+ \theta_k&=\frac1{4\deg_W D_*},\\
+ D_1&=D_*(1),\qquad d_0=D_1^4,& E_*&=\kappa+E+4,\\
+ C_*&=F_0(d_0)+10^5\big(D_1^4+C(k+8)^E+1\big).
+ \end{aligned}
+\]
+Write \(h=h(x)\) in numerical bounds, retaining \(h(z)\) for heights.
+By \eqref{fix} and the trivial cases of the assertion we may assume
+\begin{equation}\label{largerange}
+ d\ge d_0,\qquad h>D_1^4\ell^{\kappa+4},\qquad T_0<h .
+\end{equation}
+With the allowed \(W\) we have
+\[
+ D_*=D_*(W)\le D_1 W^{\deg_W D_*}\le\min(\sqrt d,\sqrt h),
+ \qquad D_*\ell<h/10^4 .
+\]
+In particular \(W<d\). We need a whole set of conjugates over
+a subfield on which the relation has small height after scaling.
+Bounding only ratios within that set would leave an uncontrolled
+norm over the subfield.
+
+\subsection*{A determinant comparison}
+For a minimal rational linear dependence among \(p\) nonzero
+elements \(u_1,\ldots,u_p\) of \(K\), \(2\le p\le k\), let
+\(u_{ij}\) denote evaluation at embedding \(i\) in column \(j\).
+Fix \(p-1\) independent rows of this matrix. They exist by separability,
+since extension of scalars splits \(K\) into its embeddings.
+The signed maximal minors are proportional to the unique rational
+relation, and none vanishes. Append any embedding \(i\), allowing
+repeats, and expand the zero determinant into \(p!\) signed terms.
+
+Suppose every ratio of terms within a minimal vanishing subsum has
+height at most \(P'\), for every appended row. Then the embeddings
+split into at most \(N\) classes such that for every \(j,l\)
+and rows \(i,i'\) in one class
+\begin{equation}\label{circuit}
+ h\left(\frac{u_{ij}/u_{il}}{u_{i'j}/u_{i'l}}\right)\le2(p-1)P'.
+\end{equation}
+Indeed partition the terms into minimal zero subsums. Label a term
+by its last-row column and join labels occurring in one subsum.
+The graph is connected, since a proper component would yield
+a proper rational subrelation by last-row expansion. Encode a
+spanning tree by an ordered list of pairs of witnessing permutations
+for its edges. There are at most \((p!)^{2(p-1)}\) lists. Comparing
+rows with the same list cancels the fixed-row factors in each
+edge ratio, giving \(2P'\) per edge and \eqref{circuit} by paths.
+
+For columns \(x^{a_j}(1-x)^{b_j}\) with integer exponents, assume
+only \eqref{many}, without \eqref{largerange}. We may take
+\(P'=P_0=A(T_0+\ell^\kappa)\). Each minimal
+subsum is in a compositum of at most \(k\) conjugate fields,
+with radical at most \(kR_K(x)\), log root discriminant at most
+\(k\delta_K\), and degree at most \(d^k\). Apply \eqref{many}
+with \(n+1\le k!\), noting that projective height bounds the
+height of any ratio.
+
+Two consequences hold for any positive integer \(W_0\).
+First, take differences \((a,b),(c,e)\) of exponent pairs within
+one or two such minimal dependencies of size at most \(k\). Suppose
+\[
+ d>N^2,\qquad
+ \frac{|ae-bc|}{\max(|a|,|b|,|c|,|e|)}\ge d/W_0 .
+\]
+Intersecting the partitions gives distinct embeddings \(i,i'\)
+in a common class for each dependency. For \(z=x_i/x_{i'}\) and
+\(w=(1-x_i)/(1-x_{i'})\), \eqref{circuit} bounds the heights of
+\(z^a w^b,z^c w^e\) by \(2kP_0\). Taking powers according to the
+adjugate gives \(\max(h(z),h(w))\le4kW_0P_0/d\).
+Since \(z=w\) would force \(x_i=x_{i'}\), we may recover
+\(x_{i'}=(1-w)/(z-w)\), whence
+\[
+ h(x)\le h(z)+2h(w)+2\log2\le12kW_0P_0/d+2 .
+\]
+
+Second, suppose one minimal dependency uses powers of \(x\) alone
+with exponent span at least \(d/W_0\). Join all pairs of embeddings
+with \(h(x_i/x_{i'})\le2kW_0P_0/d\). Each comparison class is a
+clique by \eqref{circuit} at the extreme exponents. This Galois-invariant
+graph has at most \(N\) components, each of diameter at most \(2N\),
+since a shortest path visits each clique at most twice. In a normal
+closure, the stabilizer of the component of \(x\) contains the point
+stabilizer and acts transitively on that component. Its fixed field
+\(B'\subseteq K\) has degree at most \(N\), and the components
+are precisely the fibres of restriction to \(B'\) by Galois
+correspondence. Thus \(h(x_i/x_{i'})\le4NkW_0P_0/d\) whenever
+\(i|_{B'}=i'|_{B'}\). For \(q'=[K:B']\) and
+\(\lambda=N_{K/B'}x\), multiply the ratios with numerator \(x\)
+over its component to obtain
+\[
+ h(x^{q'}/\lambda)\le4NkW_0 q'P_0/d,\qquad
+ h(x)\le4NkW_0P_0/d+h(\lambda)/q'.
+\]
+
+\subsection*{Comparison for polynomial blocks}
+Return to \eqref{largerange}. Remove initial powers of \(X\) from \(P_i\)
+by increasing \(n_i\), and normalize one coefficient of each
+\(P_i\) to \(1\). Take a basis from the given polynomials
+\(X^{n_i}P_i(X)\) for their rational span. Their evaluations at
+\(x\) are dependent since a nonzero polynomial in the span vanishes.
+Choose a minimal dependent subset of evaluations, keeping polynomial
+independence. No evaluation vanishes because \(W<d\).
+The starts span at least \(d-W\), since dividing a nonzero
+relation by its lowest starting power leaves degree at least \(d\).
+
+At any conjugate \(y\),
+\(h(P_i(y))\le W(1+h)+Wh+\log(W+1)\le4Wh\).
+In the determinants the additional prime support from these
+values has weight at most \(8k^2Wh\), by the nonunit bound.
+Thus \eqref{many}, with \(n+1\le k!\), \eqref{largerange} and
+\(1+\log(d^k)\le k\ell\), gives \(P'=20k^2 AWh\) for these
+columns. Indeed \(1/(1-1/g)\le2\) and \(\binom n2+1/g\le g\).
+Apply \eqref{circuit} to the extreme starts and remove four
+polynomial values. Within each class
+\[
+ h(x_i/x_{i'})\le(2kP'+16Wh)/(d-W)\le c_0 h/(10d).
+\]
+
+\subsection*{Separating sets of conjugates}
+In the expansion of each fixed signed minor remove vanishing
+subsums until none remain. This does not change the minor.
+We obtain a list of at most \(k!\) terms
+\[
+ M_j(X)=b_j X^{n_j}P_j(X),\qquad 0\le n_j\le d+W ,
+\]
+reusing the same column data for its terms. Here \(b_j\) are signed
+products of entries from the fixed rows. The sum vanishes at every
+conjugate. Every minimal zero subsum at a conjugate still obeys
+the ratio bound \(P'\). No nonempty subset sums to the zero
+polynomial, by independence of the columns over any extension and
+the removal within each minor.
+
+Choose one representative \(y\) per class including \(x\).
+Form the fewer than \(T\) numbers
+\[
+ d\,h(y/y')/h,\qquad h(M_j(y)/M_l(y))/h
+\]
+for all such representatives and terms. Some interval
+\([c,D)=[c_i,\Phi(c_i))\), \(0\le i\le T\), contains none.
+Merge the classes whose representatives satisfy \(d\,h(y/y')<ch\).
+This is transitive by the triangle inequality and \(D>2c\).
+Distances \(h(x_i/x_{i'})\) are now at most \(2ch/d\) within
+a part and at least \(Dh/(2d)\) across parts. The partition is
+therefore Galois invariant. In a normal closure the stabilizer of
+the part of \(x\) contains the stabilizer of \(x\), and acts
+transitively on that part, since a group element carrying \(x\)
+into it preserves it. Its fixed field \(F\subseteq K\) has degree
+at most \(N\). The part consists of all \(q=[K:F]\ge d/N\)
+conjugates over \(F\), and every part has size \(q\).
+
+On the multiplicative group of the normal closure choose an additive
+functional \(\omega\) with \(|\omega(z)|\le2h(z)\) everywhere
+and \(|\omega(z)|\ge h(z)/V_0\) for all listed ratios.
+Indeed the vector of weighted log absolute values has one-norm
+\(2h(z)\). For each listed vector take the linear form whose
+coefficients are the signs of its coordinates. Sum these forms
+with independent coefficients uniform on \([-1,1]\), and divide
+by \(T\). Conditional on all other coefficients the probability
+of failure on a positive-height ratio is at most \(T/(2V_0)\).
+The union bound proves existence.
+
+Choose a representative \(y\) of each part among the old ones,
+including \(x\). At \(y\) group the terms by
+\(h(M_j(y)/M_l(y))<ch\), again an equivalence by the empty interval.
+Select the class containing a term of maximal \(\omega\)-value.
+Selected scores are within \(2ch\) of that maximum and the others
+at least \(Dh/V_0\) below it. Moving to any root in the same part
+changes a score by at most
+\(2(d+W)2ch/d+16Wh\le10ch\).
+Thus no minimal vanishing subsum crosses the selection, since
+\((D/V_0-22c)h>2P'\). The selected sum vanishes throughout
+the part and is a nonzero polynomial.
+
+Divide out its full initial power of \(X\) to obtain \(A_y\)
+of degree \(w_y\). Then
+\begin{equation}\label{selected}
+ w_y\ge q,\qquad \hc(A_y(yU))\le R(c)h .
+\end{equation}
+To see the height bound, divide by one selected value at \(y\).
+Each resulting value ratio costs at most \(ch\). Recover each
+polynomial term by multiplying by
+\(U^{n_j}P_j(yU)/P_j(y)\), whose coefficient height including \(1\)
+is at most \(W(1+h)+Wh+4Wh\le7Wh\).
+Summing the coefficient vectors costs at most the sum of those
+bounds and \(\log(k!)\). Removing the common monomial changes
+the scaled coefficients only by a common scalar.
+
+Order the representatives by increasing \(\omega(y)\), consecutive
+differences at least \(Dh/(V_0d)\). Let \(\alpha_y,\beta_y\) be
+the least and greatest selected starts at \(y\). For consecutive
+\(y,y'\) compare a term with start \(\beta_y\) and one with
+start \(\alpha_{y'}\). Each is within \(2ch\) of the maximum at
+its own point, and each score differs from
+\(\omega(b_j)+n_j\omega(y)\) by at most \(8Wh\) at \(y\) and
+likewise at \(y'\). Subtracting yields
+\[
+ (\beta_y-\alpha_{y'})(\omega(y')-\omega(y))
+ \le4ch+32Wh\le8ch .
+\]
+Since \(w_y\le\beta_y-\alpha_y+W\), telescoping gives
+\[
+ \sum_y w_y\le d+(N+1)W+8NV_0cd/D,\qquad
+ 0\le\nu=w_x-q\le10N^2 V_0 c q/D .
+\]
+Indeed the number of parts times \(q\) is \(d\), and
+\(d\ge D_*^2,\ D\le c_{T+1}\) give
+\((N+1)W\le2NV_0cd/D\).
+
+\subsection*{One large exponent step}
+Let \(M\) be the compositum of \(K\) and the fixed row fields,
+so \(F\subseteq M,\ [M:\Q]\le d^k,\ \delta_M\le k\delta_K\).
+Write \(n=w_x\), \(R=R(c)\), \(Y=Y(c)\), \(L_0=L_0(c)\).
+The exponents of \(A_x\) lie in at most \(k\) intervals of width
+\(W\), intersected with \([0,n]\). Choose one exponent \(n_i\)
+in each occupied interval. Placing \(Y^k+1\) multiples of
+\((n_i/n)_i\) modulo one in boxes of side \(1/Y\) gives
+\[
+ 1\le L\le Y^k=L_0,\qquad |Ln_i/n-a_i|\le1/Y,\qquad
+ 0\le a_i\le L
+\]
+for integers \(L,a_i\). Set \(m=\lfloor n/L\rfloor\). Give each
+actual exponent \(n_h\) in that interval the same \(a_h=a_i\).
+Then
+\[
+ |n_h-ma_h|\le n/(LY)+L+W\le3m/Y ,
+\]
+since \(n\ge D_*^2/N\) gives \(m\ge Y(L+W+1)\).
+Thus the choice agrees on overlaps, with \(0,n\) receiving
+\(0,L\) respectively since \(n-mL<L\). Subtract the minimum
+residual \(-j\le0\) from all \(n_h-ma_h\) to get \(b_h\)
+between \(0\) and \(r\le6m/Y\).
+
+Replace each \(U^{n_h}\) in \(A_x(xU)\) by \(U^{b_h}V^{a_h}\).
+The resulting \(G\) has \(s\le S,\ H\le Rh,\ \deg_VG=L\)
+and \(G(U,0)\ne0\). It satisfies
+\[
+ G(U,U^m)=U^j A_x(xU)=c' U^j f(U/t) I(U),\qquad t=1/x ,
+\]
+where \(f\) is the entire minimal polynomial over \(F\) by the
+full part of conjugates in \eqref{selected}. There are \(\nu\)
+extra roots counted with multiplicity and \(I(0)\ne0\).
+Indeed \(\nu/q\le10N^2V_0c/D<1/(100L_0)\), so
+\(mL\le n\le2q,\ n+j\le2q,\ r+1\le7m/Y<m\).
+
+A repeated factor of positive \(V\)-degree over
+\(\overline{\Q}(U)\) would by Gauss's lemma yield a repeated
+polynomial factor over algebraically closed constants, of
+\(U\)-degree at most \(r\) and not divisible by \(V\).
+After substitution its highest and lowest exponents differ by
+at least \(m-r\). Its square therefore forces at least \(m-r\)
+excess nonzero root multiplicities. But \(m\ge q/(2L_0)\)
+gives \(m-r>\nu\), impossible with \(q\) distinct required roots
+in degree \(q+\nu\). This proves squarefreeness in \(V\), allowing
+vertical factors.
+
+Apply Theorem~\ref{relativebound} with \(a=k\).
+We have \(J\le D_*\ell\) and \(Z\le2Rh(S+1)^2L(r+1)\), since
+\(R\ge k+2\), \(h(t)=h\) and \(\delta_M\le kh\). Hence
+\[
+ \begin{aligned}
+ \frac{10^7 BZ}{qh}
+ &\le\frac{28\cdot10^7 B(S+1)^2 R}{Y}<\frac1{100},\\
+ \frac{20\nu(H+\ell+h(t))}{qh}
+ &\le40R\,\frac{10N^2V_0 c}{D}<\frac1{100},\\
+ \frac{2mJ}{qh}&\le\frac{4D_*\ell}{h}<\frac1{100}.
+ \end{aligned}
+\]
+As \(15/17-3/100>4/5\), the large range \eqref{largerange}
+gives
+\[
+ h(x)\le\tfrac54 T_0+125 C(k+8)^E\ell^E .
+\]
+This also holds trivially when \(T_0\ge h(x)\).
+Together with the initial reductions and the field and mark
+conventions, this proves Theorem~\ref{interval}.
+
+\begin{thebibliography}{9}
+\bibitem{abc}
+L.~Sernau, \emph{abc, Riemann, Vojta and related theorems, in Lean 4},
+rewriting the release of L.~Alp\"oge et al., both with assistance from
+Anthropic software,
+\href{https://github.com/lsernau/abc-lean/tree/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/Theorems}{version \texttt{6b1a33c1a329}}.
+See lines 55--64 and 79--99 of \texttt{AbcNumberField.lean}
+and lines 74--91 of \texttt{AbcManyTerms.lean}.
+\bibitem{inertia}
+L.~Sernau, \href{https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/Lib/NumberField/Discriminant/Index.lean#L28}
+{\emph{Inertia and the discriminant}}, index bound, in \cite{abc}.
+\bibitem{below}
+ArtusKG, \href{https://artus.ai/2026/12/30/abc-below-slope-two.html}
+{\emph{Below Slope Two}}, 30 December 2026, Theorems A and B and
+the discussion of rational circuits, resultants and the field different.
+\end{thebibliography}
+\end{document}

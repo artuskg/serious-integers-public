@@ -1,0 +1,664 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\UU}{\mathcal U}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\htf}{\operatorname{ht}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\one}{\mathbf 1}
+\title{When can a Gaussian shtuka be independent of scale?}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Assume a universal solution exists in the Gaussian flag formulation
+of GLN. One can choose it independently of scale exactly when the
+centre of the Galois image has finite index. In that case a product of digit flags has height zero
+and successive residue tests recover a rational algebra. Otherwise a
+single Frobenius orbit forces separation on interior depth bands and
+determines the exponential order of the least attainable height under
+the tensor construction hypotheses. For finite image we also determine
+which changes of the averaging weights preserve the solution.
+\end{abstract}
+
+\section{Setting and statement}
+
+Let $K$ be a number field, $\ell$ a prime, $R=\Z_\ell$ and $L=\log\ell$.
+Take a continuous semisimple representation $\rho$ of $G_K$ on a nonzero
+finite-dimensional $\Q_\ell$-space, unramified almost everywhere.
+At all but finitely many finite places $v$ assume every arithmetic
+Frobenius has trace in $\Z$ of absolute value at most $C(Nv)^\theta$,
+where $\theta\ge0$. Write
+\[
+ P=\rho(G_K),\qquad \OO=\operatorname{span}_R P,\qquad r=\operatorname{rank}_R\OO,
+ \qquad h=[P:Z(P)] .
+\]
+Use the actual trace. By GLN's order lemma
+(\emph{Shtuka}, \texttt{exists\_rep} in \cite{gln}), $\OO$ is finite
+free, the trace is $R$-valued, the trace pairing is nondegenerate and
+the constant representation satisfies its \emph{Small} hypotheses.
+Identify $G_K$ with an open subgroup of $\Gamma=G_{\Q}$ of index $g$.
+A good rational prime $p$ is greater than $3$, misses the discriminant
+of $K$, and has trivial image of inertia at every place above it.
+We use all Frobenius lifts above such $p$ lying in $G_K$ (the degree-one
+part), including at $\ell$ if good.
+
+Take a GLN heighted place system $W$ with its state, element functor
+noise and height averaging laws \cite{gln}. We recall the conventions
+of \emph{Fibre} and the seven conditions of \emph{Statement},
+\texttt{ShtukaOf}. A flag has decreasing cuts in the rank lattice
+attached to a finite set. Its scalar law has upper tails given by
+the ranks of the cuts. Two flags have joint upper tails given by the
+ranks of intersections. Write $d$ for the $L^2$ distance in this
+coupling and $\htf$ for the integral of the cut heights.
+On $R/\ell^n$ the digit flag $\beta(n,t)$ has chart coefficients
+$(-1,0)$ for the low $t$ digits and the remaining digits.
+
+An index consists of an ultrafilter $\UU$ and $U\ge1$ tending to infinity
+along it. Limits and eventual assertions use $\UU$. Widths $n=O(U)$
+and depths $0\le t\le n$ are integers. Write $|m|\preceq a$ if
+$|m|\le e^{(a+\epsilon)U}$ eventually for each $\epsilon>0$.
+Generic equivalence $Y\sim Y'$ means $d(Y,Y')=o(\sqrt U)$.
+In the fibre at a place sequence $\omega$ and parameter $\Delta$,
+use the same test after reduction at $c\Delta$, first along $\UU$
+and then as $c\downarrow0$. A map $f$ is a morphism $Y\to Y'$ if
+the shear $(u,v)\mapsto(u,v+f(u))$ preserves $Y\oplus Y'$ up to this
+equivalence. A linear map has cost at most $a$ if it induces morphisms
+at every width from depth $t$ to $t'$ whenever
+$\ell^{t-t'}\preceq -a$. For vectors use the map from $\beta$ sending
+$u$ to $ux$.
+
+A lattice has boxes for the kernels of reduction from width $n$ to
+$t$, respects reduction to smaller widths at fixed depth and gives
+integer multiplication cost at most $a$ if $|m|\preceq a$.
+A box is a GLN state opposite to the reading of its quotient, as
+used below. A cell is \emph{low} at $s$ if for every $m>0$ with
+$\log m=o(U)$ it has an equivalent generic representative of height
+at most $s\sqrt U/m$ eventually. It is \emph{light} at $H>0$ if, for
+every $\epsilon>0$, eventually some flag within $\epsilon\sqrt U$
+has height at most $\epsilon H\sqrt U$. Low implies light at $s$.
+
+A universal solution is one family $Y_s(n,t)$ on $\OO/\ell^n\OO$,
+chosen before the index, satisfying the following for every index
+and every positive scale sequence $s$.
+\begin{itemize}
+\item It is a low generic lattice at $s$, unchanged up to $\sim$ under
+$s\mapsto ms$ for $\log m=o(U)$.
+\item For every lift $F$ of the place Frobenius at $\omega$ of
+eventually good characteristic $p\preceq a$ for some $a$, it is a
+lattice in the fibre at every real parameter sequence $\Delta$.
+In the fibre at $s$,
+conjugation by $\rho(F^j)$ from $Y_{p^js}$ to $Y_s$ and its inverse
+have cost zero for every sequence of integers $j\ge0$.
+\item For each eventually good $p\preceq a$, nearly above $p$, for
+every lift $F$, the vector $\rho(F)$ has cost at most $\theta a$ in
+the fibre at $s$.
+\item Every competitor at this index that is a low generic lattice
+at $s$ and passes the preceding vector test for all admissible $p,a$
+agrees generically with $Y_s$ at every cell.
+\item With the same prime quantifiers the unit has cost zero,
+products add cost bounds, and $x$ has cost at most $b$ precisely when
+$w\mapsto\tr(wx)$ does, for all vectors and real costs.
+\end{itemize}
+Here \emph{nearly} discards a set of probability tending to zero.
+It may depend on $p,a$ and the competitor, and is fixed before
+choosing lifts and vectors. Cost zero throughout means at most zero.
+
+\begin{theorem}\label{thm:main}
+Assume a universal solution exists. It admits a scale-independent
+replacement exactly when $h<\infty$, equivalently when it admits
+a replacement of height zero. If $h=\infty$, fix $0<\alpha\le1/2$
+and $\eta>0$. At all sufficiently large widths, uniformly for
+$\alpha n\le t\le(1-\alpha)n$, $s,s'>0$,
+\begin{equation}
+ |\log(s'/s)|\ge\eta n\ \Longrightarrow\
+ d(Y_s(n,t),Y_{s'}(n,t))\ge c\sqrt n . \label{sep}
+\end{equation}
+With the additional tensor and window inputs specified in
+Section~\ref{sec:height}, every flag $V$ at this cell satisfies
+\begin{equation}\label{lower}
+ d(V,Y_s(n,t)) + e^{\eta n}\htf(V)/s \ \ge\ c'\sqrt n .
+\end{equation}
+The positive constants need not be effective.
+\end{theorem}
+
+\section{Local tests with a choice of residue}
+
+We recall the GLN rules used below. Generic equivalence and generic
+morphisms pass to every fibre. Morphisms respect equivalence, add and
+compose on states. Opposite identity morphisms give equivalence, and
+one identity morphism suffices for boxes with the same kernel
+(\emph{State}, \texttt{Mor.same} and \emph{Shtuka},
+\texttt{same\_of\_box}). Consequently generic equivalence at every
+tested cell transfers all seven conditions. It transports both ends
+of every map, including at $p^js$ without bounding $p^j$, keeps the
+same low witnesses and exceptional sets, and leaves competitors
+unchanged.
+
+In particular a replacement works precisely when its distances from
+$Y$ have finite supremum over $s,t$ at each fixed $n$ and that
+supremum is $o(\sqrt n)$ as $n\to\infty$. Indeed split $n=O(U)$ at
+a fixed large cutoff for sufficiency. Conversely uniqueness gives
+equivalence, contradicted by a sequence of failures with $U=n\to\infty$,
+or at fixed width by distances at least $k$ with $U=k\to\infty$.
+We use free ultrafilters on such sequences. Changing $t$ by $o(U)$
+preserves equivalence by the two identity maps from integer
+multiplication by $1$.
+
+Choose a basis $b_1,\dots,b_r$ of good degree-one Frobenius images
+above fixed primes $p_j$. Indeed the image spans $\OO$, so choose
+a basis modulo $\ell$ and prescribe those residues. We use the
+fixed-subgroup case of the GLN Chebotarev window theorem
+(\emph{Galois}, \texttt{window}). For each nonempty coset in $G_K$
+of the kernel modulo $\ell^k$, the sum of $\log p/p$ times its
+Frobenius share over good $x\le p\le e^{1/2}x$ tends to half its
+$\Gamma$-Haar mass. The kernel is open and unramified outside the
+excluded primes. Thus every such coset occurs arbitrarily far out.
+
+For a good degree-one image $x$ above $p$, let $m_n(x)$ count its
+$P$-conjugates modulo $\ell^n\OO$. Each such residue has probability
+at least $1/(g m_n(x))$ above $p$, with a lift. Indeed the underlying
+algebraic prime has the law of a Haar translate of the chosen prime.
+Restricting the translator to $G_K$ costs $1/g$ and gives uniform
+conjugation on the finite orbit. This uses \emph{Basic/Places},
+\texttt{measurePreserving\_prime\_above}, \emph{AlgebraicPrimes},
+\texttt{map\_haar}, and \emph{GaloisLevels},
+\texttt{anchored\_frob}. Residue events are measurable by local
+constancy. For a finite exact orbit the same estimate holds with its
+actual cardinality by decreasing intersection.
+
+\begin{lemma}\label{lem:shear}
+At one legal cell let $B=\beta(n,t)$ and let $D$ be a generic state
+light at $H=s/m$. Prescribe at most $m\ge1$ residue labels $a$ before
+sampling above $p$. Nearly above $p$, any choice among them, even
+depending on the sample, giving a local morphism $B\to D$ at $s$ by
+$u\mapsto ua$ gives a generic morphism.
+\end{lemma}
+\begin{proof}
+Set $C=B\oplus D$ and let $C_a$ be its shear by $a$. For every label
+sequence these are tame (uniformly approximable on the $\sqrt U$
+scale by clipping at constant multiples of $\sqrt U$) and light at
+$H$, by neutrality of $B$ and the sum and transport laws. By
+\emph{Average/LowFlags}, \texttt{load\_bad}, for each $\epsilon,\delta>0$,
+eventually at every $\Delta>0$ the volume where reduction increases
+the pairing of $C_a,C$ by more than $\epsilon U$ is at most
+$\delta H/\Delta$. This holds simultaneously for all labels, since
+otherwise one can select a violating sequence. Take $k\to\infty$
+slowly enough for the bounds with $(\epsilon,\delta)=(1/k,1/k^2)$
+(use the largest $k\le U$ for which all first $k$ bounds hold).
+At $\Delta=s/k$ the union has probability at most
+$mH/(k^2\Delta)=1/k$, since above-$p$ measure is bounded by volume.
+Outside it, preservation of norms gives
+\[
+ d(C_a,C)^2\le d(\operatorname{red}_{\Delta} C_a,
+                   \operatorname{red}_{\Delta} C)^2+2U/k .
+\]
+Local equivalence makes the reduced distance $o(\sqrt U)$ by
+\emph{Average}, \texttt{sameAt\_of\_same}, since $\Delta/s\to0$.
+\end{proof}
+
+For $c_j\ge0$ write $F(c)$ for the sum of $c_j\beta(n,t)$ on the
+basis axes. The digit chart on the product has coefficients $-c_j$
+on the low digits and zero on the others. By \emph{Chart},
+\texttt{dist\_chart\_sq}, \texttt{displ\_zero\_chart}, and
+\emph{Average}, \texttt{height\_chart}, it has height zero and
+centred normal law of variance $tL\sum c_j^2$, with
+\begin{equation}\label{chart}
+ d(F(c),F(c'))^2=tL\sum_j(c_j-c'_j)^2 .
+\end{equation}
+$F(\one)$ is a lattice in every fibre by the digit lattice, direct
+sum and transport theorems \cite{gln}.
+
+If $h<\infty$, the exact $b_j$ event has mass at least $1/(gh)$.
+At each $p_j$ use the short vector test with $a=0$ and
+Lemma~\ref{lem:shear} with one label and $D=Y_s(n,t)$. The exceptional
+sets cannot cover this event. Composing each resulting generic axis
+map with the corresponding projection and summing gives an identity
+morphism $F(\one)\to D$. Both are boxes for the same kernel, hence
+$F(\one)\sim D$. This proves the positive assertion without knowing
+rationality in advance.
+
+\section{A large orbit and a short list}
+
+Suppose $h=\infty$. Some $x=b_j$ has infinite orbit, since the
+intersection of the basis centralizers in $P$ is $Z(P)$. Choose
+$z\in P\cap(1+\ell^2\OO)$ not commuting with $x$, possible since
+this subgroup has finite index. Put $v=\ord_\ell[z,x]$ in the free
+order, with $[z,x]=zx-xz$. For $i\ge1$,
+\[
+ \ord_\ell[z^i,x]=v+\ord_\ell i,\qquad
+ \ell^{n-v}\le m_n=m_n(x)\le\ell^{rn}\quad(n>v).
+\]
+Indeed $\sum_{j=0}^{i-1}z^j[z,x]z^{i-1-j}\equiv i[z,x]\pmod{\ell^{v+2}\OO}$.
+Apply this first to successive $\ell$-powers and then to the power
+prime to $\ell$. This includes $\ell=2$. Conjugates by powers of $z$
+therefore coincide modulo $\ell^n$ exactly when their exponents
+agree modulo $\ell^{n-v}$.
+
+Test $n\to\infty$, $U=n$ and interior depths as in
+Theorem~\ref{thm:main}. We claim $D=Y_s(n,t)$ cannot be light at
+$s/m_n$. First fix, separately at the $p_j$, sample sequences with
+images $b'_j\equiv b_j\bmod\ell$ meeting the vector and algebra
+tests. Each event has mass bounded below, and the $b'_j$ still form
+a basis eventually. In each respective fibre at $s$, the covector
+$w\mapsto\tr(wb'_j)$ has cost zero.
+
+If $D$ were light at $s/m_n$, use all $m_n$ labels in
+Lemma~\ref{lem:shear} at the prime of $x$. Outside its exceptions
+and those for the short vector test, an actual lift image $y$ in
+these classes gives a generic morphism $\beta\to D$. Transfer this
+map to each of the already selected fibres and compose with its
+covector at equal depths. We use the following GLN residue theorem
+(\emph{Noise}, \texttt{residue}). For a scalar morphism $c$ between
+digit flags at depths $t,t'$ of width $n$, write $\tau,\tau',\nu$
+for the limits of $Lt/U,Lt'/U,Ln/U$. If $\tau>0$ and $\tau'<\nu$,
+there exist integers $d>0,u$ with
+\begin{equation}\label{res}
+ dc\equiv u\bmod\ell^n,\qquad d\preceq0,\qquad |u|\preceq\tau'-\tau .
+\end{equation}
+Here $\tau=\tau'\in(0,L)$, so every $\tr(yb'_j)$ must have such
+witnesses of magnitude at most $B=\exp(nL/(6r))$ eventually.
+
+For each row at most $3B^3$ residues qualify, since each pair $d,u$
+allows at most $\gcd(d,\ell^n)\le B$ solutions. The determinant
+valuation $c_0$ of the trace rows is fixed under integral basis
+changes. The adjugate bounds each tuple's fibre by $\ell^{rc_0}$.
+Thus at most $3^r\ell^{rc_0+n/2}=o(m_n)$ labels qualify. This list
+was defined before choosing $y$. The remaining labels have combined
+probability at least $(1-o(1))/g$, so we can select a sequence among
+them avoiding both exceptional sets, contrary to \eqref{res}.
+This proves the claim and already excludes height zero.
+
+If $s'\le s/m_n$, equivalence of the two cells would transfer
+lightness at $s'$ to $D$ at $s/m_n$. To obtain \eqref{sep} for
+every $\eta>0$, suppose it fails, taking distances $o(\sqrt n)$
+and $s'/s\le e^{-\eta n}$ by interchanging scales. Put
+\[
+ n'=\lfloor n\min(1/2,\eta/(2rL))\rfloor,\qquad t'=\lfloor n'/2\rfloor .
+\]
+At gauge $n$, equivalence gives identity morphisms both ways.
+GLN's \emph{Noise} lemma \texttt{slide} allows both to move to
+$(n,t')$ since the original depth is interior and the limiting
+target minus source depth is unchanged at zero. By
+\texttt{State.N\_le\_iff}, these identity maps mean equality of the
+two noise subgroups. By \texttt{N\_down} their images under the same
+reduction are the noise subgroups at $(n',t')$. Thus equivalence
+persists there. Since $n'\asymp n$, the distance is also $o(\sqrt{n'})$.
+Now use gauge $n'$ and $s'/s\le\ell^{-rn'}\le1/m_{n'}$ to contradict
+the preceding claim. This sequence argument gives uniform constants.
+
+\paragraph{Endpoints.}
+For equal widths $n\to\infty$, two cells, even of different solutions,
+are $o(\sqrt n)$ apart precisely when $|t-t'|=o(n)$ and, if $h=\infty$,
+\begin{equation}\label{end}
+ \min(t/n,1-t/n)\min(1,|\log(s'/s)|/n)\longrightarrow0 .
+\end{equation}
+Indeed the quotient reading $\Lambda$ has squared norm $rtL$
+by its index $\ell^{rt}$. Box opposition says
+$(\|Y\|^2+2\langle Y,\Lambda\rangle+\|\Lambda\|^2)/U$ has
+ultralimit zero, since the states are tame and the generic pairing
+is the normalized limit. Cauchy--Schwarz gives
+$\|Y_s(n,t)\|=\sqrt{rtL}+o(\sqrt n)$ uniformly by testing $U=n$.
+This forces the depth condition and allows us to match depths.
+Now \eqref{sep} gives necessity of \eqref{end}. Along any subsequence
+where $t/n$ converges, sufficiency in the interior follows from the
+scale condition or the fixed chart. At limit zero use the norms.
+At limit one move to $t=n$, where $\Lambda$ is the whole-set
+reading with coefficient $1$. The state cancellation law changes
+the sign of its pairing with $Y$ when the coefficient becomes $-1$,
+leaving the reading's norm unchanged. Opposition thus gives distance
+$o(\sqrt n)$ to this common negative reading. This proves the criterion.
+
+\section{Height and the number of scales}\label{sec:height}
+
+Here we use GLN's Chebotarev window, scaling on $W$, Nakayama
+and short average hypotheses as in \emph{Shtuka/Main}, in addition
+to the preceding laws. In particular \emph{Existence},
+\texttt{hasCore}, applies to $\beta$ at every positive scale.
+We specify the two imported tensor facts we need.
+
+Use the frame consisting of our basis lifts, with exponent $0$,
+hence their classes modulo $\ell$. At $x=\exp(\sqrt U)$ take the
+good window $[x,e^{1/2}x]$ with density $\log p/p$ on the selected
+classes of algebraic primes, normalized to mass one. Its mass before
+normalization is eventually positive by the window estimate.
+Write $S_H$ for the GLN average at parameter $H>0$ of the marks
+$r\cdot\operatorname{mark}_z\beta$ for Frobenius images $z$, transported
+by $\OO\otimes_R R\simeq\OO$. A mark inserts the flag along
+$u\mapsto uz$ with zero on a complementary factor. We use
+\begin{itemize}
+\item \texttt{Core.spread} and \texttt{Core.low}. At every legal cell
+$S_H$ is generically equivalent to the tensor box at $H$.
+Here $x$ dominates all powers of $U$ and $\log x=o(U)$.
+\item \texttt{Frames.spreadFlag\_mor\_local} in
+\emph{OutgoingMorphisms}. If a generic target box $D$ is light at
+$H$, $0<H\le\Delta$, and nearly at degree-one places of each window
+prime sequence the mark maps $\beta\to D$ are local morphisms at
+$\Delta$, then $S_H\to r\cdot D$ is a generic identity morphism.
+We use the tensor identification as output map and omit no primes.
+\end{itemize}
+By \texttt{Box.mor\_of\_smul} we can remove $r$ after replacing the
+source by the tensor box. The common kernel then gives $S_H\sim D$.
+
+Take $H=s e^{-\eta n}$ at $U=n$. If $Y_s(n,t)$ were light at $H$,
+apply these facts with $\Delta=s$. The local maps follow from the
+short vector test since every window prime has size at most zero
+on this logarithmic scale and on the degree-one part we can lift the
+place Frobenius. Apply the same facts again with target $Y_H(n,t)$
+and $\Delta=H$, using its own low and short conditions. This gives
+$Y_s(n,t)\sim S_H\sim Y_H(n,t)$, contradicting \eqref{sep}.
+If \eqref{lower} failed, a sequence of $V$ making its left side
+$o(\sqrt n)$ would witness precisely this lightness. This finishes
+Theorem~\ref{thm:main}.
+
+\begin{proposition}\label{budget}
+For $h=\infty$ the cap $\htf(Y_s(n,t))\le s e^{-b(n)}$, $b(n)\ge0$,
+is attainable by a universal family exactly for $b(n)=o(n)$.
+On each fixed interior depth band at every sufficiently large width,
+each depth requires infinitely many distinct flags as the scale varies. Countably many suffice globally.
+On any fixed band $|\log s|\le An$, $A>0$, a positive integer cap
+on their number is attainable exactly when it diverges. These upper
+bounds hold simultaneously.
+\end{proposition}
+\begin{proof}
+Apply \eqref{lower} to the solution itself at $\lfloor n/2\rfloor$
+with exponent $\eta/2$ on any subsequence $b(n)\ge\eta n$.
+For the other necessities use \eqref{sep} at $s_j=e^{jn}$, or
+$D+1$ log scales spaced $2An/D$ apart against a fixed cap $D$.
+
+For a diverging cap $M_n$ put $D_n=\lfloor(M_n-3)/(2A)\rfloor$
+once positive. Round $\log s$ down to the nearest multiple of
+$n/D_n$ and write $s_0$ for the resulting scale. There are at most
+$2\lceil AD_n\rceil+1$ labels in the band. Set
+$H=s_0 e^{-b(n)}/(4n^2)$ and form $S_H$ at $U=n$, clipping each
+dilated mark to $[-n,n]$ before averaging. The construction uses
+only $n,t,s_0$. By GLN's \texttt{height\_avg} the actual height
+is at most $4Hn^2\le s e^{-b(n)}$. By \texttt{dist\_avg\_sq} the
+squared clipping cost is at most
+$\mathbb E[(rG)^4]/n^2=3r^4(tL)^2/n^2$, where $G$ is centred normal
+of variance $tL$. Indeed unit marks preserve distance, dilation and
+clipping (\emph{Marks}). The unclipped average agrees generically
+with $Y_H$ by the equal-parameter argument, hence with $Y_s$ since
+$\log(s/H)=o(n)$. Testing any failure with $U=n$ gives uniform
+$o(\sqrt n)$ error. Use zero at the finitely many early widths.
+At every fixed width the new norms are bounded by $r\sqrt{nL}+O(1)$
+by contraction against zero. The old norms are bounded too, since
+unbounded norms would contradict tameness on a sequence with
+$U=k$ and norms at least $k$. The replacement criterion applies.
+\end{proof}
+
+\section{Rational coordinates and reconstruction}
+
+\begin{theorem}\label{rational}
+For $h<\infty$, existence on one system forces rational coefficients
+in the chosen basis for the unit, multiplication, trace pairing and
+the finite set of conjugations by $P$. For every good degree-one
+Frobenius image above $p$, every coordinate is rational in $R$ and
+in reduced form $u/d$ satisfies, for every $\epsilon>0$,
+\begin{equation}\label{bounds}
+ 1\le d\le C_\epsilon p^\epsilon,\qquad
+ |u|\le C_\epsilon p^{\theta+\epsilon}.
+\end{equation}
+Conversely these bounds alone in a fixed basis force $h<\infty$
+given a spanning family of such Frobenius images.
+\end{theorem}
+\begin{proof}
+Work with $F(\one)$. The axis inclusions and projections have
+cost zero. Test $U=n$, $s=1$, $t=t'=\lfloor n/2\rfloor$ at one
+basis prime, choosing a lift outside the algebra exceptions on the
+positive-mass exact event. Apply the algebra conditions to the unit,
+the basis products and the trace covectors of basis elements.
+Taking components gives scalar morphisms for all the stated algebra
+coefficients. Thus for every fixed $0<\delta<L/2$, \eqref{res}
+gives witnesses for each coefficient $c$ with $d_n,|u_n|\le e^{\delta n}$
+at every sufficiently large $n$. Otherwise use an infinite sequence
+of failures. Now $\ell^n$ divides $d_{n+1}u_n-d_nu_{n+1}$ whose
+absolute value is at most $2e^{\delta(2n+1)}<\ell^n$ eventually.
+Hence $u_n/d_n$ stabilizes, and equals $c$ since
+$\ord_\ell d_n\le\delta n/L$. The trace itself follows by pairing
+with the unit.
+
+For varying primes put $A_0=4(1+\theta)/L$ and $0<\delta\le L/8$.
+Uniformly for $n\ge N_\delta$ and $n\ge A_0\log p$, each specified
+coordinate satisfies
+\[
+ d_nc\equiv u_n\bmod\ell^n,\qquad
+ 1\le d_n\le e^{\delta n},\qquad |u_n|\le p^\theta e^{\delta n}.
+\]
+Indeed on a violating sequence take $U=n$ and
+$a=\lim_{\UU}(\log p)/n$. The exact image event still has mass
+at least $1/(gh)$, so select samples there meeting the short vector
+test at $a$. Project onto the offending coordinate, fixed on a
+subsequence, using
+\[
+ t=\lfloor n/4\rfloor,\qquad
+ t'=t+\lceil\theta\log p/L\rceil .
+\]
+Then $\tau=L/4$, $\tau'=\tau+\theta a\le L/2$ and
+$\ell^{t-t'}\preceq-\theta a$. Formula \eqref{res} gives the
+asserted bounds eventually, absorbing
+$\theta(an-\log p)=o(n)$ in the slack.
+
+For each prime and lift the adjacent cross product now has size
+at most $2p^\theta e^{\delta(2n+1)}<\ell^n$ uniformly after increasing
+$N_\delta$, since $\theta/A_0\le L/4$. Stabilize as before and take
+the first width $\max(N_\delta,\lceil A_0\log p\rceil)$. Reduction
+and $\delta\le\epsilon/A_0$ give \eqref{bounds} with
+$C_\epsilon=e^{\delta(N_\delta+1)}$. Availability at consecutive
+widths is essential to this proof.
+
+Conjugation has kernel $Z(P)$. Its cosets are open since the centre
+is closed of finite index. Each contains a degree-one Frobenius by
+the fixed-coset argument, and the inverse of this rational element
+is rational by inverting its left multiplication matrix. This gives
+rational conjugation matrices. Conversely all conjugates of a given
+basis Frobenius occur above the same prime. The bounds at that fixed
+prime allow only finitely many columns. Intersect the centralizers
+of a spanning subfamily.
+\end{proof}
+
+\begin{proposition}\label{rebuild}
+Given this rational unit, multiplication, nondegenerate trace pairing,
+finite rational conjugation image, \eqref{bounds}, and a good Frobenius
+basis with finite orbits, $F(\one)$ is universal on any other GLN
+system with the stated state, noise and height laws. No scaling or
+prime-window estimate is needed there.
+\end{proposition}
+\begin{proof}
+The chart gives the low, scale and all-fibre lattice conditions.
+On products a cost bound is entrywise, by composing with inclusions
+and projections at equal depths and summing in the reverse direction.
+GLN's \emph{Corollaries}, \texttt{cancel}, removes an eventually
+nonzero integer multiplier $d$ with $|d|\preceq0$ between lattices
+without cost. Thus fixed rationals in $R$ have cost zero by clearing
+denominators. This also handles finite-valued sequences, hence both
+conjugations for arbitrary powers. For $p\preceq a$ necessarily
+$a\ge0$. Letting $\epsilon$ and the size slack tend to zero in
+\eqref{bounds} gives $d\preceq0$ and $|u|\preceq\theta a$.
+Integer multiplication and cancellation give the short vector test
+for every lift on the full-measure characteristic-$p$ event.
+
+The unit has cost zero. Products add cost bounds by summing compositions
+of the scalar entries with the multiplication constants
+(\emph{IntegralMaps}, \texttt{Bdd.comp}, valid for signed costs).
+The trace covector has column $Gx$ after transposition, for
+$G_{ij}=\tr(b_i b_j)$. This gives the forward bound. Conversely
+clear $G$ by a fixed positive integer $m$, multiply $mGx$ by the
+integral adjugate of $mG$ and cancel $\det(mG)\ne0$. No unit
+determinant is required.
+
+For uniqueness, at each cell it suffices that a competitor be a
+generic box for the same kernel, light at $s$, and pass the local
+equal-depth vector tests nearly at the $r$ fixed primes $p_j$ at
+cost zero. Apply Lemma~\ref{lem:shear} on the exact events separately
+and sum the axis maps as before. These hypotheses follow from the
+full competitor conditions.
+\end{proof}
+
+\paragraph{Comparison with purity.}
+GLN already gives existence on scaling systems under the hypotheses
+of \emph{Shtuka/Main} by \texttt{theoremD}. Its separate purity
+theorem \cite{purity} concerns constituents after scalar extension
+to $\overline{\Q}_\ell$. The cofinite trace bound implies its
+density-one input, so at its good places ($p\ne\ell$) the Frobenius
+eigenvalues are Weil integers of weights at most $2\theta$.
+Theorem~\ref{rational} extracts coordinates and mixed products
+in a specified basis from the flag tests, including bounded good
+primes. We claim no optimality of the $\epsilon$ losses in
+\eqref{bounds} when further arithmetic input is used.
+
+\section{Exactly which erasures work at finite image?}
+
+Suppose $P$ is finite. Then reduction modulo $\ell^2$ embeds $P$.
+Indeed for $z=1+\ell^a X$, $a\ge2$, $X$ primitive, the binomial
+formula gives $(z^\ell-1)/\ell^{a+1}\equiv X\bmod\ell$ even for
+$\ell=2$. The strictly increasing finite depths of these iterated
+powers exclude torsion. Thus every image element occurs as a good
+degree-one Frobenius beyond the trace exceptions by the window
+theorem. Every image trace is an ordinary integer. Solving
+$Gv=(\tr(b_i y))_i$ for $y\in P$ shows that all image columns,
+including the unit and products of basis elements, have denominators
+dividing $|\det G|$. This supplies Proposition~\ref{rebuild} directly,
+since inverses also belong to $P$ and all columns range over a finite
+set. No prior solution is needed.
+
+Use the frame of exponent $1$ at the chosen basis, so each selected
+class modulo $\ell^2$ gives exactly one $b_j$. At each cell choose
+any GLN probability weight supported on good primes in these classes, with locally
+constant labels, and any positive averaging parameter. Thus the
+density on algebraic primes is nonnegative, supported over finitely
+many rational primes and invariant under an open subgroup. Average
+$r\cdot\operatorname{mark}_{b_j}\beta(n,t)$ as above. Write $q_j$
+for the class probabilities, and take the zero flag with $q=0$
+if no mass remains.
+
+\begin{theorem}\label{erase}
+The resulting family is universal precisely when
+\[
+ \sup_{s>0,\,0\le t\le n}\frac tn\sum_{j=1}^r(rq_j-1)^2
+       \longrightarrow0 .
+\]
+This also holds with clipping before averaging as in
+Proposition~\ref{budget}, and with the rounding described below.
+\end{theorem}
+\begin{proof}
+The mark on axis $j$ is equivalent to $F(e_j)$, uniformly up to
+$o(\sqrt n)$, even if its chosen complement differs from the
+coordinate complement. Indeed at $U=n$ the inclusion of the axis
+in $F(e_j)$ gives the identity morphism from the mark by GLN's
+\texttt{State.mark\_mor}. In reverse, project to that axis and use
+\texttt{State.mor\_mark}. On every other axis project to its zero
+state, from which any map into the mark is a morphism. Sum to obtain
+the reverse identity. Both are states by the mark and direct sum
+laws, so testing any violating sequence proves the estimate.
+
+By squared distance contraction the average differs by $o(\sqrt n)$
+from the average of the coordinate flags dilated by $r$. The latter
+is exactly $F(rq)$ by \texttt{avg\_chart} and \texttt{avg\_move}.
+This includes zero fallback by definition. Norms at fixed width
+are bounded by $r\sqrt{nL}$ by contraction, and clipping costs
+$O(1)$ as above. Now apply \eqref{chart} and the replacement criterion.
+Changing the construction depth by $o(n)$ uniformly also works with
+the actual probabilities, since $\sum_j(rq_j-1)^2$ stays bounded
+and the reference chart admits this depth change.
+\end{proof}
+
+Under GLN's Chebotarev hypothesis there is also a one-window test
+for a generic competitor box with the same kernel, light at $s$.
+Take
+$x=e^{\sqrt U}$, or any $x$ dominating every power of $U$ with
+$\log x=o(U)$. For every good prime sequence eventually in
+$[x,e^{1/2}x]$, require nearly above it on the degree-one part
+that the Frobenius vector give an equal-depth morphism from $\beta$
+to this box in the fibre at $s$. The class probabilities converge to $1/r$ by
+\emph{Frames}, \texttt{tendsto\_law\_cls}. The preceding mark proof
+works unchanged at $n=O(U)$ with error $o(\sqrt U)$, hence the
+unclipped spread is equivalent to $F(\one)$. Apply the outgoing
+lemma with both parameters $s$ and the competitor as target.
+After removal of $r$, box equality follows as before. This use
+does not require the tensor core.
+
+\paragraph{Rounding.}
+For the clipped averages above and in Proposition~\ref{budget}, put
+$S=\sqrt{rnL}$ for $n>0$. Use levels $0,\ \pm Sj/(m+1-j)$,
+$1\le j\le m$, where $m=m(n)\to\infty$. For each stored cell choose
+the thresholds once, taking an interior point in each gap with cut
+height at most its average over the gap. Round upward at equality
+and saturate beyond the extremes.
+The new cut on each interval between levels is the selected cut,
+so every cut has finite height and total height cannot increase.
+For the metric conclusion alone any interior thresholds work.
+
+Indeed, let $X$ be the scalar of the flag being rounded, coupled to
+a centred Gaussian $T$ with $\|X-T\|_2=o(S)$ and variance $O(S^2)$.
+For erasures use the joint law with $F(rq)$. For the construction in
+Proposition~\ref{budget} take the joint law of the clipped average
+$V$ and the positive quotient reading $\Lambda$, with scalars $(X,Z)$.
+Put $T=-Z$. Its Gaussian law follows from the chart formula, and
+\[
+ \|X-T\|_2^2=\|V\|^2+2\langle V,\Lambda\rangle+\|\Lambda\|^2=o(n).
+\]
+Indeed, opposition gives this estimate for $Y_s$. Replacing $Y_s$
+by $V$ changes the right-hand sum by at most
+$d(V,Y_s)(\|V\|+\|Y_s\|+2\|\Lambda\|)=o(n)$ by the triangle and
+pairing inequalities.
+In units of $S$, put $w=|X|/S$ and $M=m+1$.
+The gap at $w$ is at most $2(1+w)^2/M$ by subtracting adjacent
+levels. This bounds the saturation error too. A second bound is
+$3w+2/M$, since the first gap is $1/m$ and subsequent gaps divided
+by their left endpoint are $M/[j(M-j-1)]\le3$ on the positive side.
+Use the first bound for $|X|\le2|T|$ and the second otherwise.
+By the Gaussian fourth moment and $|X|\le2|X-T|$ in the latter
+case, the $L^2$ cost is $O(S/M)+6\|X-T\|_2=o(S)$.
+GLN's monotone score substitution identifies this cost with flag
+distance. Thus any diverging level cap is compatible with the scale
+and height bounds, using zero at finitely many early widths. A
+diverging depth cap is also compatible by rounding down to a uniform
+depth grid of mesh $o(n)$, using the depth comparison above.
+
+\paragraph{A fixed deletion allowance fails.}
+Take $K=\Q$, $\ell$ odd, and $1\oplus\chi_{\Q(i)}$. Its traces are
+$0,2$, and $b_\pm=(1,\pm1)$ form a basis of the diagonal order.
+The two classes each have asymptotic mass $1/2$ and each rational
+prime has one label. Remove a fraction $\lambda\in(0,1]$ of the
+minus weight and none of the plus weight. Masks of rational primes
+attain this up to $o(1)$ by accumulating weights, since the largest
+normalized prime weight tends to zero. The new proportions tend to
+$(1,1-\lambda)/(2-\lambda)$. At full depth the squared distance
+divided by $nL$ tends to $2\lambda^2/(2-\lambda)^2$, giving $2/9$
+at $\lambda=1/2$. The deleted mass can thus be arbitrarily small
+and fixed. Even a positive allowance proportional to $x/\log x$
+primes permits such a mask for small $\lambda$, since each raw weight
+is at least $(\log x)/(e^{1/2}x)$ and total raw mass is bounded.
+Equal reweighting of just one prime per class works. All output
+tests still apply, even at the good prime $5$ with $\ell=5$ and
+$j=n^2$. The criterion concerns finite-image frame averages only.
+
+\begin{thebibliography}{9}
+\bibitem{gln}
+Anonymous, \href{https://github.com/constantterm/gln/tree/9924a353b78b2920c20fdf585ae0e302d6206451}{\emph{GLN}},
+revision \texttt{9924a353}, \emph{Motives/AbelianVarieties/Shtukas}.
+In particular see \emph{Statement/RepresentationHasShtuka},
+lines 15--54, \emph{Fibre/Defs}, 63--134, \emph{State/Defs},
+\emph{Noise/Defs}, 182--195, \emph{Average/LowFlags}, 185--230,
+and \emph{Shtuka/OutgoingMorphisms}, 17--72.
+For products see \emph{DirectSumVirtualLattices},
+\texttt{isLattice\_sum}, and \emph{Shtuka/Lemmas},
+\texttt{isLattice\_transport}. For scores see
+\emph{GaussianModel/Foundations/Flag/MonotoneFunctions},
+86--117.
+\bibitem{purity}
+Anonymous, \emph{GLN}, same revision,
+\emph{Results/Clauses/IntegralRepresentations/Statement},
+89--106, 145--157, and \emph{Results/Main}, 146--149.
+\end{thebibliography}
+\end{document}

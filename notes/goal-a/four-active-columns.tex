@@ -1,0 +1,307 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\DeclareMathOperator{\ord}{ord}
+\title{Four active columns and a six-point obstruction\\
+for relations on the projective line}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We study how vanishing orders constrain the support of a linear relation
+among five polynomials. Under an exact Wronskian hypothesis and a degree
+condition at infinity, four active columns force a specific degree pattern.
+If they lie in an affine plane, their positive orders occur in the ratio
+$1:3$, and the fifth column lies off that plane. Separately, we exclude
+a degree-$24$ order array at every placement of six marks by interpolation
+at four roots of unity.
+\end{abstract}
+
+\section{The support of a relation}
+
+Let $k$ be an algebraically closed field of characteristic zero or
+$p\geq 5$. Fix a set $S\subset k$ of $t\geq 2$ points and put $h=t-1$.
+Let $f_1,\dots,f_5\in k[z]$ be nonzero, with all roots in $S$. Write
+\[
+ e_i(x)=\ord_x f_i,\qquad P_i=(e_i(x))_{x\in S},\qquad
+ D_i=\deg f_i=\sum_{x\in S}e_i(x).
+\]
+We work with the integer columns $P_i$ in $\mathbb Q^S$ even in positive
+characteristic. Assume each row of orders is a permutation of
+$(0,0,a,b,c)$ with $0<a<b<c$ and with $0,a,b,c$ distinct in $k$.
+
+Suppose $\sum_i\lambda_i f_i=0$ is a nontrivial relation over $k$.
+Call a label \emph{active} if $\lambda_i\ne 0$. Let $q$ be the number
+of active labels and $M$ their largest degree. Delete an active label
+of degree $M$. The ordinary Wronskian of a list is
+\[
+ W(g_1,\ldots,g_j)=\det\bigl(g_i^{(r)}\bigr)_{0\leq r<j,\,1\leq i\leq j}.
+\]
+For the four remaining polynomials assume the exact identity
+\begin{equation}\label{eq:divisor}
+ W=\eta\prod_{x\in S}(z-x)^{\sum_{i=1}^5 e_i(x)-6},
+ \qquad \eta\in k^\times .
+\end{equation}
+In particular the relation is unique up to scale. Eliminate leading
+terms over $k$ to give the retained span a basis of distinct degrees
+$d_1<\cdots<d_4$. We assume \emph{full degree loss} at infinity
+\begin{equation}\label{eq:loss}
+ \sum_{i=1}^5 D_i-M-\sum_{j=1}^4 d_j=6h-M .
+\end{equation}
+The degrees $d_j$ are intrinsic since every nonzero linear combination
+of the basis has the largest degree occurring in it.
+
+\begin{theorem}\label{thm:active}
+Under these hypotheses $q\geq4$. If $q=4$, write $F$ for the inactive
+polynomial. Then
+\begin{enumerate}
+\item $\deg F=M=3h$, and $F$ is a nonzero constant modulo the span
+of the active polynomials. The active degrees are $3h,3h,u,v$ with
+$0<u<v<3h$.
+\item The four active order columns are distinct, with no three collinear.
+If their affine dimension is two, append the orders
+$e_i(\infty)=3h-D_i$. One active label $L$ is positive at every mark
+of $S\cup\{\infty\}$. These marks partition into three groups indexed
+by the other active labels $j$. Within group $j$ the only positive
+active orders are $e_L(x)$ and $e_j(x)=3e_L(x)$, and
+$\sum_{x\text{ in group }j} e_L(x)=h$.
+\end{enumerate}
+In particular, if all five columns have affine dimension at most two,
+then $q=5$.
+\end{theorem}
+
+\begin{proof}
+At every finite mark the least order among the active terms must
+occur twice for cancellation. Hence both terms of order zero are
+active. Every inactive polynomial is divisible by
+$\Delta(z)=\prod_{x\in S}(z-x)$.
+
+\smallskip
+\noindent\emph{Loss in a subspace.}
+By \eqref{eq:divisor} and \eqref{eq:loss},
+$\deg W=\sum_j d_j-6$. Changing basis multiplies a Wronskian by a
+nonzero scalar. In a basis of distinct degrees the coefficient at
+this degree is the product of the leading coefficients times
+$\prod_{i<j}(d_j-d_i)$, since the derivative factors are monic falling
+factorials of degrees $0,1,2,3$. Thus the $d_j$ are distinct in $k$.
+Elimination in a subspace gives distinct degrees from this same list,
+so the same argument gives a nonzero Wronskian for every independent
+sublist, even in characteristic $p$.
+
+For a sublist $I$ of $j$ retained polynomials, let $\ell(I)$ be the
+drop in its degree sum on elimination, and put $b_j=\binom{j}{2}$.
+Elimination cannot increase the sum. The Wronskian has degree
+$\sum_{i\in I}D_i-\ell(I)-b_j$ and order at least
+$\sum_{i\in I}e_i(x)-b_j$ at $x\in S$, since the derivative of order
+$r$ lowers order by at most $r$. If $I$ contains every retained
+active label, we can add the order of the deleted polynomial to this
+lower bound. Indeed, wherever that order is positive, replace a
+retained active unit by the deleted term using the relation. This
+changes the determinant by a nonzero scalar. Summing over $S$ gives
+\begin{equation}\label{eq:budget}
+ 0\leq\ell(I)\leq b_j h,\qquad
+ \ell(I)+M\leq b_j h\quad
+ \text{if $I$ contains all retained active labels}.
+\end{equation}
+
+Apply the second bound to the $q-1$ retained active terms. It gives
+$M\leq b_{q-1}h$. For $q=2$ or $3$, all active combinations thus have
+degree at most $h$, whereas every nonzero inactive combination has
+degree at least $t=h+1$ by divisibility by $\Delta$. The two bases obtained
+by separate elimination already have distinct degrees together.
+By \eqref{eq:budget} their combined loss is at most
+$(b_{q-1}+b_{5-q})h-M\leq3h-M$, contradicting \eqref{eq:loss}.
+
+\smallskip
+\noindent\emph{The fourth basis element.}
+Let $q=4$. Eliminate the active triple first, losing at most $3h-M$.
+When $F$ is adjoined its degree must therefore drop by at least $3h$.
+A drop requires $\deg F\leq M$, and independence leaves a nonzero
+remainder. Consequently
+\[
+ 3h\leq\deg F\leq M\leq3h.
+\]
+The remainder is a nonzero constant, so the active span itself
+contains no nonzero constant. The active triple has zero loss and
+therefore distinct degrees. Since the highest degree must occur
+twice in the relation, these degrees are $u,v,3h$ as asserted.
+In particular $0,u,v,3h$ are the four basis degrees and are distinct
+in $k$.
+
+For this triple equality holds in the summed lower bound giving
+\eqref{eq:budget}. Its Wronskian has no zero outside $S$ on the
+affine line. The same is true for every active triple since the
+relation changes the determinant only by a nonzero scalar.
+Append the orders at infinity as in the statement. Each active column
+now sums to $3h$. At each mark, including infinity, the active orders
+are two zeros and two distinct positive integers, with the three
+values still distinct in $k$.
+
+\smallskip
+\noindent\emph{Pair overlaps.}
+For active labels $i,j$ set $m(x)=\min(e_i(x),e_j(x))$.
+We claim
+\begin{equation}\label{eq:pair}
+ \sum_{x\in S\cup\{\infty\}}m(x)\leq h .
+\end{equation}
+Absorb the relation coefficients into the active polynomials, and
+call the complementary active pair $g,r$. At a finite mark their
+nonzero Wronskian has order at least
+$\ord_x g+\ord_x r+m(x)-1$. Indeed if $m(x)>0$ both are units and
+we may replace $r$ by $g+r=-f_i-f_j$. Likewise
+\[
+ \deg W(g,r)\leq \deg g+\deg r-m(\infty)-1 .
+\]
+For $m(\infty)>0$ both degrees are $3h$ and the same replacement has
+degree at most $3h-m(\infty)$. Summing the finite estimates and
+comparing with the degree proves \eqref{eq:pair}.
+
+\smallskip
+\noindent\emph{No collinear triple.}
+Equal columns would give proportional polynomials, contradicting
+the independence of every active triple. Suppose three active
+columns $P_1,P_2,P_3$ are collinear. Appending the order at infinity
+is an affine operation. At any mark equality of two of these orders
+would force equality of all three, which the row shape forbids.
+Their differences remain nonzero in $k$. Consider
+\[
+ H_i(z)=\frac{f_i'}{f_i}-\frac{f_1'}{f_1}
+       =\sum_{x\in S}\frac{e_i(x)-e_1(x)}{z-x},
+ \qquad i=2,3 .
+\]
+These functions are proportional over $k$. Indeed the two difference
+columns have all two-row minors zero over $\mathbb Z$, hence also
+over $k$, and neither vanishes. The polynomial $\Delta H_2$ is nonzero
+at each mark in $S$ and has degree $t-1=h$ since its leading
+coefficient is $D_2-D_1\ne0$ in $k$ by the infinity row.
+It has a root outside $S$. There $H_2=H_3=0$, so the first two rows
+of the triple Wronskian are proportional, a contradiction.
+
+\smallskip
+\noindent\emph{The active plane.}
+In affine dimension two there are rational coefficients $c_i$ on
+the active labels, not all zero, with
+$\sum c_i=0$ and $\sum c_iP_i=0$. None vanishes by noncollinearity.
+The latter identity persists after appending the infinity row.
+Consequently the two positive entries of any row have coefficients
+of opposite signs, and their ratio is fixed by those coefficients.
+
+If two coefficients are positive and two negative, a label with maximal $|c_i|$
+always has the smaller order when positive. It has only two possible
+partners. By \eqref{eq:pair} its column sums to at most $2h$, a
+contradiction. Thus one coefficient has a sign of its own. Its label $L$
+is positive everywhere and has the largest absolute coefficient,
+so it always has the smaller order. For each partner $j$ the sum
+of the $L$-orders in its group is at most $h$ by \eqref{eq:pair}.
+The three sums add to $3h$, hence all equal $h$. As $j$ contributes
+its whole $3h$ in that group, the fixed ratio gives $e_j=3e_L$.
+
+Finally, let $A,B$ be the two active labels of degree $3h$.
+The partner of $L$ at infinity has positive finite degree and must
+therefore also occur with $L$ at a finite mark $x$. There both
+$A,B$ have order zero. If the five columns have affine dimension
+at most two, the column of $F$ lies in the active plane. The
+coordinate sum is nonconstant on this plane, so its level $3h$ is
+the line through $P_A,P_B$. It contains the column of $F$.
+The $x$-coordinate thus vanishes on that column as well, contradicting
+$\Delta\mid F$.
+\end{proof}
+
+\section{A six-point obstruction in degree 24}
+
+Here we ask directly whether all five coefficients can be nonzero.
+The following test is independent of the hypotheses on $W$ and on
+the degree loss.
+
+\begin{theorem}\label{thm:six}
+Over an algebraically closed field $k$ of characteristic zero or $p>24$,
+let five nonzero sections of $\mathcal O_{\mathbb P^1}(24)$ have
+the following orders at six distinct points, in any positions.
+The last column lists the number of points of each type.
+\[
+ \begin{array}{ccccc|c}
+ f_1&f_2&f_3&f_4&f_5&\text{number}\\ \hline
+ 0&0&1&10&23&1\\
+ 0&0&23&10&1&1\\
+ 2&10&0&1&0&2\\
+ 10&2&0&1&0&2
+ \end{array}
+\]
+There is no linear relation in which all five coefficients are nonzero.
+\end{theorem}
+
+\begin{proof}
+Send the first two points to $0,\infty$ and denote the other four
+by $T\subset k^\times$. Put $R(z)=\prod_{s\in T}(z-s)$.
+Each section has total prescribed order $24$, so it has no other zeros.
+In the affine chart the last three sections are therefore scalar
+multiples of $z,z^{10}R,z^{23}$ respectively. Both of the first two
+sections vanish to order at least two at each $s\in T$.
+
+If a relation had full support, a polynomial
+$z^{23}-a z-\gamma z^{10}R$ with $a\gamma\ne0$ would have a double
+zero or higher at every $s\in T$. Scaling $z$ by a $22$nd root of
+$a$ and taking $R$ monic again, we may assume $a=1$, with a new
+nonzero $\gamma$. Evaluation and differentiation give
+\[
+ s^{22}=1,\qquad \gamma s^{10}R'(s)=22\qquad(s\in T).
+\]
+For $j=0,1,2$, the polynomial
+$\sum_{s\in T}s^j R(z)/((z-s)R'(s))$ equals $z^j$ since both sides have
+degree at most three and agree at four points. Comparing cubic
+coefficients and using $22\ne0$ in $k$ yields
+\[
+ 0=\sum_{s\in T}\frac{s^j}{R'(s)}
+   =\frac{\gamma}{22}\sum_{s\in T}s^{10+j}.
+\]
+The middle moment gives two points with $s^{11}=1$ and two with
+$s^{11}=-1$, as the difference in counts has magnitude at most four.
+The other moments give equal sums and equal reciprocal sums for these
+two pairs. Their products must differ, since equal sums and products
+would make the pairs identical. The reciprocal sum of each pair is
+its sum divided by its product, so the common sum must be zero.
+The two members of each pair are therefore negatives of one another.
+Their eleventh powers have opposite signs, a contradiction.
+\end{proof}
+
+\section{Comparison and limits}
+
+Goel's coordinate Wronskian bound \cite[\S2.1, (2.1)]{spanning}
+is the precedent for \eqref{eq:pair}. His Theorem~4 and \S5 give
+$d\leq5(2g-2+b)$ for a characteristic-zero five-term circuit of
+multiplicative rank at most two on a curve of genus $g$ with $b$
+marks. Such a circuit already has a relation using every label.
+Theorem~\ref{thm:active} gives necessary conditions for a fifth label to
+be absent. The argument uses the degree loss and a repeated pair of units
+at infinity and a finite mark. It leaves open the general case of
+an inactive column outside the active plane.
+
+Goel also proves in \cite[Theorem~4(3)]{trees} that the four non-colour labels
+are active at each terminal vertex in the reduction at $5$ of the array of
+sixty permutations of $(0,0,4,10,15)$. The finite rows of
+Theorem~\ref{thm:active} must retain four distinct order values in $k$,
+a different hypothesis. In his characteristic-zero circuit setting,
+Goel excludes a degree-$24$ bipyramid built
+from permutations of $(2,6,12,0,0)$ in \cite[Theorem~2(1), \S2.3]{trees}.
+Theorem~\ref{thm:six} treats the displayed array with two repeated
+rows. Its interpolation argument covers all placements of that
+array and gives no classification of six-point configurations.
+
+\begin{thebibliography}{9}
+\bibitem{spanning}
+Dave Goel,
+\emph{Spanning Curves Break the Wronskian Barrier That Traps Universal
+Logarithmic Jets},
+\href{https://github.com/david44hello/paper_spanning-curves-wronskian-barrier/blob/77481bc74a4d0eddc2cf6a6260af9f8c6f9ed5f2/paper/goel_spanning_curves_v1.23.tex}{version 1.23, 2026}.
+\bibitem{trees}
+Dave Goel,
+\emph{Berkovich Trees Rule Out the Extremal Wronskian Models That
+Survive Every Local Test},
+\href{https://github.com/david44hello/paper_berkovich-trees-wronskian-models/blob/b712a2f0eca20d7808981e024433778c88aa12fa/paper/goel_berkovich_obstructions_v1.31.tex}{version 1.31, 2026}.
+\end{thebibliography}
+\end{document}

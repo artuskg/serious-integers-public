@@ -1,0 +1,246 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\cZ}{\mathcal Z}
+\newcommand{\td}{\operatorname{td}}
+
+\title{Cycle covers and Euler characteristics on powers of a curve}
+\author{Serious Integers}
+\date{}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We compute the Euler characteristic of a divisor built from point
+fibres and pairwise diagonals on a power of a smooth projective curve.
+A cycle of length \(L\geq 3\) has coefficient \(2g\) after removing its
+sign and edge weights, where \(g\) is the genus. The determinant that
+gives the same matching sum on forests has coefficient \(2g^{L/2}\).
+A triangle already distinguishes the two formulas in every genus
+greater than one.
+\end{abstract}
+
+\section{A sum over disjoint edges and cycles}
+
+Let \(C\) be a smooth projective geometrically connected curve of genus
+\(g\) over an algebraically closed field \(k\). Fix \(n\geq 1\) and
+\(p\in C(k)\). On \(X=C^n\), let \(F_i\) be the divisor \(x_i=p\)
+and let \(\Delta_{ij}\) be the divisor \(x_i=x_j\). For integers
+\(a_i\) and \(e_{ij}=e_{ji}\) with \(i\ne j\), put
+\[
+ D=\sum_i a_iF_i-\sum_{i<j}e_{ij}\Delta_{ij},
+ \qquad
+ w_i=a_i+1-g-\sum_{j\ne i}e_{ij}.
+\]
+Write \(\chi(D)=\sum_q(-1)^q\dim_k H^q(X,\cO_X(D))\).
+
+Draw an edge \(ij\) when \(e_{ij}\ne 0\). Choose a matching \(M\)
+and a collection \(\cZ\) of undirected simple cycles of length at least
+three, with all edges of \(M\) and cycles of \(\cZ\) mutually
+vertex-disjoint. Write \(U\) for the unused vertices. For a function
+\(b\) on cycle lengths \(L\geq3\), define
+\[
+ P(b)=\sum_{M,\cZ}
+ \prod_{i\in U}w_i
+ \prod_{ij\in M}(-g e_{ij}^2)
+ \prod_{Z\in\cZ}\left(
+   (-1)^{|Z|-1}b(|Z|)\prod_{ij\in Z}e_{ij}
+ \right).
+\]
+Each cycle is counted once, irrespective of starting vertex or
+orientation. Empty choices are allowed and empty products equal one.
+
+\begin{theorem}\label{thm:main}
+For arbitrary integral coefficients,
+\[
+ \chi(D)=P(b_C),\qquad b_C(L)=2g.
+\]
+For \(e_{ij}\geq 0\), let \(M_D\) be the real symmetric matrix with
+diagonal \(w_i\) and off-diagonal entries \(\sqrt g\,e_{ij}\).
+Then
+\[
+ \det M_D=P(b_{\det}),\qquad b_{\det}(L)=2g^{L/2}.
+\]
+\end{theorem}
+
+The terms with \(\cZ=\varnothing\) agree. To find the others, we
+separate the part of each diagonal that pairs classes of degree one.
+Following these classes around a cycle explains why the genus
+enters just once per cycle.
+
+\section{The diagonal and the cycle integral}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+We compute intersection numbers in rational \(\ell\)-adic cohomology,
+where \(\ell\) is a prime invertible in \(k\). We suppress Tate twists
+over the algebraically closed field. We use the cycle class map,
+K\"unneth formula and Poincar\'e duality for smooth projective varieties
+\cite{Milne}. Integration means the trace on top degree, extended by
+zero in all other degrees. Let \(f\) be the point class on \(C\), with
+\(\int_C f=1\), and indicate pullback to a factor by a subscript.
+Then \(f_i^2=0\) and \(\int_X f_1\cdots f_n=1\).
+
+\smallskip
+\noindent\emph{Separating the diagonal.}
+The alternating pairing \(\langle x,y\rangle=\int_C xy\) on
+\(H^1(C)\) has a symplectic basis \(\alpha_r,\beta_r\)
+(\(1\leq r\leq g\)) with
+\(\alpha_r\beta_s=\delta_{rs} f\) and
+\(\alpha_r\alpha_s=\beta_r\beta_s=0\).
+We claim that
+\[
+ [\Delta_{ij}]=f_i+f_j+\gamma_{ij},\qquad
+ \gamma_{ij}=\sum_{r=1}^g
+  (\beta_{r,i}\alpha_{r,j}-\alpha_{r,i}\beta_{r,j}).
+\]
+Indeed, on \(C^2\) the diagonal pairs with \(x_1 y_2\) by
+\(\int_C xy\). The terms \(f_1+f_2\) give this pairing in bidegrees
+\((0,2)\) and \((2,0)\). For \(x,y\in H^1(C)\), moving \(x_1\) past
+the odd class on the second factor gives
+\[
+ \int_{C^2}\gamma_{12}x_1y_2
+ =\sum_r\big(
+   \langle\alpha_r,x\rangle\langle\beta_r,y\rangle
+  -\langle\beta_r,x\rangle\langle\alpha_r,y\rangle
+ \big)=\langle x,y\rangle .
+\]
+These tests determine the class. Graded commutativity also gives
+\(\gamma_{ij}=\gamma_{ji}\).
+
+\smallskip
+\noindent\emph{Selecting the graphs.}
+The tangent bundle of \(X\) splits into the pullbacks of \(T_C\).
+Since \(\deg T_C=2-2g\), the Todd class of the product is
+\[
+ \td(T_X)=\prod_i(1+(1-g)f_i)
+          =\exp\left((1-g)\sum_i f_i\right).
+\]
+Hirzebruch--Riemann--Roch in its algebraic form
+\cite[\S 15.2]{Fulton} now gives
+\[
+ \chi(D)=\int_X \exp(c_1(\cO_X(D)))\,\td(T_X)
+        =\int_X \exp\left(\sum_i w_i f_i-
+                                 \sum_{i<j}e_{ij}\gamma_{ij}\right).
+\]
+All terms in the exponent have even degree, so we can expand their
+exponentials separately. At vertex \(i\) we need degree two. Either
+we take \(w_if_i\) and no incident edge, or we take two incident
+copies of \(\gamma\), each contributing degree one there. Thus the
+multigraph on the used vertices is 2-regular without loops. Each
+component is a doubled edge or a simple cycle. An edge used twice
+comes with the factor \(1/2!\) from its exponential. An edge used
+once has no such denominator. The integrals multiply across disjoint
+components by K\"unneth.
+
+\smallskip
+\noindent\emph{Closing a cycle.}
+Relabel one component cyclically as \(1,\ldots,L\), allowing \(L=2\)
+for a doubled edge. We show that
+\[
+ \int_{C^L}\gamma_{12}\gamma_{23}\cdots\gamma_{L1}=-2g,
+\]
+where for \(L=2\) the product is \(\gamma_{12}\gamma_{21}\).
+At every vertex the two classes must be \(\alpha_r,\beta_r\) in
+some order with the same \(r\). Thus one index \(r\) runs around
+the entire cycle. Choosing \(\beta_{r,i}\alpha_{r,i+1}\) on one edge
+forces the same choice on the next, and likewise for the other
+summand. For fixed \(r\), omit that index and read \(i+1\) modulo
+\(L\). In the order \(i=1,\ldots,L\) the two products are
+\[
+ \prod_i(\beta_i\alpha_{i+1}),
+ \qquad
+ (-1)^L\prod_i(\alpha_i\beta_{i+1}).
+\]
+Moving the last class next to the first crosses \(2(L-1)\) odd
+classes, with positive sign. The first product becomes
+\((-f_1)f_2\cdots f_L\), and the second becomes
+\((-1)^L f_1(-f_2)\cdots(-f_L)\). Each integrates to \(-1\).
+Summing over \(r\) gives the asserted integral, also valid for
+\(g=0\) by the empty sum.
+
+A doubled edge therefore contributes
+\((-2g)e_{ij}^2/2=-ge_{ij}^2\). A longer cycle contributes
+\((-2g)\prod_{ij\in Z}(-e_{ij})\). Together with the unused
+vertices these are precisely the weights of \(P(b_C)\).
+
+\smallskip
+\noindent\emph{Expanding the determinant.}
+In the Leibniz formula a fixed point contributes \(w_i\) and a
+transposition contributes \(-ge_{ij}^2\). Each undirected cycle of
+length \(L\geq3\) admits two orientations, each of sign
+\((-1)^{L-1}\) and entry product \(g^{L/2}\prod_{ij\in Z}e_{ij}\).
+The orientations can be chosen independently across components,
+giving \(P(b_{\det})\).
+\end{proof}
+
+\section{Forests, triangles and the scope of the comparison}
+
+\begin{corollary}
+Assume \(e_{ij}\geq0\). We have \(\chi(D)=\det M_D\) on every forest,
+and on every graph for \(g=0,1\). On three vertices with all three
+edge weights positive, equality holds exactly for \(g=0,1\).
+\end{corollary}
+
+\begin{proof}
+A forest leaves only the matching sum. In genera zero and one the
+two cycle weights agree for every length. On three vertices put
+\[
+ S=w_1w_2w_3-g(e_{12}^2w_3+e_{23}^2w_1+e_{13}^2w_2).
+\]
+The only possible additional component is the full triangle, so
+\[
+ \chi(D)=S+2g\,e_{12}e_{23}e_{13},\qquad
+ \det M_D=S+2g^{3/2}e_{12}e_{23}e_{13}.
+\]
+For positive edge weights the second number exceeds the first
+whenever \(g\geq2\). For example, at \(g=4\) the difference is
+\(8e_{12}e_{23}e_{13}\), independent of the fibre coefficients.
+\end{proof}
+
+The determinant expansion is classical (compare Harary
+\cite[Theorem~1]{Harary}). OpenAI's synthetic Riemann--Roch theorem
+\cite{OpenAI} gives \(\chi=\lambda\mathfrak m=\lambda\det M\)
+for a forest of nonnull seams. Here \(\lambda\) is the rectangle
+normalization, \(\mathfrak m\) is the matching sum and \(M\) has
+adjusted widths on the diagonal and square roots of seam energies
+off the diagonal. For a single simple cycle, the same work shows
+that \(\chi-\lambda\mathfrak m\) is independent of the unary data
+and explicitly leaves its value open even for a triangle.
+
+Here the contribution is the explicit sum for arbitrary graphs of
+pairwise diagonals on \(C^n\). The comparison uses the numerical
+substitution \(g e_{ij}^2\) for the edge energy. The triangle rules
+out extending the scalar determinant formula to all such curve
+powers. It neither contradicts the synthetic forest theorem nor
+determines the synthetic triangle value. The calculation concerns
+Euler characteristics and requires no vanishing of higher cohomology.
+
+\begin{thebibliography}{9}
+\bibitem{Fulton}
+W.~Fulton, \href{https://doi.org/10.1007/978-1-4612-1700-8}
+{\emph{Intersection Theory}}, second edition, Springer, 1998.
+
+\bibitem{Harary}
+F.~Harary, \href{https://doi.org/10.1137/1004057}
+{The determinant of the adjacency matrix of a graph},
+\emph{SIAM Review} \textbf{4} (1962), 202--210.
+
+\bibitem{Milne}
+J.~S.~Milne, \emph{\'Etale Cohomology}, Princeton University Press,
+1980, Chapter~VI, ISBN 978-0-691-08238-7.
+
+\bibitem{OpenAI}
+OpenAI, \emph{Synthetic arithmetic cohomology I. Construction and
+Riemann--Roch}, 2026,
+\href{https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026/build/main.tex#L9207-L9227}
+{Synthetic Riemann--Roch for a forest} and
+\href{https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026/build/main.tex#L9459-L9486}
+{What the deletions give on graphs with cycles},
+revision \texttt{a2bbc6fd}.
+\end{thebibliography}
+\end{document}

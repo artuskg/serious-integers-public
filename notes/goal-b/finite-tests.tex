@@ -1,0 +1,668 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\E}{\mathbb E}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\Utest}{\mathsf U}
+\newcommand{\Ftest}{\mathsf F}
+\newcommand{\Ptest}{\mathsf P}
+\newcommand{\Ztest}{\mathsf Z}
+\newcommand{\grad}{\nabla}
+\newcommand{\htc}{\mathcal H}
+\newcommand{\eps}{\varepsilon}
+\title{One free action and one scale for trace fibre tests}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We reduce the GLN trace fibre condition to finite tests on a free action
+with $(m!)^m$ orbits and marks of either sign with first factor of size
+$2^m$. A model may be chosen after each finite set of tests. Changing
+the complementary partition controls the negative sign at bounded cost
+as the number of copies grows. We also give a countable family of
+rational inequalities for fixed field data. Averaging dilations of the
+pairings and gradients reduces the test scale to one.
+\end{abstract}
+
+\section{The trace condition}
+
+We use the trace model of the anonymous GLN authors \cite{gln}.
+Here are its axioms, also specifying the numerical inequalities used
+below. All alphabets are nonempty and finite. Each has a complete
+metric cone with origin, a multiplicative action of the nonnegative
+reals and an addition $\oplus$. Write
+$\rho(x,y)=\dist(x,y)^2$, $N(x)=\rho(x,0)=\|x\|^2$ and
+$2I(x,y)=N(x)+N(y)-\rho(x,y)$. Require
+\[
+ I(ax,y)=aI(x,y),\qquad
+ \rho(z,(x\oplus y)/2)\le
+ \tfrac12(\rho(z,x)+\rho(z,y))-\tfrac14\rho(x,y).
+\]
+Bijections act functorially by relabellings $R$ preserving $I$.
+The product operation $x\boxplus y$ on the product alphabet respects
+product relabellings, reassociation and interchange, and $I$ adds on
+paired products. Whole directions $w_A^+$ respect relabellings and
+products. They have $N(w_A^+)=\log |A|$ and opposites $w_A^-$ with
+$w_A^+\oplus w_A^-=0$ and $I(z,w_A^+)+I(z,w_A^-)=0$ for every $z$.
+A mark is $w_A^\pm\boxplus0_B$ carried by any bijection
+$A\times B\to\Omega$. For two positive marks on $\Omega$, if equality
+of their first coordinates defines the same relation within each
+colour of a colouring, their squared distance is at most four times
+its entropy $-\sum_{i:q_i>0}q_i\log q_i$ for uniform sampling and
+colour frequencies $q_i$.
+
+Each integer $p\ge0$ has a nonempty finite set of places, always
+averaged uniformly. Each place $v$ at $p$ has a pairing $\beta$
+invariant under simultaneous relabelling and additive on paired
+products. It dominates $I$, vanishes on $(y,0)$, is homogeneous in
+the first variable and satisfies
+\[
+ 2\big(\beta(y,x)-\beta(y',x)-\beta(y,x')+\beta(y',x')
+          +\beta(x,x')\big)
+ \le \rho(y,y')+N(x)+N(x').
+\]
+At primes also require $\beta(y,ax)\le a\beta(y,x)$ for $a\ge1$.
+A height certificate $\htc(y,c)$ requires $c\ge0$, persists on
+increasing $c$, scales with $y$, is preserved by relabelling and adds
+under either sum. Both whole directions have certificate zero.
+For arrays on a finite prime set $Q$ the gradient $u=\grad_Q z$
+respects paired products on the same support and satisfies
+\[
+ \begin{aligned}
+ F_z(y)&=\sum_{p\in Q}\log p\,\E_v\beta_{p,v}(y,z_{p,v}),\\
+ F_z(y)&\le I(y,u)+c\quad\text{if }\htc(y,c),\qquad
+ \htc(u,F_z(u)-N(u)).
+ \end{aligned}
+\]
+
+Write $\Utest(c)$ for GLN's \emph{UPlus} with exponent $c\in\mathbb N$
+fixed. For every finite Galois $F/\mathbb Q$, integer $f\ge c$ above
+all ramified primes and real
+$\gamma\ge\max(2,f,\log|\operatorname{disc}F|/[F:\mathbb Q])$,
+one model and place labels in $G=\operatorname{Gal}(F/\mathbb Q)$
+must work simultaneously. At primes $p\ge f$ the labels have the law
+of inverse arithmetic Frobenius, uniform on the conjugacy class
+\cite[Primes, Frobenius, lines 13--19 and 202--221]{gln}.
+For every $G$-action and mark $x$ on its alphabet, let $\sigma_{p,v}$
+act by the label. For real $L\ge\gamma$, $1/L\le w\le1$, $b,\nu>0$ put
+\[
+ \begin{aligned}
+ S&=\|x\|,\quad \eps=S/L,\quad D=\gamma+\log L,\quad P=L^c,\\
+ d&=b\nu/D^c,\quad A_*=bP(1+\nu),\quad J=P(1+\nu^{-1}),\\
+ \eta(X)&=(bX)^{-1}\grad_{[X,e^wX)\cap\{\text{primes}\}}
+       \big((bX/\ell) R(\sigma_{\ell,v})x\big)_{\ell,v},\\
+ Y_{p,j}(v)&=R(\sigma_{p,v}^{-j})\eta(p^j\nu),\qquad
+ \beta_d(y,h)=\beta_{p,v}(y,dh)/d,\\
+ D_d(y,h)^2&=N(y)+N(h)-2\beta_d(y,h).
+ \end{aligned}
+\]
+Take $X>0$ and the nonnegative square root for $D_d$.
+There must be $h$ with $\htc(h,A_* S^2)$ and a finite prime set $E$ of
+logarithmic mass $\sum_{p\in E}\log p\le J$ such that
+$\E_v D_d(Y_{p,j}(v),h)\le\eps$ for every prime $p\ge f$ outside $E$
+and every integer $j\ge1$. For $\nu\ge P$ the mean bound must also
+hold with $h=\eta(\nu)$ and no exceptions. This order of arguments
+follows by simultaneous relabelling. The partition need not respect
+the action.
+
+\section{Free actions and exact costs}
+
+For $C\ge2$ integral use the same data with $c=C$. Fix canonical places
+at every prime $p\ge f$ by using the least common denominator of the law
+and the indicated multiplicities. Elsewhere use one place labelled by
+the identity. Define
+\[
+ \begin{aligned}
+ T&=\max\{65536,f(1+\nu^{-1}),64L^2 D^C J\},\\
+ Q&=\{q\text{ prime}\mid T<q\le16T\},\qquad W=\sum_{q\in Q}\log q .
+ \end{aligned}
+\]
+With $B=A_*/4$ and $s=B/W$ use the specific point
+\[
+ r=\begin{cases}
+ B^{-1}\grad_Q(sY_{q,1}(v))_{q,v} &\nu<P,\\
+ \eta(\nu)&\nu\ge P.
+ \end{cases}
+\]
+Set $e_{p,j}=\E_v D_d(Y_{p,j}(v),r)^2$ except that for $p\nu<f$
+set $e_{p,j}=\eps^2$ without evaluating the window. Test
+\begin{align}
+ \sum_{p\in I_0}(\log p)(e_{p,j(p)}-5\eps^2/8)
+    &\le 3J\eps^2/8 &&(\nu<P),\label{list}\\
+ e_{p,j}&\le\eps^2 &&(\nu\ge P).\label{large}
+\end{align}
+Here $I_0$ is any finite set of distinct primes $p\ge f$ with one
+arbitrary positive integer $j(p)$ at each. In \eqref{large} take any
+one such prime and exponent.
+
+In $\Ftest(C)$ quantify over $F,f,\gamma$ as above and then every
+integer $m\ge2$. Write $M=(m!)^m$, $H=M|G|$, $u=2^m$.
+Use only the action $g(i,k)=(i,gk)$ on $[M]\times G$ and the marks
+of either sign from all bijections $[u]\times[H/u]\to[M]\times G$,
+where $[n]=\{1,\ldots,n\}$. For each finite selection of tests
+\eqref{list}--\eqref{large}, allowing different marks and parameters,
+require one model on the canonical places passing that selection.
+
+\begin{theorem}\label{main}
+With the integer-weight version $\Ptest$ defined in Section~\ref{diagrams}
+and the rational tests $\Ztest,\Ztest_1$ of Section~\ref{rat}, we have
+\[
+ \begin{aligned}
+ \Ftest(C)&\iff\Ptest(C) \quad\Longrightarrow\quad \Utest(C),\\
+ \Ztest(C)&\iff\Ztest_1(C) \quad\Longrightarrow\quad \Utest(2C),\\
+ \Utest(c)&\Longrightarrow \Ftest(10c+10)\ \text{and}\ \Ztest_1(10c+10).
+ \end{aligned}
+\]
+The forward reductions need only unboundedly many $m$ for each fixed
+choice of the preceding data.
+\end{theorem}
+
+\subsection*{Estimates and the prime band}
+
+Here and below a larger $T$ is equally valid for the following lemma.
+We supply the estimates so the reduction can be used independently.
+
+\begin{lemma}\label{band}
+On all actions and marks, \eqref{list}--\eqref{large} on one model
+give the required fibres at $C$. Conversely $\Utest(c)$ gives the tests
+on canonical places at $C=10c+10$.
+\end{lemma}
+\begin{proof}
+Scaling $y,y'$ together in the four-point bound and optimizing the
+quadratic bounds the absolute rectangular difference by
+$\dist(y,y')D_1(x,x')\le\dist(y,y')\dist(x,x')$.
+Indeed the constant term is $D_1^2\ge0$ by taking $y=y'=0$, and
+interchanging $y,y'$ yields the other sign. The same holds for
+$\beta_d$ by scaling all four arguments by $d$ and dividing by $d^2$.
+In particular each variable is Lipschitz with constant the norm of
+the other and $|\beta_d(y,x)|\le\|y\|\|x\|$. Thus
+$|\|y\|-\|x\||\le D_d(y,x)\le\dist(y,x)$.
+The prime scaling law makes $D_d$ nondecreasing in $d$.
+
+For $u=\grad_Q z$, $u'=\grad_Q z'$ the two support inequalities with
+each gradient tested at the other's certificate give
+\begin{equation}\label{lip}
+\begin{aligned}
+ \rho(u,u')&\le(F_z-F_{z'})(u)-(F_z-F_{z'})(u')\\
+ &\le \dist(u,u')\sum_{p\in Q}\log p\,\E_v\dist(z_{p,v},z'_{p,v}).
+\end{aligned}
+\end{equation}
+This proves uniqueness, dependence only on the displayed entries,
+and equivariance. Indeed relabelling the gradient of $z$ preserves
+its certificate and gives support for the relabelled array by
+applying the inverse relabelling to every test point.
+For $K=\sum_{p\in Q}\log p\,\E_v\|z_{p,v}\|$, the gradient has norm
+at most $K$ and certificate at most $K^2/4$, since
+$0\le F_z(u)-N(u)\le K\|u\|-N(u)$.
+
+Write $\vartheta(t)=\sum_{p\le t}\log p$ over primes. We have
+$\vartheta(t)\le t\log4$ for $t\ge0$ by induction on integers.
+At $2n+1$ bound the product of primes from $n+2$ to $2n+1$ by
+$\binom{2n+1}{n}\le4^n$, and at even integers above two use the
+preceding odd integer. For $t\ge65536$, $n=\lfloor t/2\rfloor$ gives
+\[
+ (t-2)\log2-\log(t+1)\le\log\binom{2n}{n}
+ \le\vartheta(t)+\sqrt t\log t.
+\]
+The largest binomial coefficient dominates the mean, and each prime
+power contributes at most one to the valuation by the floor formula.
+Primes above $\sqrt t$ occur at most once. Each smaller prime
+contributes at most $\log t$ including all its powers.
+Both $\log(t+1)$ and $\sqrt t\log t$ are at most $t/16$ there by
+monotonicity of their ratios to $t$. Hence $\vartheta(t)\ge t/4$,
+$W\ge T$ and $s\le d/(256L^2)$. The window weight
+$\sum\log\ell/\ell\le e\log4<4$. Thus $\eta(X),Y_{p,j}$ and $r$
+have norm at most $4S$. Applying the certificate bound before
+normalizing gives at most $4BS^2$ for the small branch of $r$ and
+$4b\nu S^2$ for the large one, both at most $A_* S^2$.
+
+For $S>0$ in the small branch discard primes $p\ge f$ with
+$p\nu<f$ or some $e_{p,j}>\eps^2$.
+On each finite subset choose offending powers, arbitrary at low primes.
+Each summand in \eqref{list} is at least $3\eps^2\log p/8$,
+so the entire set has mass at most $J$ and is finite.
+In \eqref{large} nothing is discarded. Cauchy's inequality gives the
+mean bound. At $S=0$ all actual errors vanish.
+
+Conversely use $\Utest(c)$ at $L_0=144L^2\le L^{10}$.
+Since $\gamma+\log L_0\le2D+5\le D^4$, the old depth $d_0\ge2d$,
+height bound $H_0\le A_* L^{-10}S^2$ and mass bound $J_0\le JL^{-10}$.
+The old witness $h$ has norm at most $5S$ by the mean bound at any
+unexceptional prime. Hence off its exceptions the second moment at
+$d_0$ is at most $9S^2/L_0=\eps^2/16$, since $D_{d_0}\le9S$
+there. The prescribed point has norm at most $4S$ and
+$\nu\ge P$ implies $\nu\ge L_0^c$. This proves
+\eqref{large} directly using the prescribed old point.
+
+For $\nu<P$ write bars for the place mean with weights $\log q/W$
+and $Y=Y_{q,1}$. The exceptional terms cost at most
+$81S^2J_0/W$, giving $\overline{D_{d_0}(Y,h)^2}\le\eps^2/8$.
+We use GLN's swap estimate \cite[Traces, Pairing, lines 219--225]{gln},
+\[
+ \beta_{d_0}(Y,h)\le\beta_s(h,Y)+\theta N(Y)/2,\qquad
+ \theta=1/(256L^2),\quad 0<s\le\theta d_0 .
+\]
+Indeed the rectangular estimate gives
+$N(h)-\beta_{d_0}(h,y)\le\|h\|D_{d_0}(y,h)$.
+Completing the square gives
+$2(\beta_{d_0}(y,h)-\beta_{d_0}(h,y))\le N(y)$.
+Use $y=\theta Y$, divide by $\theta$ and decrease the depth.
+Support gives $\overline{\beta_s(h,Y)}\le I(h,r)+H_0/B$ and
+$\|r\|\le\overline{\|Y\|}$. Consequently
+\[
+ \rho(h,r)\le\eps^2/8+16\theta S^2+2H_0/B\le7\eps^2/32.
+\]
+By the second-variable bound,
+\[
+ \begin{aligned}
+ &\tfrac12 D_{d_0/2}(y,r)^2-D_{d_0}(y,h)^2\\
+ &\quad\le-\tfrac12 N(y)+\tfrac12 N(r)-N(h)+2\|y\|\dist(h,r/2)
+ \le\rho(h,r),
+ \end{aligned}
+\]
+where the last step maximizes the quadratic in $\|y\|$.
+Thus off the old exceptions the actual second moment at $d$ is at
+most $9\eps^2/16$. Elsewhere it is at most $64S^2$. Low primes have
+mass at most $2L/\nu$, so the left side of \eqref{list} is at most
+$64S^2J_0+(3/8)\eps^2\,2L/\nu\le(3/8)\eps^2J$,
+using $(512/3)L^{-8}+2L/P\le2/3+1/256$.
+
+Finally the least denominator divides the old place count by testing
+label indicators. Split each label into equal blocks, one per canonical
+copy, all blocks at that prime of the same size. Use one block elsewhere.
+Average pairings within blocks and replicate gradient inputs to their
+members. All pairing laws survive averaging and both gradient
+inequalities follow because each new $F_z$ is the old functional
+on replicated inputs. Replication commutes with paired products,
+giving the gradient product identity.
+The cone and certificates are unchanged. Each evaluated window starts
+at or above $f$, since $q\nu\ge f$ on the band, low primes were
+flagged and $\nu\ge P$ suffices in the large branch.
+Thus window inputs replicate exactly, as do the inputs of the band
+gradient. The new squared errors are block averages of the old ones.
+\end{proof}
+
+\section{Compact convex diagrams}\label{diagrams}
+
+Fix the places. Use a sort $[n]$ for each $n\ge1$, all permutations
+and fixed enumerations of products. Form finite terms from zero,
+$w^\pm$, scalar multiplication, both sums, relabellings and gradients
+with term entries on finite prime supports. Give terms radius bounds
+$R_t$ starting at zero or $\sqrt{\log n}$, preserved by relabelling,
+scaled by scalars and added at either sum. For a gradient take
+$\sum\log p\,\E_v R_{z_{p,v}}$. Use only the coordinates
+\[
+ 0\le\rho(t,t')\le(R_t+R_{t'})^2,\qquad
+ |\beta_{p,v}(t,t')|\le R_t R_{t'}
+\]
+on pairs of the same sort. The following are the background rows.
+They are closed affine conditions on these coordinates.
+
+\begin{enumerate}
+\item Use the formulas for $N,I$ from Section 1. Require symmetry
+and zero diagonal for $\rho$, and for each rational $a>0$ impose
+$\rho(x,z)\le(1+a)\rho(x,y)+(1+1/a)\rho(y,z)$.
+Impose the action laws, the two cone formulas, relabelling,
+product, whole, splitting and colouring laws and all pairing laws
+of Section 1 at all terms. Encode point equality by $\rho=0$.
+\item Require the gradient product identity. Assign a number $h(t)$
+to each \emph{expression}, zero on the constants, preserved by
+relabelling, scaled by scalars and added at either sum. At a gradient
+$u=\grad_Q z$ use $h(u)=F_z(u)-N(u)$. Require $h(t)\ge0$ and
+$F_z(t)\le I(t,u)+h(t)$ for every such $u$ and every $t$ of its sort.
+\item Include the following continuity bounds. Scaling multiplies
+$\rho$ by the squared scalar, and $\rho(ax,bx)=(a-b)^2N(x)$.
+Relabellings preserve $\rho$, products add it and cone sums cost at
+most twice the sum of the two input squared distances.
+For gradients on the same support use
+\[
+ \rho(u,u')\le \Big(\sum_{p\in Q}\log p\Big)
+         \sum_{p\in Q}\log p\,\E_v\rho(z_{p,v},z'_{p,v}).
+\]
+For rational $a>0$ require
+$2|\beta(y,x)-\beta(y',x)|\le a\rho(y,y')+N(x)/a$
+and the analogous bound changing $x$ with $N(y)$ on the right.
+\end{enumerate}
+
+\begin{lemma}\label{compact}
+The background solutions are precisely the diagrams obtained by
+evaluating terms in models on these places. They form a compact convex
+set. Additional closed rows have a simultaneous solution whenever all
+finite selections of rows do.
+\end{lemma}
+\begin{proof}
+In a model each $h(t)$ is a valid certificate by induction, including
+zero by scaling. The pairing bounds and \eqref{lip} give the stated
+continuity estimates by Young's and Cauchy's inequalities.
+For the cone estimates, taking arbitrarily large multiples of $z$
+in the midpoint inequality gives
+$I(z,x\oplus y)\ge I(z,x)+I(z,y)$. At zero it gives
+$N(x\oplus y)\le N(x)+N(y)+2I(x,y)$, and superadditivity twice
+gives the reverse. Expanding $\rho(x\oplus z,y\oplus z)$ now gives
+at most $\rho(x,y)$ by superadditivity. Apply the triangle inequality
+to change both inputs. These identities also show that a map preserving
+$I$ preserves addition. The sum of the images and image of the sum
+have equal norms and mutual inner product at least that squared norm.
+This applies to $\boxplus$ from the product cone with inner product
+the sum. Preservation of scaling follows by the same distance expansion.
+
+Conversely take the infimum in $a$ in the first row to obtain the
+triangle inequality for $\sqrt\rho$, including zero sides. Quotient
+by zero distance and complete. The continuity rows extend each
+operation and pairing uniquely. For pairings the infimum in $a$ uses
+the \emph{actual} norm of the other argument, which stays bounded on
+a Cauchy sequence even when the term radii diverge. All identities
+pass to limits, including paired gradients since the arrays are finite.
+Define $\htc$ on each completion as the closure of
+$\{([t],c): c\ge h(t)\}$ in point times real space.
+It is upward closed by translation, is nonnegative and obeys the
+algebraic rules by approximating certified pairs. Approximate a
+gradient's array by term arrays. Their output points and certificates
+$F_z(u)-N(u)$ converge to the required pair. Simultaneous approximation
+of the array and any certified pair proves the support inequality.
+Equal points can have different term certificates. No finite
+certificate on every point is required.
+
+For unrestricted input arrays ignore entries off the support, and
+return zero on supports containing a nonprime, where there are no
+gradient requirements. Enumerate arbitrary finite alphabets to
+transport the sorts, using the change from the product enumeration
+to the chosen enumeration for each product. Product relabelling,
+associativity up to relabelling and interchange give the required
+identities. Finally the coordinate intervals have compact product
+by Tychonoff's theorem. Intersect the closed rows and use the finite
+intersection property. The background intersection is convex by
+linearity.
+\end{proof}
+
+A test has an affine violation $V$ equal to its left side minus its
+right side, using $\eps^2=N(x)/L^2$ and the displayed formula for
+$D_d^2$. In $\Ptest(C)$ retain the quantifiers of $\Ftest(C)$
+through $m$. For any finite selection of background rows and tests,
+and any nonnegative integer weights $\lambda_i$ on the tests,
+require coordinates in their intervals satisfying the selected
+background rows and $\sum_i\lambda_i V_i\le0$.
+Coordinates may depend on the weights.
+
+Here is the finite separation argument. Zero weights ensure a nonempty
+compact convex domain before imposing the tests. In its image under
+the vector of violations minimize $\|v_+\|^2$ with positive part taken
+coordinatewise. If the minimum is positive, differentiation along
+segments to every image point $z$ gives
+$v_+\cdot z\ge\|v_+\|^2>0$. Approximate $v_+$ by a nonnegative
+rational vector, retaining strict separation by compactness, and clear
+denominators. This contradicts the weighted test. Hence all the selected
+tests hold somewhere simultaneously. Lemma~\ref{compact} proves
+$\Ptest(C)\Rightarrow\Ftest(C)$, and evaluation gives the converse.
+The same argument works if a genuine model is chosen after the weights.
+
+\section{Encoding both signs on the free action}
+
+By Lemma~\ref{compact} choose a diagram passing all the tests at each
+available $m$. We will pass to a limit of these diagrams. For a fixed
+action, \eqref{lip} and the window weight show that $\eta(X)$ and
+$Y_{p,j}$ are $4$-Lipschitz in $x$. So is $r$, since $sW/B=1$.
+For two inputs of norms $S,S'$ it follows that
+\[
+ |e_{p,j}(x)-e_{p,j}(x')|\le64(S+S')\dist(x,x').
+\]
+Indeed the two squared norms cost at most $32(S+S')\dist(x,x')$
+together and twice the pairing costs at most the same by the two
+one-variable bounds. The low-prime convention also satisfies this.
+
+Fix an action $\alpha$ on $n$ letters and a mark with $a=|A|\ge2$.
+For $m\ge n$ take
+$k=\lfloor m\log2/\log a\rfloor$, so $1\le k\le m$,
+$a^k\le u<a^{k+1}$ and $n^k\mid M$.
+Take $k$ copies with diagonal action, append a zero factor of size
+$M/n^k$ with trivial action and a zero factor on $G$ with left
+translation. Write $\pi$ for the action on the first $M$ letters.
+The bijection
+\[
+ (z,g)\longmapsto(\pi(g^{-1})z,g)
+\]
+converts the product action to the tested action, since
+$(hg)^{-1}h=g^{-1}$. The resulting mark $x_k$ has first size $a^k$
+and $N(x_k)=kS^2$. Indeed products preserve whole directions and
+their opposites. For the latter, the sum of paired opposites is
+opposite to the product whole by preservation of cone addition.
+An opposite has the same norm by the norm identity and
+$|I(y,z)|\le\|y\|\|z\|$ from the metric triangle inequalities.
+Splitting against the prescribed opposite then forces distance zero
+to it. This also proves relabelling invariance of the negative whole.
+By the gradient product law and equivariance, $\eta,Y,r$ all undergo
+exactly the same construction, since zero arrays have zero gradient.
+Since $\boxplus$ commutes with common scaling, $\beta_d$ adds on
+paired products. So do $N$ and $D_d^2$, and the low-prime rule
+is proportional to $N$. Thus every $e_{p,j}$ is multiplied by $k$
+in this same model.
+
+We change the placement on the same sample to a mark $x_k'$ of
+the prescribed first size $u$, with
+$\dist(x_k,x_k')\le\delta_a=2\sqrt{\log(2a+1)}$.
+For the positive sign use the first partition with $a^k$ classes
+and aim for $u$ classes. For the negative sign use the \emph{second}
+partition with $H/a^k$ classes and aim for $H/u$ classes. This is
+valid because
+\[
+ w_A^-\boxplus0_B
+   =(0_A\boxplus w_B^+)\oplus w_{A\times B}^- .
+\]
+This formula follows by adding in the product cone, and adding the
+same negative whole cannot increase distance. It is also GLN's
+noise identity \cite[Traces, Information, lines 307--308 and 335--339]{gln}.
+
+Order the sample with each old class consecutive. Cut it into the
+desired number of equal consecutive intervals, possible since
+$2^m\mid M$. The larger to smaller length ratio is less than $a$.
+In the simple bipartite graph of nonempty intersections, degree
+is at most $a+1$ since an interval meets at most the ceiling of
+the length ratio plus one other intervals. Greedily colour edges
+with $2a+1$ colours, at most $2a$ already forbidden. Give each
+sample point its edge colour. Within a colour the two equivalence
+relations coincide. The colouring axiom gives the asserted distance,
+since entropy is at most $\log(2a+1)$ by Jensen's inequality on
+reciprocal frequencies. Complete the new partition to a bijection
+by arbitrary enumerations within classes.
+
+Now $0\le N(x_k')-kS^2<\log a$. After division by $k$, the error
+in each tested $e_{p,j}$ and in $\eps^2$ is bounded by
+\[
+ R_k=\frac{(\log a)/L^2+64(2\sqrt k S+\delta_a)\delta_a}{k}
+       \longrightarrow0 .
+\]
+Thus a fixed test downstairs has violation at most $2R_k$ in
+\eqref{large} or $(2\sum_{p\in I_0}\log p+J)R_k$ in \eqref{list}.
+Take a point common to the closures of all tails of the diagrams,
+which exists by compactness. Each fixed violation is continuous,
+so all tests on all actions hold there. For $a=1$ the mark is zero
+and the tests hold automatically. Lemma~\ref{band} now proves
+$\Ftest(C)\Rightarrow\Utest(C)$, and its converse estimate gives
+$\Utest(c)\Rightarrow\Ftest(10c+10)$.
+
+One can also remove duplicate placements. For the selected partition
+use a balanced colouring with $u$ or $H/u$ colours according to sign.
+A constant auxiliary colour in the colouring axiom shows that only
+the partition matters. Record the multiset of row words $G\to[h]$,
+where $h$ is the number of colours, modulo independent right
+translations of their arguments and one common permutation of colours.
+These are exactly the identifications by colour names and
+permutations commuting with the action. Evaluating a commuting
+permutation on $(i,1)$ determines the row permutation and the right
+translations. Such relabellings preserve every test, so one
+representative per orbit suffices. For numerical tests use this
+argument after realizing the diagram.
+
+\section{Rational inequalities at one scale}\label{rat}
+
+For $\Ztest(C)$ keep $F,f$ and the canonical labels, replacing $\gamma$
+by the integer
+\[
+ \Gamma=\lceil\max(2,f,\log|\operatorname{disc}F|/[F:\mathbb Q])\rceil.
+\]
+Use each $m\ge2$ separately as before. Take
+integer $L\ge\Gamma$, positive rational $b,\nu$ and rational $t$
+with $e^{1/L}<t<e$, setting $w=\log t$. Thus windows have rational
+endpoints. In the small branch take $T$ to be the least power of two
+\emph{strictly greater} than
+\[
+ \max\{65536,f(1+\nu^{-1}),64L^2(\Gamma+h_L)^C J\},
+\]
+where $h_L$ is the binary digit count of $L$. This dominates the
+earlier threshold since $h_L\ge\log L$.
+
+Use a common countable vocabulary for all $m$. Name the nonnegative
+rational scalars, the scalar factors in all these discrete terms
+including depth and normalizations, and finite products of the names.
+Impose scalar composition with the product name and impose
+$\beta(y,ax)\le a\beta(y,x)$ just for rational $a\ge1$ at primes.
+Lemma~\ref{compact} still gives a full model. The two scaling
+distance formulas identify equal values and extend scaling by rational
+limits jointly continuously on bounded sets. All scalar laws follow
+by continuity, including the height law by closedness and the prime
+inequality by approximation within $[1,\infty)$.
+
+For each coordinate $x_i$ fix a positive integer $B_i$ strictly
+larger than its absolute bound. For example, approximate the bound
+within one, take the ceiling and add two. Retain the original bounds as
+rows. Split equalities, collect repeated coordinates by name and write
+each background or discrete test row as $a_0+\sum a_i x_i\le0$.
+For every integer $k\ge1$ fix a rational approximation to each coefficient,
+including $a_0$, denoting it by $A_i$ with $|A_i-a_i|\le2^{-k}$. Use the row
+\begin{equation}\label{outward}
+ A_0+\sum_i A_i x_i\le2^{-k}\Big(1+\sum_i B_i\Big),
+\end{equation}
+summing over coordinates of the row. Arithmetic, logarithms and
+nonnegative square roots suffice for these approximations with
+positive divisors known. Strict bounds on $t$ can be certified by
+intervals. The field data, $\Gamma$ and the finite label tables read
+by a test are inputs.
+
+In $\Ztest(C)$ choose any finite collection of these rows at this
+$m$ and give them any nonnegative integer multiplicities. Move right
+sides to the left and sum with multiplicities, obtaining
+$c_0+\sum_i c_i x_i$. Require just the rational inequality
+\begin{equation}\label{box}
+ c_0\le\sum_i B_i|c_i|.
+\end{equation}
+Indeed the minimum of that affine sum on $|x_i|\le B_i$ is
+$c_0-\sum_i B_i|c_i|$ by choosing endpoints. The separation argument
+in Section~\ref{diagrams} applied to all selected rows on this box
+gives simultaneous feasibility. Compactness gives a solution at
+every precision at once. Taking limits in \eqref{outward} gives the
+exact rows. Conversely any exact solution satisfies every outward
+row by the box bounds, even at equality. Thus \eqref{box} for all
+choices is equivalent to a diagram passing all discrete tests at $m$,
+independently of the certified approximations chosen.
+In particular Lemma~\ref{band} gives $\Ztest(10c+10)$ from $\Utest(c)$.
+
+\subsection*{Dilation}
+
+For $\Ztest_1(C)$ keep the entire vocabulary but test only $b=1$.
+For each positive rational $a$ let $T_a$ commute with all operations
+on terms except
+$T_a(\grad_Q z)=a^{-1}\grad_Q(aT_a z)$, acting entrywise.
+Before rounding add the background identities
+\begin{equation}\label{inv}
+ \rho(t,t')=\rho(T_a t,T_a t'),\qquad
+ \beta(t,t')=\beta(T_a t,aT_a t')/a
+\end{equation}
+at every place. To see their meaning, change a model to one on the
+same cones by setting
+\[
+ \beta^{[a]}(y,x)=\beta(y,ax)/a,\qquad
+ \htc^{[a]}(y,c)\iff\htc(y,ac),\qquad
+ \grad_Q^{[a]}z=a^{-1}\grad_Q(az).
+\]
+The four-point inequality follows by scaling all points by $a$ and
+dividing by $a^2$. The other pairing laws follow by substitution.
+Support divides by $a$. For $u=\grad_Q(az)$ the required new
+certificate at $u/a$ equals $(F_{az}(u)-N(u))/a^2$, exactly one
+division by $a$ from scaling the point and one from the changed
+height law. The algebraic height laws persist by multiplying
+certificates by $a$. Common scaling commutes with products and
+relabellings, so the structural laws persist. Thus the right sides
+of \eqref{inv} give a continuous affine action on diagrams, with
+successive factors multiplying. In the changed model the violation at
+$b$ is the old one at $ab$. Indeed the window normalization changes
+accordingly, $B,s$ in the old band gradient both acquire the factor
+$a$, and depth becomes $ad$. So \eqref{inv} restores all rational
+$b$ from $b=1$.
+
+Conversely start with an exact diagram at $m$ passing the discrete
+tests at all rational scales. Average its dilates over
+$H_n=\{\prod_{i=1}^n p_i^{e_i}:0\le e_i<n,\ e_i\in\mathbb Z\}$
+using the first $n$ primes. The averages pass by convexity.
+For any fixed $a=\prod p_i^{d_i}>0$ rational, once its support is
+included, translation of the exponent box gives
+\[
+ \frac{|aH_n\mathbin{\triangle}H_n|}{|H_n|}
+ \le \frac2n\sum_i|d_i|.
+\]
+At each coordinate the change under $a$ is at most its absolute bound
+times this ratio, by cancelling common summands. A cluster point
+therefore satisfies every identity \eqref{inv} while retaining the
+tests. This proves $\Ztest_1(C)\iff\Ztest(C)$.
+
+\subsection*{Recovering real parameters}
+
+The free action argument gives one model passing all discrete tests
+on all actions. For the desired $\Utest(2C)$ data, write $\Lambda$ for
+the requested real level. Here $f\ge2C$ in particular permits the
+criterion at $C$. Use $L=\lfloor\Lambda\rfloor+1$. Then
+$\Gamma\le L$, $\Lambda<L\le\Lambda^2$ and
+\[
+ \Gamma+\log L
+ \le\gamma+\log\Lambda+1+\log(1+1/\Lambda)
+ \le(\gamma+\log\Lambda)^2.
+\]
+Approach $b$ by positive rationals, $e^w$ by rationals from below
+in $(e^{1/L},e)$, and $\nu$ by positive rationals from below, keeping
+it fixed if rational. Each fixed test eventually has constant branch
+and low-prime flags, since the boundaries $\nu=L^C$ and $p\nu=f$
+are rational. Strict upward dyadic rounding is stable as its argument
+approaches from above or stays fixed. Both endpoints of each of the
+finitely many windows approach from below or are fixed. Inclusion
+of the lower and exclusion of the upper endpoint therefore give
+exactly the limiting prime sets eventually. The remaining evaluations
+are continuous by \eqref{lip} and the pairing bounds.
+
+Apply Lemma~\ref{band} with the discretized band at these limiting
+parameters. The point is independent of the list. Height and mass
+budgets only increase on replacing $L^C$ by $\Lambda^{2C}$, depth
+decreases and $S/L\le S/\Lambda$. When $\nu\ge\Lambda^{2C}$ the
+prescribed point already works everywhere. This finishes
+Theorem~\ref{main}.
+
+\paragraph{Comparison and scope.}
+GLN proves \emph{UPlus} via registers and ground fibres
+\cite[Registers, Main, lines 128--199, and WeightZeroFiniteImage,
+lines 7--14]{gln}. Its information and noise calculus already
+contains the entropy bound and the complementary sign formula.
+Here the extra steps are to fit both signs to a prescribed size on
+one free action, recover a model by closing certificates of
+expressions, and remove the scale by dilating gradients along with
+pairings. Finite convex separation is standard. For fixed field
+data the arithmetic family is countable. A failed inequality
+excludes that exponent for the criterion. Passing a finite sample
+does not prove the universal inequalities. The reduction supplies
+no independent proof that they all hold at an absolute exponent.
+
+\begin{thebibliography}{1}
+\bibitem{gln}
+Anonymous (constantterm), \emph{GLN},
+\href{https://github.com/constantterm/gln/tree/9924a353b78b2920c20fdf585ae0e302d6206451}
+{revision \texttt{9924a353}}.
+See Reciprocity, Fontaine--Mazur, Traces, files UPlusStatement,
+lines 9--16, Model, lines 12--44, 66--76 and 100--174, and Information,
+lines 265--279 and 307--339. The cone axioms are in CatZeroCone,
+Basic, lines 21--26, and Opposite, lines 9--11. For the pairing see
+BusemannPairing, lines 12--19, in the Gaussian model's filtration
+foundations.
+\end{thebibliography}
+\end{document}

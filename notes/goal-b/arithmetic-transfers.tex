@@ -1,0 +1,276 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{proposition}{Proposition}
+\newcommand{\rad}{\operatorname{rad}}
+\newcommand{\C}{\mathbb C}
+\newcommand{\re}{\operatorname{Re}}
+\title{A cutoff for optimal \(abc\) triples and a formula for incomplete Artin products}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We translate two results of Alp\"oge and collaborators (ALP) into
+the conventions of OpenAI. A comparison with the triple \((1,1,2)\)
+turns the ALP rational \(abc\) bound into a triple exponential
+search limit retaining every tie. For Artin functions we identify
+the entire numerator of the meromorphic continuation after arbitrary
+finite omissions, including ramified primes. Both deductions take
+the arithmetic and analytic theorems as inputs.
+\end{abstract}
+
+\section{A strict stopping rule for every maximizer}
+
+Consider ordered triples of positive integers \(a+b=c\) with
+\(\gcd(a,b)=1\). Write
+\[
+ R=\rad(abc)=\prod_{\ell\mid abc,\ \ell\ \mathrm{prime}}\ell,
+ \qquad r_\delta(a,b,c)=\frac{c}{R^{1+\delta}}.
+\]
+Both sources use this product of distinct primes.
+Put \(T_0(x)=x\) and \(T_{j+1}(x)=2^{T_j(x)}\).
+Our input from ALP project 11 \cite{alp11} is that for every integer \(n\ge0\)
+and every such triple,
+\begin{equation}\label{abc}
+ c\le T_3(12n+90)\,R^{1+1/(n+1)} .
+\end{equation}
+
+OpenAI's Theorem A \cite{oabc} already gives a strict cutoff,
+attainment of the least multiplier and a primitive recursive search.
+Its cutoff is \(3^H\), where
+\[
+ \eta=\frac{\delta}{1+2\delta},\qquad
+ w=2^{\lceil 64000/\eta\rceil},\qquad
+ k=2^{w^{50}},\qquad H=2^{k^3}.
+\]
+To replace this fourfold exponential, we use the slack between the
+requested exponent and the one in \eqref{abc}.
+
+\begin{proposition}\label{cutoff}
+For real \(\delta>0\) put
+\[
+ n=\lceil 1/\delta\rceil,\qquad K=T_3(12n+90),\qquad
+ B=1+2^{n+2}K^{(n+1)^2}.
+\]
+Every triple with \(c\ge B\) satisfies \(r_\delta<2^{-\delta}\).
+The maximum \(M_\delta\) over \(c<B\) is the least multiplier in
+\(c\le M_\delta R^{1+\delta}\) over all triples, and all maximizers
+occur in this range. For \(\delta=p/q\) with \(p,q\) positive integers,
+\(B\), the list of all maximizing triples, a positive fraction for
+\(M_\delta^q\), and \(\lfloor 2^jM_\delta\rfloor\) for \(j\ge0\)
+are uniformly primitive recursive in the integer inputs.
+\end{proposition}
+
+\begin{proof}
+Suppose \(r_\delta\ge r_\delta(1,1,2)=2^{-\delta}\).
+Combining the resulting lower bound on \(c\) with \eqref{abc} gives
+\[
+ R^{\delta-1/(n+1)}\le 2^\delta K.
+\]
+Since \(n\delta\ge1\), the exponent on the left is at least
+\(\delta/(n+1)\), with equality when \(\delta=1/n\). As \(R\ge1\),
+\[
+ R\le 2^{n+1}K^{(n+1)/\delta}
+    \le 2^{n+1}K^{n(n+1)} .
+\]
+Substitute this into \eqref{abc} to obtain
+\[
+ c\le K\big(2^{n+1}K^{n(n+1)}\big)^{(n+2)/(n+1)}
+    =2^{n+2}K^{(n+1)^2}=B-1.
+\]
+The finite search includes the benchmark and hence every triple
+that might tie or beat its maximum. Dividing a proposed inequality
+by \(R^{1+\delta}>0\) proves the least multiplier assertion.
+
+For rational input compute \(n=\lfloor(q+p-1)/p\rfloor\).
+Run through \(1\le a,b<B\), keeping coprime pairs with \(a+b<B\).
+Use the fraction
+\[
+ r_{p/q}^q=\frac{c^q}{R^{p+q}}
+\]
+and keep each triple whose fraction is at least every candidate
+fraction by cross multiplication. Raising positive reals to the
+\(q\)-th power preserves strict order and ties. The list is nonempty,
+so its first fraction \(u/v\) gives \(M_\delta=(u/v)^{1/q}\).
+Since \(M_\delta\le c<B\) at a maximizer, its dyadic numerator is
+the largest integer \(0\le d\le 2^j B\) satisfying
+\(d^qv\le 2^{jq}u\).
+Division, coprimality and the radical can all be computed by bounded
+trials, testing prime divisors up to \(abc\) for the radical.
+The fixed number of exponentiations, bounded list constructions and
+bounded searches are primitive recursive. Arbitrary fixed outputs
+extend these procedures to zero numerator or denominator.
+\end{proof}
+
+\paragraph{Comparison for logarithmic height.}
+For \(0<\eta<1/2\) put \(m=\lceil 1/\eta\rceil\) and
+\(T=T_2(12m+90)\). Even \eqref{abc} alone gives
+\[
+ \log c\ge m(m+1)T \quad\Longrightarrow\quad
+ (1-\eta)\log c<\log R .
+\]
+Indeed, failure of the strict inequality gives
+\[
+ \frac{2\log c}{m(m+1)}
+ \le \left(1-(1-\eta)\frac{m+2}{m+1}\right)\log c
+ \le T\log 2,
+\]
+which contradicts the threshold. ALP already has a stronger direct
+estimate \cite{alp11}. For \(c\ge4\) and
+\(h=\log_2\log_2\log_2 c>78\), it gives
+\(\log c-\log R\le 12\log c/(h-78)\).
+Thus \(\log c\ge T\) alone suffices by that estimate, since
+\(h>12m+90\) follows from \(\log_2 c>\log c\ge T\). The point of Proposition~\ref{cutoff} is the explicit
+stopping rule from \eqref{abc}. It provides neither a new \(abc\)
+inequality of independent origin nor a feasible search.
+
+\section{Finite omissions and the value of a meromorphic continuation}
+
+Let \(F/K\) be a finite Galois extension of number fields with group
+\(G\), and let \(\rho\) act on a finite-dimensional complex vector
+space \(V\). Set \(t=\dim V^G\). For each nonzero prime ideal \(v\)
+of \(\mathcal O_K\) put \(q_v=|\mathcal O_K/v|\).
+We use the following data from OpenAI \cite{oartin}.
+
+\begin{itemize}
+\item There is a prime \(w\) over each \(v\) and an arithmetic
+Frobenius lift \(g\) for each \(w\). For every such choice the
+operator \(\rho(g)\) preserves the fixed space of the inertia group
+\(I_w\), and the assigned Euler denominator satisfies
+\[
+ D_v(s)=\det\!\left(1-q_v^{-s}\rho(g)|_{V^{I_w}}\right).
+\]
+\item For a finite set \(S\) of these \(v\), \(L_S\) is meromorphic
+on \(\C\) in normal form, taking its analytic value at removable
+singularities and the assigned value zero at poles. For \(\re s>1\),
+\[
+ L_S(s)=\prod_{v\notin S}D_v(s)^{-1}\ne0 .
+\]
+\end{itemize}
+
+\paragraph{Analytic inputs.}
+ALP's published Artin statement \cite{alp14} supplies an entire
+continuation of the full product for each nonzero irreducible
+representation with nontrivial action, for every valid family
+of local polynomials. OpenAI \cite{oartin} supplies an entire
+\(Z_K\) agreeing with \((s-1)\zeta_K(s)\) on \(\re s>1\).
+OpenAI also supplies such denominators for each representation
+and, for every finite \(S\), a continuation analytic and nonzero off the critical line
+in the open strip. That last condition alone allows poles on the line.
+
+\begin{proposition}\label{artin}
+Under these inputs, for any data as above the meromorphic product
+\((s-1)^t L_S(s)\) extends to an entire function \(E_S\).
+Writing \(E_\varnothing\) for the entire numerator of the full
+product, one has
+\[
+ E_S(s)=E_\varnothing(s)\prod_{v\in S}D_v(s).
+\]
+The function \(L_S\) is holomorphic throughout \(0<\re s<1\),
+and every zero there satisfies \(\re s=1/2\).
+\end{proposition}
+
+\begin{proof}
+Fix \(w,g\) at each \(v\). The contraction of \(w\) to
+\(\mathcal O_K\) is \(v\). Arithmetic Frobenius means exactly
+\[
+ g(x)-x^{q_v}\in w\qquad(x\in\mathcal O_F).
+\]
+Thus the residue exponent and the inertia subgroup are the ones in
+ALP's definition. With \(A_v=\rho(g)|_{V^{I_w}}\), the polynomial
+\(P_v(z)=\det(1-zA_v)\) has \(P_v(q_v^{-s})=D_v(s)\).
+The quantifier over every choice in the denominator formula
+allows this single choice at each prime. Since \(g\) has finite
+order, the eigenvalues of \(A_v\) are roots of unity. Consequently
+\(D_v\) is entire and nonzero for \(\re s>0\), where
+\(\lvert q_v^{-s}\rvert<1\).
+
+Average a positive Hermitian form over \(G\). Invariant subspaces
+now have invariant orthogonal complements, so induction on dimension
+splits \(V\) into irreducibles. Exactly \(t\) summands are trivial,
+since an irreducible with a fixed vector is a trivial line.
+The inertia fixed space splits along the same summands, and the
+restricted Frobenius preserves each block. Hence the determinant
+is the product of the block determinants. Each trivial line gives
+\(1-q_v^{-s}\). For each remaining summand the corresponding block
+polynomials meet the ALP conditions just checked. Denote the entire
+continuations of their full products by \(f_i\), with repetitions.
+
+Using the Dedekind zeta Euler product on \(\re s>1\) gives
+\[
+ E_\varnothing(s)=Z_K(s)^t\prod_i f_i(s)
+      =(s-1)^t\prod_v D_v(s)^{-1}.
+\]
+The first expression defines an entire function. The product
+identity follows by multiplying over the same finite sets of
+primes and taking limits for the finitely many summands. The
+zeta product here is the usual expansion by unique factorization
+of nonzero integral ideals. The zero representation gives the
+empty product \(1\).
+
+Once a finite set of primes contains \(S\), deleting the reciprocal
+factors multiplies its product by \(\prod_{v\in S}D_v(s)\).
+Taking limits on \(\re s>1\) and applying the meromorphic identity
+theorem proves the formula for \(E_S\). In particular,
+\(L_S=E_S/(s-1)^t\) at every \(s\ne1\), since the quotient is
+holomorphic there and normal form fixes the values. At \(1\) the
+formula specifies continuation, irrespective of any assigned value
+at a pole.
+
+Finally the data supplied by OpenAI have exactly these denominators,
+by evaluating both families with the same \(w,g\). The two functions
+therefore agree on \(\re s>1\), hence meromorphically everywhere
+and pointwise in normal form. This transfers the off-line
+nonvanishing to the given \(L_S\). The quotient already excludes
+poles everywhere in the strip.
+\end{proof}
+
+\paragraph{Scope.}
+For \(1\oplus\chi\) at a prime where a quadratic character \(\chi\)
+ramifies, the character has no inertia invariants. Omitting this
+prime thus multiplies the numerator by \(1-q_v^{-s}\), while the
+global power \(t\) remains one. ALP's development \cite{alp14}
+already supplies the entire numerator for arbitrary representations
+with all finite factors present, even with all its zeros in
+\(\re s>0\) confined to the critical line. The argument above
+identifies the incomplete function under the other convention
+using only the irreducible holomorphy statement from ALP.
+It proves no independent zero theorem or automorphic correspondence.
+
+\begin{thebibliography}{9}
+\bibitem{alp11}
+Levent Alp\"oge and an anonymous collaborator, with assistance from
+Anthropic software, Lean proofs, readable edition by
+Andrew V.~Sutherland, revision \texttt{d4095ece}, project 11.
+See \emph{AbcInequalityRationals}, lines 15--18, 28--47,
+and its proof file, lines 12--17. For the comparison see
+\emph{RationalAbcTheorem}, lines 25--37, and
+\emph{AbcInequality} in TowerConstants, lines 9--11.
+
+\bibitem{oabc}
+OpenAI, \emph{Effective abc and exceptional hypersurfaces for higher sums},
+Theorem A. See the
+\href{https://github.com/openai/math/tree/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/ABC/Effective}{Lean development},
+revision \texttt{a2bbc6fd}, \emph{Statement}, lines 26--108, and
+\emph{Main}, lines 24--98.
+
+\bibitem{alp14}
+Alp\"oge and collaborators, cited edition, project 14.
+See \emph{ArtinHolomorphy} in Statements, lines 27--58,
+and its proof file, line 4. For the stronger results see
+\emph{RegularizedArtinHolomorphy}, lines 7--14, with
+\emph{IsFrobeniusAt}, lines 25--50, and
+\emph{RegularizedArtinGRH}, lines 30--38.
+
+\bibitem{oartin}
+OpenAI, \href{https://github.com/openai/math/tree/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/ExtendedRiemannHypothesis}{\emph{Extended Riemann Hypothesis}},
+revision \texttt{a2bbc6fd}, \emph{Main}, lines 14--21, 36--45
+and Corollary 1.2 in \emph{CriticalStrip}, lines 13--41.
+See also \emph{EulerFactors}, lines 22--30, 51--63, 116--144,
+\emph{Galois}, lines 60--76, and \emph{Uniqueness}, lines 23--43.
+\end{thebibliography}
+\end{document}

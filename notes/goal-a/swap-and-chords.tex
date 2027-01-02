@@ -1,0 +1,426 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\DeclareMathOperator{\rk}{rk}
+\DeclareMathOperator{\im}{im}
+\newcommand{\F}{\mathbb F}
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\pair}[2]{\langle #1,#2\rangle}
+\title{Lower bounds for charged swaps and Boolean chord menus}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A four-term identity for ordinary two-bit permutation matrices fails
+by positive normalized rank in the rational charged action of
+GLN. We bound this rank using three bits and their fourth
+moments. Independently, we show that matching the total antipodal
+cost of a Boolean cube on a family of lines requires many alternative
+allocations of a fixed chord budget. The estimate controls both the
+number of long directions and the covering number of the allocations.
+\end{abstract}
+
+\section{A swap seen from three bits}
+
+Let $S$ exchange two bits and let $\tau$ complement both. On the
+ordinary rational permutation module,
+\[
+                 (S-I)(I+\tau)=0.
+\]
+Indeed, on each pair $\{x,\tau x\}$ the swap either fixes both points
+or exchanges them. We ask whether one can substitute the charged
+operators for these permutation matrices in linear identities.
+
+\paragraph{The charged action.}
+We use the following data of a rational \texttt{FirstWorld} in
+\cite{gln}. Its additive group $V$ has distinguished subgroups
+(called subobjects) in each finite power, closed under intersection,
+images and inverse images by integer matrices. Rank is strictly
+increasing under proper inclusion, with $\rk 0=0$, $\rk V=1$,
+and satisfies rank-nullity for these matrices on subobjects.
+Consequently
+$\rk(U+W)+\rk(U\cap W)=\rk U+\rk W$.
+Call a map admissible if its graph is a subobject. Sums, differences
+and compositions of admissible homomorphisms are admissible by
+introducing the intermediate coordinates, intersecting the graph
+conditions and projecting. Rank-nullity extends to such maps by
+projecting their graphs first to the source and then to the target.
+In particular admissible isomorphisms preserve rank.
+
+A flag $A$ is a decreasing family $A(t)$ of subobjects, $t\in\R$,
+with law $\mu_A$ of finite second moment satisfying
+$\mu_A([t,\infty))=\rk A(t)$ and of total mass the ambient rank.
+We use the flag calculus of \cite{gln}. The joint law of $A,B$ has
+these marginals and upper quadrant masses $\rk(A(s)\cap B(t))$.
+With $(x,y)$ denoting its coordinates, put
+\[
+ \pair AB=\int xy,\qquad \|A\|^2=\int x^2,\qquad
+ d(A,B)^2=\int (x-y)^2.
+\]
+The distance satisfies the triangle inequality. Positive dilation
+$(aA)(t)=A(t/a)$ scales distances by $a$. In the rank completion,
+the sum $C=A+B$ is characterized by
+\[
+ A(s)\cap B(t)\ \le C(s+t)\ \le A(s)+B(t)\qquad(s,t\in\R).
+ \tag{1}
+\]
+Here the operations on steps mean meet and join. The completion
+uses distance $\rk(U+W)-\rk(U\cap W)$ and preserves ranks, meets
+and joins, hence also all the displayed laws. We use completion only
+for flag identities.
+
+Restrict to three distinct sites. All permutations of their Boolean
+strings act by admissible automorphisms $g$, with the group law.
+For $\xi\in\R^3$ the flag $q(\xi)$ has pairing
+$\pair{q(\xi)}{q(\eta)}=c\,\xi\cdot\eta$, where $c>0$.
+A gate reading and writing only sites on which $\xi$ is constant
+preserves $q(\xi)$. A coordinate swap permutes the coefficients
+of $\xi$ in the same way. These invariances follow by applying the
+gate axioms also to the inverse. Write $Y_i=q(e_i)$ and
+$K=\max_i\int x^4\,d\mu_{Y_i}(x)$. The fourth moments are finite
+by hypothesis, and $K\ge c^2$ by Cauchy--Schwarz.
+
+\begin{theorem}\label{thm:swap}
+For any pair of the three sites,
+\[
+ r=\rk\im\bigl((g(S)-I)(I+g(\tau))\bigr)
+       \ \ge\ \frac{c^2}{1104^2 K}.
+\]
+\end{theorem}
+
+\begin{proof}
+The unital matrix action of \cite{gln} contains $\tfrac12 I$ at
+every matrix size. Indeed only the place $2$ needs a positive growth
+bound, and $2\le 2^{m!}$ at size $m!$. Thus doubling is invertible
+and its inverse preserves each flag step by the matrix axiom. Its
+graph is also given by the integer equation $2y=x$.
+
+\smallskip\noindent
+\emph{Splitting the flags.}
+Let $T_b$ translate the bits by $b\in\F_2^3$. Each single flip
+preserves every charge flag. The commuting projections
+$(I\pm g(T_{e_i}))/2$ therefore split $V$ and every such step over
+the eight spaces
+\[
+ V_u=\{v:g(T_b)v=(-1)^{u\cdot b}v\text{ for all }b\in\F_2^3\},
+ \qquad u\in\F_2^3 .
+\]
+Write $A_i(u)$ for $Y_i$ intersected stepwise with $V_u$, using the
+original rank. These are flags by the restriction operation of
+\cite{gln}. Laws and joint laws add over $u$ by rank additivity on
+the split steps and their intersections. Each restricted fourth
+moment is at most $K$. A linear permutation $L$ of the bits carries
+$V_u$ to $V_{L^{-\mathsf T}u}$ by conjugation of translations.
+
+The bilinear pairing implies $q(e_i+e_j)=Y_i+Y_j$ by the flag
+additivity theorem of \cite{gln}. Restricting to $V_u$ gives
+$A_i(u)+A_j(u)$, since both inequalities in (1) restrict on
+split subobjects. This reasoning also works before completion of
+the original lattice, by applying (1) to the embedded flags in the
+respective completions. We need the identity
+\[
+                   d(2A,A+B)=d(A,B).                    \tag{2}
+\]
+Indeed the flag sum laws give
+$\|A+B\|^2=\|A\|^2+2\pair AB+\|B\|^2$ and
+$\pair{A+B}A=\|A\|^2+\pair AB$.
+Substitution into $4\|A\|^2-4\pair{A+B}A+\|A+B\|^2$ proves (2).
+
+\smallskip\noindent
+\emph{From rank to distance.}
+For nonzero $b$ and nonzero linear $f$ with $f(b)=0$, put
+$Lx=x+b f(x)$. All pairs $(L,T_b)$ are linearly conjugate to
+$(S,\tau)$. Indeed the swap uses $b=e_i+e_j$, $f(x)=x_i+x_j$,
+and in general one extends $b$ to a basis of $\ker f$ and appends
+a vector of $f$-value one. Thus the rank defining $r$ is common
+to all such pairs. If $u\cdot b=0$, then $I+g(T_b)$ acts as
+doubling on $V_u$, so $(g(L)-I)|_{V_u}$ has image rank at most $r$.
+This also bounds the rank of the difference of two gate maps on
+$V_u$ if their quotient on the source is such an $L$.
+
+Suppose two admissible isomorphisms from one component to another
+differ by rank at most $r$. Write $X,Z$ for the images of the
+same flag of fourth moment at most $K$. On each source step the
+kernel of the difference loses at most $r$ in rank. Its common
+image lies in $X(t)\cap Z(t)$. Hence in the joint law the mass
+$\delta(t)$ with exactly one coordinate at least $t$ is at most
+$2r$. For $h(t)=t|t|$ we have $(x-y)^2\le 2|h(x)-h(y)|$ by separating like and unlike signs. Since $h^{\prime}(t)=2|t|$, Tonelli gives
+for $R>0$
+\[
+ d(X,Z)^2\le 4\int_{\R}|t|\delta(t)\,dt
+               \le 8rR^2+4K/R^2 .
+\]
+In fact outside $[-R,R]$ each coordinate contributes at most
+$\int (x^2-R^2)_+\,d\mu_X/2\le K/(2R^2)$ to the integral,
+and likewise for $Z$. Taking $R^4=K/r$, or letting $R$ tend to
+infinity if $r=0$, gives $d(X,Z)\le a$ for $a^2=12\sqrt{Kr}$.
+
+\smallskip\noindent
+\emph{Comparing the eight components.}
+Put $D_{ij}(u)=d(A_i(u),A_j(u))$. If $u_i=u_j$, the swap on
+$i,j$ acts within $V_u$ and differs from the identity there by
+rank at most $r$. Thus $D_{ij}(u)\le a$.
+
+For unequal signs interchange $i,j$ if necessary, and list the
+coordinates in order $i,j,h$ with $h$ the remaining bit. Let
+$Gx=x+e_i x_j$ and write $u'=G^{-\mathsf T}u$. This gate fixes
+$q(e_i+e_j)$ and hence transports the sum of the two flags. By
+(2) and the triangle inequality, for either $l=i$ or $j$,
+\[
+ D_{ij}(u)\le
+ 2d\bigl(g(G)A_l(u),A_l(u')\bigr)+D_{ij}(u').             \tag{3}
+\]
+
+For $u=101$, both $G$ and $Hx=x+e_h x_j$ take the component to
+$u'=111$. The quotient $H^{-1}G$ adds $(e_i+e_h)x_j$ and
+$u\cdot(e_i+e_h)=0$. Since $H$ preserves $Y_i$, (3) with $l=i$
+gives $D_{ij}(101)\le 2a+a=3a$.
+
+For $u=100$, we have $u'=110$. Now put $Hx=x+e_i x_h$ and
+let $S'$ exchange $j,h$. Then $S'H=GS'$ and $S'$ differs from
+the identity on $V_u$ by rank at most $r$. Thus $g(G)A_j(u)$
+is within $a$ of $g(S'H)A_j(u)=A_h(u')$, since $H$ fixes $Y_j$.
+The preceding case gives $D_{hj}(u')\le 3a$. Equation (3) with
+$l=j$ yields $D_{ij}(100)\le 2(a+3a)+a=9a$. Finally,
+\[
+ 2c=d(Y_i,Y_j)^2=\sum_u D_{ij}(u)^2
+       \le(4+2\cdot9+2\cdot81)a^2=2208\sqrt{Kr}.
+\]
+Squaring proves the bound.
+\end{proof}
+
+\paragraph{Scope.}
+This rules out a linear substitution of charged gates for ordinary
+permutation matrices, even with a residual of vanishing rank if
+$K/c^2$ stays bounded. Other ways of comparing tensor costs remain
+possible. The third site matters. On the ordinary rational two-bit
+module, use rank $\dim/4$ and give the Walsh basis $00,10,01,11$
+the two lists of real weights
+\[
+ (-3d_0,d_0+1,d_0-1,d_0),\quad
+ (-3d_0,d_0-1,d_0+1,d_0),\qquad d_0=1/\sqrt6 .
+\]
+Define $q(\xi)$ by the corresponding linear combination of weights,
+taking the span of vectors of weight at least $t$ at step $t$.
+The lists have mean zero and are orthonormal for the averaged dot
+product since $12d_0^2=2$. Flips act diagonally, and the swap
+exchanges the lists. Equal coefficients give a common weight on
+the three nonconstant characters, whose span every permutation
+preserves. Thus the restricted flag and gate conditions allow rank
+zero on two sites. This example asserts no full charged structure.
+
+\section{What line tests demand of a chord menu}
+
+Fix integers $N,n\ge1$ and a real $B>0$. Put $M=2^{N-1}$. Join pairs
+of distinct vertices of $Q=\{0,1\}^N$ by chords. The target consists
+of $n$ unit wires on each of the $M$ unordered antipodal pairs
+$\{x,\bar x\}$, where $\bar x=\mathbf1-x$. An alternative allocates
+$a_e$ wires to chord $e=\{x,y\}$ of Hamming length $k_e$ under
+the budget
+\[
+       a_e\in\mathbb Z_{\ge0},\qquad
+       \sum_e a_e\sqrt{k_e}\le L=nMB N^{1/4}.
+\]
+For a placement $p$ of the vertices on the real line, price a wire
+by the distance of its endpoints and add over wires. A finite menu
+$\mathcal A$ passes the sign tests if, for every
+$\varepsilon\in\{-1,1\}^N$, the placement $p(x)=\varepsilon\cdot x$
+gives some $a\in\mathcal A$ with
+\[
+ \sum_{e=\{x,y\}} a_e|p(x)-p(y)|
+      \ge n\sum_{\{x,\bar x\}} |p(x)-p(\bar x)|.          \tag{4}
+\]
+The choice of $a$ may depend on the signs.
+
+Group the chords by unoriented direction $[u]=\{u,-u\}$, where
+$u=(x-y)/\sqrt{k_e}$. Define $w_a([u])$ as the sum of
+$a_e\sqrt{k_e}/L$ in that direction. These nonnegative vectors
+have $\ell^1$ norm at most one. Put $z=N^{1/4}/(\sqrt3 B)$.
+
+\begin{theorem}\label{thm:chords}
+A menu passing (4) contains at least
+$\tfrac12\exp(\sqrt N/(6B^2))$ allocations. At least that many
+distinct unoriented directions of Hamming length
+$k_e\ge\sqrt N/(3B^2)$ occur with positive weight. If $r$ balls
+of $\ell^1$ radius $\theta z/\sqrt N$, $0\le\theta<1$, cover
+the $w_a$, with centers nonnegative of mass at most one, then
+\[
+                   r\ge \tfrac12
+                   \exp\!\left(\frac{(1-\theta)^2\sqrt N}{6B^2}\right).
+\]
+\end{theorem}
+
+\begin{proof}
+Let the signs be independent and uniform and put
+$S_N=\sum_i\varepsilon_i$. For \emph{each} choice of signs,
+the right side of (4) is $nM\E|S_N|$, since multiplying
+$2x-\mathbf1$ by the signs coordinatewise permutes the sign vectors
+and antipodal pairs contribute twice in the oriented sum.
+H\"older and the fourth moment expansion give
+\[
+ N^3=(\E S_N^2)^3\le (\E|S_N|)^2\E S_N^4,
+ \qquad \E S_N^4=N+6\binom N2\le3N^2.
+\]
+Thus the target divided by $L$ is at least $z$.
+
+For each unit direction and $t\ge0$,
+\[
+ \E\exp(t|\varepsilon\cdot u|)
+ \le 2\prod_i\cosh(tu_i)\le 2\exp(t^2/2),
+\]
+using $(2j)!\ge 2^j j!$ in the series for $\cosh$.
+The normalized source cost is
+$Y_w=\sum_{[u]}w([u])|\varepsilon\cdot u|$ with $w=w_a$.
+Convexity of the exponential, filling unused mass with a zero
+value, gives the same estimate for $Y_w$ for every allowed center
+or allocation. No independence between directions is required.
+Markov's inequality with $t=s>0$ gives
+$\Pr(Y_w\ge s)\le 2\exp(-s^2/2)$.
+Since some allocation reaches $z$ for every sign vector, the union
+bound proves the first estimate.
+
+Some direction of positive weight must itself reach $z$. Its
+length satisfies $\sqrt{k_e}\ge z$ since
+$|\varepsilon\cdot u|\le\|u\|_1=\sqrt{k_e}$.
+Applying the union bound to these individual directions proves the
+second estimate. Finally
+$|Y_w-Y_{w'}|\le\sqrt N\|w-w'\|_1$, so some covering center must
+reach $(1-\theta)z$ for every choice of signs. Applying the same
+tail estimate proves the last assertion.
+\end{proof}
+
+The proof also applies to lists of convex mixtures of allocations,
+for example words of wire products priced per copy, whenever the
+list itself passes (4).
+
+\section{Why a build must pass the tests}
+
+In the array formalism of \cite{gln}, a bit wire has value one
+when its two Boolean labels agree and zero otherwise. Products use
+independent labels, grouped by party. Inactive labels can be
+repeated or fixed locally. Write $T$ for the target array and
+$R_1,\ldots,R_J$ for the alternatives in a finite witness to
+\texttt{Builds}, chosen \emph{before} taking powers.
+
+We record the part of that definition needed below. For some
+$b\ge1$, every $H>0$, every $m>1$ and all sufficiently large $k$,
+there are at most $m^k$ integer arrays, each obtained from some
+$R_j^{\otimes k}$ by applying one integer matrix at each party
+with absolute row sums at most $b^k$. Every integer array of
+$\ell^1$ norm at most $H^k$ annihilating these arrays by dot product
+also annihilates $T^{\otimes k}$. One may use the specified
+representatives since the target condition includes this representative
+and a change of equivalent source is realized by local selections
+and masks of row mass at most one (\cite{gln}, \texttt{Res.right}).
+The list cannot be empty, by testing a nonzero target entry at $H=1$.
+
+\begin{lemma}\label{lem:price}
+For every rational modular tensor functional $F$ on the finite
+nonempty party set, the price $P=F/\log 2$ on nonzero arrays obeys
+$P(T)\le\max_j P(R_j)$.
+\end{lemma}
+
+\begin{proof}
+We recall the inputs from \cite{oai}. Such prices add on tensor
+products. A direct sum tagged at all parties costs at most the
+largest summand price plus $W\log_2 J$, where $W\ge0$ is the
+price of the full Boolean diagonal. A digital image applies local
+matrices with entries $0,1,-1$. For nonzero rational tensors $X,U$,
+modularity gives $P(U)\le P(X)$ under the following supply condition.
+For every $c_0>1$, $e_0>0$, all sufficiently large $D$ and every
+$0\le l\le D$, each rational multiple of $U^{\otimes l}$ must be
+approximable modulo integers, entrywise to error $e_0^D$, by at
+most $c_0^D$ rational multiples of digital images of $X^{\otimes l}$.
+
+Let $A$ be the number of entries of $T$ and $p$ the number of
+parties. First fix $c_1>1$ and $0<e_1<1$. Choose
+$L_0>\max(2,A,2/e_1)$, $H=A L_0^7$ and $1<m<c_1$. Every integer
+test bounded entrywise by $(L_0^k)^7$ has mass at most $H^k$.
+The rounding theorem \texttt{Hull.rounds} of \cite{gln} states
+that in at most $q$ coordinates, $q\ge2$, annihilator inclusion
+at entry bound $q^7$ puts every real multiple of the target within
+$q^{-1}$, modulo integers in each coordinate, of the real span
+of the given arrays. Apply it with $q=L_0^k\ge A^k$. Perturbing
+the finitely many coefficients to rationals costs at most another
+$L_0^{-k}$, for total error at most $e_1^k$.
+
+Expand each local matrix into $1+\lceil k\log_2 b\rceil$ signed
+binary digit matrices, putting the sign of each entry on its digits.
+Multilinearity gives at most
+$m^k(1+\lceil k\log_2 b\rceil)^p\le c_1^k$ terms for all large
+$k$. Each is a rational multiple of a digital image of some
+$R_j^{\otimes k}$.
+
+Fix an integer $h\ge1$, take $U=T^{\otimes h}$ and let $X$ be
+the fully tagged direct sum of the $R_j^{\otimes h}$. Given
+$c_0,e_0$ choose $0<\alpha<1$ with $A^{h\alpha}\le c_0$ and use
+$c_1=c_0^{1/h}$, $e_1=\min(e_0,1/2)^{1/(h\alpha)}$.
+For $\alpha D\le l\le D$, apply the preceding estimate at $k=hl$.
+Selecting the same summand in every copy of $X$ only extends the
+digital matrices by zeros. The count is at most $c_0^D$ and the
+error at most $e_0^D$. For $l<\alpha D$ expand in the coordinate
+basis with $A^{hl}\le c_0^D$ terms and zero error. Each basis
+tensor is obtained by selecting a unit entry of $X^{\otimes l}$,
+including the scalar case $l=0$. Hence
+\[
+ hP(T)\le P(X)\le h\max_j P(R_j)+W\log_2 J.
+\]
+Divide by $h$ and let $h$ grow.
+\end{proof}
+
+\paragraph{Application and limits.}
+A modular realization of the real line over $\Q$ suffices. Pulling
+it back along each sign placement gives the corresponding bit-wire
+prices by \cite{oai}, so Lemma~\ref{lem:price} gives (4).
+Theorem~\ref{thm:chords} thus applies to the selected alternatives,
+independently of the power parameter in the build. The sign test
+alone gives a finite lower bound, which cannot exclude all larger lists.
+
+OpenAI's theorem \texttt{final\_hasFlat} already gives every
+Euclidean dimension, including the line. Using dimension $N$
+instead puts price $\sqrt{k_e}$ on each chord, so the same lemma
+requires $nM\sqrt N\le L$ for an actual build. In particular the
+regime $B<N^{1/4}$ is already excluded by this stronger input.
+The content of the menu bound is how much follows from the sign
+placements alone. Eto \cite[Theorem~4.3 and Corollary~4.5]{eto} proves
+equivalence of the two arithmetic preorders on integral tensors and
+relates the resulting modularity conditions for planar flats. The argument
+above spells out the needed direction for finite lists of pure
+powers with the array row bounds. The rank bound in
+Theorem~\ref{thm:swap} is a separate consequence of the charged
+action and flag calculus of \cite{gln}.
+
+\begin{thebibliography}{9}
+\bibitem{gln}
+Anonymous, \emph{Gaussian Model},
+\href{https://github.com/constantterm/gln/tree/9924a353b78b2920c20fdf585ae0e302d6206451}{constantterm/gln, revision 9924a353}.
+In the foundations see \texttt{FirstWorld}, \texttt{Large},
+\texttt{Ranked} and the flag results \texttt{joint\_quadrant},
+\texttt{induce}, \texttt{Compl.emb}, \texttt{d2\_triangle},
+\texttt{d2\_smul}, \texttt{additive\_of\_pair},
+\texttt{add\_le\_iff}, \texttt{le\_add\_iff},
+\texttt{norm\_add\_sq} and \texttt{pair\_add\_self}.
+For arrays see \texttt{Spans}, \texttt{Res.right}, \texttt{Builds}
+and \texttt{Hull.rounds}.
+
+\bibitem{oai}
+OpenAI, \href{https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15}{openai/math, revision 0364b3e0}.
+{\raggedright In the BSD flat theory see \texttt{Ten.Supplies},
+\texttt{TF.Modular}, \texttt{TF.dsum}, \texttt{lse\_le},
+\texttt{TF.real\_wire}, \texttt{TF.Modular.pull},
+\texttt{TF.pull\_dist} and \texttt{Dim.final\_hasFlat}.\par}
+
+\bibitem{eto}
+Tokuhiro Eto, \emph{The Integers We Thought We Knew},
+\href{https://arxiv.org/abs/2612.39031v1}{arXiv:2612.39031v1},
+Theorem 4.3 and Corollary 4.5.
+\end{thebibliography}
+\end{document}

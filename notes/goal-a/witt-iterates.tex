@@ -1,0 +1,672 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\coker}{coker}
+\DeclareMathOperator{\ad}{ad}
+\DeclareMathOperator{\wt}{wt}
+\newcommand{\Kinf}{K_\infty}
+\newcommand{\RR}{\mathcal R}
+\newcommand{\TT}{\mathcal T}
+\newcommand{\dlt}{\Delta}
+\title{Cutoffs and residual chains for iterated Witt derivatives}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Can all powers of the first invariant derivative be recovered by words
+of cost \(o(p^m)\) on a Witt vector of length \(m+1\)?
+At a cutoff asymptotic to \(p^m/4\) we give polynomials obstructing
+a levelwise action of the next translation coefficient.
+After quotienting by the forced losses we reduce the question to
+a finite recursion on chains of linear and differential equations.
+At depth five only the first chain quotient needs testing.
+A separate digit commutator gives a sufficient bound in terms of
+the coefficient of degree \(p\) alone.
+\end{abstract}
+
+\section{The iterate question}
+Fix a field \(K\) of prime characteristic \(p\), depth \(m\ge1\),
+\(q=p^m\), \(x_0=x,\ x_i=y_i\) for \(1\le i\le m\), and \(L=K(x)\).
+Use weights \(p^i\) on the slots of \(X\). Tail weight ignores \(x\).
+On \(L[y_1,\ldots,y_m]\) define
+\[
+ T_n f=[z^n]f(X+_W[z]),\qquad [z]=(z,0,\ldots,0),\qquad E=T_1,\quad D=T_p .
+\]
+Use formal expansion at \(x\) on rational functions.
+Let \(B_t(g)\) be the \(L\)-span of words on \(g\) in \(T_n\) of cost \(n\),
+multiplication by \(y_i\) of cost \(p^i\), and free \(L\)-multipliers,
+of total cost at most \(t\). We ask whether for every fixed \(C,\epsilon>0\),
+uniformly for all sufficiently large primes and all such fields,
+\begin{equation}\label{eq:goal}
+ \wt_{\rm tail} g\le Cq\quad\Longrightarrow\quad
+ \sum_{j\ge0} L E^j g\ \subseteq\ B_{\lfloor\epsilon q\rfloor}(g).
+\end{equation}
+
+\paragraph{Background.}
+Our conventions specialize OpenAI's slot weights, coaddition and
+invariant derivatives \cite{oa} to one vector and an increment
+in its first slot. Earlier unpublished work of Serious Integers
+gives the first localization, the interval dimension test and a
+conditional rank argument. It also identifies an abstract failure
+of evaluation across noninjective maps.
+We give a witness on actual polynomials, construct the subquotient on
+which the rank argument works and control the two resulting systems
+by images across a fixed lag. The remaining chain condition is open.
+
+\paragraph{Translation identities.}
+For clarity, Witt addition is obtained by adding the ghosts
+\(w_i(X)=\sum_{j\le i}p^j x_j^{p^{i-j}}\) over the integers, solving
+successively and reducing the resulting polynomials. The division by
+\(p^i\) is exact. Indeed, substitute \(p\)-th powers of the variables in
+the preceding ghost equation and use \(a\equiv b\bmod p\Rightarrow
+a^{p^s}\equiv b^{p^s}\bmod p^{s+1}\) by the binomial theorem.
+This gives the required equation modulo \(p^i\), since substitution
+agrees modulo \(p\) with taking \(p\)-th powers. Thus addition is
+triangular and homogeneous, commutative and associative by the ghosts.
+In particular \(T_n\) commute, satisfy the coefficient product rule,
+and never raise tail weight. On polynomial multipliers they lower full
+weight by at least \(n\) when nonzero.
+
+Write \(V^i[z]\) for insertion in slot \(i\). Then
+\begin{equation}\label{eq:diag}
+ T_n^{p^i} f=[z^n]f(X+_W V^i[z]).
+\end{equation}
+Indeed \(p[z]=V[z^p]\) in characteristic \(p\). Their integral ghosts
+agree in positive slots and differ by \(pz\) at zero, so successive
+coordinates agree modulo \(p\) by the same binomial congruence.
+Insertion is additive by the ghosts. In \(p^i\) shifts, the diagonal
+coefficient of degree \(n\) in each parameter equals the total degree
+\(np^i\) coefficient after equating them, since cyclic rotation cancels
+every nonconstant orbit. This proves \eqref{eq:diag}.
+Thus \(E^{p^a}\) is the slot \(a\) derivation, killing earlier slots,
+taking \(x_a\) to 1, and satisfying
+\[
+ E^{p^a}x_i=-\sum_{j=a}^{i-1}x_j^{p^{i-j}-1}E^{p^a}x_j\qquad(i>a)
+\]
+by differentiating the integral ghosts before reduction.
+Also \(T_j=E^j/j!\) for \(j<p\), by extracting the multilinear
+coefficient in \(j\) shifts, whose sum uses only slot zero below
+degree \(p\).
+
+\section{A cutoff that loses a symbol}
+Let \(R=L[d\,;\partial_x]\) with \(db=bd+b'\) and let \(\dlt_1\)
+be its central localization over \(K(x^p)[d^p]\). It is a division ring.
+Degrees add on products, and the \(x^i d^j\), \(0\le i,j<p\), give
+a basis over this central ring, so localization gives a finite
+dimensional domain over a field. For an integer \(N\ge1\) let \(M_t\)
+be generated over \(\dlt_1\) by \(L\)-linear symbols \([v]\) of
+\(v\in B_t(g)\) with relations
+\begin{equation}\label{eq:rel}
+ \sum_{i=0}^N d^i[v_i]=0\qquad\text{if}\qquad \sum_{i=0}^N E^i v_i=0.
+\end{equation}
+Inclusions give forward maps \(J_{t,u}\) for \(0\le t\le u\le q\).
+In particular \(d[v]=[Ev]\) when both arguments are available.
+
+\begin{theorem}\label{th:fail}
+Suppose \(m\ge5,\ 1\le r<p,\ r\le H<p^{m-1}\).
+Write \(H=\sum_{i=1}^{m-1} a_i p^{i-1}\) with \(0\le a_i<p\), and put
+\[
+ b=\prod_{i=1}^{m-1}y_i^{a_i},\qquad
+ F=\sum_{j=0}^{p-1}x^j y_2^{pj},\qquad f=bF,\qquad g=y_1^{pr}f .
+\]
+For \(w=rp,\ n=p(H+1),\ N=n-w\) one has
+\[
+ [g]\ne0\text{ in }M_0,\qquad J_{0,w}[g]=0,\qquad
+ [D^r g]\ne0\text{ in }M_{w+s}\quad(0\le s<p).
+\]
+Even on additive enlargements embedding the levels one cannot have
+\(e_{t+p}J_{t,t+p}[v]=[Dv]\) on all symbols with additive \(e_{t+p}\).
+One can take \(r=p-1,\ N/q\to1/4\) and full weight at most \(q\)
+for large \(p\).
+\end{theorem}
+\begin{proof}
+Give a monomial \(y^\alpha\) index
+\(\sum_i(\alpha_i\bmod p)p^{i-1}\). The derivation \(U=E^p\)
+is \(L\)-linear and kills \(p\)-th powers. It drops positive index by
+at least one, since on the residue monomial it lowers tail weight by
+\(p\). The exact drop of one comes only from differentiating the first
+nonzero digit. Indeed the unique term in \(U y_i\) with all exponents
+below \(p\) is \((-1)^{i-1}\prod_{1\le j<i}y_j^{p-1}\) by the recursion.
+Any carry gives a larger drop. Likewise \(E\) on a pure tail monomial
+strictly lowers the index in every surviving term. Hence \(U^a b\)
+has a unique highest residue term of index \(H-a\) with nonzero constant
+coefficient for \(0\le a\le H\), and \(U^{H+1}b=0\).
+
+Modulo \(y_1^p\), a quotient preserved by \(E\), this top term survives.
+In \(E^{pa+j}f\) for \(0\le j<p\) it is multiplied by \(\partial_x^j F\).
+These \(p\) factors are independent over \(L\) by triangularity in
+\(y_2^{pi}\) with diagonal \(j!\). Thus \(f,\ldots,E^{n-1}f\)
+are independent even in the quotient, and \(E^n f=E^n g=0\).
+The same independence holds for \(g\) before reduction by injective
+multiplication. Consequently \(M_0\) is free of rank one, by the
+triangular Leibniz expansion in \eqref{eq:rel}. At \(w\), use the
+order-one relations up to \(E^w g\) and the order-\(N\) relation on
+that vector. We get \(d^n[g]=0\), hence \([g]=0\).
+
+Write \(\pi\) for the reduction. In a word surviving under \(\pi\)
+each of the \(r\) factors \(y_1^p\) must receive at least \(p\) units
+of translation cost by the product rule. With less than \(p\) to spare
+there is no further positive shift on a \(p\)-th power or tail
+multiplication. Thus
+\[
+ \pi B_{w+s}(g)\subseteq\sum_{j=0}^s L\pi E^j f,\qquad
+ \pi D^r g=r!(-x^{p(p-1)})^r\pi f ,
+\]
+the \(r\) shifts in the latter case being assigned bijectively.
+Send \([v]\) with \(\pi v=\sum c_j\pi E^j f\) to \(\sum c_j d^j\).
+Each defining relation maps to a polynomial of degree at most
+\(N+s<n\) annihilating \(\pi f\), hence to zero by independence.
+This gives a \(\dlt_1\)-linear functional even after localization,
+nonzero on \([D^r g]\). All \(D^j g\) for \(j<r\) are available at
+\(w-p\), so the proposed action at \(w\) alone would send zero under
+\(e_w^r\) to this nonzero symbol.
+Finally take \(H=r-1+\lfloor p^{m-1}/4\rfloor\).
+The full weight is \(pH+(p-1)(1+p^3)+p^2r\).
+\end{proof}
+
+\section{From iterates to forward maps}
+For fixed \(m,C,\kappa>0\) restrict to \(\wt_{\rm tail} g\le Cq\)
+and \(N\ge\kappa q\). Call a system on an integer subinterval of
+\([0,q]\) \emph{short} if for each fixed \(c>0\), uniformly for large
+\(p\), all its forward maps over distances at least \(cq\) vanish.
+Variation on an increasing list is the sum of the kernel and cokernel
+ranks of consecutive maps.
+
+\begin{lemma}\label{lem:first}
+For fixed \(m\), \eqref{eq:goal} for all \(C,\epsilon\) is equivalent
+to shortness of \(M\) for all \(C,\kappa\).
+Both the rank of \(M\) and its variation on any increasing list are
+bounded for large \(p\) by \(B_1 p^{r_1}\), where
+\[
+ B_1=1+2(C+2)^m/\kappa,\qquad
+ r_k=(m-k)(m-k-1)/2-k.
+\]
+\end{lemma}
+\begin{proof}
+Given \eqref{eq:goal}, apply it to \(v\in B_t(g)\) with \(C+1,c/2\).
+At distance \(cq\) or more all \(E^j v\) are available. They lie
+in a finite dimensional space of bounded tail weight. A dependence and
+the order-one relations annihilate \([v]\) by a nonzero polynomial
+in \(d\), hence kill it.
+
+Conversely take \(t=N=\lfloor\min(\epsilon/3,1/4)q\rfloor\), so
+shortness with sufficiently small fixed fractions gives \([g]=0\)
+in \(M_t\). Before localization consider the leading vectors in
+\(B_t(g)\) of the relations \eqref{eq:rel} of order \(i\le N\), including
+zero. They form increasing \(L\)-spaces by multiplication by \(d\).
+Choose an adapted basis and for each entering vector a relation at
+its first entrance. These generate the relation module over \(R\)
+by leading subtraction. Every nonzero combination has leading vector
+in the final space since the chosen leading vectors are independent.
+For a representative vanishing after localization, multiply by a
+nonzero central denominator to put it in the relation module. Its
+leading vector before multiplication therefore also belongs to the
+final space. If its order is at least \(N\), subtract shifted relations
+to lower the order and repeat. Applied to \(d^j[g]\) this gives a
+representative of order below \(N\). Evaluation at \(E\) is valid
+before localization in the common polynomial space. Hence
+\(E^j g\in B_{t+N-1}(g)\) as required.
+
+Put \(h_t=\dim_L\sum_{i=0}^N L E^i B_t\). Its upper bound is
+\((C+2)^m p^{m(m-1)/2}\) by counting tails through weight \((C+1)q\).
+Symbols independent modulo an earlier image from \(s\) have their
+first \(N+1\) iterates independent modulo the earlier span, by moving
+scalars to the right triangularly in \eqref{eq:rel}. Thus the rank
+is at most \(h_t/(N+1)\) and the cokernel rank at most
+\((h_t-h_s)/(N+1)\). Telescope, using that kernel ranks sum to at
+most the sum of cokernel ranks plus the initial rank. This also
+covers \(r_1<0\), when every rank is eventually zero.
+\end{proof}
+
+\section{Adjoining one coefficient at a time}
+A map of cost \(w\) goes from level \(t\) to \(t+w\) and commutes
+with forwarding. Compare identities by forwarding to the common
+cost. We record the algebra that makes these comparisons valid
+even when the maps between levels have kernels.
+
+\paragraph{The scalar rings.}
+Temporarily allow arbitrarily many slots. Write \(d_j=T_{p^j}\)
+in this universal calculation, \(d_0=d\).
+Coefficient operators for a full Witt increment are
+\(\prod_i T_{b_i}^{p^i}\) by \eqref{eq:diag}, since distinct
+single-slot vectors sum coordinatewise. They are independent even
+with polynomial coefficients on the left. Over the field of fractions
+in the point variables, translating the input variables is an
+invertible triangular substitution, so linear combinations of
+translated monomials with coefficients outside the translation can
+prescribe any increment monomial.
+
+For \(n=\sum a_jp^j\) in base \(p\), expand \(\prod d_j^{a_j}\)
+by separate shifts. Its pure slot-zero part is
+\((\prod a_j!)T_n\) by factoring the \(n\)-th power of the sum of
+the parameters according to the digits. All other increment
+monomials of weight \(n\) have \(b_0<n\) and \(b_i\le n/p\) for
+\(i>0\). This expresses \(T_n\) recursively as a homogeneous
+polynomial of weight \(n\) in the \(d_j\) of weights \(p^j\).
+The monomials in the \(d_j\) have the same count in each weight as
+the increment operators, hence are independent. In particular
+\begin{equation}\label{eq:digit}
+ T_{a p^{k-1}}=d_{k-1}^a/a!+\text{terms of degree below \(a\) in \(d_{k-1}\)}
+ \qquad(1\le a<p),
+\end{equation}
+since the other \(b_i\) for \(i>0\) are below \(p^{k-1}\)
+and \(b_0<a p^{k-1}\).
+
+With \(\dlt_0=L,\ h=p^k\), put \(\delta_k=\ad d_k\).
+It kills the \(d_j\) and on multipliers satisfies
+\begin{equation}\label{eq:delta}
+ \delta_k b=\sum_{a=1}^{h}(T_a b) T_{h-a}.
+\end{equation}
+The right factors involve only earlier digits. Thus on adjoining
+\(e=d_k\) to \(\dlt_k\) use the Ore rule \(ea=ae+\delta_k a\)
+and localize centrally to obtain \(\dlt_{k+1}\). Indeed the rule is
+a derivation by the faithful calculation above, extending by the
+inverse rule. On the earlier scalars \(\delta_k^p=0\) since this
+derivation kills \(x,d_j\) and \(K\). Also \(\delta_k(x^h)=1\).
+Inductively
+\[
+ F_k=K(x^{p^k},d_0^p,\ldots,d_{k-1}^p)\ \text{ is central},\qquad
+ [\dlt_k:F_k]=p^{2k}.
+\]
+The basis uses \(x\)-exponents below \(p^k\) and digit exponents
+below \(p\), by the free polynomial basis and centrality.
+Earlier central denominators have \(p\)-th powers in the new field.
+As before a localized finite dimensional domain is a division ring.
+
+\paragraph{The corrected extension.}
+Start with \(X_t=M_t\) at \(k=1\). At stage \(k\) use left
+\(\dlt_k\)-spaces. The earlier digits act as scalars at cost zero,
+agreeing with \(T_{p^j}\) after forwarding by \(p^j\).
+At \(t\) with \(t-h\) in the interval let \(J\) be forwarding and
+\(D_k=T_h\), so that
+\[
+ J,D_k:X_{t-h}\longrightarrow X_t,\qquad
+ D_k(av)=aD_kv+\delta_k(a)Jv.
+\]
+The transport verification below supplies this rule. Suppress \(t\)
+in the following spaces. Form
+\[
+ \begin{aligned}
+ K_0&=0,& K_{i+1}&=K_i+D_k(J^{-1}K_i),\\
+ V&=X_t/\Kinf,& U&=\im(J\bmod\Kinf),\\
+ S_0&=V,& A(Jv\bmod\Kinf)&=D_kv\bmod\Kinf,\\
+ S&=\bigcap_i S_i,& S_{i+1}&=\{u\in U: Au\in S_i\}.
+ \end{aligned}
+\]
+Here \(\Kinf=\bigcup_i K_i\) and \(J^{-1}\) denotes preimage.
+These are finite flags of subspaces.
+The scalar correction lies in \(K_i\) in the ascending step.
+Stability makes \(A\) well defined, with \(A(au)=aAu+\delta_k(a)u\),
+which proves the descending assertion by induction.
+
+Write \(\Gamma=\dlt_k[e\,;\delta_k]\) and take \(W_t,Q_t\) to be
+the kernel and cokernel, respectively, after localization to
+\(\dlt_{k+1}\), of
+\begin{equation}\label{eq:pencil}
+ \begin{aligned}
+ \Phi_t:\Gamma\otimes_{\dlt_k}X_{t-h}&\longrightarrow
+                   \Gamma\otimes_{\dlt_k}X_t,\\
+ 1\otimes v&\longmapsto e\otimes Jv-1\otimes D_kv .
+ \end{aligned}
+\end{equation}
+The scalar rule proves balancing. Before localization the cokernel
+forces precisely the losses \(\Kinf\) on \(X_t\). Necessity follows
+by induction from \(eJ=D_k\). For sufficiency take a basis of a
+complement to \(U\) in \(V\). For each basis vector adjoin independent
+vectors for all positive \(e\)-powers. Use \(A\) on \(U\), shift
+along these sequences and extend by the scalar rule. This realizes
+the cokernel by its presentation, since the new powers have prescribed
+images in any such extension. The vectors staying in \(V\) under
+iteration are exactly \(S\), on which \(e=A\) costs zero.
+They vanish after localization by finite dimensional dependence
+over \(\dlt_k\). Any other vector of \(V\) exits it and then has
+strictly increasing leading powers on the added sequences, so no
+nonzero polynomial in \(e\) kills it. Hence
+\begin{equation}\label{eq:ker}
+ \ker(X_t\longrightarrow Q_t)=\text{preimage of \(S\) in \(X_t\)} .
+\end{equation}
+
+\paragraph{The residual system.}
+Use chains \(v_0,\ldots,v_l\in X_{t-h}\) with
+\[
+ Jv_i=D_k v_{i+1}\ (i<l),\qquad Jv_l=0,\qquad
+ \text{output }D_k v_0 .
+\]
+Their outputs give \(\Kinf\). Indeed outputs of bounded length
+are additive by padding with zeros and closed under scalars by
+induction, since the correction \(\delta_k(a)Jv_0\) comes from a
+shorter chain. The ascending recursion now gives the claim.
+Let \(\RR_t\) be the span of the \(Jv_i\) from chains of zero output.
+It lies in \(\Kinf\), and the residual system is \(\Kinf/\RR_t\)
+with coefficientwise forwarding. Zero-output chains correspond
+exactly to polynomial kernel elements \(\sum e^i\otimes v_i\) of
+\eqref{eq:pencil}, by comparing coefficients. In particular if \(W\)
+is short then so is \(\RR\), since a nonzero forwarded coefficient
+gives a nonzero polynomial in a free module, still nonzero after
+localization.
+
+At \(t=w+s\) in Theorem~\ref{th:fail} the successive symbols of
+\(D^{r-1}g,\ldots,g\) form a chain in \(M_{t-p}\). Its output is
+nonzero even modulo \(\RR_t\), since \(\pi B_{t-p}(g)=0\) and the
+functional there kills \(\im J\). This only tests short distances.
+
+\paragraph{Transport verification.}
+We justify induction on both \(Q\) and \(W\). Use multipliers through
+slot \(m-1\) and translations through cost \(q\). At stage \(k\)
+order multipliers on the left and commuting digits on the right,
+charging tail weight and \(p^j\) for each digit with \(j\ge k\).
+The rule \eqref{eq:delta} for moving digits right does not increase
+cost, since \(T_a b\) never raises tail weight and the right factor
+has nominal weight \(p^j-a\) for digit \(j\). In particular
+\(\delta_k\) preserves the cost bound, as all its right factors are
+free. This also applies to repeated commutators. Thus universal
+identities of ordered expressions at a common cost follow from
+the multiplier and commuting digit rules by uniqueness of the
+ordered form. Denominators in \(\dlt_k\) can be cleared using the
+smaller central ring generated by \(d_j^{p^{m+1}}\), \(j<k\), over
+\(K(x^{p^{m+1}})\). A sufficiently high \(p\)-power of each central
+denominator lies there, and these generators commute with all
+operations used, by \eqref{eq:diag} and the shift of \(x\).
+
+On either free module lift an operator \(B\) by
+\begin{equation}\label{eq:lift}
+ \widetilde B(e^a\otimes v)=
+ \sum_{j=0}^a(-1)^j\binom aj e^{a-j}\otimes(\delta_k^j B)v .
+\end{equation}
+Here and below use forward maps to compare costs. Right-normal
+powers give unique coefficients. The formula for a scalar is left
+multiplication by the Ore rule. The binomial product rule for
+\(\delta_k^j(BC)\) gives
+\(\widetilde B\widetilde C=\widetilde{BC}\), in particular for
+a right scalar \(C\), proving balancing. Pascal's identity gives
+\([e,\widetilde B]=\widetilde{\delta_k B}\).
+At \(k=0\) use \(B_t(g)\) as input and \(e=d\). Evaluation at
+\(E\) of the lifted expression is \(B E^a v\), by commuting \(B\)
+past \(E^a\). Thus relations of order at most \(N\) remain such
+relations. To handle their left multiples, commute past the
+multiplying powers first, applying the same observation to every
+\(\delta_0^j B\). This proves descent to \(M\), where \(E\)
+agrees with \(d\) after forwarding by \eqref{eq:rel}.
+
+For the induction step the product rule at cost \(h+\operatorname{cost}(B)\)
+gives, with primes indicating the shifted levels and \(B^-\) starting
+one step earlier,
+\[
+ BJ=J'B^-,\qquad BD_k=D_k'B^--(\delta_k B)J .
+\]
+Indeed these are the commutator identities for \(T_h\), with earlier
+digits replaced by their free actions after forwarding. This proves
+the scalar rule and sends \(K_i\) into \(K_i'\) by simultaneous
+induction for \(B,\delta_k B,\ldots\). On \(U\) it gives
+\(A' B=BA+\delta_k B\), preserving the descending flag by the same
+induction. Formula \eqref{eq:lift} intertwines \(\Phi\) on generators
+by the two identities, then on all powers by applying them to
+\(\delta_k^j B\). Consequently both \(Q,W\) inherit the lifted
+operations, with localization justified by the smaller central ring.
+
+On \(Q\) the relation identifies \(T_h\) with left \(e\) after
+forwarding by \(h\). On \(W\) the same follows from the kernel
+equation
+\[
+ \sum_i e^{i+1}\otimes Jv_i=\sum_i e^i\otimes D_k v_i
+\]
+since \(T_h\) lifts coefficientwise. Clear central denominators
+for general elements. Thus the new digit can be used at zero
+cost. Its rule with multipliers follows from
+\([e,\widetilde B]=\widetilde{\delta_k B}\), and all other digit
+rules persist by the product formula for lifts, replacing \(T_h\)
+on the right by \(e\) with forwarding. This completes the induction.
+Images across a fixed lag inherit these identities by naturality.
+
+\section{Eliminating the finite part}
+\begin{proposition}\label{prop:finite}
+At stage \(k\) suppose \(r_k\ge0\) and the rank of \(X_t\) is at
+most \(B_k p^{r_k}\) for a fixed \(B_k\). Then \(S\) is short.
+In particular this holds on the first corrected extension for
+all \(m\ge3\).
+\end{proposition}
+\begin{proof}
+Write \(s=m-k\ge2,\ P=p^s,\ Z=e^P\) on \(S\).
+It is \(\dlt_k\)-linear since \(\delta_k^p=0\) on the scalars.
+For \(1\le i<s\) take
+\[
+ Y_i=y_i^{p^k},\qquad H_{i,n}=T_{p^k n}^{p^i}
+\]
+of costs \(p^{i+k}\) and \(np^{i+k}\). These commute with
+\(\dlt_k\) since the slot shift fixes \(x\), translations commute,
+and earlier digits cannot change a \(p^k\)-th power. By
+\eqref{eq:diag}, \([H_{i,n},Y_i]=H_{i,n-1}\) for \(n>0\),
+\(H_{i,0}=1\), and \(H_{i,n}\) commutes with earlier multipliers.
+The \(H\)'s commute with each other and with \(Z\).
+For \(B_i'=y_i^{p^{k-1}},\ 1\le i\le s\), one has
+\begin{equation}\label{eq:last}
+ [Z,Y_i]=0\ (i<s),\quad [Z,B_i']=0\ (i<s),\quad
+ [Z,B_s']=T_{(p-1)p^{k-1}}^{P}.
+\end{equation}
+Indeed \((\ad e)^P=\ad Z\). In the universal calculation
+\(\delta_k^P=\ad(T_h^P)\) acts by the slot \(s\) formula
+\eqref{eq:diag}, changing the last multiplier by \(z^{p^{k-1}}\).
+The right side of \eqref{eq:last} uses only free digits.
+In particular for \(k=1\) the last commutator is with \(y_{m-1}\)
+itself and equals \(d^{P(p-1)}/((p-1)!)^P\).
+
+Suppose a nonzero forward map spans at least \(cq\).
+Take \(\lambda=\min(c,1)/(100m)\),
+\(b_i=\lfloor\lambda q/p^{i+k}\rfloor\) and a fixed integer
+\(J_0>B_k^2\lambda^{-2(s-1)}\), so \(J_0<p\) eventually.
+Across the middle third consider the maps
+\begin{equation}\label{eq:family}
+ Z^j\prod_{i=1}^{s-1}Y_i^{\alpha_i}\prod_{i=1}^{s-1} H_{i,\beta_i},
+ \qquad 0\le j<J_0,\quad 0\le\alpha_i,\beta_i\le b_i.
+\end{equation}
+The total cost is at most \(2m\lambda q\). We prove independence
+over \(F_k\). A zero relation commuted with a cost-\(w\) operation
+remains zero on enlarging the interval by \(w\) on either side,
+by forwarding. In increasing \(i\) commute with \(Y_i\) as many
+times as the largest remaining \(\beta_i\), isolating that index
+with coefficient one. Next in decreasing \(i\) conjugate by
+\(\sum_n H_{i,n} z^n\), taking the coefficient of the highest
+remaining \(\alpha_i\). Conjugation sends \(Y_i\) to \(Y_i+z\)
+and fixes earlier \(Y\)'s, \(Z\) and \(F_k\). Inverse coefficients
+of degree \(n\) cost at most \(np^{i+k}\) by recursion. Both
+extractions together use at most \(2m\lambda q\) per end.
+
+A nontrivial relation would now give a monic polynomial \(R(Z)\)
+of degree \(j<J_0\) over \(F_k\) vanishing on this interval.
+If \(j>0\), commute successively with \(B_i'\) in increasing order.
+All field generators other than \(d_{k-1}^p\) commute with them,
+and \([d_{k-1}^{p^i},B_i']=1\) by \eqref{eq:diag}, with zero
+commutator for earlier multipliers. Thus at step \(i<s\)
+we differentiate coefficients in \(d_{k-1}^{p^i}\).
+A nonzero result lowers the degree, so normalize and restart.
+Otherwise the coefficients depend on this variable only through
+its \(p\)-th power, by the rational basis \(1,u,\ldots,u^{p-1}\)
+over the field in \(u^p\).
+
+At \(i=s\) the variable is \(u=d_{k-1}^{P}\). By
+\eqref{eq:digit} and \eqref{eq:last} the coefficient of \(Z^{j-1}\)
+in the commutator is
+\[
+ \partial_u R_{j-1}+j\,u^{p-1}/((p-1)!)^P
+       +\text{a polynomial of degree below \(p-1\) in \(u\)} .
+\]
+The lower coefficients involve only the other field generators
+since \(p\mid P\). A Laurent derivative at zero has no term of
+exponent \(p-1\), so this cannot vanish. Descending to degree zero
+costs at most \(J_0 m q/p=o(q)\) more at each end and gives a zero
+forward map inside the proposed nonzero interval, impossible.
+The margins absorb integer rounding. Yet \eqref{eq:family} has at
+least \(J_0\lambda^{2(s-1)}p^{s(s-1)}\) members, exceeding the
+\(F_k\)-dimension bound \(p^{2k}B_k^2p^{2r_k}\) for the space of
+\(\dlt_k\)-linear maps. This proves the proposition.
+\end{proof}
+
+\section{The finite recursion}
+At a stage with \(r_k\ge0\), record \(\Kinf/\RR\) and take each
+of \(Y=Q,W\) in turn. For any fixed \(0<\theta<1\) take the next
+system to be
+\[
+ I_t=\im(Y_t\longrightarrow Y_{t+\ell}),\qquad
+ \ell=\lfloor\theta q\rfloor ,
+\]
+on the interval where both terms exist. Stop when \(r_k<0\).
+
+\begin{theorem}\label{th:recursive}
+For fixed \(m,C,\kappa\), \(M\) is short if and only if all recorded
+residual systems are short for every choice of fixed lag fractions.
+At \(m=5\) the first \(Q,W\) are always short, so the first residual
+system alone suffices. Taking all \(C,\kappa\) gives an equivalent
+criterion for \eqref{eq:goal}.
+\end{theorem}
+\begin{proof}
+We bound both ranks and variation at stage \(k\) by \(B_kp^{r_k}\)
+on any increasing list. Lemma~\ref{lem:first} starts the induction.
+Columns of \(\Phi_t\) with independent \(J\)-images are independent
+by highest \(e\)-degree, also after clearing central denominators.
+Thus
+\[
+ \dim_{\dlt_{k+1}} Q_t\le\dim_{\dlt_k}\coker J,\qquad
+ \dim_{\dlt_{k+1}} W_t\le\dim_{\dlt_k}\ker J.
+\]
+On a grid of step \(h\) starting at the left endpoint of \(X\),
+the sum of both ranks over the subsequent grid points is at most
+\(B_k p^{r_k}\).
+
+A finite chain of vector spaces over a division ring splits into
+intervals with one basis vector carried identically along each
+interval. Indeed, at each step adapt the current basis to the flag
+of images from earlier levels and to the kernel of the next map,
+by extending bases of the kernel intersections within that flag.
+Flag-preserving changes lift to active earlier strings, by changing
+bases within a common starting level and adding older strings to
+younger ones on their overlap. End the kernel strings and extend
+the surviving images to a basis at the next level.
+
+Apply this on the full integer interval for \(Y\). Each interval
+contributing to \(I\) meets at least \(\theta q/(2h)\) grid points
+for large \(p\). It contributes at most one to any rank of \(I\)
+and at most two to variation on any list. Thus both bounds hold
+with \(B_{k+1}=4B_k/\theta\) and \(r_{k+1}=r_k-(m-k)\).
+The first negative exponent forces the system to vanish, and is
+reached by \(k=m\). For either child, shortness of every fixed-lag
+image implies shortness of \(Y\), since a nonzero map across \(cq\)
+leaves a nonzero image map across at least \(cq/2\) for \(\theta<c/3\).
+
+Now argue backwards. If \(Q,W\) and the residual system are short,
+split a long interval into four comparable pieces after omitting at
+most the first \(h=o(q)\) levels. The first piece maps into the
+preimage of \(S\) by \eqref{eq:ker}. The second maps into \(\Kinf\)
+by Proposition~\ref{prop:finite}, the third into \(\RR\) by the
+residual assumption, and the fourth kills \(\RR\) by shortness of
+\(W\). Conversely shortness of \(X\) passes to its subquotients
+and to both terms of \eqref{eq:pencil} by forwarding, hence to
+\(Q,W\) and all lagged images.
+
+\smallskip\noindent\emph{Depth five.}
+Here \(r_1=5,\ r_2=1\). If either first child \(Q,W\) had a long
+nonzero map, its image across a sufficiently small fixed lag would
+have one too, with rank and variation \(O(p)\). Sample this interval
+in disjoint triples at spacing \(H=p^3\). Among \(\gg_c p^2\)
+triples one must have two isomorphisms, of rank
+\(0<b=O(p)\) over \(\dlt_2\). Identify the three spaces.
+On this space \(x_i\) for \(0\le i\le3\) and \(T_n\) for \(n\le H\)
+act linearly over
+\[
+ F_* = K(x^{p^4},d_0^{p^4},d_1^{p^4}),\qquad
+ [\dlt_2:F_*]=p^4 p^{2+3+3}=p^{12}.
+\]
+Linearity follows from \eqref{eq:diag} and \(n<p^4\).
+Operations forwarded across either gap agree by naturality.
+Products of two can be computed across the two gaps.
+For multiplier polynomials of weight at most \(H\) this agrees
+with substitution of the operators by splitting off one factor
+at a time. Thus the coordinates commute, the translations commute,
+and with \(\TT(z)=\sum_{n=0}^H T_n z^n\) one has
+\[
+ \TT(z)x_i=(X+_W[z])_i\TT(z)\pmod {z^{H+1}}\qquad(i\le3).
+\]
+
+Set \(A_{i,n}=T_n^{p^i}\). Then \(A_{i,n}\) commutes with earlier
+coordinates and \([A_{i,n},x_i]=A_{i,n-1}\) for \(1\le n\le H\).
+Indeed move \(p^i\) series with separate parameters past \(x_j\),
+\(j\le i\), extracting degree \(n\) in each. One can keep the full
+Witt sum in the multiplier, as discarded exponents above \(H\)
+in any parameter cannot affect the diagonal. The resulting product
+of this multiplier and the truncated series is symmetric. As in
+\eqref{eq:diag} only the diagonal contributes after equating the
+parameters, and the sum inserts \(z^{p^i}\) in slot \(i\).
+In particular \([A_{i,H},x_i^H]=1\) by \(H\) commutations in
+characteristic \(p\). Also \(x_i^{pH}\) is central for these actions
+since its shift has no positive term through degree \(H\).
+
+Extend scalars to an algebraic closure of \(F_*\) and take simple
+factors for these operators. On each factor the central powers
+are scalars by invariance of their eigenspaces. Subtract scalar
+roots from \(x_i\) to obtain \(N_i^{pH}=0\) and
+\([A_{i,H},N_i^H]=1\). Every Jordan block of \(N_i^H\) has size
+divisible by \(p\), by taking the trace on that diagonal block
+of the commutator. A block of \(N_i\) of length \(a<pH\)
+would give a block of size \(1\) if \(a<H\), or of size
+\(\lfloor a/H\rfloor\) otherwise, by grouping basis vectors
+modulo \(H\). Thus all blocks have length \(pH\).
+Quotient successively by the images of \(N_0,\ldots,N_3\).
+Later \(N_j,A_{j,H}\) commute with the preceding \(N_i\), so
+the argument applies at every step, dividing dimension by \(pH\)
+four times. Summing factors gives \(p^{16}\mid p^{12}b\),
+impossible for \(0<b=O(p)\). This proves the extra assertion.
+\end{proof}
+
+\section{Recovery from a second family of iterates}
+\begin{proposition}\label{prop:digits}
+For \(0\le n<p^{m+1}\), \(n=\sum_{i=0}^m a_i p^i\) in base \(p\),
+write \(b_n=\prod x_i^{a_i}\), also denoting multiplication by it.
+Then
+\[
+ (\ad D)^n b_n=\frac{\prod a_i!}{((p-1)!)^n}E^{n(p-1)}.
+\]
+For fixed \(m\ge2,C>0,\ 0<\rho\le1/4\), suppose uniformly for
+large \(p\) that \(D^i v\in B_{\lfloor\rho q\rfloor}(v)\) whenever
+\(\wt_{\rm tail}v\le(C+2)q\) and \(0\le i\le(2C+2)q/p\).
+Then every \(E^j g\) for \(\wt_{\rm tail}g\le Cq\) is obtainable
+at cost at most \(2\rho q+(2C+2)q/p+p\).
+\end{proposition}
+\begin{proof}
+Iterate \eqref{eq:delta} at \(k=1\) on actual polynomials.
+The right factors \(E^{p-a}/(p-a)!\) commute with \(D\).
+Every choice except \(n\) indices equal to one differentiates
+\(b_n\) beyond its weight. In the remaining term
+\(E^n b_n=\prod a_i!\) by applying the slot derivations
+\(E^{p^i}\) in decreasing \(i\), removing the top variable first.
+
+Since \(E^p\) lowers tail weight by \(p\) and kills \(L\),
+\(E^j g=0\) for \(j\ge p(\lfloor Cq/p\rfloor+1)\).
+Otherwise write \(j=n(p-1)+a,\ 0\le a<p-1\), so
+\(n\le(2C+2)q/p<p^{m+1}\) for large \(p\).
+In each binomial term \(D^i b_n D^{n-i}g\), form \(D^{n-i}g\)
+at cost at most \(\rho q\), then multiply by \(b_n\) at cost at
+most \(n\). Tail weight is at most \(Cq+\rho q+n\le(C+2)q\).
+Apply the hypothesis again and finish with \(E^a\). Costs add
+by concatenation since intermediate \(L\)-multipliers are free.
+\end{proof}
+
+Taking \(\rho=\min(\epsilon/4,1/4)\) gives \eqref{eq:goal}
+under this uniform hypothesis. Control only on the original \(g\)
+would leave the second application unjustified. Neither that
+hypothesis nor vanishing of the residual systems is established
+here. No general exceptional-base bound, arithmetic height bound or
+reduction in the height of an exponential tower follows.
+
+\begin{thebibliography}{9}
+\bibitem{oa}
+OpenAI, \href{https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/ABC/Witt/Defs.lean}{\emph{Witt variables, Witt jets}},
+\texttt{openai/math}, revision \texttt{a2bbc6fd},
+lines 29--37 and 73--89.
+\end{thebibliography}
+\end{document}

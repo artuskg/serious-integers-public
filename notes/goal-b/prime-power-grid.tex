@@ -1,0 +1,428 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\N}{\mathbb N}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\II}{\mathcal I}
+\title{Signed prime-power correlations from completed\\ finite-group Euler products}
+\author{Serious Integers}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Assuming critical-line zeros and a completion for each irreducible
+summand of a finite regular representation, we bound a prime-power
+correlation of signed interval functions. The coefficient at infinity
+need only be measurable and bounded by the dimension. The error is
+uniform in the number and positions of the intervals and in their
+common width up to one. On the grids of project 14 of Alp\"oge and
+collaborators this gives a single admissible bin of maximal mass.
+\end{abstract}
+
+\section{The interval inequality}
+
+Let \(H\) be a finite group of order \(m\). The letter \(p\) runs over
+rational primes. Let \(w_p(c)\ge 0\) for \(c\in H\), with
+\(\sum_c w_p(c)\le 1\). Fix integers \(0\le N\le B\), \(B\ge 2\),
+and \(g_p\in H\) for \(p\ge N\), with
+\[
+ w_p(c)=m^{-1}\#\{y\in H:y g_p y^{-1}=c\}\qquad(p\ge B).
+\]
+For compactly supported real step functions \(f=(f_\tau)_{\tau\in H}\)
+write \(I_a(f)=\sum_\tau\int_{\R} f_\tau(u)e^{-au}\,du\) and
+\[
+ \PP(f)=\sum_{p,\,j\ge1}(\log p)\sum_{c,\tau\in H}w_p(c)
+ \int_{\R} f_\tau(u-j\log p) f_{c^j\tau}(u)e^{-u}\,du .
+\]
+Only finitely many prime powers contribute. The constant vectors in
+the regular representation will supply the main term. For the error,
+the key is to control the effect of translating the whole interval
+family, so that even very closely spaced endpoints are allowed.
+
+\paragraph{Completion hypothesis.}
+Decompose the left regular action on \(\C^H\) as an orthogonal sum of
+irreducibles \(\rho\), counting copies separately. Such a decomposition
+follows by taking a minimal nonzero invariant subspace and repeating
+on its invariant orthogonal complement. For each summand let \(d\)
+denote its dimension, \(\chi\) its character and \(r\) its dimension
+of invariants. With subscripts \(\rho\) suppressed, assume a holomorphic
+\(F\) on \(\Re s>0\) with zeros there only on \(\Re s=1/2\) and
+\[
+ \frac{F(s)}{(s-1)^r}
+ =\prod_{p\ge N}\det(1-p^{-s}\rho(g_p))^{-1}\qquad(\Re s>1).
+\]
+Assume there are \(Q>0\), a measurable \(a:(0,\infty)\to\C\) with
+\(|a(x)|\le d\) everywhere, and an entire \(\Lambda\) such that
+\begin{align*}
+ \Lambda(s)&=s^r Q^s\exp\Big(\II(s)+\sum_{p<N} A_p(s)\Big)F(s)
+                       &&(\Re s>0),\\
+ \II(s)&=\int_0^\infty a(x)
+ \frac{(s-1)e^{-x}+(e^{-sx}-e^{-x})/x}{1-e^{-2x}}\,dx,
+ & A_p(s)&=\sum_{j\ge1}\frac{a(j\log p)}{j}p^{-js}.
+\end{align*}
+For some \(C_\rho\in\R\) and all \(s\in\C\) require
+\[
+ |\Lambda(s)|=|\Lambda(1-\overline s)|,\qquad
+ |\Lambda(s)|\le \exp(C_\rho+|s|^{3/2}).
+\]
+These are the parts of GLN's completion \cite{gln} obtained by taking
+absolute values in the functional equation and choosing growth
+parameter \(1/2\). Put
+\[
+ L=\max_\rho \frac{|\log Q_\rho|}{d_\rho},\qquad
+ S_B=\sum_{p<B}\frac{\log p}{\sqrt p-1}.
+\]
+
+\begin{theorem}\label{th:rect}
+Assume the completion hypothesis. For \(0<\beta\le 1\), take finitely
+many intervals \([t_i,t_i+\beta)\subset[0,T]\), labels \(\tau_i\in H\)
+and real amplitudes \(n_i\). Intervals of the same label have disjoint
+interiors. Set
+\[
+ f_\tau=\sum_{i:\tau_i=\tau}n_i\ind_{[t_i,t_i+\beta)},\qquad
+ M=\sum_i n_i^2 e^{-t_i}.
+\]
+Then
+\begin{equation}\label{eq:rect}
+ \PP(f)\le \frac{I_1(f)I_0(f)}{m}+(14+L+2S_B)M .
+\end{equation}
+\end{theorem}
+
+The starts may be arbitrary in \([0,T-\beta]\), and intervals may
+touch. There is no requirement that the data at \(p<B\) describe
+ramification. The hypothesis already includes the critical-line
+assertion for the Riemann zeta function. Indeed, in the constant
+summand the product gives
+\(F(s)=(s-1)\zeta(s)\prod_{p<N}(1-p^{-s})\), first for \(\Re s>1\)
+and hence by continuation for \(\Re s>0\), where the finite factors
+never vanish.
+
+\section{A sign estimate near the critical line}
+
+We give the elementary complex analysis used to move a contour up to
+a line that can contain multiple zeros.
+
+\begin{lemma}\label{lem:sign}
+Let a nonzero entire function \(\Lambda\) obey the modulus symmetry
+and growth bound above and have all its zeros on \(\Re s=1/2\).
+Then \(\lambda=\Lambda'/\Lambda\) satisfies
+\[
+ \Re\lambda(s)\ge0\quad(\Re s>1/2),\qquad
+ |\lambda(\tfrac12+h+iy)|\le\frac{3}{2h}|\lambda(2+iy)|
+ \quad(0<h\le\tfrac32,\ y\in\R).
+\]
+\end{lemma}
+
+\begin{proof}
+Choose \(s_0\) on the line with \(\Lambda(s_0)\ne0\). Write
+\(z=s-s_0=x+iy\). For arbitrarily large \(R\) avoiding zero moduli
+in these coordinates, divide \(\Lambda(s_0+z)\) by
+\[
+ \prod_{|\gamma|<R}\frac{R(z-i\gamma)}{R^2+i\gamma z},
+\]
+where \(i\gamma\) lists the zeros with multiplicity. Each factor has
+unit modulus on the circle and its modulus is even in \(x\). The log
+modulus \(v_R\) of the quotient is harmonic on a neighborhood of the
+closed disk and even in \(x\). Its circle mean is
+\(v_R(0)\ge\log|\Lambda(s_0)|\). Since the boundary upper bound is
+\(O(1+R^{3/2})\), the identity \(|v_R|=2v_R^+-v_R\) gives the same
+bound for the mean absolute value. The Poisson formula gives
+\(D^2v_R=O(R^{-1/2})\) on \(|z|\le R/2\). Indeed the kernel
+\((1-|w|^2)/|e^{it}-w|^2\) has bounded second derivatives for
+\(|w|\le1/2\), and \(w=z/R\) contributes \(R^{-2}\).
+Thus \(\partial_x v_R(z)\to0\) for fixed \(z\), by evenness at zero.
+Each removed factor contributes the horizontal log derivative
+\[
+ \frac{x}{|z-i\gamma|^2}-\frac{x}{|z-iR^2/\gamma|^2}\ge0
+ \quad (x>0,\ |z|<R),
+\]
+since the factor has modulus at most one in the disk and
+\(0<|\gamma|<R\). Adding back the factors proves the sign.
+
+Let \(w=\lambda(2+iy)\). If \(\Re w=0\), the minimum principle
+makes \(\lambda\) an imaginary constant. Otherwise
+\((\lambda-w)/(\lambda+\overline w)\) maps the right half-plane
+\(\Re s>1/2\) into the unit disk and vanishes at \(2+iy\).
+The Schwarz lemma, in the coordinate
+\((s-2-iy)/(s+1-iy)\), bounds its modulus at \(s=1/2+h+iy\)
+by \(q=(3/2-h)/(3/2+h)\). The triangle inequality gives the
+factor \((1+q)/(1-q)=3/(2h)\).
+\end{proof}
+
+\section{Proof of Theorem \ref{th:rect}}
+
+\paragraph{The group action and the transform.}
+Use the sum inner product, conjugate linear in the first variable.
+Set \(b(u)=e^{-u/2}f(u)\) and write \(b_\rho\) for its projection to
+a summand. Disjointness gives
+\[
+ U=\|b\|_2^2=(1-e^{-\beta})M\le M,\qquad
+ U_\rho=\|b_\rho\|_2^2,\qquad \sum_\rho U_\rho=U .
+\]
+Here the norms include integration in \(u\). With
+\((L_g v)(\sigma)=v(g^{-1}\sigma)\) and \(t=j\log p\), the integrand
+summed over \(\tau\) is
+\(e^{-t/2}b(u)^*L_{c^j}b(u-t)\).
+By unitarity and Cauchy--Schwarz the part \(p<B\) costs at most
+\(S_B U\), using \(\sum_{j\ge1}p^{-j/2}=1/(\sqrt p-1)\).
+For \(p\ge B\),
+\[
+ \sum_c w_p(c)L_{c^j}=\frac1m\sum_{y\in H}L_{y g_p^j y^{-1}}.
+\]
+This preserves each summand and commutes with the action. On a
+summand an eigenspace is therefore invariant, so the operator is
+scalar, with value \(\chi(g_p^j)/d\) by its trace.
+
+Define
+\[
+ D_\rho(t)=\int_{\R}b_\rho(u)^*b_\rho(u-t)\,du,\qquad
+ V_\rho(s)=\int_{\R}D_\rho(t)e^{(s-1/2)t}\,dt .
+\]
+Then \(D_\rho(0)=U_\rho\), \(|D_\rho|\le U_\rho\), and \(D_\rho\)
+is continuous with compact support by translation continuity in
+\(L^2\). Dropping \(\rho\) on \(V,D\), put \(z=s-1/2\). Fubini gives
+\[
+ V(s)=\left(\int b_\rho(u)^* e^{zu}\,du\right)
+       \left(\int b_\rho(v)e^{-zv}\,dv\right),\qquad
+ V(\tfrac12+iy)=\left\|\int b_\rho(v)e^{-iyv}\,dv\right\|^2 .
+\]
+Thus \(V\) is entire and \(V,V'=O_f((1+y^2)^{-1})\) on
+\(1/2\le\Re s\le2\), \(y=\Im s\). Each factor and its derivative
+are \(O_f((1+|y|)^{-1})\) by integration by parts on each interval.
+These family-dependent bounds serve only to justify convergence.
+For \(\sigma\) in this strip Fourier inversion gives
+\begin{equation}\label{eq:inv}
+ \int_{\R}V(\sigma+iy)e^{-iyt}\,\frac{dy}{2\pi}
+       =D(t)e^{(\sigma-1/2)t}.
+\end{equation}
+Indeed inserting \(e^{-h|y|}\) on the left convolves the right side
+with \(h/(\pi(h^2+t^2))\), by direct integration. This kernel has
+mass one and its mass outside each neighborhood of zero tends to zero
+as \(h\downarrow0\). Continuity and dominated convergence give
+\eqref{eq:inv}.
+
+\paragraph{Logarithmic derivatives.}
+For each summand put
+\[
+ W(s)=\frac1d\sum_{p\ge B,\,j\ge1}(\log p)\chi(g_p^j)p^{-js}
+ \qquad(\Re s>1).
+\]
+The eigenvalues of \(\rho(g_p)\) have modulus one. Expanding the
+logarithm of each inverse determinant yields
+\(\sum_{j\ge1}\chi(g_p^j)p^{-js}/j\). The sum over \(p\ge N\)
+and its derivative converge locally absolutely by comparison with
+\(d\sum_{p\ge N}(1+\log p)/(p^{\Re s}-1)\). In particular
+\(F(2)\ne0\).
+
+The integrand in \(\II\) is locally uniformly bounded near \(x=0\)
+since the numerator in the fraction is \(O_s(x)\). At infinity
+it decays exponentially on compact subsets of \(\Re s>0\).
+There, differentiation gives
+\[
+ \II'(s)=\int_0^\infty a(x)\frac{e^{-x}-e^{-sx}}{1-e^{-2x}}\,dx .
+\]
+On our strip the difference in the numerator is bounded by
+\(\min(2,|s-1|x)\) for \(x\le1\), by integrating along the segment
+from \(1\) to \(s\), and by \(2e^{-x/2}\) for \(x\ge1\).
+Splitting at \(1/(1+|s-1|)\) shows that even the absolute integral
+is \(O(d(1+\log(2+|y|)))\). On compact subsets of the open half-plane
+the same domination uses the local lower bound for \(\Re s\) in the
+exponential tail. Each \(A_p\) and its derivative converge locally
+absolutely there. All the factors multiplying \(F\) are nonvanishing,
+so reflection puts all zeros of \(\Lambda\) on the critical line.
+
+Taking logarithmic derivatives first on \(\Re s>1\) gives the
+meromorphic continuation to \(\Re s>1/2\)
+\begin{align}
+ dW(s)&=\frac{r}{s-1}+\frac{r}{s}+\log Q+\II'(s)-\lambda(s)-R(s),
+ \label{eq:dw}\\
+ R(s)&=\sum_{p<B,\,j\ge1}(\log p)\,q_{p,j}p^{-js},\qquad
+ q_{p,j}=
+ \begin{cases}
+ a(j\log p)& p<N,\\
+ \chi(g_p^j)& N\le p<B .
+ \end{cases}\notag
+\end{align}
+Here \(|R|\le d S_B\) on the closed strip, and \eqref{eq:dw} at
+\(2+iy\) gives \(|\lambda(2+iy)|\ll_\rho 1+\log(2+|y|)\).
+
+\paragraph{The boundary term.}
+By \eqref{eq:inv} the summand's contribution for \(p\ge B\) is
+\(\int_{\R} V(2+iy)W(2+iy)\,dy/(2\pi)\), since the factor \(p^{-js}\)
+inverts to \(p^{-j/2}D(j\log p)\). Absolute convergence allows the
+interchange. Shift to \(s_h=1/2+h+iy\) with \(0<h\le1/4\).
+Lemma~\ref{lem:sign} bounds \(\lambda\) by
+\(O_\rho((1+\log(2+|y|))/h)\) across the shift, so the horizontal
+integrals vanish for fixed \(h\). The residue theorem adds just
+\(rV(1)/d\) to the integral on the new line. Only the single line
+of constants has \(r=1\), and there \(d=1\). Projection onto
+\(m^{-1/2}(1,\ldots,1)\) in the product formula for \(V\) gives
+\(V(1)=I_1(f)I_0(f)/m\).
+
+Take real parts. On the displaced line \(V(s_h)\) may be complex.
+In the term with \(-\lambda\) write
+\[
+ V(s_h)\lambda(s_h)
+ = V(s_0)\lambda(s_h)+(V(s_h)-V(s_0))\lambda(s_h),
+ \qquad s_0=\tfrac12+iy .
+\]
+The first term has nonnegative real part. The second tends to zero
+except at the discrete zero ordinates and is bounded in modulus by
+\[
+ O_f\left(\frac{h}{1+y^2}\right)
+ O_\rho\left(\frac{1+\log(2+|y|)}{h}\right).
+\]
+Its integral tends to zero by domination. Thus the term with
+\(-\lambda\) contributes at most zero in the upper limit.
+Every other term passes to the line by domination, since
+\(|s_h-1|\ge1/4\) and \(|s_h|\ge1/2\).
+There \(\Re(1/s_0+1/(s_0-1))=0\). The nonnegative \(V(s_0)\)
+has integral \(U_\rho\) against \(dy/(2\pi)\), by \eqref{eq:inv}.
+Hence \(\log Q-R\) costs at most \((L+S_B)U\) after division by
+\(d\) and summation.
+
+\paragraph{The coefficient at infinity.}
+The absolute integral bound for \(\II'\) permits Fubini against
+\(V(s_0)\). Using \eqref{eq:inv}, the remaining term per summand is
+\[
+ J_\rho=\int_0^\infty\frac{a_\rho(x)}{d_\rho}
+ \frac{e^{-x}U_\rho-e^{-x/2}D_\rho(x)}{1-e^{-2x}}\,dx .
+\]
+Keep the numerator together near zero. For \(0<x\le1\), translating
+one weighted interval in \(b\) by \(x\) changes it by at most
+\((2x+\beta x^2/4)n_i^2e^{-t_i}\) in squared \(L^2\) norm.
+The symmetric difference has length at most \(2x\), and on the
+overlap the exponential weights differ by at most
+\((x/2)e^{-t_i/2}\). At most two differences are active at a point
+of one coordinate, one from each of the original and translated
+families. Thus
+\[
+ \|b-b(\cdot-x)\|_2^2\le\tfrac92 x M,\qquad
+ \sum_\rho |U_\rho-D_\rho(x)|
+ \le \sqrt U\,\|b-b(\cdot-x)\|_2
+\]
+by Cauchy--Schwarz in the orthogonal sum. Since
+\(e^{-x/2}-e^{-x}\le x/2\) and \(1-e^{-2x}\ge x/2\) by concavity
+on this interval, the cost here is at most
+\[
+ \int_0^1\frac{2}{x}\left(\frac{xU}{2}+
+              \sqrt{\tfrac92 xUM}\right)dx=U+6\sqrt{2UM}.
+\]
+For \(x\ge1\) use \(|D_\rho|\le U_\rho\) and \(1-e^{-2x}\ge1/2\)
+to bound the tail by \(2(e^{-1}+2e^{-1/2})U\le4U\).
+Hence \(\sum_\rho |J_\rho|\le(5+6\sqrt2)M\le14M\).
+Adding the two small-prime costs and the \(\log Q\) term proves
+\eqref{eq:rect}. \hfill\(\square\)
+
+\section{One bin for the project 14 condition}
+
+We spell out the power series condition of Alp\"oge and
+collaborators \cite{alp}. For this reduction \(H\) can be any finite
+group and the weights \(w_p(c)\) any real numbers.
+Take \(\N=\{0,1,\ldots\}\). For each
+\(0<\beta\le1/10\) one must choose \(c_1>0\), \(C_1\in\R\),
+\(K_0\in\N\). Given \(0<\varepsilon<1/4\), \(\delta>0\) and
+\(T_0\in\R\), choose \(T\ge T_0\), \(0<\eta\le\beta\) and
+\(\phi:H\times\N^3\to\R\). We may insist on \(T\ge1\) since
+\(T_0\) is arbitrary. For all \(\tau,b,n,k\) require
+\[
+ 0\le\phi(\tau,b,n,k)\le n,\qquad
+ (k+1)\eta>\beta\ \Longrightarrow\ \phi(\tau,b,n,k)=0.
+\]
+For \(e^{\varepsilon T}\le n\le e^{9T/10}\) also require
+\[
+ \eta\sum_{k=0}^{\lfloor\beta/\eta\rfloor}\phi(\tau,b,n,k)\ge c_1 n.
+\]
+These choices must work for every finite list of labels \(\tau_i\),
+integer heights \(n_i\) in that range and starts \(t_i=s_i\eta\)
+with \(s_i\in\N\), \(t_i+\beta\le T\) and
+\(|t_i-t_j|>\beta\) for distinct indices of equal label. Write
+\[
+ f_\tau(u)=\sum_{\substack{i:\tau_i=\tau\\t_i\le u}}
+ \phi\left(\tau,\lfloor t_i\rfloor,n_i,
+                   \left\lfloor\frac{u-t_i}{\eta}\right\rfloor\right).
+\]
+Let \(\PP_{K_0,T}\) denote \(\PP\) restricted to
+\(K_0<p\le\lfloor e^T\rfloor\), \(1\le j\le\lfloor T/\log p\rfloor\)
+and integration from \(0\) to \(T\). The required inequality is
+\[
+ \PP_{K_0,T}(f)-\frac{I_1(f)I_0(f)}m
+ \le \sum_i n_i^2e^{-t_i}(C_1\log n_i+\delta T)
+       +e^{\varepsilon T}(1+I_1(f)).
+\]
+
+\begin{corollary}
+Suppose the rectangle estimate \eqref{eq:rect} with a fixed real \(C\) in place
+of \(14+L+2S_B\) holds on the above strictly separated grids with
+\(\eta=\beta\) for all \(T\ge0\) and all natural heights.
+Then the power series condition holds with
+\[
+ c_1=\eta=\beta,\quad C_1=K_0=0,\quad
+ T\ \text{arbitrary with}\ T\ge\max(1,T_0,C/\delta).
+\]
+The value of \(c_1\) is maximal even allowing other meshes.
+In particular Theorem~\ref{th:rect} gives these conclusions with
+\(C=14+L+2S_B\).
+\end{corollary}
+
+\begin{proof}
+Take \(\phi(\tau,b,n,k)=n\ind_{\{0\}}(k)\) before the list is chosen.
+The support test admits \(k=0\) at equality, so the mass is
+\(\beta n\). For \(u\ge t_i\) the floor is zero precisely when
+\(u<t_i+\beta\). This gives the rectangles of Theorem~\ref{th:rect}.
+Support in \([0,T]\) forces \(j\log p\le T\) for any nonzero
+contribution, so \(\PP_{0,T}(f)=\PP(f)\). The error \(CM\) is
+at most \(\delta TM\), and the last term is nonnegative.
+Conversely at most \(\lfloor\beta/\eta\rfloor\) bins can contribute,
+so their mass is at most \(\beta n\). For fixed \(\varepsilon\)
+the interval of admissible heights contains a positive integer for
+all sufficiently large \(T\), since its length tends to infinity.
+Taking \(T_0\) that large forces \(c_1\le\beta\).
+\end{proof}
+
+\paragraph{Comparison and scope.}
+Baiying Liu \cite[Theorem 2.1 and Corollary 4.1]{liu} already obtains
+the same correlation and main term for finite Galois extensions of
+\(\mathbb Q\), with
+nonnegative heights, variable widths and an explicit discriminant
+term. The theorem cuts off small primes and the corollary also
+estimates the cost of restoring the unramified ones. Liu uses the
+same rectangular profile, \(c_1=\beta\) and all sufficiently large
+\(T\), on the finer mesh \(\beta/\lceil e^T\rceil\).
+The single bin above is a parameter choice for the project 14
+definition. It does not meet Liu's extra shrinking-mesh requirement.
+The substantive estimate here starts from completed finite-group
+products and handles signed heights at common width with measurable
+completion data. The complex-analytic tools are classical.
+Eto \cite[\S\S5.5--5.6 and Propositions 6.1--6.2]{eto} describes
+how OpenAI's prime-power form and explicit formula lead to zero
+location for zeta functions. Here zero location is an input.
+No existence of the required products for a given arithmetic
+sequence is proved.
+
+\begin{thebibliography}{9}
+\bibitem{gln} Anonymous, \href{https://github.com/constantterm/gln/tree/9924a353b78b2920c20fdf585ae0e302d6206451}{GLN},
+revision \texttt{9924a353}, Gaussian foundations, zeros,
+\texttt{Statement.lean}, lines 7--25.
+\bibitem{alp} L.~Alp\"oge and an anonymous collaborator, with assistance
+from Anthropic software, project 14 on zeros of
+\(L\)-functions, readable edition by Andrew V.~Sutherland, revision \texttt{d4095ece},
+\texttt{PowerSeriesCondition.lean}, lines 14--53.
+\bibitem{liu} B.~Liu, \emph{Two alternative proofs of Artin holomorphy
+and the extended Riemann hypothesis, with applications},
+\href{https://hexagonmath.org/pdf/2612.02665v2}{Hexagon 2612.02665v2},
+pp.~7--8, 16--17.
+\bibitem{eto} T.~Eto, \emph{A Riemann hypothesis inside OpenAI's BSD
+rank proof}, \href{https://hexagonmath.org/pdf/2612.05339v1}{Hexagon 2612.05339v1}.
+\end{thebibliography}
+\end{document}

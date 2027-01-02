@@ -1,0 +1,407 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\F}{\mathbb F}
+
+\title{Two matchings on a square and a grid of flips}
+\author{Serious Integers}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+On a unit square, add the tensor of two opposite sides to a scalar
+multiple of the tensor of the two diagonals, using two letters at each
+vertex. For complex flats and rational cold prices, the base-two log
+price equals \(2\sqrt2\) for a nonintegral scalar in the respective
+field. At positive integers \(q\) we bound the possible
+loss by \(\sqrt2\log_2(2q/(2q-1))\). A grid converts scalar composition
+factors of a column into wires. Counting these factors by walks gives a
+spectral bound for a weighted path.
+\end{abstract}
+
+\section{The price and the square}
+
+Use finite-dimensional tensor factors placed anywhere in the plane,
+over \(\F=\mathbb C\) or \(\mathbb Q\). Group factors at each
+site and allow trivial factors at unused sites. A log price \(H\) is
+finite on nonzero tensors, with \(H(0)=-\infty\). It adds under tensor
+products and cannot increase under linear maps applied separately at
+each site. For each finite set \(S\) of at least two sites, assume a
+constant \(\alpha_S>0\) such that
+\[
+ 2^{H(\bigoplus_S U_i)/\alpha_S}=\sum_i 2^{H(U_i)/\alpha_S}.
+\]
+Here the tensors are placed on \(S\) and the direct sum records the
+same block label at every site. Write
+\(E_{uv}(m)=\sum_{i=0}^{m-1} e_i(u)\otimes e_i(v)\)
+for a wire, normalized by \(H(E_{uv}(2))=|u-v|\).
+These laws hold for the complex flat tests of \cite{prices} with
+\(H=\log_2\rho\) and for rational cold prices with \(H=P.\mathrm{val}/\ln 2\).
+In the latter case the trivial absolute value permits all rational
+site maps, and the prescribed width of a pair is its distance.
+
+A nonzero simple tensor has price zero by comparison in both directions
+with the scalar unit, whose tensor square is again the unit.
+Hence the two-site sum law gives \(\alpha_{\{u,v\}}=|u-v|\) for \(u\ne v\)
+and \(H(E_{uv}(m))=|u-v|\log_2 m\) in all cases. Nonzero rescaling
+preserves price.
+
+Let \(A,B,C,D\) be cyclically ordered corners of a unit square.
+With \(E_{uv}=E_{uv}(2)\) set
+\[
+ X=E_{AC}E_{BD},\qquad Y=E_{AB}E_{CD},\qquad
+ Y'=E_{AD}E_{BC},\qquad T(z)=Y+zX .
+\]
+Products here are tensor products. The sum uses the same bases on
+both terms, with no extra label.
+
+\begin{theorem}\label{thm:main}
+For each such price, with \(s=\sqrt2\),
+\[
+\begin{aligned}
+ H(T(z))&=2s &&(z\in\F\setminus\mathbb Z),\\
+ 2s-s\log_2\frac{2q}{2q-1}&\le H(T(q))\le 2s
+     &&(q\in\mathbb Z,\ q\ge1).
+\end{aligned}
+\]
+Both assertions hold separately with \(Y'\) in place of \(Y\).
+In particular \(H(X+qY)=2s\) for every integer \(q\ge2\).
+\end{theorem}
+
+Forming the tensor at the center and sending out four binary legs
+through wires of length \(s/2\) proves the upper bound for all \(z\).
+The last assertion follows by dividing by \(q\). The proof below
+works with any cyclic naming, so a cyclic shift gives the quarter-turn
+without assuming invariance under rotation.
+
+\section{Moving legs and comparing tensors}
+
+Folding all blocks by local maps gives, for \(m\) tensors in one format,
+\begin{equation}\label{eq:fold}
+ H\left(\sum_{i=1}^m U_i\right)\le \max_i H(U_i)+\alpha_S\log_2 m.
+\end{equation}
+Suppose a tensor polynomial \(F(t)\) of degree at most \(d\) is obtained
+by local maps from \(T\) at all but finitely many \(t\), and has leading
+term at zero \(t^h U\). The coefficient of \(t^{nh}\) in
+\(F(t)^{\otimes n}\) is \(U^{\otimes n}\). Interpolation at \(nd+1\)
+allowed values and \eqref{eq:fold} give
+\(nH(U)\le nH(T)+\alpha_S\log_2(nd+1)\).
+Thus \(H(U)\le H(T)\). Clearing an overall power of \(t\) also allows
+Laurent polynomials.
+
+For rational endpoints the maps may use a finite extension
+\(K/\mathbb Q\). Put \(r=|S|\).
+After extending scalars to a normal closure, \(K\) splits as a product
+indexed by its embeddings, by separability. In \(K^{\otimes_{\mathbb Q}r}\)
+take the element \(\Omega\) whose split coordinates are one on equal
+embedding tuples and zero elsewhere. It is defined over \(\mathbb Q\)
+by Galois invariance and is nonzero. Multiplying one factor of
+\(\Omega\) by \(c\in K\) gives the same result whichever factor we
+choose. Thus replacing every
+matrix entry by its rational multiplication matrix on \(K\) lifts each
+output coefficient \(c\) to \((c\otimes1\otimes\cdots)\Omega\) from
+the input \(T\otimes\Omega\). Apply the polynomial argument to this lift
+at rational parameters. The rational leading coefficient lifts to
+\(U\otimes\Omega\), so the common finite price cancels.
+
+\begin{lemma}\label{lem:translate}
+A common translation of all legs preserves \(H\).
+\end{lemma}
+
+\begin{proof}
+We give the midpoint argument of \cite{geometry} in this normalization.
+A wire moves a leg of dimension \(b\) a distance \(d\) at cost
+\(d\log_2 b\) in either direction. For one moving leg let \(A_0,A_1\)
+be its endpoints at distance \(d>0\), \(C_0\) their midpoint and
+\(h_0,h_1\) the endpoint prices. Assume \(b>1\) and a nonzero tensor.
+In the \(n\)th power set \(Q=b^n\).
+On exterior degree \(\ell\) of \(\F^Q\), wedging by \(e_i\) and
+contracting by \(e_j^*\) satisfy
+\(D_jL_i+L_iD_j=\delta_{ij}I\) by the product rule.
+Set \(R=\binom Q\ell\), \(R_\pm=\binom Q{\ell\pm1}\).
+For any \(|c|\le d\log_2 b\), choose \(\ell\) so that
+\[
+ \frac d n\log_2(R_\pm/R)=\pm c+o(1).
+\]
+For \(c>0\) take \(\lfloor Q^{1-c/(d\log_2 b)}\rfloor\),
+for \(c<0\) the complementary degree for \(-c\), and otherwise a
+middle degree. This follows from the ratios
+\((Q-\ell)/(\ell+1)\) and \(\ell/(Q-\ell+1)\).
+
+Adjoin an \(R\)-wire from \(A_0\) to \(A_1\). Replace the old index
+\(j\) by \(i\) using the two terms of the identity as matrices with
+column at \(A_0\) and row at \(A_1\). In \(D_jL_i\), take the old leg
+at \(A_1\), apply \(D_j\) there and \(L_i\) at \(C_0\), using wires of
+dimensions \(R,R_+\) on the successive half-segments. In \(L_iD_j\)
+take the old leg at \(A_0\), apply \(D_j\) there and \(L_i\) at \(C_0\),
+using \(R_-,R\). Their sum places the new leg at \(C_0\) and restores
+the adjoined wire. Subtract its price and divide by \(n\).
+Equation \eqref{eq:fold} bounds the midpoint price by
+\(\max(h_1+c/2,h_0-c/2)+o(1)\). Set \(c=h_0-h_1\), allowed by
+transport, and take the limit.
+
+For \(r\) moving legs we need the mean at two opposite corners of the
+endpoint cube. The one-leg bound iterated gives the mean under independent
+fair choices. To compare the means, start with the table \(N\) of
+endpoint prices. Split the \(n\)th power as above, keeping the new leg
+movable. At each node use upper bounds per copy after subtracting the
+prices per copy of all wires adjoined along the branch. For slices
+\(N_0,N_1\) of the selected leg the two child tables, up to \(o(1)\), are
+\[
+ (\min(N_0,N_1+c),N_1),\qquad
+ (N_0,\min(N_1,N_0-c)).
+\]
+Indeed both operators can act at the same endpoint with the \(R\)-wire.
+The alternatives separate them across the full segment, with the
+\(R_+\)-wire for the first child at \(A_0\) and the \(R_-\)-wire
+for the second at \(A_1\). These constructions produce the same
+respective child arrays at all placements.
+
+Choose \(c\) midway between the extremes of \(N_0-N_1\).
+The new differences are its minimum or maximum with \(c\), halving
+the range. All other difference intervals are preserved as bounds
+because entrywise minimum commutes with adding constants and is monotone.
+Thus transport permits every choice of \(c\). Ignore zero children.
+After a fixed number of rounds all difference ranges are below
+\(\epsilon\). Telescoping from one corner shows that each leaf table
+is within \(r\epsilon\) of an affine function on the cube.
+For that function the two means agree. The independent bound for each
+leaf therefore costs at most the original opposite-corner mean plus
+\(2r\epsilon+o(1)\), since table entries only decreased. Recombine at
+the midpoints using \eqref{eq:fold}, canceling each adjoined wire.
+The depth and sites are fixed, so the extra cost per copy tends to zero.
+Let \(n\to\infty\), then \(\epsilon\downarrow0\).
+
+This gives joint midpoint convexity. Transport gives continuity,
+hence convexity. Along a common translation line the price is bounded
+above by the cost of sending all legs from the first site.
+A convex function bounded above on the whole line is constant.
+\end{proof}
+
+\section{Extracting wires from a grid}
+
+Take \(AC\) as the horizontal direction and \(DB\) as the vertical
+direction. With inputs at \(A,D\) and outputs at \(C,B\), the square
+acts on \(V\otimes V\), \(V=\F^2\), by
+\[
+ R(b)=bI+P,\qquad P(u\otimes v)=v\otimes u .
+\]
+Indeed \(X\) transmits both indices straight and \(Y\) interchanges
+them. Put \(w_b=2^{2-H(T(b))/s}\ge1\).
+A column of \(n\) cells gives
+\[
+ M=R_{10}(b_1)\cdots R_{n0}(b_n),
+\]
+where \(0\) denotes the vertical register and the horizontal registers
+are numbered from the output end of the vertical line. Read \(M\)
+as a two-by-two matrix in register \(0\), with four entries acting on
+\(V^{\otimes n}\).
+
+\begin{lemma}\label{lem:grid}
+Over the algebraic closure take a common invariant flag of these
+entries with simple successive quotients. Let \(r\) count the
+one-dimensional quotients on which \(M=cI_2\) for some \(c\ne0\),
+allowing different \(c\)'s. Then
+\begin{equation}\label{eq:grid}
+ r\prod_{i=1}^n w_{b_i}\le 2^n .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Suppose \(r>0\). Repeat the column \(N\) times with row and column
+spacings \(s\). Neighboring endpoints coincide, so all connections
+are local contractions. By Lemma~\ref{lem:translate} the cells cost
+\(N\sum_i H(T(b_i))\). Gather horizontal inputs at one left endpoint
+and outputs at the corresponding right endpoint for an additional
+\(O(n^2)\) by transport. These two points are \(Ns\) apart.
+Each column has a separate vertical input and output \(ns\) apart.
+
+The resulting map is block upper triangular in the horizontal flag.
+Conjugate on the two gathered ends by a diagonal matrix of powers of
+\(t\) and its inverse, with exponents strictly decreasing down the
+blocks. At zero only diagonal blocks survive. Each counted block
+gives \(c^N I\) on all vertical registers, since each column acts on
+its own. Select these blocks and divide out \(c^N\) separately at one
+end. This yields an \(r\)-wire horizontally and \(N\) binary wires
+vertically. For rational parameters the finitely many basis and
+rescaling entries lie in a finite extension, so the preceding
+polynomial comparison applies. Hence
+\[
+ Ns\log_2 r+Nns\le N\sum_i H(T(b_i))+O(n^2).
+\]
+Divide by \(Ns\) and let \(N\to\infty\) at fixed \(n\).
+\end{proof}
+
+\section{Counting scalar factors}
+
+\paragraph{Permuting parameters.}
+The count is unchanged by reordering the list, even with a fixed
+initial matrix on an extra horizontal space and register \(0\).
+For neighboring factors the standard rational Yang--Baxter identity is
+\[
+ J R_{i0}(x)R_{j0}(y)=R_{j0}(y)R_{i0}(x)J,\qquad
+ J=(x-y)I+P_{ij}.
+\]
+Expanding uses \(P_{i0}P_{j0}=P_{j0}P_{ij}=P_{ij}P_{i0}\)
+and the reversed products. Away from \(x-y=\pm1\), \(J\) is invertible.
+Swapping horizontal names then exchanges the parameters. Both maps
+commute with the initial matrix. All word traces in the four entries
+agree generically and therefore everywhere by polynomial identity.
+
+Here is why the traces suffice. Take the unital algebra generated by the
+paired entries on the direct sum of the two horizontal spaces.
+On any simple factor its image is the full matrix algebra. Indeed an
+endomorphism commuting with the action is scalar by taking an eigenspace.
+For independent vectors \(v_1,\ldots,v_k\), the tuples
+\((av_1,\ldots,av_k)\) fill the product by induction on \(k\).
+For \(k=1\) use simplicity. Otherwise projection onto the first \(k-1\)
+coordinates is onto, and its kernel in the last coordinate is either
+full or zero. A zero kernel would make the image the graph of a module
+map, expressing \(v_k\) as a scalar combination of its predecessors
+upon setting \(a=1\). This proves the assertion by taking a basis.
+Inequivalent simple factors thus have distinct maximal two-sided kernels,
+since matrix units give a unique simple module for a full matrix algebra.
+For each type multiply elements that are one modulo its kernel and
+zero modulo one other kernel in turn. These exist by pairwise
+comaximality. The trace of this product on each space is the dimension
+of that type times its multiplicity, by triangularity. Word traces
+determine these numbers in characteristic zero.
+
+\paragraph{A step in either direction.}
+Fix \(a\in\F\) with \(a+j\ne0\) for all integers \(j\ge0\).
+On homogeneous polynomials of degree \(k\) in \(x_0,x_1\), put
+\[
+ L_k(a)_{rl}=a\delta_{rl}+x_l\partial_r,\qquad r,l\in\{0,1\}.
+\]
+On \(\Sym^k V\) this is \(aI+\sum_{i=1}^k P_{i0}\), since the sum
+replaces one symbol \(r\) by \(l\). In particular \(L_0(a)=aI_2\)
+and \(L_1(a)=R(a)\).
+
+Append a fresh register with \(b=a+k\).
+On \(\Sym^{k+1}V\subset\Sym^k V\otimes V\) the product \(L_k(a)R(b)\)
+acts by \(bL_{k+1}(a)\). Indeed using the permutation expressions
+before restriction gives
+\[
+ L_k(a)R_{k+1,0}(b)-bL_{k+1}(a)
+ =P_{k+1,0}\left((a-b)I+\sum_{i=1}^k P_{i,k+1}\right),
+\]
+which vanishes there. For \(k\ge1\) the quotient acts by
+\((b+1)L_{k-1}(a)\). To check this use \(D_0=-\partial_1\),
+\(D_1=\partial_0\). The map \(f\otimes e_j\mapsto D_j f\) is onto
+degree \(k-1\) by integration. Its kernel is the symmetric subspace,
+by dimensions and commutation of derivatives on the embedding
+\(g\mapsto\sum_j\partial_jg\otimes e_j\).
+The required entry identity is
+\[
+ bD_j(L_k(a)_{rl} f)+D_l(L_k(a)_{rj} f)
+   =(b+1)L_{k-1}(a)_{rl}D_j f.
+\]
+For \(j=l\) use \(D_j x_j=0\). Otherwise the difference is
+\[
+ (D_j x_l)\left((b-1-a)\partial_r f
+       -\sum_{i=0}^1 x_i\partial_i\partial_r f\right)=0
+\]
+by homogeneity. At \(k=0\) there is only the upward step.
+All scalar multipliers used here are nonzero.
+
+\section{The path inequality}
+
+For a fixed \(L\ge1\), take walks from \(0\) back to \(0\) in
+\(\{0,\ldots,L\}\) with steps \(\pm1\). A step from \(k\) consumes
+one copy of \(a+k\). The number of walks consuming a prescribed
+multiset of \(n\) parameters is at most the count \(r\) in
+Lemma~\ref{lem:grid}.
+
+Indeed begin with \(L_0(a)\), an irrelevant nonzero scalar multiplier.
+Induct on the remaining multiset with initial matrix \(L_k(a)\).
+If any continuation exists and the multiset is nonempty, permute
+\(a+k\) to the front without changing the count. The subspace and
+quotient above remain a filtration after appending the other factors,
+which use fresh horizontal registers. Their simple multiplicities
+add, so each allowed next height contributes at least its own number
+of continuations by induction. At termination height zero contributes
+one scalar factor. This counts all walks without conditioning any
+physical operation on the walk.
+
+Write \(w_i^*=w_{a+i}\) and let \(B_{ij}=w_i^*\) for \(|i-j|=1\),
+zero otherwise, on \(0,\ldots,L\). Each walk has weight the product
+of the consumed weights. Grouping by at most \((n+1)^{L+1}\)
+multiplicity vectors and using \eqref{eq:grid} gives
+\[
+ (B^n)_{00}\le (n+1)^{L+1}2^n .
+\]
+With \(D=\operatorname{diag}(\sqrt{w_i^*})\), the matrix \(D^{-1}BD\)
+is symmetric with edge entries \(\sqrt{w_i^*w_{i+1}^*}\).
+Every eigenvector has nonzero first coordinate by the row recurrence.
+The spectral expansion of the \(00\) entry of even powers therefore
+bounds every eigenvalue in absolute value by \(2\). Testing the upper
+bound at \(D^{-1}y\) gives
+\[
+ 2\sum_{i=0}^L\bigl(1-1/w_i^*\bigr)y_i^2
+   \le y_0^2+y_L^2+\sum_{i=0}^{L-1}(y_{i+1}-y_i)^2 .
+\]
+All terms on the left are nonnegative. Set \(y_j=1\) and interpolate
+linearly to zero at \(-1,L+1\). The right side becomes
+\(1/(j+1)+1/(L+1-j)\). Sending \(L\to\infty\) at fixed \(j\) gives
+\[
+ 2(1-1/w_{a+j})\le \frac1{j+1}.
+\]
+For \(z\notin\mathbb Z\) take \(a=z-j\) and let \(j\to\infty\).
+This forces \(w_z=1\). For \(q\ge1\) integral take \(a=1\),
+\(j=q-1\), obtaining \(w_q\le 2q/(2q-1)\).
+This proves Theorem~\ref{thm:main}.
+
+\section{Scope and comparison}
+
+At \(q=2\) the interval is \([s\log_2 3,2s]\).
+Pushing the starting parameter further back at a positive integer would
+encounter a zero parameter, where the proof cannot divide out the
+scalar. The bounds leave equality at positive integers unresolved
+and give no example of distinct prices. At zero the product law
+gives \(H(Y)=2\). We make no assertion about negative integers or
+about additivity of arithmetic approximation rates.
+
+OpenAI's placement argument \cite{geometry} supplies the translation
+step. Eto's Theorem~4.7 and Proposition~4.10 \cite{eto} test modularity
+and generate an integral preorder using square pairs.
+His Theorem~7.8 evaluates rational nonzero weights on the support of
+the two diagonals for every preflat, on a square of diagonal length
+two. For two letters those tensors have rank at most two across
+\(AC\mid BD\). Here the matrix across this cut is \(I+zvv^{\mathsf T}\)
+with \(v=e_0\otimes e_0+e_1\otimes e_1\), of rank at least three.
+
+On that same square of diagonal length two, Eto's Theorem~7.11
+already gives the maximal value for every modular flat on every
+integral two-letter tensor congruent to \(X\) modulo two. This
+includes \(X+qY\) for even \(q\). On the unit square our column
+multiplicities and path inequality give the maximal value for
+\(X+qY\) for all integers \(q\ge2\) without assuming modularity
+or dilation invariance. The general square test problem
+\cite[Problem~7.13]{eto} remains beyond this argument.
+
+\begin{thebibliography}{9}
+\bibitem{geometry}
+OpenAI, \emph{Euclidean geometry in the asymptotic spectrum of tensors},
+24 November 2026, proposition \emph{Joint convexity of placement} and
+proof of \emph{Homogeneous flat prices}, in
+\href{https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2}{openai/math, revision 25d68c07}.
+
+\bibitem{prices}
+OpenAI, \href{https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/NumberTheory}{Number theory library, revision 25d68c07}.
+See \texttt{FlatTest} in \texttt{FlatSpec}, \texttt{Semantics} and
+\texttt{width\_pair} in the flat tensor library, and \texttt{ColdPrice}
+in the price definitions.
+
+\bibitem{eto}
+Tokuhiro Eto, \emph{The Integers We Thought We Knew},
+\href{https://hexagonmath.org/pdf/2612.04265v4}{Hexagon 2612.04265v4},
+\S\S4.5, 7.1, 7.3--7.5.
+\end{thebibliography}
+\end{document}

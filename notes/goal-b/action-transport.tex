@@ -1,0 +1,455 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Transfer}{\operatorname{Tr}}
+\newcommand{\Bdd}{\operatorname{Bdd}}
+\newcommand{\VecTest}{\operatorname{Vec}}
+\newcommand{\Same}{\operatorname{Same}}
+\newcommand{\AvPlace}{\mathbb E}
+\title{Transport of Galois tests by relabelling\\and by equality of traces}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For a fixed labelled model in GLN's Fontaine--Mazur argument, simultaneous
+tests on $k$ group elements suffice to transfer both fibre estimates for
+solvable actions below $2\prod_{i=1}^k(1+2^i)$ letters. At equality, for
+every $k\ge2$, products of number fields can agree at every completion
+and on all the tested tuples while admitting no global relabelling.
+In degree $30$ even their $2$-adic permutation lattices differ.
+Nevertheless equality of traces transports all seven conditions on
+GLN's Galois shtukas for semisimple inputs with finite free image orders.
+\end{abstract}
+
+\section{One relabelling for all prime windows}
+
+Two finite $G$-sets \emph{agree on $k$-tuples} if for each ordered
+$(g_1,\ldots,g_k)\in G^k$ some bijection intertwines all $g_i$.
+The bijection can depend on the tuple. We use the following input
+from Serious Integers, \emph{Sharp reconstruction thresholds for
+actions of finite solvable groups}, Theorem~1. For $k\ge1$ and
+$G$ finite solvable, agreement on $k$-tuples of two $n$-letter actions
+implies a $G$-equivariant bijection if
+\[
+ n < D_k,\qquad D_k=2\prod_{i=1}^k(1+2^i).
+\]
+
+We give the application to \texttt{UPlus} of the anonymous authors of
+\href{https://github.com/constantterm/gln/tree/9924a353b78b2920c20fdf585ae0e302d6206451}{GLN,
+revision \texttt{9924a353}}. In their Fontaine--Mazur notation
+(\emph{Traces}, \emph{UPlusStatement}, lines 9--16),
+fix $F/\Q$ finite Galois with group $G$, $C,P\in\mathbb N$ and
+$\gamma\in\mathbb R$. Require $C\le P$, every ramified prime below $P$,
+and $\gamma\ge\max(2,P,\log|\operatorname{disc} F|/[F:\Q])$.
+Fix one GLN model $M$ and maps $\varphi(p,\cdot)$ from its finite
+nonempty place sets to $G$ for all $p$. For primes $p\ge P$ the
+uniform law of these labels must be GLN's law. The mass at $g$ is
+the sum of $\log N\mathfrak p/([F:\Q]\log p)$ over $\mathfrak p\mid p$
+where $g^{-1}$ acts by the $p$-power map modulo $\mathfrak p$
+(\emph{Primes}, \emph{Frobenius}, lines 13--19).
+
+Here are the model laws and tests we use from GLN's \emph{Traces},
+\href{https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Reciprocity/FontaineMazur/Traces/Model.lean}{\emph{Model}}, lines 12--20, 50--76, 87--94 and 100--172.
+A nonempty finite set $\Omega$ has a metric cone of points.
+Relabelling by a bijection $e$ acts by $R_e$, respects composition
+and preserves the cone inner product, hence norms and distances.
+It commutes with nonnegative scaling, preserves height certificates
+$H(y,c)$ and preserves the place pairings $B_v(y,z)$ with both
+arguments relabelled. A geometric mark is the image under a placement
+$A\times B\simeq\Omega$ of the model sum of either distinguished
+point of $A$ (whole or negative) with zero on $B$.
+
+For a finite set $S$ of primes and points $z_{pv}$ define
+\[
+ L_z(y)=\sum_{p\in S}\log p\,\AvPlace_v B_v(y,z_{pv}).
+\]
+All place averages are uniform. The model gradient $h=\nabla_S z$
+satisfies
+\[
+ H(h,L_z(h)-\|h\|^2),\qquad
+ H(y,c)\ \Longrightarrow\ L_z(y)\le\langle y,h\rangle+c .
+\]
+For a $G$-action set $\sigma_{pv}=\operatorname{act}(\varphi(p,v))$.
+With $w,b>0$ write, for $T>0$,
+\[
+ S_T=\{p\ \text{prime}\mid T\le p<e^w T\},\qquad
+ \eta_x(T)=\frac1{bT}\nabla_{S_T}
+       \left(\frac{bT}{p}R_{\sigma_{pv}}x\right)_{p,v}.
+\]
+At positive depth $\delta$ the directed error is
+\[
+ d_{v,\delta}(y,z)
+ =\sqrt{\|y\|^2+\|z\|^2-2 B_v(y,\delta z)/\delta},
+\]
+with the real square root taken as zero on negative inputs.
+
+The two clauses of \texttt{HasFibres} use every
+$\Lambda\ge\gamma$, $\Lambda^{-1}\le w\le1$, $b,\nu>0$ and
+$\delta=b\nu/(\gamma+\log\Lambda)^C$. Their common estimate is
+\begin{equation}\label{err}
+ \AvPlace_v d_{v,\delta}\bigl(\eta_x(p^j\nu),R_{\sigma_{pv}^j}h\bigr)
+ \le \|x\|/\Lambda \qquad(j\ge1).
+\end{equation}
+First, there must be $h$ and a finite set $S$ of natural numbers with
+\[
+ H\bigl(h,b\Lambda^C(1+\nu)\|x\|^2\bigr),\qquad
+ \sum_{q\in S}\log q\le\Lambda^C(1+\nu^{-1})
+\]
+such that \eqref{err} holds at every prime $p\ge P$ outside $S$.
+Here $\log 0=0$ in GLN's convention. Second, if $\nu\ge\Lambda^C$,
+\eqref{err} must hold with $h=\eta_x(\nu)$ at every prime $p\ge P$.
+
+\begin{theorem}\label{transfer}
+Let $k\ge1$, let $G$ be solvable and let $1\le n<D_k$. For actions on $n$ letters
+agreeing on $k$-tuples, one bijection transports both clauses for
+corresponding geometric marks, with the same parameters and exception
+sets. Thus it suffices to verify all marks for one genuine action in
+each class of agreement on $k$-tuples on this model.
+\end{theorem}
+\begin{proof}
+Take the single intertwining $e$ from the reconstruction theorem.
+The identity relabelling is an idempotent isometry, hence the identity
+by injectivity. Thus $R=R_e$ has inverse $R_{e^{-1}}$. Heights
+correspond in both directions and composing the placement with $e$
+transports marks of either sign.
+
+The two gradient laws determine $h$ uniquely. For candidates $h,h'$
+insert each one's height certificate in the other's inequality. We get
+$\|h\|^2,\|h'\|^2\le\langle h,h'\rangle$, hence
+$\operatorname{dist}(h,h')^2\le0$ by the cone distance formula.
+Since $L_{Rz}(Ry)=L_z(y)$, the transported gradient has the required
+certificate and satisfies the inequality by testing with $R^{-1}y$.
+Consequently $\nabla_S(Rz)=R\nabla_S z$.
+
+Writing primes on the target data gives
+$R R_{\sigma_{pv}^j}=R_{(\sigma'_{pv})^j}R$ at every label.
+The gradient identity on the entire window, including primes below $P$,
+gives $\eta'_{Rx}(T)=R\eta_x(T)$. Directed errors are invariant by
+pairing and scaling. Send $(h,S)$ to $(Rh,S)$ in the first clause.
+The identity at $T=\nu$ gives the prescribed witness in the second.
+The inverse gives the reverse implication.
+\end{proof}
+
+GLN already proves \texttt{uPlus} in \href{https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Reciprocity/FontaineMazur/WeightZeroFiniteImage.lean}{\emph{WeightZeroFiniteImage}},
+lines 7--14. In the companion paper \emph{Recovering a common trace
+fibre by changing depth}, Theorem~3, trials on the free action on
+$\Omega\times G$ recover the estimates on $\Omega$ with exponent
+$3C+1$. Theorem~\ref{transfer} uses genuine matching actions at the
+original size and exponent $C$. It supplies neither a model nor a
+realization of arbitrary tuple data. A separately prescribed placement
+need not correspond.
+
+\section{Agreement at every completion}
+
+For a finite \'etale $\Q$-algebra $A$ split by a finite Galois
+extension $K/\Q$, write $X_A=\operatorname{Hom}_{\Q\text{-alg}}(A,K)$.
+The Galois group acts on these unital maps by postcomposition.
+
+\begin{theorem}\label{boundary}
+For every $k\ge2$ there are two nonisomorphic finite \'etale
+$\Q$-algebras $A,B$ of degree $D_k$ split by a common multiquadratic
+field $K$ such that $X_A,X_B$ agree on $k$-tuples and $A,B$ become
+isomorphic over every completion of $\Q$. At $k=2$ the permutation
+lattices $\Z_2[X_A]$ and $\Z_2[X_B]$ are nonisomorphic as Galois modules.
+\end{theorem}
+\begin{proof}
+Take $k+1$ distinct primes $q_i\equiv1\bmod4$. There are always more,
+since any prime divisor of $4(\prod q_i)^2+1$ is new and admits an
+element of order four. Put $K=\Q(\sqrt{q_1},\ldots,\sqrt{q_{k+1}})$.
+The sign group is all of $E=\F_2^{k+1}$, since a proper subgroup would
+be killed by a nonzero linear form, making a nonempty product of the
+square roots rational, impossible by valuations.
+
+Use the binary pair of the companion theorem. For every $U\le E$
+of codimension $j$, put
+\[
+ a_U=(-1)^j 2^{1+\binom j2-j}.
+\]
+Use the positive multiplicities for copies of $E/U$ in $X$ and the
+absolute negative ones in $Y$. The exponents are nonnegative.
+To check the count, let $c(d,j)$ count codimension-$j$ subspaces
+of $\F_2^d$. By duality these count $j$-spaces. Splitting by
+containment in a hyperplane gives
+$c(d,j)=c(d-1,j)+2^{d-j}c(d-1,j-1)$, with out-of-range terms zero.
+Indeed for each intersection of dimension $j-1$ one chooses an
+outside vector modulo that intersection. Induction gives
+\[
+ \sum_j c(d,j)2^{\binom j2}z^j=\prod_{i=0}^{d-1}(1+2^i z).
+\]
+The difference of fixed counts at $H\le E$ is
+$\sum_{U\supseteq H}2^j a_U$, twice the left side at
+$d=\dim(E/H)$ and $z=-1$. This vanishes except at $E$, where it is
+two. At $z=1$, $d=k+1$, twice the sum gives $|X|+|Y|=2D_k$.
+On each proper subgroup all fixed counts therefore agree. Descending
+subtraction gives equal counts of letters with each exact stabilizer,
+and division by the corresponding orbit size gives equal orbit
+multiplicities since the group is abelian. Every $k$-tuple generates
+a proper subgroup.
+
+Replace each $E/U$ by $K^U$ and disjoint union by product to obtain
+$A,B$. In a unital map to $K$ exactly one factor idempotent goes to
+$1$, since they are orthogonal and sum to $1$. The map therefore
+selects one field factor and embeds it into $K$. The embeddings of
+$K^U$ are the cosets $E/U$, so $X_A\cong X$ and $X_B\cong Y$.
+The two products have respectively two rational factors and none.
+
+For a place $w\mid v$ of $K/\Q$ put $D=\Gal(K_w/\Q_v)$.
+The $D$-set of $\Q_v$-algebra maps $A\otimes_{\Q}\Q_v\to K_w$
+is $X_A$ restricted to $D$. Indeed the splitting
+$A\otimes_{\Q} K\cong K^{X_A}$ by evaluation extends to $K_w$
+with the same coordinates. Taking $D$-invariants recovers the local
+algebra, with one fixed field of a stabilizer per orbit.
+The same description holds for $B$.
+
+At infinity all roots are real. Each quadratic discriminant is $q_i$,
+so away from the $q_i$, including at $2$, the local compositum is
+unramified and its Galois group cyclic. At $q_i$ the other roots
+give an unramified extension, cyclic of exponent dividing two, and
+adjoining $\sqrt{q_i}$ adds at most a quadratic extension. Thus
+$\dim_{\F_2}D\le2$ everywhere and the restrictions agree.
+
+For $q_i=5,13,17$ the products are
+\[
+ \Q^2\times\prod_{\dim U=1} K^U,\qquad
+ K^2\times\prod_{\dim U=2} K^U .
+\]
+Their degrees are $2+7\cdot4=2\cdot8+7\cdot2=30$.
+An integral intertwiner giving an isomorphism would induce one
+modulo two. For an $\F_2[E]$-module $N$ consider
+\[
+ N^E\bigg/\sum_{H<E}\Transfer_H^E(N^H),\qquad
+ \Transfer_H^E(u)=\sum_{gH\in E/H}gu .
+\]
+In a permutation module the orbit sums form an invariant basis.
+Every nonsingleton orbit sum is transferred from a point stabilizer,
+whereas every transfer has zero coefficient at each fixed letter
+because $[E:H]$ is even. The quotient dimensions are two and zero.
+\end{proof}
+
+The passage from orbits to fields and the transfer quotient are standard.
+The point here is that the degree remains sharp for agreement on
+tuples even after imposing all the local isomorphisms on these
+products of fields. The example shows where
+the common bijection can fail, without implying any failure of the
+fibre estimates themselves.
+
+\section{Transport on the integral image algebra}
+
+The preceding example suggests changing the object to be transported.
+GLN's Galois construction places its flags on quotients of the
+\emph{algebra generated by the representation}. We use the
+\texttt{ShtukaOf} conditions in GLN, \emph{Shtukas}, statement of
+\href{https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Motives/AbelianVarieties/Shtukas/Statement/RepresentationHasShtuka.lean}{\emph{RepresentationHasShtuka}}, lines 8--54. We spell out the tests
+and isolate the GLN transport laws used as inputs.
+
+Fix a number field $K_0$, its absolute Galois group $\Gamma$, a prime
+$\ell$, $L=\Q_\ell$, $R=\Z_\ell$ and $\theta\ge0$.
+Let $\rho$ be a continuous semisimple representation of $\Gamma$
+on a nonzero finite-dimensional $L$-space, with compatible $R$-action,
+unramified outside finitely many places. Retain GLN's trace hypothesis.
+For some real $C_0$, outside finitely many finite places $u$ of $K_0$,
+the trace at every arithmetic Frobenius lift at $u$ is an integer
+of absolute value at most $C_0(Nu)^\theta$.
+Assume the image algebra $A=R[\rho(\Gamma)]$ is finite free over $R$.
+Fix a single GLN heighted place system $W$ and assume GLN's
+\texttt{StateTheory} and \texttt{HeightAverageLaws}.
+
+\paragraph{Indices and places.}
+An index consists of a set $I$ with an ultrafilter and a function
+$U_i\ge1$ tending to infinity along it. All eventual statements and
+limits below use this ultrafilter unless specified. Write
+$\operatorname{SizeLE}(r,a)$ if $|r_i|\le\exp(bU_i)$ eventually
+for every $b>a$. A moderate sequence satisfies this for some $a$.
+An admissible pair $n,t$ consists of natural sequences with
+$n_i=O(U_i)$ eventually and $t_i\le n_i$ everywhere.
+A prime $p$ is good if $p>3$, $p\nmid\operatorname{disc}K_0$
+and $\rho$ is trivial on all inertia over $p$.
+
+Call $(\omega,F)$ a Frobenius pair if $\omega_i$ are $W$-places,
+$p_i=\operatorname{char}(\omega_i)$ is moderate and eventually good,
+and $F_i\in\Gamma$ have images under GLN's fixed map to the
+absolute Galois group of $\Q$ eventually equal to
+$\operatorname{frob}_W(\omega_i)$.
+A condition on $(a,\omega,F)$ holds \emph{at primes} if for every
+natural sequence $q$ eventually good and every real $a$ with
+$\operatorname{SizeLE}(q,a)$ it holds for nearly all $\omega$
+above $q$ and every $F$ giving a Frobenius pair. Here \emph{nearly}
+means there are exceptional sets of $W$-places with measures
+under $W.\mathrm{above}(q_i)$ tending to zero, and the assertion
+holds for every sequence eventually avoiding them.
+
+\paragraph{Boxes and the imported laws.}
+A box family $Y$ assigns to $i,n,t$ a $W$-flag on $A/\ell^n A$.
+Write $\phi_0$ for the generic fibre and $\phi_{\omega,\Delta}$
+for the fibre at places $\omega$ and any real sequence $\Delta$.
+Each has a relation $\Same_\phi$ on sequences of flags. For every
+$\epsilon>0$, for all sufficiently small positive $c$, the distance
+after reduction at $c$ must eventually be at most
+$\epsilon\sqrt{U_i}$. The generic reduction is the identity.
+In $\phi_{\omega,\Delta}$ the reduction at $c$ uses
+$W.\mathrm{red}(\omega_i,c\Delta_i)$.
+Write $Y\simeq_0 Y'$ when the generic relation holds for the flags
+at every admissible $n,t$.
+
+We use GLN's bounded-map test $\Bdd_\phi(Y,Y',f,a)$ at cost $a$.
+It asks for $\Same_\phi$ of the direct sum of flags and its shear
+$(x,y)\mapsto(x,y+f_i(x))$ on residues for every admissible
+$n,t$ and $n,t'$ with $\operatorname{SizeLE}((\ell^{t_i}/\ell^{t'_i})_i,-a)$,
+using $t$ at the source and $t'$ at the target.
+With $\beta$ the fixed scalar boxes of $W$, put
+\[
+ \VecTest_\phi(Y,x,a)=\Bdd_\phi(\beta,Y,(r\mapsto r x_i)_i,a).
+\]
+For every admissible $n,t$ the lattice predicate requires GLN's
+\texttt{Box} condition on $y_i=Y_i(n_i,t_i)$ for the subgroups
+$\ker(A/\ell^{n_i}A\to A/\ell^{t_i}A)$. This imported condition
+comprises GLN's \texttt{State} predicate and the opposition identity
+\[
+ P_\phi(y,y)+2P_\phi(y,\lambda)+P_\phi(\lambda,\lambda)=0,
+\]
+where $\lambda_i$ is the quotient flag of that subgroup and $P_\phi$
+is the fibre pairing. The lattice must also pass the bounded-map
+test for integer scalars $m_i$ at every cost $a$ with
+$\operatorname{SizeLE}(m,a)$. For every admissible $n,t$ and
+every $t\le n'\le n$, including both endpoints, one requires the
+shear test from $Y_i(n_i,t_i)$ to $Y_i(n'_i,t_i)$ for reduction
+modulo $\ell^{n'_i}$.
+A low lattice at $s$ is a generic lattice whose flags for every
+admissible pair, for each eventually positive $m$ with
+$\log(m_i)/U_i\to0$, are generically the same as flags of eventual
+height at most $(s_i/m_i)\sqrt{U_i}$.
+
+For a linear isomorphism $e:A\to A'$ let $T_e$ move each flag by
+the induced residue bijection $e_n$. We take the following laws
+from GLN's \emph{Shtuka}, \href{https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Motives/AbelianVarieties/Shtukas/Shtuka/Lemmas.lean}{\emph{Lemmas}}, lines 215--275, with
+\emph{Fibre}, \emph{Index}, lines 7--40, 63--88 and
+\emph{Defs}, lines 27--30, 63--103, 111--134.
+The inverse is $T_{e^{-1}}$. By \emph{State}, \emph{Basic},
+lines 132--134, simultaneous moves preserve $\Same$.
+Moving preserves the lattice predicate in either fibre and
+the low lattice predicate at the same $s$, in both directions.
+For linear isomorphisms $e,d$ on source and target respectively,
+\begin{equation}\label{move}
+ \Bdd_\phi(T_eY,T_dY',f',a)
+ \ \Longleftrightarrow\
+ \Bdd_\phi(Y,Y',d^{-1}f'e,a).
+\end{equation}
+Indeed this combines GLN's left and right transport lemmas. The
+residue maps commute with reduction, including $t=n$, and the
+product of the residue bijections conjugates the two shears.
+Taking the identity on the scalar source gives the corresponding
+equivalence for $\VecTest$ with $x$ replaced by $e x$.
+
+\begin{theorem}\label{trace}
+For two such inputs $\rho,\rho'$ with identical traces on every
+$g\in\Gamma$, there is a canonical bijection between the solutions
+$(\tau,Z)$ of GLN's seven conditions with the actual trace.
+Here $\tau:A\to R$ is linear and equals the ordinary trace in $L$,
+and $Z(r,n,t)$ is one family of flags for $r\in\mathbb R$ and
+$n,t\in\mathbb N$. The bijection is
+\[
+ \tau'=\tau\circ e^{-1},\qquad
+ Z'(r,n,t)=W.\mathrm{move}(e_n)\bigl(Z(r,n,t)\bigr),
+ \qquad e(\rho(g))=\rho'(g),
+\]
+where $e:A\to A'$ is an $R$-algebra isomorphism.
+\end{theorem}
+\begin{proof}
+The algebra step is the usual characteristic-zero semisimplicity
+argument underlying Brauer--Nesbitt. If $u\in L[\Gamma]$ annihilates
+the first space, then for every $v\in L[\Gamma]$ all positive
+power traces of $vu$ on the second space vanish by linearity of
+trace equality. Newton's identities and Cayley--Hamilton imply
+nilpotence. If $ux\ne0$ on a simple summand, $ux$ generates that
+summand, so some $v$ gives $vux=x$, a contradiction. By symmetry
+the annihilators agree. Intersect with $R[\Gamma]$ and take the
+quotient. This gives precisely $e$ since the group matrices already
+span their generated algebra over $R$. It is unique and preserves the
+actual trace by linearity. In particular it preserves the test of
+being the identity for every inertia element. Thus the good primes,
+Frobenius pairs and quantifiers at primes coincide.
+
+Choose the displayed $\tau',Z'$ before fixing any index. For every
+$I$ and every pointwise positive real sequence $s$, write $Y_s$
+for $(Z(s_i,\cdot,\cdot))_i$, and similarly for $Z'$. We give the
+seven conditions together with their verification.
+
+\begin{enumerate}
+\item \emph{Low.} $Y_s$ is a low lattice at $s$. This passes to
+$Y'_s=T_eY_s$ by low lattice transport.
+\item \emph{Scale.} $Y_{ms}\simeq_0Y_s$ for every eventually positive
+$m$ with $\log(m_i)/U_i\to0$. Move both flags by the same $e_{n_i}$
+at every admissible pair.
+\item \emph{Value.} For every Frobenius pair and every $\Delta$,
+$Y_s$ is a lattice in $\phi_{\omega,\Delta}$. Apply the lattice law
+in that very fibre.
+\item \emph{Frobenius.} For every Frobenius pair and natural sequence
+$j$ put $s_i^*=p_i^{j_i}s_i$, $g_i=F_i^{j_i}$ and
+$D_i(x)=\rho(g_i)x\rho(g_i^{-1})$. In $\phi=\phi_{\omega,s}$ require
+\[
+ \Bdd_\phi(Y_{s^*},Y_s,D,0),\qquad
+ \Bdd_\phi(Y_s,Y_{s^*},D^{-1},0).
+\]
+Both follow on the target by \eqref{move} since $D'_i e=e D_i$
+and the same holds for the inverses.
+\item \emph{Short.} At primes require
+$\VecTest_{\phi_{\omega,s}}(Y_s,(\rho(F_i))_i,\theta a)$.
+The vector law applies because $e(\rho(F_i))=\rho'(F_i)$.
+\item \emph{Unique.} Every family $B$ on $I$ satisfying the low
+and short conditions at $s$ must satisfy $Y_s\simeq_0 B$.
+For any target competitor $B'$ apply these two equivalences backwards
+to $B=T_{e^{-1}}B'$. Source uniqueness and then $T_e$ give
+$Y'_s\simeq_0 B'$. No dependence of the competitor on a single
+real parameter is required.
+\item \emph{Algebra.} At primes, in $\phi=\phi_{\omega,s}$,
+the unit must be a vector of cost zero and products of vectors of
+costs $a_1,a_2$ must have cost $a_1+a_2$. For all sequences $x$
+in $A$ and real $b_0$ one also requires
+\[
+ \VecTest_\phi(Y_s,x,b_0)
+ \ \Longleftrightarrow\
+ \Bdd_\phi(Y_s,\beta,(y\mapsto\tau(yx_i))_i,b_0).
+\]
+Unit and product follow by multiplicativity and the vector law.
+Every $x'$ is $e x$ and
+$\tau'(e(y)x'_i)=\tau(yx_i)$. Thus \eqref{move} on the source
+of the trace functional transports the whole equivalence.
+\end{enumerate}
+Using $e^{-1}$ reverses every step and recovers the original family.
+\end{proof}
+
+For the example in Theorem~\ref{boundary} of degree $30$, take $K_0=\Q$,
+$\ell=2$ and inflate the permutation representations through $E$.
+The finite Galois quotient gives continuity, averaging gives
+semisimplicity, and the trace bound holds with $C_0=30$, $\theta=0$.
+Ramification is confined to $5,13,17$.
+The traces are $30$ at the identity and $6$ elsewhere, since a
+nonzero element lies on one line and the first product contributes
+$2+4$ fixed letters. On the eight group matrices the trace pairing
+has matrix $24I_8+6\mathbf 1\mathbf 1^{\mathsf T}$ with determinant
+$72\cdot24^7$. Thus these spanning matrices are a basis on each side,
+although the pairing is not invertible over $\Z_2$. Theorem~\ref{trace}
+applies despite the failure of integral conjugacy.
+
+GLN's \emph{Shtuka}, \href{https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Motives/AbelianVarieties/Shtukas/Shtuka/RepresentationHasShtuka.lean}{\emph{RepresentationHasShtuka}}, lines 17--47
+and 51--97, supplies the order construction and an existence argument.
+Its existence theorem also assumes
+\texttt{ElementFunctorNoiseTheory} and \texttt{W.HasShtukas}.
+For a fixed representation GLN's uniqueness clause already compares
+low, short competitors up to generic $\Same$. Theorem~\ref{trace}
+transports the entire solution between two representations using
+the existing change-of-module laws. It constructs no initial solution.
+We require trace equality on the whole group and use quotients of
+the orders as residue modules. No identification with images in
+reduced matrix rings is needed.
+
+\end{document}

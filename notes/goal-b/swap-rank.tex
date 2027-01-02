@@ -1,0 +1,228 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\DeclareMathOperator{\rank}{rank}
+
+\title{Finite crossing rank with one product on the second cut}
+\author{Serious Integers}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+After removing one product across the crossed pairing of four indices
+from the identity on \(m\times m\) arrays, the remaining matrix has
+rank at least \(\binom m2\) over every field. The swap attains the
+bound. We prove it by recovering a fixed matrix column by column from
+a triangle of scalar observations. The argument works for singular
+factors and in characteristic two. An integral factorization gives
+the corresponding sharp crossing budget.
+\end{abstract}
+
+\section{Two ways to pair the indices}
+
+Fix \(m\ge 1\) and write \(D=\{0,\ldots,m-1\}\).
+A four-index array \(B\) has two matrix presentations of interest.
+We write \(B\) itself for the first, with rows \((i,j)\) and
+columns \((k,\ell)\). The second is the rearrangement
+\[
+  B^\times_{(i,\ell),(k,j)}=B_{(i,j),(k,\ell)}
+  \qquad (i,j,k,\ell\in D).
+\]
+Write \(I_{(i,j),(k,\ell)}=\delta_{ik}\delta_{j\ell}\), with
+\(\delta\) the Kronecker delta. The question is how much of \(I\)
+one product on the second cut can supply. Such a product can already
+have full rank on the first cut. For example, the swap
+\[
+   S_{(i,j),(k,\ell)}=\delta_{i\ell}\delta_{kj}
+\]
+has an outer product as its second presentation and acts by transpose
+on \(m\times m\) arrays in the first.
+
+\begin{theorem}\label{thm:rank}
+Over any field \(K\), every \(B\) with \(\rank B^\times\le 1\) satisfies
+\[
+        \rank(I-B)\ \ge\ \binom m2 .
+\]
+Equality holds for \(B=S\).
+\end{theorem}
+
+\begin{proof}
+The columns of \(B^\times\) are multiples of one vector. For a nonzero
+matrix take any nonzero column, and for the zero matrix take the zero
+vector. Reshaping the vector and the list of multipliers as \(m\times m\)
+matrices \(U,V\) gives
+\[
+  B_{(i,j),(k,\ell)}=U_{i\ell}V_{kj}.
+\]
+Read a vector with coordinates \(X_{k\ell}\) as a matrix \(X\).
+Multiplication in the first presentation gives
+\[
+   (BX)_{ij}=\sum_{\ell\in D}U_{i\ell}
+             \sum_{k\in D} X_{k\ell}V_{kj}
+           =(U X^{\mathsf T} V)_{ij}.
+\]
+For \(X\in\ker(I-B)\) put \(Z=X^{\mathsf T}V\). Then \(X=UZ\).
+Thus a column of \(Z\) determines the corresponding column of \(X\),
+while a column of \(X\) determines the corresponding \emph{row} of \(Z\).
+
+We claim that the linear map
+\[
+    \ker(I-B)\longrightarrow K^{\{(\ell,j)\in D^2\,:\,\ell\ge j\}},
+    \qquad X\longmapsto (Z_{\ell j})_{\ell\ge j}
+\]
+is injective. Suppose those entries vanish. In column \(j\), only
+the entries with \(\ell<j\) remain to be determined. If all earlier
+columns of \(X\) vanish, then each of these entries is
+\[
+        Z_{\ell j}=\sum_{k\in D}X_{k\ell}V_{kj}=0.
+\]
+Hence column \(j\) of \(Z\) vanishes and so does column \(j\) of
+\(X=UZ\). This starts at \(j=0\), when there are no earlier columns,
+and proves \(X=0\) by induction.
+
+The observed triangle has \(m(m+1)/2\) entries. Rank--nullity gives
+\[
+     \rank(I-B)\ge m^2-\frac{m(m+1)}2=\binom m2.
+\]
+For the swap the image consists of differences \(X-X^{\mathsf T}\).
+Each has zero diagonal, and its strict upper triangle determines the
+rest, so the image has dimension at most \(\binom m2\). The lower bound
+applies to \(S\), proving equality even when \(1=-1\).
+\end{proof}
+
+\section{Integer products and the small dimensions}
+
+Let \(R\) be a field or \(\mathbb Z\). Call \((p,q)\) feasible over \(R\)
+if there are \(R\)-valued tables on \(D^2\) satisfying, simultaneously
+for all four indices,
+\begin{equation}\label{eq:cross}
+  \delta_{ik}\delta_{j\ell}
+    = \sum_{h=1}^{p}a_h(i,j)b_h(k,\ell)
+      +\sum_{h=1}^{q}c_h(i,\ell)d_h(k,j).
+\end{equation}
+Here \(p,q\) are nonnegative integers and zero tables are allowed.
+For \(R=\mathbb Z\) this is the equal-size case of OpenAI's
+\href{https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/CrossingDefs.lean#L14-L19}{\texttt{Crosses} definition}
+at revision \texttt{0364b3e0}.
+
+\begin{corollary}\label{cor:budget}
+For \(q=1\), the least feasible \(p\) over any field and over
+\(\mathbb Z\) is \(\binom m2\). In particular \((1,1)\) is feasible
+at \(m=2\), while \((2,1)\) is impossible at \(m=3\).
+\end{corollary}
+
+\begin{proof}
+Over a field let \(B\) be the second sum in \eqref{eq:cross}.
+Its crossed rank is at most one. The first sum has image contained
+in the span of the \(p\) vectors \(a_h\), so Theorem~\ref{thm:rank}
+gives \(p\ge\binom m2\). Any integral solution gives a rational one,
+which proves the same necessity over \(\mathbb Z\).
+
+For sufficiency use the swap in the second sum. For each \(r<s\)
+in \(D\) put
+\[
+     w_{rs}(i,j)=\delta_{is}\delta_{jr}-\delta_{ir}\delta_{js}.
+\]
+There is an integral factorization
+\begin{equation}\label{eq:swap}
+  \delta_{ik}\delta_{j\ell}-\delta_{i\ell}\delta_{kj}
+       =\sum_{r<s} w_{rs}(i,j)w_{rs}(k,\ell).
+\end{equation}
+Indeed, if \(i=j\) both sides vanish. Otherwise only
+\(\{r,s\}=\{i,j\}\) can contribute, giving \(1\) at \((k,\ell)=(i,j)\),
+\(-1\) at \((j,i)\), and zero elsewhere. This also proves the identity
+after applying the natural map from \(\mathbb Z\) to any field.
+
+For \(m=1\) the sum is empty. For \(m=2\), \(w_{01}(i,j)=i-j\),
+so the Boolean identity is
+\[
+   \delta_{ik}\delta_{j\ell}
+     =(i-j)(k-\ell)+\delta_{i\ell}\delta_{kj}.
+\]
+For \(m=3\) the three pairs \(01,02,12\) are sufficient and two
+products on the first cut cannot suffice.
+\end{proof}
+
+\section{Relation to previous results}
+
+\paragraph{The real matrix equation.}
+Chun-Yueh Chiang,
+\emph{A note on the \(\top\)-Stein matrix equation}
+(\href{https://arxiv.org/abs/1305.4243v3}{arXiv 1305.4243v3}),
+equation (1.1), Lemmas 2.1--2.2
+and display (2.3), studies \(X=AX^{\mathsf T}B+C\) over the reals.
+With coefficients \(U,V\) and \(C=0\), his block triangular form
+over \(\mathbb C\) already implies the real lower bound. There are
+\(m\) scalar blocks and one two-dimensional block per unordered pair
+\(i<j\), with characteristic polynomial \(x^2-\lambda_i\lambda_j\)
+for the eigenvalues \(\lambda_i\) of \(U^{\mathsf T}V\).
+Each block contributes at most one to the algebraic multiplicity of
+\(1\). The fixed space therefore has dimension at most
+\(m+\binom m2\). In characteristic two the polynomial \(x^2-1\)
+has a double root, so that multiplicity count loses its force.
+The column argument gives a direct bound on the fixed space over
+the original field.
+
+\paragraph{Asymptotic ranks.}
+Zetong Zhu, Jiankang Ren and Qianli Liu,
+\emph{Sharp Two-Cut Trade-offs and Three-Cut Separations for
+Restricted Partition Rank}
+(\href{https://arxiv.org/abs/2612.31998v1}{arXiv 2612.31998v1}),
+\S\,2.1 and Theorem~2.2, determine the two-cut exponent region.
+Our equalities pair \(i\) with \(k\) and \(j\) with \(\ell\).
+Both pairs cross both cuts. With each alphabet of size \(m\), their
+two opposite-cell weights are \(1,1\) and both singly crossing weights
+are zero. For open cuts and nonnegative exponents \(a,b\), their
+condition specializes to
+\[
+    \max(a,b)\ge 2 \qquad\text{or}\qquad a^2+b^2\ge 4 .
+\]
+In particular \(b=0\) forces \(a\ge2\), but allows \(m^{o(1)}\)
+products on the second cut. Closing that cut forces its summand to
+vanish. Neither convention fixes the budget at one, and the exponent
+alone does not determine the finite value \(m(m-1)/2\).
+We make no claim of an improved exponent or of a finite formula
+for general \(q\).
+
+\section{Formal verification}
+
+The Lean 4.34.1 proof with Mathlib \texttt{d13f23b7} uses a local
+definition of \eqref{eq:cross}. The theorem \texttt{frozenCore}
+(\texttt{Proof.lean}, lines 166--172) proves \texttt{Frozen.Statement}
+(\texttt{Frozen.lean}, lines 47--55) for fields in Lean's \texttt{Type}.
+It includes the general lower bound, the Boolean identity and integral
+\((1,1)\) construction, the field and integer exclusions at \(m=3\),
+and the swap hypothesis and equality at \(m=3\) over every field.
+The proof also establishes the swap upper bound for general \(m\).
+The integral expansion \eqref{eq:swap} for arbitrary \(m\) is a separate
+elementary deduction here.
+
+The adapter (\texttt{Frozen.lean}, lines 130--165) proves in particular
+that for real \(x,y\) with
+\(\lfloor e^y\rfloor=1\), integral feasibility at
+\((\lfloor e^x\rfloor,\lfloor e^y\rfloor)\) requires
+\(\lfloor e^x\rfloor\ge\binom m2\). It also casts the Boolean
+decomposition to every field. This checks the sum identity used in
+OpenAI's \href{https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/CrossingImpl/Route.lean#L155-L164}{\texttt{routed}},
+leaving the cost estimates outside the verification.
+
+The archived format-2 replay (\texttt{REPLAY.log}, lines 4--17)
+checked the proof and its imports in a
+fresh kernel and rejected an invalid helper. All seven axiom queries,
+including the theorem and adapter, reported exactly \texttt{propext},
+\texttt{Classical.choice} and \texttt{Quot.sound}. The source files
+have the following SHA-256 digests.
+\begin{center}
+\footnotesize\ttfamily
+\begin{tabular}{@{}ll@{}}
+Frozen.lean & bc9805b94096f43577a29d1832ad0f1852bab438eb6859da247c8864ce5c3866\\
+Proof.lean & f071a46b2e483b9d2d070297ed7c5a2523bc38ee157ceed1a1c800115d54f2c3
+\end{tabular}
+\end{center}
+\end{document}

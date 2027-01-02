@@ -1,0 +1,662 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\DeclareMathOperator{\dlog}{dlog}
+\DeclareMathOperator{\ord}{ord}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\FF}{\mathbb F}
+\title{Terminal edges and equality in the five-section\\ Wronskian bound on the line}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A first coefficient of the divided Wronskian forces an extra logarithmic
+zero in certain marked residue disks. We use this to exclude a mixed
+twelve-mark family in degree \(60\) at arbitrary ramification. For a
+second family of unbounded size, weighted interpolation and a further
+determinant coefficient force every terminal edge at \(5\) to have
+length at most \(1/4\). A local construction explains the limitation of
+testing just two Wronskians on one disk.
+\end{abstract}
+
+\section{Two restrictions on equality}
+A circuit on \(\PP^1\) consists of five sections \(F_0,\ldots,F_4\)
+generating \(\mathcal O(d)\), with \(d>0\), sum zero and any four
+linearly independent over the geometric constants. Work in characteristic
+zero. Write \(S\) for the union of the geometric zero sets, \(n=|S|\),
+\(\chi=n-2\) and \(m_i(P)=\ord_P F_i\). A label is a unit at \(P\)
+if \(m_i(P)=0\). Call the circuit saturated if \(d=6\chi\), the
+Wronskian upper bound. Let \(e_i\) denote the coordinate vectors.
+
+\begin{theorem}[Twelve marks]\label{th:twelve}
+No degree-\(60\) circuit has exactly the twelve marks \(P_{ij}\), one
+for each ordered pair of distinct indices in \(\{0,1,2,3\}\), with rows
+\[
+  m(P_{ij})=x_{ij}e_i+y_{ij}e_j+5e_4,\qquad
+  2\le x_{ij}<y_{ij},\qquad x_{ij}+y_{ji}\ge19,
+\]
+where \(x_{ij},y_{ij}\) have distinct residues in \(\{2,3,4\}\)
+modulo \(5\). This includes all mixtures of \((2,18)\) and \((3,17)\)
+with the required column sums.
+\end{theorem}
+
+\begin{theorem}[Terminal length]\label{th:edge}
+Work over a number field at a place above \(5\), after splitting the
+marks. Normalize \(v(5)=1\). At every mark suppose
+\[
+ \begin{gathered}
+ m=x e_u+y e_w+b e_4,\qquad
+ u\ne w\ \text{in }\{0,1,2,3\},\\
+ b\in\{5,10\},\qquad x,y\ge3,\quad (x,y)\equiv(2,3)\pmod5 .
+ \end{gathered}
+\]
+Group rows by \((u,w,b)\). In each group independently require either
+that \((x,y)\) be fixed or that \(x+y=4b\) throughout.
+If the circuit is saturated, the stable marked tree has more than one
+component, each end has a single unit pair, and each internal edge
+incident to an end has length at most \(1/4\). Thus \(d<6\chi\) if
+the marks split over a \(5\)-adic field of absolute ramification index at
+most three, with arbitrary residue degree.
+\end{theorem}
+
+Goel gives the bound and equality criterion in \cite[\S2.1]{SC}, and
+the divided Wronskian, signed Vandermonde comparison and tree slopes
+in \cite[\S\S4.1, 5.1, 5.3]{BO}. His Theorem~3 in \cite{BO} excludes
+the uniform \((3,17)\) case by reduction at \(17\), even for an
+arbitrary relation with all coefficients nonzero. His Theorems~4--6
+study profiles with two positive orders divisible by the chosen prime.
+Here exactly one is divisible by \(5\). We use the linear coefficient
+at a separated mark, then either count zeros in disjoint disks or lift
+the signed comparison to a weighted sum. Neither argument requires
+birationality or a prescribed multiplicative rank.
+
+\section{The first coefficient at a separated mark}
+
+The ordinary four-column Wronskians agree up to sign by the relation.
+They are nonzero by choosing a basis with distinct orders and taking
+the leading Vandermonde. Triangular changes of frame and coordinate
+give weight \(\mathcal O(4d)\otimes K^{\otimes6}\), where \(K\)
+is the canonical bundle. At a mark omit a unit and use \(z\,d/dz\)
+in a local parameter \(z\). The determinant gains \(z^6\), and each
+column retains at least its own order. Hence \(4d-12\ge5d-6n\).
+At equality all bounds are exact and there are no other zeros.
+After omitting a unit the four orders must be distinct by the leading
+Vandermonde. Generation and the sum force at least two units, so
+there are exactly two.
+
+Divide the Wronskian omitting \(i\) by the product of its four sections,
+obtaining a \(6\)-differential \(\Delta_i\). At equality its divisor
+is \(\sum_{P\in S}(m_i(P)-6)[P]\). In an affine coordinate \(t\) its
+coefficient is therefore a constant times
+\(\prod_{P\ne\infty}(t-t_P)^{m_i(P)-6}\). At an \(i\)-unit mark the
+coefficient in \((dz/z)^6\) at \(z=0\) is the signed Vandermonde of
+the remaining orders in column order.
+
+Work at a finite place over \(p\), with \(v(p)=1\), after splitting.
+The Gauss valuation \(v_G\) is the minimum coefficient valuation on
+polynomials, extended by subtraction to fractions. To form the marked
+tree put three marks at \(0,1,\infty\). For each nonsingleton child
+cluster move one of its marks to zero by a unit projective map, then
+divide by a difference of maximal absolute value within the cluster.
+Recurse on its smaller clusters. The valuation of each scaling difference
+is the edge length, positive and in the value group of the splitting
+field. Each component has at least three directions counting single
+marks (simple leaves) and edges. An end has just one internal edge.
+Putting its node at infinity gives integral leaves of distinct reductions
+and all finite exterior marks satisfy \(v(t_Q)\le -L\) for edge
+length \(L\). Indeed, in the reciprocal coordinate the
+exterior cluster is contained in a disk of radius \(p^{-L}\) about
+an exterior mark chosen as infinity.
+
+Unit projective coordinate changes preserve \(v_G\) and have derivative
+of valuation zero, as is immediate for integral translations,
+unit scalings and inversion. Thus the Gauss valuation
+\(\psi_i\) of the coefficient of \(\Delta_i\) is intrinsic. At a simple
+leaf where \(i\) is a unit it equals the valuation of the Vandermonde,
+since the other linear factors, normalized to Gauss valuation zero,
+evaluate to units. Along an edge towards a cluster \(A\) its slope is
+\[
+ \sum_{Q\in A}m_i(Q)-6(|A|-1).
+ \tag{1}\label{eq:slope}
+\]
+Indeed \(t=t_0+\rho u\) adds \(v(\rho)\) to each inside factor's
+valuation, and \(6v(\rho)\) from \((dt)^6\).
+
+\begin{lemma}[Extra logarithmic zero]\label{lem:zero}
+In a saturated circuit over a number field, let a simple leaf have
+units \(i,j\) and other orders \(x,y,b\), with \(b\) on label \(h\).
+Suppose \(p\ge5\), \(p\mid b\), and \(0,1,x,y\) are distinct modulo
+\(p\). For \(\phi=\dlog(F_h/F_i)\), let \(\tau=v_G(\phi/dt)\).
+Then \(0\le\tau\le v(b)\). If \(\tau<v(b)\), the nonzero scaled
+reduction has logarithmic order at least two at the leaf. At least
+two zeros of \(\phi\), counted with multiplicity, lie in its disk.
+\end{lemma}
+
+\begin{proof}
+Choose a unit projective change so that the leaf has finite reduction.
+Put \(z=t-t_P\), \(D=z\,d/dt\) and
+\(q=z\phi/dt\). The simple fractions for \(\phi\) have integral
+residues, and clearing the other denominators uses factors of Gauss
+valuation zero which are units at the leaf. Thus \(q(0)=b\) in the
+\(z\)-coordinate gives the bounds. Omit \(j\), divide the sections
+by \(F_i\) and expand along the constant column. The remaining
+columns in the logarithmic frame have the form
+\[
+ J(r)=(r,\ Dr+r^2,\ D^2r+3rDr+r^3)^{\mathsf T},
+ \qquad r=Df/f
+\]
+for the three ratios \(f\). They are Gauss integral by the simple
+fractions. Divide \(J(q)\) by a scalar of valuation \(\tau\).
+When \(\tau<v(b)=\psi_j\) the determinant now reduces to zero.
+The scaled \(q\) reduces to \(az+O(z^2)\), so the determinant's
+linear coefficient reduces to
+\[
+ a\det\begin{pmatrix}x&y&1\\x^2&y^2&1\\x^3&y^3&1\end{pmatrix}.
+\]
+Even for \(\tau=0\) the nonlinear terms in \(q\) have no linear
+coefficient. Hence \(a=0\). Factoring the cleared numerator after
+scaling shows that the order of reduction counts the roots in this
+residue disk, since precisely their linear factors reduce to multiples
+of \(z\). None is \(P\), as \(b\ne0\).
+\end{proof}
+
+\section{Counting zeros at the ends}
+
+For Theorem~\ref{th:twelve} one may pass to a number field. In a chart
+with all marks finite, write each section as a scalar times the product
+of its linear factors. Distinct positions, nonzero scalars, the sum
+and nonvanishing coefficient minors are polynomial conditions over
+\(\QQ\), introducing reciprocals for inequations. The Nullstellensatz
+gives an algebraic solution from any characteristic-zero solution.
+Here \(60=6(12-2)\).
+
+Assume saturation in either theorem and work at \(5\). At an end,
+or on a sole component, take the \(k\) simple leaves finite and any
+node at infinity. On a sole component, pass to an unramified extension
+if needed to choose an unused residue direction for infinity.
+For \(i<4\) let \(c_i\) count the leaves with
+\(m_i>0\), and let \(r\) count the positive \(c_i\). Then
+\(\sum c_i=2k\). If \(c_i>0\), the reduction of \(\dlog(F_4/F_i)\)
+has a nonzero residue, so \(\tau=0\). It has at most \(c_i+1\)
+simple poles including infinity. By Lemma~\ref{lem:zero} each of the
+\(k-c_i\) other leaves gives an ordinary zero. Hence
+\(k-c_i\le c_i-1\), or \(2(k-c_i)\le k-1\).
+Summing rules out \(r=4\), including the sole component since all
+columns have degree \(d>0\).
+
+If \(r=3\), let \(H\) be the common unit and \(E_i\) the leaves where
+\(i\ne H\), \(i<4\), is also a unit. Write \(a(P)\) for the least
+positive order. The reduction of \(\dlog(F_i/F_H)\) is nonzero with
+at most \(c_i+1\) poles. At \(P\in E_i\) it has ordinary order
+at least \(a(P)-1\), since \(1+F_i/F_H\) vanishes to order \(a(P)\)
+by the sum and distinctness. This persists on reduction by clearing
+unit denominators and dividing by the monic factor
+\((t-t_P)^{a(P)-1}\). Thus
+\[
+ \sum_{P\in E_i}a(P)\le k-1 .
+ \tag{2}\label{eq:contact}
+\]
+The three \(E_i\) partition the leaves. For Theorem~\ref{th:edge},
+\(a(P)\ge3\) contradicts the sum of \eqref{eq:contact}. Hence
+\(r=2\) and every end has a common unit pair in that theorem.
+
+\subsection*{The remaining three-label case for twelve marks}
+Here \(|E_i|\le2\) since there are only two orders of a pair, and
+\(2|E_i|\le k-1\). Summing the sizes gives just
+\((k, (|E_i|)_i)=(3,(1,1,1)),(5,(2,2,1)),(6,(2,2,2))\)
+up to permutation. In each case \eqref{eq:contact} and
+\(a=\min(x,5)\ge2\) give \(x\le4\) throughout.
+
+Normalize all five sections by a common scalar before reduction so at
+least one survives. Each survivor is a nonzero multiple of
+\(A_i=\prod_P(t-z_P)^{m_i(P)}\), over these leaves with reduced
+positions \(z_P\). Indeed the exterior factors reduce to constants.
+The minimum order among survivors at each leaf must repeat, forcing
+both its units to survive. Thus all first four survive. The \(H\)
+term is constant and the fifth term is zero or a fifth power up to
+scale. Differentiation gives a relation with nonzero coefficients on
+the other three \(A_i'\), each nonzero by a prime-to-\(5\) order.
+
+At a leaf two derivative orders are \(x-1,y-1\), so the third
+is \(x-1\). Divide by \(\prod_P(t-z_P)^{x(P)-1}\). Just one polynomial
+now vanishes at each leaf, to order \(y-x\). The extra zeros away from
+the leaves, with multiplicities, number at most
+\[
+ \sum_{i\ne H,\ i<4}\left(k-1-\sum_{P\in E_i}x(P)\right)\le k-3,
+\]
+by subtracting the leaf orders from \(\deg A_i-1\). Remove any
+remaining common factor. The relation makes the three polynomials
+pairwise coprime. Their first Wronskians agree up to nonzero factors
+and are nonzero, since at a leaf the order \(y-x\) is prime to \(5\).
+Each root of multiplicity \(m\) in any polynomial costs at least
+\(m-1\) zeros of the Wronskian. Comparing with the sum of the other
+two degrees minus one gives each degree at most the number of distinct
+roots minus one, hence at most \(2k-4\).
+
+For \(k=5,6\) some pair occurs both ways, forcing \(y\ge19-4=15\)
+there, so \(y-x\ge11>2k-4\). For \(k=3\) we have \(x=2\) everywhere
+by \eqref{eq:contact}. Index the leaves \(P_i\) by the unit accompanying
+\(H\), and write \(z_i=z_{P_i}\). The ordinary zeros above give
+\[
+ \sum_{j\ne i}\frac{m_i(P_j)}{z_i-z_j}=0 .
+\]
+After sending two positions to \(0,1\) by an affine change, one such
+equation puts the third in \(\FF_5\). For each choice \(2,3,4\)
+the three points form an arithmetic progression in some order.
+The order \(2\) at its midpoint belongs to an endpoint's column.
+The equation at that endpoint forces the other endpoint's entry
+there to be \(-2\cdot2=1\) modulo \(5\), a contradiction.
+
+\subsection*{Two leaves consume nine zeros}
+Thus \(r=2\) and every end in Theorem~\ref{th:twelve} consists of
+a reversed pair. Set its positions to \(0,1\), write \(i,j\) for the
+units, \(u,w\) for the other labels below \(4\), and \(f_l=F_l/F_j\).
+Individually scale the derivatives \(f_l'\), \(l\ne j\), to Gauss
+valuation zero. Their reductions are nonzero polynomials of degrees
+equal to the numbers of derivative zeros in the closed unit disk.
+Indeed denominators reduce to units and normalized linear factors
+retain degree precisely for roots in the disk. The degree for \(i\)
+is at most eight, since \(f_i\) is a unit there and \(\dlog f_i\)
+has at most ten simple poles globally.
+
+For \(4\) the degree is at least nine. Up to scale write
+\(f_4=t^5(t-1)^5 N/B\) with \(N,B\) reducing to \(1\).
+After clearing \(B^2\), its derivative is
+\[
+ 5t^4(t-1)^4(2t-1)NB+t^5(t-1)^5(N'B-NB').
+\]
+The first summand has scaled degree nine, the second at least ten
+if nonzero. Thus even at equal valuation the leading terms cannot cancel.
+
+For \(u,w\) one gets multiples of
+\((t^a(t-1)^b)'\) and \((t^c(t-1)^d)'\) in characteristic \(5\),
+since their derivatives survive reduction. Here \(X=a+b,\ Y=c+d\)
+are at least \(19\), with \(a\ne c,\ b\ne d\) modulo \(5\) and
+all residues in \(\{2,3,4\}\). Every combination with coefficients
+not both zero has degree at least \(17\). Indeed the coefficient at
+\(t^{X-1-s}\) is \((-1)^s(X-s)\binom bs\), so the first degree is
+\(X-1\) unless \(5\mid X\), when it is \(X-2\). Only ties matter.
+\begin{itemize}
+\item If \(X=Y\) and \(X\not\equiv0,1\), the next coefficients differ.
+For \(X=Y\equiv1\) the coefficients at \(X-4\ge17\) differ since
+\(\binom b3\) takes the distinct values \(0,1,4\).
+\item If \(5\mid X=Y\), the ratios of next to leading coefficients
+are \(-(b-1)\) and \(-(d-1)\), distinct, and \(X-3\ge17\).
+\item If \(X>Y\), a tie requires \(5\mid X=Y+1\). Then \(c=d=2\)
+modulo \(5\), and the second ratio is \(-2d=1\), different from
+\(-(b-1)\). Again \(X-3\ge17\). Interchange the polynomials for \(Y>X\).
+\end{itemize}
+Now scale the differentiated relation by \emph{one} scalar and reduce
+with some survivor. The terms \(i,4\) alone cannot cancel, by the
+degrees eight and nine above. Thus \(u\) or \(w\) survives, and \(4\)
+must survive with degree at least \(17\). In characteristic zero
+\(f_4'\) has order four at each of \(0,1\), giving at least
+\(17-8=9\) zeros of \(\dlog(F_4/F_j)\) in the disk. Interchanging
+\(i,j\) gives the same conclusion for both units.
+
+Each such differential has twelve simple poles and ten zeros.
+Distinct end disks are disjoint. Indeed choose each end coordinate
+with one leaf at zero and the opposite zero leaf at infinity. Their
+product is constant of negative valuation, by evaluation at a second
+leaf normalized to \(1\). Thus no two ends share a unit. There are
+exactly two ends and the internal tree is a path, with eight leaves
+on intermediate vertices. For each unit of the first end the slope
+toward its neighbor is \(60-6\cdot9=6\) by \eqref{eq:slope}.
+Hence its valuation there exceeds the simple-leaf unit value \(1\).
+The neighbor must carry a leaf by stability. Its only possible unit
+pair is the opposite pair, whose two occurrences are already at the
+other end. This proves Theorem~\ref{th:twelve}.
+
+\section{A weighted trace on a long terminal edge}
+
+For Theorem~\ref{th:edge}, suppose an end has \(L>1/4\). Write
+\(z_s\) for its \(k\) integral leaf positions, \(i,j\) for its common
+units and \(u,w\) for the remaining labels below \(4\), initially
+in either order. Put
+\[
+ R=\prod_s(t-z_s),\quad D=R\,d/dt,\qquad
+ (p,q,h)=\left(D\log(F_l/F_j)\right)_{l=u,w,4},
+\]
+where \(D\log f=Df/f\). Use \(x_s,y_s\) for the orders on \(u,w\)
+before choosing the residue orientation. Thus \(p\) has finite part
+\(\sum_s x_s R/(t-z_s)\), and likewise for \(q,h\). Each exterior
+part is \(R\) times a power series whose degree-\(m\) coefficient has
+valuation at least \((m+1)L\), by expanding the simple fractions.
+Bars denote residue field reduction. We have \(\bar q=-\bar p\),
+\(\bar p\ne0\), and \(\bar h=0\). In the frame \((dt/R)^6\)
+the determinant omitting \(i\) reads
+\[
+ \det[J(p),J(q),J(h)]=C U(t),\qquad
+ U(t)=\prod_{Q\ \mathrm{exterior}}(1-t/t_Q)^{m_i(Q)-6}.
+ \tag{3}\label{eq:det}
+\]
+Here \(1/\infty=0\), \(v(C)=1\), \(\bar U=1\), and \(J\) uses
+the present \(D\). The formula follows from the divisor of \(\Delta_i\)
+and the unit values at the leaves.
+
+\subsection*{Recovering the scale, including two leaves}
+We have \(\tau=v_G(h)\le1\) from leaf values. If \(\tau<1\), the
+scaled reduction has degree at most \(k+2\) by the exterior estimate,
+as \((m+1)L\le1\) implies \(m\le2\). Lemma~\ref{lem:zero} forces
+double zeros at all leaves, impossible for \(k\ge3\).
+
+For \(k=2\) take \(R=t(t-1)\). If \(\tau<1\) the scaled reduction
+must be a nonzero multiple of \(\bar R^2\). Thus \(c=[t^4]h\) has
+\(v(c)=\tau\ge3L\). We show that substituting \(h_*=h-cR^2\)
+in \eqref{eq:det} changes its left side only in valuation \(>1\).
+Let \(\mathcal L(g)\) denote that determinant with last column
+\((g,Dg,D^2g)^{\mathsf T}\). Dividing by \(c\) in \eqref{eq:det}
+and reducing gives \(\overline{\mathcal L(R^2)}=0\), since nonlinear
+terms have valuation at least \(2\tau\). Replacing \(p,q\) by their
+finite parts changes \(\mathcal L(R^2)\) in valuation at least \(L\),
+and then gives an integer polynomial, hence one divisible by \(5\).
+Consequently \(v_G(c\mathcal L(R^2))\ge\tau+\min(1,L)>1\), and
+\(2\tau>1\) handles all nonlinear differences.
+
+If \(v_G(h_*)<1\), its scaled reduction has degree at most three
+and still vanishes at both leaves since their values are unchanged.
+The linear coefficient argument of Lemma~\ref{lem:zero} still forces
+double zeros. Indeed \(D\) at \(z_s\) is a unit times the logarithmic
+derivation, multiplying \(x_s,y_s,1\) in that determinant by the
+same nonzero \(\bar R'(\bar z_s)\), and the determinant still has
+valuation one. This is impossible. Thus \(v_G(h_*)=1\).
+For the next reduction only, use \(h_*\) in place of \(h\) in this case.
+
+\subsection*{The group of an end}
+Let \(P=\bar p\), \(H=\overline{h/5}\), \(\delta=\bar R\,d/dt\).
+Dividing \eqref{eq:det} by \(5\) now gives a nonzero constant determinant
+with columns
+\[
+ J(P),\qquad J(-P),\qquad (H,\delta H,\delta^2H)^{\mathsf T}
+\]
+using \(\delta\) in \(J\). At a finite root of \(P\) the first two
+columns would be negatives. Thus \(P=A\) is a nonzero constant and
+\[
+ 2A^3(\delta^2 H-A^2H)=\text{a nonzero constant}.
+ \tag{4}\label{eq:ode}
+\]
+So \(H\) has a common nonzero value \(E\) at the leaves. There
+\(x_s\bar R'=A\) and \((b_s/5)\bar R'=E\). The four ratios
+\((b_s/5)/x_s\) from \(\{1,2\}\) and \(\{2,3\}\) are distinct in
+\(\FF_5\). Thus \(b_s=b\) is fixed and we can take \(x_s\equiv2\),
+\(y_s\equiv3\) throughout. Interpolation gives \(\bar R'=A/2\)
+identically and hence \(5\mid k\), excluding \(k=2\).
+Furthermore \(H=E\) identically. A simple leaf zero of \(H-E\)
+would require \((A/2)^2=A^2\) by the linear term of
+\((\delta^2-A^2)(H-E)=0\). The degree bound \(k+2<2k\) for \(H\)
+then suffices.
+
+\subsection*{Taking sixth roots}
+Set \(V_s=x_s y_s(b/5)(y_s-x_s)(b-x_s)(b-y_s)\), retaining the
+label order. Evaluation of \eqref{eq:det} gives
+\[
+ R'(z_s)^6 V_s=C_0 U(z_s)
+\]
+for a common unit \(C_0\), by changing logarithmic frame at the leaf
+and dividing by \(5\). For fixed rows take \(\gamma_s=1\).
+Otherwise put \(V(x,b)=V_s\) with \(x_s=x,\ y_s=4b-x\), and set
+\(\gamma_s=\gamma_{x_s}\), where
+\[
+ \gamma_x^6=V(x,b)/V(7,b),\qquad \gamma_x\in1+5\ZZ_5 .
+\]
+This root exists uniquely by simple lifting at \(1\).
+Write \(B=U^{1/6}\) with \(B(0)=1\). Recursion dividing by the
+unit \(6\) gives \(v([t^m]B)\ge mL\), as for \(U\). The quantities
+\(\gamma_sR'(z_s)/B(z_s)\) have equal sixth powers and the same
+nonzero reduction, so they all equal a single unit \(c_0\).
+The coefficient of \(t^{k-1}\) in Lagrange interpolation gives
+\(\sum_s z_s^a/R'(z_s)=0\) for \(0\le a<k-1\).
+Expanding \(B\) and using that the denominators are units yields
+\[
+ v\left(\sum_s\gamma_s z_s^j\right)\ge(k-1-j)L
+ \quad(0\le j<k).
+ \tag{5}\label{eq:trace}
+\]
+For fixed rows \(j=0\) contradicts \(v(k)\le(k-1)/4\), since
+\(5^a\ge1+4a\) for integers \(a\ge0\). Hence only \(x+y=4b\)
+remains to consider.
+
+\section{A second coefficient and an arithmetic bound}
+
+Put \(w_0=7-2b,\ w=x-2b,\ f_s=(x_s-7)/5\). Expansion gives
+\[
+ V(x,b)=-2(b/5)(w^5-5b^2w^3+4b^4w),\qquad
+ \gamma_s\equiv1+\frac{25 f_s}{6w_0}\pmod {125}.
+ \tag{6}\label{eq:digits}
+\]
+Indeed only the linear variation of \(w^5\) contributes modulo \(125\).
+Since \(5\mid k\), \((k-1)L>1\), so \eqref{eq:trace} at \(j=0\)
+and \(\gamma_s\in1+25\ZZ_5\) imply \(25\mid k\).
+This scalar test alone can fail to exclude \(k=25\). At \(b=10\),
+in increasing \(x\) from \(7\) to \(37\) by fives, the multiplicities
+\((6,2,6,4,2,1,4)\) give \(\sum_s\gamma_s\equiv2\cdot5^{10}\)
+modulo \(5^{11}\) by the lifting rule below. This passes at \(L=1/3\),
+but \(\sum_s f_s=63\).
+
+\subsection*{Why the sum of the next digits vanishes}
+Work modulo the ideal \(I=\{a:v(a)>1\}\) of the valuation ring,
+coefficient by coefficient, retaining fractional valuations up to \(1\).
+Since \(\gamma_s\equiv1\) modulo \(I\), \(R'(z_s)\equiv c_0 B(z_s)\).
+The series \(B\) truncates to degree at most three. Both polynomials
+have degree below \(k\) and the interpolation determinant is a unit,
+so \(R'\equiv c_0 B\) modulo \(I\).
+
+Set \(\eta=h/5\), \(F=\sum_s f_s R/(t-z_s)\). The exact formulas are
+\[
+ \begin{aligned}
+ p&=7R'+R U_1+5F, &q&=(4b-7)R'+R U_2-5F,\\
+ \eta&=(b/5)R'+R U_3 .
+ \end{aligned}
+\]
+The \(U_l\) are integral series by Gauss multiplicativity, including
+\(U_3\) since \(\eta\) is integral. Their degree-\(m\) coefficients
+have valuations at least \((m+1)L\) for \(l=1,2\), and
+\((m+1)L-1\) for \(l=3\).
+
+In \eqref{eq:det} divided by \(5\) first suppress \(\pm5F\).
+Both sides modulo \(I\) then have expansions \(\sum R^j A_j(t)\)
+with \(\deg A_j\le7\). Indeed outside powers of \(R\) the coefficient
+at \(t^m\) has lower bound \(mL\) for \(p,q,R'\) with those terms
+suppressed, and \(mL-1\) for \(\eta\). These bounds persist under
+\(D\) since
+\(D(R^j A)=jR^jR'A+R^{j+1}A'\). Losses add under products, and
+the divided third column
+\[
+ (\eta,\ D\eta+5\eta^2,\ D^2\eta+15\eta D\eta+25\eta^3)^{\mathsf T}
+\]
+loses at most one. Thus \(m\ge8\) gives valuation \(>1\).
+
+Restoring \(\pm5F\) adds \(5\) times the first variation over the
+residue field. With third column \((E,0,0)^{\mathsf T}\), expand
+the lower two rows of \(J(A+\epsilon\bar F),J(-A-\epsilon\bar F)\)
+to first order. The variation is
+\[
+ E(-10A^4\bar F-2A^2\delta^2\bar F)
+ =-2EA^2(\bar R^2\bar F''+\bar R\bar R'\bar F').
+\]
+All higher powers of \(5F\) vanish modulo \(I\).
+Expansion in powers of the monic \(R\) with digits of degree below
+\(k\) is unique by monic division, even modulo \(I\). In the variation
+\(\bar R'\) is constant and \(\deg\bar F\le k-1\), so no further
+division is needed. Comparing the coefficient of \(t^{k-3}\) in
+the \(R^2\) digit, with \(k-3>7\), and cancelling \(5\) modulo \(I\)
+gives in the residue field
+\[
+ -2EA^2(k-1)(k-2)\sum_s f_s=0 .
+\]
+Thus \(\sum_s f_s\equiv0\pmod5\). By \eqref{eq:digits} the scalar
+sum is \(k\) modulo \(125\), whereas \((k-1)L>6\). Hence \(125\mid k\).
+
+\subsection*{Finite integer comparisons}
+In increasing steps of five from \(x=7\) to \(4b-3\), the lists of
+\(V(x,b)\) are
+\[
+ \begin{array}{cr}
+ 5 & 8736,\ -8064,\ 17136\\
+ 10 & -828828,\ 387072,\ 426972,\ -304128,\ -501228,\ 540672,\ 1426572 .
+ \end{array}
+\]
+Write \([a]_M\) for the least nonnegative residue modulo \(5^M\).
+The following multipliers have all \([u\gamma_x]_M>0\).
+The last column is \(\lfloor(5^M-1)/\max_x[u\gamma_x]_M\rfloor\).
+{\scriptsize
+\[
+ \begin{array}{rr|r|r}
+ b&M&u&\text{upper count}\\ \hline
+ 5&24&135186033915&348527\\
+ 10&24&164956595125762&230\\
+ 5&37&67035984528370313&1085380883\\
+ 10&37&3888802008824008127638&6026\\
+ 5&100&45947756865878524717125408726736937294903043133&113318047788195816726437\\
+ 10&100&477313738454606438973069545239359956972550746469087941834638&9501346060
+ \end{array}
+\]}
+For reproducibility the entire integer calculation is as follows.
+For each listed \(V=V(x,b)\), put \(V_0=V(7,b)\), \(g=1\).
+For \(a=1,\ldots,M-1\), replace \(g\) by \(g+5^a d\), with
+\(0\le d<5\) given by
+\[
+ d\equiv\frac{V-V_0g^6}{5^a}\,(6V_0g^5)^{-1}\pmod5.
+\]
+The first quotient is integral and the inverse is modulo \(5\).
+Take \(r=ug-5^M\lfloor ug/5^M\rfloor\) for each entry and compare
+\(r\) with zero and the running maximum. This recurrence follows by
+binomial expansion and also gives the preceding \(25\)-leaf test.
+
+Use \(M=24,37,100\) respectively on
+\([125,200],[200,500],[500,10^7]\). In each interval
+\((k-1)L>M\), so \eqref{eq:trace} forces the sum of \(k\) multiplied
+residues to vanish modulo \(5^M\). The table places that sum strictly
+between \(0\) and \(5^M\).
+
+\subsection*{Larger ends}
+Within each list the triples
+\((\operatorname{sign}V,v_3(V),v_7(V))\) are distinct, with valuations
+below six, so no ratio of distinct entries is a rational sixth power.
+Over \(\QQ(\zeta_6)\) the \(\gamma_x\) are simultaneous eigenvectors
+of the Galois group of the splitting field of their sixth-power equations.
+Equal characters would put their quotient in
+\(\QQ(\zeta_6)\cap\QQ_5=\QQ\) inside \(\overline{\QQ}_5\), since
+\(-3\) is nonsquare modulo \(5\). Thus the characters are distinct,
+so the roots are linearly independent over \(\QQ\). Indeed a shortest
+relation could be shortened by subtracting a suitable multiple from
+a Galois transform separating two characters.
+
+Consequently \(Z=V_0\sum_s\gamma_s\ne0\) is an algebraic integer
+since \((V_0\gamma_x)^6=V_0^5V(x,b)\). The field generated by the
+roots over \(\QQ\) has degree at most \(6^6\), as \(\gamma_7=1\).
+Every complex conjugate of \(Z\) is bounded by \(2\cdot10^6 k\)
+from the lists. One \(5\)-adic embedding has valuation \(>(k-1)/4\)
+by \eqref{eq:trace}, and all the others have nonnegative valuation.
+Thus its absolute norm satisfies
+\[
+ 5^{(k-1)/4}<|\operatorname{Norm}Z|\le(2\cdot10^6 k)^{46656}.
+\]
+This fails at \(10^7\) since \(2\cdot10^{13}<5^{20}\) and
+\(80\cdot46656<10^7-1\). The logarithmic derivative of the left
+side exceeds \(46656/k\) thereafter. This excludes every \(L>1/4\).
+For absolute ramification index \(e\le3\), each length is at least
+\(1/e\), proving Theorem~\ref{th:edge}.
+
+\section{Ranks and the limit of the local comparison}
+
+The rank of the group of ratios modulo constants is the rational
+order-matrix rank minus one. Indeed divisors detect ratios modulo
+constants, and column differences span the kernel of summation on
+the column space since the column sums are equal and positive.
+The following ranks concern formal arrays.
+
+For Theorem~\ref{th:twelve}, use \((2,18)\) when \(j-i=1\) modulo
+four and \((3,17)\) otherwise. Then change \(01\) to \((2,13)\)
+and \(10\) to \((8,17)\). The cyclic choice has all sums \(60\),
+and the changes cancel in column \(1\), giving crossing sums \(19,21\)
+on that pair. The unchanged \((3,17)\) rows span the hyperplane
+\(\sum_{i<4} m_i=4m_4\). Indeed differences with first index
+\(0,2,3\) give multiples of \(e_2-e_3,e_0-e_1,e_1-e_2\).
+The initial rank is therefore three, and the changed rank four.
+
+For Theorem~\ref{th:edge} let \(m\ge0\) be integral, \(s=4m+1\).
+For distinct \(i,j\in\{0,1,2,3\}\), take \(s\) copies of
+\(3e_i+17e_j+5e_4\) and \(m\) copies of \(3e_i+37e_j+10e_4\).
+A second family replaces \(17\) by \(22,17,12\) according as
+\(j-i=1,2,3\) modulo four. Each group is fixed. Each array has
+\(n=60m+12\) and column sums \(60s+120m=6(n-2)\).
+The first has rank three by the same hyperplane argument. In the
+second any column relation has equal coefficients on opposite
+labels by reversing the \(17\)-pairs, then on all four by comparing
+successive \(22\)-pairs. Comparing \(22\) with \(17\) forces these
+coefficients and hence the fifth to vanish. Thus the rank is four.
+
+For example both arrays have strict slack in the two- and three-column
+bounds of \cite[\S2.1]{SC}. For fixed units the sum of least positive
+orders is at most \(6(s+m)=30m+6<\chi\), by counting the two
+orientations. The sum of pairwise minima is \(6(s+m)\) on two labels
+below four and \(3(8s+13m)=135m+24<3\chi\) on a pair involving \(4\).
+
+\subsection*{Agreement to arbitrary finite precision at length one quarter}
+Start with the first family at \(m=1\). Reserve five copies of
+\((17,3,0,0,5)\). Remove two forward cycles \(i\to i+1\) at \(b=5\)
+and one forward and one reverse cycle at \(b=10\), with indices modulo
+four. Replace these sixteen rows by four copies of the quartet
+\[
+ (7,13,0,0,5),\quad(0,17,23,0,10),\quad
+ (0,0,7,13,5),\quad(23,0,0,17,10).
+\]
+Each quartet sums to \(30\) in every column, replacing \(120\) in
+total. The \(72\) rows have column sums \(420\), satisfy \(x+y=4b\)
+and retain rank three, since every original \(b=5\) type remains.
+
+In \(\QQ_5(\pi)\), \(\pi^4=5\), put the five reserved marks at the
+roots of \(R=t^5-t\), with distinct reductions. For each fourth root
+of unity \(\xi\), place one quartet at inverse positions
+\(\alpha=1/t_Q=\pi\xi+\pi^N c\) with \(c=1,2,3,4\).
+Place the remaining \(51\) marks at \(\alpha=\pi^N c\) for
+\(c=1,\dots,51\), taking \(N\ge16\). The positions are distinct.
+In the reciprocal coordinate the first exterior directions separate
+at scale \(\pi\), so the inner edge has length \(1/4\).
+
+Form each section from its inner power of \(R\) and the exterior
+factors \((1-\alpha t)^{m_l(Q)}\). On the inner disk the exterior
+product for each section is congruent modulo \(\pi^N\) to
+\(Q^{30}\), where
+\[
+ Q=\prod_{\xi^4=1}(1-\pi\xi t)=1-5t^4=-R'.
+\]
+For either omitted unit the common factor cancels from the divided
+Wronskian. With columns ordered by inner powers \(0,3,5,17\)
+the coefficient in \((dt/R)^6\) is therefore congruent to
+\(85680(R')^6\), by the chain rule and the Vandermonde of those
+orders. Indeed the logarithmic derivatives of the powers are their
+exponents times \(R'\), and \(D\), multiplication and inversion
+of exterior units preserve the congruence. Dividing by \(85680\)
+costs four powers of \(\pi\). The normalized divisor target \(U\)
+in \eqref{eq:det} is congruent to \(Q^{30-4\cdot6}=Q^6\)
+modulo \(\pi^N\). Thus both comparisons agree modulo \(\pi^{N-4}\).
+
+The exterior positions vary with the desired precision. Each quartet
+itself forms an end with four unit pairs, seen in the coordinate
+\((\alpha-\pi\xi)/\pi^N\), contradicting the necessary end condition.
+The construction tests only the two omitted units on the inner disk.
+It gives no equality circuit or optimality claim for actual edge lengths.
+General strictness on the line and the genus-one problem remain open
+here.
+
+\begin{thebibliography}{9}
+\bibitem{SC}
+Dave Goel,
+\href{https://github.com/david44hello/paper_spanning-curves-wronskian-barrier/blob/77481bc74a4d0eddc2cf6a6260af9f8c6f9ed5f2/paper/goel_spanning_curves_v1.23.tex}{\emph{Spanning Curves Break the Wronskian Barrier That Traps Universal Logarithmic Jets}},
+version 1.23, 16 December 2026, \S2.1.
+\bibitem{BO}
+Dave Goel,
+\href{https://github.com/david44hello/paper_berkovich-trees-wronskian-models/blob/b712a2f0eca20d7808981e024433778c88aa12fa/paper/goel_berkovich_obstructions_v1.31.tex}{\emph{Berkovich Trees Rule Out the Extremal Wronskian Models That Survive Every Local Test}},
+version 1.31, 16 December 2026, Theorems~3--6 and \S\S4--7.
+\end{thebibliography}
+\end{document}

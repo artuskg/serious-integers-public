@@ -1,0 +1,438 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Aflat}{\mathcal A}
+\newcommand{\near}{\operatorname{Near}}
+\newcommand{\cutset}{\mathcal C}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\firstcore}[2]{\href{https://github.com/artuskg/serious-integers-public/blob/fef4630d21cc931a119cb8f9d49a4cd195914934/bridges/2027-01-01-gln-crossing-to-char0-grid-bounds/gln-crossing-to-rational-flats/core/#1}{#2}}
+\newcommand{\secondcore}[2]{\href{https://github.com/artuskg/serious-integers-public/blob/fef4630d21cc931a119cb8f9d49a4cd195914934/bridges/2027-01-01-gln-crossing-to-char0-grid-bounds/rational-flats-to-char0-grid-bounds/core/#1}{#2}}
+\title{From planar crossing to rational modular flats\\and grid circuit bounds}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For a fixed target dimension we minimize the number of nonzero off-diagonal
+Gram entries among unit vectors in spaces carrying a rational modular
+tensor functional. This gives a second proof of OpenAI's Euclidean flat
+theorem without induction on dimension. The starting line comes from the
+GLN planar crossing obstruction. We then descend polynomial equations for
+sums of tensors of bounded flattening rank to the rationals. This lets the
+same rational flats supply OpenAI's fixed-cut and grid results in
+characteristic zero. The two implications have separate Lean proofs.
+\end{abstract}
+
+\section{The crossing obstruction and the metric}
+
+Write $[q]=\{0,\ldots,q-1\}$. On $[2^n]^4$ set
+$D_n(x)=\mathbf 1_{x_0=x_2}\mathbf 1_{x_1=x_3}$.
+A square table counts assignments of one hidden label per edge of $K_4$
+accepted by four Boolean tests. Test $i$ sees $x_i$ and its three incident
+labels. For $\delta>0$ the table is \emph{thin} if, for some
+$\theta\in[0,1]$, its natural alphabet sizes satisfy
+\[
+ q_{01},q_{23}\le 2^{(\theta+\delta)n},\qquad
+ q_{12},q_{30}\le 2^{(1-\theta+\delta)n},\qquad
+ q_{02},q_{13}\le 2^{\delta n}.
+\]
+For a finite set $S$ of such tables put
+\[
+ \near_\epsilon(S)=
+ \operatorname{span}_{\Q}
+ \{Z\text{ integral}\mid
+     \exists U\in\operatorname{span}_{\R} S,
+              \ \norm{Z-U}_\infty\le\epsilon\}.
+\]
+The GLN assertion $\mathsf C$ says that for some $\delta>0$ and some
+$C\in\R$, for arbitrarily large $n$ no set $S$ of at most $2^{\delta n}$
+thin tables satisfies $D_n\in\near_{2^{-Cn}}(S)$. Each table may use
+its own $\theta$. This is \texttt{Seed.Claim} in
+\href{https://github.com/constantterm/gln/tree/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/Foundations/PlanarCrossing}{GLN, revision \texttt{9924a353}},
+\textit{Defs}, lines 11--39. The theorem \texttt{Seed.claim} in
+\textit{Main}, lines 17--20, proves it.
+
+We use OpenAI's
+\href{https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15/lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat}{BSD tensor definitions}
+at revision \texttt{0364b3e0}. A tensor on a set of sites is a finite
+array with local indices grouped by site. A restriction applies a product
+of local matrices, summing over the old indices. A rational modular
+functional $p$ prices these arrays over $\Q$ in $\R\cup\{-\infty\}$.
+It assigns $-\infty$ exactly to zero and zero to nonzero scalars, adds
+on tensor products, cannot increase under restriction, and bounds the
+price of a binary sum on a common format by the maximum plus a constant depending
+only on the finite set of sites. All logarithms are natural.
+
+Modularity also requires $p(T)\le p(X)$ whenever $X$ supplies $T$.
+Here $T\ne0$ must imply $X\ne0$, and for every $a>1$ and $\eta>0$,
+for all sufficiently large $M$, all $0\le j\le M$ and every $\lambda\in\Q$,
+$\lambda T^{\otimes j}$ must agree modulo an integral array to within
+$\eta^M$ entrywise with a sum of at most $a^M$ rational multiples of
+restrictions of $X^{\otimes j}$ with kernel entries in $\{0,\pm1\}$.
+See \textit{TF}, lines 87--121, and \textit{LiftDefs}, lines 25--77.
+
+Call a distance table \emph{allowed} if some such $p$ induces it by
+$d_p(x,y)=p(I_2(x,y))/\log 2$, where $I_q(x,y)$ is the equality matrix on
+$[q]$ placed at $x,y$. We allow zero distance between distinct labels.
+Let $\Aflat_N$ mean that the usual distance on all of $\R^N$ is allowed.
+
+\begin{theorem}\label{thm:all}
+$\mathsf C$ implies $\Aflat_N$ for every $N\in\N$, including zero.
+The functional may depend on $N$ but works simultaneously for all pairs
+of real points in that dimension.
+\end{theorem}
+
+\section{Two ways to use four points}
+
+\begin{lemma}\label{lem:four}
+Under $\mathsf C$ there is an allowed table on $a,b,c,y$ with
+\[
+ d(a,c)+d(b,y)>
+ \max\{d(a,b)+d(c,y),\,d(a,y)+d(b,c)\}.
+\]
+\end{lemma}
+\begin{proof}
+Use the two products of binary equality wires on the right as alternatives
+for supplying the product on the left. If the strict inequality fails for
+every modular functional, each modular functional normalized to price the
+four-site binary diagonal at $\log 2$ prices the target at most as high as
+some alternative. Both alternatives are nonzero. OpenAI's
+menu completeness theorem (\textit{Lift/Complete}, lines 21--35,
+224--248) gives supply with each source power replaced by an arbitrary
+word of that length in the two alternatives.
+
+Fix $\delta,C$ as in $\mathsf C$. Choose an integer $h>\max(C,0)$,
+$m=2^{hn}$ and use rate $2^{\delta/2}$, $\eta=2^{-2h}$,
+$j=M=n$ and scalar $1/m$. Grouping bits gives
+$\norm{D_n/m-U-Z}_\infty\le m^{-2}$ with $Z$ integral.
+In each term of $U$, a word using the first alternative $r$ times gives
+side sizes $2^r,2^{n-r},2^r,2^{n-r}$ and diagonal sizes one.
+The kernel factors into local matrices with entries $0,\pm1$
+(\textit{Gate}, lines 143--173). Expand each as the difference of two
+indicators. This gives at most $16$ thin tables per term, with $\theta=r/n$.
+Thus $U$ lies in the real span of a common set $S$ of at most
+$16\cdot 2^{\delta n/2}\le 2^{\delta n}$ tables for large $n$.
+Now $Z$ is within $2/m$ of $-U$ and $D_n-mZ$ is within $1/m$ of $mU$.
+Both integral generators qualify at tolerance $2^{-Cn}$ eventually.
+Their rational span contains $D_n$, a contradiction.
+\end{proof}
+
+OpenAI's metric results (\textit{Dim/GeomImpl}, lines 22--105)
+allow pullback, nonnegative scaling and pointwise limits, and realize
+an allowed table in a complete CAT$(0)$ space with allowed metric.
+An allowed scaled Euclidean vertex cube of positive side gives the
+whole Euclidean space of that dimension by filling boxes and taking a
+limit. Thus a positive distance from Lemma~\ref{lem:four} gives
+$\Aflat_1$. This is all the general argument uses from the crossing
+theorem. A modular two-point table of distance one also suffices, as
+already furnished by OpenAI (\textit{LiftAPI}, lines 25--27).
+
+\paragraph{A direct plane argument.}
+The strict inequalities give $\Aflat_2$ without the general argument.
+In the CAT$(0)$ realization parametrize $ac$ by arclength $\sigma$
+on $[0,L]$. Strictness and the triangle inequality give $L>0$.
+Set $t=(L+d(a,b)-d(b,c))/2\in[0,L]$. The two lower bounds
+$d(a,b)-t$ and $d(c,b)-(L-t)$ for $d(\sigma(t),b)$ coincide.
+If both are strict, take $z=b$. Otherwise subtract their common value
+from $d(b,y)$ and use the two strict inequalities of Lemma~\ref{lem:four}.
+This gives the same strict bounds for $z=y$. Hence for
+$f(w)=d(\sigma(w),z)$ we have
+\[
+ f(t)>\max\{f(0)-t,f(L)-(L-t)\}.
+\]
+This forces $0<t<L$ and persists on an open interval. At a differentiability
+point $u$ there, convexity bounds $s=f'(u)$ between the endpoint secant
+slopes, so $-1<s<1$. Also $r=f(u)>0$ since $L\le f(0)+f(L)$.
+
+For fixed real offsets $i$ take $0<\varepsilon<1$ sufficiently small
+and let $\varepsilon\downarrow0$. Set $B_i=\sigma(u+\varepsilon i)$ and let
+$T_i$ lie a fraction $\varepsilon$ of the way from $B_i$ to $z$.
+Write $f_i=f(u+\varepsilon i)$ and $Q(i,j)=d(B_i,T_j)^2/\varepsilon^2$.
+Squared distance convexity in CAT$(0)$ gives
+\[
+ Q(i,j)\le(1-\varepsilon)(i-j)^2+
+ (f_i^2-f_j^2)/\varepsilon+f_j^2
+ \longrightarrow P(i,j)=(i-j)^2+2rs(i-j)+r^2.
+\]
+The midpoint inequality at $B_j$ gives
+$Q(i,j)+Q(2j-i,j)\ge 2f_j^2+2(i-j)^2$.
+The two limiting upper bounds sum to the right hand limit, so
+$Q(i,j)\to P(i,j)$. Convexity gives $d(T_i,T_j)\le\varepsilon|i-j|$.
+The quadrilateral inequality for $B_i,B_j,T_j,T_i$ gives the matching
+lower limit for $d(T_i,T_j)^2/\varepsilon^2$, namely
+$P(i,j)+P(j,i)-(i-j)^2-2r^2=(i-j)^2$.
+With $v=rs$ and $\ell=\sqrt{r^2-v^2}>0$,
+$P(i,j+v)=(i-j)^2+\ell^2$. The points
+$B_0,B_\ell,T_v,T_{v+\ell}$ therefore converge in rescaled distances
+to a square of side $\ell$. Closedness and cube filling give $\Aflat_2$.
+
+\section{Minimizing a count at fixed dimension}
+
+\begin{proof}[Proof of Theorem~\ref{thm:all} using the formal compression estimates]
+Fix $N$. Over all $k>0$ with $\Aflat_k$ and all $N$-tuples of unit
+vectors $v_i\in\R^k$, minimize the integer
+\[
+ \#\{(i,j)\mid i\ne j,\ \ip{v_i}{v_j}\ne 0\}.
+\]
+Repeating a unit vector on the line gives a candidate. A zero minimum
+makes $x\mapsto\sum_i x_i v_i$ an isometry and pullback proves $\Aflat_N$,
+including the empty tuple case.
+
+Suppose $i,j$ contribute to a positive minimum at width $k$. Replacing
+$v_i$ by a fresh unit coordinate in $\R^{k+1}$ and padding all others
+by zero would strictly lower the count. This forces the following
+rigidity at $k$. If $f,g$ embed $\R^k$ isometrically in one complete
+CAT$(0)$ space of allowed metric and $d(f(x),g(x))\le1$ for every $x$,
+then $f(0)$ lies in the image of $g$. Indeed, OpenAI's parallel layers
+identity (\textit{Dim/Arrow/Arrow}, lines 95--111) gives $z$ with
+\[
+ d(f(x),g(z+y))^2=\rho^2+\norm{x-y}^2,\qquad
+ \rho=d(f(0),g(z)).
+\]
+For $\rho>0$, the corners $\{\pm\rho/2\}^k$ in these two copies form
+an allowed $(k+1)$-cube of side $\rho$. Filling the cube realizes the
+improved tuple, which is impossible.
+
+The remaining inference uses two estimates from the
+\firstcore{Proof.lean}{formal proof of Theorem~\ref*{thm:all}}.
+Write $S_k$ for OpenAI's \texttt{RailSaving} predicate
+(\textit{Dim/Approx}, lines 265--272). It requires a fixed positive saving
+below $2k$ per slot in approximating the simultaneous antipodal wire
+identity, at arbitrarily high precision with a controlled denominator.
+The checked statements are
+\[
+  (N>0,\ \neg\Aflat_N,\ \text{rigidity at }k)\ \Longrightarrow S_k,
+  \qquad (k>0,\ \Aflat_k)\ \Longrightarrow\neg S_k.
+\]
+For the first, a positive diagonal cost on the saturated binary arrays
+would realize an $N$-cube by selecting $N$ coordinates away from a reserved
+entry (lines 1491--1512). Its exclusion supplies compression at
+any positive $k$ (2686--2702). Rigidity at $k$ gives the catalytic
+estimate (4583--4650). The two combine in \texttt{gapAtWidth}
+(4862--4888). For the second, pull the metric back to $\pm e_i$
+in $\R^k$. With $B$ bits per wire the $k$ antipodal wires together cost
+$2kB\log 2$. For large $B$ a strict saving would supply them from a
+cheaper tagged direct sum of wire alternatives,
+contradicting modularity (477--1011). Thus assuming $\neg\Aflat_N$
+gives a contradiction, since a contributing pair requires $N>0$.
+\end{proof}
+
+OpenAI's \textit{Dim/DimFinal}, lines 14--15, already proves the conclusion
+via dimension induction. Its step assumes $\Aflat_k$ and
+$\neg\Aflat_{k+1}$ (\textit{Dim/Approx}, lines 259--263).
+The minimum separates the missing target $N$ from rigidity at the
+witness width $k$. The local $k+1$ test remains. The proof substantially
+adapts OpenAI's geometry, price comparison, compression, layers and
+diagonal argument. A textual comparison against 23 modules of
+\textit{BSD.Flat.Dim} matched 2,263 of 4,607 code lines, including
+matches after renaming or coarser normalization. The 16 modules named
+in the \href{https://github.com/artuskg/serious-integers-public/tree/fef4630d21cc931a119cb8f9d49a4cd195914934/bridges/2027-01-01-gln-crossing-to-char0-grid-bounds/gln-crossing-to-rational-flats/core}{public report's attribution list}
+cover those matches.
+
+\paragraph{Relation to the variational argument.}
+A separate paper proof uses a Rademacher mean and $2N$ directions
+with perturbed costs. Its optimum follows here as a corollary. For
+$N\ge2$ take a real positive semidefinite $N\times N$ matrix $G$ with
+diagonal one for which
+the distances on the signed coordinate vectors in the seminorm of $G$
+are allowed. For independent uniform signs $\sigma_i$,
+\[
+ \mathbb E\sqrt{\sigma^{\mathsf T}G\sigma}\le\sqrt N.
+\]
+Indeed the squared quantity has mean $N$. Equality forces constancy
+by strict concavity, hence $2G_{ij}=0$ by taking the coefficient of
+$\sigma_i\sigma_j$ for $i\ne j$. The identity is admissible by
+Theorem~\ref{thm:all}, so the bound is attained uniquely. The formal
+proof above uses the discrete count and does not verify the separate
+variational proof.
+
+\section{Descent for a fixed family of cuts}
+
+Let $G=(V,E)$ be a finite loopless graph with $e=|E|>0$.
+Parallel edges are distinct. Give each edge two ends, one at each
+endpoint, and label the ends independently from $[n]$. Write
+\[
+ Y_n(x)=\prod_{a\in E}\mathbf 1_{x_{a,0}=x_{a,1}}.
+\]
+For a finite set $\cutset$ of vertex subsets and field $F$, let
+$R_F(n,t)$ consist of sums $\sum_{U\in\cutset}T_U$ of $F$-arrays on these
+labels. The matrix of $T_U$ with rows indexed by the labels at vertices
+of $U$ and columns by all remaining labels must have rank at most $t$.
+Distinct cuts retain separate summands even if their splits of the ends
+agree. A bar denotes affine Zariski closure using equations over $F$.
+
+\begin{theorem}\label{thm:cut}
+Assume $\Aflat_N$ for every $N\in\N$. Let $F$ have characteristic zero.
+For $G,\cutset$ as above and $b,k\in\N$, suppose that at least $b$ edges
+cross each cut in $\cutset$ and $k+1<\sqrt b$. Then
+\[
+ \exists n_0\ \forall n\ge n_0\ \forall t\in\N,\qquad
+ Y_n\in\overline{R_F(n,t)}\ \Longrightarrow\ n^k<t.
+\]
+\end{theorem}
+
+\begin{proof}
+Take $n\ge2$. If $J=|\cutset|=0$ or $t=0$, every sum is zero and
+the all-zero labeling separates $Y_n$ from zero. Assume $J,t>0$.
+
+\emph{Descend the equations.}
+Let $q$ vanish on $R_\Q(n,t)$, with rational coefficients. Factor each
+flattening of a given sum over $F$ through its column rank. Replace
+each scalar value in the factors by a variable, using the same variable
+for equal values. Every rational assignment preserves the rank caps.
+Substitution in $q$ therefore gives a polynomial vanishing on all rational
+assignments, hence the zero polynomial. Restoring the original values
+proves vanishing on $R_F(n,t)$. Since $Y_n$ is rational and $\Q\to F$
+is injective, closure membership descends to $\Q$. This argument
+requires no rational preimage of a border point.
+
+\emph{Pass a price bound through closure.}
+Take $p$ from $\Aflat_e$ and place the two ends of edge $a$ at $e_a,-e_a$
+in an orthonormal basis. Write $Z$ for these sites and
+$W=p(\Delta_2(Z))/\log 2$ for the width, where $\Delta_2$ tests equality
+of all binary labels. On a common format supported on $Z$, a sum of
+$M\ge1$ arrays costs at most the largest price plus $W\log M$
+(OpenAI, \textit{Ordinary}, lines 70--73). A wire of size $q>0$
+costs $d\log q$ at distance $d$ (\textit{Diagonal}, lines 242--244).
+Thus $p(Y_n)=2e\log n$.
+
+If $Y_n$ belongs to the rational closure, $Y_n^{\otimes m}$ lies in the
+rational span of $T^{\otimes m}$ with $T\in R_\Q(n,t)$, since every
+linear equation on powers pulls back to a polynomial equation. For
+$D=n^{2e}$ coordinates the powers depend on a word of length $m$
+only through its multiplicities. A basis chosen among these powers has
+at most $\binom{D+m-1}{m}\le(m+1)^{D-1}$ members, since the last
+multiplicity is determined. Scalar multiples cost no more, and powers
+keep the same sites. If $p(T)\le B$ for all such sums then
+\[
+ m p(Y_n)\le m B+W(D-1)\log(m+1).
+\]
+Letting $m\to\infty$ at fixed $n,t$ gives $p(Y_n)\le B$.
+
+\emph{Price one cut.}
+The sum $u$ of the unit vectors on the inside has squared norm equal
+to the number of crossing edges, by cancellation. Put $z=cu/\norm u$
+for $c\ge0$. Place the two sides at $z,-z$. The rank factorization
+makes the summand a local image of a size-$t$ wire, costing at most
+$2c\log t$. Moving each label from its temporary site $y$ to its final
+unit vector $x$ costs at most $\norm{x-y}\log n$
+(\textit{Geometry}, lines 93--111). Since
+$\norm{x-y}\le 1+\norm y^2/2-\ip{x}{y}$ and the outside vectors sum
+to $-u$, the distances total at most $2e+ec^2-2c\sqrt b$.
+Summing over the cuts and applying the closure bound gives
+\[
+ 2c(\sqrt b\log n-\log t)\le e c^2\log n+W\log J .
+\]
+Choose $c=(\sqrt b\log n-\log t)_+/(e\log n)$. Then
+\[
+ \log t\ge\sqrt b\log n-\sqrt{eW\log J\log n}.
+\]
+Once $\log n>eW\log J$ the loss is less than $\log n$, uniformly
+in $t$. The slope hypothesis proves the claim.
+\end{proof}
+
+\section{The grid application}
+
+For the $h\times h$ square grid with vertex and edge sets $V_h,E_h$,
+let $\partial v$ denote the incident edges at $v$. Use the polynomial
+\[
+ P_{h,n}=\sum_{\lambda:E_h\to[n]}
+       \prod_{v\in V_h}X_{v,\lambda|_{\partial v}} .
+\]
+For $K$ a field, a degree-component border bound $s$ means that over
+$\overline K$ the degree-$h^2$ coefficient vector is in the Zariski
+closure of those vectors from circuits of size at most $s$. Circuits
+may use arbitrary constants and count binary additions, subtractions
+and multiplications. Other degrees are ignored.
+
+\begin{corollary}\label{cor:grid}
+Assume $\Aflat_N$ for all $N$. Over every characteristic-zero field $K$,
+for each $k\in\N$ there are $h,n_0$ such that for every $n\ge n_0$,
+$P_{h,n}$ fails the degree-component border bound $n^k$.
+Moreover $(P_{n,n})_n$ belongs to $\mathrm{VNP}(K)$, lies outside
+$\mathrm{VP}(K)$ and has no polynomially bounded degree-component
+border circuit size.
+\end{corollary}
+\begin{proof}
+Follow OpenAI's \textit{FixedGridCircuit}, lines 16--62. Set
+$b=(k+3)^2$, $h=3b$, $d=h^2$. Each cut with
+$d<3|U|\le2d$ crosses at least $h/3=b$ edges
+(\textit{GridBalancedCuts}, lines 65--67). For $d\ge2$ OpenAI's
+\textit{CircuitSlotBorder}, lines 48--71, sends the border bound
+$n^k$ to membership of $Y_n$ in the closure over $\overline K$ for
+these cuts at cap $(3n^k+1)(d+1)$. For $n\ge4(d+1)$ this is at most
+$n^{k+1}$, contradicting Theorem~\ref{thm:cut} for large $n$ at
+exponent $k+1$ since $k+2<\sqrt b$. Apply the fixed result also to the
+prime subfield of $K$. This is the hypothesis of OpenAI's unchanged
+\textit{GridCircuitTransfer}, lines 41--51, giving all three assertions
+about the growing grid.
+\end{proof}
+
+\section{Comparison and verification}
+
+Baiying Liu (\href{https://hexagonmath.org/pdf/2612.13317v1}{Hexagon 2612.13317v1},
+Theorems I.2 and J.5) treats strict quartets and finite planar placements
+of positive diameter. Tokuhiro Eto
+(\href{https://arxiv.org/abs/2612.39031v1}{arXiv 2612.39031v1},
+Corollary 4.5 and Proposition 4.10) compares modularity and the preorder
+generated by square pairs. The direct plane argument here connects the
+GLN near-span formulation to one functional on the entire plane.
+The minimum at fixed target dimension gives a different route to the known
+all-dimensional theorem.
+
+OpenAI's \textit{FixedCutFamilyForcing}, lines 25--31, uses a homogeneous
+flat over the coefficient field. Our change is to use rational modular
+flats via descent. The column expansion and scalar substitution adapt
+\textit{ForceCutRank}, lines 24--33, and \textit{ModelBaseChange},
+lines 33--64. Compare also \textit{PowerSpan}, lines 45--59, and
+Zetong Zhu, Jiankang Ren and Qianli Liu
+(\href{https://arxiv.org/abs/2612.31998v1}{arXiv 2612.31998v1},
+Lemmas 2.1 and 7.1) on two-site cost and sums across cuts.
+
+OpenAI's \href{https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/docs/379.md}{hierarchy results},
+lines 21--29, already cover the grid over every field at the proof
+revision \texttt{0364b3e0}, as at the later \texttt{a2bbc6fd}.
+Anthropic (\href{https://hexagonmath.org/pdf/2611.00954v1}{Hexagon 2611.00954v1},
+Theorem 1.1 and Corollary 1.2) gives the separation over every field
+using Hamiltonian cycle, and a permanent lower bound outside
+characteristic two. Our descent gives no positive-characteristic
+extension or improved circuit lower bound.
+
+\paragraph{Formal proofs.}
+The \href{https://github.com/artuskg/serious-integers-public/tree/fef4630d21cc931a119cb8f9d49a4cd195914934/bridges/2027-01-01-gln-crossing-to-char0-grid-bounds}{Serious Integers release \texttt{fef4630d}}
+uses Lean 4.34.1 and Mathlib \texttt{d13f23b7} with the GLN and
+OpenAI revisions above. Both implications are named \texttt{frozenCore}
+in separate modules.
+\begin{itemize}
+\item Theorem~\ref{thm:all} has
+\firstcore{Frozen.lean}{statement and application}, lines 26--33,
+\firstcore{Proof.lean}{proof}, lines 4862--5039 with Lemma~\ref{lem:four}
+at 3--373, and a \firstcore{REPLAY.log}{replay transcript}, lines 4--17.
+The \firstcore{FINAL_CLOSURE.log}{dependency check}, lines 77--110,
+records the application to \texttt{Seed.claim} and the absence of
+the dimension step from the dependencies.
+\item Theorem~\ref{thm:cut} and Corollary~\ref{cor:grid} have
+\secondcore{Frozen.lean}{statements and grid reduction}, lines 17--182,
+\secondcore{Proof.lean}{proof}, lines 4--445,
+\secondcore{REPLAY.log}{replay transcript}, lines 4--17, and
+\secondcore{GRID_CHECK.txt}{grid application checks}, lines 1--6.
+The closed statements quantify over fields in \texttt{Type}.
+The conditional field lemmas allow arbitrary universes.
+\end{itemize}
+Both transcripts record successful fresh kernel replay and rejection
+of a placeholder control. The reported axioms are \texttt{propext},
+\texttt{Classical.choice} and \texttt{Quot.sound}. The output of the
+first application is precisely the rational-flat premise retained
+by the second. They compose mathematically. There was no joint replay.
+\end{document}

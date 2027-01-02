@@ -1,0 +1,158 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{22,63,89}
+\usepackage[colorlinks=true,allcolors=ink,
+  pdftitle={Contributions},pdfauthor={Serious Integers}]{hyperref}
+\emergencystretch=2em
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.70em plus .12em minus .08em}
+\clubpenalty=10000
+\widowpenalty=10000
+\raggedbottom
+
+\title{Contributions}
+\author{Serious Integers}
+\date{1 January 2027}
+
+\begin{document}
+\maketitle
+These notes describe constructions, estimates and counterexamples from two research programmes. Goal A asks what additional mathematics can be proved in the settings of the source papers. Goal B asks how to turn an input used by one proof into the precise witness required by another. The linked notes give full arguments or point to checked formal proofs.
+
+Each note states its hypotheses. References to Lean 4.34.1 identify the statement, proof and scope of a recorded replay. A check of one lemma does not certify the rest of the article. The collection claims no independent solution of any of the 41 starting problems.
+
+\section*{Goal A · Constructions and bounds}
+
+\subsection*{Tensor prices and compression}
+
+\textbf{\href{notes/goal-a/cyclic-deformation.tex}{Cyclic deformation on the plane}} gives the tensor of total degree $m-1$ on a nonempty finite planar set $S$ the price $w(S)\ln m$ for every $m\ge1$ and every compatible complex or rational price. Here $w$ is the hull semiperimeter. One change of basis joins all slices at once, and the argument descends to rational prices.
+
+\textbf{\href{notes/goal-a/two-letter-grid.tex}{The two-letter square}} gives log price $2\sqrt{2}$ in bits when the diagonal pair has a nonintegral coefficient and the opposite sides have coefficient one. At positive integers it bounds the possible loss. Equality there remains open.
+
+\textbf{\href{notes/goal-a/crossed-wires.tex}{Crossed wires at four fixed sites}} realizes two wires of size $2^m$ in $m+k>0$ copies for $m<2^k$ in characteristic zero. The Lean result gives supremum one. Moving rational fibres give separate rectangular examples on paper.
+
+\textbf{\href{notes/goal-a/gram-compression.tex}{Gram matrices and oblique grids}} control an improvement of one pair through singular limits. Pairing the two ends of a grid line avoids a loss from the least eigenvalue.
+
+\textbf{\href{notes/goal-a/swap-and-chords.tex}{Charged swaps and chord menus}} give a positive lower bound for the normalized rank of a swap error. For sign placements of the $N$-cube on a line, a budget of $n2^{N-1}B N^{1/4}$ requires at least $\tfrac12\exp(\sqrt N/(6B^2))$ alternatives to match $n$ wires per antipodal pair.
+
+
+Yilin Liu's \href{https://hexagonmath.org/pdf/2611.00994v2}{Lemma 3.1, equation (4)} gives the binary joining argument. Justin Bronder's \href{https://hexagonmath.org/pdf/2612.03652v1}{Theorem 2.3} treats all sizes on three sites of positive width under simultaneous adelic comparison and a Gaussian subgroup cut formula. The first note gives a characteristic-zero construction for the given compatible price without that residue comparison. The equilateral single-excitation value is a known consequence.
+
+\subsection*{Flags and group actions}
+
+\textbf{\href{notes/goal-a/countable-table.tex}{One countable table of flags}} works before the choice of index and positive scale sequence under the GLN arithmetic and flag laws. The spectral and depth caps must both diverge, but may do so arbitrarily slowly. For $0\le b_n=o(n)$ the height is at most $s e^{-b_n}$. With renormalization one may prescribe removal of uniformly $o(x_n/\log x_n)$ construction primes in the specified windows before choosing the table. All test primes remain.
+
+\textbf{\href{notes/goal-a/solvable-actions.tex}{Reconstruction of finite solvable actions}} finds the least degree of a nonisomorphic pair agreeing up to simultaneous relabelling on every $k$-tuple. For $k\ge1$ the threshold is $2\prod_{i=1}^k(1+2^i)$. Replace 2 inside the product by 3 if some subgroup minimal with unequal marks has no elementary abelian quotient of order $2^{k+1}$. At $k=2$ the thresholds are 30 and 80.
+
+
+\subsection*{Field discriminants}
+
+\textbf{\href{notes/goal-a/three-disks.tex}{Three disks and critical fields}} combine an archimedean energy estimate with a triangular integral lattice at finite primes. Only the energy lemma carries a Lean check.
+
+\textbf{\href{notes/goal-a/coefficient-intervals.tex}{Short intervals of coefficients}} give coefficient $3/2$ for specified families under explicit number-field $abc$ inputs. The proof compares derivative resultants and charges simple contacts at possibly singular fibres to the different.
+
+\textbf{\href{notes/goal-a/cluster-proximity.tex}{Simultaneous proximity}} averages over conjugate targets even when their fields intersect. The application to balanced families uses the stated Witt approximation results.
+
+\textbf{\href{notes/goal-a/ramified-primes.tex}{Ramified primes in coefficient boxes}} give a density estimate for a local witness that detects field ramification for primitive irreducible polynomials.
+
+\textbf{\href{notes/goal-a/horizontal-rank.tex}{Horizontal Wronskians}} eliminate moving top coefficients under a strict subspace condition in large characteristic. The note also treats tame substitutions in arbitrary depth.
+
+
+These families do not give a uniform field-discriminant coefficient below two.
+
+\subsection*{Five sections}
+
+\textbf{\href{notes/goal-a/residue-minors.tex}{Residues and successive minors}} use first coefficients and Frobenius ranks to test split disks. The Lean lemma concerns expansion data. Passage from a curve to those data is a separate step.
+
+\textbf{\href{notes/goal-a/terminal-edges.tex}{Terminal edges}} exclude a mixed twelve-mark family in degree 60. In a second family each terminal edge at 5 has length at most $1/4$ under the equality hypothesis.
+
+\textbf{\href{notes/goal-a/five-section-relations.tex}{Multiplicative relations}} exclude two-against-two relations and three-against-two relations with a largest absolute coefficient on the triple at equality in characteristic zero. A separate inequality combines four determinant bounds.
+
+\textbf{\href{notes/goal-a/four-active-columns.tex}{Four active columns}} force a degree pattern and prevent all five order columns from being coplanar under the stated hypotheses. For a specified six-point array of degree 24, no placement permits a linear relation with all five coefficients nonzero in characteristic zero or characteristic greater than 24.
+
+
+These results leave the general strictness question for five sections unresolved.
+
+\newpage
+\subsection*{Witt polynomials and arithmetic height}
+
+\textbf{\href{notes/goal-a/witt-iterates.tex}{Iterated translations}} reduce a low-cost derivative problem to a finite recursion. At depth five only the first residual system needs testing.
+
+\textbf{\href{notes/goal-a/moving-lifts.tex}{Moving lifts}} use pencils to exclude entire lines of lifts at 11, 13 and 19. For primes $p\ge19$ a determinant bounds the weight deficit for five bases.
+
+\textbf{\href{notes/goal-a/additive-pencils.tex}{Additive pencils and shifts}} relate leading-coefficient divisibility, a change of carry coordinates and independence of a simplex of shifts.
+
+\textbf{\href{notes/goal-a/signed-cuts.tex}{Repeated signed cuts}} give a sharp uniform lower bound for the fraction of level-weighted mass retained in one test on a finite-dimensional translation-invariant space. The factors multiply over successive tests.
+
+\textbf{\href{notes/goal-a/signed-profiles.tex}{Signed profiles}} bound a ratio of degree to excess logarithmically in depth with ten tests, even for an admissible prime below the depth. Nine valuations exhibit failure of a specified no-pole condition.
+
+\textbf{\href{notes/goal-a/binary-carry.tex}{The binary carry}} recovers directions missed by odd reciprocal powers. A separate triangularity calculation tracks leading pivots in the principal-unit quotient.
+
+\textbf{\href{notes/goal-a/carry-curve.tex}{Interpolation on a carry curve}} realizes two-digit jets on one Artin--Schreier curve for odd primes at fixed second shift index and gives a sharp weighted-degree bound for the full set.
+
+\textbf{\href{notes/goal-a/carry-lifts.tex}{Lifting digit records}} separates a degree-eleven test at 7 from its failure at primes at least 11. The exclusion concerns a specific class of witnesses.
+
+\textbf{\href{notes/goal-a/digit-budgets.tex}{Three directions and digit codes}} bound achievable orders and the cost of retaining several codes on disjoint rows.
+
+\textbf{\href{notes/goal-a/trinomial-family.tex}{A trinomial family}} keeps every finite order fixed while controlling all relations within a degree and height budget. The last transverse direction remains conditional.
+
+\textbf{\href{notes/goal-a/taylor-boxes.tex}{Taylor kernels and rational interpolation}} couple integer boxes to independent jet-preserving steps. A second construction matches rational constants at either of two centres with at most 65,551 variables in the stated range.
+
+
+These estimates concern the specified auxiliary constructions. They give no reduction in the height of the exponential tower in the rational $abc$ bound.
+
+\clearpage
+\section*{Goal B · Transfers between proofs}
+
+Here GLN denotes the \href{https://github.com/constantterm/gln/tree/9924a353b78b2920c20fdf585ae0e302d6206451}{Gaussian model development} and ALP the Lean proofs of Levent Alpöge and an anonymous collaborator, with assistance from Anthropic software, in the readable edition by Andrew V.~Sutherland, revision \texttt{d4095ece}. The notes distinguish the \href{https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15}{OpenAI sources used for the bridges} from the \href{https://github.com/openai/math/tree/a2bbc6fd79ca59f967fa6599169d1e688ca75185}{later comparison revision}.
+
+\subsection*{Lean constructions}
+
+\textbf{\href{notes/goal-b/crossing-and-cycles.tex}{Crossing and signed dyadic cycles}} convert witnesses between the GLN near-span and ALP project 12. At the prescribed precision and multiplier, $J$ tables cost at most $16J$ thin squares. In reverse, with $u=2^{\eta n}$ controlling thinness and dictionary size, $H$ digits cost at most $36Hu^7$ tables with explicit error. Two related routes start from OpenAI's modular flat on the Euclidean plane over rational scalars.
+
+\textbf{\href{notes/goal-b/flats-and-grids.tex}{Rational flats and grids}} give a second proof of the all-dimensional flat implication without dimension induction, adapting substantial parts of OpenAI's proof. Descent of polynomial equations lets rational flats supply characteristic-zero grid bounds.
+
+\textbf{\href{notes/goal-b/marked-packets.tex}{Marked packets}} turn GLN covers into the inputs to two ALP project 14 deductions using induced Artin products, local corrections and holomorphic gluing. The application uses GLN's rational zeta result.
+
+\textbf{\href{notes/goal-b/calendar-sign.tex}{The calendar sign}} supplies the positivity condition for the ALP explicit formula from OpenAI's calendar inequality. The application keeps seven hypotheses, including a zero-free continuation condition for every number field.
+
+\textbf{\href{notes/goal-b/exceptional-bases.tex}{Exceptional bases}} transfer GLN jet elimination to OpenAI's estimate. For a nonzero length-$s$ Witt polynomial of weighted degree at most $A\theta$, at most $(sA+2)^{s+1}$ first coordinates admit order at least $\theta$ when $p>(sA+2)^s$ and $A,\theta$ are positive integers. The separate downstream check assumes OpenAI's original bound.
+
+
+The \href{https://github.com/artuskg/serious-integers-public/tree/5c1c3d48a56331732443b0eb27ca0538336f3c77/bridges/2026-12-31-four-lean-bridges}{four crossing proofs} and \href{https://github.com/artuskg/serious-integers-public/tree/fef4630d21cc931a119cb8f9d49a4cd195914934/bridges/2027-01-01-gln-crossing-to-char0-grid-bounds}{two flat and grid proofs} have separate replay records. There is no joint replay.
+
+\subsection*{Arithmetic and analytic transfers}
+
+\textbf{\href{notes/goal-b/prime-power-grid.tex}{Prime-power grids}} obtain a uniform signed rectangle estimate from completed finite-group data with critical-line zeros. One bin then suffices at maximal mass.
+
+\textbf{\href{notes/goal-b/trace-escape.tex}{Escape from trace lists}} uses a translated orbit and a prime-window estimate to force a positive weight of Frobenius traces outside short lists for infinite image under the stated hypotheses.
+
+\textbf{\href{notes/goal-b/finite-centre.tex}{Finite index of the centre}} characterizes when an existing universal solution in the GLN flag model has a scale-independent replacement. The note treats rational reconstruction and the extra hypotheses for the height exponent.
+
+\textbf{\href{notes/goal-b/depth-transfer.tex}{Changing depth}} recovers one common point with a change of exponent. On free actions each trial point can vary with the prime power but must also pass the same fixed prime test. A separate construction uses a polynomial range of primes.
+
+\textbf{\href{notes/goal-b/finite-tests.tex}{Finite tests}} reduce the fibre condition to a free action and signed blocks. Dilation gives a rational test at one scale.
+
+\textbf{\href{notes/goal-b/action-transport.tex}{Transport along group actions}} links the solvable reconstruction threshold to both fibre estimates. Locally equivalent products of fields show the limit of global relabelling. A separate trace argument transports seven flag conditions.
+
+\textbf{\href{notes/goal-b/residue-sections.tex}{Residue sections}} count sections by applying Adams operations before taking inertia invariants. Ordinary tensor-power Euler polynomials can agree when the section counts are four and zero.
+
+\textbf{\href{notes/goal-b/arithmetic-transfers.tex}{Two arithmetic translations}} put ALP results into OpenAI's conventions for maximizing triples and for Artin functions with finitely many Euler factors omitted.
+
+
+\subsection*{Finite models and comparison tests}
+
+\textbf{\href{notes/goal-b/closing-corner.tex}{The closing corner}} gives the exact box value $b(a-m)$ for $m,b\ge0$ and $a\ge m+b$ on GLN smooth curves. Two area models test which assumptions are needed.
+
+\textbf{\href{notes/goal-b/cycle-covers.tex}{Cycle covers on powers of curves}} give the Euler characteristic of divisors made of fibres and diagonals. A triangle distinguishes the formula from a determinant for genus greater than one.
+
+\textbf{\href{notes/goal-b/swap-rank.tex}{Swap rank}} proves the sharp rank bound $\binom{m}{2}$ over every field, including characteristic two, after one crossed product is subtracted from the identity. The note separates the Lean result from the general integral expansion.
+
+
+\subsection*{What was already known}
+
+\href{https://doi.org/10.67347/pith.preprint.2026.000119}{Washburn, p. 6} reports a Lean equivalence and exchanges in both directions between OpenAI's transcendence obstruction and the ALP dyadic bound. \href{https://github.com/chrisjlui27/absolute-shtuka-extract/blob/657bcf1d387aab9580670f062e50d97b347afd7f/existence-equivalence/ExistenceEquivalence.lean}{chrisjlui27} proves the dyadic, non-tree and flat conditions equivalent for two threshold classes. \href{https://hexagonmath.org/pdf/2612.04265v4}{Eto} compares the arithmetic preorders. \href{https://hexagonmath.org/pdf/2612.13317v1}{Baiying Liu} gives finite placement and grid comparisons under a strict quartet assumption, and \href{https://hexagonmath.org/pdf/2612.02665v2}{Liu’s Artin analysis} uses a common phase. The precise witness transformations and retained hypotheses are the subject of these notes.
+
+\href{https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/379.md}{OpenAI's grid results} and \href{https://hexagonmath.org/pdf/2611.00954v1}{Anthropic's separation theorem} already give or announce broader conclusions. We claim neither a first equivalence nor a new separation.
+\end{document}

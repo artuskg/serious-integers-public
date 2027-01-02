@@ -1,0 +1,589 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\av}[1]{\langle #1\rangle}
+\newcommand{\lp}{\log^{+}}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\disc}{\operatorname{disc}}
+\newcommand{\ord}{\mathcal R}
+\newcommand{\src}[2]{\href{https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/#1.lean}{#2}}
+\title{Simultaneous proximity and field discriminants\\for two balanced polynomial families}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+At a root of a coefficient polynomial the largest parameter term disappears.
+Averaging over tuples of such roots converts this cancellation into simultaneous
+archimedean proximity, even when the fields intersect. The selected targets
+contribute at least half the height per target on average, up to an explicit
+error. In the length-two Witt construction the cost per target is a third
+of the height. Using the Witt vanishing and approximation results of
+Alp\"oge and collaborators in Sernau's formulation, we obtain explicit
+field-discriminant bounds with controlled dependence on the degree.
+\end{abstract}
+
+\section{The two families}
+
+Let \(d=2n\ge10\), \(t>d\), \(t\le v\le2t\) and \(1\le z_j\le60d^2\)
+be integers. For \(e\in\{0,1\}\) set
+\[
+\begin{aligned}
+ J(X)&=1+\sum_{j=1}^{d-8} z_j X^j,\\
+ Q_0(X)&=X(X-1)(X^{d-3}+1),\qquad
+ Q_1(X)=(X-1)(X^{d-2}-1),\\
+ f_e(X)&=X^d-X^n+1+tQ_e(X)+tvX^2(X-1)J(X).
+\end{aligned}
+\]
+Assume \(f_e\) is irreducible over \(\Q\). Write \(x\) for a root,
+\(K=\Q(x)\), \(H=\log t\), \(\ell=1+\log d\), and \(q\) for the
+number of distinct complex roots of \(J\). Throughout, logs are natural.
+For an integer \(m\) with \(1+6e\le m\le q\) put
+\[
+\begin{gathered}
+ L=m+6,\qquad b=L-6e,\qquad a=2^{16}L,\qquad Y=(2^{20}L)^4,\\
+ T=T_m(d)=Y^{\,2^{35}\cdot 50a}(256L\ell)^{2^{22}} .
+\end{gathered}
+\]
+\begin{theorem}\label{th:main}
+On the arithmetic and Witt inputs stated below,
+\begin{equation}\label{eq:target}
+ 2\log t\ \le\ \frac{13}{b}\log|\disc K|+d(T_m(d)+2).
+\end{equation}
+For \(e=0\) one may choose \(m\) so that \(13/b\) tends to zero
+as \(d\) grows throughout this family and the additive term is at most
+\(3d\ell^{2^{70}}\), even when \(J\) has multiple roots.
+\end{theorem}
+
+The first family always permits \(13/7\). If \(q\ge46\), taking \(m=46\)
+gives \(1/4\) and \(13/46\), respectively. Degree \(54\) alone does
+not guarantee \(q\ge46\). For instance, \(J=(1+X+\cdots+X^{23})^2\)
+has just \(23\) distinct roots there. The second family requires at least seven
+distinct roots here. Neither bound requires squarefreeness of the
+polynomial discriminant. When \(d=2\cdot3^s\), \(s\ge2\), and \(t\)
+is even, both polynomials reduce modulo \(2\) to \(\Phi_{3^{s+1}}\).
+This is irreducible since the order of \(2\) modulo \(3^{s+1}\) is
+\(2\cdot3^s\). Indeed \(4-1\) has 3-adic order one and cubing a number
+congruent to one modulo \(3\) raises the order of its difference from
+one by one, by binomial expansion.
+
+\section{The arithmetic inputs}
+
+For a number field \(F\) let \(\delta_F=\log|\disc F|/[F:\Q]\),
+\(\ell_F=1+\log[F:\Q]\). Write \(\av{\cdot}\) for the sum over places
+\(w\) with weights \([F_w:\Q_p]/[F:\Q]\) for \(w\mid p\) (including
+\(p=\infty\)), using absolute values
+extending the usual ones. Subscripts restrict that sum.
+Write \(h(z)=\av{\lp |z|_w}\) for the absolute height, where
+\(\lp u=\log\max(1,u)\). The house is the largest archimedean modulus.
+
+We use the following results from
+\href{https://github.com/lsernau/abc-lean/tree/6b1a33c1a32933e35fb9584b09ac00f74f4eea16}{Luke Sernau's
+simplification of the work of Levent Alp\"oge and collaborators}
+(revision \texttt{6b1a33c1}; both with assistance from Anthropic
+software). The order \(\ord_F\subset\OO_F\) consists
+of values of integer polynomials at integral points where all first
+derivatives vanish. Such a presentation survives extension of fields.
+Its modulus \(I_F\) has exponent zero at unramified primes and one
+plus the different exponent at ramified primes. Let \(\sigma_w\)
+be minus the log modulus of a uniformizer, \(d_w\) this step times
+the modulus exponent, and at infinity put \(\sigma_w=1,\ d_w=0\).
+Then
+\[
+ \mu_F=\av{d_w}\le4\delta_F,\qquad
+ \av{(d_w-\sigma_w)^+}\le\delta_F,\qquad
+ \phi_F=8\ell_F+\delta_F+\mu_F .
+\]
+There is \(0\ne B\in\OO_F\) of house at most \(\exp\phi_F\) with
+\(B\OO_F\subset\ord_F\). Given \(y\in\OO_F\) one can find a single
+\(z\in\ord_F\) of house at most \(\exp\phi_F\) matching \(y\) modulo
+every prime dividing \(I_F\). See
+\src{New/WittVanishing/Atlas/OrderWithModulus}{\emph{OrderWithModulus}, lines 165--184, 235--256}
+and \src{New/Vojta/Abc/OrderApproximation}{\emph{OrderApproximation}, lines 36--84}.
+
+We also use \src{Lib/NumberField/Approximation/Scale}{\emph{Scale}, lines 61--71}.
+For \(0\le q_w\le b_w\), with \(b_w\) finitely supported and at finite
+places an integral multiple of \(\sigma_w\), some \(u\in F^\times\) satisfies
+\[
+ h(u)\le6\av{b_w}+10(8\ell_F+\delta_F),\qquad
+ q_w<-\log |u|_w\le q_w+\sigma_w\quad(q_w>0).
+\]
+
+\section{Selecting simultaneous targets}
+
+Take \(y=1/x\) if \(e=0\), \(y=x\) otherwise, and write
+\(h=h(y)=h(x)\) by the product formula.
+In both cases \(y\) is integral, with monic minimal polynomial \(g\)
+equal respectively to \(X^df_0(1/X)\) or \(f_1(X)\). The available
+targets are the distinct roots of \(C(X)=X^{d-8}J(1/X)\) for \(e=0\)
+and of \(J\) for \(e=1\). None equals \(0,1,y\), by positivity and degree.
+In addition to \(m\) selected targets use the marks \(c_0=0,c_1=1\).
+Give these two weight \(e_j=2\) and the other targets weight \(e_j=1\).
+For \(c_j=A_j/B_j\) with \(B_0=B_1=1\) put
+\[
+ P_w=\max_j e_j\lp\bigl(|B_jy-A_j|_w^{-1}\bigr),\qquad
+ \PP=\av{P_w}_\infty,\qquad U=4-e+m/2 .
+\]
+\begin{lemma}\label{lem:tuple}
+One can select \(m\) distinct targets so that, for
+\(F=K(c_2,\ldots,c_{m+1})\), there are presentations with
+\(A_j,B_j\in\ord_F\) of house at most \(\exp(128\ell)\) and
+\begin{equation}\label{eq:tuple}
+ [F:\Q]\le d^{m+1},\qquad \delta_F\le\delta_K+21m\ell,\qquad
+ \PP\ge Uh-200L^2\ell .
+\end{equation}
+\end{lemma}
+\begin{proof}
+The coefficient of \(X^2\) in \(f_e\) is \(t-tv\) or \(-tv\).
+Its modulus is at least \(t^2/2\). By expanding the product of linear
+factors, every coefficient is at most \(2^d\exp(dh)\) in modulus. Thus
+\begin{equation}\label{eq:height}
+ 2H\le dh+(d+1)\log 2 .
+\end{equation}
+For any fixed complex target \(c\), \(\lp |c|\le10\ell\), since both
+polynomials \(C,J\) have coefficient one-norm at most \(\exp(10\ell)\),
+which bounds their Mahler measures by the circle mean formula.
+The entire \(tv\) term of \(g(c)\) vanishes and the \(t\) term has
+four monomials. Thus \(0<|g(c)|\le7t\max(1,|c|)^d\).
+Writing \(y_i\) for the conjugates of \(y\), we get
+\[
+\begin{aligned}
+ \frac1d\sum_i\lp\bigl(|y_i-c|^{-1}\bigr)
+ &=\frac1d\sum_i\lp|y_i-c|-\frac{\log|g(c)|}{d}\\
+ &\ge h-\log 2-20\ell-\frac{H+\log7}{d}
+ \ \ge\ h/2-23\ell .
+\end{aligned}
+\]
+Indeed \(\max(1,|y_i|)\le2\max(1,|y_i-c|)\max(1,|c|)\).
+
+An embedding of a compositum can couple the two conjugates.
+To avoid assuming independence, take a splitting field of \(gCJ\).
+Average the sum of the \(m\) unweighted proximities over all ordered
+distinct tuples and all embeddings of that field. At each embedding
+the tuple list is permuted, so each complex target occurs on average
+\(m/q\) times. Now each \(y_i\) occurs equally often. The last display
+bounds the double average below by \(m(h/2-23\ell)\).
+Fix a tuple whose sum of proximities, averaged over embeddings,
+attains at least this bound. Restriction to its field \(F\) preserves
+the mean. This controls the sum over the tuple and gives no separate
+lower bound for each of its members.
+
+Each target field \(E=\Q(c)=\Q(1/c)\) has an integral generator
+among \(c,1/c\) whose minimal polynomial divides the monic \(C\).
+Its log Mahler measure is at most \(10\ell\) by multiplicativity.
+For degree \(a'\le d\), the Vandermonde row of a conjugate \(c'\)
+of this generator has norm at most
+\(\sqrt{a'}\max(1,|c'|)^{a'-1}\).
+Hadamard's inequality and the power basis discriminant give
+\(\delta_E\le\log a'+20\ell\le21\ell\).
+
+For clarity, log root discriminants are subadditive under compositum
+even with intersections. Locally over \(\Q_p\) the integers are
+generated by \(\alpha=\omega+\pi\), with \(\pi\) a uniformizer and
+\(\omega\) the Teichm\"uller lift of a residue field generator.
+Indeed powers of \(\alpha\) with exponents successive powers of the
+residue cardinality converge to \(\omega\). The closed order
+\(\mathbb Z_p[\alpha]\) then contains \(\pi\) and representatives of
+all residues, hence all integers by expansion. After local base change
+the new minimal polynomial divides the old one integrally, so its
+derivative at \(\alpha\) divides the old derivative. The relative
+different divides the new derivative by trace duality, since the
+trace dual of the integers lies in the dual of the power order,
+the latter obtained by dividing that order by the derivative.
+Before base change equality holds by monogeneity. Thus the relative
+different divides the extended old different. The tower formula
+and normalized log norms give subadditivity. Adjoining the \(m\)
+targets successively proves both field bounds.
+
+Clear denominators in \(E\) itself. For \(e=0\) start with \((c,1)\).
+For \(e=1\) use \((z_{d-8}c,z_{d-8})\), integral by rescaling \(J\)
+to a monic equation for \(z_{d-8}c\). Both entries have house at most
+\(\exp(10\ell)\) by the Mahler measure bound including the leading
+coefficient. Multiply the pair by the factor supplied above for \(E\).
+Its house is at most \(\exp(8\ell+5\delta_E)\le\exp(113\ell)\).
+This gives entries in \(\ord_E\subset\ord_F\) with log house at most
+\(123\ell\), independent of \(\delta_K\).
+
+Finally let \(p_j=e_j\lp(|y-c_j|_w^{-1})\) at infinity.
+Here \(1-y\) is a unit and \(|N_{K/\Q}y|=(1+t)^e\). Thus the two
+marks contribute
+\[
+ 2h-2e\,d^{-1}\log(1+t)+2h(1-y)\ \ge\ (4-e)h-5
+\]
+by \eqref{eq:height} and \(h(1-y)\ge h-\log2\).
+For each pair the triangle inequality gives
+\(\min(p_i,p_j)\le2\lp(2/|c_i-c_j|_w)\).
+Its mean is at most \(2(\log2+h(c_i-c_j))\le44\ell\)
+by the product formula and \(h(c_j)\le10\ell\).
+The sum exceeds its maximum by at most the sum of pairwise minima.
+Scaling costs at most a further \(123m\ell\). The total loss is at most
+\(5+23m\ell+44\binom{m+2}{2}\ell+123m\ell\le200L^2\ell\).
+\end{proof}
+
+\section{A weighted upper bound}
+
+Put \(W=3+m/3\), \(r=3072\), \(R=rL\), \(M=2^{18}\),
+\(\eta=2/r+1/M\), \(\Lambda=128\ell\), and \(k=Y^2\).
+We prove for the data of Lemma~\ref{lem:tuple} that
+\(h\ge T\) and \(\delta_F\le Lh/10\) imply
+\begin{equation}\label{eq:upper}
+ (1-\eta)\PP <
+ (W+2/r)h+(2+1/256)\delta_F+(W+2)r+2+256Lh/M .
+\end{equation}
+
+\subsection*{The vanishing test}
+
+We state the part of the Witt vanishing theorem we use, in contrapositive
+form. Take one family of charts in \(y,z,u,u^{-1}\), with four coordinates
+per chart (pad by zeros), a multiplier \(\lambda\) per chart and all
+weights zero. Let \(g_* =256Lh\), \(\HH=kg_*\).
+The size requirements are as follows.
+\begin{itemize}
+\item With \(D\) charts, \(7+6D+5\le a\), \(2<a\le Y\), \(Y\ge512\).
+Coordinates, multipliers, denominator \(u\) and output \(y^{256L}\)
+come from integer polynomials of degree at most \(Y\) and coefficient
+one-norm at most \(2^Y\), allowing variables specialized to elements
+of \(\ord_F\) of house at most \(\exp\Lambda\).
+\item We require
+\[
+ \HH\ge Y^{2^{35}\cdot50a}\ell_F^{2^{22}},\qquad
+ \HH\ge Y^{2^{13}\cdot50a}(\Lambda+1),\qquad
+ \phi_F\le g_*/2 .
+\]
+\item At the arithmetic point, \(u\ne0\) and \(y,z,u\) have heights
+at most \(\HH\). Each place chooses a chart whose coordinates have
+modulus at most one at infinity or are locally congruent to elements
+of \(\ord_F\) modulo \(I_F\) at finite places. The selected multipliers
+are nonzero with \(\av{\log|\lambda|_w}\ge g_*\).
+\end{itemize}
+As \(h(y^{256L})=g_*\), these conditions force the following for
+arbitrarily large primes \(p\). Write \(k_p=\overline{\mathbb F}_p\).
+There are a coefficient map \(\sigma:\OO_F\to W_p(k_p)\) into
+\(p\)-typical Witt vectors, Witt variables over a \(k_p\)-algebra
+with \(u\) invertible, and a real nonarchimedean valuation there
+with \(|y_0|>1\). Use the first two components, with weights
+\(1,p\). A size bound \(s\) on a Witt vector \(w\) means
+\(\log|w_0|\le s,\ \log|w_1|\le ps\), with \(\log0=-\infty\).
+The valuation has a common size bound \(B\ge0\) for the variables.
+For any polynomial value \(G\) over \(k_p\) in these components
+of weight at most \(kp\), one has
+\begin{equation}\label{eq:decay}
+ \log|G|\le-kpB
+\end{equation}
+whenever the implication below holds at every valuation of the algebra
+for every chart and every \(s\ge0\).
+\begin{equation}\label{eq:clear}
+ \text{chart coordinates of size at most }s
+ \quad\Longrightarrow\quad \log|\lambda_0^pG|\le kps .
+\end{equation}
+
+Indeed, use Sernau's
+\src{New/WittVanishing/Main}{\emph{WittVanishing}, main theorem at lines 223--235}
+with depth two and two rounds. The threshold for \(\ord_F\) is one by
+\src{New/WittVanishing/Range}{\emph{Range}, lines 47--54, 96--119}.
+If no such witness existed above some cutoff, the first coordinate of
+the output would be bounded by one on \(T_1\) of every vanishing chain
+there, forcing height strictly below \(g_*\). In a witnessing chain
+\eqref{eq:clear} in particular holds on \(T_0\), giving \eqref{eq:decay}
+on \(T_1\). See \src{New/WittVanishing/Atlas/Basic}{\emph{Atlas, Basic},
+lines 123--147, 209--230, 265--308} and
+\src{New/WittVanishing/Atlas/BoundedValuation}{\emph{BoundedValuation},
+lines 45--53, 124--154}.
+
+\subsection*{The charts and the arithmetic point}
+
+Use the following charts. The index \(j\) runs over all targets including
+the marks, \(0\le i<R\), and \(1\le l\le R\).
+\[
+\begin{array}{c|l|l}
+ &\text{coordinates}&\lambda\\ \hline
+ \text{ordinary}&y&1\\
+ \text{target }j&u,\ (B_j y-A_j)u^{-r}&u^{M(2-e_jr)+r}\\
+ \text{pole}&u,\ yu^r&u^{M(2+Wr)}\\
+ \text{residue }i&z,\ u^{i+1},\ u^i(y-z),\ (y-z)^{i+1}&u^{2Mi}\\
+ \text{large modulus }l&u^l,\ u^l y,\ (u y)^l&u^{M(L+2l)}
+\end{array}
+\]
+Here \(Wr\) is integral, \(D=m+4+2R\), and \(12+6D\le a\).
+Counting \(u^{-1}\) and specialized constants as variables gives
+degree at most \(2^{32}L\le Y\) and one-norm at most \(2^{R+1}\le2^Y\).
+The range bounds follow from \(\ell_F\le L\ell\),
+\(h\ge T\ge10^7L\ell\), and
+\(\phi_F\le8L\ell+5\delta_F\le Lh\).
+
+Suppose \eqref{eq:upper} fails. Choose \(z\) as in the arithmetic
+inputs, with \(h(z)\le\phi_F\). For the scale \(u\) use
+\(b_w=P_w+\lp|y|_w\) at infinity and \(b_w=d_w\) elsewhere.
+The product formula gives
+\[
+ \PP\le\sum_j e_j h(B_j y-A_j)\le(m+4)(h+130\ell).
+\]
+Hence \(\av{b_w}\le3Lh\), using \(\mu_F\le4\delta_F\), and
+\(h(u)\le28Lh\) for the simultaneous prescriptions below.
+Write \(s_w=-\log|u|_w\).
+
+At infinity choose a maximizing target \(j\), and let \(A=P_w/e_j\),
+\(V=\lp|y|_w\). If \(A>r\), set \(q_w=A/r-1\), giving
+\(A/r-1<s_w\le A/r\). The target chart is admissible and
+\[
+ \frac{\log|\lambda|_w}{M}=(e_jr-2-r/M)s_w
+ \ge(1-\eta)P_w-2r .
+\]
+Otherwise \(P_w\le2r\). For \(V>0\) take \(q_w=V/r\) and the pole
+chart, giving \(|yu^r|_w\le1\) and loss at most
+\((W+2/r)V+Wr+2\) after division by \(M\). For \(V=0\) use the
+ordinary chart and \(q_w=0\). In all cases the divided log multiplier
+is at least
+\[
+ (1-\eta)P_w-(W+2/r)V-(W+2)r-2 .
+\]
+
+At finite places off the modulus take the ordinary chart and \(q_w=0\).
+Else put \(n_w=d_w/\sigma_w\). For \(n_w\le R\), take
+\(q_w=\sigma_w/2\). Discreteness gives \(s_w=\sigma_w\).
+Use \(i=n_w-1\) in the residue chart. All coordinates besides \(z\)
+lie in the local modulus since \(y-z\) has order at least one.
+The divided log multiplier is \(-2(d_w-\sigma_w)\).
+If \(n_w>R\), take \(q_w=d_w/R\), so \(d_w/R<s_w\le2d_w/R\).
+Use \(l=\lceil d_w/s_w\rceil\le R\) in the last chart. Its coordinates
+lie in the modulus by integrality of \(y\), and
+\[
+ (L+2l)s_w\le 2(d_w-\sigma_w)+(L+2)s_w
+\]
+since \((l-1)s_w<d_w\) in the discrete value group.
+The extra loss has mean at most
+\(2(L+2)\mu_F/R\le8(L+2)\delta_F/R\le\delta_F/256\).
+Thus the mean log multiplier is at least
+\[
+ M\bigl((1-\eta)\PP-(W+2/r)h-(W+2)r-2-(2+1/256)\delta_F\bigr)
+ \ge g_* .
+\]
+All \(q_w\) lie in \([0,b_w]\), so this constructs the required point.
+
+\subsection*{The polynomial and the valuation test}
+
+Take a witness with \(p>k\) also larger than every
+\(|N_{F/\Q}B_j|\). Then all \(\sigma(B_j)\) are Witt units.
+Use the full Witt constants \(\beta_j=\sigma(A_j)/\sigma(B_j)\).
+In \(X_0,X_1\) of weights \(1,p\) consider polynomials over \(k_p\)
+of weight at most \(c_p=\lfloor Wp\rfloor\) and \(X_1\)-degree at
+most two. Witt translation by a constant preserves these bounds,
+since the second coordinate changes by a polynomial of degree
+at most \(p-1\) in the first. At \(\beta_j\) require translated
+terms of weight below \(e_jp\) to vanish. Each mark costs \(3p\)
+linear equations and each further target \(p\). The remaining
+dimension is at least
+\[
+ \sum_{i=0}^2(c_p-ip+1)-(6+m)p=3-(mp\bmod 3)>0 .
+\]
+This extends the double zeros at zero and one in Sernau's
+\src{New/Vojta/Abc/SlopeTwo}{\emph{SlopeTwo}, lines 135--174}.
+The count works for every prime \(p\), every \(m\ge1\) and arbitrary
+Witt constants over \(k_p\), including repetitions. There is also a
+three-centre version for any integer \(\nu\ge2\). Allow \(X_1\)-degree
+at most \(\nu\), put \(w=3\nu/2+1/(\nu+1)\), and take weight at most
+\(\lfloor wp\rfloor\ge\nu p\). At each of the first two centres,
+forbidding terms below weight \(\nu p\) costs
+\(\sum_{i=0}^{\nu-1}(\nu-i)p=p\nu(\nu+1)/2\) equations. At the third,
+forbidding terms below weight \(p\) costs \(p\) equations. Subtracting
+from the number of monomials leaves
+\[
+\begin{aligned}
+ (\nu+1)(\lfloor wp\rfloor+1)-\tfrac12p\nu(\nu+1)
+  &{}-p\nu(\nu+1)-p\\
+  &=(\nu+1)(1-\{wp\})>0 ,
+\end{aligned}
+\]
+where braces denote fractional part.
+
+Returning to the degree-two construction with \(m\) additional targets,
+choose a nonzero solution \(P\), put \(Q=P^M,\ N=\lceil MW\rceil\),
+and take all
+\[
+ G_I=[Z^I]Q(y+_W Z),\qquad \wt I<p .
+\]
+The Witt addition law is weighted homogeneous, so their weights are
+at most \(Np\), with \(N\le ML<k\).
+
+We verify \eqref{eq:clear}. All valuations are trivial on \(k_p\).
+For the two components use the normalized logs
+\((\log|w_0|,p^{-1}\log|w_1|)\).
+Witt addition preserves common upper bounds \((A,A+E)\), \(E\ge0\),
+as the carry is homogeneous of degree \(p\) in first coordinates.
+Multiplication by a Witt constant preserves these bounds. In
+characteristic \(p\) we use
+\[
+ (ab)_1=a_0^p b_1+b_0^p a_1,\qquad
+ (u^j)_1=j u_0^{(j-1)p}u_1\quad(j\in\mathbb Z).
+\]
+For \(Z\) use the Gauss norm with log radii \(-\rho,-p\rho\),
+\(\rho\ge0\), passing to the fraction field modulo the valuation
+kernel. A bound on \(p^{-1}\log|Q(y+_W Z)|\) costs at most
+another \(\rho\) for \(p^{-1}\log|G_I|\).
+Take \(\rho=0\) except at targets. In scaled charts write
+\(t_0=\log|u_0|\), \(D_s=s-t_0\ge0\), using the displayed power
+of \(u\) in each chart.
+
+\paragraph{Ordinary and pole charts.}
+In the ordinary chart \(p^{-1}\log|P(y+_W Z)|\le Ws\).
+At the pole write \(y=u^{-r}w\) with \(u,w\) of size at most \(s\).
+The product formulas give bounds
+\((s+rD_s,s+(r+1)D_s)\) after addition of \(Z\). The divided log
+of \(P\) is at most \(Ws+(Wr+2)D_s\). Raising to \(M\) and adding
+\(\log|\lambda_0|\) leaves at most \(M[W(r+1)+2]s\).
+
+\paragraph{Target charts.}
+Write \(y-_W\beta_j=u^r w/\sigma(B_j)\), with \(u,w\) of size
+at most \(s\). For \(\rho=rD_s\) the translated argument including
+\(Z\) has bounds \((rt_0+s,rt_0+s+D_s)\), since
+\(-\rho\le rt_0+s\). For a term of the translated \(P\) of weight
+\(p\alpha\) and second exponent \(i\), its divided log is at most
+\[
+ \alpha(rt_0+s)+iD_s
+ \le W(r+1)s+(2-e_j r)D_s
+ \qquad(e_j\le\alpha\le W,\ i\le2).
+\]
+After multiplication by \(M\), the coefficient cost \(rD_s\)
+and the multiplier \([M(2-e_j r)+r]t_0\) cancel the remaining
+\(D_s\) dependence. This leaves at most \([MW(r+1)+2M+r]s\).
+
+\paragraph{Residue charts.}
+Set \(w=y-_W z\). Both first logs of \(u,w\) are at most \(s/(i+1)\).
+We claim \(p^{-1}\log|w_1|\le s-it_0\). If \(|w_0|\ge|u_0|\),
+use the power formula for \(w^{i+1}\), since \(i+1\le R<p\).
+Otherwise \(u^{i+1}\) gives \(p^{-1}\log|u_1|\le s-it_0\), and in
+\[
+ u_0^{ip}w_1=(u^iw)_1-i u_0^{(i-1)p}u_1w_0^p
+\]
+both right-hand terms have log at most \(ps\). Thus adding \(z,Z\)
+gives bounds \((s,s+iD_s)\). The divided log of \(P\) is at most
+\(Ws+2iD_s\), yielding \(M(W+2i)s\) after the multiplier.
+
+\paragraph{Large modulus charts.}
+Here \(t_0\le s/l\) and \(\log|y_0|\le s/l-t_0\le D_s\) from
+\((uy)^l\). The product \(u^l y\) and the bound for \(u^l\) give
+\(p^{-1}\log|y_1|\le s+D_s-lt_0\le s+(l+1)D_s\).
+After addition of \(Z\) use \((s+D_s,s+(l+1)D_s)\). The divided log
+of \(P\) is at most \(Ws+(W+2l)D_s\le Ws+(L+2l)D_s\).
+This leaves \(M(W+L+2l)s\) after the multiplier.
+
+Every final coefficient of \(s\) is below \(k\) by \(i,l\le rL\)
+and \(k=(2^{20}L)^8\). This proves \eqref{eq:clear} for each \(G_I\),
+hence \eqref{eq:decay}. Now apply
+\src{New/WittVanishing/JetElimination/Main}{Sernau's \emph{Jet elimination},
+lines 402--415}. For a nonzero \(Q\) of weight \(\le Np\) on one
+length-two vector over \(k_p\), \(\kappa=(2N+2)^4<p\), this gives
+a nonzero polynomial \(G\) in the first coordinate with
+\(\log|G(y_0)|\le\kappa B-\rho'\) if the vector has size \(\le B\)
+and all indicated coefficients have log at most \(p(NB-\rho')\),
+\(B,\rho'\ge0\). Here \(\kappa<k<p\) and \(\rho'=kB\) works.
+Since \(|y_0|>1\) gives \(B>0\), the resulting log is negative.
+But the highest term has modulus at least one and dominates all
+lower terms. This contradiction proves \eqref{eq:upper}.
+
+\section{From proximity to the discriminant}
+
+Suppose \(h\ge T\) and \(\delta_K\le bh/13\). Then \eqref{eq:tuple}
+gives \(\delta_F\le Lh/10\), since \(h\ge10^7L\ell\).
+Subtract \eqref{eq:upper} from the lower estimate in \eqref{eq:tuple}.
+Using \(U-W=b/6\), the coefficient left on \(h\) is
+\[
+ \frac b{78}-\eta U-\frac2r-\frac b{256\cdot13}-\frac{256L}{M}
+ >\frac b{110}.
+\]
+Indeed \(b\ge7,\ U\le b,\ L<2b,\ \eta<1/1024\).
+The remaining error is at most
+\[
+ 200L^2\ell+(2+1/256)21m\ell+(W+2)r+2
+ \le10^4L^2\ell<bh/110 ,
+\]
+a contradiction. Thus \(h<T\) or \(h<13\delta_K/b\).
+Since \(2H\le d(h+2)\) by \eqref{eq:height}, this proves
+\eqref{eq:target}.
+
+To vary \(m\) for \(e=0\) we need distinct roots even with
+multiplicities. Put \(n_0=d-8,\ A=\log\|J\|_1\le10\ell\).
+If a root has multiplicity \(j\), reverse the polynomial if necessary
+so this root \(\gamma\) has \(0<|\gamma|\le1\). The Mahler measure
+of its reciprocal bounds \(|\gamma|^{-j}\), hence
+\(1-|\gamma|\le A/j\). If \(j^2\ge24n_0 A\), on the unit circle
+arc of angular radius \(j/(24n_0)\) about its direction one has
+\(|z-\gamma|\le j/(12n_0)\). Taylor expansion of the chosen polynomial
+at \(\gamma\) bounds its modulus there by
+\[
+ \mathrm{e}^A\sum_{i=j}^{n_0}\binom{n_0}{i}\left(\frac{j}{12n_0}\right)^i
+ \le \mathrm{e}^A\sum_{i=j}^{\infty}4^{-i}\le \mathrm{e}^A2^{-j}
+\]
+using \(\binom{n_0}{i}\le(\mathrm e n_0/i)^i\).
+Elsewhere use \(\exp A\). The circle mean of the log modulus is
+nonnegative by integrality and Jensen's formula, so
+\(0\le A-j^2\log2/(24\pi n_0)\). In either case
+\(j^2\le120 n_0 A\), giving \(q\ge\sqrt{(d-8)/(1200\ell)}\).
+
+Put \(s=\log\ell>1\) and choose
+\(m=\min(q,\max(1,\lfloor s/\log(2+s)\rfloor))\).
+Then \(m\) tends to infinity uniformly. Since
+\(L\le7+s/\log(2+s)\le 8s\), we have
+\(\log Y\le128\log(2+s)\), \(L\log Y\le2048s\)
+and \(\log(256L\ell)\le12s\), using \(\log(2+s)\le2s\).
+Consequently
+\[
+ \log T\le(2^{35}\cdot50\cdot2^{16}\cdot2048+12\cdot2^{22})s
+ \le2^{70}s .
+\]
+This completes the proof of Theorem~\ref{th:main}. The error alone
+can exceed \(2H\). Decay of the coefficient does not imply decay of
+\(2H/\log|\disc K|\) without a growth hypothesis.
+
+\section{Comparison at fixed degree}
+
+A stronger numerical coefficient at fixed degree follows from Sernau's
+\src{Theorems/Vojta}{\emph{Vojta}, lines 52--71}, the bounded-degree
+truncated inequality. For the historical conjecture see Paul Vojta,
+\href{https://arxiv.org/abs/math/9806171}{\emph{A more general abc conjecture}},
+Conjecture 2.3. Fix \(d,J\), and let \(P\) be the primitive product
+of the distinct irreducible factors of \(J\).
+On \(\mathbb P^1\) take the reduced boundary of \(0,1,\infty\) and
+the zeros of \(P\), a normal crossings divisor of degree \(q+3\).
+With a degree-one ample divisor and degree bound \(d\), the cited
+inequality at \(x\) gives, for \(\epsilon>0\),
+\[
+ (q+1-\epsilon)h\le N^{(1)}_S+\delta_K+O_{d,J,\epsilon}(1)
+\]
+since the canonical divisor has degree \(-2\). The exceptional
+set is finite and can be absorbed in the constant for points
+off the boundary, as here. Include infinity and bad reduction
+places in \(S\). At finite places outside \(S\) use the model Weil
+function for the integral equation \(X(1-X)P(X)\) on the affine chart.
+Since \(x\) is integral, the contribution of \(\mathfrak p\) to
+\(dN^{(1)}_S\) is
+\(\min(1,\operatorname{ord}_{\mathfrak p}(x(1-x)P(x)))\log N\mathfrak p\),
+where \(N\mathfrak p\) is the residue field size. See
+\src{Definitions/Variety/WeilFunction}{\emph{WeilFunction}, lines 38--49, 66--74}.
+Thus
+\[
+ dN^{(1)}_S\le e\log(1+t)+\log|N_{K/\Q}P(x)|.
+\]
+By the resultant formula and cancellation of the \(tv\) term at
+each root of \(P\), the last logarithm is at most
+\(q(H+\log7)+d\log\mathcal M(P)\), with the leading coefficient
+included in the Mahler measure \(\mathcal M(P)\).
+Using \eqref{eq:height} gives
+\[
+ (1+(q-e)/2-\epsilon)h\le\delta_K+O_{d,J,\epsilon}(1).
+\]
+For \(q=46,\ \epsilon=1/2\) this yields coefficients \(2/47\)
+and \(1/23\) on \(\log|\disc K|\) in the bound for \(2H\).
+The difference in Theorem~\ref{th:main} lies in its explicit
+degree dependence as the targets vary. The argument concerns the
+two displayed families and gives no general estimate for arbitrary
+number field generators.
+\end{document}

@@ -1,0 +1,304 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\Cset}{\mathcal C}
+\newcommand{\bases}{\mathcal E}
+\title{Counting exceptional bases of a truncated Witt vector}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For a nonzero polynomial of weighted degree at most $A\theta$ in the
+slots of a length-$s$ Witt vector, we count first coordinates of points
+where translation gives order at least $\theta$. Keeping the root
+multiplicities in the last determinant of GLN's jet elimination gives
+at most $(sA+2)^{s+1}$ bases for $p>(sA+2)^s$, uniformly in positive
+integers $\theta$. We also transfer GLN's final elimination theorem
+to OpenAI's exceptional-base estimate and compare the constants.
+\end{abstract}
+
+\section{The order and the count}
+
+Let $K$ be a field of prime characteristic $p$, and let $s\geq1$.
+Identify the $p$-typical Witt vectors $W_s(K)$ of length $s$ with their
+slots $(z_0,\ldots,z_{s-1})$. Write $+_W$ for Witt addition. For
+$0\ne f\in K[X_0,\ldots,X_{s-1}]$, put
+\[
+ \wt(I)=\sum_{j=0}^{s-1}p^j I_j,\qquad
+ \deg_w f=\max_{[X^I]f\ne0}\wt(I),\qquad
+ \ord_z f=\min_{[X^I]f(z+_W X)\ne0}\wt(I).
+\]
+Translation is invertible, with inverse given by the Witt negative.
+We seek a finite cover of
+\[
+ \bases_\theta(f;K)=
+ \{z_0\mid z\in W_s(K),\ \ord_z f\geq\theta\}.
+\]
+Vanishing alone does little to restrict the first slot. For $s\geq2$,
+the zero locus of $X_{s-1}$ projects onto the whole first slot.
+
+\begin{theorem}\label{thm:count}
+Let $A,\theta$ be positive integers and $\deg_w f\leq A\theta$.
+Put $D=(sA+2)^{s+1}$. If $p>(sA+2)^s$, then
+$\bases_\theta(f;K)$ lies in a subset of $K$ of cardinality at most $D$.
+\end{theorem}
+
+\begin{proposition}\label{prop:direct}
+Put $P=p^{s-1}$ and let $A\geq0$ be an integer with $\deg_w f\leq AP$.
+For $A=0$ the exceptional set $\bases_P(f;K)$ is empty.
+For $A>0$ put $B=3(sA+2)^{s+1}$. Direct jet elimination gives
+\[
+ p>B\quad\Longrightarrow\quad
+ \#\bases_P(f;K)\leq B < (8A)^{2^s}.
+\]
+Consequently for fixed $s,A$ and all sufficiently large primes, the
+cover of size at most $(8A)^{2^s}$ required by OpenAI's
+\texttt{BadBound} exists over every perfect field of characteristic $p$.
+\end{proposition}
+
+Both estimates apply over arbitrary $K$. The proposition records the
+separate proof that uses the final GLN theorem. Theorem~\ref{thm:count}
+uses earlier steps of the same construction.
+
+\section{Passing between the two polynomial rings}
+
+Let $L$ be an algebraic closure of $K$ and $Q$ the image of $f$ over $L$.
+The field $L$ is perfect and infinite. OpenAI indexes the slots by
+pairs $(\ast,j)$, where $\ast$ labels the single vector. GLN uses
+a vector label followed by an index less than its assigned length.
+Renaming $(\ast,j)$ to the corresponding index of length $s$ preserves
+the weight $p^j$ and bijects monomials. Extension of scalars preserves
+the support since $K\hookrightarrow L$ is injective.
+
+For an embedded point $z$, extend its $s$ slots arbitrarily to
+a full Witt vector $x$. On $X_j$, translation in the full jet ring
+gives slot $j$ of the Witt sum of $x$ and the generic vector.
+This is precisely the truncated substitution, since truncation is
+additive and commutes with coefficient maps. The two substitutions
+agree on constants as well, so translated supports match under the same
+renaming. Thus a cover over $L$ pulls back to a cover of no larger
+cardinality over $K$. These are the shift and weight conventions
+of \cite{openai,gln}.
+
+\begin{proof}[Proof of Proposition~\ref{prop:direct}]
+All slot weights are positive. At degree zero, $f$ is a nonzero
+constant and every translate has order zero.
+
+Suppose $A>0$. The degree parameter in GLN's
+\texttt{jet\_elimination} \cite{gln} for $r$ vectors of length $m+1$
+is $(r+2)((rm+1)A+2)^{rm+2}$. Taking $r=1$ and $m=s-1$ gives $B$.
+For $p>B$, $Q\ne0$ and $\deg_w Q\leq AP$, the theorem supplies
+a nonzero $h\in L[T]$ of degree at most $B$. To evaluate its
+conclusion take the trivial valuation on $L$, size parameter
+$\sigma=0$ and loss $\rho=1$. Every slot has valuation at most one.
+The input requires each translated coefficient of weight below $P$
+to have valuation at most $\exp(-P)$, precisely $\ord_z Q\ge P$.
+The output bounds the valuation of $h(z_0^P)$ by $\exp(-p^m)<1$.
+Hence $h(z_0^P)=0$. The $P$th power map is injective in characteristic
+$p$ over a field, so the inverse image of these roots has size at most
+$B$.
+
+For the numerical comparison, $s+1\leq2^s$ and
+$2+(s+1)^2\leq3\cdot2^s$ by induction from $s=0$.
+For the second inequality, twice the left side minus its next value
+is $s^2$. As $sA+2\leq(s+2)A\leq2^{s+1}A$, we obtain
+\[
+ B < 2^{2+(s+1)^2} A^{s+1}
+   \leq 2^{3\cdot 2^s} A^{2^s}=(8A)^{2^s}.
+\]
+The cutoff depends only on $s,A$, as required.
+\end{proof}
+
+\section{Keeping the multiplicities}
+
+We state the GLN inputs used for the last step, specialized to one
+vector. Set
+\[
+ \gamma=A\theta,\qquad N=sA,\qquad \varepsilon=\gamma/N=\theta/s.
+\]
+Write $\Cset_t(u,v)$ for GLN's \texttt{smallWherever} with input
+$Q$, degree parameter $\gamma$, order parameter $t$ and output
+parameters $(u,v)$. For every commutative $L$-algebra $R$ with a
+nonnegative real-valued multiplicative nonarchimedean valuation
+$|\cdot|$ trivial on $L$, put
+\[
+ M_{x,\rho}(F)=\max_I
+  \big|[X^I]F(x+_W X)\big|\exp(-\rho\wt(I)).
+\]
+Membership requires weighted degree at most $u$ (allowing zero) and,
+for all such $R$, valuations, $\sigma,\rho\geq0$ and $x\in W_s(R)$
+with $|x_j|\leq\exp(p^j\sigma)$, the implication
+\[
+ M_{x,\rho}(Q)\leq\exp(\gamma\sigma-t\rho)
+ \quad\Longrightarrow\quad
+ M_{x,\rho}(F)\leq\exp(u\sigma-v\rho).
+\]
+This is the coefficient form of the Witt disc norm in \cite{gln}.
+Over $L$ with trivial valuation, $\sigma=0$ and $\rho=1$ it gives
+\begin{equation}\label{eq:order}
+ F\in\Cset_t(u,v),\quad \ord_z Q\geq t
+ \quad\Longrightarrow\quad \ord_z F\geq v
+ \qquad(F\ne0).
+\end{equation}
+Indeed the maximum for a nonzero polynomial is then the exponential
+of minus its order.
+
+The following three inputs from \cite{gln} apply to this $Q\ne0$
+over $L$ of weighted degree at most $\gamma$.
+Angle brackets denote the ideal generated in the full polynomial ring.
+\begin{enumerate}
+\item For $s\geq2$ and $p>(N+2)^s$, descent to the first two slots
+gives an integer $w>0$ and a nonzero
+\[
+ F\in L[X_0,X_1]\cap
+ \Cset_{(s-1)\varepsilon}\left(w,\frac{w}{(N+2)^s}\right).
+\]
+This is the supported polynomial theorem in \emph{Main}, lines
+225--253, with $s-2$ omitted slots.
+\item For $s\geq2$, if $0\ne F\in L[X_0,X_1]\cap\Cset_t(w,v)$
+with $w$ a positive integer and $w<pv$, then
+\[
+ L[X_0]\cap\langle\Cset_{t+\varepsilon}(\gamma,\varepsilon)\rangle
+ \quad\text{contains a nonzero polynomial}.
+\]
+This is the ideal membership step in \emph{Main}, lines 200--223.
+The first slot and the first two slots are initial segments of
+the slot order.
+\item If $L[X_0]\cap\langle\Cset_t(\gamma,\varepsilon)\rangle$
+contains a nonzero polynomial, the determinant theorem
+(\emph{Eliminant}, lines 225--270) gives an integer $y>0$ and
+\[
+ 0\ne H\in L[X_0]\cap\Cset_t\left(y,\frac{y}{(N+2)^{s+1}}\right).
+\]
+The exponent is the number $s-1$ of omitted slots plus two.
+There is no further lower bound on $p$ in this step.
+\end{enumerate}
+
+\begin{proof}[Proof of Theorem~\ref{thm:count}]
+For $s\geq2$, take $F$ from the first input. The strict inequality
+$p>(N+2)^s$ gives $w<pw/(N+2)^s$, so the second input applies with
+$t=(s-1)\varepsilon$. Its output has $t+\varepsilon=\theta$.
+For $s=1$ the polynomial $Q$ itself belongs to
+$L[X_0]\cap\Cset_\theta(\gamma,\varepsilon)$ since
+$\varepsilon=\theta$. Either way the third input yields $H$
+at parameter $\theta$.
+
+On the first slot the weight is one and Witt addition is ordinary
+addition. Thus $\deg H\leq y$, and by \eqref{eq:order} the expansion
+$H(z_0+X_0)$ has no term of degree below $y/D$ at any exceptional
+base. Equivalently $(T-z_0)^d$ divides $H(T)$ for
+$d=\lceil y/D\rceil\geq1$. The set $U$ of roots of multiplicity
+at least $d$ is finite, and
+\[
+ d\,\# U\leq\sum_{a\in U}\operatorname{mult}_a H
+ \leq\deg H\leq y\leq Dd.
+\]
+Pulling $U$ back to $K$ proves the claim.
+\end{proof}
+
+\section{Comparison and scope}
+
+The contribution is incremental. GLN already treats arbitrary
+positive integer orders and converts the last determinant to a
+polynomial with order at least one \cite{gln}. For one vector we
+can count directly before this conversion. The prime condition is
+needed at the preceding descent, and the factor three in the final
+degree bound falls away.
+
+OpenAI already proves \texttt{BadBound} \cite{openai}. Its displayed
+constant can substantially exceed the one in the underlying
+projection theorem. At order $P$, the Lean theorem \texttt{project}
+uses the iteration $a_0=A$, $a_{j+1}=4a_j(a_j+1)$ for one vector and
+gives at most $a_{s-1}$ bases for $p>a_{s-1}$ over a perfect field.
+Indeed the projected points are roots of a nonzero polynomial of
+degree at most $a_{s-1}$. For $s=2$, $A=1$, the displayed
+\texttt{BadBound} cap is $4096$, while the projection gives $8$ for
+$p>8$. Proposition~\ref{prop:direct} gives $192$ for $p>192$, and
+Theorem~\ref{thm:count} gives $64$ for $p>16$ at every positive
+integer order with the corresponding degree bound. Thus the comparison
+with \texttt{BadBound} alone would overstate the numerical gain.
+
+Baiying Liu \cite{liu} also gives elimination in one Witt variable.
+With length $s$, Liu divides our weights by $P$. For fixed
+$k\in\mathbb N$ and integer $a\geq s+1$, Lemma~7.32 gives a bound
+$e_0\leq G_{a,1}(k)$ such that for $p>e_0$ and nonzero $f$ of
+normalized weight at most $k$, some nonzero $h$ of degree at most
+$e_0$ satisfies
+\[
+ h(X_0^P)=\sum_i A_i D_{J_i} f.
+\]
+Here $A_i$ have normalized weight at most $e_0$, and $D_{J_i}f$
+are Witt translation coefficients of normalized index weight at most
+$4s$. This is a derivative ideal identity. Our conclusion counts
+distinct first coordinates for a specified translation order.
+We make no claim about optimal constants or a corresponding count
+for several vectors.
+
+\section{Formal verification}
+
+The archived Lean 4.34.1 check used Mathlib \texttt{d13f23b7} and
+the revisions in \cite{openai,gln}. In \texttt{Frozen.lean}, lines
+12--73, the direct estimate takes jet elimination as an input, and
+the multiplicity estimate is a separate conjunct.
+The proof of \texttt{frozenCore} in \texttt{Proof.lean}, lines
+528--538, combines the two. The recorded fresh kernel replay
+(\texttt{REPLAY.log}, lines 1--17) passed all seven axiom checks
+and rejected the negative control. The SHA-256 digests identify the
+checked sources.
+\begin{center}
+\footnotesize
+\begin{tabular}{@{}ll@{}}
+Statement & \texttt{16334b9404d7265c87465b92e98e7f8ce37b6e6236d6fbc93822fc2c4cd70e06}\\
+Proof & \texttt{bd98d5bbd77ce2acf3fb1cdd4b19c83f3a3341299914a968b991c20c9f7337fe}
+\end{tabular}
+\end{center}
+Dependency checks trace the closed proof of \texttt{BadBound}
+through the direct estimate to \texttt{WittJet.\allowbreak jet\_\allowbreak elimination}.
+The multiplicity proof uses the three earlier inputs and does
+not invoke that final theorem.
+
+A separate fresh replay with OpenAI's imports alone verified
+\texttt{BadBound} $\Rightarrow$ \texttt{TargetLemma} via
+\texttt{target\_of\_aux\_bad} and \texttt{Count.auxBound}.
+The argument is the identical \texttt{BadBound} proposition in
+both environments. The checks report only \texttt{propext},
+\texttt{Classical.choice} and \texttt{Quot.sound}, with no
+\texttt{sorryAx}. The separate replay retains the original bound as
+a hypothesis. There is no joint replay of a closed target lemma
+and no downstream application of the multiplicity estimate here.
+
+\begin{thebibliography}{9}
+
+\bibitem{openai}
+OpenAI, \emph{The $abc$ conjecture}, December 11, 2026,
+\S3, \emph{Projection of points of high index}.
+\href{https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15/lean/OAI/NumberTheory/ABC}{Lean sources at \texttt{0364b3e0}},
+\emph{Witt} (Defs and Weight), \emph{Zero} (Statement, lines
+24--50, and Main, lines 103--132 and 171--184),
+\emph{Count} (Main, line 108) and \emph{Vanishing}
+(Target, lines 61--79).
+
+\bibitem{gln}
+Anonymous, \emph{GLN},
+\href{https://github.com/constantterm/gln/tree/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/AbcAndZeta/WittVanishing/JetElimination}{Jet elimination at \texttt{9924a353}},
+Defs, lines 16--28 and 61, Eliminant, lines 225--270,
+Main, lines 200--253 and 361--406.
+See also \emph{ForMathlib}, WittJet, Disc, lines 21--24, 38--55
+and 71--72, for the coefficient formulation.
+
+\bibitem{liu}
+Baiying Liu,
+\href{https://hexagonmath.org/pdf/2612.13468v1}{\emph{An effective
+$abc$ inequality over number fields}}, \S7.1, p.~64, and
+Lemma~7.32, p.~86, version 1.
+
+\end{thebibliography}
+\end{document}

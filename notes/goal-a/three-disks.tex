@@ -1,0 +1,577 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\DeclareMathOperator{\disc}{disc}
+\DeclareMathOperator{\rad}{rad}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\Res}{Res}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\title{Three disks and the discriminants of critical point fields}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For a rational function with zeros at zero and one and a pole of large
+order at infinity, we bound the sum of the logarithmic root discriminants
+of its free critical points. A disk estimate for logarithmic energy,
+applied first to the poles, removes a scaled coefficient bound.
+At finite primes an integral lattice accounts for the part of the
+polynomial discriminant lost to clustering, including at wild primes.
+\end{abstract}
+
+\section{The pencil and the bounds}
+
+Let $a,b,N$ be positive integers, $d=a+b$ and $c$ a nonzero integer
+coprime to $N$. Take a primitive $g\in\Z[X]$ of degree $m\ge1$ with
+$k=m+1\le d/8$. Put
+\[
+ M=X^a(X-1)^b,\qquad W=(dX-a)g-X(X-1)g',\qquad P=gW.
+\]
+Assume $cM+Ng$ irreducible over $\Q$ and $P$ squarefree over $\Q$.
+Thus $g(0)g(1)\ne0$. Write $\rho$ for roots of $g$ and $z$ for
+roots of $W$, counting each geometric root once. Since
+$W(0)=-ag(0)$ and $W(1)=bg(1)$, logarithmic differentiation shows
+that the $k$ points $z$ are precisely the critical points of
+$\phi=-cM/(Ng)$ off $0,1,\infty$. Put $U_z=1/\phi(z)$.
+Use natural logs, absolute logarithmic Weil height $h$, and
+$\delta_K=\log|\disc K|/[K:\Q]$. Write
+\[
+\begin{aligned}
+ \lambda&=d-m,& n&=2m+1,& G&=\log|g_m|,& R&=\log(N/|c|),\\
+ H&=h(N/c),& S&=\sum_z h(U_z),& \ell&=1+\log d,& T&=\ell+(H+S)/d,
+\end{aligned}
+\]
+where $g_m$ is the leading coefficient. In particular $H=\max(\log N,
+\log|c|)$, whereas $R$ can be negative.
+
+For each rational prime $p$, extend
+$\nu=\nu_p=(\log p)\ord_p$ to $\overline{\Q}_p$ with $\nu(p)=\log p$.
+Write $x_+=\max(x,0)$ and set
+\[
+ V_p=\nu(g_m),\qquad q_p=\min_j\nu(W_j),\qquad
+ s_p=\sum_z\nu(U_z)_+,\qquad Q=\sum_{p\nmid c}\min(V_p,q_p).
+\]
+In each coordinate $Y$ below, let $B(t),D(t)$ be the Gauss orders
+$\min_j(\nu(h_j)+jt)$ of the indicated polynomials
+$h=\sum_j h_jY^j$ for $g,W$, respectively. The roots have depths
+$r_y=\nu(Y(y))_+$. The Gauss norm is multiplicative, as is seen
+by taking the first minimizing index of each factor. Factoring into
+linear factors and using primitivity at depth zero gives
+\begin{equation}\label{eq:gauss}
+ B(t)=\sum_\rho\min(t,r_\rho),\qquad
+ D(t)=q_p+\sum_z\min(t,r_z)\qquad(t\ge0).
+\end{equation}
+
+\begin{itemize}
+\item At $p\mid N$ take $Y=X-i$ for $i=0,1$, using $g(Y+i),W(Y+i)$.
+With $a_0=a,a_1=b$ and $H_p=\nu(N)$, define
+\[
+ a_i\tau_i-B_i(\tau_i)=H_p,\qquad
+ b'_p=\max_{i=0,1}\big(D_i(\tau_i)-B_i(\tau_i)\big),\qquad
+ Y'=\sum_{p\mid N} b'_p.
+\]
+The left side as a function of depth is convex, starts at zero and
+tends to infinity. Hence there is a unique positive solution.
+\item At $p\mid c$ take $Y=1/X$, using
+$g^*=Y^m g(1/Y)$ and $W^*=Y^k W(1/Y)$. Put $C_p=\nu(c)$ and define
+\[
+ \lambda\tau+B(\tau)=C_p,\qquad
+ \Delta_p=\min\{V_p,D(\tau)-B(\tau)\},\qquad
+ Z=\sum_{p\mid c}\Delta_p.
+\]
+Here strict increase gives the unique positive solution.
+\end{itemize}
+
+For each such coordinate count all roots of $P$ of depth at least $t$
+by $j(t)$. Let $I_p$ be the sum over the selected coordinates of
+$\int_0^\tau j(t)(j(t)-1)\,dt$, with the corresponding endpoint
+$\tau_i$ or $\tau$. Define
+\[
+ E_p=\begin{cases}
+ \nu_p(\disc P)-(2n-2)q_p-I_p & p\mid cN,\\
+ \nu_p(\disc P)& p\nmid cN,
+ \end{cases}
+ \qquad \mathcal E=\sum_p E_p,\qquad T_*=T+Q+Z .
+\]
+
+\begin{theorem}\label{thm:main}
+Write $\alpha=4m^2/\lambda$ and $\beta=8m+\alpha$. Then
+\begin{align}
+ \log|\disc P|&\le \alpha R+\beta G+2\cdot 10^6 k T_* ,\label{eq:arch}\\
+ \log|\disc P|&\le n(n-2)R/\lambda+10^6 kT
+                         \qquad\text{if $g$ is monic}.\label{eq:monic}
+\end{align}
+Both $b'_p$ and $\Delta_p$, where defined, lie in
+$[0,\lfloor\log_p d\rfloor\log p]$. Each $E_p\ge0$, and
+\begin{align}
+ \mathcal E&\le10^7 k(T_*+Y'),\label{eq:residual}\\
+ \sum_z\delta_{\Q(z)}&\le\mathcal E+2k\log\rad(|c|N),\label{eq:field}\\
+ H&\le (d/\lambda)S+\mathcal E+dZ+13d\ell .\label{eq:height}
+\end{align}
+Here $\rad$ is the product of distinct prime divisors. At $p\mid N$,
+with $v=(k-2-s_p/H_p)_+$, one has
+\begin{equation}\label{eq:two}
+ I_p\ge 4(H_p-b'_p)_+\frac{v^2}{d-v}-4k b'_p .
+\end{equation}
+\end{theorem}
+
+Each irreducible factor of $W$ contributes the log absolute field
+discriminant of one root field to \eqref{eq:field}. No balance
+condition on $a,b$ or bound on the scaled coefficients of $g$ is imposed.
+The terms $Q,Y',Z$ and the heights in $T$ remain in the estimate.
+
+\section{The cost of a leading coefficient}
+
+First use the reciprocal chart at every prime, so $r_y=(-\nu(y))_+$.
+The Gauss orders of $g,W$ in the original variable at depth zero give
+$\sum_\rho r_\rho=V_p$ and $\sum_z r_z=V_p+e_p-q_p$, where
+$e_p=\nu(\lambda)$. Evaluating $g^*$ at $1/z$ when $r_z>0$ gives
+\begin{equation}\label{eq:excess}
+ \nu(U_z)\ge\nu(N/c)+\lambda r_z+B(r_z).
+\end{equation}
+Consequently $V_p\le\min(V_p,q_p)+s_p/\lambda$ for $p\nmid c$.
+At $p\mid c$ the excess $\sum_z(r_z-\tau)_+$ is at most
+$s_p/\lambda$ by \eqref{eq:excess}. Since
+$D(\tau)=V_p+e_p-\sum_z(r_z-\tau)_+$, it follows that
+\begin{equation}\label{eq:leading}
+ V_p-B(\tau)\le\Delta_p+s_p/\lambda,\qquad
+ dV_p\le m C_p+d\Delta_p+d s_p/\lambda.
+\end{equation}
+The second inequality uses $B(\tau)\le m\tau$, hence $dB(\tau)\le mC_p$.
+Counting all embeddings in each orbit gives
+\begin{equation}\label{eq:places}
+ S=\sum_z\log^+|U_z|+\sum_p\sum_z(-\nu_p(U_z))_+,
+ \qquad \sum_p s_p\le S,
+\end{equation}
+where the inequality follows by inversion. Thus
+\[
+ G\le Q+Z+(m/d)\log|c|+S/\lambda\le 2kT_*.
+\]
+
+To bound the local differences, write $h_i=g(Y+i)$ in the finite charts.
+Then
+\[
+ W(Y+i)=(2i-1)(a_i h_i-Yh_i')+Y(dh_i-Yh_i').
+\]
+In the reciprocal chart
+$W^*=(\lambda+(m-a)Y)g^*+Y(1-Y)(g^*)'$.
+These formulas give $D(t)\ge B(t)$ since $Y\,d/dY$ preserves
+integrality and cannot decrease Gauss order.
+Just below an endpoint, choose an open interval containing no root
+depths. If $l$ poles have depth greater than $t$ there,
+$Yh_i'/h_i$ has Laurent constant $l$. Indeed each
+$Y/(Y-Y(\rho))$ expands geometrically with constant $1$ for depth
+greater than $t$ and $0$ for depth smaller than $t$. The same holds
+for $g^*$. Thus
+$W(Y+i)/((Y+2i-1)h_i)$ has constant $a_i-l$, and
+$W^*/((1-Y)g^*)$ has constant $\lambda+l$. The first integer is
+positive since the final left slope of $a_i t-B_i(t)$ is at least
+$H_p/\tau_i$. Both integers are at most $d$. The Gauss order of a
+convergent Laurent expansion is at most the order of its constant
+term, by the same minimum rule (or by truncation). The extra linear
+denominators are units. Passing to the endpoint by continuity proves
+the asserted bounds, even when an earlier slope vanishes.
+
+We also need $L=\log\max_i |g_i|\le10kT_*$, now writing $g_i$ for
+coefficients. Indeed $W_{i+1}=(d-i)g_i+(i+1-a)g_{i+1}$, with
+$g_{m+1}=0$ and $|i+1-a|\le d-i$ for $0\le i\le m$.
+Solving downwards and expanding $W$ by its roots gives
+\[
+ L\le\log k+\log d+G+k\log 2+\sum_z h(z).
+\]
+At finite places $\max(1,|M(z)|_p)=\max(1,|z|_p)^d$, with a
+factor at worst $2^{-d}$ in the lower bound at infinity.
+Using $M(z)=-(N/c)g(z)/U_z$ gives
+\[
+ \lambda\sum_z h(z)\le k(H+L+\log k+d\log2)+S.
+\]
+Substitution gives the claimed bound since $k/\lambda\le1/7$
+and $d/\lambda\le8/7$.
+
+\section{A disk estimate for logarithmic energy}
+
+\begin{lemma}\label{lem:energy}
+Let $\mu$ be a compactly supported atomless Borel probability measure
+on $\C$. Suppose $\log|w-t|$ is $\mu$-integrable in $t$ at every $w$,
+with continuous potential $V(w)=\int\log|w-t|\,d\mu(t)$.
+Write $I=\int V\,d\mu$. Assume $\log A$ is $\mu$-integrable and, for $\mu$-almost
+every $w$, $A(w)\ge1$ and $\mu(B(w,r))\le A(w)r$ at every $r>0$.
+For $q\ge1$ distinct points $y_i$,
+\[
+ \sum_{i\ne j}\log|y_i-y_j|
+ \le 2q\sum_i V(y_i)-q^2 I+
+ 12q\left(1+\log(2q)+\int\log A\,d\mu\right).
+\]
+\end{lemma}
+
+\begin{proof}
+Let $K(s)$ be the overlap area of two open unit disks at distance $s$,
+divided by $\pi$. It vanishes for $s\ge2$ and
+$(1-s)_+^2\le K(s)\le1$ by inclusion. For a kernel $F(x,w)$ write
+$\mathcal L(F)$ for its ordered off-diagonal sum minus
+$2q\sum_i\int F(y_i,w)\,d\mu(w)$ plus $q^2\iint F\,d\mu\,d\mu$.
+Thus $\mathcal L(1)=-q$. Set $D_r=\mathcal L(K(|x-w|/r))$.
+For the disk of radius $r$ centred at $t$, let $j$ count the points
+and $b$ be $q$ times its mass. Expanding the overlap gives
+\[
+ D_r=\int_{\C}((j-b)^2-j)\,\frac{d\operatorname{area}(t)}{\pi r^2}
+ \ge -q .
+\]
+For $j\ge1$, adding $2b$ to the integrand gives
+$(b-j+1)^2+j-1\ge0$. For $j=0$ the integrand is nonnegative.
+Integrating first in $t$ therefore gives
+$D_r\ge-2q\mu(\bigcup_i B(y_i,2r))$.
+Within this union, the part where $A\le r^{-1/2}$ and the density
+hypothesis holds has mass at most $\min(1,4q\sqrt r)$.
+Indeed each disk meeting this part lies in a disk of radius $4r$
+centred on it. The remaining mass is at most
+$\mu(\log A> -\tfrac12\log r)$ up to a null set. Integrating these
+bounds for $0<r<1$ yields
+\[
+ \int_0^1 D_r\,\frac{dr}{r}
+ \ge -4q\left(1+\log(4q)+\int\log A\,d\mu\right).
+\]
+For $u>0$, substitution gives
+\[
+ \int_0^\infty (K(u/r)-\mathbf1_{r\ge1})\,\frac{dr}{r}
+ =c_K-\log u,\qquad
+ c_K=\int_0^\infty (K(s)-\mathbf1_{s\le1})\,\frac{ds}{s}.
+\]
+The absolute integrals are bounded by $3+|\log u|$ and $3$,
+respectively, by $1-K(s)\le2s$ for $s\le1$.
+Atomlessness removes the diagonals in the integrals. The positive log
+is bounded on the compact support squared, and $V$ is bounded there
+as a function of one variable, so the product log is absolutely
+integrable. Fubini now gives
+\[
+ \int_0^\infty(D_r+q\mathbf1_{r\ge1})\,\frac{dr}{r}
+ =-qc_K-\mathcal L(\log|x-w|).
+\]
+The part for $r\ge1$ is nonnegative. Combining the bounds proves
+the lemma since $4+4\log2+3<12$.
+\end{proof}
+
+\section{From the poles to the product discriminant}
+
+Average the $d$ roots, with multiplicity and weights $1/d$, of
+$M+u(N/c)g$ over uniform $u$ on the unit circle. This gives a compactly
+supported probability $\mu$ by monicity and continuity of the root
+multiset. Each point lies on at most one fibre, so $\mu$ has no atoms.
+Put $J=a\log|g(0)|+b\log|g(1)|$. Then
+\begin{align}
+ V(w)&=d^{-1}\log\max\{|M(w)|,e^R|g(w)|\},\label{eq:potential}\\
+ \sum_\rho V(\rho)&=J/d-G,\qquad I=R/d+J/d^2 .\notag
+\end{align}
+Indeed the circle mean of $\log|A+uB|$ is $\log\max(|A|,|B|)$
+when $A,B$ are not both zero, by expanding the logarithm after
+factoring out the larger term. At equality the same formula follows
+by a radial limit, since $|1-re^{it}|^2=(1-r)^2+4r\sin^2(t/2)$
+gives an integrable log majorant near $r=1$. Apply this to the
+monic polynomial at $w$. The positive log of each distance is bounded,
+so finiteness of the mean gives absolute integrability there.
+Factoring $g$ at the marks gives the pole sum. On the support
+$dV=R+\log|g|$, giving $I$. The same circle formula applied to
+each monic fibre on $|X|=1$ bounds
+$\int\log^+|w|\,d\mu(w)\le(H+L+2d)/d$ by its coefficient one-norm.
+
+For $w$ on the support let $s(w)$ be its distance to the nearest
+finite zero or pole of $\phi$. On $B(w,r)$ for $r\le s(w)/(10d)$, the partial fractions
+of $\phi'/\phi$ bound its modulus by $4d/s(w)$. Integrating on
+segments confines $\phi(B(w,r))\cap\{|u|=1\}$ to an arc of
+normalized length at most $20dr/s(w)$. The same mass bound is trivial
+at larger $r$, so take $A(w)=20d\max(1,1/s(w))$.
+
+For almost every $u=\phi(w)$ let $\theta(u)$ be the minimum of $1/2$
+and its distances to all finite critical values. The inverse branch
+through $w$ is univalent on $B(u,\theta)$, since the rational map is
+a covering off the critical values and $\phi(\infty)=\infty$. Its
+image omits the zeros and poles. The Koebe quarter theorem gives
+$s(w)\ge\theta/(4|\phi'(w)|)$.
+
+For completeness, normalize a univalent map on the unit disk to
+$F(t)=t+a_2t^2+\cdots$. The odd square root of $F(t^2)$ exists by
+factoring off $t^2$ and is univalent by oddness and injectivity of $F$.
+Inverting this root at $1/t$ gives a univalent exterior map
+$t+\sum_{j\ge1} b_j t^{-j}$ with $b_1=-a_2/2$.
+Integrating $\overline w\,dw/(2i)$ around its image of $|t|=r>1$
+gives enclosed area $\pi(r^2-\sum_j j|b_j|^2 r^{-2j})\ge0$.
+Thus $|a_2|\le2$ by letting $r\downarrow1$. If $F$ omits $c_0$,
+then $F/(1-F/c_0)$ gives $|a_2+1/c_0|\le2$, hence $|c_0|\ge1/4$.
+Rescaling yields the assertion.
+
+Since $s(w)\le|w|$, the signed logarithm suffices in
+\[
+ \log^+(1/s(w))\le\log(4/\theta)+\log|\phi'(w)|+\log^+|w|.
+\]
+There are at most $2d$ finite critical values. A disk of radius
+$r<1/2$ cuts out at most $2r$ of normalized arclength by the chord
+formula, so integrating $\min(1,4dr)$ in $dr/r$ up to $1/2$
+gives $\int-\log\theta(\phi(w))\,d\mu(w)\le\log(8d)+2$, including $\log2$
+from the cutoff. Evaluating $W$ at the two marks gives
+\[
+ \prod_z |M(z)|=\frac{e^J a^a b^b}{(\lambda |g_m|)^d},
+ \qquad
+ \sum_z V(z)\le J/d-G+\log2+S/d,
+\]
+where the second assertion uses \eqref{eq:potential},
+$\log(d/\lambda)\le\log2$ and \eqref{eq:places}.
+On the support $|\phi'|=|W/(w(w-1)g)|$. Therefore
+\[
+ \int\log|\phi'|\,d\mu
+ =\log\lambda+\sum_z V(z)-V(0)-V(1)-\sum_\rho V(\rho)
+ \le\log d+\log2+(S+2H)/d .
+\]
+Here $-V(0)-V(1)\le2H/d$ also when $R<0$. Combining these bounds
+with $L\le10kT_*$ gives $\int\log A\,d\mu\le100T_*$.
+
+Write $D_g=\log|\disc g|$, with discriminant $1$ in degree one.
+Apply Lemma~\ref{lem:energy} first to the $m$ poles and then to the
+$n$ roots of $P$. Adding the leading coefficient terms
+$(2m-2)G$ and $(2n-2)(\log\lambda+2G)$, respectively, yields
+\begin{align*}
+ D_g&\le(2m/d-m^2/d^2)J-m^2R/d-2G+4000mT_*,\\
+ \log|\disc P|&\le(4n/d-n^2/d^2)J-n^2R/d-4G+6000nT_*.
+\end{align*}
+Indeed $2n\le d$, so the energy error for either set of size $q$
+is at most $1212qT_*$. The extra potential error is at most
+$2n(\log2+S/d)$.
+
+To eliminate $J$, multiply $W(\rho)=-\rho(\rho-1)g'(\rho)$.
+The two evaluations of the resultant give
+\[
+ (\lambda|g_m|)^m\prod_z|g(z)|=|\Res(W,g)|
+ =|g_m g(0)g(1)\disc g|.
+\]
+Together with the product of the $M(z)$ this gives the rational identity
+\begin{equation}\label{eq:prod}
+ \prod_z U_z=\pm\frac{(N/c)^k\lambda^\lambda
+ g_m^{\lambda+1}\disc g}
+ {a^a b^b g(0)^{a-1}g(1)^{b-1}} .
+\end{equation}
+Since $|\sum_z\log|U_z||\le S$ by inversion, it follows that
+\[
+ J\le kR+(\lambda+1)G+D_g+S+2L+2\log k+2d\ell .
+\]
+Using the first energy bound and $k-m^2/d=m\lambda/d+1$ gives
+\[
+ J\le (dm/\lambda)R+(d^2/\lambda)G+10^4 dT_*.
+\]
+Indeed, before division by $(\lambda/d)^2$, the extra $R$ is at most
+$H$ and the errors sum to at most
+$H+S+2L+2\log k+2d\ell+4000mT_*\le600dT_*$.
+Substitution in the second bound gives coefficients
+$n(n-2)/\lambda$ on $R$ and
+$(4nd-n^2)/\lambda-4=\beta-1/\lambda$ on $G$,
+with error at most $46000nT_*$. This proves \eqref{eq:monic},
+since $Q=Z=G=0$ there. As $n(n-2)=4m^2-1$ and
+$-R/\lambda\le H/\lambda$, it also proves \eqref{eq:arch}.
+
+\section{How much of the discriminant belongs to the fields?}
+
+Factor the homogenization of $P$ locally over $\overline{\Q}_p$
+into linear forms whose coefficient pairs have minimum order zero,
+times a scalar. The scalar has order $q_p$ by Gauss multiplicativity.
+Thus $\nu_p(\disc P)$ is $(2n-2)q_p$ plus the sum over ordered
+distinct pairs of the orders of their determinants. Each determinant
+order is nonnegative. For roots in the same selected disk of positive
+depth it equals $\nu(Y_u-Y_w)$ and is at least
+$\min(r_u,r_w)$. In the reciprocal chart the primitive pairs can be
+taken as $(Y_u,-1)$. The two finite marked disks are disjoint.
+Consequently $I_p$ subtracts precisely the ordered pair contributions
+$\min(r_u,r_w,\tau)$ in each disk, and $E_p\ge0$.
+
+For each rational irreducible factor of $W$, tensor its root field with
+$\Q_p$. Its maximal order localizes to the product of the integer
+rings of its completions, and the trace form splits over those factors.
+Thus the $p$-part of the left side of \eqref{eq:field} is the log
+discriminant contribution of the maximal order in the local product
+for all $W$-roots. Partition these roots into the groups of positive
+depth in each selected coordinate and the remainder. The partition is
+Galois stable, so these local algebras and discriminants split by group.
+
+Consider a nonempty marked group of size $v$. In its coordinate the
+monic polynomial is $Y^v+c_1Y^{v-1}+\cdots+c_v\in\Z_p[Y]$.
+Order the depths in \emph{ordinary} $p$-orders as
+$t_1\le\cdots\le t_v$. Use the lattice spanned by $1$ and
+\[
+ \frac{Y^i+c_1Y^{i-1}+\cdots+c_i}
+      {p^{\lfloor t_1+\cdots+t_i\rfloor}}\qquad (1\le i<v).
+\]
+At each root the numerator equals, up to sign, the elementary symmetric
+function of degree $i$ of the other roots, by division by the
+corresponding linear factor. Its order is at least $t_1+\cdots+t_i$.
+This full lattice lies in the maximal order. The trace determinant
+changes by the square of the basis determinant, so its discriminant
+bounds that of the maximal order from above in valuation. By triangularity
+the lattice discriminant has ordinary order
+\[
+ \sum_{u\ne w}\ord_p(Y_u-Y_w)
+ -2\sum_{i=1}^{v-1}\lfloor t_1+\cdots+t_i\rfloor .
+\]
+Without the floors the subtracted sum is
+$\sum_{u\ne w}\min(t_u,t_w)$, which covers even the untruncated
+depths. Rounding loses at most $2(v-1)$.
+
+For a nonempty remaining group let $a_r X^r+\cdots+a_0$ be its
+primitive polynomial over $\Z_p$. Use $1$ and
+$a_r X^i+\cdots+a_{r-i+1}X$ for $1\le i<r$. At nonintegral roots
+the equation divided by $X^{r-i}$ rewrites these elements using
+only nonpositive powers with integral coefficients. The determinant
+$a_r^{r-1}$ relative to powers of $X$ gives exactly the primitive
+polynomial discriminant for this lattice. Hence only within-group
+determinants are needed. The remaining pairs, including all pairs
+involving $g$, cover their own parts of $I_p$. Rounding costs at
+most $2k\log p$ for $p\mid cN$ and zero elsewhere. This proves
+\eqref{eq:field} without a tameness or maximal power order assumption.
+
+\section{Cancellation at finite primes}
+
+\paragraph{The disks above $N$.}
+Assign each $z$ of positive depth at a finite mark to that mark, and
+assign the others arbitrarily. For a point assigned to $i$, let
+$r=\nu(z-i)_+$. If $0<r<\tau_i$, evaluation and convexity give
+\[
+ \nu(U_z)\ge H_p+B_i(r)-a_i r\ge H_p(1-r/\tau_i).
+\]
+At $r=0$ this holds for integral $z$ by integrality of $g$, and for
+nonintegral $z$ by \eqref{eq:excess}. Let $n_i$ be the number assigned,
+$s_i$ their sum of $\nu(U_z)_+$ and $u_i=(n_i-s_i/H_p)_+$.
+Then
+\[
+ D_i(\tau_i)\ge\sum_{z\text{ assigned to }i}\min(r,\tau_i)
+ \ge u_i\tau_i,\qquad
+ (a_i-u_i)\tau_i\ge H_p-b'_p .
+\]
+Here the last bound uses $D_i\le B_i+b'_p$ at the endpoint.
+The integrated count of all $P$-roots is therefore at least
+$2u_i\tau_i-b'_p$ on this interval. For $u_i>1$ the supporting
+line to $j^2-j$ at $2u_i$ gives
+\[
+ \int_0^{\tau_i}j(t)(j(t)-1)\,dt
+ \ge 4(u_i-1)_+^2\tau_i-4u_i b'_p .
+\]
+For $u_i\le1$ this follows by nonnegativity. If $H_p>b'_p$,
+Cauchy--Schwarz with denominators $a_i-u_i>0$ and
+$\sum_i(u_i-1)_+\ge v$ gives
+$\sum_i (u_i-1)_+^2/(a_i-u_i)\ge v^2/(d-v)$.
+This proves \eqref{eq:two}, which is trivial for $H_p\le b'_p$.
+
+The derivative of $F(t)=t^2/(d-t)$ on $[0,k]$ is at most $4k/d$.
+Use $k-v\le2+s_p/H_p$, $F(k)\le k$ and $F(k)\ge F(m)$ in
+\eqref{eq:two} to get
+\begin{equation}\label{eq:N}
+ I_p\ge \alpha H_p-40(k/d)(H_p+s_p)-8k b'_p .
+\end{equation}
+
+\paragraph{The disk above $c$.}
+By \eqref{eq:gauss} and \eqref{eq:leading}, and the excess bound
+preceding \eqref{eq:leading},
+\[
+ \int_0^\tau j(t)\,dt\ge2V_p-q_p-\Delta_p-2s_p/\lambda,
+ \qquad \lambda\tau\le C_p-V_p+\Delta_p+s_p/\lambda .
+\]
+Use $j^2-j\ge(4m-1)j-4m^2$ and $(2n-2)q_p=4m q_p$.
+The content cancels the loss $(4m-1)q_p$ and leaves
+\begin{equation}\label{eq:c}
+ I_p+(2n-2)q_p\ge \beta V_p-\alpha C_p
+                 -2V_p-12k(\Delta_p+s_p/\lambda),
+\end{equation}
+since $8m+\alpha\le 9k$.
+
+Summing \eqref{eq:N} and \eqref{eq:c} subtracts the full $\alpha R$
+from \eqref{eq:arch}. For the remaining leading terms,
+$\sum_{p\nmid c}V_p\le Q+S/\lambda$. Thus
+\[
+ \begin{aligned}
+ \mathcal E\le{}&2\cdot10^6 kT_*+9k(Q+S/\lambda)+2G\\
+ &+40(k/d)(H+S)+8kY'+12k(Z+S/\lambda).
+ \end{aligned}
+\]
+With $G\le2kT_*$ and $d/\lambda\le8/7$ this gives \eqref{eq:residual}.
+
+\section{Recovering the height of the parameter}
+
+At $p\mid c$ the portion of $I_p$ from pairs of poles is at most
+$(m-1)\sum_\rho r_\rho=(m-1)V_p$. Their residual determinants
+are included in $E_p$, so $\nu_p(\disc g)\le(m-1)V_p+E_p$.
+Taking orders in \eqref{eq:prod}, dropping the nonnegative
+denominator orders and then using \eqref{eq:leading} gives
+\[
+ \begin{aligned}
+ \sum_z(-\nu(U_z))_+
+ &\ge kC_p+s_p-(\lambda+1)V_p-\nu(\disc g)-\lambda e_p\\
+ &\ge C_p-E_p-d\Delta_p-\lambda e_p-(m/\lambda)s_p .
+ \end{aligned}
+\]
+
+At infinity join $0$ to $1$ by segments through a point in the disk
+of radius $1/4$ about $1/2+\mathrm i$. From either endpoint avoid
+angles within $10^{-3}/d$ of a direction to a pole. The forbidden
+sectors out to distance $2$ have total area at most
+$8m\cdot10^{-3}/d<\pi/16$, so a choice exists. By projection
+each distance to a pole along a segment is at least $10^{-4}/d$
+times its distance at the starting mark. Since $|g(i)|\ge1$ at the
+two marks, the entire path has $|M/g|\le(2\cdot10^4d)^d$.
+
+Every open disk about zero of larger radius contains a nonzero
+critical value of $M/g$. Otherwise the component of its preimage
+containing this path, punctured at $0,1$, is a connected finite
+unramified cover of a punctured disk. Indeed a rational map is proper
+and deleting finitely many points leaves the component connected.
+A generator of the fundamental group would act transitively on the
+sheets, hence by one cycle. A small loop around zero has separate
+cycles for the two zeros, a contradiction. There are only finitely
+many critical values, so one such value has modulus at most the
+stated bound. Consequently
+$\sum_z\log^+|U_z|\ge R_+-12d\ell$.
+Adding the finite contributions in \eqref{eq:places}, using
+$\sum_p e_p=\log\lambda$, $\sum_p s_p\le S$ and
+$R_++\log|c|=H$, proves \eqref{eq:height} and completes the proof
+of Theorem~\ref{thm:main}.
+
+\section{Comparison and scope}
+
+The project's earlier account, ArtusKG,
+\href{https://artus.ai/2026/12/30/abc-below-slope-two.html}{\emph{Below
+Slope Two}} (30 December 2026), states Lemma~\ref{lem:energy} as
+Theorem D and describes the three disks in its discussion of Theorem C.
+The present proof isolates the unconditional estimates from that
+conditional application. For comparison, when $|c|=1$ and $g$ is
+monic, a direct scaled Vandermonde argument can assume
+$\sum_i |g_i|R_0^i\le(2d)^B R_0^m$ with $R_0=N^{1/\lambda}$
+and $B$ fixed. Indeed the one-norm of $W(R_0 X)/R_0^k$ is then
+at most $4d(2d)^B$ by the coefficient formula. The circle mean gives
+$\sum_{P(y)=0}\log^+(|y|/R_0)=O_B(\ell)$, and Hadamard's inequality
+on the scaled Vandermonde gives
+$n(n-1)\log R_0+O_B(k\ell)$ for the log discriminant as an upper bound.
+The pole estimate and \eqref{eq:prod} replace this hypothesis by an
+error involving the critical heights.
+
+The discriminant-index identity is classical. The point of the lattice
+here is the cumulative rounding bound for the three coordinates.
+For a different use of discriminants, the
+\href{https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/Lib/NumberField/Discriminant/Index.lean\#L29-L35}{inertia
+index theorem} in \emph{abc-lean} (revision \texttt{6b1a33c1}), Luke
+Sernau's simplification of the proofs of Levent Alp\"oge and
+collaborators, both with assistance from Anthropic software,
+gives a lower bound on the field discriminant
+order from a permutation of embeddings. Our upper bound concerns the
+fields of the critical points. It implies neither maximality of an
+order associated to $cM+Ng$ nor an all-fields height inequality.
+
+The recorded Lean 4.34.1 kernel replay of \texttt{frozenCore}
+checks Lemma~\ref{lem:energy} with axioms \texttt{propext},
+\texttt{Classical.choice} and \texttt{Quot.sound}.
+Its statement and proof modules have SHA-256 prefixes
+\texttt{1a4d4f6c9722} and \texttt{f46c48622e2f}.
+The measure construction, resultant and field estimates here are
+paper proofs.
+\end{document}

@@ -1,0 +1,488 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\E}{\mathbb E}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\htle}{\operatorname{Ht}}
+\newcommand{\err}{\operatorname{err}}
+\newcommand{\Utest}{\mathcal U}
+\newcommand{\Rtest}{\mathcal R}
+\newcommand{\Btest}{\mathcal B}
+\title{Recovering a common trace fibre by changing depth}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The trace condition of GLN asks for one point to work at every positive power of
+every prime at or above a cutoff outside a single exceptional set. We recover such a point
+from trials on free actions in which the point can change at each prime
+power. The key estimate transfers a directed error to a nearby point at
+half depth. A second construction specifies the point by a gradient over
+a polynomial range of primes and replaces the exceptional set by linear
+inequalities in squared errors. Both reductions have converses with
+explicit changes of exponent.
+\end{abstract}
+
+\section{The trace condition}
+
+GLN already proves \texttt{UPlus} in \cite{gln}, \texttt{WeightZeroFiniteImage},
+lines 7--14, via \texttt{Registers/Main}, lines 128--201.
+The proof of \texttt{near} in \texttt{Registers/Equivariant}, lines 157--194,
+starts with a common witness and uses a distant prime to recover a point
+in a placement. See also the proof of \href{https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Reciprocity/FontaineMazur/Registers/ApproximatelyEqualFiltrations.lean}{\texttt{exists\_point}},
+lines 85--119. Our question is how to recover simultaneity itself.
+The construction below uses only the trace model, even when a trial
+belongs to a larger cone.
+
+\paragraph{Model.}
+We use GLN's \texttt{Traces/Model}, lines 12--172.
+For clarity we give the conventions and axioms.
+Each nonempty finite alphabet $\Omega$ has a complete metric cone with
+origin $0$, norm $\norm{x}=\dist(x,0)$ and nonnegative dilations.
+The symmetric product defined by
+$2\ip{x}{y}=\norm{x}^2+\norm{y}^2-\dist(x,y)^2$
+is homogeneous in each argument. The cone sum $x\dotplus y$ has half
+$m$ satisfying the CAT(0) midpoint inequality
+$\dist(z,m)^2\le (\dist(z,x)^2+\dist(z,y)^2)/2-\dist(x,y)^2/4$.
+Bijections act by functorial isometries $R_i$ fixing zero.
+The external product $x\oplus y$ on product alphabets adds inner
+products and respects relabelling, reassociation and interchange.
+Relabelling and external products commute with simultaneous dilation, as follows by
+expanding squared distances.
+
+There are points $u_A^+,u_A^-$ with cone sum zero and
+$\ip{z}{u_A^+}+\ip{z}{u_A^-}=0$ for every $z$.
+Both have squared norm $\log |A|$.
+The positive points respect relabelling and products.
+A mark is $x=R_i(u_A^\pm\oplus 0_B)$ for any bijection
+$i:A\times B\to\Omega$. No invariance of the partition is assumed.
+We retain the entropy axiom even though the proof does not use it.
+For a bijection $A\times B\to A'\times B'$ and a colouring by natural
+numbers, suppose equality of first coordinates is preserved in both
+directions within each colour. Then the transported positive mark and
+the positive mark on the target have distance at most twice the square
+root of the colour entropy under uniform sampling, with natural logarithms.
+
+Each natural number $p$ has a finite nonempty uniform place set $V_p$.
+At each place the pairing $\beta=\beta_{p,v}$ respects simultaneous
+relabelling, adds on external products, dominates $\ip{\cdot}{\cdot}$,
+is homogeneous in its first argument and vanishes at zero in its second.
+The four-point axiom is
+\[
+ 2\big(\beta(y,x)-\beta(y',x)-\beta(y,x')+\beta(y',x')
+          +\beta(x,x')\big)
+ \le \dist(y,y')^2+\norm{x}^2+\norm{x'}^2 .
+\]
+At primes $\beta(y,ax)\le a\beta(y,x)$ for $a\ge1$.
+A height certificate $\htle(y,H)$ has $H\ge0$, may be increased, scales with
+dilation and is preserved by relabelling. Certificates add under both
+sums, and $u_A^\pm$ have certificate zero.
+
+For a finite set $Q$ of primes and inputs $z_{p,v}$ let
+\[
+ F_z(y)=\sum_{p\in Q}\log p\,\E_{v\in V_p}\beta_{p,v}(y,z_{p,v}).
+\]
+The gradient $g=\nabla_Q z$ respects external products and satisfies
+\begin{equation}\label{support}
+ F_z(y)\le\ip{y}{g}+H\quad(\htle(y,H)),\qquad
+ \htle\big(g,F_z(g)-\norm{g}^2\big).
+\end{equation}
+These two conditions determine $g$. Testing two candidates against
+one another with their displayed certificates gives
+$\norm{g}^2,\norm{g'}^2\le\ip{g}{g'}$, hence $g=g'$.
+Thus only inputs on $Q$ matter. Gradients commute with relabelling
+by applying the inverse bijection to the test point in \eqref{support}.
+Zero inputs give zero gradient by nonnegativity of the certificate.
+
+\paragraph{Actions and quantifiers.}
+Fix a finite group $G$, labels $\phi_{p,v}\in G$, an integer $f\ge0$ and
+$\gamma\ge\max(2,f)$. For an action $\rho$ on $\Omega$ put
+$\sigma_{p,v}=\rho(\phi_{p,v})$. At a prime and depth $d>0$ write
+\[
+ \beta_d(y,h)=d^{-1}\beta(y,dh),\qquad
+ D_d(y,h)=\sqrt{\norm{y}^2+\norm{h}^2-2\beta_d(y,h)} .
+\]
+Place indices are understood. No symmetry of $D_d$ is assumed. For a mark $x$ write $S=\norm{x}$.
+For every integer $C\ge0$ use the parameters
+\begin{align*}
+ &L\ge\gamma,\quad L^{-1}\le w\le1,\quad b,\nu>0,\quad
+ K=\gamma+\log L,\quad P=L^C,\\
+ &a_0=bP(1+\nu),\quad H=a_0S^2,\quad J=P(1+\nu^{-1}),\quad
+ d=b\nu/K^C,\quad \varepsilon=S/L .
+\end{align*}
+For $X>0$ let $Q_X$ consist of primes in $[X,e^wX)$. Put
+\begin{align*}
+ \eta(X)&=(bX)^{-1}\nabla_{Q_X}
+      \big((bX/\ell)R_{\sigma_{\ell,v}}x\big)_{\ell,v},\\
+ Y_{pj}(v)&=R_{(\sigma_{p,v}^j)^{-1}}\eta(p^j\nu),\qquad
+ \err_{pj}(d,h)=\E_v D_d(Y_{pj}(v),h)^2 .
+\end{align*}
+In particular the first argument of $D_d$ is the translated target.
+Simultaneous relabelling gives the same distance with arguments
+$\eta(p^j\nu)$ and $R_{\sigma_{p,v}^j}h$, in that order.
+
+Write $\Utest_C$ for the following requirement on one labelled model,
+for all actions, marks and parameter choices. There must exist $h$
+and a finite prime set $E$ with $\htle(h,H)$ and
+$\mu(E):=\sum_{p\in E}\log p\le J$ such that
+\[
+ \E_v D_d(Y_{pj}(v),h)\le\varepsilon
+ \quad\text{for all primes }p\ge f\text{ outside }E
+ \text{ and all integers }j\ge1 .
+\]
+If $\nu\ge P$ the same comparison must \emph{also} hold at
+$h=\eta(\nu)$ with no exceptions. This last comparison alone imposes
+no height condition. Nonprimes can be discarded from an exceptional set at no cost.
+
+For the number field statement, \texttt{UPlus} at $C$ means that for
+every finite Galois $F/\mathbb Q$, $f\ge C$ above all ramified primes
+and $\gamma\ge\max(2,f,\log|\mathrm{disc}(F)|/[F:\mathbb Q])$,
+one model and labelling work for $\Utest_C$. Here $G=\mathrm{Gal}(F/\mathbb Q)$
+and for primes $p\ge f$ the fraction of labels equal to $g$ is
+\[
+ \frac{1}{[F:\mathbb Q]\log p}
+ \sum_{\substack{\mathfrak p\mid p\\
+ g^{-1}(a)\equiv a^p\bmod\mathfrak p\ \forall a\in\mathcal O_F}}
+ \log N\mathfrak p .
+\]
+This is the orientation in \cite{gln}, \texttt{Primes/Frobenius},
+lines 13--19, and \texttt{Traces/UPlusStatement}, lines 9--16.
+The same outer quantifiers apply to our two tests. In each case the full field assertion asks for one absolute exponent.
+
+\section{Changing depth and paying for height}
+
+\begin{lemma}\label{depth}
+At any prime place, $D_d$ is nondecreasing in $d$ and lies between
+$|\norm{y}-\norm{h}|$ and $\dist(y,h)$ at $(y,h)$. For $0<s\le\theta d$
+and $0<t<1$ we have
+\begin{align}
+ \beta_d(y,h)&\le\beta_s(h,y)+\tfrac12\theta\norm{y}^2,\label{swap}\\
+ D_{td}(y,r)^2&\le t^{-1}D_d(y,h)^2+(1-t)^{-1}\dist(h,r)^2.\label{transfer}
+\end{align}
+\end{lemma}
+\begin{proof}
+The scaled pairing satisfies the same four-point axiom by dilating
+all four inputs by $d$ and dividing by $d^2$. Taking the first pair
+zero gives nonnegativity of $D_d^2$. Taking the first pair $ay,0$ in
+either order and optimizing over $a>0$ gives
+\[
+ |\beta_d(y,h)-\beta_d(y,r)|\le\norm{y}D_d(h,r).
+\]
+Setting $r=0$ bounds $|\beta_d(y,h)|$ by $\norm{y}\norm{h}$.
+Together with domination of the inner product this gives the distance
+bounds and $\beta_d(h,h)=\norm{h}^2$. The prime scaling axiom makes
+$\beta_d$ nonincreasing in $d$. Now
+$\norm{h}^2-\beta_d(h,y)\le\norm{h}D_d(y,h)$, so
+\[
+ 2(\beta_d(y,h)-\beta_d(h,y))
+ \le\norm{y}^2-(\norm{h}-D_d(y,h))^2 .
+\]
+Replace $y$ by $\theta y$, use
+$\beta_d(h,\theta y)=\theta\beta_{\theta d}(h,y)$ and divide by
+$\theta$ to get GLN's swap estimate \eqref{swap}
+(\texttt{Traces/Pairing}, lines 203--225).
+
+For \eqref{transfer} compare $h$ with $tr$. The same scaling identity
+and the first bound in this proof give
+\begin{align*}
+ tD_{td}(y,r)^2-D_d(y,h)^2
+ &\le -(1-t)\norm{y}^2+t\norm{r}^2-\norm{h}^2
+       +2\norm{y}\dist(h,tr)\\
+ &\le t\norm{r}^2-\norm{h}^2+\frac{\dist(h,tr)^2}{1-t}
+ =\frac{t\dist(h,r)^2}{1-t}.
+\end{align*}
+The second line uses Young's inequality and the cone cosine law. Divide by $t$.
+\end{proof}
+
+\paragraph{Window estimates.}
+Write $\vartheta(t)=\sum_{p\le t}\log p$ over primes.
+We use $\vartheta(t)\le t\log4$ for $t\ge0$ and
+$\vartheta(t)\ge t/4$ for $t\ge65536$.
+For the upper bound use induction on $\lfloor t\rfloor$.
+At $2n+1$ the primes in $(n+1,2n+1]$ divide
+$\binom{2n+1}{n}\le4^n$ by the two equal middle terms.
+Even integers above two contribute no new prime, and the initial
+cases are immediate. For the lower bound put $n=\lfloor t/2\rfloor$.
+In $\binom{2n}{n}$ each power $p^k\le 2n$ contributes at most one
+to the valuation at $p$, by the factorial floor formula.
+Only $p\le\sqrt t$ can contribute higher powers, each such prime
+contributing at most $\log t$ in total. Thus
+\[
+ \vartheta(t)\ge (t-2)\log 2-\log(t+1)-\sqrt t\log t\ge t/4,
+\]
+using $\binom{2n}{n}\ge4^n/(2n+1)$ and the decreasing ratios
+$\log(t+1)/t,\log t/\sqrt t$, both below $1/16$ in this range.
+
+It follows that $\sum_{\ell\in Q_X}(\log\ell)/\ell\le e\log4<4$.
+For $u=\eta(X)$, scaling the gradient certificate in \eqref{support}
+and using $|\beta(y,h)|\le\norm{y}\norm{h}$ therefore gives
+a certificate at most $bX(4S\norm{u}-\norm{u}^2)$. Consequently
+\begin{equation}\label{window}
+ \norm{\eta(X)}\le4S,\qquad \htle(\eta(X),4bXS^2).
+\end{equation}
+Compare \cite{gln}, \texttt{Traces/PrimesInIntervals}, lines 10--20,
+and \texttt{Traces/Barycentre}, lines 96--153.
+
+\paragraph{A normalized gradient.}
+Let $I$ be the identity or $Iy=R_i(y\oplus0)$ for a bijection from
+the product with any auxiliary alphabet. This preserves inner products
+and pairings, hence both distances. It commutes with gradients by
+\eqref{support} and the product axiom.
+For nonempty $Q$ give each prime weight $\log q/\mu(Q)$ and its places
+uniform conditional weight. Write $\E_Q$ for this mean. For inputs
+$z_{q,v}$, $A>0$ and $s=A/\mu(Q)$ put
+\[
+ r=A^{-1}\nabla_Q(sz),\qquad Z^2=\E_Q\norm{z}^2 .
+\]
+Scaling \eqref{support} gives a certificate $c$ for $r$ with
+\[
+ 0\le c=A\big(\E_Q\beta_s(r,z)-\norm{r}^2\big)
+ \le A\big(\norm{r}Z-\norm{r}^2\big).
+\]
+Here $Z\ge0$ and we used Cauchy--Schwarz. In particular
+$\norm{r}\le Z$, $c\le AZ^2/4$ and, crucially,
+$2c/A\le Z^2-\norm{r}^2$.
+For any $\htle(y,H')$ in the target cone, support for $sIz$ gives
+$\E_Q\beta_s(y,Iz)\le\ip{y}{Ir}+H'/A$.
+Thus for $s\le\theta d$ the estimate \eqref{swap} yields
+\begin{align}
+ \dist(y,Ir)^2+2c/A
+ &\le \norm{y}^2+Z^2-2\ip{y}{Ir}\notag\\
+ &\le \E_Q D_d(Iz,y)^2+\theta Z^2+2H'/A .\label{pay}
+\end{align}
+The same gradient controls every trial $y$. The term $2c/A$ keeps
+the height within budget even when $A$ is large.
+
+\section{Trials on free actions}
+
+\begin{proposition}\label{one}
+Set $A=a_0L^2$ and $\theta=1/(16L^2)$. Take a prime $q\ge f$ with
+$A/\log q\le\theta d$. Form the preceding $r$ with $Q=\{q\}$ and
+$z_{q,v}=Y_{q1}(v)$. For every $y$ with $\htle(y,H)$ and
+$\E_vD_d(IY_{q1}(v),y)^2\le\varepsilon^2$,
+\[
+ \dist(y,Ir)^2+2c/A\le4\varepsilon^2 .
+\]
+One such trial gives $\htle(r,2H)$. If any such trial also satisfies
+$\E_vD_d(IY_{pj}(v),y)^2\le\varepsilon^2$, then
+$\err_{pj}(d/2,r)\le10\varepsilon^2$.
+\end{proposition}
+\begin{proof}
+Use $Z\le4S$ from \eqref{window} and $H/A=\varepsilon^2$
+in \eqref{pay}. Nonnegativity gives $c\le2H$. Apply
+\eqref{transfer} at $t=1/2$ to $IY_{pj}(v),y,Ir$ and average,
+obtaining $2\varepsilon^2+2\dist(y,Ir)^2\le10\varepsilon^2$.
+\end{proof}
+
+Define $\Rtest_C$ using only the actions $g(u,k)=(u,gk)$ on
+$T\times G$ for every nonempty finite $T$, every mark and all the
+parameters above. Require one $q$ as in Proposition~\ref{one} and a
+finite prime set $E$ with $q\notin E$, $\mu(E)\le J$.
+For each prime $p\ge f$ outside $E$ and $j\ge1$ require a point $y$
+with $\htle(y,H)$ and
+$\err_{q1}(d,y),\err_{pj}(d,y)\le\varepsilon^2$.
+This includes $(q,1)$ itself. For $\nu\ge P$ require in addition
+$\err_{pj}(d,\eta(\nu))\le\varepsilon^2$ at every prime $p\ge f$, $j\ge1$,
+without exceptions.
+
+\begin{theorem}\label{free}
+On the same labelled model,
+$\Rtest_C\Rightarrow\Utest_{3C+1}$ and $\Utest_c\Rightarrow\Rtest_{6c}$.
+\end{theorem}
+\begin{proof}
+For any $\rho$ on $\Omega$ take $T=\Omega$ and use the extension
+$I$ with $i(u,k)=(\rho(k^{-1})u,k)$.
+Its inverse sends $(u,k)$ to $(\rho(k)u,k)$, and
+$i(\rho(g)u,gk)=(\rho(k^{-1})u,gk)$.
+Since zero is fixed, $I$ intertwines the actions on points for every
+group element, including inverse powers. It preserves both kinds
+of mark by reassociating $A\times(B\times G)$.
+Commutation with gradients shows that the extended $\eta(X)$ and
+$Y_{pj}(v)$ are exactly $I\eta(X)$ and $IY_{pj}(v)$.
+
+At the desired level $\Lambda$ test at $L=4\Lambda$, leaving $w,b,\nu$
+unchanged. The width remains admissible and
+\[
+ 2L^C\le\Lambda^{3C+1},\qquad
+ 2K^C\le(\gamma+\log\Lambda)^{3C+1}
+\]
+since $4t,t+\log4\le t^3$ for $t\ge2$.
+The trial at $(q,1)$ certifies the height of $r$ in
+Proposition~\ref{one}. Use this $r$ and the same $E$ for every
+other trial. The displayed bounds cover the height and exception mass
+and make the requested depth at most $d/2$.
+By monotonicity and Cauchy--Schwarz the mean is at most
+$\sqrt{10}S/(4\Lambda)$. For $\nu\ge\Lambda^{3C+1}$ the additional
+test at $I\eta(\nu)$ gives mean at most $S/(4\Lambda)$ with no exceptions.
+
+Conversely any comparison from $\Utest_c$ at level $R\ge2$ with point $h$
+and depth $d_0$ implies
+\begin{equation}\label{upgrade}
+ \norm{h}\le 4S+S/R\le5S,\qquad
+ \err_{pj}(d_0,h)\le9S^2/R .
+\end{equation}
+Indeed Lemma~\ref{depth} bounds the norm difference by the directed
+distance, and then that distance is at most $9S$ pointwise.
+Use $R=9L^2\le L^6$ and $\gamma+\log R\le K^6$.
+The budgets at $6c$ cover those at $c$ and $d\le d_0$.
+Choose a sufficiently large prime $q$ outside the finite exceptional
+set and use $h$ for every trial. Equation~\eqref{upgrade} gives both
+squared bounds. For $\nu\ge L^{6c}\ge R^c$ apply it separately to the
+prescribed point with no exceptions.
+\end{proof}
+
+\section{A polynomial range of primes}
+
+The single prime above can be exponentially large. A different test
+uses a band whose endpoints are polynomially bounded in $L$ and
+$1+\nu^{-1}$ for fixed $C$, since $f\le\gamma\le L$.
+For $C\ge2$ put
+\begin{align*}
+ T&=\max\{65536,\ f(1+\nu^{-1}),\ 64L^2K^C J\},&
+ Q&=\{q\text{ prime}\mid T<q\le16T\},\\
+ W&=\mu(Q),& B&=a_0/4,\qquad s=B/W .
+\end{align*}
+The bounds for $\vartheta$ give $W\ge(4-\log4)T\ge T$.
+Thus $q\ge f$, $q\nu\ge f$ throughout $Q$, and
+$s\le d/(256L^2)$ since $a_0=b\nu J$.
+
+For every action, mark and parameter choice specify the point
+\[
+ r=\begin{cases}
+ B^{-1}\nabla_Q\big(sY_{q1}(v)\big)_{q,v} & \nu<P,\\
+ \eta(\nu) & \nu\ge P .
+ \end{cases}
+\]
+In both cases $\norm{r}\le4S$ and $\htle(r,H)$.
+Indeed the first certificate is at most $B(4S)^2/4=H$ by the
+normalized gradient bound, and the second is at most $4b\nu S^2$
+by \eqref{window}, with $P\ge4$.
+
+Define $\Btest_C$ by the following tests for this $r$.
+If $\nu\ge P$ require $\err_{pj}(d,r)\le\varepsilon^2$ for every prime
+$p\ge f$ and $j\ge1$. If $\nu<P$ put
+\[
+ e_{pj}=\begin{cases}
+ \varepsilon^2 & p\nu<f,\\
+ \err_{pj}(d,r) & p\nu\ge f .
+ \end{cases}
+\]
+For \emph{every} finite set $D$ of distinct primes $p\ge f$ and
+\emph{every} choice of one integer $j(p)\ge1$ per prime, require
+\begin{equation}\label{budget}
+ \sum_{p\in D}\log p\left(e_{p,j(p)}-\tfrac58\varepsilon^2\right)
+ \le \tfrac38 J\varepsilon^2 .
+\end{equation}
+
+\begin{theorem}\label{band}
+On a labelled model, $\Btest_C\Rightarrow\Utest_C$ for $C\ge2$, and
+$\Utest_c\Rightarrow\Btest_{10c+10}$. In the latter direction the
+left side of \eqref{budget} is at most
+$(2/3+1/256)$ times its right side.
+The latter tests can also be realized on the least-denominator place
+sets for the prescribed laws.
+\end{theorem}
+\begin{proof}
+In the small case declare a prime $p\ge f$ exceptional if $p\nu<f$ or
+some $j$ has $\err_{pj}(d,r)>\varepsilon^2$.
+For $S>0$ any finite subset of these primes has mass at most $J$,
+by choosing a failing exponent at each prime in \eqref{budget},
+arbitrarily at a forced exception. Each summand is then at least
+$\tfrac38\varepsilon^2\log p$. Since $\log p\ge\log2$ this gives
+one finite exceptional set for all exponents.
+If $S=0$, all the actual errors vanish by the norm bounds, and the
+forced primes have mass at most
+$\vartheta(f/\nu)\le2L/\nu\le J$.
+Cauchy--Schwarz gives the required mean. In the large case use the
+prescribed $r$ and the empty set for both clauses.
+
+For the converse take $C=10c+10$ and use $\Utest_c$ at $R=144L^2$.
+Denote its parameters by $P_0=R^c$, $H_0$, $J_0$, $d_0$.
+The same width works and
+\[
+ R\le L^{10},\qquad \gamma+\log R\le2K+5\le K^4,\qquad
+ P_0/P\le L^{-10},\qquad d_0\ge2d .
+\]
+Thus \eqref{upgrade} gives squared error at most $\varepsilon^2/16$
+at each covered comparison. For $\nu\ge P$ this proves the test
+directly from the prescribed comparison.
+
+Suppose $\nu<P$ and let $h,E_0$ be the common point and exceptions
+at level $R$. One prime outside $E_0$ gives $\norm{h}\le5S$.
+Even on $Q\cap E_0$ the distance is at most $9S$, so
+\[
+ \E_Q D_{d_0}(Y_{q1}(v),h)^2
+ \le \varepsilon^2/16+81S^2J_0/W\le\varepsilon^2/8 ,
+\]
+since $W\ge64L^2 K^C J$ and $J_0/J=P_0/P$.
+Apply \eqref{pay} with $I$ the identity, $A=B$,
+$\theta=1/(256L^2)$ and depth $d_0$. It gives
+\[
+ \dist(h,r)^2\le \varepsilon^2/8+16\theta S^2+2H_0/B
+ \le (7/32)\varepsilon^2 ,
+\]
+as $2H_0/B=8(P_0/P)S^2\le\varepsilon^2/32$.
+Outside $E_0$, monotonicity and \eqref{transfer} now give, simultaneously
+for all $j$,
+\[
+ \err_{pj}(d,r)\le 2(1/16+7/32)\varepsilon^2
+ =9\varepsilon^2/16 .
+\]
+These terms contribute nonpositively to \eqref{budget} unless forced.
+On $E_0$ the actual error is at most $64S^2$ by the two $4S$ norm
+bounds. Counting all forced primes separately, the left side is at most
+\begin{align*}
+ 64S^2J_0+\tfrac38\varepsilon^2(2L/\nu)
+ &\le \tfrac38\varepsilon^2J
+ \left(\frac{512}{3}L^2\frac{P_0}{P}+\frac{2L}{P}\right)\\
+ &\le \tfrac38\varepsilon^2J\left(\frac23+\frac1{256}\right).
+\end{align*}
+The last bound uses $L\ge2$ and $P\ge L^{10}$.
+
+Finally, at each required prime the law has rational entries by
+counting labels. Its least common denominator $n_p$ divides $|V_p|$.
+Partition each label class into blocks of size $|V_p|/n_p$,
+retaining one place of that label per block.
+At all other indices take one block and label it by the identity.
+Keep all cones and certificates, average the local pairings in each
+block, and define gradients by replicating each input across its
+block before applying the old gradient.
+The pairing axioms, including the four-point and scaling inequalities,
+are affine in the pairing. Equal block sizes preserve $F_z$ on
+replicated inputs, so both parts of \eqref{support} hold and replication
+commutes with external products.
+
+All consulted windows start at or above $f$, since $q\nu\ge f$,
+unforced comparisons have $p^j\nu\ge f$, and $\nu\ge P\ge f$ in the
+large case. Hence the replicated window inputs agree with the old
+ones, as do the resulting $\eta$ values. The $Y_{pj}$ are constant
+on each relevant block, so the band gradient also agrees.
+The new squared directed distance is the block average of the old
+squared distances. This preserves every tested error and proves
+the assertion on place sets.
+\end{proof}
+
+All exponent changes increase or preserve the lower bound on $f$.
+Thus the implications apply with the stated field quantifiers, choosing
+the model before the actions. They give two reformulations of the
+existing trace theorem. They supply neither an independent arithmetic
+construction of the model nor a proof of a lattice integrality criterion.
+
+\begin{thebibliography}{1}
+\bibitem{gln}
+Anonymous, \emph{GLN}, Lean sources,
+\href{https://github.com/constantterm/gln/tree/9924a353b78b2920c20fdf585ae0e302d6206451}{revision \texttt{9924a353}}.
+File references above are relative to \texttt{Reciprocity/FontaineMazur}.
+For the underlying four-point axiom see also
+\texttt{BusemannPairing} in the filtration library, lines 12--19.
+\end{thebibliography}
+\end{document}

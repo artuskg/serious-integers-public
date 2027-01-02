@@ -10,7 +10,7 @@ So far: ceilings that show where that mechanism stops, a map of how the 41 depen
 
 The mathematics here was written with AI models. Every result says how it was checked: by the Lean 4.34.1 kernel, by an exact computation, or on paper with review by independent models. **We claim no human peer review for any result here.** Checking one is the most useful thing a visitor can do.
 
-[Verify a result](VERIFY.md) · [Explore an open question](QUESTIONS.md) · [Reproduce the checks](#reproduce-the-checks) · [Where to explore](#where-to-explore)
+[Contributions](#contributions) · [Verify a result](VERIFY.md) · [Explore an open question](QUESTIONS.md) · [Reproduce the checks](#reproduce-the-checks) · [Where to explore](#where-to-explore)
 
 A reference, a missing hypothesis or a counterexample can change the argument. [Comment on an issue](https://github.com/artuskg/serious-integers-public/issues) or [share a finding](CONTRIBUTING.md). No fork required.
 
@@ -185,6 +185,23 @@ Taking $S$ to be the primes dividing $D$, the $g=3$ cubic support bound would fo
 
 On $x_0^7+x_1^7+x_2^7+x_3^7=0$ over an algebraic closure of $\mathbb Q$, a computer-assisted classification finds **1,029 integral nonplanar curves of degree six**. All are smooth of genus four. [Run the seven stages](REPRODUCE.md#the-fermat-septic). A second computation there shows that the plane and quadric relations among the surface’s 147 lines have index $7^4$ in the full lattice of relations over the integers.
 
+## Contributions
+
+These notes describe constructions, estimates and counterexamples from two research programmes. Goal A asks what additional mathematics can be proved in the settings of the source papers. Goal B asks how to turn an input used by one proof into the precise witness required by another. The linked notes give full arguments or point to checked formal proofs.
+
+Each note states its hypotheses. References to Lean 4.34.1 identify the statement, proof and scope of a recorded replay. A check of one lemma does not certify the rest of the article. The collection claims no independent solution of any of the 41 starting problems.
+
+Full annotated index: [CONTRIBUTIONS.md](CONTRIBUTIONS.md) · LaTeX source: [CONTRIBUTIONS.tex](CONTRIBUTIONS.tex).
+
+- **Goal A · Constructions and bounds — Tensor prices and compression (5):** [Cyclic deformation on the plane](notes/goal-a/cyclic-deformation.tex) · [The two-letter square](notes/goal-a/two-letter-grid.tex) · [Crossed wires at four fixed sites](notes/goal-a/crossed-wires.tex) · [Gram matrices and oblique grids](notes/goal-a/gram-compression.tex) · [Charged swaps and chord menus](notes/goal-a/swap-and-chords.tex)
+- **Goal A · Constructions and bounds — Flags and group actions (2):** [One countable table of flags](notes/goal-a/countable-table.tex) · [Reconstruction of finite solvable actions](notes/goal-a/solvable-actions.tex)
+- **Goal A · Constructions and bounds — Field discriminants (5):** [Three disks and critical fields](notes/goal-a/three-disks.tex) · [Short intervals of coefficients](notes/goal-a/coefficient-intervals.tex) · [Simultaneous proximity](notes/goal-a/cluster-proximity.tex) · [Ramified primes in coefficient boxes](notes/goal-a/ramified-primes.tex) · [Horizontal Wronskians](notes/goal-a/horizontal-rank.tex)
+- **Goal A · Constructions and bounds — Five sections (4):** [Residues and successive minors](notes/goal-a/residue-minors.tex) · [Terminal edges](notes/goal-a/terminal-edges.tex) · [Multiplicative relations](notes/goal-a/five-section-relations.tex) · [Four active columns](notes/goal-a/four-active-columns.tex)
+- **Goal A · Constructions and bounds — Witt polynomials and arithmetic height (11):** [Iterated translations](notes/goal-a/witt-iterates.tex) · [Moving lifts](notes/goal-a/moving-lifts.tex) · [Additive pencils and shifts](notes/goal-a/additive-pencils.tex) · [Repeated signed cuts](notes/goal-a/signed-cuts.tex) · [Signed profiles](notes/goal-a/signed-profiles.tex) · [The binary carry](notes/goal-a/binary-carry.tex) · [Interpolation on a carry curve](notes/goal-a/carry-curve.tex) · [Lifting digit records](notes/goal-a/carry-lifts.tex) · [Three directions and digit codes](notes/goal-a/digit-budgets.tex) · [A trinomial family](notes/goal-a/trinomial-family.tex) · [Taylor kernels and rational interpolation](notes/goal-a/taylor-boxes.tex)
+- **Goal B · Transfers between proofs — Lean constructions (5):** [Crossing and signed dyadic cycles](notes/goal-b/crossing-and-cycles.tex) · [Rational flats and grids](notes/goal-b/flats-and-grids.tex) · [Marked packets](notes/goal-b/marked-packets.tex) · [The calendar sign](notes/goal-b/calendar-sign.tex) · [Exceptional bases](notes/goal-b/exceptional-bases.tex)
+- **Goal B · Transfers between proofs — Arithmetic and analytic transfers (8):** [Prime-power grids](notes/goal-b/prime-power-grid.tex) · [Escape from trace lists](notes/goal-b/trace-escape.tex) · [Finite index of the centre](notes/goal-b/finite-centre.tex) · [Changing depth](notes/goal-b/depth-transfer.tex) · [Finite tests](notes/goal-b/finite-tests.tex) · [Transport along group actions](notes/goal-b/action-transport.tex) · [Residue sections](notes/goal-b/residue-sections.tex) · [Two arithmetic translations](notes/goal-b/arithmetic-transfers.tex)
+- **Goal B · Transfers between proofs — Finite models and comparison tests (3):** [The closing corner](notes/goal-b/closing-corner.tex) · [Cycle covers on powers of curves](notes/goal-b/cycle-covers.tex) · [Swap rank](notes/goal-b/swap-rank.tex)
+
 ## Where our own proofs stand
 
 The table counts our own proofs of whole statements and nothing else. A statement counts only when the proof covers all of it, with the original hypotheses, constants and quantifiers. **Gate C** admits accepted external Lean 4.34.1 theorems as inputs. **Gate D** admits none. The published proofs of the 41 are left out on purpose: reproducing a published proof earns nothing in this count. The anchors are [six benchmark problems](STRENGTH_LEDGER.md#1-six-canonical-anchors) around which the statements cluster.
@@ -233,6 +250,7 @@ The packaged driver awaits its first independent end-to-end kernel run. Rows 27 
 ## Where to explore
 
 - **Start with one proof.** [Why the four-term bound skips eight](notes/why-eight.md) is complete and short. [Reproduce three results](REPRODUCE.md) takes it to the command line.
+- **Contributions.** [Annotated index of 43 LaTeX notes](CONTRIBUTIONS.md) ([LaTeX source](CONTRIBUTIONS.tex)) across Goal A and Goal B
 - **The statements.** [All 41 Lean files](statements_only/statements_only/), unchanged.
 - **Where things stand.** [Status by statement](STATUS.md) · [Evidence ledger](STRENGTH_LEDGER.md) · [Claim index](CLAIMS.md) · [Numbered results](RESULTS.md), where no entry has a permanent number yet · [Corrections](attacks/wave-20/ACTIVE_ERRATA.md) · [Timestamps of the public commits](timestamps/README.md)
 - **Check something.** [Verification requests](VERIFY.md) · [Lean replay guide](LEAN.md) · [Reproduction bundle](attacks/wave-24/repro/)

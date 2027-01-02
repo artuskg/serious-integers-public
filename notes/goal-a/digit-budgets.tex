@@ -1,0 +1,360 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\DeclareMathOperator{\ord}{ord}
+\title{Witt length for three directions and the cost of keeping digit codes}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+The existence of a nonzero auxiliary polynomial for three Witt loci bounds
+the ratio of its required order to its excess weight by a harmonic sum.
+The bound applies independently of the dimension count used to construct
+the polynomial. Even after allowing the losses from differentiation,
+the three rational directions require length exponential in the reciprocal
+tolerance. At the subsequent matrix stage, disjoint sets of rows let
+different digit codes share columns and variables at a logarithmic cost.
+\end{abstract}
+
+\section{From three substitutions to two centres}
+
+Let \(K\) be a field of prime characteristic \(p\). Use \(p\)-typical Witt
+vectors of length \(s=m+1\), with \(m\ge1\). Their operations are the
+usual integral Witt polynomials reduced to \(K\), and \([t]=(t,0,\ldots,0)\).
+Give slot \(j\) raw weight \(p^j\) and put \(A=p^m\). Unless indicated
+otherwise, weights and orders are divided by \(A\). The weight of a nonzero
+polynomial is the largest weight in its support. Write
+\(H=H_{m-1}\), where \(H_n=\sum_{j=1}^n1/j\) and \(H_0=0\).
+
+For a polynomial \(P(X,Y)\) in the slots of two vectors define
+\[
+ P_0(X,Y)=P(X,Y),\qquad P_1(X,Y)=P(Y,X),\qquad
+ P_2(X,Y)=P(X-Y,Y).
+\]
+All vector operations, including subtraction, are Witt operations.
+A power test at \(e>0\) with bound \(b_e\) means
+\begin{equation}\label{eq:loci}
+ A^{-1}\ord_{u_0} P_\ell(U^e W,Z)\ \ge b_e
+ \quad (\ell=0,1,2).
+\end{equation}
+The slots of \(U,W,Z\) are independent indeterminates, \(u_0\) is the
+base slot of \(U\), and \(\ord\) here is the ordinary order before
+division by \(A\). These are polynomial identities of divisibility.
+
+\begin{lemma}\label{lem:extract}
+Suppose \(P\ne0\) has total weight at most \(N\), weight in \(X\)
+at most \(M\), and satisfies \eqref{eq:loci} for a set of exponents.
+There is a nonzero polynomial \(F\) of one Witt vector, of weight
+\(q\le M\), such that for \(c=0,1\) and each tested \(e\),
+\begin{align}
+ a_{c,k}&=-A^{-1}\ord_{u_0} F([c]+U^k w),\label{eq:poles}\\
+ a_{c,e}&\le-b_e,\qquad a_{c,-e}\le eN-b_e.\label{eq:bounds}
+\end{align}
+Here \(w\) is independent, and negative powers are taken after inverting
+\(u_0\). The substitution in \(w\) is invertible there, so its order
+is finite. For \(p\nmid e\) it suffices to test with \(W=1\).
+\end{lemma}
+
+\begin{proof}
+We use the principal-unit extraction of Pineda Montoya
+\cite[Prop.~16.6 and \S40.1]{pm}, tracking the separate weight and
+both signs. Recall that multiplication by \([t]\) scales slot \(j\)
+by \(t^{p^j}\). Multiplication of two principal units (base slot \(1\))
+adds their \(j\)-th slots up to a polynomial in earlier slots, for
+\(j>0\). Indeed in the ghost polynomial
+\(\sum_{r=0}^j p^r x_r^{p^{j-r}}\), the last slot occurs only as
+\(p^j x_j\). In the product of the ghosts the two linear coefficients
+after division by \(p^j\) reduce to \(1\) and the cross term disappears.
+The scaling formula follows directly from the same ghosts over the
+integers.
+
+For the assertion about \(W=1\), work over an algebraic extension of
+the fraction field of the slots of \(W\). There \(W=[w_0]V\) with
+\(V\) principal. Take an \(e\)-th root of \(w_0\) and solve for an
+\(e\)-th root of \(V\) slot by slot, with diagonal \(e\). Replacing
+\(U\) by \(U W^{1/e}\) in the test with \(W=1\) preserves divisibility
+since the base changes by a unit. The coefficient extension is injective,
+so the bound holds in the original polynomial ring.
+
+Choose a nonzero homogeneous part of \(P\), of weight \(n\le N\).
+It satisfies the same tests by scaling \(W,Z\) by \([t]\) and
+extracting \(t^{An}\). Denote this part by \(P^*\).
+In \(P^*(VX,VY)\), \(V=(1,v_1,\ldots,v_m)\), take the coefficient
+\(Q\) of the lexicographically largest exponent tuple in
+\(v_m,\ldots,v_1\). The expansion is nonzero at \(V=1\). Replacing
+\(W,Z\) by \(VW,VZ\) shows that each coefficient passes the tests.
+Scaling either vector by \([t]\) commutes with \(V\), so the separate
+weight bound survives. For an independent principal unit \(V'\), the
+triangular substitution \(V\mapsto VV'\) preserves the top coefficient.
+Thus \(Q(V'X,V'Y)=Q(X,Y)\).
+
+Writing \(Y=[y_0]V'\) after inverting \(y_0\) now gives
+\[
+ Q(X,Y)=y_0^{An} F(-X/Y),\qquad F(T)=Q(-T,1).
+\]
+Consequently \(F\ne0\), and its weight is at most \(M\) since negation
+commutes with scaling. In tests \(0,2\) put \(Z=1,W=-w\). In test
+\(1\) put \(W=1,Z=-w-[c]U^e\). The latter yields
+\(u_0^{eAn} F([c]+U^{-e}w)\). All these substitutions in the original
+tests are integral at \(u_0\). This proves \eqref{eq:bounds}.
+\end{proof}
+
+\paragraph{Signed order estimate used below.}
+We state the input from the companion paper \cite[Thm.~4, Signed profile]{sp}
+explicitly. For any nonzero \(F\) as in \eqref{eq:poles}, let
+\(A_k=(a_{0,k}+a_{1,k})/2\). Fix \(p\ge5\) and an integer \(3\le R<p\).
+Set
+\[
+ a=1-1/R,\quad \beta=\frac R{R-2},\quad
+ h=-\frac{2A_R+Rq}{R-2},\quad
+ E=A_1+A_{-1}+A_2+A_{-2}-4h.
+\]
+Use the estimate with digit parameter \(p-1\), so
+\(\tau=3(p-1)/(2p)\). For
+\(\max(\tau,2a/\tau)\le T<2a\), write \(\gamma=2a-T\).
+The input is
+\begin{equation}\label{eq:profile}
+ E\ge0,\qquad
+ 0\le 2A_R/R+Tq+\gamma\kappa H E,
+ \qquad
+ \kappa=\begin{cases}
+ 1 & m-1<2p,\\
+ 5/4+1/(2(p-1)) & m-1\ge2p .
+ \end{cases}
+\end{equation}
+When \(p>\max(m,R)\) and \(R\ge5\) we can take
+\(T=3/2\), since \(2a/\tau\le4/3\). Then \(\kappa=1\) and
+\(\gamma=(R-4)/(2R)\). In the next two applications only the orders
+for \(e=1,2,R\) enter.
+
+\section{The three-locus bound without a counting hypothesis}
+
+\begin{theorem}\label{thm:ceiling}
+Fix integers \(m,i\ge1\) and \(D,N\ge0\), and put \(J=N-2D\).
+Suppose that for arbitrarily large primes \(p\) there is a nonzero
+homogeneous \(P\) of weight \(N\) over a field of characteristic \(p\).
+Each vector has weight at most \(N-D-i\) in every monomial, and
+\eqref{eq:loci} holds with \(b_e=(e-1)D\) for all positive \(e\)
+prime to \(p\). Then \(J\ge2i\) and
+\begin{equation}\label{eq:ceiling}
+ D\le (3+4H)(J-i)+3HJ\le(3+7H)J.
+\end{equation}
+At any single prime \(p\ge5\) the same polynomial hypotheses imply
+\(D\le(19+165H/8)J\).
+\end{theorem}
+
+\begin{proof}
+The two caps sum to at least \(N\), giving \(J\ge2i\).
+Lemma~\ref{lem:extract} gives
+\(q\le D+J-i\) and \(A_R\le-(R-1)D\), hence
+\(h\ge D-\beta(J-i)\). The two mean pole orders at \(1,-1\) sum to at most
+\(N\), and those at \(2,-2\) sum to at most \(2N-2D\). Thus
+\[
+ E\le3J+4\beta(J-i).
+\]
+Substitution in \eqref{eq:profile} and division by \(\gamma>0\) give
+\[
+ D\le \frac{T}{\gamma}(J-i)+
+ \kappa H\bigl(3J+4\beta(J-i)\bigr).
+\]
+For each integer \(R\ge5\) choose an available \(p>\max(m,R)\).
+Then \(T/\gamma=3R/(R-4)\) and \(\kappa=1\). Letting \(R\) tend
+to infinity proves \eqref{eq:ceiling}.
+
+For a single \(p\ge5\) choose \(R=p-1\). At \(p=5\) take \(T=5/4\)
+(\(\tau=6/5\)), and at \(p\ge7\) take \(T=3/2\), since the condition
+on \(T\) is independent of \(m\). We have \(T/\gamma=5\) at \(p=5\) and
+\(T/\gamma\le9\) for \(R\ge6\), so in particular \(T/\gamma\le19\),
+\(\beta\le3\), and \(\kappa\le11/8\). The stated bound follows.
+\end{proof}
+
+The hypotheses hold for the auxiliary polynomial requested in the
+anonymous GLN development \cite{gln}. Its stronger conditions test
+every coefficient of the expansion under Witt addition of increments,
+with allowance \(e+m+1\) times the normalized weight of the increment
+monomial. Taking the constant term gives exactly \eqref{eq:loci}.
+No numerical condition on the supply of coefficients is needed here.
+Pineda Montoya \cite[Thm.~40.1 and Cor.~42.2]{pm} gives a gap of
+at least \(1/(10s)\) from \(1/2\) for the optimal common order divided
+by weight, including a version with power conditions. The rank
+obstruction \cite[Thm.~32.1 and \S57]{pm} leaves open whether a nonzero
+subspace survives the count. Inequality~\eqref{eq:ceiling} tests
+existence directly in the family stated above. It gives no isolated
+prime bound at \(2\) or \(3\).
+
+\section{Length after differentiation}
+
+Use the three pullbacks \(P_\ell\) above. These are the rational
+directions in OpenAI's work \cite{oa}. Give each prime its own positive
+raw degree budget \(B\), and suppose \(P\ne0\) has raw weight at most
+\(B\). For each \(P_\ell\) require the bounds
+\begin{align*}
+ \text{raw weight in the first vector of each monomial}
+ &\ \ge (1/2-\alpha)B,\\
+ \ord_{u_0}P_\ell(U^e,Z)&\ \ge ((e-1)/2-\lambda e)B .
+\end{align*}
+For the post-differentiation condition \(\mathrm{TargetGood}\), take
+\(\alpha=\varepsilon,\lambda=3\varepsilon/2\) and \(1\le e<p\).
+For the homogeneous pre-differentiation condition \(\mathrm{Strong}\),
+take \(\alpha=\varepsilon/4,\lambda=\varepsilon\), require all \(e\ge1\),
+and impose homogeneity of raw weight \(B\).
+
+\begin{theorem}\label{thm:length}
+Fix \(s=m+1\ge2\) and \(\varepsilon>0\). Existence for arbitrarily
+large primes in either case implies the corresponding bound
+\[
+ \begin{array}{ll}
+ \mathrm{TargetGood} & 1\le\varepsilon(18+44H_{s-2}),\\
+ \mathrm{Strong} & 1\le\varepsilon(19/2+26H_{s-2}).
+ \end{array}
+\]
+In particular the first case for \(s\ge3\) requires
+\(\log(s-2)\ge 1/(44\varepsilon)-31/22\).
+\end{theorem}
+
+\begin{proof}
+Write \(N=B/A\), \(d=N/2\). The identity and swap give a minimum
+\(d-\alpha N\) in each block. Subtracting from the total cap gives
+an upper bound \(d+\alpha N\) in each block, even for inhomogeneous
+\(P\). Use Lemma~\ref{lem:extract} for \(e=1,2,R\) with
+\(p>\max(m,R)\), \(R\ge5\). Take \(b_1=0\) by polynomiality and
+\(b_e=(e-1)d-\lambda eN\) for \(e=2,R\). Then
+\[
+ q\le d+\alpha N,\qquad
+ A_R\le-(R-1)d+\lambda RN,\qquad
+ h\ge d-\beta(\alpha+2\lambda)N.
+\]
+Since \(A_e+A_{-e}\le eN-2b_e\), we get
+\(E\le[4\lambda+4\beta(\alpha+2\lambda)]N\).
+After division by \(N>0\), \eqref{eq:profile} gives
+\[
+ \gamma/2\le 2\lambda+3\alpha/2+
+ \gamma H[4\lambda+4\beta(\alpha+2\lambda)].
+\]
+This has no dependence on \(B\). Choose a sufficiently large prime for
+each \(R\) and let \(R\to\infty\). Then \(\gamma\to1/2,\ \beta\to1\),
+so
+\[
+ 1/2\le4\lambda+3\alpha+H(4\alpha+12\lambda).
+\]
+Inserting the two pairs gives the claims, using \(H_n\le1+\log n\)
+for \(n\ge1\) in the last assertion.
+\end{proof}
+
+OpenAI's line nonvanishing theorem \cite{oa} uses
+\(0<\varepsilon\le1/100\), \(\varepsilon\log s\ge40\), and
+\(B=T p^{s-1}\) with integral \(T\ge s^6+2\). For all sufficiently
+large primes it supplies a polynomial over a perfect field for
+invertible directions and an admissible target. For our three directions
+the base slots of \(x,y,x+y\) must be nonzero. Taking \(x=y=1\) works
+in odd characteristic. A nonzero value implies \(P\ne0\), the only
+consequence of the target used here. Extraction need not preserve
+the value. Theorem~\ref{thm:length} does not constrain a construction
+that starts directly with matrix certificates.
+
+\section{Disjoint rows for different digit codes}
+
+The matrix condition in \cite{oa} has an asymmetry. All alternatives
+must agree at every label, but the identity is required only at the
+chosen target. We give the details because different labels can have
+the same centre.
+
+Partition the labels \(j\) by code \(c(j)\), with \(h\ge1\) distinct codes.
+In the digit application a code records the digit counts of the factors.
+Fix common Witt variable axes, centres \(z_j\) on those axes, a
+nonempty finite column set \(C\), and finite row sets \(R_c\) with
+\(\max_c |R_c|>0\). A probe \(M_{j,\ell}\) is an
+\(R_{c(j)}\)-by-\(C\) matrix over \(K\), with distinguished alternative
+\(0\). Write \(f\equiv_j g\) when every monomial of
+\((f-g)(z_j+X)\) has raw weight strictly greater than a fixed radius
+\(r\), entrywise for matrices.
+
+For a target \(i\) of code \(c\), a local certificate is a
+\(C\)-by-\(R_c\) polynomial matrix \(G_i\) whose entries have all raw
+weights at most \(b\), satisfying
+\[
+ G_i M_{j,0}\equiv_j G_i M_{j,\ell}
+ \quad(c(j)=c,\ \text{all }\ell),\qquad
+ G_i M_{i,0}\equiv_i I_C .
+\]
+
+\begin{proposition}
+All probes can be placed on one row set \(R\) with the same columns
+and axes. Each local certificate then works for all labels at its
+original target, degree and radius. Moreover
+\[
+ \log\frac{|R|}{|C|}
+ \le \log h+\log\frac{\max_c|R_c|}{|C|}.
+\]
+For integer probes this operation preserves the condition
+\(\mathrm{GoodProbe}\) with the same saving and height.
+\end{proposition}
+
+\begin{proof}
+Take \(R=\coprod_c R_c\). Extend each probe by zero on the other
+rows and each \(G_i\) by zero on the other columns indexed by \(R\).
+The zero polynomial has empty support and satisfies the degree bound.
+Writing tildes for the extensions gives the polynomial identity
+\[
+ \widetilde G_i\widetilde M_{j,\ell}=
+ \begin{cases}
+ G_iM_{j,\ell} & c(j)=c(i),\\
+ 0 & c(j)\ne c(i).
+ \end{cases}
+\]
+The zero difference has empty support after translation too, so all
+off-block congruences hold at every radius. On the target block
+the old congruences include the identity. The size bound follows from
+\(|R|=\sum_c|R_c|\le h\max_c|R_c|\).
+
+For each integer probe triple, \(\mathrm{GoodProbe}\) at saving \(u\)
+and height \(v\) requires positive pairwise coprime divisors
+\(d_0,d_1,d_2\) of the respective matrices, entry bounds \(e^{3v}\)
+in absolute value and the additional bound \(e^{-u}d_0d_1d_2\) for
+the first matrix. Its first matrix must have row support disjoint from
+each of the other two. Zero rows preserve all these requirements, and
+extension commutes with reduction to \(K\).
+\end{proof}
+
+For example, over \(\mathbb F_{11}\) take two codes at a single centre,
+with one column and three alternatives each. On identified rows let
+the columns be \(2e_0,3e_1,7e_2\) and \(2e_0,5e_1,7e_2\), using
+standard basis vectors. At radius zero a certificate for either target
+would require \(2g_0=3g_1=5g_1=1\) at the centre, an impossibility.
+Separate rows allow constant certificates \((6,4,8)\) and \((6,9,8)\)
+on their own blocks, valid at every radius.
+
+OpenAI's rational assembly \cite{oa} takes a sublist with constant
+digit counts and then selects simultaneous targets. The proposition
+permits retaining different codes when their local certificates are
+available together. It supplies neither those certificates nor an
+improved tower bound for the \(abc\) problem, and no other statement
+of this note gives an arithmetic height bound.
+
+\begin{thebibliography}{9}
+\bibitem{pm} Santiago Pineda Montoya,
+\emph{Witt auxiliary forms for the \(abc\) method. Directional orders,
+powers and ranks}, \href{https://hexagonmath.org/pdf/2612.02109v1}
+{Hexagon 2612.02109v1}.
+\bibitem{sp} Serious Integers,
+\emph{Signed pole orders of Witt polynomials at a single prime},
+companion paper, signed profile theorem.
+\bibitem{gln} Anonymous, \href{https://github.com/constantterm/gln/tree/9924a353b78b2920c20fdf585ae0e302d6206451}
+{GLN, revision \texttt{9924a353}}. See \emph{AuxiliaryPolynomial}
+in the number field development and the Witt polynomial definitions
+of \emph{valGe} and the zeroth derivative.
+\bibitem{oa} OpenAI, \emph{The \(abc\) conjecture},
+\href{https://github.com/openai/math/tree/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/ABC}
+{supporting library, revision \texttt{a2bbc6fd}}.
+See \emph{Count} and \emph{Vanishing} for the two directional conditions,
+\emph{Effective.Line.nonvanishing} for the pointwise theorem, and
+\emph{HasCert}, \emph{GoodProbe}, \emph{const\_sublist},
+\emph{selectTargets} and \emph{assemble} for the matrix and list conditions.
+\end{thebibliography}
+\end{document}

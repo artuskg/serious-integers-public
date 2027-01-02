@@ -1,0 +1,378 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\rad}{\operatorname{rad}}
+\newcommand{\idealnorm}{\mathrm N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\fp}{\mathfrak p}
+\newcommand{\badprimes}{\mathcal S}
+\newcommand{\px}{\mathcal X}
+\newcommand{\py}{\mathcal Y}
+\newcommand{\pz}{\mathcal Z}
+\title{Fixed finite orders and bounded equations\\on a trinomial hypersurface}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We factor \(a/c\), \(b/c\) and the radical of \(abc\) for primitive \(a+b=c\)
+over a totally real multiquadratic field. Allowing the radical to vary
+by a unit gives a box of rank \(3k-2\) with constant orders at every
+finite prime. At each point, every equation within explicit degree
+and coefficient height bounds is a polynomial multiple of one trinomial.
+A common choice of unit exponents also controls the logarithms of all
+other bounded evaluations at every embedding. We quantify the remaining
+transverse tangent problem.
+\end{abstract}
+
+\section{The family}
+Let \(a,b\) be coprime positive integers. Write
+\[
+ c=a+b,\quad x=a/c,\quad z=\rad(abc),\quad H=\log c,\quad L=\log z,
+\]
+where the radical is the product of the distinct prime factors.
+In three lists of \(k\) variables write
+\[
+ \px=\prod_i X_i,\qquad \py=\prod_i Y_i,\qquad
+ \pz=\prod_i Z_i,\qquad f=\px+\py-1.
+\]
+Keeping \(\pz=z\) can leave extra equations invariant under a change
+of factors. The small example \((a,b,c)=(1,8,9)\) gives
+\(\px\pz^2=4\) when \(\px=x\). We will keep only the finite
+orders of this third product.
+
+Fix integers \(k\ge4,\ D\ge1\). Let \(d=2^s\) be the least power of
+two at least \(2k\). Take \(F=\Q(\sqrt{p_1},\ldots,\sqrt{p_s})\) for
+the first \(s\) primes. Use natural logarithms and put
+\[
+ \delta=d^{-1}\log|\operatorname{disc} F|,\qquad
+ E=\delta/2+\log 2,\qquad \mu(\fp)=d^{-1}\log\idealnorm\fp .
+\]
+Extend \(\mu\) additively to sets of prime ideals. We use the absolute
+logarithmic Weil height, given for \(t\in F^\times\) by
+\[
+ h(t)=d^{-1}\sum_{\sigma:F\hookrightarrow\mathbb R}
+          \log^+|\sigma t|
+       +\sum_{\fp}\mu(\fp)\max(0,-\ord_{\fp} t).
+\]
+Here \(h(0)=0\). The product formula gives \(h(t^{-1})=h(t)\).
+Use parameters
+\[
+ m=(D+1)^{3k},\qquad J=16H/k,\qquad A=J/m^{20},\qquad
+ B=20d m^3(A+1).
+\]
+Call a polynomial in the \(3k\) variables over \(F\) bounded if its
+total degree is at most \(D\) and every coefficient has height at most
+\(A\). Let \(V\subset\Z^{3k}\) be defined by
+\(\sum_i r_{X_i}=\sum_i r_{Y_i}=0\), with no condition on \(r_Z\).
+
+\begin{theorem}\label{thm:main}
+Suppose \(H\ge m^{40}\). There are \(y\in(F^\times)^{3k}\),
+\(w\in V\) with \(\|w\|_\infty\le m^2\), and an integer
+\(0\le j\le U=\lceil100(D+1)d m^4 B\rceil\) such that, for
+\(\varepsilon=1+\sqrt2\), the points
+\[
+ v(r)_l=y_l\varepsilon^{j w_l+r_l},\qquad
+ r\in V,\quad \|r\|_\infty\le B
+\]
+satisfy all the following conclusions.
+\begin{enumerate}
+\item At every point \(\px=x,\ \py=1-x,\ \pz\in z\OO_F^\times\).
+Each coordinate has height at most \(J\), and
+\(\sum_i h(Z_i)\le L+2kE+H/k^5\).
+\item All finite order vectors are independent of \(r\). The primes
+where any entry has nonzero order have mass at most \(L+4kE\).
+Outside a set \(\badprimes\) of mass at most \(4kE+d\delta<100k^5\),
+the orders are all zero or are supported at just one index \(i\),
+where the orders of \(X_i,Y_i,Z_i\) are
+\[
+  (e,0,1),\qquad (0,e,1),\qquad\text{or}\qquad (-e,-e,1)
+  \qquad(e\ge1).
+\]
+\item For each \(r\) and each bounded \(P\),
+\[
+ P(v(r))=0\quad\Longleftrightarrow\quad
+ P\in(f)\subset F[X_1,\ldots,X_k,Y_1,\ldots,Y_k,Z_1,\ldots,Z_k].
+\]
+For each bounded \(P\notin(f)\) and each embedding \(\sigma\)
+there is an affine function \(\ell_{P,\sigma}\) such that throughout
+the box
+\[
+ \left|\log|\sigma(P(v(r)))|-\ell_{P,\sigma}(r)\right|\le e^{-B}.
+\]
+\end{enumerate}
+\end{theorem}
+
+The first \(k-1\) entries of each of \(r_X,r_Y\) and all entries of
+\(r_Z\) can independently run from \(0\) to \(\lfloor B/k\rfloor\),
+with the last two dependent entries fixed by the sums.
+Thus the box contains a grid of rank \(3k-2\) of distinct points.
+If \(D<k\) the only bounded equation is zero. Without the coefficient
+restriction every point admits linear equations over \(F\).
+
+\section{Assigning primes and choosing factors}
+
+The square classes of the \(p_i\) are independent. Indeed, inductively,
+any square root of a rational number in the preceding field is a
+simultaneous eigenvector of its sign changes, hence a rational multiple
+of a product of the preceding square roots. Prime valuations exclude
+the next square root. Thus \(F\) is totally real of degree \(d<4k\).
+The \(d\) products of subsets of the square roots span an order.
+The columns of their embedding matrix are orthogonal by the sign
+changes, giving discriminant \(d^d(\prod_i p_i)^{d/2}\).
+By divisibility of discriminants and Bertrand's postulate \(p_i\le2^i\),
+\[
+ \delta\le\log d+\tfrac12\sum_{i=1}^s i\log2\le 10k^2,\qquad
+ E\le6k^2 .
+\]
+Every residue degree is at most two, since the residue Galois group
+is cyclic and a quotient of a group of exponent at most two.
+
+Distribute the prime ideal factors of \((abc)\) into \(k\) boxes
+with weight \(\mu(\fp)\) per copy. At unramified \(p\) keep all copies
+of a given \(\fp\mid p\) together. Their combined weight is at most
+\(2\ord_p(abc)\log p/d\le H/k\), since only one of \(a,b,c\) is
+divisible by \(p\). At ramified \(p\) assign individual copies,
+each of weight at most \(H/k\). Always use a least loaded box.
+The total weight is at most \(3H\), so just before its last addition
+each box receiving a factor has weight at most \(3H/k\).
+Each final weight is at most \(4H/k\).
+
+For \(t=a,b,c\) restrict this assignment to \((t)\), obtaining ideals
+\(I_i(t)\) with product \((t)\). For \(t=z\) and each \(\fp\mid abc\) above \(p\), keep
+\(\ord_{\fp}p\) copies of \(\fp\), each in its original box.
+Again the product is \((t)\). For any of the four lists write
+\(\beta_i=d^{-1}\log\idealnorm I_i(t)\). Thus
+\(\sum_i\beta_i=\log t\) and \(\beta_i\le4H/k\).
+
+For \(i<k\) choose \(0\ne\alpha_i(t)\in I_i(t)\) with all conjugates
+of modulus at most \(\exp(\beta_i+E)\).
+Indeed the ideal lattice has covolume
+\(\idealnorm I_i(t)\exp(d\delta/2)\), and the symmetric cube of this radius has
+volume greater than \(2^d\) times the covolume, as required by
+Minkowski's convex body theorem.
+Then \((\alpha_i)=I_i C_i\) with \(C_i\) integral and
+\(d^{-1}\log\idealnorm C_i\le E\) by the norm bound.
+Take \(\alpha_k=t/\prod_{i<k}\alpha_i\).
+The ideal of its inverse is \(\prod_{i<k}C_i/I_k\), and
+\(|\sigma(\alpha_k^{-1})|\le\exp(-\beta_k+(k-1)E)\).
+Consequently
+\[
+ h(\alpha_i)\le\beta_i+E\quad(i<k),\qquad
+ h(\alpha_k)\le\beta_k+(k-1)E.
+\]
+Set \(y_{X_i}=\alpha_i(a)/\alpha_i(c)\),
+\(y_{Y_i}=\alpha_i(b)/\alpha_i(c)\) and \(y_{Z_i}=\alpha_i(z)\).
+The products are \(x,1-x,z\). Every height is at most \(8H/k+2kE\),
+and the \(Z\)-heights sum to at most \(L+2kE\).
+
+The primes above divisors of \(abc\) have mass at most \(L\), since
+the mass above \(p\) is at most \(\log p\). By ideal factorization the
+prime divisors of each \(C_i\) have mass at most
+\(d^{-1}\log\idealnorm C_i\le E\), adding at most \(4kE\) in the four lists.
+Include their prime divisors and all primes over ramified rational
+primes in \(\badprimes\). The latter cost at most \(d\delta\) since each such
+rational prime divides the field discriminant. This proves both mass
+bounds. Elsewhere the original assignment gives exactly the three
+possible nonzero patterns of Theorem~\ref{thm:main}. All subsequent
+changes multiply coordinates by units.
+
+\section{Separating evaluations simultaneously}
+
+\begin{lemma}\label{lem:cover}
+Let \(K\) have degree \(d\) and a real embedding \(\sigma\).
+Fix \(m\ge2\) elements \(t_i\) of \(K\), and \(A\ge0\).
+The values
+\[
+ \log\left|\sigma\left(\sum_{i=1}^m c_i t_i\right)\right|,
+ \qquad c_i\in K,\quad h(c_i)\le A,\quad \sum_i c_i t_i\ne0,
+\]
+are covered by at most \(m\) intervals of radius \(B=20d m^3(A+1)\).
+\end{lemma}
+\begin{proof}
+Otherwise one can select \(m+1\) values mutually more than \(B\)
+apart by avoiding the intervals centered at previous choices.
+Take a minimally dependent subset of their coefficient rows.
+If there are \(q+1\) such rows, choose \(q\) independent columns.
+Their signed maximal minors give a relation on all columns, with
+every multiplier nonzero by minimality. Each minor has height at most
+\(M=m^2A+\log(m!)\). At each place bound its modulus by the product
+of the maxima of one and the moduli of all entries, with an extra
+factor \(m!\) at infinity, then take normalized logarithmic sums.
+The absolute logarithm of the modulus of each multiplier at \(\sigma\)
+is at most \(dM\), by the height bound for it and its inverse.
+In the resulting relation among the evaluations the largest term
+dominates the sum of the others since \(B-2dM>\log m\).
+\end{proof}
+
+For a consequence at one embedding, let \(\eta\) be a unit with
+\(\log|\sigma\eta|\ge1/2\). Give any tuple of nonzero elements of \(K\)
+integer weights \(w_l\) and take \(m\) at least the number of monomials
+of degree at most \(D\). Apply the lemma to their values, padding with
+zeros. Group terms of a bounded polynomial by weight \(h=w\cdot I\)
+of the exponent vector \(I\). For every pair of distinct weights and
+every pair of interval centers \(s,s'\), discard the integers satisfying
+\[
+ |j(h-h')\log|\sigma\eta|+s-s'|\le3B .
+\]
+This discards at most \(m^4(12B+1)\) integers. Some
+\(0\le j\le\lceil100m^4B\rceil\) therefore separates all nonzero
+group values after twisting coordinate \(l\) by \(\eta^{j w_l}\).
+Their log magnitudes differ by more than \(B\), so their sum can
+vanish only if every group vanishes. This single exponent works
+independently of the coefficients.
+
+\section{Identifying the equations}
+
+Give the \(3k-2\) free entries of \(w\) consecutive powers of \(2D+1\)
+starting with \(1\), and complete the two zero sums. The sum of these
+powers is at most \((2D+1)^{3k}\le m^2\).
+For monomials of degree at most \(D\) the digits of the weight are
+\[
+ I_{X_i}-I_{X_k},\quad I_{Y_i}-I_{Y_k}\quad (i<k),\qquad
+ I_{Z_i}\quad (i\le k).
+\]
+Equal weights force equal digits by successive reduction modulo
+\(2D+1\), since each digit difference has modulus at most \(2D\).
+Thus \(r\cdot I\) is also constant in each group for every \(r\in V\).
+
+Let \(P_h\) be one nonempty group. Factoring out the monomial of
+coordinatewise minimum exponents leaves \(Q(\px,\py)\).
+Indeed the differences within each of the \(X,Y\) lists are constant
+across the group, so the remaining exponents within each list are
+equal. The \(Z\)-exponents disappear. The pairs of remaining powers
+are distinct, their sums are at most \(D\), and the coefficients are
+unchanged.
+
+Suppose \(P_h(y)=0\). Then \(R(T)=Q(T,1-T)\) vanishes at \(x\).
+If \(R\ne0\), its projective coefficient height (the normalized sum
+of local log maximum coefficient moduli) is at most
+\(mA+D\log2+\log m\). At finite places the substitution costs nothing,
+and at infinity the binomial expansions cost a factor at most \(m2^D\).
+The original log maximum is bounded above by the sum of the positive
+coefficient logs at each place. A root has height at most the
+projective height plus \(\log2\), by dividing by the leading
+coefficient and using the local root bound, with factor two at
+infinity and one elsewhere. The leading coefficient cancels by the
+product formula. This would give
+\[
+ H=h(x)\le mA+D\log2+\log(2m)\le4mA<H,
+\]
+using \(A\ge1\) and \(m\ge2^{3k}\).
+Hence \(R=0\), and division in the second variable gives
+\(Q(S,T)\in(S+T-1)\). In particular \(P_h\in(f)\) in the ordinary
+polynomial ring.
+
+Apply Lemma~\ref{lem:cover} at every embedding to the monomial values
+at \(y\). Put \(\lambda_\sigma=\log|\sigma\varepsilon|\), so
+\(1/2\le|\lambda_\sigma|\le1\). As before, for each embedding,
+pair of distinct weights and pair of centers, discard \(j\) with
+\[
+ |j(h-h')\lambda_\sigma+s-s'|\le(2D+7)B.
+\]
+At most \(d m^4(4(2D+7)B+1)<U\) integers are discarded.
+For a remaining integer \(0\le j\le U\), a nonzero group contributes
+a term with log magnitude
+\[
+ \log|\sigma P_h(y)|+(jh+r\cdot I)\lambda_\sigma .
+\]
+Each pair loses at most \(2B\) to the interval radii and \(2DB\)
+to the perturbation. Its ordering is fixed and its gap exceeds \(5B\).
+If \(P\notin(f)\), some group is nonzero at \(y\), so the largest
+term dominates. The relative error from the others is at most
+\(m e^{-5B}\), giving log error at most \(2m e^{-5B}\le e^{-B}\)
+from the displayed affine function of the largest term.
+Conversely \(f\) vanishes throughout the box.
+
+Finally \(h(\varepsilon)<1\), \(B\le160k m^3A\) and \(D+1\le m\).
+The increase of each height is bounded by
+\[
+ (Um^2+B)h(\varepsilon)\le10^5 k^2 m^{10}A < H/k^6,
+\]
+where \(m^{10}>1.6\cdot10^6 k^7\) follows from \(m\ge2^{3k}\).
+Together with \(E\le6k^2\) and \(H\ge m^{40}\), this gives the two
+height bounds and completes the proof of Theorem~\ref{thm:main}.
+
+\section{The missing direction}
+
+For \(D\ge k\) the common logarithmic tangent space of the bounded
+equations through a point is exactly
+\[
+ a\sum_i\xi_{X_i}+b\sum_i\xi_{Y_i}=0.
+\]
+Indeed \(f\) itself occurs and every multiple has differential
+proportional to \(df\) there. Write \(e_{\fp}\) for the vector of
+orders of the point. Call a vector in this hyperplane over \(F\)
+admissible if for every prime and a local uniformizer \(\pi_{\fp}\)
+\[
+ \xi\in\OO_{\fp}^{3k}+\pi_{\fp}^{-1}\OO_{\fp}e_{\fp}.
+\]
+Its length for \(\xi\ne0\) is \(\log\max_{\sigma,l}|\sigma\xi_l|\).
+The two lists of coordinate differences against their last entries
+and the \(Z\)-axes give \(3k-2\) independent admissible vectors of
+length zero. Their span has both sums zero. The whole admissibility
+condition stays fixed along the box.
+
+\begin{proposition}\label{prop:transfer}
+For an integer \(u\ge2\) take \(k=(128u)^2,\ D=2^k,\ H_0=m^{40}\).
+If a triple with \(H\ge H_0\) has \(3k-1\) independent admissible
+vectors of total length at most \(\sqrt{k}J\), then
+\(H-L<H/u\). One vector with nonzero \(X\)-sum and length at most
+\(\sqrt{k}J\) also suffices.
+\end{proposition}
+\begin{proof}
+In the second case append the length-zero vectors above.
+The signed maximal minors of the matrix of rows are a nonzero scalar
+\(\alpha\) times the normal with entries \(a,b,0\) in the three lists.
+Multilinearity allows at most one row using the fractional summand
+at each prime. Thus the minors have at most simple poles on the
+support and none elsewhere. Coprimality gives the same for \(\alpha\).
+At each embedding the largest minor has modulus at least
+\(|\sigma\alpha|c/2\) and at most \((3k-1)!\exp(\sqrt{k}J)\).
+Averaging logs and using the product formula gives
+\[
+ H-L\le\sqrt{k}J+4kE+\log\bigl(2(3k-1)!\bigr).
+\]
+Here \(\sqrt{k}J=H/(8u)\), and the other terms total less than
+\(30k^3<H/(8u)\), using \(H\ge2^{120k}\).
+\end{proof}
+
+Thus a uniform supply of the missing rank would give
+\(c\le\exp(H_0)z^{u/(u-1)}\), with
+\(\log H_0=120k\log(2^k+1)\le120k(k+1)\log2\).
+The construction alone gives no such supply, so no bound for \(c\) and no
+reduction in the height of an exponential tower follows.
+
+\paragraph{Comparison.}
+Dave Goel's \href{https://hexagonmath.org/pdf/2612.02916v2}{Hexagon
+2612.02916v2}, proof of Theorem~3, already uses an elementary abelian
+extension of degree eight and a partition of places for boundary
+avoidance. Here the growing degree permits a uniform bound on the
+weight of each unramified prime power. The extra step is the common
+unit shift giving an ordinary ideal description at every point
+while keeping all finite orders fixed.
+
+Baiying Liu's \emph{An effective abc inequality over number fields},
+\href{https://hexagonmath.org/pdf/2612.13468v1}{Hexagon 2612.13468v1},
+Definitions 4.1--4.3 and Theorem~4.4, gives a nonzero short tangent
+under its system and height conditions, including (5).
+Nonvanishing alone leaves open the \(X\)-sum.
+The short tangent theorem of Levent Alp\"oge and
+\href{https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/README.md#L5-L8}{collaborators}, in Luke
+Sernau's \href{https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/New/Vojta/TangentVectors/Main.lean#L279-L296}{simplification
+at \texttt{6b1a33c1}, lines 279--296}, both with assistance from
+Anthropic software,
+offers a bounded relation or an independent family. Its stated
+degree allowance \(\kappa\) is at least \(2^{2^{(8n)^{20}}}\)
+for \(n=3k\) coordinates, and its height threshold includes a factor
+at least \(2^\kappa\). Our exclusion through \(D=2^k\) does not rule
+out that relation alternative. Neither tangent theorem is used here.
+\end{document}

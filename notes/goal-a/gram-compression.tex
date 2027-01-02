@@ -1,0 +1,427 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\E}{\mathbb E}
+\newcommand{\cat}{\mathrm{CAT}(0)}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\title{Gram optimization and oblique grids for modular tensor prices}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+At fixed cube size, a transverse pair of Euclidean sheets lets us erase
+one row of correlations and recover a definite fraction of a Rademacher
+mean deficit. If the identity matrix is excluded, this gives a uniform
+directional inequality near the optimum even through rank loss. For the
+associated tensor comparison we give a grid
+estimate independent of the smallest eigenvalue and a lifting obstruction
+that separates the distance used to charge messages from the distance used
+to test the result.
+\end{abstract}
+
+\section{Improving one pair of generators}
+
+We use OpenAI's rational modular tensor functionals \cite{flat}, with
+values divided by $\log 2$ throughout. Recall the convention. A tensor
+has finitely many local indices at sites, and a restriction applies a
+linear map at each site. A functional $F$ is additive under tensor
+product, monotone under restriction, zero on nonzero scalars, finite on
+nonzero tensors and $-\infty$ on zero. On fixed finite support the price
+of a sum is at most the larger price plus a constant depending on the
+support. Modularity requires $F(T)\le F(Y)$ whenever $Y$ supplies $T$.
+Supply means that $T\ne0$ implies $Y\ne0$ and that the following test
+holds. For every $a>1$, $e>0$, all large integers $L$ and all integers
+$0\le n\le L$, each rational multiple of $T^{\otimes n}$
+must be approximable modulo integers to entrywise error $e^L$ by a sum
+of at most $a^L$ rational multiples of restrictions of $Y^{\otimes n}$
+with local matrices in $\{0,\pm1\}$. See \cite{flat}, \emph{TF},
+\emph{Gate} and \emph{LiftDefs}.
+
+A wire is the equality tensor on two local alphabets. Write $d_F(p,q)$
+for the price of a binary wire between $p,q$. Call a distance table
+\emph{allowed} if it equals $d_F$ for some modular $F$. Distinct labels
+may coincide in this pseudometric.
+We use the following results of \cite{flat}, \emph{Dim/GeomImpl}
+and \emph{Dim/Plane/Plane}. Allowed tables are closed under pullback,
+nonnegative scaling and pointwise limits. Every such table is realized
+in a complete $\cat$ space with allowed metric. A contraction from part
+of a finite-dimensional Euclidean space to a nonempty complete $\cat$
+space extends contractively to the whole domain. For a contraction $f$
+the set where $d(f(x),f(-x))=2\norm{x}$ is convex and $f$ is isometric
+on it. We call these points saturated. For two contractions the common
+saturated points where $d(f(x),g(x))\le1$ also form a convex set,
+by convexity of distance along geodesics.
+
+Fix $N\ge2$. For a positive semidefinite matrix $G$ of order $N$ with
+unit diagonal put $v_i=G^{1/2}e_i$ and $H=\operatorname{span}\{v_i\}$.
+Call $G$ admissible if the distances on the $2N$ labeled tips $\pm v_i$
+are allowed. For independent uniform signs $\sigma_i$ set
+\[
+ \mu(G)=\E\norm{\sum_i\sigma_i v_i},\qquad
+ S=\max_{G\ \mathrm{admissible}}\mu(G),\qquad \Gamma=\sqrt N-S .
+\]
+The all-ones matrix is admissible by pulling back a distance-one
+two-site table and doubling distances (\cite{flat}, \emph{LiftAPI},
+\texttt{exists\_modular\_bool}). The feasible set is closed in the
+compact set of correlation matrices and $\mu$ is continuous. For
+$X=\sigma^\top G\sigma$, $\E X=N$, so $\mu(G)\le\sqrt N$. Equality
+requires constant $X$, whose coefficient at $\sigma_i\sigma_j$ for
+$i<j$ is $2G_{ij}$. Thus equality requires $G=I$.
+
+\begin{theorem}\label{thm:gain}
+For admissible $G$, the Euclidean distance of $H$ is allowed.
+Let $E$ be any finite-dimensional real Hilbert space containing $H$.
+Suppose $f,g$ embed $E$ isometrically in a common allowed $\cat$ space,
+$d(f(x),g(x))\le1$ for all $x$, and the distance between their images
+is positive. Then for some $i$, setting just the off-diagonal entries
+of row and column $i$ to zero gives an admissible $G'$ with
+\[
+ \mu(G')-\mu(G)\ \ge\ \frac{\sqrt N-\mu(G)}{2N^{5/2}} .
+\]
+\end{theorem}
+
+\begin{proof}
+Realize the tips and extend the map contractively to $H$. Coincident
+tips have the same image. All tips saturate, so their convex hull maps
+isometrically. It contains a neighborhood of zero in $H$, since it
+contains the symmetric convex hull of a basis. Pull back by $x\mapsto
+x/j$ followed by this extension and multiply distances by $j$. Every
+fixed pair eventually has its Euclidean distance, proving the first claim.
+
+We may realize the ambient metric in a complete allowed $\cat$ space.
+As in \cite{flat}, \emph{Dim/Arrow/Arrow}, \texttt{parallel\_layers},
+there is $z\in E$ such that
+\begin{equation}\label{eq:parallel}
+ d(f(x),g(z+y))^2=\rho^2+\norm{x-y}^2,\qquad \rho=d(f(0),g(z)).
+\end{equation}
+Indeed, translating both arguments along the same line gives a convex
+distance bounded above by $1+\norm{x-y}$ for initial arguments $x,y$,
+hence a constant. Project $f(0)$ onto the closed convex image of $g$,
+say at $g(z)$. The $\cat$ projection inequality and translation give
+the lower bound in \eqref{eq:parallel}. On the quadrilateral
+$f(x),f(y),g(z+y),g(z+x)$ the sum of squared diagonals is at most the
+sum of squared sides, exactly the sum of the two lower bounds.
+Thus \eqref{eq:parallel} holds and $\rho$ is the inter-image distance.
+
+For $\rho>0$ the maps $f$ and $g(z+\cdot)$ realize the two boundary
+planes of $E\times[-\rho/2,\rho/2]$. Extend contractively to $E\times\R$.
+Every boundary point saturates with its negative, so the entire slab
+maps isometrically. Place pair $i$ at $(0,\pm\rho/2)$ and each other
+pair $j$ at $(\pm(\rho/2)v_j,0)$. Scaling by $2/\rho$ realizes $G'$.
+
+Choose $i$ maximizing $\sum_{j\ne i}G_{ij}^2$ and condition on all
+signs except $\sigma_i$. Write $u=\sum_{j\ne i}\sigma_jv_j$,
+$x=1+\norm{u}^2$ and $t=2\langle v_i,u\rangle$. The conditional mean
+changes from $y=(\sqrt{x+t}+\sqrt{x-t})/2$ to $\sqrt x$. Since
+$1\le x\le N^2$ and $y\le\sqrt x$, even at a zero radicand,
+\[
+ \sqrt x-y=\frac{t^2}{2(x+\sqrt{x^2-t^2})(\sqrt x+y)}
+ \ \ge\ \frac{t^2}{8N^3}.
+\]
+Put $D=\sum_{i\ne j}G_{ij}^2$ over ordered pairs. Orthogonality of the
+sign monomials gives $\E t^2\ge4D/N$ and
+$\operatorname{Var}X=4\sum_{i<j}G_{ij}^2=2D$. Hence
+\[
+ \sqrt N-\mu(G)=\frac{\E(\sqrt X-\sqrt N)^2}{2\sqrt N}
+ \le\frac{\operatorname{Var}X}{2N^{3/2}}=\frac{D}{N^{3/2}}.
+\]
+The mean gain is at least $D/(2N^4)$, as required.
+\end{proof}
+
+\section{Two columns through a loss of rank}
+
+Assume for this section that $I$ is inadmissible, so $\Gamma>0$.
+Consider all admissible $G$ with $\mu(G)\ge S-\Gamma/(4N^{5/2})$.
+For these, \eqref{eq:parallel} always has $\rho=0$, since a positive
+$\rho$ would give a gain of at least $\Gamma/(2N^{5/2})$.
+
+Take $k=2N$ directions $a_j$. Start with $v_1,\ldots,v_N$, then append
+the normalized projections onto $H$ of the $N$ coordinate vectors,
+using $v_1$ if a projection vanishes. For $z\in H$, normalization can
+only increase the absolute coordinate pairing, so
+\begin{equation}\label{eq:frame}
+ \max_j|\langle a_j,z\rangle|\ge\norm z/\sqrt N\ge\norm z/k .
+\end{equation}
+For their Gram matrix $A$ and $0<\eta<1$, put
+\[
+ J_\eta=((1-\eta)A+\eta I)^{1/2},\qquad |x|_\eta=\norm{J_\eta x}.
+\]
+Each formal axis has unit speed, even as the limiting form degenerates.
+
+\begin{theorem}\label{thm:angle}
+Given an integer $m>0$ and $\varepsilon>0$, there exist an integer
+$M>m$, a power of two $r\ge1$ and $\eta_0>0$ working for all these
+frames and $0<\eta<\min(1,\eta_0)$. Take an allowed table on two columns
+$f,g$, each labeled by $0,\pm m e_j,\pm M e_j$ for $1\le j\le k$.
+Within a column distances are at most $|x-y|_\eta$, and matching labels
+across columns are at distance at most one. With
+\[
+ \Delta=\sum_{h\in\{f,g\}}\sum_{j=1}^k
+ \bigl(2M-d(h(-Me_j),h(Me_j))\bigr),
+\]
+there are $j$ and $b\in\{-1,1\}$ such that
+\[
+ d(f(0),g(0))+km\le k\,d(f(0),g(bme_j))+\varepsilon+r\Delta .
+\]
+\end{theorem}
+
+\begin{proof}
+Otherwise take counterexamples as $M\to\infty$ with $r\ge M^3$
+a power of two and $\eta<1/M$. Then $0\le\Delta\le(1+km)/r$.
+Pass to a subsequence with all $a_j$ converging to $a_j^*$.
+The first $N$ retain admissibility and the mean bound by continuity.
+To see that \eqref{eq:frame} persists on
+$E=\operatorname{span}\{a_j^*\mid 1\le j\le k\}$,
+apply it to each fixed linear combination of the varying vectors and
+take limits. The span of the first $N$ vectors alone may have shrunk.
+
+Realize each table and extend each column contractively to $\R^k$
+using coordinates $J_\eta x$. The joint tables are allowed and
+bounded at $x,y$ by $1+\norm{x}_1+\norm{y}_1$. A diagonal subsequence
+on rational coordinates converges everywhere by the uniform
+$\ell^1$ Lipschitz bound in each argument. Realize the allowed limit
+in a complete allowed $\cat$ space. Its within-column bound is
+$\norm{\pi x-\pi y}$ for $\pi x=\sum_j x_j a_j^*$, so the columns
+factor through contractions $f,g$ on $E$.
+
+For fixed $t\ge0$ the opposite levels $\pm te_j$ have distance at least
+$2t-\Delta$ for $M\ge t$, by subtracting the two remaining lengths.
+Thus the limit saturates each line $\R a_j^*$. To control the matching
+distance there, compare either signed level at $t$ in each extended
+column with the fraction $\alpha=t/M$ along the center-to-tip geodesic.
+The latter has length at least $M-\Delta$. For large $M$ the $\cat$
+inequality bounds the squared discrepancy by
+\[
+ (1-\alpha)t^2+\alpha(M-t)^2-\alpha(1-\alpha)(M-\Delta)^2
+ \le 2M\Delta\longrightarrow0 .
+\]
+Matching geodesic points are at distance at most one by convexity.
+The same holds on all limiting lines. Their convex hull equals $E$
+since a sum of $k$ vectors is the average of their $k$-fold dilates.
+Common saturation and the matching bound therefore extend to $E$.
+Both maps are isometric there.
+
+Now \eqref{eq:parallel} and Theorem~\ref{thm:gain} give $f(0)=g(z)$
+for some $z\in E$. Choose $j$ by \eqref{eq:frame} and $b$ with
+$b\langle a_j^*,z\rangle\le0$. Then
+\[
+ d(f(0),g(bma_j^*))=\norm{bma_j^*-z}\ge m+\norm z/k,
+ \qquad d(f(0),g(0))=\norm z .
+\]
+Yet failure in this direction, after dropping $r\Delta\ge0$ and taking
+limits, gives $\norm z+km\ge k\,d(f(0),g(bma_j^*))+\varepsilon$.
+This contradicts the displayed lower bound.
+\end{proof}
+
+\section{Charging the two ends of a grid line together}
+
+For the remaining results $k\ge1$ is arbitrary. We use the Euclidean
+cost certificates of \cite{flat}, \emph{Dim/Approx}, in a norm
+$|x|=\norm{Jx}$ with $J$ invertible and $|e_i|=1$. This means placing
+each variable at $Jx$ for formal position $x$. Recall the rules.
+Products of local functions cost zero, the zero array admits any bound,
+and bounds may be increased. Pointwise products add costs. Summing out
+a set of auxiliary variables is free. To precompose an array by a map
+of configurations, each site must recover its old local input from its
+new local input and incoming messages. Each message is determined at its
+source, and sending $w$ bits costs $w$ times distance. Here $w,u$ are
+nonnegative integers. A sum of at most $2^u$ arrays of common bound $p$
+in a common input format supported on sites $s_j$ has bound
+$p+u\sum_j|s_j-s|$ for any hub $s$. A Lipschitz change of positions
+multiplies the bound by its Lipschitz constant. These rules transport
+exactly since $J$ preserves local agreement under relabeling and sends
+a change of positions $U$ to $JUJ^{-1}$.
+
+Use a grid of cells $c\in\{0,\ldots,\ell-1\}^k$. Let $S_0$ be a
+finite set of slots and $W=\ell^k|S_0|$. Each cell has a variable
+$y_c$ in a finite set at its center and an array $L_c$ on $y_c$ and
+the following auxiliary bits. For every axis there is a pair of bits
+at the opposite cell tips $\pm Me_i$ relative to the center for each
+slot in $\{0,\ldots,\ell-1\}\times S_0$. Call them catalyst pairs.
+Also give each cell an arbitrary rational function $U_c$ of $y_c$
+and a pair of input bits for each axis and slot in $S_0$.
+
+\begin{theorem}\label{thm:grid}
+For positive integers $k,M,C_0$ set
+\[
+ \zeta=\frac1{5kC_0},\qquad K=M+1+\frac{(k-1)^2M^2}{2\zeta},
+ \qquad \delta=\frac{\zeta}{K},\qquad \gamma=\frac1{K\ell}.
+\]
+For every integer $\ell\ge M/\zeta$ there is a wiring, independent
+of the functions, with $W$ exterior bit pairs per axis at $\pm e_i$
+and one internal bit per catalyst pair. Each catalyst and input bit
+is a projection from these bits. Enforcing all catalyst equalities
+determines the internal bits uniquely and recovers the exterior pairs
+as the corresponding cell inputs. If $L_c$ has certified cost $p_c$
+and $P=\sum_c p_c$, the wired contraction
+$\sum_{\mathrm{internal\ bits},\, (y_c)}\prod_c U_c L_c$
+has certified cost at most
+\begin{equation}\label{eq:grid}
+ (2-\delta)kW+\gamma\bigl(P-2kM\ell W+\ell W/C_0\bigr).
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+For each axis $i$, owner cell $c$ and slot $s\in S_0$, form a track
+with one exterior bit at each end. Its $j$-th link uses the catalyst
+pair in the cell obtained by replacing $c_i$ by $j$, in slot $(c_i,s)$.
+This exchanges the cell and slot coordinates along $i$, using each
+pair exactly once. Split the track just after link $c_i$. Starting
+at each exterior end, use the current bit at the incoming endpoint
+of each link and a fresh internal bit at its outgoing endpoint, which
+becomes the next current bit. At the split take the two current bits
+as the owner's input pair, retaining the exterior bit on an empty
+half. The equality constraints propagate uniquely from the ends.
+
+Put the center of $c$ at $((2c_j+1-\ell)M)_j$. Neighboring tips agree,
+so the internal bits can be placed at the outgoing endpoints.
+Both inputs meet at the owner's positive $i$-tip. Sending them to its
+center costs $2M$ per track and suffices to evaluate every $U_c$.
+Translating the $L_c$, multiplying and summing out gives cost
+$P+2kWM$ with exterior bits still at the grid boundary.
+
+The boundary points of each track are $z\pm M\ell e_i$ with the
+\emph{same} $z$, $z_i=0$ and $|z|\le(k-1)M\ell$ by the triangle
+inequality. Send the two bits from $\pm Re_i$, where $R=K\ell$.
+For $X=R-M\ell>0$ their combined cost satisfies
+\[
+ |Xe_i+z|+|Xe_i-z|
+ \le 2\sqrt{X^2+|z|^2}
+ \le 2X+\frac{|z|^2}{X}
+ \le 2(X+\zeta\ell).
+\]
+The first bound uses Cauchy--Schwarz and the parallelogram identity.
+The last uses $K-M\ge (k-1)^2M^2/(2\zeta)$. The cross terms cancel
+only after pairing. Summing over $kW$ tracks and dilating by $1/R$
+gives $\gamma(P+2kW(M+X+\zeta\ell))$. Subtracting this from
+\eqref{eq:grid} and multiplying by $R$ gives
+$2kW(\zeta\ell-M)\ge0$. No eigenvalue bound entered the estimate.
+\end{proof}
+
+\section{A lifting obstruction with two distances}
+
+Take any positive semidefinite $k\times k$ Gram matrix $A$ with unit
+diagonal, and $0<\eta<1$. On the $2k$ labels $\pm e_i$ let $d_A$
+and $d_\eta$ be distances after applying $A^{1/2}$ and $J_\eta$,
+respectively. The former is allowed for the augmented frames of
+Section~2 by Theorem~\ref{thm:gain}. Write $X_B$ for the product of
+$B$-bit equality wires between each opposite pair. For an array $D$
+write $D\in\mathcal E_h$ if entrywise
+$D\in2^h\Z+[-2^{-h},2^{-h}]$.
+
+\begin{theorem}\label{thm:lift}
+Assume $d_A$ is allowed and $q\in\R$ satisfies $\lambda q<2k$, where
+$\lambda=(1-\eta)^{-1/2}$. Then there is an integer $a\ge1$ for which
+no integers $V\ge a$, $l\ge0$ and rational array $Z$ on the indices
+of $X_V$ satisfy both
+\[
+ al\le V^2,\qquad 2^l Z\ \text{integral},\qquad
+ X_V-Z\in\mathcal E_{aV},
+\]
+and the cost bound $qV$ for $Z$ certified at positions $\pm J_\eta e_i$.
+\end{theorem}
+
+We recall three inputs from \cite{flat}. A $b$-bit wire has value
+$b\,d_F(p,p')$. For a direct sum of $s$ nonzero tensors tagged at
+every site, its price is between the maximum summand price and that
+maximum plus $w_F\log_2 s$, where $w_F$ is the price of one bit shared
+by all sites (\emph{Diagonal}, \emph{DirectSum}, \emph{Cost}).
+For a modular $F$ on a nonempty finite set of sites, if $d_F$ is bounded
+by $t\ge0$ times Euclidean placement distance, then
+$F$ extends to a modular functional on the ambient Euclidean space
+with the same bound, recovering the whole functional on pullback.
+A certificate of cost $C$ there implies price at most $tC$
+(\emph{Dim/GeomImpl}, \texttt{extend\_plane} and \texttt{Cheap.sound}).
+
+Finally, the diagonal lifting theorem (\emph{LiftDefs}, \emph{LiftAPI},
+\texttt{supplies\_of\_liftable}) gives the following sufficient condition
+for integral $Y\ne0$ to supply integral $T$ on a nonempty finite set of
+sites. For every pair of positive integers $c,j$, there must be $n\ge j$
+and one rational tensor $U$ on the indices of $T^{\otimes n}$ with
+\[
+ T^{\otimes n}-U\in\mathcal E_{cn},\qquad
+ D U\ \text{integral for some integer }D\ge1,\quad D^j\le2^{n^2},
+\]
+such that $F(U)\le nF(Y)$ for all modular $F$ with $w_F=1$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:lift}]
+Take a modular $F_A$ realizing $d_A$. We have $d_A\le\lambda d_\eta$
+by the quadratic forms, $d_A\le2$ by unit lengths and $d_A=2$ on
+opposite pairs. Choose $\max(q,0)<v<2k/\lambda$. For an integer
+$B>0$ put $H_0=vB$. Form $Y$ by a direct sum tagged at all sites,
+with one wire of $\lceil H_0/d_\eta(p,p')\rceil$ bits for each ordered
+distinct pair of labels and a zero-bit term for each diagonal pair.
+The denominators are positive even if $d_A$ has coincidences. Both
+$Y$ and $X_B$ are integral and nonzero. By the wire and direct sum laws,
+\[
+ F_A(Y)\le\lambda H_0+2+w_{F_A}\log_2((2k)^2)
+ <2kB=F_A(X_B)
+\]
+for fixed sufficiently large $B$. The $2$ pays for rounding each
+alternative before taking the maximum. Conversely, for distinct labels
+every modular $F$ satisfies
+$F(Y)\ge d_F(p,p')\lceil H_0/d_\eta(p,p')\rceil$. Thus
+\begin{equation}\label{eq:bound}
+ d_F\le t\,d_\eta,\qquad t=F(Y)/H_0\ge0.
+\end{equation}
+
+Suppose such approximations exist for every $a$. Given $c,j$ choose
+$a\ge\max(2B,Bj,c,4jB^2)$ with $(v-q)a\ge vB$ and take the
+corresponding $V,l,Z$. Put $n=\lfloor V/B\rfloor$. Then $n\ge j$,
+$Bn\le V$, $cn\le aV$ and $n\ge V/(2B)$, so
+\[
+ lj\le V^2/(4B^2)\le n^2,\qquad
+ qV\le v(V-B)\le H_0 n.
+\]
+At each site concatenate $n$ blocks of $B$ bits and pad the remaining
+slots with zeros. This local substitution turns $X_V$ into
+$X_B^{\otimes n}$ and $Z$ into a single $U$ of cost at most $H_0n$.
+The error belongs to $\mathcal E_{cn}$ since $\mathcal E_{aV}$
+is contained in it, and $D=2^l$ satisfies $D^j\le2^{n^2}$.
+
+Only now choose $F$. Extend it using \eqref{eq:bound} at the positions
+$\pm J_\eta e_i$. Certificate soundness gives
+$F(U)\le tH_0n=nF(Y)$ for every modular $F$. Lifting proves that $Y$
+supplies $X_B$, contradicting the strict comparison at $F_A$.
+\end{proof}
+
+\paragraph{Comparison and scope.}
+OpenAI's spectral flat argument \cite{euclid} uses a largest flat
+dimension. The modular implementation in \cite{flat} uses a first
+missing dimension in \emph{Dim/Arrow/Arrow} and \emph{Dim/BridgeFinal}.
+Its full theorem (\emph{Dim/DimFinal}, \texttt{final\_hasFlat}) makes
+every Euclidean tip table admissible by pullback. In particular it
+gives the identity matrix. Theorem~\ref{thm:angle} isolates a step
+in a proof by contradiction that does not invoke this existence theorem.
+Theorem~\ref{thm:gain} tests a continuous objective at fixed $N$, and
+Theorem~\ref{thm:angle} chooses the directional constants before
+regularization. Theorem~\ref{thm:grid} retains OpenAI's wiring and
+replaces the individual exterior bounds of \texttt{Grid.exterior}
+by a paired estimate. Rounded alternatives and restriction to blocks
+already occur in \cite{arith} and \emph{Dim/BridgeFinal}. Here we
+charge them at $d_\eta$ and test strictness at $d_A$, without assuming
+$d_\eta$ allowed. These estimates do not construct the approximations
+excluded by Theorem~\ref{thm:lift} from the conditional inequality
+of Theorem~\ref{thm:angle}. They give components of a compression
+argument, with no independent existence claim for flats.
+
+\begin{thebibliography}{9}
+\bibitem{flat} OpenAI, \href{https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15/lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat}{\emph{Birch--Swinnerton-Dyer, Flat}},
+revision \texttt{0364b3e0}. In particular \emph{Dim/Arrow/Arrow},
+lines 49--186 and 298--330, \emph{Dim/Splice}, lines 90--178,
+\emph{Dim/Splice/Impl/SpliceImpl}, lines 34--317, and
+\emph{Dim/BridgeFinal}, lines 37--291.
+\bibitem{euclid} OpenAI, \emph{Euclidean geometry in the asymptotic
+spectrum of tensors}, November 2026, \emph{Existence of spectral flats}
+and \emph{Assume there is a largest flat}, introduction, same revision.
+\bibitem{arith} OpenAI, \emph{Arithmetic tensor geometry}, December 2026,
+\emph{Lower bound at high precision}, proof, same revision.
+\end{thebibliography}
+\end{document}

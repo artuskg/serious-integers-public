@@ -1,0 +1,624 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\DeclareMathOperator{\wt}{wt}
+\DeclareMathOperator{\ord}{ord}
+\newcommand{\Fp}{\mathbb F_p}
+\newcommand{\pairs}{\{\pm1,\pm2\}}
+\title{Signed pole orders of Witt polynomials at a single prime}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Ten signed orders at two centres bound the degree-to-excess ratio of a
+Witt polynomial logarithmically in its depth, even when the prime is
+smaller than the depth. The key estimate separates indices related by
+Frobenius using independent amplitudes and a single variable slope.
+For the corresponding atlas in the \(abc\) method, nine valuations
+give a vanishing chain with a pole at every stage in an explicit range,
+for any number of rounds and any degree bound.
+\end{abstract}
+
+\section{Ten tests at one prime}
+
+Let \(K\) be a field of characteristic \(p>0\), let \(m\ge1\) be
+an integer and put \(A=p^m\).
+Use \(p\)-typical Witt vectors of length \(m+1\), with \([c]=(c,0,\ldots)\).
+For \(0\ne P\in K[x_0,\ldots,x_m]\) let \(\wt P\) be its largest monomial
+weight for \(\wt x_i=p^i\). Use independent Witt coordinates for \(U,w\),
+inverting only \(u_0\). For \(c=0,1\) and integer \(k\ne0\) put
+\[
+ q=\frac{\wt P}{A},\qquad
+ a_{c,k}=-\frac1A\ord_{u_0}P([c]+_W U^k w),\qquad
+ A_k=\frac{a_{0,k}+a_{1,k}}2 .
+\]
+Here order is the least Laurent exponent. The substitution is invertible
+in \(w\), so the order is finite. Negative pole orders record zeros.
+Write \(H_i=\sum_{v=1}^i1/v\), including \(H_0=0\).
+
+\begin{theorem}[Ten tests at one prime]\label{thm:ten}
+Let \(3\le R<p\) be integral. Suppose that for real \(D>0,\ j\ge0\),
+\[
+ q\le D+j,\qquad A_k\le D-\min(kD,k(D+j))
+ \quad(k=\pm1,\pm2,R).
+\]
+Then \(j>0\) and \(D/j\le19+(165/8)H_{m-1}\).
+For \(R=5\), hence \(p\ge7\), one has
+\[
+ \frac Dj\le C_p(m):=\frac{15(p-1)}{p+15}
+                    +\frac{58}{3}\lfloor\log_2 m\rfloor .
+\]
+\end{theorem}
+
+The earlier Serious Integers estimates \cite{si} used \(p\ge m\).
+The last bound keeps the same constants and allows averaging the two
+centres. At issue is a single prime, since a hypothesis giving polynomials
+at every sufficiently large prime already permits selecting \(p\ge m\).
+For comparison, Pineda Montoya \cite[\S40.1, Theorem~40.1 and
+Corollary~42.2]{pm} uses leading coefficients under simultaneous
+principal units and gives a gap of at least \(1/(10s)\) from \(1/2\)
+for the common order divided by weight at length \(s\ge2\), including power
+tests. That normalization concerns two vectors and three directions.
+Here we bound a ratio for a single polynomial and signed charts. We
+retain the interpolation in the first two slots and the harmonic
+summation of the earlier argument. The change is in the estimate for
+two planes. When indices related by a power of \(p\) occur together,
+the corresponding power sums are related by Frobenius. We first treat
+one index from each such class, then vary the slope to recover the rest.
+
+\section{Separating the Frobenius powers}
+
+A degree in a pair of variables is total degree in that pair. All
+substitutions use indeterminates, even over finite fields.
+
+\begin{lemma}[Diagonal estimate]\label{lem:diag}
+Let \(E\) be a finite nonempty set of positive integers with distinct
+\(p\)-free parts. Put \(h=\max E,\ n=|E|\) and \(v(y)=(y^a)_{a\in E}\).
+If \(H(z,Y)\ne0\) is homogeneous of weight \(W\) for weights \(1,a\)
+on \(z,Y_a\), and \(H(z,Y),H(z,Y+v(z))\) have \(z\)-degrees at most
+\(B,C\), respectively, then \(W\le hB+nC\).
+\end{lemma}
+\begin{proof}
+Start with \(H_0=H\). If \(H_{i-1}(z,Y+v(y))\) has positive \(y\)-degree
+\(d_i\), take its leading coefficient \(H_i\). Weight drops by \(d_i\),
+so this stops at \(H_s\). The shifted degree bound \(C\) persists by
+commutation of translations. Put \(b_i=\deg_z H_i\).
+
+In the polynomial before extraction the part of total \((z,y)\)-degree
+\(e=d_i+b_i\) is nonzero, divisible by \(z^{b_i}\), and of \(z\)-degree
+at most \(b_{i-1}\). Set \(z=y+w\) and expand using the shifted
+polynomial at \(Y+v(y)-v(y+w)\). Each difference has degree at most
+\(h\) and is divisible by \(w\). A term involving \(w^j\) thus has total
+degree at most \(C+hj\). The degree-\(e\) part is also divisible by
+\((z-y)^{\max(0,\lceil(e-C)/h\rceil)}\). Coprimality gives
+\[
+ d_i+b_i\le C+h(b_{i-1}-b_i).
+\]
+
+In \(s\) independent variables the polynomials
+\(H_{i-1}(z,Y+\sum_{j=1}^s v(y_j))\), \(1\le i\le s\), have leading
+lexicographic exponents \((d_i,\ldots,d_s,0,\ldots,0)\), by successive
+extraction and invariance of \(H_s\). Their distinct last nonzero
+positions give linear independence of these vectors over \(\mathbb Q\). Products hence
+have distinct leading monomials for distinct powers of the polynomials,
+proving algebraic independence over \(K(z,Y)\). All lie in the algebra
+generated by the \(n\) power sums, so \(s\le n\).
+
+On \(n\) variables the power sums for the \(p\)-free parts \(a_0\)
+have nonzero Jacobian determinant, since the entries \(a_0y_j^{a_0-1}\)
+give distinct nonzero determinant monomials. Differentiating a nonzero
+relation of least degree over an algebraic closure of \(K(z,Y)\) would
+therefore give smaller relations unless all its partial derivatives
+vanish identically. In that case its \(p\)-th root is a smaller relation.
+The sums are thus algebraically independent, and taking the respective
+Frobenius powers preserves independence.
+Thus invariance of \(H_s\) under these sums implies invariance under
+arbitrary translations of \(Y\). Hence \(H_s\in K[z]\), and summing the
+inequalities gives \(W=\sum d_i+b_s\le hB+nC\).
+\end{proof}
+
+\begin{proposition}[Mixed planes]\label{prop:planes}
+Let \(p\ge5,\ \ell\ge1\) and write
+\(W=Z^{-1}+\sum_{i=1}^{\ell}W_i Z^{i-1}\) modulo \(Z^\ell\),
+and likewise \(V\). For a nonzero homogeneous \(f(t,W)\) of weight
+\(L\) with weights \(1,i\) on \(t,W_i\), put
+\[
+ B=\deg_{t,W_1}f,\quad
+ C=\deg_{t,V_1}f(t,V-2t+t^2/V),\quad
+ \kappa_p=\frac54+\frac1{2(p-1)} .
+\]
+Then \(L\le\kappa_p\ell(B+C)\), with \(1\) in place of \(\kappa_p\)
+if \(\ell<2p\). The same estimate holds for the \((z,t)\)-degrees of
+\[
+ F(z,t,X),\qquad G=F\bigl(z,t,X+(t^2z^{i-2})_{i=2}^{\ell}\bigr)
+\]
+when \(F\ne0\) is homogeneous of weight \(L\) for weights \(1,1,i\)
+on \(z,t,X_i\).
+\end{proposition}
+\begin{proof}
+For \(\ell=1\) this is immediate. To reduce the reciprocal assertion to
+the shear, put \(W_1=-z-2t,\ V_1=-z\). Give \(z,t\) auxiliary degrees
+\(0,1\) and the remaining slots degree \(2\). In slot \(i\ge2\) the
+part of lowest auxiliary degree in the substitution is
+\(V_i+t^2 z^{i-2}\), by geometric expansion of \(1/V\). This shear is
+invertible, so the lowest part of \(f\) survives as the lowest part of
+the output. Both still have weight \(L\), with no increase of either
+degree bound.
+
+For the shear set \(t=\lambda z\) with \(\lambda\) indeterminate,
+an injective substitution. The translation now adds \(\lambda^2z^i\).
+Partition \(2,\ldots,\ell\) into maximal chains
+\(a,ap,\ldots,ap^{h_a-1}\). Thus \(p\), when present, starts a chain.
+Set \(d=\max h_a\) and
+\[
+ E_j=\{a:h_a\ge j\},\qquad
+ R_j=(\max E_j)B+|E_j|C\quad(1\le j\le d).
+\]
+For \(d=1\), equivalent to \(\ell<2p\), rescaling all \(X_i\) by
+\(\lambda^2\) gives the claim by Lemma~\ref{lem:diag}.
+
+Group the \(X\)'s by chain length. Take the lexicographically largest
+vector of total group weights in \(F\), shortest chains first, retaining
+the whole component \(z^b P(\lambda,X)\). Here \(\deg_\lambda P\le b\)
+by homogeneity. Any use of the translation lowers the vector, so this
+component is identical in \(G\) and \(b\le\min(B,C)\).
+
+Fix \(j\). Extract a monomial in groups of length below \(j\) at the
+chosen weights of those groups. Translation commutes with this
+extraction on the remaining variables, since no larger prefix occurs.
+On the remaining chains put
+\[
+ Y_a=X_a/\lambda^2,\qquad
+ Z_{a,k}=X_{ap^k}-\lambda^2Y_a^{p^k}\quad(1\le k<h_a).
+\]
+This homogeneous coordinate change over \(K(\lambda)\) turns the
+translation into \(Y_a\mapsto Y_a+z^a\), fixing the \(Z_{a,k}\).
+Every nonzero coefficient of a monomial in the \(Z_{a,k}\) now has
+\((z,Y)\)-weight at most \(R_j\) by Lemma~\ref{lem:diag}. Consequently
+the free translation \(Y_a\mapsto Y_a+H_a\), \(\wt H_a=a\), has
+combined \((z,H)\)-weight at most \(R_j\) in this polynomial, even
+after undoing the change in the unshifted variables. In original
+coordinates this adds \(\lambda^2H_a^{p^k}\) to \(X_{ap^k}\) for
+\(0\le k<h_a\). Assign \(H_a\) to the group of its chain. The
+translation preserves every group weight, so projecting onto the
+chosen remaining weights and recombining the earlier monomials gives
+an \(H\)-weight bound \(R_j-b\) for this translate of \(P\).
+
+Introduce independent amplitudes \(\mu_1,\ldots,\mu_d\) and variables
+\(H_{j,a}\) of weight \(a\). Substitute
+\[
+ X_{ap^k}=\sum_{j=1}^{h_a}\mu_j H_{j,a}^{p^k}.
+\]
+For a chain of length \(h\), raising output \(k\) to \(p^{h-1-k}\)
+gives a linear system for the \(H_{j,a}^{p^{h-1}}\) with coefficient
+matrix \((\mu_j^{p^{h-1-k}})_{k,j}\). Its determinant has distinct
+monomials. This proves injectivity chain by chain.
+
+Choose a monomial in the \(H_{j,a}\) with nonzero coefficient
+\(Q(\lambda)\) in the resulting \(P\), over \(K(\mu_1,\ldots,\mu_d)\).
+Its row weights \(w_j\) sum to \(L-b\), and \(\deg Q\le b\).
+Split \(\mu_j=\lambda^2+(\mu_j-\lambda^2)\). For arbitrary offsets the
+first summand supplies at most \(R_j-b\) weight in row \(j\) by the free
+translation bound. Substituting the offsets from the other rows and
+the second summand, each further row-\(j\) factor supplies at most
+\(\ell\) weight and one factor \(\mu_j-\lambda^2\). Thus
+\[
+ (\mu_j-\lambda^2)^{\max(0,\lceil(w_j+b-R_j)/\ell\rceil)}
+ \ \text{divides}\ Q(\lambda).
+\]
+The translations in original coordinates are polynomial in \(\lambda\).
+The displayed bases are pairwise coprime quadratics, so summing gives
+\[
+ L\le \sum_j R_j+(1-d+\ell/2)b
+ \le \ell\left(B+C+\frac{B}{p-1}+\frac{\min(B,C)}2\right).
+\]
+Here \(\sum_j|E_j|=\ell-1\) and \(\max E_j\le\ell/p^{j-1}\).
+Applying this also to \(G(z,t,-X)\) interchanges \(B,C\).
+Using \(\min(B,C)\le(B+C)/2\) proves the estimate.
+\end{proof}
+
+\section{A signed profile without individual pole bounds}
+
+\begin{theorem}[Signed profile]\label{thm:profile}
+Let \(3\le R<p\) be an integer. For every nonzero \(P\) of depth
+\(m\ge1\), without the inequalities of Theorem~\ref{thm:ten}, set
+\[
+ a=1-1/R,\qquad h_0=-\frac{2A_R+Rq}{R-2},\qquad
+ E_0=\sum_{k\in\pairs} A_k-4h_0 .
+\]
+Choose an integer \(\lceil ap\rceil\le d\le p-1\), and put
+\(u=d-(p+1)/2,\ \tau=1+u/p\). If
+\(\max(\tau,2a/\tau)\le T_0<2a\), then
+\[
+ E_0\ge0,\qquad
+ 0\le 2A_R/R+T_0q+(2a-T_0)\kappa H_{m-1}E_0 ,
+\]
+where \(\kappa=\kappa_p\) from Proposition~\ref{prop:planes}, or \(1\)
+if \(m-1<2p\).
+\end{theorem}
+
+\begin{proof}
+\emph{The first two slots.}
+For a nonzero \(Q(x,y)\) use weights \(1,p\). Write \(m_c(Q)\) for
+its minimum weight in \(S,V\) of weights \(1,ap\) under
+\[
+ x=c+S,\qquad y=V+C_c(S),\qquad
+ C_c(S)=\frac{c^p+S^p-(c+S)^p}{p}
+\]
+with division before reduction. This is Witt translation. We claim
+\(m_0(Q)+m_1(Q)\le T_0\wt Q\).
+
+Seek \(G=L(x)y+J(x)\), with \(\deg L\le u,\ \deg J\le p+u\), such that
+\(J_c=J(c+S)+L(c+S)C_c(S)\) vanishes to order at least \(d\) at both
+centres. There are \(2d+1\) coefficients against \(2d\) homogeneous
+equations. A nonzero solution has \(L\ne0\), since \(p+u<2d\).
+The determinant
+\(\Delta=JL'-LJ'+x^{p-1}L^2\) is nonzero. Otherwise the line
+\(K(x)G\) would be stable under
+\(\partial=\partial_x-x^{p-1}\partial_y\). By the product rule
+\(\partial^p\) is a derivation, killing \(x\) and sending \(y\) to
+\(-(p-1)!\ne0\) in \(K\). Thus the nonzero scalar multiple
+\(\partial^pG\) of \(L\) would belong to this line, impossible.
+Compare the iterated derivative in \cite[Lemma~8.1]{pm2}.
+
+Since \(C_c'=S^{p-1}-(c+S)^{p-1}\), the determinant in translated
+coordinates takes the same form with \(S,L(c+S),J_c\). Its two orders
+are at least \(d-1\), and its degree at most \(p+2u-1=2d-2\). Equality
+forces \(L(0)L(1)\ne0\), since a zero would raise an order. It forces
+\(\deg L=u\), since a smaller degree would lower the bound, and
+\(\gcd(L,J)=1\), since any other common root would annul \(\Delta\).
+Thus \(\wt G=p\tau\) and \(m_c(G)=ap\).
+Write \(Q=G^s Q_1\) with \(s\) maximal and \(v=\deg_y Q_1\).
+By primitivity \(L^vQ_1(x,-J/L)\) is a nonzero polynomial of degree
+at most \(\wt Q_1+uv\le\tau\wt Q_1\). Its orders dominate \(m_c(Q_1)\)
+because the translated root \(-J_c/L(c+S)\) has order at least
+\(d\ge ap\). Add back the factors \(G\), of ratio \(2a/\tau\), using
+additivity of extrema under products. This proves the claim.
+In the \(+R\) chart with \(w=1\), the two slots of \(U^R\) are
+\(u_0^R,Ru_0^{(R-1)p}u_1\). Distinct monomials stay distinct, so this
+specialization has order \(R m_c(Q)\), at least the generic order.
+
+\smallskip\noindent
+\emph{Witt operations and two gradings.}
+The ghost polynomials \(g_i(X)=\sum_{a=0}^i p^a x_a^{p^{i-a}}\)
+define sum and product by componentwise operations on ghosts over
+the integers, followed by reduction. To see integrality, let \(\phi\)
+send each variable to its \(p\)-th power in the universal integer
+polynomial ring. Each target ghost \(b_i\) satisfies
+\(b_i\equiv\phi(b_{i-1})\pmod{p^i}\) for \(i>0\). Given the earlier
+integral output slots \(z_j\), the sum
+\(\sum_{j<i}p^j z_j^{p^{i-j}}\) is congruent to \(\phi(b_{i-1})\)
+modulo \(p^i\), since \(z_j^p\equiv\phi(z_j)\pmod p\) and each further
+\(p\)-th power gains one order. This permits recursive division by
+\(p^i\). The formulas give weight \(p^i\) for a sum and weight \(p^i\)
+in each input for a product. Multiplication by \([v]\) scales slot
+\(i\) by \(v^{p^i}\).
+
+Give slot \(i\) also \emph{level} \(ip^i\). On highest levels,
+translation by \([c]\) changes only \(x_0\) to \(x_0+c\), since each
+carry uses earlier slots of weight at most \(p^i\). In a product,
+slot \(i\) has level at most \(ip^i\), with part at that level
+\begin{equation}\label{eq:top}
+ \sum_{a+b=i}x_a^{p^b}y_b^{p^a}.
+\end{equation}
+Indeed in \(g_i(X)g_i(Y)\) modulo \(p^{i+1}\), terms with \(a+b>i\)
+vanish and those with \(a+b<i\) have lower level. In the recursive
+subtractions \(p^j z_j^{p^{i-j}}\) for \(j<i\), one can lift the
+reduced \(z_j\) arbitrarily by the same congruence argument. Inductively
+choose lifts of level at most \(jp^j\), so the subtractions have level
+at most \(jp^i\). Division proves \eqref{eq:top}. In particular the
+coefficient of \(y_i\) for \(i>0\) is \(x_0^{p^i}\), with the rest
+independent of \(y_i\). Hence inversion at a unit bottom slot is
+triangular, and for bottom slot \(1\) it preserves this filtration.
+Principal vectors (bottom slot \(1\)) have diagonal coefficient \(k\)
+in their \(k\)-th power for either sign of \(k\).
+
+\smallskip\noindent
+\emph{A single tuple for every truncation.}
+Choose the lexicographically largest exponent tuple of \(P\) above
+slot zero, highest slot first. Write its entries as \(\alpha_i\) and set
+\[
+ h_i=p^i\alpha_i/A,\qquad H_*=\sum_{i=1}^m h_i,\qquad
+ N_n=\sum_{i>n}h_i.
+\]
+Let \(P_n\) be its coefficient in slots strictly above \(n\). Then
+\(\wt P_n/A\le q-N_n\). In slot \(i>0\) of \([c]+_W U^kw\) the only
+term involving \(u_i\) is
+\(k u_0^{(k-1)p^i}w_0^{p^i}u_i\), by factoring out \([u_0]\).
+For all five \(k\) this coefficient is nonzero. Extracting the same
+upper tuple in \(U\) forces these terms successively, so
+\begin{equation}\label{eq:cut}
+ a_{c,k}(P_n)\le a'_{c,k}:=a_{c,k}+(k-1)N_n,
+\end{equation}
+always dividing by the original \(A\).
+
+At \(n=0\), \(g=P_0\) has degree at most \(A(q-H_*)\). Adding the
+two \(+R\) bounds and using \(\ord_0g+\ord_1g\le\deg g\) gives
+\(-R(q-H_*)\le 2A_R+2(R-1)H_*\), or \(H_*\ge h_0\).
+The pair of orders of \(g\) at \(k=\pm s\) sums, with pole signs, to
+\(s(\deg g-\ord_c g)/A\ge0\). Thus
+\(\sum_{k\in\pairs}A_k\ge4H_*\), proving \(E_0\ge0\).
+At \(n=1\), the first two slots give
+\(-R T_0(q-N_1)\le2A_R+2(R-1)N_1\), hence
+\begin{equation}\label{eq:first}
+ 0\le 2A_R/R+T_0 q+(2a-T_0)N_1 .
+\end{equation}
+
+\smallskip\noindent
+\emph{Highest level at a fixed truncation.}
+For \(2\le n\le m\), let \(AI\) be the largest level in \(P_n\).
+On that level choose a tuple of least positive-slot weight \(Ah\),
+possibly different from the lexicographic tuple. For its base
+coefficient \(g_n(x_0)\) put \(o_c=\ord_c(g_n)/A,\ w_c=h+o_c\).
+Translate \(P_n\) by \([c]\), take weight \(Aw_c\) and level \(AI\),
+then set the base to \(1\), obtaining \(B_c\). The chosen tuple
+survives by the translation rule. At fixed weight the higher tuple
+determines the base exponent, so no terms merge. The minimum weight
+in \(B_c\) is \(Ah\).
+
+Set \(w=1\) and \(U=[u_0]T\), with
+\(T=(1,t_1,\ldots,t_n)\). A translated block of weight \(v\) contributes
+\(u_0^{kv}\) times its evaluation at \(T^k\). Restoring
+\(t_i=u_i/u_0^{p^i}\) subtracts the monomial weight in \(t\) from
+the exponent \(kv\). Different blocks have distinct signed total
+weights \(kv\), so cannot cancel. By \eqref{eq:cut}, in the block
+\(v=Aw_c\) the output weight in \(t\) is at most
+\(A(a'_{c,k}+kw_c)\). At level \(AI\) only the top power map acting
+on \(B_c\) contributes.
+
+Raise \(B_c\) to \(A\) and express it as \(F\) in
+\(y_i=t_i^{A/p^i}\). Its weight for indices \(i\) is \(AI\), and its
+least ordinary degree is \(Ah\). Raising \eqref{eq:top} in slot \(i\)
+to \(A/p^i\) gives ordinary convolution, also for inverses by triangular
+solution. With \(Y=\sum_{i=1}^n y_i Z^i\) we obtain
+\begin{equation}\label{eq:phi}
+ \deg F(\Phi_k(Y))\le A(a'_{c,k}+kw_c),\qquad
+ \Phi_k(Y)=(1+Y)^k-1\bmod Z^{n+1}.
+\end{equation}
+Indeed a \(t\)-monomial of weight \(v\) becomes one of degree \(v\)
+after powering and rewriting. The linear part \(kY\) preserves the
+minimum degree. Taking \(k=R\) gives
+\(h\le a'_{c,R}+R(h+o_c)\). Summing over \(c\), with
+\(o_0+o_1\le q-N_n-h\), yields \(h\ge h_0-N_n\).
+
+\smallskip\noindent
+\emph{Reciprocals and summation.}
+Normalize \(y_1=1\) and set \(W=1/Y\) through slot \(\ell=n-1\).
+Then \(W_i=-y_{i+1}\) plus earlier terms, homogeneous for the new
+weights \(i\) on \(y_{i+1}\). Write the ordinary degree-\(v\) part of
+\(F\) in these coordinates as \(f_v(W)\). It has weight \(AI-v\),
+and the original index recovers the omitted first exponent. Thus
+\(f(t,W)=\sum_v(4t)^{v-Ah} f_v(W)\) is nonzero of weight \(A(I-h)\).
+Put \(b_k=A(a'_{c,k}+kw_c-h)\). Then
+\[
+ \deg_t f\left(t,\frac{4t}{(1+4t/(kW))^k-1}\right)\le b_k .
+\]
+Indeed substitute \(4tY(Z/k)\) in \eqref{eq:phi} and divide the
+polynomial by \((4t)^{Ah}\). The output series divided by \(4t\)
+has first coefficient \(1\), and \(1/(kY(Z/k))\) ranges freely as
+\(W\). Cancel \(t\) before expanding the reciprocal.
+
+For \(k=1,-1\) the two arguments are \(W,W-4t\). For \(k=2,-2\)
+they are \(V-2t+t^2/V\) at \(V=W+t,W-t\), respectively. In each pair
+the directions in the first-slot plane are independent. Bounds along
+\((1,\alpha),(1,\beta)\) with arbitrary offsets give separate degree
+bounds after setting \(t=u+v\), first slot \(=\alpha u+\beta v\).
+Their sum bounds total degree. Thus Proposition~\ref{prop:planes}
+applies with \(B\le b_1+b_{-1}\), \(C\le b_2+b_{-2}\). Averaging gives
+\[
+ I-h\le\kappa(n-1)\left(\sum_{k\in\pairs}A_k-4N_n-4h\right).
+\]
+The original tuple through \(n\) has level at most \(AI\). Using
+\(H_*\ge h_0,\ h\ge h_0-N_n\) and \(1-4\kappa(n-1)<0\) therefore yields
+\[
+ S_{n-1}:=\sum_{i=2}^n(i-1)h_i
+ \le I-(H_*-N_n)\le\kappa(n-1)E_0 .
+\]
+These bounds concern the same \(h_i\) for every \(n\).
+With \(S_0=0\), summation by parts gives
+\(N_1=\sum_{v=1}^{m-1}(S_v-S_{v-1})/v\le\kappa H_{m-1}E_0\),
+including the empty sum. Insert this in \eqref{eq:first}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:ten}]
+Set \(b=2a-T_0,\ \beta=R/(R-2)\). The hypotheses give
+\(h_0\ge D-\beta j\) and \(\sum_{k\in\pairs}A_k\le4D+3j\).
+Thus \(E_0\le(4\beta+3)j\) and
+\(2A_R/R+T_0 q\le-bD+T_0 j\). Theorem~\ref{thm:profile} gives
+\[
+ D\le \bigl(T_0/b+(4\beta+3)\kappa H_{m-1}\bigr)j .
+\]
+Take \(d=\lceil ap\rceil\le p-1\) and \(T_0=\max(\tau,2a/\tau)\).
+Then \(\tau-1\ge a-3/5\ge1/15\) and \(\tau\le a+3/5<2a\).
+Thus \(b>0\), and \(T_0/b\) is either \(1/(\tau-1)\le15\) or at
+most \((a+3/5)/(a-3/5)\le19\). Now \(\beta\le3,\ \kappa\le11/8\),
+proving the first bound and \(j>0\).
+
+For \(R=5\) choose \(d=p-1\), giving \(T_0=\tau=3(p-1)/(2p)\)
+since \(\tau^2\ge(9/7)^2>8/5\). Thus \(T_0/b=15(p-1)/(p+15)\)
+and \(4\beta+3=29/3\). For \(s=\lfloor\log_2 m\rfloor\ge2\),
+dyadic blocks give \(H_{m-1}\le1+s\le3s/2\). For \(s=0,1\) use
+\(H_0=0,H_2=3/2\). Since \(\kappa\le4/3\), the result follows.
+\end{proof}
+
+\section{Nine valuations for the vanishing chains}
+
+We use the definitions in Sernau's presentation of the method of
+Alp\"oge et al.~\cite{ser}. In this section \(K=\overline{\Fp}\),
+\(m,D\ge1,\ j\ge0,\ 1\le e\le r\) are integer parameters and
+\(p>r\). Write \(X=64(r+me+D+j)\).
+A vector has size at most \(\rho\) at a multiplicative nonarchimedean
+valuation if its slots \(i\le m\) have value at most
+\(\exp(\rho p^i)\).
+
+The two-centre \emph{IsAuxiliary} conditions for a nonzero \(P\) with
+degree parameter \(D+j\) and pole parameters \(D,D,D+j\) give the
+weight bound of Theorem~\ref{thm:ten} and require polynomial cleared
+pullbacks at both centres for every \(|k|<p\). In the generic Laurent
+ring this gives \(a_{c,k}\le D-\min(kD,k(D+j))\) for \(0<|k|<p\).
+Hence the logarithmic bound applies to these polynomials for every
+\(p\ge5\) by taking \(R=p-1\), independently of any chart radius.
+
+For the \emph{FormBounds} atlas over \(\mathbb Z\), a point has Witt
+vectors \(x,y,u,u^{-1}\) over a commutative \(K\)-algebra \(S\),
+with \(u\) a unit. The chart choices are
+\(c\in\{0,1\},\ |k|\le r,\ 0\le i<e,\ U\in\{1,u\},\ a'\in\{0,y\}\).
+Write \(w=U^{-k}(x-[c])\) in Witt arithmetic. Coordinates and multiplier
+are respectively
+\[
+ (a', U^{i+1}, U^i(w-a'), (w-a')^{i+1}),\qquad
+ \lambda=U^{X^2\nu+X},
+\]
+where \(\nu=D(i+\min(|k|,1))-\min(kD,k(D+j))\).
+The separate \emph{ImitatesDifferential} condition on \(P\) includes
+nonvanishing and the weight bound. When these local coordinates have
+size at most \(\rho\ge0\), it bounds
+\(\left|U_0^{A\nu}P([c]+_W U^kw)\right|\) by \(\exp(AX^2\rho)\)
+for arbitrary Witt units \(U\) and vectors \(a',w\). In particular
+take \(i=0,\ a'=0,\ \rho=0\) and the valuation
+\(\exp(-\ord_{u_0})\) on the field of generic \(U,w\).
+The coordinates \(0,U,w,w\) are integral. This gives the ten tests
+whenever \(3\le R\le r<p\), for every permitted \(e\).
+
+For the chain itself fix any round count \(s\) and degree bound \(k_0\)
+in \(\mathbb N\), including zero. Use the canonical coefficient map
+\(\mathbb Z\to W(K)\). A bounded valuation \((v,h_v)\) has \(h_v\ge0\)
+bounding the sizes of all four point vectors. A family clears \(G\in S\)
+at \(v\) if in every chart and for each \(\rho\ge0\) bounding the
+coordinate sizes,
+\[
+ v(\lambda_0^A G)\le\exp(Ak_0\rho).
+\]
+Indeed the chart weights are zero and the \(m\)-th ghost in characteristic
+\(p\) is the \(A\)-th power of the bottom slot. A chain specifies a
+\(K\)-algebra map \(\pi:S\to K\) and sets \(T_n\) of bounded valuations
+for all \(n\ge0\). For each family and \(n\), if \(G\) is a polynomial
+value of weight at most \(Ak_0\) in the slots through \(m\) of the
+point and is cleared throughout \(T_n\), then
+\(v(G)\le\exp(-Ak_0 h_v)\) on \(T_{n+1}\), and \(\pi(G)=0\) if \(n<s\).
+
+\begin{theorem}[Nine valuations]\label{thm:nine}
+Suppose \(0\le j<D,\ p>r\ge5\) and
+\[
+ C_p(m)\left(\frac jD+\frac2r\right)\le1 .
+\]
+For every \(s,k_0\) there is a chain with the same nine bounded
+valuations at every stage, one satisfying \(v(x_0)=\exp(r)\).
+The chain also works upon adding the family with no coordinates and
+multipliers \(1,x^X\).
+\end{theorem}
+\begin{proof}
+Use
+\(S=K[x_0,\ldots,x_m,y_0,\ldots,y_m,u_0,\ldots,u_m,u_0^{-1}]\).
+Take the indicated vectors with zeros thereafter and the actual
+infinite Witt inverse of \(u\), which exists by triangular solution.
+This satisfies the sole point equation \(u u^{-1}=1\).
+Evaluate at \(x=[2],y=0,u=1\) for \(\pi\).
+
+First take two Gauss valuations whose logarithm on a nonzero polynomial
+is its maximum monomial weight. Give all \(x_i\) weight zero, all
+\(y_i\) including \(y_0\) and all \(u_i\) with \(i>0\) weight one, and \(u_0\) weights
+\(+1,-1\) respectively. Highest parts multiply in a domain, proving
+multiplicativity. In the unscaled chart \(U=1,\ c=k=i=0,\ a'=0\) the
+coordinates \(0,1,x,x\) have size at most zero and the multiplier is
+\(1\). Thus for each monomial of a cleared \(G\), its total degree in
+\(y\) and the positive slots of \(u\), plus or minus its \(u_0\)
+exponent, is nonpositive for both signs. Hence \(G\in K[x_0,\ldots,x_m]\).
+
+For the remaining valuations use
+\[
+ (c,k)=(0,2),(1,2),(0,5),(1,5),(0,-1),(0,-2),(0,-r).
+\]
+Change variables through slot \(m\) by \(x=[c]+_W u^k w\) and take
+\(v_{c,k}=\exp(-\ord_{u_0})\) with \(w,y,u_1,\ldots,u_m\) independent.
+The change is invertible over the Laurent ring by the formula for \(w\).
+The corresponding chart with \(U=u,\ i=0,\ a'=0\) has integral
+coordinates \(0,u,w,w\). For each of the nine valuations take \(h_v\)
+to be the maximum of zero and the logarithms of the values of all
+nonzero point slots through \(m\), each divided by \(p^i\) in slot
+\(i\), including the inverse. At \(v_{0,-r}\),
+\(x_0=u_0^{-r}w_0\) has value \(\exp(r)\).
+
+Suppose \(G\ne0\) is cleared at all nine. For \(G\) write
+\(\widetilde q=q/X^2,\ \widetilde a_{c,k}=a_{c,k}/X^2\), and
+\(\eta=1/X\). At the seven scaled charts the size-zero test gives
+\[
+ \widetilde a_{c,k}\le D-\min(kD,k(D+j))+\eta .
+\]
+For \(k=-b<0\) both centres have equal order, since
+\(w\mapsto w+_W u^b\) is an automorphism over the polynomial ring
+in \(u\), preserving the \(u_0\)-adic filtration in both directions.
+At \(+1\) the orders satisfy \(\widetilde a_{c,1}\le0\) by
+polynomiality. Specializing \(u=[u_0]\) at \((0,-r)\) shows
+\(\widetilde a_{0,-r}\ge r\widetilde q\), since the top weight
+survives scaling in independent \(w\).
+
+Set \(D'=D-\eta,\ M'=D+j+(D+\eta)/r,\ j'=M'-D'\).
+We have \(\widetilde q\le M'\). The allowed pole increases by
+\((k-1)\eta\) at \(k=2,5\), and by \(b(D+\eta)/r-\eta\ge\eta\)
+at \(k=-b\) for \(b=1,2\), since \(X\ge64r\). Apply
+Theorem~\ref{thm:ten} to \(G\) with parameters \(X^2D',X^2j'\).
+This gives \(1\le C_p(m)j'/D'\), whereas
+\[
+ \frac{j'}{D'}-\frac jD=
+ \frac{\eta(1+j/D)+(D+\eta)/r}{D-\eta}<\frac2r
+\]
+by \(j<D\) and \((2r+3)\eta<D\). This contradicts the hypothesis.
+
+For the added family, multiplier \(1\) again forces a cleared \(G\)
+to be a polynomial in \(x\) and to have value at most one at
+\(v_{0,-r}\). The same specialization bounds its log value below by
+\(r\wt G\) for nonzero \(G\), leaving only constants. The other
+multiplier has ghost of value \(\exp(rXA)>1\) there, excluding every
+nonzero constant. Thus each family clears only zero on the nine
+valuations, even on the entire ring. Taking these valuations for every
+\(T_n\) verifies both decay and vanishing for all stages.
+\end{proof}
+
+\paragraph{Scope.}
+In \cite{ser} the application uses two rounds, \(Y=X^{2m+7}\),
+\(k_0=Y^2\), and requires integrality of the bottom slot of \(x^X\)
+on \(T_1\) in every chain at \(p>Y^2\). The exhibited value is
+\(\exp(rX)>1\). If \(j<D\) and \(j/D+96/r\le1/(t+2)\) for \(t\ge0\), integrality
+for all chains above any finite prime cutoff therefore forces
+\[
+ m>2^{(3(t+2)-45)/58}.
+\]
+Indeed otherwise \(15+(58/3)\lfloor\log_2m\rfloor\le t+2\),
+so Theorem~\ref{thm:nine} applies at every \(p>r\).
+The upstream implication assumes forms at \emph{every} prime above
+\(r\), and its slope-one construction takes \(m=2^\ell\),
+\(r=D=512(\ell+3),\ j=2900,\ e=1\). Our obstruction concerns the
+specified atlas in the displayed range. It gives no lower bound for
+the best \(abc\) constant or for arguments using other atlases, and no
+arithmetic height bound or reduction in the height of an exponential
+tower follows.
+
+\begin{thebibliography}{9}
+\bibitem{si} Serious Integers,
+\href{https://github.com/artuskg/serious-integers-public}{project overview},
+sections \emph{The carry ceiling at one prime} and
+\emph{The harmonic ceiling}.
+\bibitem{pm} S.~Pineda Montoya,
+\href{https://hexagonmath.org/pdf/2612.02109v1}{\emph{Witt auxiliary
+forms for the \(abc\) method. Directional orders, powers and ranks}},
+Hexagon 2612.02109v1.
+\bibitem{pm2} S.~Pineda Montoya,
+\href{https://hexagonmath.org/pdf/2612.03180v1}{\emph{Sharp power tests
+and mixed orders for Witt auxiliary forms}}, Hexagon 2612.03180v1.
+\bibitem{ser} L.~Sernau, rewriting of the release of L.~Alp\"oge et al.,
+both with assistance from Anthropic software,
+\href{https://github.com/lsernau/abc-lean/tree/6b1a33c1a32933e35fb9584b09ac00f74f4eea16}{\emph{abc-lean}, revision 6b1a33c1}.
+See \emph{AuxiliaryPolynomial} (Main 53--64, Poles 47--81),
+\emph{Abc} (Chart 54--99, WittVanishingOnLine 60--127, 495--508,
+570--583, SlopeOne 44--76) and \emph{WittVanishing}
+(Atlas, Basic 122--147 and 209--230, BoundedValuation 45--53 and
+131--154, and Main 223--242).
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,411 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{proposition}{Proposition}
+\newtheorem{theorem}[proposition]{Theorem}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\wt}[1]{\lvert #1\rvert_1}
+\title{Residues and successive Wronskian minors\\for five sections}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give necessary conditions on a split $p$-adic disk for equality in
+the five-section Wronskian bound. A primitive first coefficient detects
+constraints lost by reducing a Vandermonde modulo $p$. Successive
+Wronskian valuations admit a bound in terms of all Frobenius ranks.
+Adapting the columns makes this bound effective even for equal degree
+totals. In a two-mark case with unit Vandermondes and distinct nonzero
+divided totals modulo $p$, equality in the limiting rank bound forces
+proportionality between the orders at one mark and the divided totals.
+\end{abstract}
+
+\section{The expansion data at equality}
+
+At each point $P$ of an arbitrary set take five nonzero formal power
+series $F_0,\ldots,F_4$ in a parameter $z$ over a characteristic-zero
+field. They sum to zero and at least one is a unit. Write $m_i(P)$
+for their orders and $M$ for the finite set where some order is positive.
+Let $W_i$ be the determinant on the four columns other than $i$, in
+label order, with ordinary derivative rows $0,1,2,3$. Put
+\[
+ D_i=W_i\Big/\prod_{j\ne i}F_j,\qquad
+ V(m)=\prod_{j<k}(m_k-m_j),\qquad
+ V_i(P)=V\big((m_j(P))_{j\ne i}\big).
+\]
+Suppose $\sum_P m_i(P)=d>0$ for each $i$. Assume $W_4$ is a nonzero
+series at every point, with orders $w(P)$ of finite
+support and sum $4d+6(2g-2)$ for an integer $g\ge0$.
+Write $\chi=2g-2+\#M$. A strict row is a permutation of
+$(0,0,a,b,c)$ with $0<a<b<c$.
+
+\begin{proposition}\label{prop:orders}
+Each $D_i$ is nonzero and
+$\ord_P D_i\ge m_i(P)-6\mathbf1_M(P)$. At a mark, omission of a unit
+gives $[z^{-6}]D_i=V_i(P)$. We have $d\le6\chi$. At a non-strict
+mark every order bound improves by one or more, so $d+1\le6\chi$.
+At equality $d=6\chi$ all order bounds are exact, all marked rows
+are strict and all the indicated coefficients are nonzero.
+\end{proposition}
+\begin{proof}
+Column substitution gives $(-1)^iW_i=W_4$. Thus the excess over the
+order bound is the same integer $w-\sum_j m_j+6\mathbf1_M$ for every
+$i$. Off $M$ this equals $w$. At a mark omit a unit and multiply row
+$k$ of the divided determinant by $z^k$. Its entries are regular with
+constant terms the falling factorials of the orders. These monic
+polynomials give the stated Vandermonde, with no cofactor sign. Hence
+the excess is nonnegative. At least two columns are units by the
+relation, so a non-strict row leaves a tie and forces positive excess.
+The sum of the excesses over all points is $6\chi-d$.
+\end{proof}
+
+The recorded fresh replay of this implication in Lean 4.34.1 succeeded
+(statement and proof module SHA-256 prefixes \texttt{8833c6bac15a}
+and \texttt{c7bc40e7b90f}). The reported axioms were
+\texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
+For sections of a line bundle $L$ on a smooth projective curve $C$
+one must supply compatible local frames,
+orders at geometric points, nonvanishing of the ordinary Wronskian
+and its weight from $L^{\otimes4}\otimes K_C^{\otimes6}$. Independence
+used for nonvanishing must be over the geometric constants.
+The replay covers neither this passage nor the disk arguments below.
+
+\section{First coefficients on a split disk}
+
+Take $p=5$ or $7$, $v(p)=1$, and a set $T\subset\Z_p$ of $2\le t\le p$
+marks of distinct residues, including $0,1$. Assume strict rows and put
+\[
+ S=\prod_{P\in T}(z-P),\qquad G_i=\prod_{P\in T}(z-P)^{m_i(P)},
+ \qquad N_i=\deg G_i .
+\]
+We require the relation $\sum_i F_i=0$ and the following identities
+in the same coordinate, with $D_i$ computed from the $F_j$ as above,
+\begin{equation}\label{eq:disk}
+ F_i=c_iG_iU_i,\qquad D_i=\beta_i G_i S^{-6} B_i,\qquad
+ c_i,\beta_i\in\Q_p^\times,\quad U_i,B_i\in1+pz\Z_p[[pz]].
+\end{equation}
+Such units and their quotients have coefficients of degree $k$ in
+$p^k\Z_p$, also after translating by a $p$-adic integer and normalizing
+the constant. This follows by writing them as integral series in $pz$.
+
+For example, given the exact divisor formulas on the split projective
+line, place a mark at infinity and a closest pair of finite marks at
+$0,1$. All integral marks then have distinct residues. Each finite
+outside mark $Q$ has $1/Q\in p\Z_p$, so its factors
+$(1-z/Q)^{m_i(Q)}$ and $(1-z/Q)^{m_i(Q)-6}$ have the required form.
+Indeed the respective finite orders determine the rational functions
+up to constants. In general \eqref{eq:disk} is an extra hypothesis.
+
+For rational $0\le x<1$, set $z=\lambda w$ with $v(\lambda)=-x$ in
+a finite extension. Write $w_i(x)$ for the Gauss valuation of
+$\lambda^6D_i(\lambda w)$, the determinant in coordinate $w$.
+The Gauss valuation on polynomials is the minimum coefficient valuation.
+It extends to fractions by subtraction, since products of nonzero
+reductions are nonzero. Our substituted units converge in the completion
+and reduce to $1$. Hence
+\begin{equation}\label{eq:slope}
+ w_i(x)=v(\beta_i)+x\big(6(t-1)-N_i\big)\ge0.
+\end{equation}
+Indeed each linear factor has valuation $-x$. Differentiation in $w$
+does not decrease Gauss valuation by the polynomial and quotient rules
+and continuity, so every divided jet is integral.
+
+Let $A$ be the labels of minimum $v(\beta_i)$ and $s$ that minimum.
+Since $(-1)^iD_i/F_i$ is independent of $i$, $A$ also minimizes
+$v(c_i)$. Divide the relation by a $c_i$ of least
+valuation and reduce. Exactly $A$ survives. At each marked residue the least order in
+that relation must occur twice, so strictness forces both unit labels
+into $A$. The largest $N_i$ on $A$ is likewise repeated. Sending $x$
+to $1$ in \eqref{eq:slope} gives $N_i\le6(t-1)+s$ on $A$.
+For each fixed $i$ and all $P$ where $i$ is a unit,
+\begin{equation}\label{eq:sign}
+ V_i(P)\prod_{Q\ne P}(P-Q)^{6-m_i(Q)}=\beta_iB_i(P).
+\end{equation}
+This is the local leading coefficient calculation above applied at $P$.
+In particular $v(V_i(P))=s$, and after division by $p^s$ these signed
+expressions agree modulo $p$. Products and sums over $Q$ use $T$.
+
+\begin{theorem}[Primitive residue conditions]\label{thm:primitive}
+At $P$ let $i$ be either unit label, $m$ the remaining ordered list,
+$V=V(m)$, $C_i=0$, $C_j=V(m+e_j)$ for each surviving label $j$
+(where $e_j$ adds one at that label), and $g_0=\gcd(V,C_0,\ldots,C_4)>0$.
+Then
+\begin{align}
+ K_Q&=\sum_j C_jm_j(Q)-\Big(\sum_jm_j(Q)-6\Big)V,\notag\\
+ \sum_{Q\ne P}\frac{K_Q/g_0}{P-Q}&\equiv0\pmod p. \label{eq:primitive}
+\end{align}
+For the two unit labels $j,k$, writing $a(P)$ for the least positive order,
+\[
+ \sum_{Q\ne P}\frac{m_j(Q)-m_k(Q)}{(P-Q)^h}\equiv0\pmod{p^h}
+ \qquad (1\le h<a(P)).
+\]
+If $t=p$ and the labelled rows are identical, then $s\ge p-2$.
+\end{theorem}
+\begin{proof}
+Write $u=z-P$. After extracting its leading term, column $j$ has
+linear coefficient $h_j=\sum_{Q\ne P}m_j(Q)/(P-Q)+U_j'(P)/U_j(P)$.
+The coefficient of $u$ in $u^6D_i$ is $\sum_{j\ne i}(C_j-V)h_j$.
+One shifted monomial gives $C_j$ in the numerator, and division
+subtracts $V$. Comparing with \eqref{eq:disk} yields
+\[
+ \sum_{Q\ne P}\frac{K_Q}{P-Q}=E(P),\qquad
+ E(z)=V\frac{B_i'}{B_i}-\sum_{j\ne i}(C_j-V)\frac{U_j'}{U_j}.
+\]
+Every coefficient $[z^\ell](E/g_0)$ belongs to $p^{\ell+1}\Z_p$
+by differentiation of the restricted units. This proves
+\eqref{eq:primitive}. Dividing before reduction retains the primitive coefficients.
+Also $F_j/F_k+1$ vanishes to order at least $a(P)$ by the relation.
+Thus the logarithmic derivative of $F_j/F_k$ vanishes through degree
+$a(P)-2$. Its $u^{h-1}$ coefficient is the second sum times
+$(-1)^{h-1}$ plus a term in $p^h\Z_p$ from the translated units.
+
+When $t=p$ with identical rows and fixed omission, the same $E$ works at every $P$.
+We have $\sum_{j\ne i}m_j(P)(C_j-V)=6V$, since the left side is
+alternating of degree at most six with top part the Euler derivative
+of $V$. Lower alternating terms vanish by divisibility by $V$. Thus
+$K_Q=12V$. Weight the identity by $P/S'(P)$ and sum, obtaining
+\[
+ 6V\sum_{P\in T}\frac{P S''(P)}{S'(P)^2}
+   =\sum_{P\in T}\frac{P E(P)}{S'(P)} .
+\]
+Here $S''(P)/(2S'(P))=\sum_{Q\ne P}1/(P-Q)$ by the product rule.
+The right side has valuation at least $p-1$. Indeed Lagrange
+interpolation, taking the coefficient of degree $p-1$, kills all
+powers $P^j$ with $j\le p-2$ in the numerator, and the first remaining
+term uses $[z^{p-2}]E$. On the left, $S\equiv z^p-z\pmod p$, so
+$S''\equiv0$ and $S'\equiv-1$ modulo $p$. Dropping the squared
+denominators changes the sum by a multiple of $p^2$. In $zS''$ every
+degree from $1$ to $p-2$ has coefficient divisible by $p$ and power
+sum zero modulo $p$, by summing over the cyclic group of nonzero
+residues. The top degree contributes $p(p-1)\sum_P P^{p-1}\equiv p
+\pmod{p^2}$. Thus the left side has valuation $s+1\ge p-1$,
+giving $s\ge p-2$.
+\end{proof}
+
+\section{Successive minors and Frobenius ranks}
+
+Let $K/\Q_p$ be finite with residue field $k$ and $v(p)=1$, for any prime $p$.
+Take a finite list of nonzero elements of $K(z)$ or its Gauss completion,
+of $K$-linear rank $r\ge1$, each scaled to valuation
+zero. Let $t_j$ be the minimum valuation of an ordinary Wronskian
+on $j$ columns in rows $0,\ldots,j-1$, with $t_0=t_1=0$. Let $R_h$
+be the rank of the reductions over $k(z^{p^h})$. Assume $R_h$ reaches
+$r$ and put $h_j=\min\{h\ge1:R_h\ge j\}$. These ranks are nondecreasing
+and at most $r$, since any constant dependence can be scaled to reduce
+nontrivially.
+
+\begin{theorem}\label{thm:ranks}
+The minima are finite and satisfy
+\[
+ t_{j+1}-2t_j+t_{j-1}\le h_{j+1}-1\quad(1\le j<r),\qquad
+ t_r\le\sum_{h\ge1}\binom{r+1-R_h}{2}.
+\]
+\end{theorem}
+\begin{proof}
+For $q=p^h$ write $y=\sum_{\ell<q}z^\ell y_\ell(z^q)$, with
+$0\le\ell<q$. This is a basis decomposition since $z$ satisfies an
+equation of degree $q$ over $K(z^q)$ and the indicated powers are
+independent even on reduction over $k(z^q)$, by clearing denominators.
+Consequently $v(y)=\min_\ell v(y_\ell)$ by scaling, and the decomposition
+extends to the completions by taking componentwise limits. If $v(y)\ge0$
+and $v(y')>h-1$, then the identity
+\[
+ zy'=\sum_{\ell<q}z^\ell
+   \big(\ell y_\ell(z^q)+qz^q y_\ell'(z^q)\big),
+\]
+valid by continuity of differentiation, forces $v(y_\ell)>0$ for $\ell>0$.
+Indeed the second terms have valuation
+at least $h$ and $v(\ell)\le h-1$ for $0<\ell<q$. Thus
+$\bar y\in k(z^q)$, even for ramified $K$.
+
+Inductively choose a minimizing nonsingular $j$-column jet matrix $A$.
+Express the first $j$ jets of any column $f$ as $Ay$. Cramer's rule
+makes $y$ integral. Differentiating gives $Ay'$ zero except in its last
+entry, which is the next Wronskian adjoining $f$ divided by $\det A$,
+by elimination of the first $j$ entries of that column. The last
+column of $A^{-1}$ uses cofactors from rows $0,\ldots,j-2$. Thus
+each component of $y'$ has valuation at least $t_{j+1}-2t_j+t_{j-1}$.
+If this exceeded $h_{j+1}-1$, including the case $t_{j+1}=\infty$,
+the zeroth row and the lifting argument would imply $R_{h_{j+1}}\le j$.
+This proves the induction. Summing the second differences with weights
+$r-j$ gives $\sum_{j<r,\ j\ge1}(r-j)(h_{j+1}-1)$ as an upper bound.
+At level $h\ge1$ the contributing indices are $R_h\le j<r$, giving
+the displayed binomial.
+\end{proof}
+
+For four monomials of distinct degrees $0,i_1,i_2,i_3$, denote this
+bound by $B_p(I)$, where $I=(i_1,i_2,i_3)$. Here $R_h$ counts the
+distinct degrees modulo $p^h$ by the same basis decomposition.
+
+\section{Adapting the columns when totals coincide}
+
+Return to \eqref{eq:disk} with $p=5$ or $7$. Assume the unit pair is
+the same throughout $T$. Omit one unit, divide every surviving column
+by the other unit $F_u$, and strip off constants. This preserves the
+divided determinant up to column order, by triangular row operations
+from the product rule. The four columns are now $1$ and three functions
+$f_j=G_jU_j/U_u$, relabelled so $N_1\le N_2\le N_3$.
+Let $\Gamma_\ell=([z^\ell]f_j)_{j=1}^3$. Its $j$th entry has valuation
+at least $(\ell-N_j)_+=\max(0,\ell-N_j)$. The reductions are polynomials
+independent by their distinct orders at $0$, all positive.
+
+Scan the reduced rows in descending degree, retaining each row that
+increases rank. Write the retained degrees in increasing order
+$n_1<n_2<n_3$. Above any threshold $h$ (including $h$) the reduced
+rank is $\#\{j:n_j\ge h\}$, at most $\#\{j:N_j\ge h\}$.
+Hence $n_j\le N_j$. Write $\wt{I}$ for a sum of indices, put
+$\Delta=\wt{N}-\wt{n}$ and let $\Gamma_I$ have rows indexed by $I$.
+
+\begin{theorem}\label{thm:adapt}
+For each real $0<x<1$ there is a strictly increasing triple $I$ of
+positive integers and an integer $\delta=v(\det\Gamma_I)$ satisfying,
+with $e=\wt{I}-\wt{n}$,
+\begin{align}
+ &\{N_1,N_2,N_3\}\subseteq\{i_1,i_2,i_3\},\qquad
+ i_j\ge n_j,\qquad e\le\Delta/(1-x),\notag\\
+ &\max\Big\{\mathbf1_{e>0},\sum_j(i_j-N_j)_+\Big\}
+      \le\delta\le\lfloor xe\rfloor,\notag\\
+ &s+6(t-1)x\le B_p(I)+\delta+x(\Delta-e). \label{eq:adapt}
+\end{align}
+Any triple $J$ with $v(\det\Gamma_J)\le1$ also forces
+$\delta\le1+\lfloor x(\wt{I}-\wt{J})\rfloor$.
+\end{theorem}
+\begin{proof}
+Minimize $v(\det\Gamma_I)-x\wt{I}$. Determinant expansion gives
+$\delta\ge\sum_j(i_j-N_j)_+\ge\wt{I}-\wt{N}$ for every candidate,
+since ordered matching minimizes the cost. Indeed
+$(a-N)_+-(a-N')_+$ is nondecreasing in $a$ for $N\le N'$.
+Thus a minimum exists with only finitely many competitors locally
+in $x$. Comparing with $n$ gives $\delta\le xe$ and hence the bound
+on $e$. If $\delta=0$, the threshold ranks give $i_j\le n_j$, so
+$e>0$ costs at least one. Comparison with $J$ gives the extra inequality.
+
+First choose rational $x$ away from ties between competitors of different
+index sums. Multiply the three columns on the right by $\Gamma_I^{-1}$.
+Row replacement in Cramer's rule gives
+\[
+ v\big((\Gamma_\ell\Gamma_I^{-1})_j\big)\ge x(\ell-i_j),
+\]
+strictly for $\ell\ne i_j$, since an exchange then changes the sum
+or repeats a row. In $z=\lambda w$ as before each new column has a
+unique leading monomial of degree $i_j$ with coefficient $\lambda^{i_j}$.
+Every nonzero constant combination retains a leading term at one of
+these degrees, since the degrees are distinct. Each original column
+has unique leading degree $N_j$ by the coefficient bound and monicity
+on reduction. This proves the set inclusion, with repetitions ignored.
+
+For $\ell\ge h$, the coefficients expressing $\Gamma_\ell$ in pivot
+rows with $i_j<h$ belong to $p\Z_p$. Subtract those terms. The rows
+remain integral with unchanged reductions and lie in the $\Q_p$-span
+of the pivot rows with $i_j\ge h$. Vanishing of larger minors bounds
+their reduced rank by the number of these rows. Thus $i_j\ge n_j$.
+
+The ordinary determinant in $w$ before the basis change has valuation
+$s+6(t-1)x-x\wt{N}$ by \eqref{eq:slope} for the omitted unit and the
+three column valuations. Changing basis subtracts $\delta$ and scaling
+the new columns to valuation zero adds $x\wt{I}$. Their reductions and
+$1$ are distinct monomials, so Theorem~\ref{thm:ranks} gives
+\eqref{eq:adapt}. Finally generic rational radii approach every $x$
+with $I,\delta$ fixed on a subsequence by local finiteness. All the
+inequalities are closed, since the floor bounds have integral left sides.
+\end{proof}
+
+For example at $5$ take the positive orders $(6,7,8)$ and $(9,8,7)$
+at $0,1$, with common units. Then $s=0$ and all totals are $15$.
+At degrees $15,14,13$ the reduced coefficient columns are
+$(1,-b,\binom b2)^{\mathsf T}$ for $b=9,8,7$. The Vandermonde
+is a unit, so $n=(13,14,15)$ and $\Delta=3$. Take $x=49/100$.
+Then $e\le5$. For $e>0$ one has $3\le e\le5$ and the sum of the
+excesses above $15$ is at most two, so only $i_3$ can exceed $15$.
+Thus $42+e\le14+15+15+\lfloor xe\rfloor$, forcing $e=3$,
+$I=(14,15,16)$ and $\delta=1$. For $e=0$ one has $I=n$ and $\delta=0$.
+Both triples have $B_5(I)=1$. The respective right sides of
+\eqref{eq:adapt} are $2$ and $2.47$, both less than $2.94$.
+Hence the rows cannot occur in this disk model.
+
+\section{When the limiting rank bound is attained}
+
+\begin{theorem}\label{thm:sat}
+Take the split disk hypotheses of Section~2 including the relation,
+strict rows and \eqref{eq:disk}, now for any prime $p\ge5$, with $T=\{0,1\}$, common
+unit labels and $s=0$. Suppose the three positive totals are $N_j=p u_j$
+with $u_j$ distinct and nonzero modulo $p$. For $b_j=m_j(1)$ we have
+\[
+ b_1/u_1\equiv b_2/u_2\equiv b_3/u_3\pmod p.
+\]
+\end{theorem}
+\begin{proof}
+Keep $1,f_1,f_2,f_3$ as above. In $y=pz$ each $f_j$ is, up to a scalar,
+$y^{N_j-b_j}(y-p)^{b_j}$ times a unit in $1+y\Z_p[[y]]$.
+Take $y=\mu w$ with $v(\mu)=1-x$ for rational $0<x<1$ and normalize
+the columns in $w$. Their reductions have degrees $0,N_1,N_2,N_3$
+and are monomials. Thus $R_1=1$, $R_2=4$, and \eqref{eq:slope} gives
+$t_4=6x$. Theorem~\ref{thm:ranks} gives
+\[
+ 6x\le 2t_3-t_2+1\le3t_2+3,\qquad
+ t_2\ge2x-1,\qquad t_3\ge(6x+t_2-1)/2\ge4x-1 .
+\]
+In the variable $y$ the logarithmic derivatives are
+\[
+ A_j=\frac{f_j'}{f_j}=\frac{p u_j}{y}
+       +\sum_{r\ge1}\frac{p^r b_j}{y^{r+1}}+H_j(y),
+ \qquad H_j\in\Z_p[[y]] .
+\]
+The two-column minor with $1$, divided by the other column, is
+$\mu A_j(\mu w)$. The corresponding three-column quotient for $j,k$
+is $\mu^3 L_{jk}(\mu w)$, where
+\[
+ L_{jk}=A_j A_k'-A_j'A_k+A_j A_k^2-A_j^2 A_k .
+\]
+Both denominators have valuation zero. The Laurent series converge
+in the Gauss completion for every such $x$. The Gauss valuation is
+the minimum over terms by truncation, so a coefficient $c$ in degree
+$\ell$ of $A_j$ satisfies $v(c)+(\ell+1)(1-x)\ge2x-1$.
+For $L_{jk}$ the corresponding inequality has $\ell+3$ and $4x-1$.
+Sending $x$ to $1$ shows that all coefficients have valuations at
+least $1$ and $3$, respectively.
+
+In degree $-4$ the cubic terms therefore vanish modulo $p^3$. A
+derivative product involving a regular term needs a pole of order
+at least three before differentiation, of cost at least two in that
+factor alone. Products converge coefficientwise since the negative
+tails tend to zero. The two leading poles give
+\[
+ 0\equiv [y^{-4}]L_{jk}\equiv p^2(b_j u_k-u_j b_k)\pmod{p^3}.
+\]
+This proves the congruences using only the open annulus.
+\end{proof}
+
+At $7$ the rows with common units and positive parts $(6,10,16)$,
+$(8,11,12)$ have unit Vandermondes and $u=(2,3,4)$. The residues
+$(4,6,3)$ exclude them even though $t_4$ would approach the bound $6$.
+
+\section*{Comparison and limits}
+Dave Goel's \emph{Spanning Curves Break the Wronskian Barrier That Traps
+Universal Logarithmic Jets}
+(\href{https://github.com/david44hello/paper_spanning-curves-wronskian-barrier/tree/77481bc74a4d0eddc2cf6a6260af9f8c6f9ed5f2}{v1.23},
+\S2.1 and Appendix B) gives the degree and distinct-order argument
+and uses shifted Vandermondes for variations. Sigurd H{\o}ystad's
+\href{https://github.com/saasom/five-term-symmetry/tree/c5c98c27860f529d377f745b9f189c36342de81f}{\emph{Symmetry in five-term identities}}
+(\texttt{c5c98c27}, Ramification, lines 22--48 and 99--123)
+already formalizes costs for coincident orders and exterior critical
+points on the line. Proposition~\ref{prop:orders} records the exact
+signed coefficient and common integer excess for abstract expansion data.
+
+Dave Goel's \emph{Berkovich Trees Rule Out the Extremal Wronskian
+Models That Survive Every Local Test}
+(\href{https://github.com/david44hello/paper_berkovich-trees-wronskian-models/tree/b712a2f0eca20d7808981e024433778c88aa12fa}{v1.31},
+\S\S4.1, 5.1--5.3, Theorem 4(1), Lemmas 5.1 and 6.2)
+supplies the comparison for signed ratios, slopes, derivative lifting
+and the minimizing triple. Our refinements divide the first variation
+by its content for both omissions, retain the preceding minor in each
+lifting step, and change basis at each radius when totals coincide.
+The two-mark test extracts a further congruence from the smaller minors.
+These are necessary local tests. They do not glue local data, settle
+global strictness or yield a uniform saving for integer sums.
+\end{document}

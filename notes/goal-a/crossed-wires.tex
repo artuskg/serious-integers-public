@@ -1,0 +1,379 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\FF}{\mathbb F}
+\newcommand{\pp}{\operatorname{pp}}
+\title{Crossed wires at four fixed sites}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+How large a pair of identity tensors can one extract from a signed
+four-tensor by four local Laurent polynomial maps? Over any field of
+characteristic zero, square-root jets give two wires of size \(2^m\)
+in \(m+k>0\) copies whenever \(m<2^k\). This gives normalized
+supremum one. A separate interpolation argument with moving rational
+fibres gives \(159\times32\) in eight copies and \(271\times64\) in nine.
+\end{abstract}
+
+\section{One pair of wires}
+
+Write \(G_n=\FF_2^n\), \(\chi_y(x)=(-1)^{x\cdot y}\) and \(N=2^n\).
+The \(n\)-fold tensor power of the controlled-sign tensor, with the
+four sites kept in order, is
+\[
+ C_n=\sum_{x,y\in G_n}\chi_y(x)\,e_x\otimes e_y\otimes e_x\otimes e_y .
+\]
+For a field \(K\) and positive integers \(n,A,B\), say that \(C_n\)
+\emph{realizes} \(A\times B\) over \(K\) if four independent matrices
+\(a,b,c,d\) over \(K[s,s^{-1}]\), each with \(N\) columns and respectively
+\(A,B,A,B\) rows, satisfy
+\begin{equation}\label{eq:block}
+ \sum_{x,y\in G_n}\chi_y(x)a_{ix}b_{Jy}c_{hx}d_{Ly}
+ \ \in\ \delta_{ih}\delta_{JL}+sK[s]\qquad\text{for all }i,J,h,L .
+\end{equation}
+Thus poles may cancel after summation. The constant tensor pairs sites
+one and three, and two and four. There is one block and no auxiliary
+tensor. Put
+\[
+ R_K=\sup\left\{\frac{\log_2(AB)}{2n}:
+        C_n\text{ realizes } A\times B\text{ over }K\right\}.
+\]
+
+\begin{theorem}[Square blocks]\label{thm:square}
+Let \(K\) have characteristic zero. If \(m,k\ge0\) are integers with
+\(m+k>0\) and \(m<2^k\), then \(C_{m+k}\) realizes
+\(2^m\times2^m\) over \(K\). In particular \(R_K=1\).
+\end{theorem}
+
+\paragraph{Separating the second wire.}
+Both constructions work in characteristic zero with
+\(n=m+k\), \(B=2^m\), \(r=2^k\),
+\(x=(u,\gamma)\), \(y=(T,v)\) in \(G_m\times G_k\).
+Index the second wire by \(G_m\). Given any functions \(H_J\) on \(G_k\),
+put
+\begin{equation}\label{eq:walsh}
+ b_{J,(T,v)}=\delta_{JT},\qquad
+ d_{L,(T,v)}=\frac{\delta_{LT}}r
+      \sum_{\beta\in G_k}\chi_v(\beta)H_L(\beta).
+\end{equation}
+The sum over \(y\) in \eqref{eq:block}, with \(a,c\) set aside, is
+\(\delta_{JL}\chi_J(u)H_J(\gamma)\). Indeed
+\(\sum_v\chi_v(\gamma+\beta)=r\delta_{\gamma\beta}\) by multiplying
+the two-term sums over individual bits. It remains to make the first
+wire an identity for every \(J\) with the same \(a,c\).
+
+\section{Extracting a coefficient from three jets}
+
+\begin{proof}[Proof of Theorem~\ref{thm:square}]
+Put \(q=B-1\) and \(D=B+m\). We use jets, i.e.\ polynomial classes
+modulo \(t^D\), choosing polynomial representatives for all operations.
+The central point is that products of three suitable basis elements
+reduce to one basis element times a polynomial of degree at most \(m\).
+This is why only \(m+1\) independent moments will be needed.
+
+\smallskip\noindent\textit{A basis by doubling.}
+Choose \(m\) polynomials \(R_j\) with constant term one and
+\(R_j^2\equiv 1+\alpha_j t\bmod t^D\), so that
+\[
+ W_I=\prod_{j:I_j=1}R_j,\qquad I\in G_m,
+\]
+form a basis modulo \(t^B\). Here is a proof that such slopes exist.
+Each square root with specified slope is constructed one coefficient
+at a time by dividing by two. Start with the empty product. At a stage
+of width \(h\), linear combinations of the old products give
+\(t^j U_j(t)\equiv t^j\bmod t^h\), \(0\le j<h\), with \(U_j(0)=1\).
+Dilate the old roots by \(t\mapsto zt\) and adjoin the root \(R\) of
+\(1+t\) to precision \(D\). For \(z\ne0\) the new span contains
+\(t^jU_j(zt)\) and \(t^jU_j(zt)R(t)\), by scaling by \(z^{-j}\).
+Their coefficient determinant modulo \(t^{2h}\) is polynomial in \(z\).
+At zero a relation would give \(P+QR\equiv0\bmod t^{2h}\) with
+\(\deg P,\deg Q<h\). Then \(P^2-(1+t)Q^2\) vanishes since it has
+degree less than \(2h\) and is divisible by \(t^{2h}\).
+If \(Q\ne0\), equality would force an even degree to equal an odd one.
+Thus \(P=Q=0\). The
+determinant is nonzero at zero, and also at some nonzero \(z\) since
+\(K\) is infinite. Repeating gives the required basis.
+
+\smallskip\noindent\textit{A common extraction formula.}
+Choose distinct \(\lambda_\gamma\in K\) for \(\gamma\in G_k\).
+As \(r>m\), the inverse Vandermonde matrix gives scalars \(M_{d\gamma}\)
+with \(\sum_\gamma M_{d\gamma}\lambda_\gamma^e=\delta_{de}\)
+for \(0\le d,e\le m\). Write
+\[
+ X_I(u,\gamma)=\chi_I(u) W_I(\lambda_\gamma s),\qquad
+ Y_T(\gamma)=\sum_{d=0}^{m} M_{d\gamma}
+              \bigl([t^{q-d}]W_T\bigr)s^{m-d}.
+\]
+Here \(q\ge m\) since \(2^m\ge m+1\). For \(\deg P\le m\) the moment
+identities, applied separately to each monomial, give
+\[
+ \sum_\gamma Y_T(\gamma)P(\lambda_\gamma s)
+   =s^m[t^q](W_TP).
+\]
+Choose \(V_T\) with \(V_TW_T\equiv1\bmod t^D\), possible since \(W_T(0)=1\), and put
+\[
+ \rho(u,\gamma)=B^{-1}\sum_{T\in G_m}
+       \chi_T(u)V_T(\lambda_\gamma s)Y_T(\gamma).
+\]
+In a triple \(W_I W_J W_U\), each bit used twice or three times
+contributes one affine factor after squaring. Consequently
+\(W_I W_J W_U\equiv W_T P\bmod t^D\) for \(T=I+J+U\) and
+\(\deg P\le m\). Summation over \(u\) picks this \(T\).
+The inverse jet cancels \(W_T\), and the moment identity yields
+\begin{equation}\label{eq:jet}
+ \sum_x \rho(x) X_I(x) X_J(x) X_U(x)
+   \equiv s^m[t^q](W_I W_J W_U)\pmod{s^D}.
+\end{equation}
+Substitution preserves precision, and \(q<D\), so no division by the
+parameter has occurred.
+
+\smallskip\noindent\textit{The four maps.}
+Take \(f_j\) in the span of the \(W_I\) with \(f_j\equiv t^j\bmod t^B\)
+for \(0\le j<B\). Let \(F_j(x)\) be the same linear combination of
+the \(X_I(x)\). Use \eqref{eq:walsh} with \(H_J(\gamma)=W_J(\lambda_\gamma s)\)
+and set
+\[
+ a_{ix}=s^i F_{q-i}(x),\qquad
+ c_{hx}=s^{-m-h}\rho(x)F_h(x)\qquad(0\le i,h<B).
+\]
+For \(J=L\), bilinearity in \eqref{eq:jet} puts the output in
+\[
+ s^{i-h}[t^q](f_{q-i} W_J f_h)+s^{B+i-h}K[s].
+\]
+The error starts in degree at least one, even at \(i=0,\ h=B-1\).
+The indicated coefficient vanishes for \(i<h\) and equals one for
+\(i=h\), by reduction modulo \(t^B\). For \(i>h\) its prefactor
+has positive degree. This proves \eqref{eq:block}.
+
+\smallskip\noindent\textit{The supremum.}
+Flatten the output as a matrix on row and column pairs \((i,J),(h,L)\).
+It factors through \(N^2\) columns indexed by \((x,y)\) over \(K(s)\).
+Its determinant has constant coefficient one by \eqref{eq:block},
+so \(AB\le N^2\). Conversely, \(k^2<2^k\) for \(k\ge5\) by induction
+from \(25<32\) and \((k+1)^2<2k^2\). Taking \(m=k^2\) gives scores
+\(k/(k+1)\) tending to one.
+\end{proof}
+
+\section{Rectangles from moving fibres}
+
+\begin{theorem}[Rational rectangles, paper proof]\label{thm:rect}
+For integers \(1\le m\le n\) put
+\[
+ B=2^m,\qquad e=mB/2,\qquad g=1+(m-3)B/4,\qquad A=2^n-e-g .
+\]
+If \(A>0\), then \(C_n\) realizes \(A\times B\) over \(\QQ\), hence
+over every number field. In particular \((n,m)=(8,5)\) gives
+\(159\times32\), and \((9,6)\) gives \(271\times64\).
+\end{theorem}
+
+\begin{proof}
+We give a principal-part version of the multiquadratic interpolation
+argument, using the matrices in \cite[sections 1--2 of the interpolation
+certificates]{brox}. The two tasks are to build functions with prescribed
+poles on just one sheet and to recover one Laurent coefficient from their
+values. Moving the centre as well as the evaluation points makes both
+tasks possible over the same field.
+
+\smallskip\noindent\textit{Sheets and degrees.}
+Let \(F=\QQ((s))\), \(k=n-m\), \(r=2^k\),
+\(p=2r-m\) and \(q=N-e+g-1=A+2g-1\).
+Here \(g\ge0\) (it is zero at \(m=1,2\)), \(q\ge0\) and \(p>0\)
+since \(N>e\). In the algebra over \(F[z,z^{-1}]\) given by
+\[
+ w_i^2=i^2+s+z\quad(1\le i\le m)
+\]
+the monic relations give a free basis \(h_S=\prod_{i\in S}w_i\),
+indexed by subsets or equivalently by \(S\in G_m\).
+A term \(h_S z^j\) has weight \(|S|+2j\). Weight bounds add under
+products because replacing a square by \(i^2+s+z\) cannot raise weight.
+Write \(W_S(z)=\prod_{i\in S}\sqrt{i^2+s+z}\) using roots in
+\(\QQ[[s,z]]\) with constant terms \(i\), obtained recursively by
+division by \(2i\). On sheet \(u\), substitute
+\(h_S\mapsto\chi_S(u)W_S(z)\). We distinguish sheet \(0\).
+The symbol \(\pp\) retains strictly negative powers of \(z\).
+
+\smallskip\noindent\textit{Two invertible matrices.}
+For \(a=0,p\), use rows \((S,j)\) with \(j\ge1\), \(2j<a+|S|\).
+With \(d_a\) the row count, put
+\[
+ M_a((S,j),\mu)=[z^{\mu-j}]W_S(z)^{-1},\qquad 1\le\mu\le d_a .
+\]
+The sum of \(\lfloor(a+|S|-1)/2\rfloor\) over \(S\) equals
+\(Ba/2+(m-3)B/4\), since \(\sum_S |S|=mB/2\) and half the subsets
+have each parity. At \(a=0\) the empty subset contributes zero rows
+in place of \(-1\). Thus \(d_0=g,\ d_p=q\).
+
+To see invertibility, consider the row functions
+\[
+ t^{j-1}/\prod_{i\in S}\sqrt{i^2+t}
+\]
+expanded at \(t=0\) with the same root choices. They are independent
+over \(\QQ\). Indeed adjoining these roots to \(\QQ(t)\) gives independent
+sign changes. Inductively, if the next root were already in the field,
+it would be an eigenvector for all previous sign changes since its
+square is fixed. The earlier square-free monomials form a basis with
+distinct characters, so it would be a rational function times one of
+them. Squaring contradicts the simple zero at the new point \(-i^2\).
+This proves the induction. Sign projection now separates the subsets,
+and within each subset the numerator powers are independent.
+
+Their Wronskian is nonzero. Row reduction gives series with distinct
+initial orders \(\nu_i\). In the determinant of derivatives of orders
+\(0,\ldots,d_a-1\), the coefficient at degree
+\(\sum_i\nu_i-\binom{d_a}{2}\) is the product of leading coefficients
+times the Vandermonde in the \(\nu_i\), since the falling factorials
+are monic of successive degrees. Evaluating at \(t=s\) preserves this
+nonzero series. Divide each derivative column by its factorial and
+replace numerators \(t^{j-1}\) by \((t-s)^{j-1}\), a unit triangular
+row operation over \(F\). The Taylor coefficients in \(z=t-s\) are
+exactly \(M_a\). This also allows the empty matrix.
+
+\smallskip\noindent\textit{Prescribing poles.}
+Set \(P_0=1\). For \(g<\mu\le q\) form
+\[
+ X=z^{-\mu}+\sum_{\nu=1}^{g}x_\nu z^{-\nu},\qquad
+ P_\mu=B^{-1}\sum_S h_S\,\pp(X/W_S).
+\]
+Choose the \(x_\nu\) so that \([z^{-j}](X/W_S)=0\) whenever
+\(j\ge1\) and \(2j<|S|\). This system has matrix \(M_0\).
+Then \(P_\mu\) has weight at most zero. On sheet \(u\) its principal
+part is \(B^{-1}\sum_S\chi_S(u)X=\delta_{u0}X\), since each \(W_S\)
+is a unit.
+
+\smallskip\noindent\textit{Recovering a coefficient.}
+Take \(r\) distinct positive integers \(c_\gamma\) and use the nodes
+\(z_\gamma=c_\gamma s\) on all \(B\) sheets, labelled \(x=(u,\gamma)\).
+All the roots there belong to \(F\). Consider elements \(f\) of weight
+at most \(m\) regular at zero on every sheet except sheet \(0\), where
+the pole order is at most \(q\). Evaluation on these \(N\) nodes is
+injective on this space. In fact, if all values vanish, sign inversion
+at each node forces every Laurent coefficient function of \(h_S\) to
+vanish there, since \(W_S(z_\gamma)\ne0\). Consequently
+\[
+ f\bigg/\prod_\gamma(z-z_\gamma)=\sum_S h_S R_S(z)
+\]
+with \(R_S\) Laurent polynomials. Their exponents are at most
+\((m-|S|)/2-r=-(p+|S|)/2<0\). The divisor is a unit at \(z=0\).
+If \(X=\sum_{\mu=1}^q x_\mu z^{-\mu}\) is the principal part of the
+quotient there on sheet \(0\), sign inversion gives
+\(R_S=B^{-1}\pp(X/W_S)\). The exponent bounds give \(M_p x=0\).
+Hence all \(R_S=0\), proving injectivity. In particular there are
+weights \(\lambda_x\in F\) such that \(\sum_x\lambda_x f(x)\)
+extracts \([z^{-q}]f\) on sheet \(0\). Indeed, the corresponding
+linear functional extends from the evaluation image to \(F^N\).
+
+\smallskip\noindent\textit{Making the four maps finite.}
+Choose \(A\) increasing indices \(\mu_i\) in \([0,q]\) with neither
+\(\mu_i\) nor \(q-\mu_i\) in \([1,g]\). At least \(q+1-2g=A\)
+indices survive. For \(i\le h\), \(h_J P_{\mu_i} P_{q-\mu_h}\)
+belongs to the preceding space. Its extracted coefficient is zero
+for \(i<h\) and \(W_J(0)\) for \(i=h\) by the leading terms.
+In \eqref{eq:walsh} use \(H_J(\gamma)=W_J(z_\gamma)/W_J(0)\).
+For a positive integer \(H\) put
+\[
+ a_{ix}=s^{Hi}P_{\mu_i}(x),\qquad
+ c_{hx}=s^{-Hh}\lambda_x P_{q-\mu_h}(x).
+\]
+Thus for \(J=L\) the diagonal is one and entries above it vanish.
+Below it we multiply finitely many fixed series by \(s^{H(i-h)}\).
+Choose \(H\) large enough to make all such entries of positive order.
+
+The four matrices over \(F\) now have a common order bound \(-D\)
+with \(D\ge0\). Truncate each entry through \(s^{3D}\).
+Any changed product involves a discarded tail of order at least
+\(3D+1\), while the three other factors lose at most \(3D\).
+This preserves every nonpositive coefficient and gives \eqref{eq:block}
+over \(\QQ[s,s^{-1}]\). For the two examples \((e,g)\) equals
+\((80,17)\) and \((192,49)\), respectively.
+\end{proof}
+
+\section{Verification and comparison}
+
+\paragraph{Formal scope.}
+In the public sources \cite{si}, \texttt{Frozen.lean} (lines 7--34,
+72--102 and 273--305) fixes \eqref{eq:block}, the flattening bound
+and the supremum. In \texttt{RateJets.lean} (lines 711--787),
+\texttt{Jets.blocks} and \texttt{rate\_one\_charZero} prove
+Theorem~\ref{thm:square} for \texttt{K : Type} with \texttt{Field K}
+and \texttt{CharZero K}. The specializations are \texttt{rate\_one}
+for number fields and \texttt{rate\_rat} for \(\QQ\).
+
+The archived Lean 4.34.1 replay (Mathlib \texttt{d13f23b723b8})
+records successful fresh checking of \texttt{RateJets}.
+Its axiom output for the three rate declarations lists only
+\texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
+Separate build diagnostics list the same three for \texttt{Jets.blocks}.
+The SHA-256 digests below identify the source files and the two logs.
+The public \texttt{modules.json} lists the source and replay digests.
+\begin{center}
+\footnotesize
+\begin{tabular}{@{}ll@{}}
+\texttt{Frozen.lean} & \texttt{e17314a3f71ff12359985ac623f25b4d24f1f67b33ed6090b1115fc75ab011f8}\\
+\texttt{RateJets.lean} & \texttt{6b92429a77bc7c4924ddd4c0e42df43e4b1f47ff495360f3fec60a122a070ccd}\\
+Replay & \texttt{722d1456a6c5899bd6c96629dae0924a742d20ebdce2d9f7d22b6a6713d81309}\\
+Diagnostics & \texttt{4fe3c96263ab548a2e45874dd873f051b9b9a89beefd87b37877cd0b9f5fcb2c}
+\end{tabular}
+\end{center}
+
+Theorem~\ref{thm:rect} is a separate paper result. Fixed algebraic
+nodes can require a splitting field. The rational construction above
+chooses the nodes over \(\QQ((s))\) and uses no numerical rank tests.
+These results give no assertion of optimality at fixed \(n\), finite
+attainment of the supremum, or a value for a price functional.
+
+\paragraph{Which extraction problem?}
+Eto's \(T_{-1}\) becomes \(C_1\) by exchanging the two basis vectors
+at every site and interleaving the pairs \cite[Definition 7.2 and
+Example 7.3]{eto}. His Theorem 7.8 computes a preflat value using a
+fifth site and auxiliary wires. His four-site rate in section 7.6 uses
+exact rational restrictions, permits a four-party unit tensor of size
+\(J\le 2^{\eta n}\) as \(\eta\downarrow0\), and divides
+\(\log_2(AB)\) by \(n\). Remark C.10 gives a pure \(4\times11\)
+restriction in four copies, hence a lower bound \((\log_2 44)/4\)
+there. Proposition C.11 gives the upper bound two.
+Equation~\eqref{eq:block} allows a Laurent degeneration with
+no assistance. The two rate definitions differ even after rescaling.
+
+\paragraph{Provenance.}
+Brox \cite{brox} records the adoption of the Serious Integers jet
+and rectangle constructions in
+\href{https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/a9ce4557acbab6a38009cecef850e2e89b9559ff/checkpoints/CP-123-bit-atlas-prices-and-contributions.md}{checkpoint 123, item 4}.
+His earlier \href{https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/a9ce4557acbab6a38009cecef850e2e89b9559ff/research/intrinsic-comparison/serious-crossed-wires.md}{plane-price argument} employs translated copies and auxiliary sites.
+The contribution here is the fixed-site construction, including the
+formal square theorem and the rational moving-fibre argument.
+Brox's subsequent refinements give common square maps over
+\(\mathbb Z[1/2]\) and a varying pole order for rectangles over
+arbitrary fields. Those extensions are outside the scope of the replay.
+
+\begin{thebibliography}{9}
+\bibitem{si}
+Serious Integers,
+\href{https://github.com/artuskg/serious-integers-public/tree/5c1c3d48a56331732443b0eb27ca0538336f3c77}{\emph{Serious Integers}, commit \texttt{5c1c3d48a563}}.
+See \texttt{RateJets.lean} with the adjacent \texttt{Frozen.lean},
+and the \texttt{wires} entry in \texttt{modules.json}.
+
+\bibitem{eto}
+Tokuhiro Eto,
+\href{https://hexagonmath.org/pdf/2612.04265v4}{\emph{The Integers We Thought We Knew}},
+Hexagon 2612.04265v4, section 7 and Appendix C.
+
+\bibitem{brox}
+Jos\'e Brox,
+\href{https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/tree/a9ce4557acbab6a38009cecef850e2e89b9559ff/research/intrinsic-comparison}{\emph{Absolute shtukas reverse engineering}, commit \texttt{a9ce4557acba}}.
+See the \href{https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/a9ce4557acbab6a38009cecef850e2e89b9559ff/research/intrinsic-comparison/si-fixed-site-rate-one/README.md}{fixed-site rate note}
+and its \href{https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/a9ce4557acbab6a38009cecef850e2e89b9559ff/research/intrinsic-comparison/si-fixed-site-rate-one/certificates.md}{interpolation certificates},
+adapted from Serious Integers under
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+See also the notes on
+\href{https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/a9ce4557acbab6a38009cecef850e2e89b9559ff/research/intrinsic-comparison/si-fixed-site-universal-jets.md}{uniform jets} and
+\href{https://github.com/JoseBrox/Absolute-shtukas-reverse-engineering/blob/a9ce4557acbab6a38009cecef850e2e89b9559ff/research/intrinsic-comparison/rectangles-all-fields.md}{rectangles over all fields}.
+\end{thebibliography}
+
+\end{document}

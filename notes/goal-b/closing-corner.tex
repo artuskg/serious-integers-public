@@ -1,0 +1,548 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\R}{\mathbb R}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\exc}{\operatorname{exc}}
+\newcommand{\len}{\operatorname{len}}
+\newcommand{\van}{\operatorname{van}}
+\newcommand{\GLN}{\textup{\textsc{gln}}}
+\title{The closing corner of a box function}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For $m,b\ge0$, the box function of a smooth curve in the \GLN{}
+framework equals $b^2$ at side lengths $m+b,b$ and seam parameter $m$.
+We give a two-sided estimate up to this corner by comparing a localized
+box integral with three edges in a four-leg germ. Two area models
+separate the scalar and integral tests from this geometric conclusion.
+One attains the pointwise maximum among even forms with planar
+density in $[0,1]$ and binomial vanishing. Its corner value is
+$3b^2/2$ for $0<b\le m$.
+\end{abstract}
+
+\section{The estimate and its scope}
+
+Write $r_+=\max(r,0)$. Our reference throughout is the anonymous
+\href{https://github.com/constantterm/gln/tree/9924a353b78b2920c20fdf585ae0e302d6206451}{\GLN{} project, revision \texttt{9924a353}}.
+Names and line numbers refer to its \emph{GaussianModel/Foundations}
+modules.
+We use its theorems as inputs to a paper argument.
+
+\begin{theorem}\label{main}
+Let $L$ be a \GLN{} linear world with \texttt{World}, \texttt{Sheaves}
+and \texttt{Places}. Let $c$ be a \texttt{Moduli.SmoothCurve} over $L$,
+and $\ell$ the \texttt{GraphBoxes} function on its underlying curve.
+For $a\ge m\ge0$ and $b\ge0$,
+\begin{equation}\label{bound}
+ 0\le \ell(m,a,b)-b(a-m)
+ \le \tfrac12\big((m+b-a)_+^2-(b-a)_+^2\big).
+\end{equation}
+Thus $\ell(m,a,b)=b(a-m)$ for $a\ge m+b$.
+\end{theorem}
+
+Here smoothness is the specific structure of \emph{Statement/Germs},
+lines 66--68. It adds to a line curve a swaps condition on its field
+of constants and the identity $\ell(a+b,a,b)=0$ for $a,b\ge0$.
+We use regular divisors on $L$ and moving divisors, pure places, fibres,
+graphs, graph heights and graph boxes on the curve, as supplied by
+\GLN{}. We first take the data used in the smooth structure and address
+other choices below. No Lipschitz drift assumption is needed in
+Theorem~\ref{main}.
+
+The thin estimate of \GLN{} for Lipschitz drift allows an error $Cb^2$
+even at $a=m+b$. The improvement in \eqref{bound} comes from exchanging
+one side with the seam in the germ and estimating the area of a
+complement. The exchange itself is due to \GLN{}. We make no
+optimality claim for the coefficient $1/2$.
+
+\section{What the profile rules say}
+
+An \emph{even box form} is a function $\ell$ of three real variables,
+unchanged by taking positive parts of all inputs. On the nonnegative
+orthant it is nonnegative, homogeneous of degree two, symmetric in $a,b$,
+nonincreasing in $m$, and $\ell(0,a,b)=ab$. Both $\ell(m,a,b)$ and
+$ab-\ell(m,a,b)$ are nondecreasing in each side. Finally,
+\[
+ |\ell(m,a,b)-\ell(m',a,b)|\le 2a|m-m'|.
+\]
+These are \GLN's \texttt{IsForm} and \texttt{IsEven}
+(\emph{Graphs/Boxes}, \emph{LimitFunction} 8--15 and
+\emph{ThinBoxBounds} 8--10). In particular $0\le\ell\le ab$.
+Changing a side by $d$ changes the value by at most $|d|$ times
+the other side, by the two monotonicities. This proves continuity
+together with the seam estimate.
+
+Let $Z$ be a locally compact Polish group with two-sided,
+inversion-invariant Radon Haar measure, a continuous homomorphism
+$p:Z\to\R$ with continuous central splitting, and compact strips
+$S_r=\{|p|\le r\}$ of measure $2r$ for $r\ge0$.
+Write $E_s=e^{p(s)}$. Profiles are nonnegative integrable functions
+of compact support. Put $M(f)=\int_Z f$ and
+\[
+ \Lambda(\psi,f,g)=\int_{Z^2} E_s\,
+ \ell\big(\psi(s),f(t)/E_s,g(st)\big)\,ds\,dt .
+\]
+This is \GLN's box integral (\emph{Graphs/Defs} 105--106).
+Its integrand is bounded by $f(t)g(st)$ with integral $M(f)M(g)$
+by right invariance and Tonelli. Measurable representatives suffice
+since the strips give $\sigma$-finiteness and $(s,t)\mapsto(t,st)$
+preserves product measure.
+
+For clarity we specify the full list of profile rules
+(\emph{Graphs/Boxes/BoxRules} 9--21). Put
+$T_u f(t)=f(tu^{-1})$, $P_u f(t)=E_u f(ut)$ and
+$f^*(t)=f(t^{-1})/E_t$. For every $u\in Z$ and all profiles one requires
+\begin{align*}
+ \Lambda(0,f,g)&=M(f)M(g),\\
+ |\Lambda(\psi,f,g)-\Lambda(\chi,f,g)|&\le M(f)\|\psi-\chi\|_1,\\
+ \Lambda(\psi,T_u f,T_u g)&=\Lambda(\psi,f,g),\\
+ \Lambda(T_u\psi,P_u f,g)&=E_u\Lambda(\psi,f,g).
+\end{align*}
+Both $\Lambda$ and $M(f)M(g)-\Lambda$ must increase weakly with $f,g$.
+Additivity in either side is required for summands with disjoint
+nonzero sets. Lastly $\Lambda(\chi,f,g)\le\Lambda(\psi,f,g)$ if
+$\psi\le\chi$ on a closed set containing all $\rho\theta^{-1}$
+with $f(\theta)g(\rho)\ne0$.
+
+\begin{lemma}\label{unit}
+For an even form, these rules are equivalent to the second displayed
+profile rule alone, and hence to
+\begin{equation}\label{seam}
+ |\ell(m,a,b)-\ell(m',a,b)|\le \min(a,b)|m-m'|
+ \qquad(m,m',a,b\ge0).
+\end{equation}
+One also has $\Lambda(\psi^*,g,f)=\Lambda(\psi,f,g)$.
+\end{lemma}
+\begin{proof}
+Test the second rule on $f=a\ind_{S_1}$, $g=b\ind_{S_{1+\delta}}$
+and seams $m\ind_{S_\delta},m'\ind_{S_\delta}$, where $\delta>0$.
+The difference vanishes off $S_\delta\times S_1$ and $g(st)=b$
+throughout that product. Dividing by $4\delta$ bounds the absolute
+value of the average over $S_\delta$ of
+\[
+ E_s\big[\ell(m,a/E_s,b)-\ell(m',a/E_s,b)\big]
+\]
+by $a|m-m'|$. As $\delta\downarrow0$, $E_s\to1$ uniformly there.
+Continuity and exchange of sides give \eqref{seam}.
+
+Conversely \eqref{seam} bounds the integrand difference by
+$f(t)|\psi(s)-\chi(s)|$. The zero and monotonicity rules follow
+by integration, and vanishing on either axis gives additivity.
+The changes $t\mapsto tu$ and $(s,t)\mapsto(su,u^{-1}t)$ give the
+two translation identities. On nonzero sides $s=(st)t^{-1}$ gives
+the local order rule. In the adjoint integral substitute
+$(s,t)\mapsto(s^{-1},st)$, preserving measure by inversion and left
+translation. The integrand becomes
+$E_s^{-1}\ell(E_s\psi(s),E_sg(st),f(t))$, as required by homogeneity
+and symmetry. The transformed functions are profiles since the
+weights are bounded on their compact supports.
+\end{proof}
+
+\GLN{} already obtains an integral representation from the rules
+(\emph{LimitFormula}, \texttt{Rules.formula}, line 189), as well
+as adjoint symmetry for settled points (\emph{Graphs/Boxes/Main} 36).
+Its equal side strips use a seam strip of twice the radius in
+\emph{LimitFunction} 104--125. The unequal strips above recover the
+unit coefficient for a given integral representation. Comparing with
+seam zero gives
+\begin{equation}\label{lower}
+ \ell(m,a,b)\ge ab-m\min(a,b)\ge b(a-m).
+\end{equation}
+
+\section{Two planar tests}
+
+Alongside the even form and profile rules, consider the following
+tests, with constants $C\ge0$, $D>0$ and nonnegative arguments.
+\begin{align}
+ \ell(m,a,b)&\le b(a-m)_++Cb^2, \tag{T}\label{thin}\\
+ \ell(1,a,b)&=0\quad\text{if }a<1,\ Db\le(1-a)^2, \tag{Z}\label{zero}\\
+ \ell(a+b,a,b)&=0. \tag{B}\label{bin}
+\end{align}
+The first two are the Lipschitz consequences in \emph{Graphs/Defs}
+119 and \emph{CurveSquare/ThinBoxes/Main} 70. The last is the scalar
+conclusion of \emph{Zeros/Binomial/Main} 180--181, which there uses
+additional hypotheses including \texttt{Riemann}.
+With \eqref{bin}, comparing seams $m,m+2b$ in \eqref{seam} gives
+$\ell(m,m+b,b)\le 2b^2$. Clamping extends \eqref{zero} to $b<0$,
+and for each $a<1$ some positive $b$ gives zero, including $a<0$.
+
+\begin{proposition}\label{models}
+For $H=P,F$ define
+\[
+ \ell_H(m,a,b)=\int_0^{a_+}\!\int_0^{b_+}
+ \ind_{\{H(x,y)>m_+\}}\,dy\,dx,\qquad
+ \begin{aligned}
+ P(x,y)&=x+y+\min(x,y),\\
+ F(x,y)&=x+y .
+ \end{aligned}
+\]
+Both satisfy the even form and profile rules and \eqref{thin}--\eqref{zero},
+with $(C,D)=(1,2)$ and $(1/2,1)$ respectively. Only $\ell_F$
+satisfies \eqref{bin}. Both exceed $b^2$ at $a=m+b$ for $m,b>0$.
+In particular,
+\[
+ \ell_P(m,m+b,b)=2b^2\quad(0<b\le m/3),\qquad
+ \ell_F(m,m+b,b)=\tfrac32b^2\quad(0<b\le m).
+\]
+\end{proposition}
+\begin{proof}
+Dilation, symmetry and the indicator give the form laws except for
+the seam estimate. For monotonicity of the difference from area
+integrate the complementary indicator. At fixed $x$ the excluded
+vertical lengths for $P,F$ respectively are
+\[
+ \min\{b,\max(0,m-2x,(m-x)/2)\},\qquad
+ \min\{b,(m-x)_+\}.
+\]
+Both are $1$-Lipschitz in $m$. Integrate over $x$ and exchange axes
+to obtain \eqref{seam} and apply Lemma~\ref{unit}.
+
+The residual in \eqref{thin} is largest at $a=m$ by the two side
+monotonicities. For $a=m=1$ the admitted horizontal lengths at $y$
+are $\min(2y,(1+y)/2,1)$ and $\min(y,1)$. Thus for $0\le b\le1$
+the integrals are $b^2-\tfrac34(b-\tfrac13)_+^2$ and $b^2/2$.
+For $b>1$ they are $b-1/3$ and $b-1/2$. This gives the claimed
+bounds by scaling, with $m=0$ immediate.
+For \eqref{zero} use $H(x,y)\le a+Dy$ and $(1-a)^2\le1-a$.
+The inequality $F\le a+b$ gives \eqref{bin} for $\ell_F$.
+In the other model $\ell_P(1,1/2,1/2)=1/24$. Indeed the diagonal splits its admitted
+region into two triangles of base $1/4$ and altitude $1/6$, meeting
+at the diagonal from $(1/3,1/3)$ to $(1/2,1/2)$ up to null edges.
+Extending $a=m$ to $m+b$ adds a full strip of area $b^2$ in both
+cases. The integrals at $a=m$ are positive for $m,b>0$, with the
+stated corner values following from the unit formulas.
+\end{proof}
+
+\paragraph{Extremality and the fat point.}
+Among even forms satisfying \eqref{bin} and represented, for each
+$m>0$, by integrals over $[0,a]\times[0,b]$ of a measurable density
+$0\le\rho_m\le1$, the pointwise maximum is $\ell_F$.
+Indeed rectangles with $a+b\le m$ have zero mass by seam
+monotonicity. The countably many such rectangles with rational
+endpoints cover $x+y<m$ in the quadrant. Thus $\rho_m$ vanishes
+there almost everywhere and the boundary is null. At $m=0$ use the
+zero seam axiom. The density assumption requires an integral
+representation to exclude singular increments.
+
+For integral $m,a,b\ge0$, $n\ge1$ integral and any field $k$, the
+image of $(u,v)^{nm}$ in $k[u,v]/(u^{na},v^{nb})$ has dimension
+\[
+ n^2\ell_F(m,a,b)-\tfrac n2
+ \big(\min(a,m)-\max(0,m-b)\big)_+ .
+\]
+Indeed its basis consists of the surviving monomials of total degree
+at least $nm$. Their count is the left endpoint sum of
+$\min(nb,(nb-nm+t)_+)$ on unit intervals in $[0,na]$. The integral
+is $n^2\ell_F$, and the sum loses $1/2$ on each rising interval,
+precisely those inside $[nm-nb,nm]\cap[0,na]$. Dividing by $n^2$
+gives $\ell_F$ in the limit.
+
+Consequently even adjoining \eqref{bin} to the listed tests cannot
+force \eqref{bound}, or any upper error $C(m+b-a)_+^2$.
+These examples provide no curve or geometric excess comparison.
+
+\section{Proof of Theorem~\ref{main}}
+
+All ranks below on single-coordinate subspaces or limit lattices
+are normalized. Write $\exc(X,Y)=\rk(X\vee Y)-\rk Y$ and
+$\operatorname{cor}(Y)=1-\rk Y$.
+Rank is increasing and satisfies the valuation identity for a join
+and meet (\emph{LinearAlgebra/Lattice} 6--23).
+
+\paragraph{The lower bound.}
+On the line, the Haar coordinate is Lebesgue measure
+(\emph{Integers/Basic} 10--26 and \emph{Flow/HaarVolume} 31--50).
+By \emph{Graphs/Boxes}, \emph{BoxSymmetries} 70--91 and \emph{Main}
+70--74, generically the profile functional is settled, obeys the
+rules and equals the box integral on all profile triples.
+The generic filter is proper (\emph{Curve/GenericPointExistence} 95).
+Thus \eqref{lower} applies. For $m=0$ or $b=0$ the two sides of
+\eqref{bound} agree by the form laws. Assume henceforth $m,b>0$.
+
+\paragraph{From a small box to two disjoint legs.}
+Let $Q$ be the square of $c$. A leg is a factor of $Q$ obtained
+from a frame, allowing a permutation of its countable sites.
+For a factor $F_i$ write $w_i,K_i,\Gamma_i,\van_i$ for its width,
+kernel, sections and vanishing space. Write $J_y(f)$ for the graph
+divisor of $f$ at a fine point $y$, with degree $M(f)$.
+We need two legs for the estimate and two more for the germ theorem.
+
+At length $1$ and positions $0,0$, choose a unit admissible profile
+$\chi$ by \GLN's \texttt{FormFamily.\allowbreak admissible}. Thus $\chi$ is
+continuous, supported in $[-1/3,1/3]$, with $\chi(0)=1$ in additive
+line coordinates. Both $\chi$ and $\psi=m\chi$ are finite for $Q$
+(open profiles with uniformly bounded defect above), as is $\psi^*$.
+Here we use \emph{Moduli/Regular/Main} 7--17 for regularity,
+\emph{Moduli/Germ} (\emph{Germs} 10--16, 43--48, \emph{Family}
+103--123, \emph{Profile} 60--65), and \emph{CurveSquare/Volume} 112.
+
+For $h>0$ and any real width request $T$, put
+\[
+ \theta(t)=e^{-t}\ind_{[0,h]}(t),\quad \mu=M(\theta)=1-e^{-h},
+ \quad \alpha=b\theta,\quad\beta=a\theta,\quad
+ \varepsilon=h\mu^2,\quad I_h=\Lambda(\psi,\beta,\alpha).
+\]
+We claim that four pairwise site-disjoint legs of widths $\ge T$
+can be chosen so that, with
+$X=\Gamma_1(K_0\psi)$ and $Y=K_0\alpha\vee K_1\beta$,
+\begin{equation}\label{excess}
+ I_h-2\varepsilon\le w_0w_1\exc(X,Y).
+\end{equation}
+
+First choose a positive integer $k\ge T$ with
+$k-M(\beta)>M(\psi^*)$. The square is wide and flat by
+\emph{CurveSquare}, \emph{Curve/Factor} 159 and
+\emph{WidthIndependence/Main} 134.
+Apply \emph{Zeros/Binomial/Tower}, \texttt{eventually\_h1}
+192--193, to $\psi^*$ at $k-M(\beta)$, using $(\psi^*)^*=\psi$.
+There is $W_0$ such that every factor of width $w_0\ge W_0$
+satisfies
+\[
+ w_0 h^1(\bot,K_0\psi,k-M(\beta))\le\varepsilon .
+\]
+
+We choose such a factor which is a leg and for which, frequently
+in the square's generic filter,
+\begin{equation}\label{length}
+ I_h-\varepsilon\le
+ w_0\len\big(J_y(\beta),K_0\psi,\van_0 J_y(\alpha)\big).
+\end{equation}
+Here \emph{frequently} means meeting every eventual set. The abstract
+\texttt{Sharp} conclusion only promises a factor. We retain the frame
+in its construction (\emph{CurveSquare/Curve/Factor} 177--189).
+Indeed, writing $K^{(j)}$ for the curve kernel at width $j$,
+\emph{Graphs/Boxes/Main} 70--74 gives, for generic fine $y$,
+\[
+ \operatorname{excMod}\big(J_y(\beta),K^{(j)}\psi,
+                         y(K^{(j)}\alpha)\big)\longrightarrow I_h
+ \qquad(j\to\infty).
+\]
+Some fixed integer $j\ge\max(1,T,W_0)$ therefore reaches
+$I_h-\varepsilon$ frequently. Otherwise countable intersection of the
+eventual failures contradicts convergence (\emph{Curve/GenericPoint}
+68--75). Take a width-$j$ frame, whose packing sites are countable
+and disjoint from the section sites. The last argument is the
+width-$j$ vanishing space for $J_y(\alpha)$ by fineness.
+Packing both subspaces divides this excess by $j$ by
+\texttt{excMod\_pack}. Indeed the packing is constant and hence
+neutral, both spaces are off its sites, the vanishing space is a
+constant bundle, and $J_y(\beta)$ is regular, integrable and
+nonnegative almost everywhere. The packed spaces are exactly the
+kernel and vanishing space of the frame factor. The square uses the
+pulled-back filter on fine points and this packed excess for length,
+giving \eqref{length} with $w_0=j$. These are the identities in
+\emph{CurveSquare/Curve}, \emph{RegularSections} 18--19, 59--88,
+\emph{Values} 35--37, 52 and \emph{Square} 53--69.
+
+Now choose the other three legs of width $k$, avoiding all preceding
+sites at each step (\emph{Moduli/Regular/Defs} 13--26).
+Take a point in \eqref{length} where the valuation is defined on $X$
+and both kernels of $Y$, fixes the constant $X$ and maps the kernels
+to their respective vanishing spaces. These conditions are eventual
+by \emph{CurveSquare/Defs} 60--69, 103, 120. The partial rank embedding
+preserves joins and excess there. By the factor inequality
+\texttt{length\_le\_excess} (ibid., 114--115), the length in
+\eqref{length} is at most
+\[
+ k\exc(X,Y)+h^1(\bot,K_0\psi,k-M(\beta)).
+\]
+In this application $K_0\psi$ is a regular bundle by
+\emph{CurveSquare/Factor} 43 and \emph{Volume} 196,
+$\van_0 J_y(\alpha)$ is constant, and both are off leg $1$.
+Multiplying by $w_0$ costs at most $\varepsilon$ in the second
+term. This proves \eqref{excess}.
+
+\paragraph{Normalization in the germ.}
+Index the choices by $n=(r,W)$ in
+$\mathbb N\times\{W:\R^4\to\R\}$ with product and pointwise order.
+Finite maxima make this directed. Fix an ultrafilter extending the
+tail filter and take $h=1/(r+1)$, $T=W(h,h,h,h)$. Then $h\to0$,
+and for every fixed $W_*$ we eventually have $W\ge W_*$ pointwise,
+so each $w_i\ge W_*(h,h,h,h)$ eventually.
+With all four positions zero, length parameter $1$, and the constant
+point $c.\mathrm{self}$ in $L$, these data satisfy the germ hypotheses
+of \emph{Moduli/Germ/Germs} 18--30. The point acts by identity and
+is regular and free at length $1$ (\emph{Moduli/Defs} 11--13,
+\emph{Regular/Limit} 51, 72).
+
+In additive coordinates put $t$ equal to the second integration
+variable and $s$ equal to the sum of the two. The Jacobian is one and
+\[
+ I_h=\int_{[0,h]^2} e^{s-t}
+       \ell\big(\psi(s-t),a e^{-s},b e^{-s}\big)\,ds\,dt.
+\]
+The integrand tends uniformly to $\ell(m,a,b)$ and $\mu/h\to1$,
+so $(I_h-2\varepsilon)/\mu^2\to\ell(m,a,b)$.
+
+Set $N=m+a+b+1$, $s_i=(i+1)N$ for $0\le i\le3$, and
+$x_i(d)=K_i(d\theta)$ for $d\ge0$, with the dependence on $n$
+understood. Put $H=\bigvee_i x_i(s_i)$.
+Use the same $\chi$ for every ordered pair required by
+\texttt{FormFamily.out} (\emph{Germs} 35--48).
+It gives a complete rank lattice with edges $e_{ij}$, $j\le i$,
+and a limit map sending $X$ to $e_{10}(m)$ and $Y$ to
+$Y'=e_{00}(b)\vee e_{11}(a)$. The order of the indices comes from
+$\Gamma_1(K_0\psi)$. By \emph{Moduli/Germ/Limit} 10--14, 49, the
+map preserves joins and
+\[
+ \frac{\exc(X,Y\vee H)}{\exc(\top,H)}
+ \longrightarrow \exc(e_{10}(m),Y').
+\]
+For $d_i=\operatorname{cor}(x_i(s_i))$, the denominator is
+$\prod_i d_i>0$. The terms of $H$ for legs $0,1$ are absorbed by
+$Y$ since $x_i$ is antitone. Both $X,Y$ use only legs $0,1$,
+so disjointness gives numerator $\exc(X,Y)d_2d_3$.
+Eventually $d_i=s_i\mu/w_i$, by the width condition. These are
+\emph{FourGermLimit} 33--48, 57--80 and \emph{LeadingTerms} 33.
+Thus \eqref{excess}, divided by $\mu^2$, gives
+\[
+ \ell(m,a,b)\le s_0s_1\exc(e_{10}(m),Y')
+              =ab-s_0s_1\operatorname{cor}(J),\qquad
+ J=e_{10}(m)\vee Y' .
+\]
+Indeed the two diagonal edges in $Y'$ have coranks $b/s_0,a/s_1$
+and their meet has product rank by independence, so the valuation
+identity gives $\operatorname{cor}(Y')=ab/(s_0s_1)$.
+
+\paragraph{The complementary area.}
+The tree law of \emph{Moduli/Germ/Defs} 41--56 assigns to each
+parent map $q_i\le i$ and upper set $U$ the lattice element
+\[
+ A_q(U)=\bigvee_{z\in U\cap[0,N]^4}
+             \bigwedge_{i=0}^3 e_{i,q_i}(z_i).
+\]
+Its rank is the probability that $(\min(p_i,N))_i\in U$ for
+independent uniform $p_i\in[0,s_i]$. Unions give joins, and
+$A_q(\{p_i\ge t\})=e_{i,q_i}(t)$ for $0\le t\le N$
+(\emph{Strip/TreeEvents} 24, 53--55).
+Change from the identity parent map to $q=(0,0,2,3)$.
+The root exchange of \emph{Strip/Plane}, \texttt{move} 36--46,
+gives
+\[
+ e_{11}(a)=A_{\rm id}(\{p_1\ge a\})
+       \le A_q(\{p_0+p_1\ge a\}).
+\]
+Indeed only parent $1$ changes, to its lower index $0$ which was
+its own parent. This is the reverse root move, using the second
+part of \texttt{IsFamily.root} from \GLN's
+\texttt{Leads.x\_below} (\emph{Square} 149, \emph{Family} 69--74).
+The target is upper and for $z_1\ge a$ in the cube,
+$p_0+p_1\ge\min(z_1+z_0,N)$ implies $p_0+p_1\ge a$.
+This verifies the event implication of the move.
+
+The two remaining edges of $J$ are now coordinate events at $b,m$.
+Hence $J$ lies below the union of the three events. In the complement
+$p_0<b$ and $p_1<m$, so neither coordinate is clipped and the
+remaining condition is $p_0+p_1<a$. The other two integrate out. Monotonicity of rank gives
+\begin{align*}
+ s_0s_1\operatorname{cor}(J)
+ &\ge \int_0^m\min(b,a-t)\,dt\\
+ &=mb-\tfrac12(m+b-a)_+^2+\tfrac12(b-a)_+^2 .
+\end{align*}
+Here $a\ge m$ makes every slice width nonnegative. Integrating
+$b-(t+b-a)_+$ retains the lower endpoint when $b>a$.
+Subtracting from $ab$ proves \eqref{bound} for the chosen data.
+
+\paragraph{Choice of graph data.}
+To compare two choices of graph data on the same underlying curve,
+we adapt \GLN's ratio and kernel argument for a realization and its
+base (\emph{Integers/BoxFunction/Main} 18--67).
+Index the choices by $i=0,1$. Use the first choice's algebraic
+space $B_0$ in both drift identities, and denote their values by
+$D_i(h)=\operatorname{drift}_i(B_0,B_0,h)$.
+Choose a common generic fine point $y$ for both identities.
+The point, generic filter and offset $o_v$ at a place $v$ depend
+only on the underlying curve (\emph{Curve/GenericPoint} 8--18,
+55--75). Both units $u_i(v)$ are positive almost everywhere on
+the same pure locus and zero off it
+(\emph{Graphs/Defs} 50--52, 71--75 and
+\emph{Graphs/DivisorKernels} 14).
+
+For each common positive place set $r_v=u_1(v)/u_0(v)$.
+Taking translations $1,o_v$ in \emph{Graphs/Defs} 82--83
+evaluates the same excess at depth $u_1(v)h$, so
+$D_1(h)=D_0(r_vh)$. For the first agreement choose
+$t_1<t<\gamma$ and let $\tau$ be the least $h\ge0$ with
+$\gamma-D_0(h)\le t$. It exists and is positive by
+\emph{Graphs/Defs} 84--88 and \emph{Graphs/Bump} 28, 61--72.
+For common positive $v,w$,
+\[
+ D_0(r_v\tau/r_w)=D_1(\tau/r_w)=D_0(\tau).
+\]
+Minimality yields $r_v\ge r_w$ and reversal gives equality.
+Each unit times $\ind_{S_1}(o_v)$ integrates to $2$
+(\emph{Graphs/DivisorKernels} 32--40). Thus common positive places
+exist and the constant ratio is one.
+
+Consequently the graph divisors of every profile agree almost
+everywhere. At each width the kernels have equal images under $y$
+by fineness and vanishing-space congruence
+(\emph{Graphs/Defs} 63--65, \emph{MovingDivisors/Defs} 34).
+They agree by injectivity on its domain
+(\emph{Classes/PartialEmbeddings} 104). Hence the modular excesses
+agree by \emph{Graphs/Excess} 115. Taking $y$ also in the eventual
+formula sets for both choices makes the box integrals equal on every
+profile triple. Testing on $m\ind_{S_\delta},a\ind_{S_1},
+b\ind_{S_{1+\delta}}$ and subtracting the common zero-seam value
+recovers equality of the forms by the same limit as in
+Lemma~\ref{unit}. This finishes the proof of
+Theorem~\ref{main}.\hfill$\square$
+
+\section{Two consequences}
+
+\begin{corollary}
+Let $\Theta$ be a \GLN{} integer theta structure over $L_0$
+with \texttt{World} and \texttt{HasCopies}, and let
+$R$ be a \texttt{Moduli.SpecZ} realization for $\Theta$ in a world
+$L$ as in Theorem~\ref{main} (\emph{Statement/Codes} 33--40,
+\emph{Moduli/Integers/Smooth} 46--53). Both the realized curve and its base
+satisfy \eqref{bound}, in particular $\ell(m,m+b,b)=b^2$.
+\end{corollary}
+\begin{proof}
+Lines 46--76 of \GLN's \emph{Moduli/Integers/Smooth} give
+$R.\mathrm{smooth}$ from its swaps condition and
+$R.\mathrm{zeros}.\mathrm{binomial}$. Apply Theorem~\ref{main},
+then use \texttt{sameBoxes} (\emph{Integers/BoxFunction},
+\emph{Defs} 6--10, \emph{Main} 69--74), which identifies the two
+functions at all nonnegative arguments. The input
+$R.\mathrm{zeros}$ uses the Riemann hypothesis via
+\texttt{Join.weilBound} over $\mathbb Q$
+(\emph{Assembly/RiemannHypothesis} 18), \emph{Hecke/Main} 18
+and \emph{Zeros/Main} 126--128. This application therefore gives
+no independent route to that hypothesis.
+\end{proof}
+
+\paragraph{A pointwise staircase estimate.}
+Suppose only side symmetry and the upper estimate
+$\ell(m,a,b)\le b(a-m)+C(m+b-a)_+^2$ for $a\ge m\ge0$, $b\ge0$,
+with $C\ge0$. For $A\ge u\ge0$, $B\ge v\ge0$, $q>0$, set
+$\Delta=AB-\ell(u,A,B)-q\ell(v,A/q,B)$.
+Use the estimate first with sides $A,B$, then with $B,A/q$.
+As $AB-B(A-u)-A(B-v)=uv-(A-u)(B-v)$, this gives
+\[
+ \Delta\ge uv-(A-u)(B-v)-C(u+B-A)_+^2-Cq(v+A/q-B)_+^2 .
+\]
+Taking $A=u+v$, $B=v+A/q$ makes the last term vanish and leaves
+\[
+ \Delta\ge uv-\frac{uv+v^2}{q}-\frac{C(u+v)^2}{q^2}.
+\]
+For comparison the tight choice $A=u,B=v$ under \eqref{thin}
+gives $uv-Cv^2-Cu^2/q$ as lower bound, the expression in
+\GLN's \emph{Orbits/Integrals} 9 after division by $E_\sigma$, with
+$u=\psi(\sigma)$, $v=\psi'(\sigma\pi)$ and $q=E_\pi$. The wider choice gives no integrated staircase
+theorem. In particular the separate condition
+$\sum_j b_j\,\mathrm{vol}(S_j)\le k$ in \emph{Orbits/Staircase}
+40--44 must still be checked for the available width $k$.
+
+\end{document}

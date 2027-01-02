@@ -1,0 +1,409 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\Fp}{\mathbb F_p}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\ceil}[1]{\left\lceil #1\right\rceil}
+\title{Lifting digit solutions and separating two kinds of Witt jet agreement}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For the equation $\sum_i\epsilon_i w_i(a_i+Bb_i)^R=0$ we lift every
+residue solution with a unit factor to actual base-$B$ digits.
+At exponent five this gives a test for polynomials in powers of the
+initial Witt coordinates. A degree-eleven witness exists at seven,
+whereas an interpolation argument and a finite rank computation exclude
+such witnesses at all primes at least eleven. Allowing other powers
+changes the answer. We determine the exact cutoff for one truncation
+and give separate factorization bounds under geometric agreement.
+\end{abstract}
+
+\section{Lifts with prescribed carries}
+
+Throughout, indices run over $0,1,2$ and $\epsilon=(1,1,-1)$.
+For $R\ge2$ write
+\[
+ g_i=a_i+Bb_i,\qquad A_i=w_i g_i^R,\qquad E_R=A_0+A_1-A_2.
+\]
+A record has integer base $B\ge2$, digits $0\le a_i,b_i,w_i<B$,
+positive $A_i$, and $E_R=0$. We do not order the summands.
+The base is itself one of the ten coordinates.
+
+\begin{theorem}\label{thm:carry}
+Let $M=p^s$ for a prime $p$ and $s\ge1$. Every tuple modulo $M$
+satisfying $E_R=0$ with some $\bar g_m$ a unit is the reduction
+of a record.
+\end{theorem}
+
+\begin{proof}
+Choose $B\equiv\bar B\pmod M$ with $B\ge4M(14M^4)^R$.
+In the prescribed classes choose $b=b_m\in[1,M]$ and
+$B/(2M^2)<a=a_m<B/M^2$. The latter interval has length greater
+than $M$. We will arrange $g_i=k_i g_m$ for $i\ne m$.
+The two congruences for each multiplier and carry are
+\[
+ \begin{pmatrix}a&-B\\ b&1\end{pmatrix}
+ \binom{k_i}{q_i}\equiv\binom{\bar a_i}{\bar b_i}\pmod M .
+\]
+Their determinant $a+Bb$ is a unit. Let $k_*\in[1,M]$ represent
+the resulting class of $k_i$. Take $D=4M^4$ if $i=2\ne m$ and
+$D=0$ otherwise. Choose $q_i$ in its class minimal strictly above
+$(k_*+D)a/B$. Starting at $k_*$, increase $k_i$ by $M$ until
+$k_i a/B\ge q_i$. Each step has size $Ma/B<1$ in this quotient, so
+\[
+ q_i=\lfloor k_i a/B\rfloor,\qquad
+ a_i=k_i a-q_i B,\qquad b_i=k_i b+q_i .
+\]
+This gives the desired two residues and $0\le a_i<B$.
+
+Indeed $q_i\le (k_*+D)a/B+M$ and $k_i<2M^2(q_i+1)$.
+For $D=0$ these give $q_i\le M+1$ and $k_i<4M^3$.
+For $D=4M^4$ they give $q_2\le6M^2$ and
+$4M^4<k_2<14M^4$, the lower bound following from the delay.
+Thus $0<b_i\le14M^5+6M^2<B$.
+
+Choose $w_i\in[1,M]$ in their classes for $i\ne m$.
+If $m=2$, put $w_2=w_0k_0^R+w_1k_1^R$.
+Otherwise let $j$ be the other summand and put
+$w_m=w_2 k_2^R-w_j k_j^R$. This is positive since $k_2>M k_j$.
+In both cases $w_m\le 2M(14M^4)^R<B$. Multiplication by $g_m^R$
+gives the integer equation. Cancelling its unit residue in the
+prescribed equation recovers the last congruence.
+\end{proof}
+
+Coprimality cannot be prescribed in general. Modulo two, $g_i=1$
+and $w_i=0$ force both summands even. Separately, $g=(2,1,1)$
+and $w=(1,1,2^R+1)$ with zero high digits give coprime examples
+at every $B>2^R+1$.
+
+\section{A degree-eleven test}
+
+Let $P=p^{s-1}$ and $h=\lfloor 2P/5\rfloor$. Each coordinate has $s$
+Witt slots indexed by $r=0,\ldots,s-1$ of weight $p^r$. The weight of a
+polynomial is the largest sum of slot weights in a monomial, counted
+with multiplicity. Jets through $h$ agree when after Witt translation
+to the centre the difference has no terms of weight at most $h$.
+For polynomials using only the initial slots $X$, translation at an
+integer centre $z$ is simply $X\mapsto X+x$ with $x=z\bmod p$.
+Write $U=X^P$ coordinatewise. Then $U$ translates to $U+x$.
+
+Take $R=5$. Require three polynomials $\Phi_i$ of weight at most
+$11P$, with $g_i(U)^2\mid\Phi_i$, whose jets through $h$ agree at
+every record and equal one at a chosen record. A common multiple
+of all three squares would cost at least $12P$ since the $g_i(X)$
+are distinct primes, monic in separate low digits. We first allow
+only $\Phi_i=H_i(U)$ with $\deg H_i\le11$ and $g_i^2\mid H_i$.
+For these polynomials the jet through $P-1$ is just $H_i(x)$.
+
+\begin{proposition}\label{thm:seven}
+At $p=7$ a solution exists at every length if the target solves
+$E_5=0$ modulo seven and $w_0g_0g_1g_2\ne0$ there.
+It separates a pair of coprime records having the same three entries.
+\end{proposition}
+\begin{proof}
+Over $\mathbb F_7$ take
+\[
+ H_0=g_0^2g_1g_2(w_2g_1-w_1g_2),\qquad
+ H_1=H_2=w_0g_0g_1^2g_2^2 .
+\]
+These have the indicated square factors and degree exactly eleven.
+The top terms of $H_0$ involve different $w$ variables. As functions
+on the grid, $H_0-H_1=-(g_0g_1g_2)^2 E_5$ by $g_i^7=g_i$, including
+at zeros. Thus $\Phi_i=cH_i(U)$ works with $c$ the inverse value of
+$H_1$ at the target. The equation at the target matters, since taking
+all $g_i=w_i=1$ gives values $(0,1,1)$ before scaling.
+
+At $B=34$ and $b_i=0$ take $(g,w)$ equal to
+$((2,1,1),(1,1,33))$ and $((1,1,1),(32,1,33))$.
+Both give $(32,1,33)$. The common unscaled values are $2$ and $4$,
+hence $1$ and $2$ after normalization at the first record.
+
+For the one-column probe with rows $(t,I)$, $|I|\le7$, and entries
+$\mathbf 1_{t=i} g_i(x)^2x^I$ on side $i$, take the constant row
+whose $(t,I)$ coefficient is $[X^I](cH_t/g_t^2)$. The quotients
+have degree seven. Matrix multiplication gives $cH_i(x)$ exactly,
+so the three products agree and the target product is one.
+This proves the degree-zero certificate for these blocks directly.
+\end{proof}
+
+\begin{theorem}\label{thm:exclude}
+For every prime $p\ge11$, let $H_i\in\Fp[B,w,a,b]$ have degree at
+most eleven and $g_i^2\mid H_i$. If their values agree modulo $p$
+on every record with $R=5$, then all $H_i$ are zero polynomials.
+In particular no normalized triple of this form works at any length.
+\end{theorem}
+
+\begin{proof}
+By Theorem~\ref{thm:carry} at length one, agreement holds on every
+$\Fp$-point of $E_5=0$ where some $g_i\ne0$. Write
+$H_i=g_i^2 L_i$ with $\deg L_i\le7$. Change coordinates by
+$a_i=g_i-Bb_i$ so the $g_i$ are now independent variables.
+
+\smallskip\noindent
+\emph{Interpolation for $p\ge47$.}
+On $g_2\ne0$ substitute
+\[
+ w_2=(w_0g_0^5+w_1g_1^5)/g_2^5
+\]
+and multiply each difference by $g_2^{35}$. Individual degrees are
+at most seven in $B,b_i,w_0,w_1$, at most $2+7+4\cdot7=37$ in
+$g_0,g_1$ since each $w_2$ consumes a residual degree, and at most
+$35+2+7=44$ in $g_2$. These bounds are below the respective grid
+sizes $p$ and $p-1$. Repeated univariate root counting gives a
+polynomial identity. In the localization this says that $E_5$
+divides each difference. It remains true before localization by
+Gauss's lemma, since $E_5$ is primitive linear in $w_2$ and
+coprime to $g_2$. Back in the original digits $\deg E_5=11$,
+so $H_i-H_j$ is a scalar multiple of $E_5$. Setting $g_i=g_j=0$
+leaves the third term of $E_5$ free, forcing the scalar to be zero.
+The common polynomial would be divisible by all three squares
+and must vanish.
+
+\smallskip\noindent
+\emph{Finite computation for $11\le p\le43$.}
+Here are the full rank calculation and its reproduction algorithm.
+Use the $3\binom{17}{7}=58\,344$ columns obtained by setting exactly
+one $L_i$ to one monomial of degree at most seven in the ten original
+variables, the other two to zero. Each column represents the pair
+$(H_0-H_2,H_1-H_2)$ on three disjoint strata. Expand $a_i=g_i-Bb_i$
+by the binomial theorem. For each stratum make the substitutions
+in the table, expanding all powers, and label each resulting term
+by its stratum, output coordinate and exponent vector.
+\[
+\begin{array}{c|l|l}
+ &\text{condition}&\text{substitution}\\ \hline
+ 2&g_2\ne0&w_2=(w_0g_0^5+w_1g_1^5)/g_2^5\\
+ 1&g_2=0,\ g_1\ne0&w_1=-w_0(g_0/g_1)^5\\
+ 0&g_2=g_1=0,\ g_0\ne0&w_0=0
+\end{array}
+\]
+For the nonzero coordinate $g_m$ of stratum $m$, reduce exponents
+modulo $p-1$. For each free field coordinate keep zero and send
+$n>0$ to $1+((n-1)\bmod(p-1))$. These reductions preserve all
+values. The resulting monomials are independent as functions by
+the same root count, now with individual degrees strictly below
+each grid size. Thus a zero pair of functions is exactly a zero
+coefficient vector.
+
+For precision the elimination below uses finite maps, omitting
+zero coefficients throughout. Order keys first by stratum, then
+lexicographically by exponents of the remaining variables and by
+output coordinate. The secondary ordering does not affect the
+rank increments. All arithmetic is in $\Fp$.
+\begin{quote}\small
+Start with an empty pivot map $D$ and counts $r_2=r_1=r_0=0$.
+For each column, sum coefficients at equal reduced keys into $v$.
+While $v\ne0$, take its greatest key $k$ and put $u=v[k]$.
+If $D[k]$ exists, replace $v$ by $v-uD[k]$ and continue.
+Otherwise set $D[k]=v/u$, increase $r_m$ for the stratum of $k$
+and proceed to the next column.
+\end{quote}
+Each subtraction lowers the greatest key. New pivots therefore count
+independent columns, with the following exact results.
+\[
+\begin{array}{c|rrr|r}
+p&r_2&r_1&r_0&\text{nullity}\\ \hline
+11&58\,300&44&0&0\\
+13,17,19,23,29,31,37,41,43&58\,344&0&0&0
+\end{array}
+\]
+In particular the first stratum alone loses $44$ pivots at eleven.
+Full column rank forces every coefficient of every $L_i$ to vanish.
+\end{proof}
+
+\section{An exact cutoff for one Artin--Schreier truncation}
+
+\begin{theorem}\label{thm:trunc}
+Fix $s=2$ or $3$ and a prime $p\ge7$. In
+$C_i(U)=\prod_{j\ne i}g_j(U)^2$ replace each letter $U_v$ by
+\[
+ X_v+\sum_{r=0}^{s-2}\Delta_v^{p^r},\qquad
+ \Delta_v=X_v^p-X_v .
+\]
+Expand with $\Delta_v$ formal and discard terms of total
+$\Delta$-degree greater than $h$. Substitute the actual differences
+in the result $C_i^*$. For a target with all $g_i$ nonzero modulo $p$
+put $c=(\prod_i g_i(x_{\rm target})^2)^{-1}$. The polynomials
+$\Phi_i=c g_i(U)^2 C_i^*$ agree through $h$ at every integer centre
+and have target jet one. Their weight is at most $11P$ exactly for
+$p\in\{7,11,13,17\}$.
+\end{theorem}
+\begin{proof}
+Before discarding, the replacement telescopes to $X_v^P$.
+Translation by an element of $\Fp$ fixes each $\Delta_v$, whose
+lowest degree is one. Thus discarded products vanish through $h$
+even after multiplication by the outside square. All three jets are
+those of $c\prod_i g_i(U)^2$, constant through $h<P$.
+At the two records in Proposition~\ref{thm:seven} the values are
+$4c,c$, respectively.
+
+The unique degree-eight monomial in $C_i$ is $B^4b_j^2b_k^2$ for
+$\{i,j,k\}=\{0,1,2\}$. Counting choices of $X,\Delta,\Delta^p$
+by $c_0,c_1,c_2$ bounds the weight by the maximum of
+\[
+ 4P+c_0+pc_1+p^2c_2,\qquad
+ c_0+c_1+c_2\le8,\quad c_1+pc_2\le h ,
+\]
+with $c_2=0$ at length two. A maximum fills all eight places,
+since $X$ has zero difference cost. The gain over eight such
+letters is $(p-1)(c_1+(p+1)c_2)$, so maximize $c_2$ first and
+then $c_1$. Losing one $c_2$ buys at most $p$ more $c_1$.
+The maximizing choices can be distributed among groups of sizes
+$4,2,2$. Within each group the leading exponent has the three
+counts as its base-$p$ digits. Hence the top monomial determines
+the choices up to permutations, with nonzero multinomial
+coefficients since $p>4$. Lower terms cannot tie it. The exterior
+square adds exactly $4P$ by multiplication of leading forms.
+\[
+ \begin{array}{c|cr|cr}
+ &\multicolumn{2}{c|}{s=2}&\multicolumn{2}{c}{s=3}\\
+ p&(c_0,c_1)&\wt&(c_0,c_1,c_2)&\wt\\ \hline
+ 7 &(6,2)&48 &(1,5,2)&330\\
+ 11&(4,4)&92 &(0,4,4)&1012\\
+ 13&(3,5)&120&(1,2,5)&1548\\
+ 17&(2,6)&172&(0,2,6)&2924\\
+ 19&(1,7)&210&(0,1,7)&3990
+ \end{array}
+\]
+At nineteen the bounds are $209$ and $3971$. For $p\ge23$,
+$h\ge8$ at length two and $h\ge8p$ at length three, so the
+entire product survives with weight $12P$.
+\end{proof}
+
+\section{Geometric agreement and factorization on open charts}
+
+Return to arbitrary integers $R\ge2$ and $s\ge1$.
+We now change the hypothesis to agreement on all geometric points.
+Let $k=\overline{\mathbb F}_p$. In length-$s$ $p$-typical Witt
+vectors over $k$, use the two digit blocks
+\[
+ W_i=\sum_{j=0}^{u-1} e_{ij}B^j,\qquad
+ G_i=\sum_{j=0}^{v-1} d_{ij}B^j,\qquad x_i=(G_i)_0,
+ \qquad u,v\ge1 .
+\]
+The variables $B,e_{ij},d_{ij}$ are Witt vectors. Consider
+$Y$ given by $\sum_i\epsilon_i W_iG_i^R=0$ with some $x_i\ne0$.
+Work in the ring of ambient slot polynomials modulo the polynomials
+vanishing on $Y$. The five parameters $\beta,\mu,\lambda_i\in k^*$
+act on $B,e_{ij},d_{ij}$ by multiplication, respectively, by
+\[
+ [\beta],\qquad [\mu\lambda_i^{-R}\beta^{-j}],\qquad
+ [\lambda_i\beta^{-j}],
+\]
+where $[t]=(t,0,\ldots,0)$. Denote character exponents in this
+order of parameters by $(b,n,\delta_0,\delta_1,\delta_2)$.
+
+\begin{theorem}\label{thm:charts}
+Let $Q\ge1$ be an integer and $q=QP$. Suppose polynomials of
+weight at most $L$ agree on $Y$, the $i$th divisible by $x_i^q$
+in the ambient ring. For every nonzero character component $f$
+of their common restriction,
+\[
+ (R+1)n+\sum_i\delta_i+\max(0,b)\le L-(v-1)q ,
+ \qquad n>0\ \text{if }L<3vq .
+\]
+On the chart $x_m\ne0$ the product $\prod_{i\ne m}x_i^q$ divides $f$,
+and
+\[
+ n\ge\sum_{i\ne m}\ceil{\frac{\max(0,q-\delta_i)}{R}} .
+\]
+At length one all three factors divide jointly in the hypersurface
+ring and
+\[
+ \sum_i\ceil{\frac{\max(0,Q-\delta_i)}{R}}
+ \ \le n\le L-(v+2)Q .
+\]
+\end{theorem}
+
+\begin{proof}
+Replace each digit of index zero by its block sum, keeping the higher
+digits. Witt subtraction gives the polynomial inverse. On $x_m\ne0$
+solve for $W_m$ by dividing by $G_m^R$. Indeed multiplication by a
+unit $t$ acts on slot $r$ of the unknown with coefficient
+$t_0^{p^r}$ plus terms depending only on earlier unknown slots.
+This follows by comparing the ghost polynomials
+$\sum_{j\le r}p^j X_j^{p^{r-j}}$ over integral indeterminates,
+cancelling $p^r$ in the coefficient of the last unknown and then
+reducing modulo $p$. Thus each chart has a polynomial ring with
+$x_m$ inverted and the slots of $W_m$ omitted. These smooth
+factorial charts share the dense open where all $x_i$ are nonzero.
+Consequently $Y$ is irreducible and the restriction ring is a domain.
+
+The same ghost formulas show that multiplication by $[t]$ scales
+slot $r$ by $t^{p^r}$. The displayed action scales each $W_iG_i^R$
+by $[\mu]$, so it preserves $Y$. Independence of Laurent monomials
+on the infinite torus gives the character decomposition of the
+vanishing ideal and quotient. Each $x_i$ has character $\lambda_i$,
+so projection preserves the three ambient divisibilities.
+
+For any monomial write $A_i,D_i$ for the sums of slot weights on
+its $e$ and $d$ digits of branch $i$, and $T$ for the sum on $B$.
+Then $n=\sum_i A_i$, $\delta_i=D_i-RA_i$ and $b\le T$, since
+digit indices subtract from the exponent of $\beta$. Its weight is
+$T+(R+1)n+\sum_i\delta_i$. Factoring out $x_i^q$ lowers the
+weight bound by $vq$ and lowers $\delta_i$ by $q$.
+The bound on $b$ gives the first inequality. If $n=0$, no $e$
+digits occur. The remaining variables are free on the chart
+$x_2\ne0$, so all three representatives agree as polynomials.
+The three $x_i$ are distinct ambient primes, monic in separate
+digits. Their joint power costs $3vq$.
+
+On the chart $x_m\ne0$ the other two $x_i$ are still distinct
+primes. Divide out their joint power and clear the denominator
+by a power of $x_m$. In the resulting nonzero homogeneous
+numerator, each monomial satisfies $D_i-RA_i=\delta_i-q$ for
+$i\ne m$. Here one may use the original digit coordinates with
+the slots of $e_{m0}$ omitted, by the inverse change above.
+Since $D_i\ge0$, summing the lower bounds on $A_i$ gives the
+chart inequality.
+
+At length one the equation is primitive linear in $W_2$ over the
+other variables. Its irreducible hypersurface contains $Y$ densely.
+Setting any $x_i=0$ leaves a primitive linear equation with two
+terms, again prime, with both remaining $x_j$ nonzero in the
+quotient. Thus the three $x_i$ are pairwise nonassociate primes.
+Divide out their joint power and lift the quotient to a homogeneous
+polynomial by character projection. The same argument now gives
+all three lower bounds and $Rn+\sum_i\delta_i\ge3Q$.
+Combining with the first inequality yields the upper bound.
+\end{proof}
+
+For representatives $H_i(X^P)$ using only initial slots, the
+length-one bounds apply to the $H_i$ with $L$ replaced by
+$\lfloor L/P\rfloor$ and characters taken before substitution.
+Indeed each open base point lifts by the chart solution, and
+coordinatewise $P$th powering permutes these base points.
+Divisibility descends since applying inverse Frobenius to the
+coefficients of $H_i$ and then taking the $P$th power gives
+$H_i(X^P)$, while $x_i$ is prime and defined over $\Fp$.
+
+\paragraph{Comparison and scope.}
+OpenAI's \href{https://github.com/openai/math/tree/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/ABC}{\textit{math}, ABC library, revision \texttt{a2bbc6fd}}
+supplies the slot weights and jets (\texttt{Witt/Defs}, lines 35--79),
+the base substitution (\texttt{Rational/ResidualCondition}, lines 13--17)
+and the coefficient pairing (\texttt{Split/Pairing}, theorem
+\texttt{hasCert\_pairing}). The one-column calculation above is that
+pairing at ordinary order zero. Our two-factor test prescribes square
+divisibility separately. In \texttt{Rational/Form}, lines 34--40,
+the multiplicity at exponent five and $T=1$ is
+$\max(0,\lfloor 2-10\varepsilon\rfloor)$, at most one for
+$\varepsilon>0$.
+
+Earlier work in Serious Integers used the same telescoping construction
+to establish the weight bound at lengths two and three for $p=7,11,13$.
+The contributions here concern the digit lift, the specific
+degree-eleven test, the exact weight of the displayed truncation
+and the chart inequalities. The exclusion needs all records and
+does not cover a prescribed list or a coprime-only condition.
+Agreement on a finite grid does not imply the geometric hypothesis.
+The cutoff rules out only the stated construction. No general
+certificate obstruction, improvement in an arithmetic height bound
+or reduction in the height of an exponential tower follows.
+\end{document}

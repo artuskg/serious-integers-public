@@ -1,0 +1,314 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newcommand{\Fp}{\mathbb F_p}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\Wop}{\mathsf W}
+\newcommand{\Jop}{\mathsf J}
+\title{Two-digit Witt carries and sharp interpolation\\on an Artin--Schreier curve}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For an odd prime \(p\), the coefficients of orders \(1\) and \(p\) in a
+Witt translation determine length-\(p^2\) jets on a single plane curve
+when one holds the second shift index fixed. The second coordinate
+distinguishes exponents equal modulo \(p\) but distinct modulo \(p^2\).
+We interpolate arbitrary data on any \(M\) of these jets at weighted
+degree at most \(Mp+p^2-p-1\), with equality necessary for the full
+set of \(p^2\) jets.
+\end{abstract}
+
+\section{The curve and its marked jets}
+
+Let \(K\) be any field of odd characteristic \(p\). For a nonnegative
+integer \(d\) write \(a_d=\bar d\in\Fp\subseteq K\), and put
+\[
+ \gamma_d=\frac{d^p-d}{p}\bmod p,\qquad
+ C(A,B)=\frac{(A+B)^p-A^p-B^p}{p}\bmod p .
+\]
+Both divisions take place over the integers, the second coefficient by
+coefficient. Put
+\[
+ P(W)=C(W^p,W-W^p),\qquad
+ G_d(W)=\gamma_d+C(a_d,W^p-a_d)+P(W).
+\]
+The two occurrences of \(C\) record successive carries under Frobenius.
+We give \(W,J\) weights \(1,p\), so the weight of a polynomial is the
+largest \(i+pj\) among its terms \(W^iJ^j\), with \(\wt 0=-\infty\).
+
+\begin{theorem}\label{thm:interpolation}
+The \(p^2\) classes of \(d\bmod p^2\) label distinct points
+\((a_d,\gamma_d)\) of the curve
+\[
+                 J^p-J+P(W)=0.
+\]
+In \(B_d=K[W]/((W-a_d)^{p^2})\), the jet of \(J\) through that point
+is \(G_d(W)\). For any set \(\mathcal D\) of \(M\) distinct such
+classes, \(1\le M\le p^2\), the map
+\[
+ \begin{aligned}
+ \{F\in K[W,J]\mid \wt F\le Mp+p^2-p-1\}
+    &\longrightarrow \bigoplus_{d\in\mathcal D} B_d,\\
+ F &\longmapsto \bigl(F(W,G_d(W))\bigr)_{d\in\mathcal D}
+ \end{aligned}
+\]
+is surjective. For \(M=p^2\) the bound is minimal.
+\end{theorem}
+
+Indeed, \((d+kp)^p\equiv d^p\bmod p^2\), so
+\(\gamma_{d+kp}=\gamma_d-\bar k\). Thus all \(p\) values of the
+second coordinate occur above each \(a\in\Fp\). In \(B_d\) put
+\(Z=W^p\). Since \(Z^p=a_d\), we have
+\[
+ C(a_d,Z-a_d)^p=0,\qquad P(W)^p=C(a_d,Z-a_d).
+\]
+Consequently \(G_d^p-G_d=-P(W)\) and \(G_d(a_d)=\gamma_d\).
+Two solutions with the same constant term differ by a nilpotent
+\(\delta\) satisfying \(\delta^p=\delta\), hence coincide. This proves
+the jet assertion even when several marks have the same first coordinate.
+
+\section{Interpolation with two different weights}
+
+Let \(A=K[W,J]/(J^p-J+P(W))\). Each evaluation \(A\to B_d\)
+is onto because its image contains \(W\). Its kernel has radical
+\((W-a_d,J-\gamma_d)\), since the target is local with nilpotent
+maximal ideal. The kernels are therefore pairwise comaximal. By the
+Chinese remainder theorem their intersection \(I\) has colength
+\(N=Mp^2\), and it suffices to bound the weights needed to represent
+\(A/I\).
+
+The polynomial \(P\) has degree \(D=p^2-p+1\) with leading coefficient
+\(-1\). Indeed its numerator before division is
+\(W^p-W^{p^2}-(W-W^p)^p\), whose top powers cancel, leaving
+\(-pW^D\) as the leading term. Monic division in \(J\) gives the
+basis \(W^iJ^j\), \(i\ge0\), \(0\le j<p\), of \(A\). Temporarily
+give these monomials the auxiliary degrees
+\[
+                          n=pi+Dj .
+\]
+They are distinct since \(D\equiv1\bmod p\). Their set is
+\(\Gamma=\langle p,D\rangle\), as any \(p\) copies of \(D\) can be
+replaced by \(D\) copies of \(p\). The leading degree of a product is
+the sum of the leading degrees. In fact, replacing \(J^p\) by \(J-P(W)\)
+preserves the top degree in just one term, \(W^D\), with coefficient
+one. All other terms have lower degree. The first element of \(\Gamma\)
+in residue \(j\bmod p\) is \(Dj\), so the number of gaps is
+\[
+                  g=\sum_{j=0}^{p-1}\frac{Dj-j}{p}
+                    =\frac{(p-1)(D-1)}2 .
+\]
+
+Let \(\Delta\) be the leading degrees of the nonzero elements of \(I\).
+Then \(\Delta+\Gamma\subseteq\Delta\). The monomials of degrees in
+\(\Gamma\setminus\Delta\) form a basis of \(A/I\). One can cancel
+every term of degree in \(\Delta\) in decreasing order, and a nonzero
+combination of the remaining monomials cannot lead in \(\Delta\).
+In particular there are exactly \(N\) remaining degrees.
+
+Fix one such degree \(n\). Among \(0\le r\le n\) at least
+\(n+1-2g\) integers satisfy both \(r\in\Gamma\) and \(n-r\in\Gamma\).
+Each such \(r\) lies outside \(\Delta\), since otherwise \(n\in\Delta\).
+Hence \(n\le N+2g-1\). Returning to the requested weights gives
+\[
+ \begin{aligned}
+ p(i+pj)&=n+(p-1)j\\
+        &\le Mp^2+p(p-1)^2-1+(p-1)^2\\
+        &=p(Mp+p^2-p-1).
+ \end{aligned}
+\]
+This bounds the weight of every representative in the chosen basis.
+
+For the full set of sheets, \((W^p-W)^{p^2}\) vanishes in every
+\(B_d\). The ideal it generates in \(A\) has colength \(p^3\cdot p=p^4\)
+by monic division first in \(J\) and then in \(W\). Thus it equals
+\(I\). Both divisions preserve or lower the requested weight, since
+\(D<p^2=\wt(J^p)\) and the second relation is univariate. The basis
+element \(W^{p^3-1}J^{p-1}\) of this quotient therefore has no
+representative of weight less than \(p^3+p^2-p-1\). This finishes
+the proof of Theorem~\ref{thm:interpolation}.
+
+\section{The retained part of Witt translation}
+
+We now explain why these particular jets arise. Let \(m\ge4\),
+\(R=p^{m-3}\) and \(h=p^{m-1}=p^2R\). In the length-\((m+1)\)
+\(p\)-typical Witt group with coordinates \((x,y_1,\ldots,y_m)\),
+let \(T_n\) extract the coefficient of \(t^n\) after adding
+\([t]=(t,0,\ldots,0)\). We use
+\(X=xT_1\) and \(Y=x^pT_p\). Equivalently, after setting \(t=xw\)
+these extract the coefficients of \(w\) and \(w^p\).
+
+For clarity, the Witt sum is defined in characteristic zero by adding
+the ghost components
+\(g_k(z)=\sum_{r=0}^k p^r z_r^{p^{k-r}}\), then reducing the resulting
+integral coordinate polynomials. To see integrality, let \(\phi\) raise
+the input variables to their \(p\)th powers while fixing coefficients.
+If the sum coordinates \(s_r\) are integral for \(r<k\), apply \(\phi\)
+to the ghost identity at \(k-1\). On the input side this gives the
+ghost sum of index \(k\) modulo \(p^k\). On the output side it gives
+\(\sum_{r<k}p^r s_r^{p^{k-r}}\) modulo \(p^k\), since
+\(\phi(s_r)\equiv s_r^p\bmod p\) and each further \(p\)th power gains
+a power of \(p\) in that congruence. Thus the numerator defining
+\(s_k\) is divisible by \(p^k\), starting with ordinary addition at
+\(k=0\).
+
+Use the Artin--Hasse series and its tail product
+\[
+ A_p(T)=\exp\!\left(\sum_{j\ge0}\frac{T^{p^j}}{p^j}\right),\qquad
+ E(y,U)=\prod_{r=1}^m A_p(y_r U^{p^{r-1}})
+       =\sum_{i\ge0}E_i(y)U^i .
+\]
+The identity \(A_p(T)=\prod_{p\nmid n}(1-T^n)^{-\mu(n)/n}\), with
+\(n\ge1\) and \(\mu\) the M\"obius function, follows by taking
+logarithms. The coefficient at \(T^k\) in the logarithm of the product
+is \(k^{-1}\sum_{n\mid k,\ p\nmid n}\mu(n)\). This proves
+\(p\)-integrality, since a \(p\)-integral exponent can be approximated
+\(p\)-adically by nonnegative integers in each binomial coefficient.
+Also \(\log E(y,U)\) modulo \(U^{p^m}\) has coefficients
+\(g_k(y)/p^k\) at \(U^{p^k}\) for \(0\le k<m\), and no others, indexing
+the tail from zero. Thus \(E\) takes tail Witt sums to products to
+this precision. We reduce the integral identities to \(K\).
+
+Use the rectangle of elements \(E_i(y)E_j(y)^p\) for
+\(0\le i<h\) and \(0\le j\le (p-1)R\). They are independent over
+\(K(x)\). Indeed, read the two lowest base-\(p\) digits of each
+variable's exponent in a monomial, and sum each digit separately with
+place values \(p^{r-1}\) for \(y_r\). The resulting pair is at most
+\((i,j)\) lexicographically. Equality in the first slot requires that
+all exponents from \(E_i\) be below \(p\), forcing the digits of \(i\).
+Equality in the second then forces the digits of \(j\) in \(E_j\).
+This unique monomial has nonzero coefficient, a product of reciprocal
+digit factorials.
+
+Let \(u,v\) lower the first and second indices, respectively, giving
+zero at the boundary. Let \(e=E_{h-1}E_{(p-1)R}^p\) and \(S=x^p u\).
+Write \([x]+[t]=(x+t,c)\) with tail \(c\). The identity
+\((x,y)=[x]+(0,y)\) follows on ghosts, as does additivity of the
+insertion of a leading zero. Hence translation replaces \(x\) by
+\(x+t\) in scalars and acts on the rectangle by
+\[
+              E(c,u)\sum_{j\ge0}E_j(c)^p v^j .
+\]
+On input \(x^d v^b H(S)e\), \(0\le b\le(p-1)R\), retain just the
+terms with the same exponent \(b\) of \(v\). Discarded terms can
+never return because the exponent cannot decrease. After factoring out
+\(x^d v^b e\), the retained calculation takes place on
+\(H\in K[S]/(S^h)\).
+
+\section{Recovering the second digit}
+
+We use three polynomials, always reducing after division.
+\[
+ \begin{aligned}
+ B(T)&=\binom{T}{p}+\frac{T^p-T}{p}\pmod p,\\
+ C_j(T)&=C\bigl(T^{p^{j+1}},T^{p^j}-T^{p^{j+1}}\bigr),\\
+ P_0(T)&=B(T)-\sum_{j=0}^{m-4}C_j(T).
+ \end{aligned}
+\]
+The plus sign in \(B\) is essential. In \(\Fp[T]\) we have
+\(\prod_{i=0}^{p-1}(T-i)=T^p-T\) and \((p-1)!=-1\) by pairing
+inverses. Thus \(B\) has \(p\)-integral coefficients before reduction.
+
+\begin{theorem}\label{thm:retained}
+Set \(\Wop=X^R\), \(\Jop=P_0(X)-Y\), and
+\(x_d=a_d-\sum_{j=0}^{m-2} S^{p^j}\). The substitution \(W=x_d^R\)
+embeds \(B_d\) in \(K[S]/(S^h)\). On the retained part of the
+\(d\)th input, for all \(\ell,i,j\ge0\),
+\[
+     X^\ell\Wop^i\Jop^j(1)=x_d^\ell W^i G_d(W)^j .
+\]
+Charging \(1,p\) for \(X,Y\), respectively, each word in the expansion
+costs at most \(\ell+R(i+pj)\).
+\end{theorem}
+
+\begin{proof}
+Under translation, \(S\) in \(H\) becomes \(S(1+w^p)\).
+The other factor is \((1+w)^d E(c,u)\). Before reduction, its
+logarithm modulo \(S^h\) is
+\[
+ L=d\log(1+w)+\sum_{j=0}^{m-2}
+ S^{p^j}\frac{1+w^{p^{j+1}}-(1+w)^{p^{j+1}}}{p^{j+1}} .
+\]
+Indeed, \(E(c,T^p)=A_p(xT)A_p(tT)/A_p((x+t)T)\) through degrees
+below \(T^{p^{m+1}}\) by the product identity on Witt sums.
+Substitute \(T^p=u\) and \(t=xw\). In particular the retained
+coefficients depend on \(x,u\) only through \(S\). It follows that
+\[
+         XH=x_d H,\qquad YH=F_d H+SH',\qquad
+         F_d=[w^p]\exp L\bmod p .
+\]
+The derivative makes sense modulo \(S^h\) since \(p\mid h\).
+
+Put \(D_0=d-\sum_{j=0}^{m-2}S^{p^j}\) over the integers.
+Compare \(L\) with \(D_0\log(1+w)\). For \(n=p^{j+1}\) and
+\(1\le k<p\), we have
+\(\binom nk/n=\binom{n-1}{k-1}/k\equiv(-1)^{k-1}/k\bmod p\),
+with exact equality at \(k=1\). At \(k=p\) the \(j=0\) summand of
+\(L\) has zero coefficient. For \(j\ge1\),
+\[
+             \binom{n-1}{p-1}
+       =\prod_{r=1}^{p-1}\frac{n-r}{r}\equiv1\bmod p^2 .
+\]
+Thus the difference at degree \(p\) is \(S/p\) up to a multiple
+of \(p\) in the \(p\)-integral ring. Exponentiation preserves this
+difference at degree \(p\) modulo such multiples. Indeed, products
+of two through \(p-1\) lower terms have invertible factorial
+denominators, and the term with denominator \(p!\) uses only the
+identical linear coefficients. We obtain
+\[
+       F_d=\binom{D_0}{p}+\frac Sp
+           =B(D_0)-\frac{D_0^p-D_0-S}{p}\pmod p ,
+\]
+where the combined expressions are reduced only after cancellation.
+
+To evaluate the last quotient, start with \(d\) and add
+\(-S^{p^j}\) in descending order of \(j\). The \(p\)th powers of
+the added terms minus the terms themselves sum to
+\(S-S^h=S\) in the truncated ring. The cross terms divided by
+\(p\) give precisely the carries \(C_j(x_d)\), since just before
+step \(j\) the partial sum reduces to \(x_d^{p^{j+1}}\), and just
+afterwards to \(x_d^{p^j}\). Hence
+\[
+             F_d=B(x_d)-\gamma_d-\sum_{j=0}^{m-2} C_j(x_d).
+\]
+Now \(W=x_d^R\) satisfies \(W^{p^2}=a_d\), and \(W-a_d\)
+has exact \(S\)-order \(R\). Its powers through \(p^2-1\) are
+independent since \(h=Rp^2\). This proves the embedding. The last
+two carries are \(P(W)\) and \(C(a_d,W^p-a_d)\), so
+\(\Jop H=G_d(W)H-SH'\). As \(p\mid R\), differentiation kills
+the whole subalgebra \(K[W]\) in the truncated ring. This proves the
+ordered formula, with \(X^\ell\) applied last. Finally
+\(\deg P_0\le p\cdot p^{m-3}=pR\) since each \(C_j\) has degree
+at most \(p\cdot p^{j+1}\). This gives the stated cost.
+\end{proof}
+
+\section{Comparison and limits}
+
+The Artin--Hasse product and its additivity under Witt translation
+are classical. For an explicit comparison, the anonymous GLN
+development \href{https://github.com/constantterm/gln/tree/9924a353b78b2920c20fdf585ae0e302d6206451}{\texttt{constantterm/gln}, revision \texttt{9924a353}}
+gives the ghost expansion and the truncated product law in
+\href{https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/AbcConjecture/Foundations/WittJets/WittPolynomials/ArtinHasse/Additivity.lean#L38-L76}{\texttt{ArtinHasse/Additivity}, lines 38--76},
+including \texttt{artinHasseProd\_add} for a nilpotent argument
+\(\nu^{p^n}=0\). The additional steps here are to keep the divided
+coefficient at order \(p\), identify its last two carries with a
+single curve, and convert the auxiliary degrees on that curve into
+the weights of the two operators.
+
+By the two theorems, one common linear combination of the ordered
+operators realizes any prescribed tuple in the embedded jet algebras
+on the retained inputs, at cost at most \(R(Mp+p^2-p-1)\).
+
+The sharpness assertion concerns arbitrary simultaneous jet data
+and the weights \(1,p\) on \(W,J\). It gives no lower bound for a
+specific target or for a larger family of translation operators.
+The calculation holds at fixed \(v\)-exponent. Passing to the full
+span across those exponents would require a separate argument,
+and no improvement to an arithmetic height bound or reduction in the
+height of an exponential tower follows here.
+\end{document}

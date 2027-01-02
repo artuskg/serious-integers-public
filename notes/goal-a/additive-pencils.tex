@@ -1,0 +1,432 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\coker}{coker}
+\DeclareMathOperator{\im}{im}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\W}{\mathrm W}
+\title{Additive pencils, Witt carries and powered shifts}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We give three estimates for filtered translation problems in characteristic
+$p$. Leading coefficients enforce divisibility on both sides of a rational
+pencil. A triangular change of variables removes a Witt carry at weight
+$p^2$ in a truncated ring. On actual polynomials, one missing geometric sum
+forces simultaneous independence throughout a weighted simplex of shifts.
+Each assertion has its own hypotheses.
+\end{abstract}
+
+\section{Divisibility on the two sides of a pencil}
+
+Let $q=p^m$, $h=p^k$, $\ell=m-k>0$, with $m,k$ fixed and $k\ge1$.
+Take a division algebra $\Delta$ of finite dimension $a$ over a central
+field $F$ of characteristic $p$, generated over $F$ by $x,d_0,\ldots,d_{k-1}$
+and central inverses. Consider a chain of finite left $\Delta$-spaces $X_t$
+indexed by an integer interval in $[0,q]$, with $\Delta$-linear transition
+maps $J_{s,t}$ for $s\le t$. Write $J_b$ for a transition over $b$ steps.
+A map of step $b$ is a family $X_t\to X_{t+b}$ commuting with transitions
+where defined. In products we translate the indices accordingly.
+
+Take $F$-linear maps $V,B$ of step $s>0$, $D$ of step $h$ and $u,L$ of
+step zero. Suppose $V$ is $\Delta$-linear, $u$ is nilpotent at each level,
+$V,B,D,u$ commute pairwise and $L$ commutes with $V,B,u,d_i$. Assume
+\[
+ \begin{gathered}
+ {}[B,d_i]=[u,d_i]=0,\qquad [B,x]=LV,\qquad
+ [x,u]=u C u,\quad C\in F[d_0,\ldots,d_{k-1}],\\
+ uD=J_h,\qquad \rank_F V\ge \rank_F J_s .
+ \end{gathered}
+\]
+The case $k=1$ of interest has $[d_0,x]=1$ and $C=-d_0^{p-1}$.
+Form $A_t=eV-B$ from level $t-s$ to $t$ after extension
+from $F$ to $F(e)$, with $e$ an indeterminate. Its kernel and cokernel
+each form a chain on the available target indices.
+
+\begin{theorem}
+On either chain, and on the image of any of its transitions, every
+increment $\dim\ker u^i-\dim\ker u^{i-1}$ for $i\ge1$ is divisible by $a$,
+with dimensions over $F(e)$. Let $0<\rho\le1$ be fixed and $s=o(q)$.
+If either chain has a nonzero transition of length at least $\rho q$,
+then for large $p$ on a grid of step $s$ one has
+\[
+ \sum_t \left(\dim_\Delta\ker J_{t-s,t}+
+                     \dim_\Delta\coker J_{t-s,t}\right)
+ \ \ge\ \frac{\rho^2}{9}\frac{q}{s}p^\ell .
+\]
+\end{theorem}
+
+\begin{proof}
+On rational vectors put $\widehat x=x-L\partial_e$. The identities
+$[A,x]=-LV$ and $[A,\partial_e]=-V$ give $A\widehat x=\widehat x A$,
+with $\widehat x$ taken at the appropriate ends. Thus $\widehat x,d_i,u$
+act on both chains and preserve transition images. Since
+$[\widehat x,u^i]=i C u^{i+1}$, every kernel in question is stable under
+$\widehat x,d_i$. On the kernel side regard it as a rational subspace
+in the source. On the cokernel side take its full inverse image in the
+target, including $\im A$ at $i=0$. These rational subspaces are stable
+even though $\widehat x$ need only be $F$-linear.
+
+For any such subspace $S$ of rational dimension $n$ let $E_j$ be the
+space of coefficients of $e^j$ in polynomial vectors of $S$ of degree
+at most $j$. Multiplication by $e$ nests these $F$-spaces. Differentiation
+lowers degree, so $E_j$ is stable under $x,d_i$. Nonzero central
+denominators act injectively and hence surjectively there. Thus $E_j$ is a
+$\Delta$-space. Its $F$-dimension is at most $n$, since lifts of independent
+leading coefficients are rationally independent by clearing denominators
+and comparing top terms. Conversely, clear a basis of $S$ to polynomial
+vectors of degree at most $j_0$. Their shifts give
+\[
+ n(j-j_0+1)\le\sum_{i=0}^j\dim_F E_i\qquad(j\ge j_0),
+\]
+where the sum is the dimension through degree $j$ by the degree filtration.
+Hence the stable dimension equals $n$ and $a\mid n$. Taking differences
+proves divisibility in both cases.
+
+The two dimensions at $t$ sum to at most $a$ times the indicated
+$\Delta$-dimension change, since $\rank_{F(e)} A_t\ge\rank_F V$
+by the leading term of a nonzero maximal minor of $V$.
+In the first half of the given interval choose at least $\rho q/(3s)$
+grid points. From each, a transition over $ih$ with
+$i=\lfloor\rho q/(2h)\rfloor\ge\rho p^\ell/3$ is nonzero by composition.
+It factors as $D^i u^i$ on the chosen chain. Nilpotence forces the first
+$i+1$ kernel increments to be positive, hence the dimension is at least
+$a(i+1)$. Summing proves the bound.
+\end{proof}
+
+\paragraph{Fixed lag.}
+Suppose the ranks are $O(p^r)$ and first replace $X_t$ by
+$\im J_{t-\lambda,t}$ for $\lambda=\lfloor\theta q\rfloor$ with
+$0<\theta<1$ fixed. Require the pencil hypotheses on this new chain.
+Its total change is $O_\theta(p^r)$ even on the unit grid. Indeed write
+$R(i,j)=\rank_\Delta J_{i,j}$, extending the chain by zero. The cokernel
+dimension at $t$ is
+$R(t-\lambda,t)-R(t-\lambda-1,t)$.
+Replacing the second argument by any $v\in[t-\lambda,t]$ can only increase
+this difference, by mapping the earlier quotient onto the later one.
+For the kernel leaving $t$, the difference is
+$R(t-\lambda,t)-R(t-\lambda,t+1)$, bounded above by replacing the first
+argument by any such $v$. Summing over $v,t$ telescopes for fixed $v$
+and bounds total change by $2\sum_v R(v,v)/(\lambda+1)$.
+Composition cannot increase this sum of changes on a coarser grid.
+For $s=hp^j$ with $1\le j<\ell$, the theorem therefore excludes transitions
+on either rational chain of any fixed positive fraction of $q$ for large
+$p$ if $r<2\ell-j$. Equality gives no contradiction.
+
+For instance take $D_i$ of step $hp^i$, $D_0=D$, and
+$eD_{j-1}^p-D_j$ with rank exponent $r=\ell(\ell-1)/2-k$.
+If commuting maps $w_i$ of step zero satisfy $w_0=u$ and
+$w_iD_i=D_{i-1}^p$ for $1\le i<j$, commuting also with the $D_i$, then
+$J_s=(\prod_{i<j}w_i^{p^{j-i}})D_{j-1}^p$ by successive powering.
+This supplies the rank comparison even on lagged images. The other
+commutations, including $[D_j,x]=LD_{j-1}^p$, are hypotheses.
+
+Classical Kronecker theory already counts polynomial kernel vectors by
+minimal indices. See, for example, the
+\href{https://github.com/eliottcassidy2000/absolute-shtuka/blob/bbf8e385bac9e042441badcfecdbf8aff457d650/sources/frobenius-linear-relations-kronecker-jet-descent.md#L25}{absolute-shtuka note on Frobenius descent},
+paragraph on singular indices. The extra information here comes from
+the scalar action on leading coefficients of the entire $u$-filtration.
+
+\section{A high carry on two charts}
+
+We recall the convention for $p$-typical Witt addition $+_{\W}$ used
+here and below. The ghosts
+$w_n(A)=\sum_{i=0}^n p^i A_i^{p^{n-i}}$ add over the integers before
+reduction. These equations give integral homogeneous polynomials of
+weights $p^n$ when slot $i$ has weight $p^i$. Indeed let $\phi$ replace
+each variable by its $p$th power. The desired ghost sum at $n$ is
+congruent modulo $p^n$ to $\phi$ of the preceding sum. The same is true
+of the terms already determined at $n$, since $\phi(f)\equiv f^p\bmod p$
+and each further $p$th power improves the congruence by one power of $p$
+by the binomial theorem. This permits division by $p^n$. The group laws
+follow over the rationals and hence integrally, with inverse obtained
+recursively since the newest coordinates add linearly.
+
+For three slots $(g,a,c)$ use formal normalizations
+$z=1/g$, $y=g^p/a$, $X=c/a^p$ or $X=a^p/c$ (finite or inverse chart).
+These ratios prescribe substitutions before truncation. The calculation
+itself is in $F[z,y,X]/(y^{p^2})$, over any field of characteristic $p$.
+Put
+\[
+ v=z^{p^2},\qquad r=y^p,\qquad Z=X^p,\qquad
+ \kappa(t)=\frac{1+t^p-(1+t)^p}{p}\pmod p ,
+\]
+where division precedes reduction. Let $\mathcal L,\mathcal M$ be the
+normalized substitutions induced by adding $(L,0,0)$ or $(0,M,0)$.
+The explicit polynomial series below define them even on nilpotents.
+Give $L,M$ weights $1,p$. One extraction makes available all coefficients
+of one such substitution through weight $p^2$ on the current polynomial.
+We retain earlier outputs and allow polynomial linear combinations at
+zero cost.
+
+\begin{theorem}
+On $F[v,r,Z]/(r^p)$ write $\nabla=\partial_Z$ or $-Z^2\partial_Z$
+according to the chart, and set
+\[
+ D_0=r\partial_r-v\partial_v,\quad R=-r(r\partial_r+\nabla),\quad
+ f(T)=\sum_{j=1}^{p-1}\frac{[\beta^p]\kappa(\beta)^j}{j!}T^j .
+\]
+Then $[M^p]\mathcal M=vR$ and
+\[
+ \begin{gathered}
+ {}[L^{p^2}]\mathcal L=v(D_0+f(R))=U_0\,vD_0\,U_0^{-1},\\
+ U_0=\exp\left(-\sum_{j=1}^{p-1}\frac{[T^j]f(T)}{j}R^j\right)
+ \pmod {R^p}.
+ \end{gathered}
+\]
+On polynomials in $\xi$ of degree at most $J$, interpret $\xi^i$
+as $Z^i$ or $Z^{J-i}$ respectively. Both coefficient operations with
+$\nabla=\partial_\xi$ are available under either interpretation at one
+extraction each.
+\end{theorem}
+
+\begin{proof}
+Write $l=Lz$. The first addition replaces $g$ by $g(1+l)$ and $a$
+by $a(1+y\kappa(l))$. The change of $c$ is
+$g^{p^2}h(l)+a^p\kappa(y\kappa(l))$.
+Indeed, in the third ghost equation subtract its specialization at $a=0$.
+The remaining change is exactly the second carry between $a$ and
+$g^p\kappa(l)$, and the specialization has the stated form by homogeneity.
+Thus for $A=1+y\kappa(l)$ and $Q=r h(l)+\kappa(y\kappa(l))$ the new
+$z,y$ are $z/(1+l), y(1+l)^p/A$, and the new $X$ is
+$(X+Q)/A^p$ or $XA^p/(1+XQ)$. With $\beta=l^p$ we get
+\[
+ \begin{gathered}
+ v\longmapsto\frac{v}{1+\beta^p},\qquad
+ r\longmapsto\frac{r(1+\beta^p)}{1+rb},\qquad b=\kappa(\beta),\\
+ Z\longmapsto Z+\kappa(rb)\ \text{or}\ \frac{Z}{1+Z\kappa(rb)} .
+ \end{gathered}
+\]
+Here $A^{p^2}=1$ and $r^p=0$. For the second addition $g$ is fixed,
+$a$ becomes $a(1+z^p yM)$, and $c$ increases by $a^p\kappa(z^p yM)$.
+Hence the same formulas hold with the dilation $1+\beta^p$ omitted
+and $b=vM^p$.
+
+The substitution without dilation equals
+$\sum_{j<p}b^j R^j/j!$. Indeed $\kappa(t)$ agrees with $-\log(1+t)$
+through degree $p-1$. Differentiating the substituted generators in $b$
+therefore gives the substitutions of their $R$-derivatives, since
+$r^p=0$. The product rule extends this to every polynomial, and every
+$b^j$ coefficient contains $r^j$, so the recursion stops before $p$.
+This proves the $M$ assertion. At $\beta^p$ the dilation contributes
+$D_0$ with no mixed term, and $\beta^p=L^{p^2}v$. This proves the carry
+formula. Since $R$ raises $r$-order, $R^p=0$. Also $[D_0,R]=R$.
+The exponential polynomial $U(T)$ defining $U_0$ has constant term one
+and satisfies $TU'=-fU\bmod T^p$. Thus $[D_0,U_0]=-f(R)U_0$, and $v$
+commutes with $U_0$.
+
+In the inverse chart multiply the transformed polynomial before
+coefficient extraction by $(1+Z\kappa(rb))^J$. The image of $Z^{J-i}$
+then becomes $Z^{J-i}(1+Z\kappa(rb))^i$, the interpretation of
+$(\xi+\kappa(rb))^i$. For $L$ the clearing uses precisely
+$b=\kappa((Lz)^p)$, and for $M$ its first correction is $-JZvr M^p$.
+Only coefficients up to the indicated weight enter each convolution.
+No inverse of $Z$ is needed.
+\end{proof}
+
+\paragraph{Projection with a relative error.}
+Use the $\xi$ interpretation of the theorem. Let $d\ge1$, $6d+3<p$,
+$0\le J<p$, and let $P(v,r,\xi)\ne0$ have respective degrees at most
+$3d+1,2d+1,J$. Let $n$ be its least $v$ exponent and $b$ its least
+$r$ exponent at $v^n$. In at most $6d+3+b+d$ extractions one can obtain
+\[
+ v^A r^b\big(P_0(vr,\xi)+r^d Q(v,r,\xi)\big),\qquad
+ A\le12d+5,\quad P_0(0,\xi)\ne0,
+\]
+still of $\xi$-degree at most $J$.
+
+Indeed $U_0^{-1}P$ has the same $(n,b)$ coefficient, with no term
+earlier in lexicographic order, since $R$ preserves $v$ exponents and
+raises $r$ exponents. For each integer $c$ from $-(3d+1)$ to $b+d-1$
+except $b-n$, apply $v(D_0+f(R))-(c-i)v$ after $i$ preceding steps.
+Conjugating by $U_0$ shows this multiplies the original $v^u r^j$ in
+$U_0^{-1}P$ by $v(j-u-c)$. All these integers $c$ and $b-n$ are distinct
+modulo $p$. After $k\le6d+3$ steps only $j-u=b-n$ remains below
+$r$-order $b+d$ in those coordinates, with the chosen coefficient
+nonzero and a common factor $v^k$. To undo $U_0$ just once, use
+$U_0^{-1}$ through $R$-degree $b+d-1$, implementing its $R^i$ by
+$v^{b+d-i}(vR)^i$. The omitted terms have $r$-order at least $b+d$,
+and every term still has $v$ exponent at least $A=n+k+b+d$.
+The surviving diagonal has $j-b=u-n\ge0$, proving the factorization.
+Both outside powers have been retained.
+
+For the established Artin--Hasse pairing and its additivity see the
+GLN library, \href{https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/AbcConjecture/Foundations/WittJets/WittPolynomials/ArtinHassePairing.lean#L13-L33}{\textit{ArtinHassePairing}, lines 13--33}
+and \href{https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/AbcConjecture/Foundations/WittJets/WittPolynomials/ArtinHasse/Additivity.lean#L61-L76}{\textit{ArtinHasse/Additivity}, lines 61--76}.
+The calculation above concerns the normalized coefficient and its
+extraction budget in the ring with $r^p=0$. It gives no bound on further
+Witt coordinates.
+
+\section{One multiplier for a simplex of powered shifts}
+
+Now work on $L[y_1,\ldots,y_m]$ with $L=K(x)$, $K$ a field of
+characteristic $p$, $m\ge3$, $q=p^m$. Use Witt coordinates
+$(x,y_1,\ldots,y_m)$ and let $T_n$ extract the coefficient of $s^n$
+after translation by $(s,0,\ldots,0)$, expanding rational functions
+at $x$. Fix $f$ in this polynomial space. For $t\ge0$ let $B_t$ be
+the $L$-span of words on $f$ charging $n$ for $T_n$, $p^i$ for
+multiplication by $y_i$ and zero for $L$-scalars, with total cost at
+most $t$. Extend these spaces to $k=L(z)$ with $z$ indeterminate. Put
+\[
+ \begin{gathered}
+ U=T_1^p,\qquad G=(1-zU)^{-1},\qquad g=Gf,\\
+ Y_i=y_i^p,\quad H_{i,n}=T_{pn}^{p^i},\quad w_i=p^{i+1}
+ \quad(1\le i\le m-2).
+ \end{gathered}
+\]
+Powers of operators mean composition. Write
+$I_b=\{\beta\in\mathbb N^{m-2}:\wt(\beta)=\sum_i w_i\beta_i\le b\}$,
+including zero, and $H_\beta=\prod_i H_{i,\beta_i}$.
+
+\begin{theorem}
+Let $t,b$ be nonnegative integers with $2b<q$. If $g\notin B_{t+3b}$,
+there is an $a=\sum_{\alpha\in I_{2b}}a_\alpha Y^\alpha$ over
+$K(x^q)$ such that
+\[
+                 H_\beta a g\qquad(\beta\in I_b)
+\]
+are independent modulo $B_t$ over $k$. Dually some $K(x^q)$-linear
+combination $h$ of products of the $H_{i,n}$ of total cost at most $2b$
+applied to $f$ makes the $Y^\alpha Gh$, $\alpha\in I_b$, independent
+modulo $B_t$. For $t\ge3b$ one can take just the inputs $H_\beta f$,
+$\beta\in I_{2b}$.
+\end{theorem}
+
+\begin{proof}
+\emph{Translation coefficients.}
+The $T_n$ commute by commutativity of Witt addition. Translation by a
+parameter in slot $i$ has coefficient $T_n^{p^i}$ at degree $n$.
+Indeed in $p$ successive translations in one slot identify the parameters
+and read degree $pn$. Cyclic permutation cancels all terms except the
+equal indices. The sum of $p$ copies of $(s,0,\ldots)$ equals
+$(0,s^p,0,\ldots)$ in characteristic $p$. Their integral ghosts agree
+above slot zero and differ there by $ps$, so successive coordinates
+agree modulo $p$ by the congruence used above. Inserting leading zeros
+is additive by the ghosts, proving the formula by iteration. In particular
+$U$ is a derivation in the tail, lowering its weight by $p$. Thus
+$G=\sum_{j\ge0}z^j U^j$ is finite on each polynomial. The $H_{i,n}$ and
+$Y_i$ are $k$-linear, commute with $U$, and raise the budget by at most
+$nw_i$ and $w_i$, respectively. We always work before taking the quotient.
+
+Write $C_\nu$ for coefficient $\nu$ in full tail translation
+$y\mapsto y+_{\W}s$, of weight $\sum_i p^i\nu_i$. These operators are
+independent by evaluating at $y=0$ on monomials. Products expand in them
+homogeneously by addition. With $R_n=T_n^p$, one has
+$C_\nu=\prod_{i=1}^m R_{\nu_i}^{p^{i-1}}$, since the sum of separate
+slots is the full increment by the ghosts.
+
+In weights below $q$ their algebra is polynomial in the digits
+$R_{p^j}$ of weights $p^{j+1}$, meaning products are computed freely
+up to this cutoff. Indeed for $n=\sum n_jp^j$, $0\le n_j<p$, the
+product $\prod R_{p^j}^{n_j}$ has coefficient $\prod n_j!$ at $R_n$.
+This is the coefficient from the first slot sum raised to $n$,
+factored by its base-$p$ digits. The parameters requiring degree one
+use all $n_0$ linear factors, and successively those requiring $p^j$
+use all factors of that size. Every other increment has first index
+less than $n$ and later indices at most $n/p$. Induction gives spanning,
+and the digit monomials have the same count in each weight as the
+$C_\nu$, proving independence.
+
+A second basis is $U^jH_\beta$ of weight $pj+\wt(\beta)<q$. In fact
+restrict to polynomials in the $Y_i$ (allow all $m$ tail slots here).
+$U=R_1$ vanishes there. Since the group law is over the prime field,
+translation acts on the powered variables by the increment $s^p$ taken
+coordinatewise. Thus $C_{p\beta}=H_\beta$ acts as $C_\beta$ in those
+variables, extending indices by zeros, while coefficients with any
+index prime to $p$ vanish there. This proves independence of the
+$H_\beta$ modulo $U$. Their counts
+match the monomials in all digits except $U$, and factoring out successive
+powers of $U$ in the polynomial algebra proves the basis claim.
+
+\emph{A generic dependence.}
+Given commuting $k$-linear operators $P_j$ raising budgets by at most
+$b$, use a generic input $v=\sum_i \lambda_i v_i$ on a finite list.
+If $P_jv$ are dependent modulo $B_t$ over $k(\lambda)$, there is
+$P=\sum c_jP_j$ with coefficients not all zero and $Pv\in B_t$
+after scalar extension. Differentiate in $\lambda_i$ and apply $P$.
+Since $P$ commutes with every $P_j$,
+\[
+ P^2v_i\equiv-\sum_j(\partial_{\lambda_i}c_j)P_jPv
+              \equiv0\pmod {B_{t+b}} .
+\]
+This uses only the indicated increase of budget.
+
+Apply this with $P_j$ the $H_\beta$ of budget $b$ and inputs $Y^\alpha g$
+of multiplier budget $2b$. At the largest occurring weight $h$ of $P$,
+its top component is nonzero modulo $U$, so its square is nonzero there
+at weight $2h<q$. In the second basis $P^2$ therefore has some nonzero
+coefficient $c$ at $H_\gamma$ of weight $2h$. In the full increment
+basis this is exactly the coefficient at $C_{p\gamma}$, as seen by
+restriction to the powered variables. Form the homogeneous polynomial
+\[
+ \prod_i\big((-_{\W}y)+_{\W}y'\big)_i^{p\gamma_i}
+     =\sum_{\alpha\in I_{2b}} l_\alpha(Y)(Y')^\alpha .
+\]
+It is a polynomial in powered slots by Frobenius, and weight $2h<q$
+restricts it to the indicated slots.
+Substituting $y'=y+_{\W}s$ gives $s^{p\gamma}$. Consequently
+\[
+ \sum_\alpha l_\alpha(Y) P^2(Y^\alpha g)=c g .
+\]
+Indeed the left side applies the increment functional of $P^2$ to
+$s^{p\gamma}g(y+_{\W}s)$, and no other index of weight at most $2h$
+can dominate $p\gamma$. The left multipliers cost at most $2b$,
+contradicting $g\notin B_{t+3b}$, since field extension preserves
+nonmembership.
+
+\emph{Dual assertion.}
+Take the operators $Y^\alpha$ of budget $b$ and the inputs consisting
+of all products of $H_{i,n}$ of budget $2b$ on $g$, including the empty
+product. A generic dependence gives a nonzero polynomial $P(Y)^2$ of
+weight at most $2b$ mapping these inputs into $B_{t+b}$.
+Suppose a polynomial $S(Y)$ in variables through $Y_i$ maps all such
+products of budget $u$ on $g$ into $B_v$. Put
+$S(Y_i+a)=\sum S_j a^j$, keeping the earlier variables fixed. Slot
+translation changes $Y_i$ by the $p$th power of its parameter and fixes
+the earlier slots, so
+\[
+ H_{i,l}S=\sum_{j=0}^l S_jH_{i,l-j}.
+\]
+Induction on $l$ gives that $S_l$ maps inputs of budget $u-lw_i$ into
+$B_{v+lw_i}$ whenever $lw_i\le u$. Indeed every term with $j<l$
+first raises input cost by $(l-j)w_i$, leaving it at most $u-jw_i$.
+Take successive leading coefficients in descending variable order.
+The total cost is the weight of one monomial of $P^2$, at most $2b$,
+and the surviving scalar sends $g$ into $B_{t+3b}$, a contradiction.
+
+If $t\ge3b$, start instead with the $H_\beta g$ alone. Every product
+of budget $2b$ on $g$ reduces to their span modulo $B_{2b}$ by the
+second basis and $Ug=z^{-1}(g-f)$. In this recurrence all terms on
+$f$ have cost at most the original weight. The error under $P^2$ is
+in $B_{4b}\subseteq B_{t+b}$, so the same induction applies.
+
+In both arguments a nonzero minor of the generic columns in the quotient
+remains nonzero at some tuple over $K(x^q)$, an infinite subfield of $k$.
+This gives the asserted coefficients, using commutation with $G$.
+\end{proof}
+
+\paragraph{Comparison and scope.}
+For weighted Witt translation and its coefficient product rule see
+OpenAI's \href{https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/ABC/Witt/Defs.lean#L36-L84}{\textit{Witt/Defs}, lines 36--84}
+and \href{https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/ABC/Witt/Translate.lean#L36-L42}{\textit{Witt/Translate}, lines 36--42}.
+Generic rank and the Meshulam--\v{S}emrl minimum rank bound appear in
+C.~de Seguins Pazzis, \href{https://arxiv.org/abs/1306.1845v3}{\textit{Local
+linear dependence seen through duality I}}, Lemma~2.1 and Theorem~4.1.
+S.~Pineda Montoya studies
+\href{https://hexagonmath.org/pdf/2612.02109v1}{directional power tests,
+Theorem~D} and
+\href{https://hexagonmath.org/pdf/2612.03181v1}{two-label decoding,
+Theorems~A--B}. The additional conclusion here is a common multiplier
+for all the shifts, obtained by squaring and centering within the $3b$
+margin. It neither guarantees the missing input nor bounds the cost of
+recovering every iterate on an arbitrary polynomial. None of the three
+estimates gives an arithmetic height bound or a reduction in the height
+of an exponential tower.
+\end{document}

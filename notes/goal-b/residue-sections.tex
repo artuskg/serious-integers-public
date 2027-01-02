@@ -1,0 +1,344 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\Sec}{Sec}
+\title{Counting sections of a cyclic residue quotient\\from local determinants}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+At either prime above \(3\) in \(\mathbb Q(\sqrt{-2})\), two extensions
+of degree eight give the same local Euler polynomials on every ordinary
+tensor power of a faithful representation. Their residue quotients have
+four and zero sections. We show how to count sections for any cyclic
+residue quotient using an Adams operation before taking inertia invariants.
+One signed multiplicity for each squarefree divisor of the residue degree
+suffices once the normalization is known. We also recover that normalization
+from character moments and one rational number.
+\end{abstract}
+
+\section{The data at one place}
+
+Let \(H\leq U(n)\) be finite, \(n\geq 1\), and let \(V=\mathbb C^n\)
+be its defining representation with character \(t\). Write
+\(W_k=V^{\otimes k}\), including the trivial module \(W_0\). Fix
+\[
+ I\trianglelefteq D\leq H,\qquad D/I=\langle FI\rangle,\qquad
+ e=|I|,\quad f=|D/I|,\quad g=[H:D].
+\]
+For a finite Galois extension with group \(H\), the intended \(D,I,F\)
+are the decomposition group, inertia group and a lift of arithmetic
+Frobenius at a chosen prime. Let \(\Sec(D/I)\) denote the set of
+homomorphisms \(D/I\to D\) right inverse to the quotient map, counted
+before conjugacy. Its elements correspond bijectively to
+\[
+                  \{x\in IF : x^f=1\},
+\]
+since a homomorphism from the cyclic group is specified by the image of
+its generator subject to this one relation.
+
+For a complex representation \(U\) of \(H\), set
+\[
+ P_U(T)=\det(1-TF\mid U^I),\qquad
+ M_{ij}=\frac{1}{|H|}\sum_{x\in H}\overline{t(x)}^{\,i}t(x)^j
+ \quad(i,j\geq 0).
+\]
+The determinant uses only the coset of \(F\), since \(I\) is normal in
+\(D\) and acts trivially on \(U^I\). Our first question is whether \(M\)
+and all the \(P_{W_k}\) determine the existence of a section.
+
+\section{Two extensions at the prime three}
+
+\begin{theorem}\label{pair}
+Put \(z=\exp(2\pi i/8)\), \(B=\mathbb Q(z)\), and
+\(K=\mathbb Q(z+z^3)=\mathbb Q(\sqrt{-2})\). At either prime of \(K\)
+above \(3\), the extensions
+\[
+ L_+=B(\pi_+),\quad \pi_+^4=3,\qquad
+ L_-=B(\pi_-),\quad \pi_-^4=3i
+\]
+are Galois over \(K\) with full decomposition groups \(D_8\) and
+\(Q_8\) of order eight, respectively. Both have \(I\simeq C_4\).
+There are faithful two-dimensional representations with identical
+\(M\) and, for all \(k\geq 0\), identical polynomials
+\[
+ P_{W_k}(T)=
+ \begin{cases}
+ 1-T & k=0,\\
+ 1 & k\ \text{odd},\\
+ (1-T^2)^{2^{k-2}} & k>0\ \text{even}.
+ \end{cases}
+\]
+The numbers of sections are respectively four and zero.
+\end{theorem}
+
+\begin{proof}
+Since \(X^2+2\) has two simple roots modulo \(3\), both roots lift to
+\(\mathbb Q_3\) by Hensel's lemma. Thus \(3\) splits in \(K\) with
+completion \(K_v=\mathbb Q_3\) at each prime \(v\). Now \(B=K(i)\), since
+\(z+z^3=z(1+i)\). As \(X^2+1\) is irreducible modulo \(3\), adjoining
+\(i\) gives local degree two and residue degree at least two, hence an
+unramified quadratic extension. Its nontrivial automorphism is arithmetic
+Frobenius, sending \(i\) to \(-i\) and \(z\) to \(z^3\).
+
+Normalize the valuation there by assigning \(3\) value one. Either fourth root has
+valuation \(1/4\), so the ramification index is at least four. Since
+the local degree is at most four, this step is totally ramified of degree
+four. Both steps use the inequality \(ef\leq [E:k]\) for a local
+extension \(E/k\). Indeed, multiplying lifts of a residue basis by
+representatives of the valuation classes gives \(ef\) linearly
+independent elements over \(k\), as one sees by reducing the terms
+of lowest valuation. Thus the local degree over \(K_v\) is eight,
+equal to the upper bound for the global degree. Both successive
+defining polynomials remain irreducible over the respective completions,
+so \(L_\pm\otimes_K K_v\) is a field. There is a unique prime above
+\(v\) in each extension.
+
+Let \(R\) fix \(B\) and send \(\pi_\pm\) to \(i\pi_\pm\). Extend
+Frobenius on \(B\) by \(F\pi_+=\pi_+\) or \(F\pi_-=z\pi_-\).
+These substitutions respect the defining polynomials, since
+\(z^4=-1\). The four powers of \(R\) and their products with \(F\)
+give eight distinct \(K\)-automorphisms. Thus \(D=H\) and
+\(I=\langle R\rangle\), since the last step leaves the residue field
+unchanged. We have
+\[
+ FRF^{-1}=R^{-1},\qquad
+ F^2=\begin{cases}1 & \text{in }L_+,\\ R^2 & \text{in }L_-.\end{cases}
+\]
+Indeed \(F(i)=-i\) and \(F(z)z=z^4=-1\). These are the dihedral and
+quaternion presentations. Each of the four elements \(R^aF\) squares to
+\(F^2\), giving the claimed section counts.
+
+With \(\delta=1\) or \(-1\) respectively, take
+\[
+ R\longmapsto\begin{pmatrix}i&0\\0&-i\end{pmatrix},\qquad
+ F\longmapsto\begin{pmatrix}0&\delta\\1&0\end{pmatrix}.
+\]
+The matrices satisfy the relations and give eight distinct images.
+Both trace lists consist of \(2,-2\) and six zeros, giving equal \(M\).
+For \(k>0\) a tensor basis word with \(w\) occurrences of the second
+letter has \(R\)-eigenvalue \(i^{k-2w}\). No word is invariant for odd
+\(k\). For even \(k\), invariance requires \(w\equiv k/2\pmod 2\).
+Exactly half the words qualify, by flipping the first letter.
+They come in complementary pairs exchanged by \(F\) with multipliers
+\(\delta^w,\delta^{k-w}\). Their product is \(1\), so each pair
+contributes \(1-T^2\). The case \(k=0\) follows from \(W_0=\mathbb C\).
+\end{proof}
+
+The comparison concerns the indicated local factors. We assert no
+equality of global \(L\)-functions. Even here the exterior square
+separates the two examples, since \(\det R=1\) and \(\det F=-\delta\)
+give \(P_{\wedge^2 V}(T)=1+\delta T\).
+
+\section{Recovering the normalization}
+
+We first extract a multiple of the regular character from \(M\).
+For this step alone allow any closed \(H\leq U(n)\) and use normalized
+Haar integration in place of the finite mean.
+
+\begin{proposition}\label{gram}
+The block \(M_{\leq d}=(M_{ij})_{0\leq i,j\leq d}\) is singular
+exactly when \(t\) takes at most \(d\) values. Some block is singular
+exactly when \(H\) is finite. At the first singular index \(r\), the
+unique monic polynomial \(A\) of degree \(r\) whose coefficient vector
+lies in the kernel belongs to \(\mathbb Z[X]\). Set
+\[
+ Q(X)=\frac{A(X)}{X-n}=\sum_k b_k X^k,\qquad
+ \lambda=\sum_k b_k M_{0k}.
+\]
+Then \(\lambda\) is a positive integer, \(|H|=Q(n)/\lambda\), and in
+the complex representation ring \(Q(V)=\lambda\,\mathbb C[H]\).
+\end{proposition}
+
+\begin{proof}
+The quadratic form on the coefficient vector of \(p\) is
+\(\int_H |p(t)|^2\). A continuous nonnegative integrand with zero
+integral vanishes everywhere, since finitely many translates of any
+nonempty open set cover \(H\). Thus singularity means a nonzero
+polynomial of degree at most \(d\) vanishes on \(t(H)\), which is
+equivalent to the stated cardinality bound. Only the identity has trace
+\(n\), by the unitary eigenvalue bound. A finite trace set therefore
+makes the identity open, and a discrete compact group is finite.
+The converse is immediate.
+
+Now \(A(X)=\prod_{u\in t(H)}(X-u)\), proving uniqueness. Averaging on
+\(W_i^*\otimes W_j\) projects onto its invariant space, so \(M_{ij}\)
+is the integer dimension of that space. Solving for the lower
+coefficients of \(A\) using the invertible \(M_{\leq r-1}\) gives
+rational numbers. They are algebraic integers since all traces are
+sums of roots of unity. Thus \(A\) and \(Q\) are integral.
+The character \(Q(t)\) vanishes off the identity and \(Q(n)>0\),
+since nonreal traces pair with their conjugates and all other real
+traces are below \(n\). Its mean is the integer
+\(\lambda=Q(n)/|H|\). This gives the regular character identity and
+hence the representation identity by character orthogonality.
+\end{proof}
+
+For finite \(H\) extend \(P_U\) to virtual representations by taking
+quotients for differences. Thus a polynomial in the representation
+ring uses tensor products for multiplication, while a direct sum gives
+a product of local determinants.
+
+\begin{proposition}\label{scalar}
+For an integer \(q>1\), the single exact number
+\[
+ R_q=\prod_k P_{W_k}(1/q)^{b_k}=(1-q^{-f})^{\lambda g}
+\]
+determines \(e,f,g\) given \(q,\lambda,|H|\).
+\end{proposition}
+
+\begin{proof}
+All factors are nonzero since \(F^f\) fixes the inertia invariants.
+In the regular representation the sums over \(Ih\), \(h\in H\), form
+a basis of those invariants as \(Ih\) runs through distinct cosets.
+Left multiplication by \(F\) permutes them in \(g\) cycles of length
+\(f\), since \(IF^jh=Ih\) exactly when \(f\mid j\). A cycle contributes
+\(1-T^f\). Proposition~\ref{gram} now gives the identity.
+
+The reduced denominator is \(q^b\) with \(b=f\lambda g\), since
+\(q^f-1\) is coprime to \(q\). Hence \(e=\lambda|H|/b\). The positive
+\(b\)-th root of the numerator equals \(q(1-q^{-f})^{1/f}\), strictly
+increasing in \(f\) since the base in parentheses increases in
+\((0,1)\) and the exponent decreases. This determines \(f\), then
+\(g=b/(\lambda f)\).
+\end{proof}
+
+\section{Counting lifts with prescribed powers}
+
+Ordinary tensor powers evaluate the function \(t(x)^k\). To test
+\(x^m=1\) we need \(t(x^m)\). For \(m\geq 1\) let
+\[
+            B_m=Q(\psi^m V),
+\]
+where \(\psi^m\) is the Adams operation. For clarity, with
+\(E_\ell=\bigwedge^\ell V\) and \(E_\ell=0\) for \(\ell>n\), use
+\[
+ \psi^m V=\sum_{\ell=1}^{m-1}(-1)^{\ell-1} E_\ell\otimes\psi^{m-\ell} V
+                +(-1)^{m-1}m E_m .
+\]
+Indeed, for eigenvalues \(\alpha_i\) of \(x\) the polynomial
+\(p(u)=\prod_i(1-\alpha_i u)\) has coefficients
+\((-1)^\ell\chi_{E_\ell}(x)\). Comparing coefficients in
+\(-up'(u)=p(u)\sum_{m\geq 1}t(x^m)u^m\) gives the recursion and
+\(\chi_{\psi^m V}(x)=t(x^m)\). This specifies signed sums of actual
+tensor products of exterior powers. Take \(I\)-invariants only after
+forming those products.
+
+Set \(\zeta=\exp(2\pi i/f)\). For \(0\leq a<f\), write \(J_a(U)\)
+for the multiplicity of \(\zeta^a\) on \(U^I\) under \(F\), extended
+additively to virtual modules. Equivalently, with \(q>1\) as above,
+\[
+ J_a(U)=\ord_{s=s_a} P_U(q^{-s}),\qquad
+                 s_a=\frac{2\pi i a}{f\log q}.
+\]
+Indeed \(F^f=1\) on \(U^I\), so the determinant factors into
+\(1-\zeta^c q^{-s}\) with exponents \(J_c(U)\). Only the factor
+\(c=a\) vanishes at \(s_a\), with derivative \(\log q\).
+Zeros count positively and poles negatively. These are orders of
+the local determinant that multiplies an Euler product when the
+inverse local factor is deleted.
+
+\begin{theorem}\label{count}
+For \(m\geq 1\) and \(j\in\mathbb Z\),
+\[
+ \sum_{a=0}^{f-1}\zeta^{aj}J_a(B_m)
+       =\frac{\lambda|H|}{e}\,\#\{x\in IF^j:x^m=1\}.
+\]
+In particular, \(m=f,\ j=1\) gives \(\lambda f g\,\#\Sec(D/I)\).
+\end{theorem}
+
+\begin{proof}
+The left side is \(\tr(F^j\mid B_m^I)\). For a genuine representation
+\(U\), averaging over \(I\) gives the projection onto \(U^I\).
+Multiplying this projection by \(F^j\) and taking traces gives
+\[
+ \tr(F^j\mid U^I)=\frac1e\sum_{h\in I}\chi_U(hF^j).
+\]
+This extends by additivity to \(B_m\), whose character at \(x\) is
+\(Q(t(x^m))=\lambda |H|\mathbf 1_{\{x^m=1\}}\) by
+Proposition~\ref{gram}. The section interpretation follows from the
+generator description.
+\end{proof}
+
+\begin{corollary}\label{mobius}
+For \(d\mid f\), let \(j_d\) be the signed multiplicity of any one
+primitive \(d\)-th root \(\omega\) on \(B_f^I\). It is independent
+of the choice and equals the virtual dimension of
+\((B_f|_D\otimes\chi_\omega^{-1})^D\), where \(\chi_\omega\) is the
+character of \(D/I\) taking \(FI\) to \(\omega\), inflated to \(D\).
+Then
+\[
+              \#\Sec(D/I)=\frac{1}{\lambda f g}
+                        \sum_{d\mid f}\mu(d)j_d .
+\]
+Only squarefree divisors are needed.
+\end{corollary}
+
+\begin{proof}
+The traces \(c_j=\tr(F^j\mid B_f^I)\) are integers by
+Theorem~\ref{count}. For \(\omega=\zeta^a\), summing a geometric
+progression gives
+\(J_a(B_f)=f^{-1}\sum_{j=0}^{f-1}c_j\omega^{-j}\).
+This integer is fixed by every automorphism of \(\mathbb Q(\omega)\).
+These automorphisms act transitively on primitive \(d\)-th roots
+by irreducibility of the cyclotomic polynomial. The inverse twist
+is trivial on \(I\) and makes precisely the \(\omega\)-eigenspace on
+inertia invariants fixed by \(F\). Since \(D=\langle I,F\rangle\),
+this proves the dimension formula on each summand, hence additively.
+
+The sum \(S_d\) of primitive \(d\)-th roots satisfies
+\(\sum_{d\mid r} S_d=\mathbf 1_{\{r=1\}}\), the sum of all \(r\)-th
+roots. Thus \(S_d=\mu(d)\) by M\"obius inversion. Grouping the terms
+of Theorem~\ref{count} at \(m=f,\ j=1\) by exact root order proves
+the formula.
+\end{proof}
+
+For Theorem~\ref{pair}, \(Q=X^2+2X\), \(\lambda=1\) and \(R_3=8/9\).
+We have \(\psi^2V=W_2-2\bigwedge^2V\). In each group exactly two
+elements of \(I\) square to \(1\), so Theorem~\ref{count} at \(j=0\)
+gives \(J_0(B_2)+J_1(B_2)=4\). At \(j=1\) the difference is \(8\)
+or \(0\). The signed pairs are \((6,-2)\) and \((2,2)\). Their
+differences divided by two recover four and zero sections. In
+particular, discarding negative orders would change the result.
+
+\section{Comparison and scope}
+
+The interpolation is the Burnside--Brauer argument of isolating the
+identity by trace values. For classical character theory and examples
+see J.-P.~Serre, \emph{Linear Representations of Finite Groups},
+Springer, GTM~42 (1977), \S\S 2 and 5. The Adams character formula,
+the distinction between the two groups by squaring, and the root sum
+\(S_d=\mu(d)\) are classical.
+
+Two existing results explain the local inputs. The anonymous GLN
+authors prove the trace average in
+\href{https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/ForMathlib/Representation/Character.lean#L197-L205}{\texttt{expect\_trace\_mul}}
+and apply it to inertia in
+\href{https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/ForMathlib/LFunction/Artin/Basic.lean#L126-L146}{\texttt{hasProd\_artinLSeries}}.
+OpenAI's
+\href{https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Transcendence/Arith/Artin/EulerPolynomial.lean#L154-L162}{\texttt{mult\_reverse\_charpoly}}
+identifies root multiplicity at \(\omega^{-1}\) with the
+\(\omega\)-eigenspace dimension for a finite-order operator. Its
+\href{https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Transcendence/Arith/Artin/EulerMultiplicity.lean#L119-L149}{\texttt{mult\_localPoly}}
+gives the twisted local rank for an Artin representation and a Galois
+character with the specified nonzero value at the prime.
+
+The additional steps here are the arithmetic pair with identical
+tensor determinants, the recovery of the normalization, and the use of
+the local multiplicities of \(Q(\psi^f V)\) to count individual
+sections. The twists in Corollary~\ref{mobius} live on \(D/I\).
+No extension of them to \(H\) is assumed. The proof concerns the
+actual faithful image and local determinants. It gives neither a
+reconstruction of the extension class nor an identification of
+the moments with global pole orders.
+
+\end{document}

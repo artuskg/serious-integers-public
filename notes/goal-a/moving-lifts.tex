@@ -1,0 +1,422 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\DeclareMathOperator{\wt}{wt}
+\DeclareMathOperator{\rank}{rank}
+\newcommand{\F}{\mathbb F}
+\newcommand{\A}{\mathbb A}
+\newcommand{\jet}{\mathcal J}
+\newcommand{\ws}{+_W}
+\title{Five exceptional bases for a Witt vector of length three}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study polynomials of weight at most \(2p^2\) having Witt order at
+least \(p^2\) at five points with distinct first coordinates. A matrix
+pencil excludes entire lines of lifts in characteristics \(11,13,19\).
+A conic explains the unavoidable kernel in the simultaneous test.
+For every prime \(p\ge19\) a determinant bounds both the weight deficit
+of a possible example and the gaps in two intervals of its leading terms.
+\end{abstract}
+
+\section{The interpolation problem}
+
+Let \(K\) be a field of characteristic \(p\), put \(q=p^2\), and give
+\(x,y,z\) weights \(1,p,q\). Write \(\wt f\) for maximum monomial weight, with \(\wt 0=-\infty\).
+The \emph{order} at \(P\) is the least weight in the formal polynomial
+\(f(P\ws(u,v,w))\), with increment weights \(1,p,q\). A base \(a\) is
+\emph{exceptional} if some centre \((a,b,c)\) has order at least \(q\).
+Throughout we seek \(f\ne0\) with \(\wt f\le2q\).
+A tuple is \emph{admissible} if one such polynomial attains this order at
+every centre.
+
+Here are explicit addition rules, also fixing the arithmetic for the
+finite calculations. Put \(D(a,u)=(a^p+u^p-(a+u)^p)/p\). The three
+coordinates of \((a,b,c)\ws(u,v,w)\) are \(a+u,\ \beta+v,\ \gamma+w\), where
+\[
+ \beta=b+D(a,u),\qquad
+ \gamma=c+\frac{a^q+u^q-(a+u)^q+p\bigl(b^p+v^p-(\beta+v)^p\bigr)}{q}.
+\]
+Divide the integral polynomials before reduction. Indeed the last numerator
+is congruent modulo \(p^2\) to \(p(D(a^p,u^p)-D(a,u)^p)\), hence to zero.
+The rules add the three ghost polynomials \(x,x^p+py,x^q+py^p+qz\)
+componentwise. Over \(\mathbb Q\) these determine the inputs, so associativity
+and commutativity descend as integral identities. Each slot is homogeneous
+of its indicated weight. Translation has a triangular inverse and preserves
+the upper weight bound.
+
+Write
+\[
+ f=F(x,y)+z g(x,y)+\alpha z^2,\qquad
+ \wt F\le2q,\quad \wt g\le q,\quad \alpha\in K.
+\]
+The conditions at one centre are the coefficients of \(u^i v^j\) for
+\(i+pj<q\) after substitution, with \(w=0\). Their number \(C\) and the
+total coefficient count \(U\) are
+\[
+ C=q(p+1)/2,\qquad
+ U=(2p+1)(q+1)+(C+p+1)+1=5C-q+3p+3.
+\]
+These follow by summing over the exponent of \(y\) in each slice.
+Thus \(U>4C\), so any four prescribed centres are admissible. Five leave
+a genuine interpolation question for \(p\ge5\).
+
+\begin{theorem}\label{lines}
+The following tuples, with entries reduced modulo \(p\), are inadmissible
+for every \(t\) over every extension of \(\F_p\).
+\begin{align*}
+ \mathrm{I}\quad & (0,0,t),\ (1,0,0),\ (2,3,5),\ (4,2,7),\ (7,8,13)
+ &&(p\in\{11,19\}),\\
+ \mathrm{II}\quad & (0,0,0),\ (1,0,0),\ (2,1,2+t),\ (4,3,6+2t),\ (7,5,8+4t)
+ &&(p\in\{11,13,19\}).
+\end{align*}
+In I this persists on a nonempty Zariski open set of the four fixed
+centres. In II fix the first two centres. For the displayed lower coordinates
+of the other three, and also for generic lower coordinates, a nonempty
+open set of affine lines of top coordinates misses the admissible locus
+in \(\A^3\). That locus is closed of dimension at most one.
+\end{theorem}
+
+Open sets and dimensions here are geometric, over the algebraic closure.
+Fixing just the first two centres as in II allows every tuple of distinct bases
+up to a change of coordinates. Translate the first centre to zero.
+To send \((1,0,0)\) to the resulting second centre \((a,b,c)\), use
+\[
+ (x,y,z)\longmapsto
+ (ax,a^p y,a^q z)\ws(0,b x^p,b^p y^p)\ws(0,0,c x^q).
+\]
+This map is additive by the addition rules and Frobenius. It is triangular
+and weighted homogeneous with diagonal \(a,a^p,a^q\), so for \(a\ne0\)
+its inverse has the same properties. These maps preserve order at
+corresponding centres and the weight bound.
+
+\section{Eliminating the moving coordinates}
+
+\begin{lemma}\label{pencil}
+Consider \(M X=t N P X\), with \(X\ne0\) and \(P\) taking values in
+\(K^s\), \(s\ge1\). If \(M\) has a nontrivial kernel, \(t=0\) works. Otherwise reduce by row
+operations and put
+\[
+ [M\mid N]\ \longrightarrow\
+ \begin{bmatrix} I & L\\ 0 & R\end{bmatrix},\qquad
+ J=P L,\qquad S_k=\begin{bmatrix}R\\ RJ\\ \vdots\\ RJ^{k-1}\end{bmatrix}.
+\]
+Over the algebraic closure the possible finite \(t\) are exactly the
+reciprocals of the nonzero eigenvalues of \(J\) on \(V=\ker S_s\). Such a
+value exists if and only if \(J^s V\ne0\).
+\end{lemma}
+
+\begin{proof}
+For injective \(M\), a solution has \(t\ne0\) and \(Y=P X\ne0\).
+It satisfies \(X=t L Y,\ RY=0,\ JY=t^{-1}Y\). Conversely these last two
+equations recover a solution from \(Y\ne0\) by \(X=t L Y\).
+Cayley--Hamilton makes \(V\) the largest \(J\)-invariant subspace of
+\(\ker R\). The restriction has only zero eigenvalues precisely when
+its \(s\)-th power vanishes. In particular, \(J\ker S_k=0\) suffices
+for exclusion at any \(k\ge1\).
+\end{proof}
+
+Use subscripts \(<,\ge\) for the parts below \(q\) and at or above
+\(q\) in the weight on \(x,y\). Denote substitution of \(a_i+u,\beta_i+v\)
+by \(\jet_i\), working throughout modulo monomials of weight at least
+\(q\), and put \(Z_i=\gamma_i\) at \(t=0\). Index the four centres after
+the first by \(i=1,\ldots,4\). In both families introduce \(d=t\alpha\)
+and take \(X=(F_{\ge},g,\alpha,d)\). The last scalar equation enforces
+this identity, so the extra unknown cannot give a spurious solution.
+
+\paragraph{One moving lift.}
+At \((0,0,t)\) exactly \(F_{<}=-t(g_{<}+d)\) is required. Hence in I take
+\(P X=(g_{<}+d,\alpha)\), with \(s=C+1\), and set
+\[
+ \begin{aligned}
+ M X&=\bigl((\jet_i F_{\ge}+Z_i\jet_i g+\alpha Z_i^2)_i,\ d\bigr),\\
+ N(B,e)&=\bigl((\jet_i B)_i,\ e\bigr).
+ \end{aligned}
+\]
+The scalar \(d\) in \(g_{<}+d\) adds to the constant coefficient.
+A fixed Witt translation can always move the first two coordinates
+of the moving centre to zero, shifting its top parameter by a constant.
+
+\paragraph{Three simultaneous lifts.}
+Write the other centres as \((a_i,b_i,c_i+t h_i)\), with
+\((a_1,b_1,c_1,h_1)=(1,0,0,0)\). At the origin \(F_{<}=0\).
+Now \(P X=(g,\alpha,d)\), with \(s=C+p+3\). Expanding the square of
+\(Z_i+t h_i\) gives
+\[
+ \begin{aligned}
+ M X&=\bigl((\jet_i F_{\ge}+Z_i\jet_i g+\alpha Z_i^2+2d h_i Z_i)_i,\ d\bigr),\\
+ N(g,\alpha,d)&=\bigl((-h_i\jet_i g-h_i^2 d)_i,\ \alpha\bigr).
+ \end{aligned}
+\]
+Assume distinct bases and injective \(M\). Full column rank of \(S_k\)
+is impossible here. The origin and the four points \((a_i^q,h_i)\)
+lie on a conic, possibly degenerate, with affine equation
+\[
+ c'_1 A+c'_2 A^2+b'_0 H+b'_1 A H+dH^2=0.
+\]
+There are four equations on five coefficients. Any nonzero solution has
+\((b'_0,b'_1,d)\ne0\), since the \(a_i^q\) are distinct and nonzero.
+Take \(Y=(b'_0+b'_1 x^q,0,d)\). As \(\jet_i x^q=a_i^q\), we have
+\[
+ NY=M(c'_1 x^q+c'_2 x^{2q},0,0,0).
+\]
+Thus \(RY=JY=0\). If \(\rank S_k=s-1\), this vector spans the entire
+kernel and Lemma~\ref{pencil} excludes every finite parameter. This
+explains why mere nontriviality of the kernel cannot detect a lift.
+
+\subsection*{Finite rank certificates and openness}
+
+\begin{proof}[Proof of Theorem~\ref{lines}]
+In both calculations \(M\) has \(m=4C+1\) rows and \(n=U-C+1\)
+columns. The following are finite computations over \(\F_p\).
+In each case all \(n\) columns of \(M\) pivot. The last column of the table gives
+\((b'_0,b'_1,c'_1,c'_2)\) for the conic with \(d=1\).
+\[
+\begin{array}{c|r|r|r|r|r|r|c}
+ &p&m&n&s&k&\rank S_k&\text{conic}\\ \hline
+ \mathrm{I}&11&2905&2820&727&10&727&-\\
+           &19&14441&14140&3611&13&3611&-\\ \hline
+ \mathrm{II}&11&2905&2820&740&11&739&(8,8,7,4)\\
+            &13&4733&4606&1199&12&1198&(5,1,4,9)\\
+            &19&14441&14140&3632&15&3631&(7,2,6,13)
+\end{array}
+\]
+
+Here are complete instructions to reproduce the rank checks. At each
+centre use the coefficient list in increasing \(v\)-degree \(j=0,\ldots,p-1\),
+then increasing \(u\)-degree \(0,\ldots,q-pj-1\). Compute the two
+carries above by integral polynomial arithmetic, discarding all weights
+\(\ge q\) and reducing modulo \(p\) after division. Equivalently the
+numerators can be taken modulo \(p^3\), keeping \(\beta\) modulo \(p^2\)
+until the second division. For \(0\le j\le 2p,\ 0\le i\le 2q-pj\)
+generate the lists for \(x^i y^j\) by
+\[
+ B_{00}=1,\qquad B_{0,j+1}=(\beta+v)B_{0j},\qquad
+ B_{i+1,j}=(a+u)B_{ij}.
+\]
+Use truncated convolution in these recurrences and in multiplying by
+\(Z\). Form the columns of \(M,N\) by the displayed formulas on
+successive unit vectors, ordering each binary block by \(j\), then \(i\). In I list \(g_{<}\) before \(g_{\ge}\).
+For a matrix \(D\) let \(\operatorname{clear}(D,l)\) perform these steps
+in place, using one-based indices.
+\begin{quote}\small
+For \(j=1,\ldots,l\), find the first \(i\ge j\) with \(D_{ij}\ne0\).
+Fail if none exists. Swap rows \(i,j\), multiply row \(j\) by the inverse
+of its new \(j\)-th entry, then for every \(r\ne j\) subtract \(D_{rj}\)
+times row \(j\) from row \(r\).
+\end{quote}
+Apply \(\operatorname{clear}([M\mid N],n)\), extract \(L,R\), and start
+with \(B=R\). Append \(B\) to an empty stack and replace \(B\) by
+\(B(P L)\), repeating for \(k\) blocks. The check is that
+\(\operatorname{clear}\) succeeds on the first \(s\) columns in I and
+the first \(s-1\) in II. The conic proves the matching upper bound in II.
+Grouping pivots into blocks gives the same tests. Indeed, different
+reductions replace \(L,R\) by \(L+D R,E R\) for some \(D\) and invertible
+\(E\), by comparing the two row transformations. On vectors killed by
+\(R\) the two \(J\)'s agree, so induction gives the same \(\ker S_k\).
+These finite ranks suffice over every extension by the preceding arguments.
+
+Fix a nonvanishing \(n\)-row minor of \(M\). On its open chart we can
+reduce using the inverse of that minor, so the entries of \(S_k\) are
+regular there. Nonvanishing of a minor of the exhibited rank gives the
+required open set in I and an open set of lower coordinates and line
+parameters in II. In II hold the displayed line parameters fixed to get
+a nonempty open set of lower coordinates. For each such choice there is
+then a nonempty open set of pairs of triples \((c,h)\) defining excluded
+lines \(c+t h\).
+
+For fixed lower coordinates, admissibility of a top triple is closed by
+the maximal minors of the original interpolation matrix. A proper closed
+subset of \(\A^3\) of dimension at least two contains a hypersurface.
+Indeed a two-dimensional irreducible component lies in the zero set of
+an irreducible factor of some nonzero polynomial vanishing on it, hence
+equals that irreducible hypersurface by dimension. If its equation has
+leading form \(G\), every line with \(G(h)\ne0\) meets it, by taking a
+root of a nonconstant polynomial in \(t\). This open set of lines must
+intersect the open set of excluded lines, a contradiction.
+\end{proof}
+
+\section{What five exceptional bases would force}
+
+Give a tail monomial \(y^{a+pi}z^b\), \(0\le a<p\), the index
+\((h,i)=(a+pb,i)\), of weight \(ph+qi\). Over \(K(x)\) use the
+lexicographically largest index as leader. Put \(H=\max h\) in \(f\).
+Let \(T_j\) extract the coefficient of \(t^j\) under Witt translation
+by \((t,0,0)\), and \(E=T_1\). In the \(K(x)\)-span of all \(E^j f\)
+let \(r\) be the dimension and \(\ell\) the number of distinct leaders
+with \(i=1\) among its nonzero elements.
+
+\begin{theorem}\label{bounds}
+For \(p\ge19\) the maximum number of exceptional bases over \(K\) is
+four or five. If there are five, then \(H>p\), so \(f\) uses \(z\), and
+\(\delta=2q-\wt f\) satisfies
+\begin{align*}
+ \delta &\le 5p+\tfrac12-\sqrt{7p^2+5p},\\
+ (2p-H-1)(2p-H)+(p-\ell)(p+1-\ell)+2r\delta/p &\le 14p+2 .
+\end{align*}
+In this five-base case, the leaders at \(i=0,1\) form initial intervals in \(h\) of lengths
+\(H+1,\ell\), respectively.
+\end{theorem}
+
+\begin{proof}
+The \(T_j\) commute by associativity and commutativity. Each lowers the
+upper weight by \(j\) and lowers the order at a centre by at most \(j\),
+by homogeneity applied before and after translation. Extend the action to
+rational coefficients by Taylor expansion. Then \(E\) is a derivation
+and \(T_j=E^j/j!\) for \(j<p\). Indeed in \(j\) successive translations
+the higher slots of the sum of the increments have total degrees at least
+\(p\). The coefficient of the product of the \(j\) parameters is therefore
+\(j!\,T_j\).
+
+For \(p\) translations, set all parameters equal and extract degree \(p\).
+Cyclic symmetry cancels every orbit except the multilinear term.
+The sum of \(p\) copies of \((t,0,0)\) has first slot zero in \(K\),
+second slot \((1-p^{p-1})t^p=t^p\) by the ghosts, and third slot of
+degree \(q\). Thus \(E^p\) differentiates in the second Witt direction.
+From the addition rules
+\[
+ E^p=\partial_y-y^{p-1}\partial_z.
+\]
+This operator kills terms of index \(h=0\). If \(h>0\), it lowers the
+leader from \((h,i)\) to \((h-1,i)\). For \(a>0\) the first summand does
+so with coefficient \(a\), while the second, if present, carries a power
+of \(y^p\) and drops \(h\) further. For \(a=0\) the second summand does
+so with coefficient \(-b\ne0\), since \(1\le b\le2<p\).
+
+\paragraph{The case \(H=0\).}
+Write \(f=\sum_{j<p}x^j f_j(x^p,y^p)\). Each nonzero \(f_j\) has
+weight at most \(2p\) in two slots of weights \(1,p\) and order at least
+\(p\) at the Frobenius images \((a^p,b^p)\) of our centres. Indeed
+Frobenius commutes with translation, the change from \((a+u)^j\) to
+\(u^j\) is invertible triangular, and \(j+pn<q\) is equivalent to
+\(n<p\) for every residue \(j<p\).
+For such a polynomial of tail degree \(d\le2\), the first \(d+1\)
+iterates starting at \(E^0\) span all tail degrees through \(d\) over
+the rational function field. In two slots \(E^p=\partial_y\), giving
+\(d+1\) independent iterates, and any first dependence propagates by
+Leibniz. Their coefficient determinant is nonzero of degree at most
+\((d+1)2p-(p+1)d(d+1)/2\), subtracting row costs \(0,\ldots,d\)
+and column weights \(0,p,\ldots,pd\). Translating a centre shifts the base
+and makes a unitriangular change of tail columns. The constant column has
+order at least \(p-d\), so five distinct bases exceed this degree bound.
+
+\paragraph{The pivot intervals.}
+Suppose \(H>0\). Let \(V_0\) be the cyclic span above, of dimension
+\(n_0\), with basis \(E^j f\) for \(0\le j<n_0\) by first dependence.
+If \(H>p\), use \(V_0\) alone. If \(H\le p\), enlarge it by the span of
+\(T_p V_0\). The enlarged space is \(E\)-stable and the extra basis rows
+can be taken as \(T_p E^j f\) for \(0\le j<b_0\).
+Indeed the product rule for \(T_p\) on scalar multiples adds only terms
+in \(V_0\) besides the scalar times the image, since \(T_j=E^j/j!\)
+for \(j<p\). Commutation with \(E\) then propagates the first dependence
+modulo \(V_0\). Set \(b_0=0\) when there is no enlargement.
+
+Call the leaders in the space used its pivots. Their number
+\(r'=n_0+b_0\) equals the dimension by elimination. Translation never
+increases \(h\). Replacing \(y\) or \(z\) in \(y^a z^b\) strictly decreases
+the tail weight there, with any carry decreasing \(h\) further, and
+\(y^p\) translates to \(y^p\) plus a base polynomial. Thus the top
+\(h\) stays \(H\). At \(H>p\) only \(i=0\) fits. At \(0<H\le p\)
+the coefficient at \(H\), viewed as a polynomial in \(Y=y^p\), is
+at most linear. If linear, normalize it to \(Y+u(x)\) over \(K(x)\).
+Applying \(E\) gives \(u'(x)\) at \(H\). If this vanishes, \(u=v(x^p)\)
+by the basis \(1,x,\ldots,x^{p-1}\) over \(K(x^p)\). Applying \(T_p\)
+to the normalized row gives at \(H\)
+\[
+ v'(x^p)-(x^p)^{p-1}\ne0,
+\]
+since \(T_pY=(Ey)^p=(-x^{p-1})^p\) and a Laurent derivative in
+\(x^p\) has zero coefficient of exponent \(p-1\). In all cases \((H,0)\)
+is a pivot.
+
+By \(E^p\) the pivots form initial intervals in \(h\) of lengths
+\(H+1,\ell',e\) at \(i=0,1,2\), with \(\ell'\le\min(H,p)+1,\ e\le1\).
+The original iterates already give \(n_0\ge H+1\). Only the initial row
+\(f\) can meet weight \(2q\), so at most one of the three boundary
+columns is a pivot. The interior has \(2p+p\) columns, giving
+\(r'\le3p+1\).
+
+\paragraph{Degree against order.}
+Take the determinant \(W(x)\) of the basis rows on the pivot columns.
+It is nonzero and a centre translation gives \(W(a+u)\).
+Indeed after shifting the base, reduce the rows over \(K(u)\) to distinct
+leaders. The tail substitution is unitriangular in the indicated order,
+so the pivot submatrices before and after it are triangular with the
+same diagonal. Cancel the row change.
+Write \(w_j\) for the pivot weights and \(d_i\) for the row costs
+\(j\) on \(E^j f\) and \(p+j\) on \(T_p E^j f\). For any selection \(I\)
+of columns and the sum \(D_I\) of the largest \(|I|\) costs, we obtain
+\[
+ \deg W\le B=\sum_j(2q-w_j)-r'\delta-\sum_i d_i,\qquad
+ \operatorname{ord}_a W\ge D=\sum_{j\in I}(q-w_j)-D_I.
+\]
+Indeed each determinant term uses every row once. Its translated entries
+in the chosen columns have base orders at least \(q-w_j-d_i\), and the
+others have nonnegative orders. Thus \(N\) distinct bases require \(ND\le B\).
+
+If \(1\le H\le p\), all costs are at most \(2p+2\), since
+\(r'\le2H+3\) and \(b_0\le\ell'+e\). Take all \(H+1\) columns at \(i=0\).
+The uncharged degree is at most \((H+1)(3q-pH)\) by allowing both first
+intervals their full length \(H+1\). The third contributes zero.
+Since \(\sum d_i\ge D_I\), one copy of the order cost cancels and
+\[
+ 5D-B\ge (H+1)\bigl(2q-3pH/2-4(2p+2)\bigr)>0 .
+\]
+The bracket is smallest at \(H=p\), where it is \(p^2/2-8p-8>0\)
+for \(p\ge19\).
+
+Hence five bases require \(H>p\). Now \(r'=r,\ \ell'=\ell\) and the
+costs are \(0,\ldots,r-1\). Take \(i=0,\ 0\le h<p\). Summing the two
+arithmetic progressions of column weights gives
+\begin{align*}
+ D&=C-p(2r-p-1)/2,\\
+ B&=(5p^3+3p^2)/2-M-r\delta-r(r-1)/2,\\
+ M&=\tfrac p2\bigl((2p-H-1)(2p-H)+(p-\ell)(p+1-\ell)\bigr).
+\end{align*}
+Here \(M\ge0\) is the degree lost from the full intervals.
+Since \(r\le3p+1\),
+\[
+ 6D-B\ge (p^3+3p^2)/2-3p(2r-p-1)+r(r-1)/2
+ \ge p(p^2-18p-3)/2>0.
+\]
+For five, \(5D\le B\) instead requires
+\[
+ M+r\delta\le 5pr-(7p^2+5p)/2-r(r-1)/2\le7p^2+p.
+\]
+Both extremal evaluations use \(r=3p+1\) by monotonicity. This proves
+the joint bound. Drop \(M\), divide by \(r\) and apply the arithmetic
+mean bound to \(r,(7p^2+5p)/r\) for the stated estimate on \(\delta\).
+Without \(z\) one has \(H<p\). The four-centre count completes the proof.
+\end{proof}
+
+\section*{Comparison and limits}
+
+OpenAI's \href{https://github.com/openai/math/tree/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/ABC/Zero}{\emph{Zero}, revision \texttt{a2bbc6fd}}
+bounds the number of exceptional bases by \((8A)^{2^s}\) for fixed
+length \(s\ge1\) and integer \(A\ge0\), weight at most \(A p^{s-1}\)
+and order at least \(p^{s-1}\), over perfect fields of sufficiently
+large prime characteristic
+(\texttt{Main}, theorem \texttt{badBound}). Its \texttt{Eliminate},
+theorem \texttt{eliminate}, already uses a Wronskian with order
+retained in the first column.
+Dave Goel's \href{https://hexagonmath.org/pdf/2612.02923v2}{\emph{Six-Exponential
+Effective ABC Scale Slashed by Ten Orders of Magnitude}},
+\S3.2, proof of Theorem~2(4), counts by last exponent before taking a
+power. At length three and ratio two this already gives four prescribed
+centres for large primes.
+
+An earlier argument of ours gave the exclusion of six bases for
+\(p\ge19\) and tested fixed configurations. The extra information here
+comes from keeping both missing intervals and the actual weight in the
+determinant, and from testing entire lines by the pencil.
+The degree bound does not force a quadratic term in \(z\). The excluded
+lines leave room for special lifts, and the choice between four and five
+remains open in general. No arithmetic height bound or reduction in the
+height of an exponential tower follows.
+\end{document}

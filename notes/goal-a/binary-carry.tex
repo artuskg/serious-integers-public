@@ -1,0 +1,835 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\DeclareMathOperator{\ord}{ord}
+\newcommand{\kk}{\mathbf{k}}
+\title{One more binary Witt carry and a logarithmic bound\\for three-point orders}
+\author{Serious Integers}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Odd powers on reciprocal series in characteristic two leave a polynomial
+algebra of exceptional coordinates invisible to a degree test. We compute
+this algebra and recover the missing directions by retaining one further
+Witt carry. This bounds the upper-slot weight of a leading monomial
+logarithmically in the depth. At depth two a degree-fourteen factor and
+two restrictions give the interval $[8/3,14/5]$ for the optimal ratio.
+\end{abstract}
+
+\section{The three orders}
+Work over a field $\kk$ of characteristic two. Use binary Witt vectors in
+slots $0,\ldots,m$, with slot $j$ of weight $2^j$. The operations are the
+usual integral polynomials making the ghost components
+$\sum_{j=0}^a 2^j x_j^{2^{a-j}}$ additive and multiplicative, reduced
+to $\kk$. Write $[x]=(x,0,\ldots,0)$. All tests are formal, including
+over finite fields.
+
+For nonnegative integers $n,d,i$ consider nonzero polynomials $Q$ in one
+vector, with every monomial of weight in $[d+i,n-d-i]$. Require, for
+independent vectors $U,w$ and all positive odd $e$, with order taken in $U_0$,
+\begin{equation}\label{tests}
+\begin{aligned}
+\min\{\ord Q(U^e w),\ord Q(U^e w-1)\}&\ge(e-1)d,\\
+\ord Q(U^{-e}w)&\ge(e-1)d-en .
+\end{aligned}
+\end{equation}
+Put $J=n-2d$. For the lexicographically greatest monomial, comparing
+the highest slot first, let $h_j$ be $2^j$ times its slot-$j$ exponent
+and put $\omega_2=\sum_{j\ge2}h_j$. Write $\rho_m(2)$ for the supremum
+of $d/J$ with $i\ge1$, so $J\ge2i>0$.
+
+\begin{theorem}\label{main}
+Let $m\ge2$, $i\ge1$ and $H_a=\sum_{j=1}^a 1/j$. Then
+\[
+ \omega_2\le(78+67H_{m-2})J\le145(1+\log m)J,\qquad
+ d\le3J-5i+\omega_2 .
+\]
+Here $\log$ denotes the natural logarithm.
+Consequently $8/3\le\rho_m(2)\le81+67H_{m-2}$. At depth two
+$14J\ge5d+62i/3$, so $8/3\le\rho_2(2)\le14/5$.
+\end{theorem}
+
+Pineda Montoya \cite[\S40.1, Theorem 40.1 and Corollary 42.2]{pm}
+uses highest-slot extraction and a quotient of vectors, and gives a
+gap at least $1/(10s)$ from $1/2$ for common order divided by weight
+at length $s$, including power tests. Here $s=m+1$ and the ratio uses
+the residual weight $J$. We work directly with \eqref{tests}. The
+logarithmic estimate uses the binary reciprocal algebra and a change of
+level. The lower bound uses the three quartics of \cite[Theorem 9.8]{pm}
+together with an additional factor. The length-three theorems A and B
+of \cite{mixed} assume odd characteristic, and its Theorem E concerns
+length two as the prime tends to infinity. Neither the exact binary
+optimum at depth two nor a descent to shorter vectors preserving the
+orders and efficiency is asserted here. No arithmetic height bound or
+reduction in the height of an exponential tower follows.
+
+Earlier work of Serious Integers identified the obstruction from the
+fixed reciprocal coefficient $W_2$. Here we compute the entire algebra
+of coefficients invisible to the degree tests. We adapt the diagonal
+estimate and varying-slope argument of our companion note
+\emph{Signed pole orders of Witt polynomials at a single prime},
+\S2, to several translation exponents and repeated weights.
+
+The proof first bounds a polynomial from two translates of its
+variables. At signed exponent $-3$ the first approximation to the
+reciprocal map yields translations on all higher slots except those in
+weights $4j+2$. Lowering the exceptional weights by one produces
+pairs of variables of the same weight but with different powers of the
+translation parameter. We treat both lists together.
+
+\section{Translations with repeated weights}
+We first prove the estimate that distinguishes two different translations
+at the same weight. Fix $\ell\ge1$. Use variables $z,t$ of weight one
+and a list of variables $X$ specified by pairs $(i,r)$ of weight and
+exponent. The basic list has
+\[
+ (i,3)\quad (3\le i\le\ell,\ i\text{ odd}),\qquad
+ (i,4)\quad (4\le i\le\ell,\ 4\mid i).
+\]
+The enlarged list adds $(4j+1,2)$ for $j\ge1$, $4j+2\le\ell$.
+Let $\sigma$ add $t^r z^{i-r}$ to the corresponding variable.
+\begin{lemma}\label{shear}
+If $F$ is nonzero homogeneous of weight $L$ and $F,F\circ\sigma$
+have total degrees in $t,z$ at most $B,C$, then
+\[
+ L\le\ell\bigl(\alpha B+C+\min(B,C)\bigr),\qquad
+ \alpha=2\ \text{for the basic list},\quad
+ \alpha=5/2\ \text{for the enlarged list}.
+\]
+\end{lemma}
+\begin{proof}
+First let $A$ be a nonempty set of positive integers with distinct odd
+parts, $h=\max A$, and $v(y)=(y^a)_{a\in A}$. If $G(z,Y)$ of weight $D$
+with $Y_a$ of weight $a$ is nonzero homogeneous and $G,G(z,Y+v(z))$
+have $z$-degrees bounded by $B,C$, we claim $D\le hB+|A|C$.
+
+Starting at $G_0=G$, take $G_j$ to be the leading $y$ coefficient of
+$G_{j-1}(z,Y+v(y))$ while its $y$-degree $d_j$ is positive. Each step
+lowers weight by $d_j$, and commuting translations preserves the second
+bound. Put $b_j=\deg_z G_j$. The component of total $(z,y)$-degree
+$E=d_j+b_j$ before extraction has least $z$ exponent $b_j$ and greatest
+at most $b_{j-1}$. Set $z=y+w$. The coefficient of $w^q$ has
+$y$-degree at most $C+(h-1)q$, by using the second translate with
+$Y$ shifted by $v(y)-v(y+w)$, whose entries have degree at most $h$
+and a factor $w$. Thus the component contains the factor
+$(z-y)^{\max(0,\lceil(E-C)/h\rceil)}$, coprime to $z^{b_j}$. Hence
+\[
+ d_j+b_j\le C+h(b_{j-1}-b_j).
+\]
+If there are $s$ steps, the $s$ polynomials
+$G_{j-1}(z,Y+\sum_{k=1}^s v(y_k))$ have lexicographic leading exponents
+$(d_j,\ldots,d_s,0,\ldots,0)$ in the letters $y_k$. Indeed the last
+coefficient $G_s$ is invariant. Distinct last nonzero positions give
+linearly independent vectors, hence distinct product leaders and
+algebraic independence over $\kk(z,Y)$. Only $|A|$ sums occur, so
+$s\le |A|$. Those sums on $|A|$ letters are algebraically independent.
+For the odd parts the Jacobian determinant has distinct monomials with
+nonzero coefficients. Over the algebraic closure a minimal relation
+would differentiate to smaller relations or be a square. Individual
+Frobenius powers preserve independence. Therefore $G_s$ is invariant
+under free translations, hence independent of $Y$. Sum the inequalities
+using $D=\sum d_j+b_s$ to prove the claim (also immediate if $s=0$).
+
+Now put $t=\lambda z$ with $\lambda$ indeterminate. Group slots of
+the list by odd part into chains of length $h_a$ with smallest weight
+$a$, writing each slot as $(a2^k,r)$. Count repeats. If the list is
+empty the result follows at once. Otherwise set
+\[
+ d_*=\max h_a,\quad A_j=\{a:h_a\ge j\},\quad
+ R_j=(\max A_j)B+|A_j|C\quad(1\le j\le d_*).
+\]
+Choose the greatest vector of total $X$-weights grouped by chain length,
+comparing length one first, then two, and so on. Its full component
+$z^b P(\lambda,X)$ survives unchanged under the translation since each
+shift lowers a group weight. Thus $b\le\min(B,C)$ and $\deg_\lambda P\le b$.
+
+For a fixed $j$ extract any monomial of the selected weights in groups
+of length $<j$. Maximality shows that no earlier group could have
+contributed a shift, so the coefficient retains both bounds. In each
+remaining chain choose one smallest slot $(a,r_0)$ and put
+$Y_a=X_{a,r_0}/\lambda^{r_0}$. Replace every other slot by
+$X_{a2^k,r}-\lambda^rY_a^{2^k}$, also for a repeated base. These
+coordinates are fixed and $Y_a$ shifts by $z^a$. Applying the claim
+to each coefficient in the fixed coordinates bounds its weight in
+$z,Y$ by $R_j$. Thus the free shift
+\[
+ X_{a2^k,r}\longmapsto X_{a2^k,r}+\lambda^r H_a^{2^k}
+ \quad(a\in A_j)
+\]
+has combined weight in $z,H$ at most $R_j$, since it translates
+$Y_a$ by $H_a$ of weight $a$. Giving $H_a$ the group of its chain
+makes the shift preserve group weights. Projecting to the selected
+component therefore bounds the $H$-weight of shifted $P$ by $R_j-b$,
+with the $X$ still free.
+
+Introduce independent $\mu_j,H_{j,a}$ and set
+\[
+ X_{a2^k,r}=\sum_{j=1}^{h_a}\mu_j^r H_{j,a}^{2^k}.
+\]
+This substitution is injective. For each chain let $q$ be its largest
+$k$. Raising the equations to $2^{q-k}$ gives a linear system in
+$H_{j,a}^{2^q}$ with matrix entries $\mu_j^{r2^{q-k}}$. Its row
+exponents are distinct. The only possible collision across levels needs
+exponent $2$ followed at twice the weight by $4$, impossible since
+twice an odd weight is absent. Repeats carry exponents $2,3$.
+Thus the determinant has distinct monomials.
+
+Choose a monomial in the $H_{j,a}$ with nonzero coefficient
+$Q_*(\lambda)$ over $\kk(\mu)$ in the image of $P$. Its row weights
+$w_j$ sum to $L-b$ and $\deg Q_*\le b$. In row $j$ split
+$\mu_j^r=\lambda^r+(\mu_j^r-\lambda^r)$. The free shift supplies at
+most $R_j-b$ of row weight with arbitrary offsets. Each remaining
+row factor in the offsets supplies at most $\ell$ and contains
+$\mu_j-\lambda$. Hence
+\[
+ (\mu_j-\lambda)^{\max(0,\lceil(w_j+b-R_j)/\ell\rceil)}\mid Q_*.
+\]
+Coprimality gives $L\le\sum_j R_j+(1-d_*+\ell)b$. Both lists have
+at most $\ell$ slots. For the basic list $\max A_j\le\ell/2^{j-1}$.
+The enlarged list permits $\max A_2\le\ell$ instead, but a repeated
+base skips its double, restoring the former bound for $j\ge3$.
+Summing gives the two asserted constants.
+\end{proof}
+
+\section{Exceptional reciprocal coefficients}
+Write $W=Z^{-1}+\sum_{i\ge1}W_i Z^{i-1}$ and $T=Z^4$. Give $W_i$
+weight $i$, and $t$ weight one. Define
+\[
+ W=A/Z+B+CZ+DZ^2,\qquad
+ I(W)=\frac{AC+TD^2}{A^2+TC^2}=\sum_{j\ge0}I_j T^j
+\]
+with $A,B,C,D$ series in $T$. Each $I_j$ is $W_{4j+2}$ plus a
+homogeneous correction of weight $4j+2$ in earlier slots, independent
+of $z=W_1$, since $A(0)=1$. In particular
+\[
+ I_0=W_2,\qquad I_1=W_6+W_2W_4+W_3^2+W_2^3 .
+\]
+At truncation $\ell$ use the triangular coordinates $z$, $X_i=W_i$
+on the basic list and $U_j=I_j$ for $4j+2\le\ell$. Here $U_j$ denotes
+a reciprocal coordinate, separate from the vector in \eqref{tests}.
+For signed odd $k$ let $\phi_k(W)=t/((1+t/W)^k-1)$, taken through
+index $\ell$.
+
+\begin{proposition}\label{ring}
+The polynomials in $t,W_1,\ldots,W_\ell$ independent of $t,z$ after
+every $\phi_k$ form exactly $\kk[U_j:4j+2\le\ell]$. More precisely,
+for nonzero homogeneous $f$ of weight $L$ let $M$ be its least
+$U$-weight in the new coordinates. If $B_0,C_0$ bound the total
+$t,z$ degrees on $\phi_1,\phi_{-3}$ respectively, then
+\[
+ L-M\le\ell\bigl(2B_0+C_0+\min(B_0,C_0)\bigr).
+\]
+\end{proposition}
+\begin{proof}
+Over the Laurent subfield in $T$ with all parameters adjoined,
+$I$ is invariant under translations and nonzero scalings. Put
+$E=A^2+TC^2$ and $F=B^2+TD^2$. Inversion amounts up to scaling
+to cubing, since $W^4$ is in the subfield. Cubing gives the tuple
+\[
+ (AF+CE,\ BF+DE,\ CF+AE/T,\ DF+BE/T).
+\]
+Both numerator and denominator acquire the factor $F^2+E^2/T=W^4$.
+This proves fractional linear invariance. For $g=1+t/W$ one has
+$g^k=(g^4)^s g^{\pm1}$, so $\phi_k$ is fractional linear over the
+same subfield. Series expansion is triangular in the slots, so this
+also proves invariance at every truncation.
+
+Write $\psi=\phi_{-3}=W+t^3/(W^2+tW+t^2)$. Since $\psi$ fixes $U$,
+the coefficient of any $U$ monomial of minimal $U$-weight $M$
+transforms by setting $U=0$ in the other outputs.
+It retains both caps since the coordinate changes above $z$ use
+neither $z$ nor $t$. Give $z,t,X_i$ auxiliary weights $0,1,r_i$,
+where $(i,r_i)$ belongs to the basic list. At $U=0$ every nonzero
+eliminated slot has auxiliary weight at least three. The lowest parts
+of $\psi$ fix $z$ and send
+\[
+ X_i\longmapsto X_i+t^{r_i}z^{i-r_i}.
+\]
+Indeed $\psi-W=t^3/W^2+t^4/W^3+\cdots$. In odd indices the first
+term contributes $t^3z^{i-3}$ at the lowest weight. In even indices
+it vanishes, and the next coefficient is
+$\binom{i-2}{2}t^4z^{i-4}$ for $i\ge4$, nonzero precisely at multiples
+of four. These substitutions are invertible. The lowest part of
+the chosen coefficient therefore survives, has weight $L-M$ and
+retains both caps. Apply Lemma~\ref{shear}. Zero caps force $L=M$,
+and decomposition by weight handles arbitrary polynomials since
+the maps preserve weight.
+\end{proof}
+
+\section{Recovering the coefficients by one carry}
+We may pass to a perfection and use dyadic exponents. A common
+Frobenius power clears them in polynomial inequalities, with all
+degrees and weights divided back afterwards. We will use the following
+elementary two-variable bound. If $M$ is the greatest weight for
+weights $1,2$ in $x,y$ and $m_0,m_1$ are the least weights before and
+after $(x,y)\mapsto(x+1,y+x+1)$, then
+\begin{equation}\label{two}
+ m_0+m_1\le 3M/2 .
+\end{equation}
+Remove factors $y+x$, each with orders $1,2$ and degree two. For the
+remainder restriction to $y=x$ has degree at most $M$ and orders at
+least $m_0/2,m_1$ at zero and one. Use $m_0\le M$ and add back the
+factors. The same bound holds for weights $1,1$ in $x,R$ under
+$(x+1,R+\sqrt{x+1})$, by clearing powers with even exponents on $R$
+and putting $y=R^2$.
+
+\paragraph{Digit arithmetic.}
+Write a vector as $\sum 2^j[a_j]$, so its ordinary slot $j$ is
+$a_j^{2^j}$. Indeed multiplication by two shifts the slots right
+and squares them in characteristic two. To see this over integral
+indeterminates first subtract $(0,x_0^2,x_1^2,\ldots)$ from twice
+the vector by Witt subtraction. Its ghost component $j$ is
+$2^{j+1}x_j$. By induction each slot is even since for $k<j$ one
+has $k+2^{j-k}\ge j+1$. Reduce modulo two and use that terms
+supported in distinct slots add coordinatewise, directly from the
+ghost equations. Products of two
+such summands are $2^{j+k}[a_j b_k]$. The ghost equations give addition
+in digit $j$ as the sum there plus a homogeneous expression of total
+degree one in earlier digits. In particular the first carry of
+$\sum [a_r]$ is $(\sum_{r<s}a_ra_s)^{1/2}$ by the second ghost equation.
+
+Give the digit in position $j$ level $j$. Thus for products, the
+level-$j$ part in position $j$ is ordinary series convolution. If
+direct summands there have level $j$ or at most $j-1$, the correction at
+$j-1$ comes only from direct terms there and the first carry of top
+summands at position $j-1$. Indeed earlier carries reaching $j-1$
+have level at most $j-2$, and mixing one with a top summand in a
+first carry gives at most $j-3/2$. There is no intervening level.
+Expand scalar coefficients in binary, including their second digits.
+Inverses of principal units use finite geometric series at each
+truncation. This bookkeeping also works for rational expressions
+by scaling variables of level $b$ by $\lambda^b$ and expanding at
+infinity.
+
+Put $V=1+\sum_{j=1}^\ell 2^j[W_j]$, $S=2[t]$, and give $t$ level
+one. In the triangular coordinates of Proposition~\ref{ring} lower
+each $U_j$ to level $4j+1$ and keep all other levels. Define
+\[
+ \Phi_k(V)=\frac{S}{(1+S/V)^k-1}
+\]
+by cancelling $S$ before truncating, leaving unit denominators.
+Take leading parts at the indicated modified levels of each coordinate.
+
+\begin{proposition}\label{carry}
+For a nonzero polynomial $f(t,z,X_i,U_j)$ homogeneous of modified
+level $L$, let $b_k$ bound its $t$-degree after the leading map of
+$\Phi_k(kV)$, $k=1,-1,-3,3$, keeping $t$ fixed. With
+$B=2(b_1+b_{-1})$, $C=2(b_3+b_{-3})$, one has
+\[
+ L\le\ell\bigl(5B/2+C+\min(B,C)\bigr).
+\]
+\end{proposition}
+\begin{proof}
+The four maps before taking leading parts are, in the stated order,
+\[
+ V,\qquad V-S,\qquad \Psi(V),\qquad \Psi(V+S/3),
+\]
+where
+\[
+ \Psi(V)=\frac{(3V-S)^3}{27V^2-9VS+S^2}.
+\]
+These identities follow by clearing the unit denominators. Both
+input translations $V+cS$ have $c\equiv-1\bmod 4$. They shift $z$
+by $t$, leave higher slots fixed at their original tops, and have a
+correction one level below only in slot two, equal to $t+\sqrt{tz}$
+from the second scalar digit and the first carry. In later positions
+any carry involves a term below its top.
+
+Whenever the original top fixes $I_j$, its modified leading part is
+$U_j$ plus the differential of $I_j$ at that top applied to the
+one-level corrections, evaluated at $U=0$. Indeed higher Taylor terms
+lose more than one level, as do corrections containing $U$ after the
+change. For the translations use
+\[
+ a_j=[T^j](A/E)|_{U=0},\qquad R=U_0,\qquad D_j=U_j+a_jR\quad(j\ge1),
+\]
+since $\partial I/\partial W_2=A/E$. Here $a_0=1$, and $a_j$ for
+$j\ge1$ depends only on $X_i$, has weight $4j$ and vanishes at the
+origin. When $\ell=1$ adjoin a dummy $R$. In these coordinates both
+translations induce
+\[
+ T_t\colon (z,R)\longmapsto(z+t,R+t+\sqrt{tz}),
+ \qquad X_i,D_j\ \text{fixed}.
+\]
+
+For $\Psi$ expansion over the binary integers gives
+\[
+ \Psi(V)=V-\tfrac23 S+\tfrac{2}{27} S^2/V
+             +\sum_{b\ge3} c_b S^b V^{1-b},\qquad c_b\in\mathbb Z_2 .
+\]
+The original top is $Z\psi(W)$ in series coordinates $ZW$, by
+reduction of the rational formula. Thus $U$ is again fixed at that
+top. The modified map $\Psi^*$ is triangular and invertible, acting
+on $z,X_i$ by the original top at $U=0$ and adding to $U_j$ a function
+of $t,z,X_i$ by the differential rule. Accordingly the leading maps
+compose, and $f,f\circ T_t,g=f\circ\Psi^*,g\circ T_t$ have the four
+respective $t$-degree bounds. In each pair take a part homogeneous
+of degree $w$ in $t,z,R$ over the other variables. Setting $t=1$ is
+injective there. The two minima in $z,R$ are at least $w$ minus the
+respective bounds. By \eqref{two}, $w$ is at most twice their sum.
+Thus $f,g$ have degrees in $t,z,R$ bounded by $B,C$.
+
+Give $z,t,R,X_i,D_j$ auxiliary weights $0,1,1,r_i,2$.
+The lowest parts of $\Psi^*$ fix $z$ and act by
+\begin{equation}\label{recovered}
+ R\mapsto R+t,\quad X_i\mapsto X_i+t^{r_i}z^{i-r_i},\quad
+ D_j\mapsto D_j+t^2 z^{4j-1}.
+\end{equation}
+For the last assertion evaluate the one-level corrections at $U=0$.
+The linear term gives $t$ in slot two and the quadratic gives
+$t^2[Z^{i-3}](ZW)^{-1}$ for $i\ge3$, since $-1/3$ and $1/27$ are
+odd. Up to auxiliary weight two the latter is $t^2 z^{i-3}$.
+Direct terms with $b\ge3$ and first carries between them have
+auxiliary weight at least three. A first carry with the identity
+summand in slot $k\ge b$ contains $(W_k t^b)^{1/2}$, also of weight
+at least three when nonzero. The linear and quadratic terms are
+already below the top. In the differential $(A\,\delta C+C\,\delta A)/E$
+the top output at $U=0$ has $A=1,C=0$ through auxiliary weight two.
+Hence these corrections pass directly to the corresponding $U_j$.
+The changes $a_jR$ for $j\ge1$ have higher auxiliary weight both
+before and after substitution. This proves \eqref{recovered}, using
+the basic shifts already computed. In particular slot six contributes
+$t^2z^3$ alongside $t^3z^2$ from slot five.
+
+By invertibility the lowest part of $f$ maps to that of $g$. Undo
+$R\mapsto R+t$ on the output, preserving the degree cap. Taking any
+nonzero coefficient of $R^b$ reduces both caps and $L$ by $b$.
+Lemma~\ref{shear} on the enlarged list gives the result on adding
+$b$ back.
+\end{proof}
+
+\section{From the chart bounds to the logarithm}
+For a cut at slot $r$, let $Q_r$ be the coefficient of the leading tuple
+above $r$. Set
+\[
+ R_r=\sum_{j>r}h_j,\quad d'=d-R_r,\quad n'=n-2R_r,\quad
+ q'=d'+J-i,\quad P_r=\sum_{j=1}^r h_j .
+\]
+Its weights lie in $[d'+i,q']$ and those of $Q_r(w-1)$ are at
+least $d'$. Indeed substituting $U=[u]$ at the third centre of
+\eqref{tests} and letting odd $e$ tend to infinity gives minimum
+weight at least $d$ before extraction. Subtraction of one is triangular
+with diagonal one in positive slots, so extraction commutes with it.
+At $r=0$ the two multiplicities at zero and one sum to at most the
+degree. At $r=1$ apply \eqref{two}, since subtraction of one in these
+slots is $(x+1,y+x+1)$. This gives
+\begin{equation}\label{cuts}
+ P_m\ge d-J+2i,\qquad d-\omega_2\le3J-5i,\qquad h_1\le4J-6i ,
+\end{equation}
+the last by the upper weight at $r=1$. No positivity of $d'$ is needed.
+
+Specialize $w=1$ in the two unshifted tests. For odd $k$ the ordinary
+slot $j>0$ of $U^k$ is $U_0^{(k-1)2^j}U_j$ plus earlier terms.
+Indeed the product is linear in each last slot with coefficient the
+other bottom slot to power $2^j$, by the ghost equations, and inversion
+follows by solving the same formula. Extraction subtracts $(k-1)R_r$
+from the order bound. Thus for $k=\pm1,\pm3$,
+\begin{equation}\label{signed}
+ \ord Q_r(U^k)\ge
+ \begin{cases}
+ (k-1)d' & k>0,\\
+ (|k|-1)d'-|k|n' & k<0.
+ \end{cases}
+\end{equation}
+
+\paragraph{The price of changing levels.}
+Fix $r\ge2$ and take $\ell=r-1$. Parametrize a generic vector by
+$[X]+2[s]/V$, using the principal unit $V$ above. The parameters are
+independent on $s\ne0$ by triangular inversion. Then
+\[
+ Q_r([X]+2[s]/V)=
+ \sum_{\tau,v} X^{\tau-v}s^v F_{\tau,v}(W),
+ \qquad 0\le v\le\tau,\quad d'+i\le\tau\le q' .
+\]
+The $F_{\tau,v}$ are polynomials with dyadic powers. Give $X,s$ levels
+$0,1$. Write $I_*$ for the greatest original level and $\Gamma$ for
+the greatest modified level. We have
+\begin{equation}\label{price}
+ \sum_{j=1}^r jh_j\le I_*\le\Gamma+q'.
+\end{equation}
+In fact the original top map on digits above $s$, normalized by $s$,
+is series inversion of $ZW$, a graded triangular automorphism. Thus
+$I_*$ is the greatest level in ordinary slots of levels $j2^j$.
+In a nonzero top block with fixed $\tau,v$, the coefficient before
+inversion has ordinary total degree at most $v$ in normalized digits,
+since each such digit uses one factor $s$. Both top inversion and
+the coordinate change to $z,X_i,U_j$ preserve the origin with
+polynomial inverses, hence preserve least ordinary degree. Some
+monomial therefore has total $U$ exponent at most $v$. It loses at
+most $v\le q'$ and cannot cancel against terms of different original
+level. This proves \eqref{price}.
+
+\paragraph{Subtraction of one.}
+Write $[X]-1=[X+1]+2B_*$, with bottom digit
+$\delta=\sqrt{X+1}$ of $B_*$. The translated parameters are
+\[
+ X'=X+1,\qquad s'=s+\delta,\qquad
+ V'=\frac{[1+\delta/s]V}{1+[1/s] B_* V}.
+\]
+The denominator divided by $[1+\delta/s]$ is $1+C_*$, with $C_*$
+of bottom digit zero and digit $j>0$ of level at most $j-1$, its
+part there being $(\delta/s)W_j$. Indeed the positive digits of
+$B_*$ have level zero, and adding one to the bottom introduces
+only lower carries (in digit one the carry has level $-1/2$).
+Teichm\"uller division scales each digit by a factor with top one.
+Expanding $(1+C_*)^{-1}$ now shows that $V'$ has top $W_j$ in
+digit $j$ and correction
+$(\delta/s)[Z^j](ZW+(ZW)^2)$. By the differential rule the modified
+leading transformation fixes $s,z,X_i$, translates $X$ by one and sends
+\[
+ U_j\longmapsto U_j+c_j(z,X_i)\delta/s .
+\]
+It is invertible, so it gives the actual greatest part after translation.
+
+Let $h$ be the least $v$ on the greatest modified part. Over the field
+of $z,X_i$ make a linear change among the $U_j$ so just one coordinate
+moves by $\delta/s$, adjoining a dummy if the vector is zero. Write
+this coordinate as $R/s$. For a fixed power $s^a$ and monomial in the
+stationary coordinates the resulting polynomial in $X,R$ has maximum
+degree at most $q'-a$, minimum at least $d'+i-a$ and translated minimum
+at least $d'-a$. Indeed $X,s,R$ have ordinary weight one, the other
+variables weight zero, and the translated greatest part belongs to the
+actual expansion of $Q_r(w-1)$. Applying \eqref{two} gives
+$a\ge d'-3J+5i$. The linear change did not mix $v$ and each original
+$v$ is $a$ plus a nonnegative $R$ exponent. Hence
+\begin{equation}\label{h}
+ h\ge d'-3J+5i .
+\end{equation}
+
+\paragraph{Applying the four maps.}
+Choose a weight $\tau$ attaining $h$ on the greatest modified part.
+In its block put $X=1,s=t$ and divide by $t^h$. This gives a nonzero
+$f$ of modified level $\Gamma-h$, since $\tau,v$ determine the
+omitted $X$ power. The caps in Proposition~\ref{carry} are
+\[
+\begin{array}{ll}
+ b_1=\tau-h, & b_{-1}=n'-\tau-h,\\
+ b_3=3\tau-2d'-h, & b_{-3}=3(n'-\tau)-2d'-h .
+\end{array}
+\]
+To see this, put $U=[u](1+2[t]/V)$. In $U^k$ the parameters become
+$u^k,u^k t,\Phi_k(V)$. In terms of the independent digits of $U$,
+$t$ is the first positive digit divided by $u$, and $V$ depends
+only on ratios of positive digits to that first digit. Thus a term
+of $t$-degree $b$ in the full weight-$\tau$ block gives order
+$k\tau-b$. Different $b$ have distinct degrees in the positive digits
+and at fixed $b$ different $\tau$ give different $u$ powers.
+Consequently \eqref{signed} bounds each block separately. Replacing
+$V$ by $kV$ is independent of $t$, and taking the greatest modified
+part cannot raise $t$-degree. Invertibility of the leading maps
+identifies the resulting parts with the images of $f$ after dividing
+by $t^h$, giving the caps.
+
+Now $B=2(n'-2h)\le14J$ and $C=2(3n'-4d'-2h)\le18J$ by \eqref{h}.
+Proposition~\ref{carry} gives $\Gamma-h\le67(r-1)J$.
+Using $h\le q'$, \eqref{price}, and $q'-P_r\le2J-3i$ from
+\eqref{cuts}, we obtain
+\[
+ \sum_{j=3}^r(j-2)h_j
+ \le h_1+2(q'-P_r)+67(r-1)J
+ \le (8+67(r-1))J.
+\]
+At $r=2$ the levels coincide. The third centre fixes $s,z$ at the
+top, so counting the two roots in each nonzero coefficient in $X$
+gives $(d'+i-v)+(d'-v)\le q'-v$, hence $h\ge d'-J+2i$.
+The homogeneous $f(t,z)$ has degree $\Gamma-h\le b_1+b_{-1}$,
+since in coordinates $z,z+t$ the two tests bound the separate
+degrees. Thus
+$h_2\le\Gamma-P_2\le n'-h-P_2\le3J$.
+Finally $S_v=\sum_{j=3}^{v+2}(j-2)h_j\le(75+67v)J$. For $N=m-2>0$,
+\[
+ \sum_{j=3}^m h_j=\frac{S_N}{N}
+   +\sum_{v=1}^{N-1}\frac{S_v}{v(v+1)}
+ \le(75+67H_N)J .
+\]
+Adding $h_2$ also handles the empty tail. This proves the logarithmic
+bounds in Theorem~\ref{main}, using $H_N\le1+\log N$ for $N\ge1$.
+
+\section{A degree-fourteen factor in depth two}
+Now use ordinary slots $x,y,z$. Set $a=y/x^2$, $b=z/x^4$,
+$c=b+a^2+a^4$, and expand
+$Q=\sum x^\tau f_\tau(a,b)$. For nonzero components let $D_+,D_-$
+be the degrees with weights $2,4$ in $a,b$ and in $a,c$ respectively.
+Set
+\[
+\begin{aligned}
+ N&=\max(\tau+D_-),\\
+ v_A&=\min\tau,& 2u_A&=\min(3\tau-D_-),\\
+ v_B&=n-\max\tau,& 2u_B&=\min(3(n-\tau)-D_+).
+\end{aligned}
+\]
+Use the $A$ formulas for $v_C,2u_C$ on
+$Q_C=Q(x+1,y+1+x,z+1+x^3+y+xy)$. Let $v,u$ be the respective
+averages over $A,B,C$.
+
+These are the local expressions for $Q_A=Q$, $Q_B=x^nQ((x,y,z)^{-1})$
+and Witt subtraction of one. Indeed the first three ghost equations
+give addition of one as $(x+1,y+x,z+x^3+x+xy)$, inverse to the stated
+substitution. Also
+\[
+ (1,a,b)^2=(1,0,a^2+a^4),\qquad (1,a,b)^4=1,
+\]
+\[
+ (x,y,z)^{-1}=(1/x,y/x^4,z/x^8+y^2/x^8+y^4/x^{12}).
+\]
+For example in digit notation $(1,a,b)=1+2[\sqrt a]+4[\sqrt[4]{b}]$,
+so squaring modulo eight gives the first identity and cubing
+interchanges $b,c$. Thus $Q_B$ is polynomial exactly when $n\ge N$,
+and then its $A$ data give the $B$ data.
+
+In a component the order on $U^k w$ for signed odd $k$ is
+$k\tau-D_+$ if $k\equiv1\bmod4$ and $k\tau-D_-$ otherwise.
+Indeed after removing the bottom Teichm\"uller factor, a fixed
+principal multiplier can be absorbed before powering since powering
+is invertible. Multiplication by a fixed principal unit preserves
+weighted degree in the principal variables by separate homogeneity
+of the product slots and the inverse operation. Normalizing $U$ divides
+its positive slots by $U_0^2,U_0^4$, giving the formula. Components
+have distinct weights in $w$. Therefore the family conditions are
+equivalent to
+\[
+ n\ge N,\qquad v_A,v_B\ge d+i,\qquad v_C\ge d,\qquad
+ u_A,u_B,u_C\ge d .
+\]
+Indeed the limiting exponents impose the minima and the first tests
+in each residue class then suffice. Positive exponent one is automatic
+by polynomiality. The orders and $N$ are additive under products with
+$n$ added, by the valuations and the least denominator power in inversion.
+
+\begin{proposition}\label{depth}
+For every nonzero $Q$ in these three slots and every $n\ge N$,
+\[
+ 14n\ge31v+2u .
+\]
+Equality holds for the absolutely irreducible polynomial
+\[
+ P=x^2(1+x)^2z+y^4+(1+x+x^2)y^3+x^2y^2+x^4(1+x+x^2)y
+\]
+at $n=14$.
+\end{proposition}
+Write $E_1=y+x^2,E_2=y+x,E_3=y+x^3$ and $H=E_1 E_2 E_3$.
+These are exactly the three factors and product of
+\cite[Theorem 9.8]{pm} after setting its second bottom variable to
+one and writing $y$ for its invariant $L$. For $P=Dz+R$ the
+constant term at $x=0,1$ is respectively $y^3(y+1),y(y+1)^3$,
+so $\gcd(D,R)=1$ geometrically, proving absolute irreducibility by
+linearity. At $n=N$ the data are
+\[
+\begin{array}{c|r|ccc|ccc}
+ &N&v_A&v_B&v_C&2u_A&2u_B&2u_C\\ \hline
+ E_1&4&2&2&1&4&4&3\\
+ E_2&4&1&2&2&3&4&4\\
+ E_3&4&2&1&2&4&3&4\\
+ P&14&6&6&6&10&10&10
+\end{array}
+\]
+The binomial rows follow by substitution. The normalized components of
+$P$ at $\tau=6,7,8$ are
+$b+a+a^2+a^3,\ a+a^3,\ b+a+a^3+a^4$.
+At $C$ only the middle changes, to $a^2+a^3$. In either case the
+degree pairs are $(6,8),(6,6),(8,6)$, and $P_B=P$ at $n=14$.
+
+Hence $H^2P$ works at $(n,d,i)=(38,16,0)$, while $x$ works at
+$(2,0,1)$. The products $x(H^2P)^k$ work at $(38k+2,16k,1)$.
+Truncation commutes with Witt operations, so every $m\ge2$ admits
+ratios tending to $16/6=8/3$.
+
+\subsection*{Two inequalities for plane polynomials}
+For $F(x,y)\ne0$ of degree at most $M$ with weights $1,4$ use
+\[
+ F_A=F,\qquad F_B=x^M F(1/x,y/x^4),\qquad F_C=F(1+x,1+x+y).
+\]
+Locally let $V,T,L$ be least weights for $(1,2),(1,1),(3,2)$
+respectively and $W$ the least weight for $(1,2)$ after replacing
+$y$ by $1+x+w$ in variables $x,w$. Write $\Sigma$ for summation
+over the three centres. We claim
+\begin{equation}\label{cone}
+ 2M\ge\Sigma(V+T),\qquad
+ 13M\ge10\Sigma V+\tfrac13\Sigma L+2\Sigma W .
+\end{equation}
+Off the three factors $E_j$, restrict to $y=x^2,x,x^3$. In each
+restriction the orders at zero, one and infinity in degree $M$ sum
+to at most $M$. The local $y$ coordinate has order at least two
+at two centres and one at the other, with the latter centre
+respectively $C,A,B$. Thus $3M\ge2\Sigma V+\Sigma T$.
+Since $V\ge T\ge V/2$, this gives the first inequality and
+$5M\ge4\Sigma V$. Both extend by additivity across each $E_j$,
+with $M=4,\Sigma V=5,\Sigma T=3$.
+
+For the second inequality take the monic quintic
+\[
+ G=y^5+(1+x+x^3+x^4)y^4+(x^6+x^8+x^{10})y
+        +x^8+x^9+x^{11}+x^{12}.
+\]
+At $M=20$ we have $G_B=G$. At $C$ the coefficient of $y^4$
+gains $x^2$, that of $y$ becomes $x^6+x^{10}$ and the constant becomes
+$x^8+x^{12}$.
+Each local expression has four branches $y=x^2(a+O(x))$ with
+$a^4+a+1=0$ and a fifth $y=1+x+O(x^2)$. Indeed set $y=x^2a$
+and divide by $x^8$ for the first four, and expand at $(0,1)$
+for the last. The derivative in the unknown is a unit in both
+calculations, determining successive coefficients uniquely.
+Thus locally $V=L=8$ and $W=2$.
+
+The polynomial $G$ is absolutely irreducible. Over $\mathbb F_2$
+any factorization can be taken monic in $y$. The four small branches
+are conjugate because $a^4+a+1$ has no root in $\mathbb F_2$ or
+among roots of $a^2+a+1$. A proper factorization must thus split
+off $y+f(x)$. The two monic factors have weighted degrees at least
+$4,16$, hence exactly these values by additivity. At every centre
+the linear factor must take the fifth branch by the same conjugacy.
+The other factor would have $\Sigma V\ge24$, contradicting
+$5\cdot16\ge4\Sigma V$. This proves irreducibility over $\mathbb F_2$.
+The simple rational point $(0,1)$ lies on exactly one geometric
+irreducible factor. Its monic normalization is fixed by Frobenius,
+so it is defined over $\mathbb F_2$, proving the assertion.
+
+If $G\nmid F$, the product of $F$ over the five roots is a nonzero
+polynomial in $x$, by symmetry and coprimality over $\kk(x)$.
+The branch orders give $5M\ge4\Sigma V+\Sigma W$, since the product
+at infinity is the reciprocal expression multiplied by $x^{5M}$.
+Twice this bound plus the three section bounds proves the second
+inequality in \eqref{cone} away from the four factors, using $3T\ge L$.
+Each $E_j$ has $\Sigma L=6,\Sigma W=0$, and $G$ has sums
+$(\Sigma V,\Sigma L,\Sigma W)=(24,24,6)$. All four give equality
+in that inequality, proving it by additivity. The quintic restriction
+alone fails on $G$ since $100<102$.
+
+\subsection*{Two restrictions in the last slot}
+\begin{proof}[Proof of Proposition~\ref{depth}]
+Put $K=\deg_z Q$, unchanged in the local expressions. At each centre
+$\nu$ we can expand the local polynomial into terms
+\[
+ x^j y^r z^s Z_0^t,\qquad Z_0=x^4z+y^4+x^4y^2,\qquad
+ j,r,s,t\ge0,\quad s+t\le K ,
+\]
+each satisfying
+\begin{equation}\label{local}
+ j+2r+4s+8t\ge v_\nu,\qquad
+ 3j+4r+4s+20t\ge 2u_\nu .
+\end{equation}
+To verify this take one normalized component $f$ and the highest
+$a$ part $a^q H_*(Y)$ of $f(a,a^4Y)$. Then
+$\deg H_*\le\min(K,\lfloor q/4\rfloor)$. For the orders $m_0,m_1$
+of $H_*$ at zero and one, $D_+\ge2q-4m_0$ and $D_-\ge2q-4m_1$.
+Indeed in the $c/a^4$ variable the highest part uses $H_*(Y+1)$
+since the $a^2$ term is lower. Factor both roots to express $H_*$
+as a sum of multiples by scalars of $Y^s(Y+1)^t$ with
+$s\ge m_0,t\ge m_1,s+t\le\deg H_*$. Subtract the corresponding
+$a^{q-4s-4t}b^sc^t$. Their two degrees $2q-4s,2q-4t$ obey the bounds,
+and $q$ decreases without raising $K$. Induction proves the expansion
+after multiplying back by $x^\tau$, since $c=Z_0/x^8$ and
+$D_+\le\tau$ gives $j\ge0$. The two bounds in \eqref{local} are then
+$\tau\ge v_\nu$ and $3\tau-D_-\ge2u_\nu$ applied termwise.
+
+First take $F=[z^K]Q$. Its local expressions in degree $M=n-8K$
+are precisely the leading coefficients of the local polynomials,
+by the inverse and translation formulas. In particular the polynomial
+at infinity gives the degree bound. Terms with $s+t=K$ contribute
+$x^{j+4t}y^r$, giving $V_\nu\ge v_\nu-4K$ and
+$T_\nu\ge u_\nu/2-K$ by \eqref{local}. Since $V\ge T$,
+\eqref{cone} gives $3M\ge\Sigma(V+2T)$ and hence
+\[
+ n\ge v+u+2K .
+\]
+
+Next assume $P\nmid Q$. Then $F=D^KQ(x,y,R/D)$ is nonzero by
+primitivity and division over the fraction field. In degree $M=n+6K$
+its local expressions arise by the same construction from the local
+$Q,P$. Indeed at infinity $P_B=P$, $x^6D(1/x)=D(x)$ and the inverse
+maps the root of $P$ to the corresponding root. At $C$ use
+$D(1+x)=D(x)$ and the affine change in $z$. Polynomiality at
+infinity again proves the degree bound.
+
+At each centre the local constant term of $P$ in $z$ has orders
+at least $6,6,2$ for $V,L,W$. The first two follow from the
+component list. For the third the constant and linear terms in $x$
+are $y^3(y+1)$ and $xy^3$ in both lists, cancelling to first order
+at $y=1+x+w$. Thus the substituted $z$ has orders at least $4,0,0$
+and $Z_0$ has $L$-order at least eight. Using \eqref{local} yields
+\[
+ V_\nu\ge v_\nu+2K,\qquad L_\nu\ge u_\nu+4K,\qquad W_\nu\ge2K .
+\]
+For the middle estimate use
+$3j+2r+8t\ge(3j+4r+4s+20t)/2-2(s+t)$ and the $6K$ from $D^K$.
+The second inequality of \eqref{cone} now gives
+$13(n+6K)\ge30(v+2K)+u+4K+12K$, or $13n\ge30v+u-2K$.
+Adding the first restriction proves the result away from $P$.
+On $P$ itself $14^2=31\cdot6+2\cdot5$. Remove its powers, reducing
+$n$ by fourteen each time, which is valid by additivity of $N$
+and the orders.
+\end{proof}
+Finally $v\ge d+2i/3$ and $u\ge d$ give $14J\ge5d+62i/3$.
+Together with the products above this completes Theorem~\ref{main}.
+
+\appendix
+\section{Reverse-slot pivots for a principal-unit quotient}
+
+Here is an independent observation about coefficient extraction. Use
+ordinary Witt slots, as in OpenAI's
+\href{https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/OAI/NumberTheory/ABC/Witt/Defs.lean\#L29-L52}{Witt polynomial definitions}
+(\texttt{0364b3e0}, lines 29--52). Triangularity of multiplication
+by a principal unit is standard and is used, for example, in
+\cite[\S40.1]{pm}. We record its specific consequence for pivots of
+a reduced row-echelon basis after quotient substitution.
+
+Let $m\ge1$, $u=(1,u_1,\ldots,u_m)$ and $v=(1,v_1,\ldots,v_m)$
+over $\mathbb F_2[u_1,\ldots,u_m,v_1,\ldots,v_m]$. Write
+$q=uv^{-1}$ for their Witt quotient. Compare exponents lexicographically
+from slot $m$ down to slot one, regarding the $v$ variables as
+coefficients. Let $b_0,\ldots,b_{r-1}$ be a reduced row-echelon basis
+of a finite-dimensional subspace of $\mathbb F_2[T_1,\ldots,T_m]$,
+with the finitely many occurring monomial columns in decreasing
+order and pivot exponents
+$\alpha^{(0)}>\cdots>\alpha^{(r-1)}$. For arbitrary
+$h_t\in\mathbb F_2[v_1,\ldots,v_m]$ put $P=\sum_t b_t(q)h_t(v)$,
+substituting the positive slots of $q$. Then
+\[
+ [u^{\alpha^{(s)}}]P=h_s(v)+\sum_{t<s} L_{s,t}(v)h_t(v),
+ \qquad L_{s,t}=[u^{\alpha^{(s)}}]b_t(q).
+\]
+Thus these coefficients recover the $h_s$ successively.
+
+\begin{proof}
+First form the product $p=xv$ over the integers, taking both
+vectors to have bottom slot one. Write
+$g_k(x)=1+\sum_{j=1}^k2^j x_j^{2^{k-j}}$.
+In $g_k(p)=g_k(x)g_k(v)$ the only term on the right involving $x_k$
+is $2^k x_k g_k(v)$. On the left only $2^k p_k$ can involve $x_k$,
+since lower product slots use only lower inputs. Comparing coefficients
+in the integral product polynomial and cancelling $2^k$ gives
+\[
+ p_k=x_k g_k(v)+C_k(x_1,\ldots,x_{k-1},v_1,\ldots,v_k).
+\]
+Reduce modulo two, where $g_k(v)=1$. Solving $qv=u$ successively now
+defines the quotient and yields
+$q_k=u_k+R_k(u_1,\ldots,u_{k-1},v_1,\ldots,v_k)$.
+This uses integral multiplication only, with division in the Witt
+ring over the characteristic-two polynomial algebra.
+
+In $q^\alpha=\prod_{k=1}^m q_k^{\alpha_k}$ the unique largest
+$u$-monomial is $u^\alpha$ with coefficient one. Any other choice
+lowers the exponent at the highest slot where a correction is taken
+and can introduce only lower slots. Consequently $b_t(q)$ keeps its
+monic leading term $u^{\alpha^{(t)}}$. Rows $t>s$ cannot reach the
+pivot of row $s$, and row $s$ contributes coefficient one. This proves
+the formula. Only the ordered monic leading terms were needed.
+\end{proof}
+
+\begin{thebibliography}{9}
+\bibitem{pm}
+Santiago Pineda Montoya,
+\emph{Witt auxiliary forms for the abc method. Directional orders,
+powers and ranks}, \href{https://hexagonmath.org/pdf/2612.02109v1}{Hexagon 2612.02109v1}.
+\bibitem{mixed}
+Santiago Pineda Montoya,
+\emph{Sharp power tests and mixed orders for Witt auxiliary forms},
+\href{https://hexagonmath.org/pdf/2612.03180v1}{Hexagon 2612.03180v1}.
+\end{thebibliography}
+\end{document}
