@@ -251,6 +251,7 @@ The packaged driver awaits its first independent end-to-end kernel run. Rows 27 
 
 - **Start with one proof.** [Why the four-term bound skips eight](notes/why-eight.md) is complete and short. [Reproduce three results](REPRODUCE.md) takes it to the command line.
 - **Contributions.** [Annotated index of 43 LaTeX notes](CONTRIBUTIONS.md) ([LaTeX source](CONTRIBUTIONS.tex)) across Goal A and Goal B
+- **Weekly Conceptual Briefs.** [What did we learn about integers and primes? (2 Jan 2027)](notes/briefs/2027-01-02-what-did-we-learn.md)
 - **The statements.** [All 41 Lean files](statements_only/statements_only/), unchanged.
 - **Where things stand.** [Status by statement](STATUS.md) · [Evidence ledger](STRENGTH_LEDGER.md) · [Claim index](CLAIMS.md) · [Numbered results](RESULTS.md), where no entry has a permanent number yet · [Corrections](attacks/wave-20/ACTIVE_ERRATA.md) · [Timestamps of the public commits](timestamps/README.md)
 - **Check something.** [Verification requests](VERIFY.md) · [Lean replay guide](LEAN.md) · [Reproduction bundle](attacks/wave-24/repro/)
