@@ -1,0 +1,13 @@
+mode bridge OAI.NumberTheory.BirchSwinnertonDyer.BSD.Canonical OAI.NumberTheory.BirchSwinnertonDyer.BSD.Discrim OAI.NumberTheory.BirchSwinnertonDyer.BSD.FPlace.Fiber OAI.NumberTheory.BirchSwinnertonDyer.BSD.FPlace.Relative OAI.NumberTheory.BirchSwinnertonDyer.BSD.PlaceLaws OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Places OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Score OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.BandsTransform OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Correlation OAI.NumberTheory.BirchSwinnertonDyer.Test P.GaloisPrimeEstimates.FrobeniusPrimeSums.CardIdealEqFinrank P.ArtinLFunctions.BrauerInduction.ArtinLSeriesCondition P.ArtinLFunctions.ExplicitFormula.IicExpEqExp P.ArtinLFunctions.ExplicitFormula.FinitePlaceLeLog P.ArtinLFunctions.ExplicitFormula.ExistsExpBoundAnalyticOrderNatAt P.ArtinLFunctions.ExplicitFormula.FinsuppIdentity P.ArtinLFunctions.ExplicitFormula.TermIdx P.ArtinLFunctions.ExplicitFormula.HasSumGtLog P.ArtinLFunctions.ArtinLSeriesFactorization.ExistsDifferentiableExp
+LOCK cedeba4be203a71e71acbb490da2d00739a40b579fd61dde5ccfca29ba9e2a97 bridge
+work replay-8i4pelh9
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+replaying Frozen with --fresh
+'Frozen.Statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.Consumer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.satisfier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.adapter' depends on axioms: [propext, Classical.choice, Quot.sound]
+Frozen cedeba4be203a71e71acbb490da2d00739a40b579fd61dde5ccfca29ba9e2a97
+GATE 1 COMPILED

@@ -1,0 +1,287 @@
+Frozen SHA-256 54ead881ee978433dea07c79b5874175da663366310c273b59483d61f4db7218
+Git commit: a2bbc6fd79ca59f967fa6599169d1e688ca75185 matching Git blobs: 244
+Root: ['Mathlib', 'OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.DirectSum', 'OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Modular', 'OAI.NumberTheory.Langlands.Tensor.Flats', 'OAI.NumberTheory.Langlands.Tensor.Limit', 'OAI.NumberTheory.Langlands.Tensor.Modular.Boolean', 'OAI.NumberTheory.Langlands.Tensor.Modular.Normal', 'OAI.NumberTheory.Langlands.Tensor.Full', 'OAI.NumberTheory.Langlands.Tensor.HeightProofFinal', 'OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Seed', 'OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.GeomImpl']
+OAI modules: interface 96 with consumer 215 with controls 244
+Boundary modules outside checkout: 126 ['Mathlib']
+STATIC ABSENT OAI.Geometry.Langlands.EF.Closure
+STATIC ABSENT OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.DimFinal
+.Dim.Close 0
+.Dim.BridgeFinal 0
+.EuclideanClosure 0
+.EF. 0
+Mathlib revision per source: d13f23b723b8a846827a245b89c10fc7d3f11612
+Mathlib.olean SHA-256: 14aeb8d4c69f45d6d9a29adf04bb5fa23de9a50e1ca7afe3e26316abc69146fe
+Cache dependency-pins.json SHA-256: f6ca49c69af6383eb843e84bda17d319e848b711fd6f3fd33e61eadd27314478
+Cache package and Git HEAD: Cli e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204
+Cache package and Git HEAD: LeanSearchClient ddf04cf3949fa556442341e87d47f9f6e6074707
+Cache package and Git HEAD: Qq 6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259
+Cache package and Git HEAD: aesop 355695d523e41d0554926416cba2a2b3544fbbc9
+Cache package and Git HEAD: batteries f2effa3d803fda822b1f97b806c47cf2adfbcbc2
+Cache package and Git HEAD: importGraph e928b72544873815af278d38681b31c0293588e3
+Cache package and Git HEAD: mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+Cache package and Git HEAD: plausible 118aa17ee84656b8bd727fef7c458ee8c833385c
+Cache package and Git HEAD: proofwidgets 106ff4fafc74ef4ac99d81dbf3ab399118f497a5
+Cli 5 Lean files 0 OAI. hits
+LeanSearchClient 8 Lean files 0 OAI. hits
+Qq 28 Lean files 0 OAI. hits
+aesop 250 Lean files 0 OAI. hits
+batteries 260 Lean files 0 OAI. hits
+importGraph 54 Lean files 0 OAI. hits
+mathlib 9112 Lean files 0 OAI. hits
+plausible 28 Lean files 0 OAI. hits
+proofwidgets 46 Lean files 0 OAI. hits
+lean 2520 Lean files 0 OAI. hits
+STATIC BOUNDARY PASS
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+ENV count 10988
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.HFormat
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TensorDefs
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Blocks
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Iso
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Kernel
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Cost
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Gate
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Operations
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.BlockOps
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.BlockKernel
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Words
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Diagonal
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.DirectSum
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.LiftDefs
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ordinary
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Geometry
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Compact
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.TFKind
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.CATBasic
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.Crossing
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.CrossingDefs
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Collision.Bags
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Collision.Count
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Collision.Jets
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Collision.Expand
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Collision.Model
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Collision.Finite
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Collision.Asymptotic
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.CrossingAPI
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.CrossingImpl.Route
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.CrossingImpl.Gadget
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.CrossingImpl.CrossingImpl
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Convex
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Class
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Modular
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Format
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Price
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Soft
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Tariff
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Law
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.TensorChange
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Format.Legs
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.TestBasic
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Power
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Test.Product
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Restricts
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Test.Relabel
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Semiring
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Rules
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Price.Topology
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Price.Comparison
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Flats
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.LegMap
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Wlog
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Scale
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.SoftBasic
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Tariff.Charge
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Calc
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.SoftContinuity
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Product
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Tariff.Vec
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Tariff.Euclidean
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Tariff.Op
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Matrix
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Acts
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Cost
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Blocks
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Simulates
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Format.IsBox.Box
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Box
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Push
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Contract
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Price.WeakLaw.Product
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Format.Local
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Pure
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Sparse
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Diag
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Format.Map
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Move
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.CalculusChange
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.TopologyCompact
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Limit
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Modular.Defs
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Modular
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Rect
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Gates
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Modular.Bits
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Modular.Round
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Modular.Fits
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Gates.Bounded
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Trans
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Modular.Rank
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Modular.Boolean
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Modular.Normal
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Full
+OAI_MODULE OAI.NumberTheory.Langlands.PlacesDefs
+OAI_MODULE OAI.NumberTheory.Langlands.PlaceAbsoluteValues
+OAI_MODULE OAI.NumberTheory.Langlands.Place
+OAI_MODULE OAI.FieldTheory.Langlands.FieldExtensionScalars
+OAI_MODULE OAI.NumberTheory.Langlands.PlacesCompletion
+OAI_MODULE OAI.NumberTheory.Langlands.LocalFieldBasic
+OAI_MODULE OAI.NumberTheory.Langlands.LocalFieldBase
+OAI_MODULE OAI.NumberTheory.Langlands.PlacesLocal
+OAI_MODULE OAI.NumberTheory.Langlands.Place.Weight
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Height
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.BasicAdelic
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.EuclideanHeight
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.ModularAPI.ModularAPI
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.SpectrumAPI
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.PoweringAPI
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.CurvatureExtensionAPI
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.SpectrumExtensionAPI
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.MinimalAPI
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.CurvatureAPI
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.PlacementAPI
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Defs
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Tile
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Wheel
+OAI_MODULE OAI.NumberTheory.Langlands.CAT0Defs
+OAI_MODULE OAI.NumberTheory.Langlands.CenterDefs
+OAI_MODULE OAI.NumberTheory.Langlands.CAT0Basic
+OAI_MODULE OAI.NumberTheory.Langlands.ConvexSet
+OAI_MODULE OAI.NumberTheory.Langlands.CAT0Flat
+OAI_MODULE OAI.NumberTheory.Langlands.CAT0ConvexMinimization
+OAI_MODULE OAI.NumberTheory.Langlands.CAT0FourPointComparison
+OAI_MODULE OAI.NumberTheory.Langlands.CAT0Projection
+OAI_MODULE OAI.NumberTheory.Langlands.CAT0Mean
+OAI_MODULE OAI.Geometry.Langlands.CAT0Products
+OAI_MODULE OAI.NumberTheory.Langlands.MeanProduct
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Bary
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Value
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Foot
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.TopologyContinuity
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Witness
+OAI_MODULE OAI.NumberTheory.Langlands.CAT0RadialCalculus
+OAI_MODULE OAI.NumberTheory.Langlands.ConeSum
+OAI_MODULE OAI.NumberTheory.Langlands.CAT0InnerProductSpaces
+OAI_MODULE OAI.NumberTheory.Langlands.MeanHilbert
+OAI_MODULE OAI.NumberTheory.Langlands.CAT0Jensen
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Jensen
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Local
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Price.FlatGap
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Price.Translation
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Stencil
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Fold
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Preorder
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.GaugeAPI
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.SpectrumBasic
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Boundary
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Lower
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Window
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Layout
+OAI_MODULE OAI.NumberTheory.Langlands.LocalFieldIntegers
+OAI_MODULE OAI.NumberTheory.Langlands.PlacesBasic
+OAI_MODULE OAI.NumberTheory.Langlands.HeightLocal
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Cost
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Menu
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Binary
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Block
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Scaffold
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Flash
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Cube
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Bump
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Retention
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Dyadic
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Signs
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Balance
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Good
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Cover
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.NoFlash
+OAI_MODULE OAI.NumberTheory.Langlands.IntegralAction
+OAI_MODULE OAI.NumberTheory.Langlands.FinPlace.OverPrime
+OAI_MODULE OAI.NumberTheory.Langlands.PlacesRestrict
+OAI_MODULE OAI.NumberTheory.Langlands.Place.Approximation
+OAI_MODULE OAI.NumberTheory.Langlands.FinPlace.StrongApprox
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Patch
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.Sums
+OAI_MODULE OAI.NumberTheory.Langlands.PlacesAction
+OAI_MODULE OAI.NumberTheory.Langlands.GaloisBasic
+OAI_MODULE OAI.NumberTheory.Langlands.Place.Map
+OAI_MODULE OAI.NumberTheory.Langlands.PlacesCenter
+OAI_MODULE OAI.NumberTheory.Langlands.AbsDegree
+OAI_MODULE OAI.Analysis.Langlands.NormedFieldIsometries
+OAI_MODULE OAI.NumberTheory.Langlands.LocalFieldReal
+OAI_MODULE OAI.ArithmeticGeometry.Langlands.Sen.Completion
+OAI_MODULE OAI.NumberTheory.Langlands.NormOnAlgebraicClosure
+OAI_MODULE OAI.NumberTheory.Langlands.LocalFieldArch
+OAI_MODULE OAI.NumberTheory.Langlands.ArchClosure
+OAI_MODULE OAI.NumberTheory.Langlands.LocalClosureEmbeddings
+OAI_MODULE OAI.NumberTheory.Langlands.PlaceFamily
+OAI_MODULE OAI.NumberTheory.Langlands.PlacesFiber
+OAI_MODULE OAI.NumberTheory.Langlands.PlacesTensor
+OAI_MODULE OAI.NumberTheory.Langlands.WeightSum
+OAI_MODULE OAI.NumberTheory.Langlands.Place.Finprod
+OAI_MODULE OAI.NumberTheory.Langlands.Uniformizer
+OAI_MODULE OAI.NumberTheory.Langlands.FinPlace.Valuation
+OAI_MODULE OAI.NumberTheory.Langlands.FinPlace.IdealMap
+OAI_MODULE OAI.NumberTheory.Langlands.ResRing
+OAI_MODULE OAI.NumberTheory.Langlands.FinPlace.Residue
+OAI_MODULE OAI.NumberTheory.Langlands.PrimeFact
+OAI_MODULE OAI.NumberTheory.Langlands.PadicLocalField
+OAI_MODULE OAI.NumberTheory.Langlands.RamificationIndices
+OAI_MODULE OAI.NumberTheory.Langlands.PadicIndices
+OAI_MODULE OAI.NumberTheory.Langlands.TruncatedValuationCardinality
+OAI_MODULE OAI.NumberTheory.Langlands.LocalFieldFundamentalIdentity
+OAI_MODULE OAI.NumberTheory.Langlands.LocalFieldModulus
+OAI_MODULE OAI.NumberTheory.Langlands.FinPlace.MathlibFinite
+OAI_MODULE OAI.NumberTheory.Langlands.NumberField.InfinitePlace.Arch
+OAI_MODULE OAI.NumberTheory.Langlands.Place.ProductFormula
+OAI_MODULE OAI.NumberTheory.Langlands.HeightInvariance
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Units
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.Profit
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProof.OfTile
+OAI_MODULE OAI.NumberTheory.Langlands.Tensor.HeightProofFinal
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Combo
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Semiring
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Switch
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Comparison.Comparison
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.DualityImpl.Catalyst
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Duality
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Complete
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Seed
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Precision
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.BV
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Approx
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Accessor
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.Ray
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.Bus
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.Midpoint
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.Convex
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.Hilbert
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.Saturation
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Plane.Plane
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.UL
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.ULCAT
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.Rigidity.Flux
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.Rigidity.Sector
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.RigidityCore
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.CrossingIneq.Rigidity
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TensorExtension
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Midpoint
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.ClassTF.Geometry
+OAI_MODULE OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.GeomImpl
+PRESENT OAI.NumberTheory.Langlands.Tensor.HeightProofFinal
+PRESENT OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.LiftDefs
+ABSENT OAI.Geometry.Langlands.EF.Closure
+ABSENT OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.DimFinal
+NO_DECL OAI.Geometry.Langlands.EF.rational
+NO_DECL OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.final_hasFlat
+STATIC AND LEAN OAI MODULE SETS IDENTICAL

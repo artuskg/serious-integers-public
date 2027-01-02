@@ -1,0 +1,134 @@
+Pinned local Lean 4.34.1, Mathlib d13f23b7, OAI 0364b3e0. Serial runs with nice -n 19, memcap --limit-mb 36000 and --local-safe bridge slot.
+Compiler and leanchecker invocations, output and exit codes follow. The audit query is reproduced verbatim at the end.
+OAI/NumberTheory/ABC/Zero/Statement.olean 62575f53dce3df80d8d86f0143d56b5f1d5c441f9172dde30aacdeb263da4aa8
+OAI/NumberTheory/ABC/Zero/Statement.olean.private 15cf0e6b451698031e6e7634006e3ab22c9af38af8a56f39e2c7fb20e16038c5
+OAI/NumberTheory/ABC/Zero/Statement.olean.server bd8e2c3847c515261719ba6b4061c29fdb48056502aa842341d5f6d565809746
+OAI-only LEAN_PATH is OAI and Mathlib. The Consumer build directory is prepended for replay and inspection. No GLN, Frozen or Proof import.
+Consumer.lean 64a49acb83c3a3c8a618b21390cbcb3157049cee1696b2589d4250913b30619b
+Consumer.olean f2f580b904fe4b7e0deaeade010ff5a3127067627b8321a8c8a7aa14f8923bf8
+Cross-check FINAL_CLOSURE.log f5218401d17a5e17ffd9fb287657a3d56bd103103d4217002293ede08cc536b9
+Identical BadBound rendering in both environments and Gate 1 TYPES.txt, 735 bytes SHA256 f05346b471d894d4d55cbd947a03e965840d9cc80f0997d39aed2c7a8a15b8be
+The exact same OAI.Zero.Statement object supplies the constant in the Frozen.Consumer body and the explicit parameter domain.
+compile Consumer.lean, 2026-12-31T15:55:33Z to 2026-12-31T15:55:34Z, memcap exit 0, peak 2880716800 bytes
+fresh Consumer, 2026-12-31T15:55:34Z to 2026-12-31T15:59:14Z, memcap exit 0, peak 3379183616 bytes
+check Audit01.lean, 2026-12-31T15:59:14Z to 2026-12-31T15:59:17Z, memcap exit 0, peak 3331637248 bytes
+
+=== Compile ===
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+lean -DautoImplicit=false -DwarningAsError=true -j5 -M32768 -o Consumer.olean Consumer.lean
+OAI.NumberTheory.ABC.Vanishing.target_of_aux_bad : OAI.NumberTheory.ABC.Count.AuxBound →
+  OAI.NumberTheory.ABC.Zero.BadBound → OAI.NumberTheory.ABC.Vanishing.TargetLemma
+@OAI.NumberTheory.ABC.Count.auxBound : OAI.NumberTheory.ABC.Count.AuxBound
+applyBound : OAI.NumberTheory.ABC.Zero.BadBound → OAI.NumberTheory.ABC.Vanishing.TargetLemma
+theorem ConsumerCheck.applyBound : OAI.NumberTheory.ABC.Zero.BadBound → OAI.NumberTheory.ABC.Vanishing.TargetLemma :=
+fun bad {s T₀} [NeZero s] {ε} {ι} [Fintype ι] =>
+  OAI.NumberTheory.ABC.Vanishing.target_of_aux_bad
+    (fun {p s T} [Fact (Nat.Prime p)] [NeZero s] {K} [Field K] [CharP K p] {ι} [Fintype ι] {ε D} =>
+      OAI.NumberTheory.ABC.Count.auxBound)
+    bad
+'ConsumerCheck.applyBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OAI.NumberTheory.ABC.Zero.BadBound : Prop :=
+∀ (s : ℕ) [inst : NeZero s] (A : ℕ),
+  ∀ᶠ (p : ℕ) in Filter.atTop,
+    ∀ [inst_1 : Fact (Nat.Prime p)] {K : Type} [inst_2 : Field K] [CharP K p] [PerfectRing K p]
+      (f : OAI.NumberTheory.ABC.Witt.WP Unit s K),
+      f ≠ 0 →
+        OAI.NumberTheory.ABC.Witt.Deg (OAI.NumberTheory.ABC.Witt.wt p) (↑A * ↑p ^ (s - 1)) f →
+          ∃ (S : Finset K),
+            S.card ≤ (8 * A) ^ 2 ^ s ∧
+              ∀ (z : Unit → OAI.NumberTheory.ABC.Witt.W p s K),
+                OAI.NumberTheory.ABC.Witt.Low (OAI.NumberTheory.ABC.Witt.wt p) (↑p ^ (s - 1))
+                    ((OAI.NumberTheory.ABC.Witt.shift z) f) →
+                  (z ()).slot 0 ∈ S
+exit 0
+
+=== Fresh kernel replay ===
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+leanchecker -v --fresh Consumer
+replaying Consumer with --fresh
+exit 0
+
+=== Audit ===
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+lean -DautoImplicit=false -DwarningAsError=true -j5 -M32768 Audit01.lean
+OAI modules 32
+OWNER ConsumerCheck.applyBound Consumer
+OWNER OAI.NumberTheory.ABC.Zero.BadBound OAI.NumberTheory.ABC.Zero.Statement
+OWNER OAI.NumberTheory.ABC.Count.auxBound OAI.NumberTheory.ABC.Count.Main
+OWNER OAI.NumberTheory.ABC.Vanishing.target_of_aux_bad OAI.NumberTheory.ABC.Vanishing.Target
+IDENTITY ConsumerCheck.applyBound explicit domain is exactly mkConst OAI.NumberTheory.ABC.Zero.BadBound
+IDENTITY ConsumerCheck.applyBound result is exactly mkConst OAI.NumberTheory.ABC.Vanishing.TargetLemma
+TERM OAI.NumberTheory.ABC.Vanishing.target_of_aux_bad OAI.NumberTheory.ABC.Count.auxBound bad, checked with eta reduction of inserted implicit binders
+CLOSURE ConsumerCheck.applyBound declarations 45396 sorryAx 0 native Zero.badBound 0 axioms #[propext, Classical.choice, Quot.sound]
+CONSUMER AUDIT OK
+'ConsumerCheck.applyBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+=== Audit source ===
+Audit01.lean 5ce4c066faa693a2743d45a5ae3c6b0b99a79b6445350144b08cf89ddacfadb3
+import Consumer
+import Lean
+open Lean
+namespace ConsumerAudit
+set_option Elab.async false
+
+private partial def visit (env : Environment) (n : Name) : StateT NameSet CoreM Unit := do
+  if (← get).contains n then return
+  modify fun names => names.insert n
+  let some c := env.checked.get.find? n | throwError "unresolved dependency {n}"
+  for dep in c.getUsedConstantsAsSet do visit env dep
+
+set_option maxHeartbeats 200000000 in
+run_cmd do
+  Lean.Elab.Command.liftCoreM do
+    let env := (← getEnv).setExporting false
+    let target := `OAI.NumberTheory.ABC.Zero.BadBound
+    let aux := `OAI.NumberTheory.ABC.Count.auxBound
+    let use := `OAI.NumberTheory.ABC.Vanishing.target_of_aux_bad
+    let goal := `OAI.NumberTheory.ABC.Vanishing.TargetLemma
+    let root := `ConsumerCheck.applyBound
+    let upstream := env.header.moduleNames.filter fun m => m.getRoot == `OAI
+    IO.println s!"OAI modules {upstream.size}"
+    for m in env.header.moduleNames do
+      if [`GaussianModel,`ForMathlib,`Frozen,`Proof].contains m.getRoot then
+        throwError "extraneous module {m}"
+    for (n,m) in [(root,`Consumer), (target,`OAI.NumberTheory.ABC.Zero.Statement),
+        (aux,`OAI.NumberTheory.ABC.Count.Main), (use,`OAI.NumberTheory.ABC.Vanishing.Target)] do
+      let some i := env.getModuleIdxFor? n | throwError "no owner for {n}"
+      unless env.header.moduleNames[i.toNat]! == m do throwError "wrong owner for {n}"
+      IO.println s!"OWNER {n} {m}"
+    let some (.thmInfo c) := env.checked.get.find? root | throwError "missing theorem"
+    let .forallE _ dom cod .default := c.type.consumeMData | throwError "expected a function"
+    unless dom.consumeMData == mkConst target && cod.consumeMData == mkConst goal do
+      throwError "argument or result type mismatch"
+    IO.println s!"IDENTITY ConsumerCheck.applyBound explicit domain is exactly mkConst {target}"
+    IO.println s!"IDENTITY ConsumerCheck.applyBound result is exactly mkConst {goal}"
+    let .lam _ bd body .default := c.value.consumeMData | throwError "expected lambda"
+    unless bd.consumeMData == mkConst target && body.hasLooseBVar 0 do throwError "unused bound"
+    let marker : FVarId := ⟨`badMarker⟩
+    let marked := body.instantiate1 (mkFVar marker)
+    let some call := marked.find? fun e => e.isAppOfArity use 2
+      | throwError "no use of target_of_aux_bad"
+    let args := call.getAppArgs
+    unless (args[0]!).consumeMData.eta == mkConst aux &&
+        (args[1]!).consumeMData.eta.isFVarOf marker do throwError "wrong arguments"
+    IO.println s!"TERM {use} {aux} bad, checked with eta reduction of inserted implicit binders"
+    let (_, names) ← (visit env root).run {}
+    let mut found : NameSet := {}
+    for n in names do
+      if let some (.axiomInfo _) := env.checked.get.find? n then found := found.insert n
+    let expected := #[`propext,`Classical.choice,`Quot.sound]
+    let axs ← collectAxioms root
+    unless axs.size == 3 && found.size == 3 &&
+        expected.all (fun n => found.contains n && axs.contains n) do
+      throwError "axioms {axs} {found.toArray}"
+    for n in [use,aux,target,goal] do
+      unless names.contains n do throwError "missing dependency {n}"
+    for n in [`sorryAx,`OAI.NumberTheory.ABC.Zero.badBound,`WittJet.jet_elimination,`frozenCore] do
+      if names.contains n then throwError "unexpected dependency {n}"
+    IO.println s!"CLOSURE {root} declarations {names.size} sorryAx 0 native Zero.badBound 0 axioms {axs}"
+    IO.println "CONSUMER AUDIT OK"
+
+#print axioms ConsumerCheck.applyBound
+
+end ConsumerAudit

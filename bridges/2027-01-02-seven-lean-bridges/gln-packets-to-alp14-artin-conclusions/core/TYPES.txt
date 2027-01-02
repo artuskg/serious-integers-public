@@ -1,0 +1,177 @@
+def Frozen.Statement : Prop :=
+∀ (L : GaussianFoundations.Lin) [inst : GaussianFoundations.World L] [inst_1 : GaussianFoundations.Sheaves L]
+  [inst_2 : GaussianFoundations.Places L] [GaussianFoundations.Integers.Large L]
+  (Θ : GaussianFoundations.Integers.Theta L)
+  (N : GaussianFoundations.Integers.Cover Θ (GaussianFoundations.Flow.prod GaussianFoundations.Motives.GalQ)),
+  Frozen.ArithmeticPackets N →
+    (ZeroFreeHalfPlane.AllRegularizedZetaZeroFreeRightOfHalf → ArtinLSeries.NumberFieldIsGaloisCondition_32) →
+      (ZeroFreeHalfPlane.AllRegularizedZetaZeroFreeRightOfHalf → ArtinLSeries.NumberFieldDifferentiableCondition_3) →
+        ArtinLSeries.RegularizedArtinGRH ∧ ArtinLSeries.NumberFieldDifferentiableCondition_3
+def Frozen.Consumer : Prop :=
+ArtinLSeries.RegularizedArtinGRH ∧ ArtinLSeries.NumberFieldDifferentiableCondition_3
+Frozen.adapter (h : Frozen.Statement) : Frozen.Consumer
+Frozen.satisfier : Frozen.NontrivialCase Frozen.good ∧ Frozen.Hyp Frozen.lineMap Frozen.cutoff Frozen.good
+Frozen.excluded : ¬Frozen.Hyp Frozen.lineMap Frozen.cutoff Frozen.bad
+Frozen.boundary :
+  Frozen.fixedDim Frozen.zeroRep = 0 ∧
+    Frozen.RightProduct (Frozen.localFactors Frozen.cutoff Frozen.good Frozen.zeroRep) 0
+def Frozen.ArithmeticPackets : {L : GaussianFoundations.Lin} →
+  [inst : GaussianFoundations.World L] →
+    [inst_1 : GaussianFoundations.Sheaves L] →
+      [GaussianFoundations.Places L] →
+        {Θ : GaussianFoundations.Integers.Theta L} →
+          GaussianFoundations.Integers.Cover Θ (GaussianFoundations.Flow.prod GaussianFoundations.Motives.GalQ) →
+            Prop :=
+fun {L} [GaussianFoundations.World L] [GaussianFoundations.Sheaves L] [GaussianFoundations.Places L] {Θ} N =>
+  ∃ L' x x_1 x_2 φ D,
+    φ.KeepsSlopes ∧
+      GaussianFoundations.Neutral.HasSwaps ∧
+        (∀ (p : Nat.Primes), D.div p = φ.div (Θ.primes.div p)) ∧
+          ∀ {Z : GaussianFoundations.Flow}
+            (q : GaussianFoundations.Motives.Onto (GaussianFoundations.Flow.prod GaussianFoundations.Motives.GalQ) Z),
+            Z.Lie →
+              ∃ M A θ p₀ Fr,
+                GaussianFoundations.Motives.GaloisCurveConstruction.Restricts N M q ∧
+                  GaussianFoundations.Integers.fieldOf A = M.field ∧
+                    (∀ (u z : ↑Z), (M.act.toFun u).toFun (A z) = A (z * u)) ∧
+                      θ.IsCode A ∧
+                        θ.Full ∧
+                          GaussianFoundations.Integers.FiniteHeight A ∧
+                            (∃ c,
+                                (∀ (z : ↑Z), c.A z = φ.toFun (A z)) ∧
+                                  (∀ (ι : Type) [inst_3 : Finite ι] (X : L.Sub ι),
+                                      GaussianFoundations.Neutral.Mem X → c.C.Mem (φ.toFun X)) ∧
+                                    GaussianFoundations.Statement.ClosedOrbits c D p₀ Fr) ∧
+                              Filter.Tendsto
+                                  (fun p =>
+                                    (GaussianFoundations.Integers.placesOver Θ.primes p)
+                                      {v | ¬∃ u ∈ M.act.periods v, IsConj (Fr ↑p) u})
+                                  Filter.cofinite (nhds 0) ∧
+                                Frozen.Hyp q p₀ Fr
+def Frozen.Hyp : {Z : GaussianFoundations.Flow} →
+  GaussianFoundations.Motives.Onto (GaussianFoundations.Flow.prod GaussianFoundations.Motives.GalQ) Z →
+    ℕ → (ℕ → ↑Z) → Prop :=
+fun {Z} q k Fr =>
+  (∀ (p : ℕ), Z.pos (Fr p) = Real.log ↑p) ∧
+    (∀ (d : ℕ) (π : ↥Z.ker →ₜ* Matrix (Fin d) (Fin d) ℂ),
+        Frozen.RightProduct (Frozen.localFactors k Fr π) (Frozen.fixedDim π)) ∧
+      ∀ (H : Type) [inst : Group H] (r : GaussianFoundations.Motives.GalQ →* H) (pr : ↑Z →* H),
+        ↑r.ker ∈ nhds 1 →
+          (∀ (u : ↑(GaussianFoundations.Flow.prod GaussianFoundations.Motives.GalQ)),
+              pr (q.hom u) = r ((GaussianFoundations.Flow.snd GaussianFoundations.Motives.GalQ) u)) →
+            ∀ᶠ (p : Nat.Primes) in Filter.cofinite,
+              ∃ σ, GaussianFoundations.Motives.IsFrobenius (↑p) σ ∧ IsConj (pr (Fr ↑p)) (r σ)
+def Frozen.RightProduct : {ι : Type} → (ℂ → ι → ℂ) → ℕ → Prop :=
+fun {ι} P r =>
+  ∃ F,
+    DifferentiableOn ℂ F {s | 0 < s.re} ∧
+      (∀ (s : ℂ), 0 < s.re → F s = 0 → s.re = 1 / 2) ∧ ∀ (s : ℂ), 1 < s.re → HasProd (P s) (F s / (s - 1) ^ r)
+def Frozen.localFactors : {Z : GaussianFoundations.Flow} →
+  {d : ℕ} → (k : ℕ) → (ℕ → ↑Z) → (↥Z.ker →ₜ* Matrix (Fin d) (Fin d) ℂ) → ℂ → { p // Nat.Prime p ∧ k ≤ p } → ℂ :=
+fun {Z} {d} k Fr π s p => (1 - ↑↑p ^ (-s) • π ⟨Z.phase (Fr ↑p), ⋯⟩).det⁻¹
+def Frozen.fixedDim : {Z : GaussianFoundations.Flow} → {d : ℕ} → (↥Z.ker →ₜ* Matrix (Fin d) (Fin d) ℂ) → ℕ :=
+fun {Z} {d} π => Module.finrank ℂ ↥(⨅ x, (Matrix.toLin' (π x - 1)).ker)
+Frozen.commonPacket {L : GaussianFoundations.Lin} [GaussianFoundations.World L] [GaussianFoundations.Sheaves L]
+  [GaussianFoundations.Places L] [GaussianFoundations.HasCopies L] {Θ : GaussianFoundations.Integers.Theta L}
+  (N : GaussianFoundations.Integers.Cover Θ (GaussianFoundations.Flow.prod GaussianFoundations.Motives.GalQ))
+  (h : GaussianFoundations.Statement.FieldOfIntegersStructure Θ) (mark : GaussianFoundations.Motives.TrueFrobenius N) :
+  Frozen.ArithmeticPackets N
+Frozen.markedPackets {L : GaussianFoundations.Lin} [GaussianFoundations.World L] [GaussianFoundations.Sheaves L]
+  [GaussianFoundations.Places L] [GaussianFoundations.Integers.Large L] {Θ : GaussianFoundations.Integers.Theta L}
+  (N : GaussianFoundations.Integers.Cover Θ (GaussianFoundations.Flow.prod GaussianFoundations.Motives.GalQ))
+  (mark : GaussianFoundations.Motives.TrueFrobenius N) : Frozen.ArithmeticPackets N
+def Frozen.lineMap : GaussianFoundations.Motives.Onto (GaussianFoundations.Flow.prod GaussianFoundations.Motives.GalQ)
+  GaussianFoundations.Flow.line :=
+GaussianFoundations.Motives.Onto.ofHom (GaussianFoundations.Flow.prod GaussianFoundations.Motives.GalQ).toLine
+Frozen.linePacket : ∃ k Fr, Frozen.Hyp Frozen.lineMap k Fr
+def Frozen.cutoff : ℕ :=
+Classical.choose Frozen.linePacket
+def Frozen.good : ℕ → ↑GaussianFoundations.Flow.line :=
+Classical.choose Frozen.good._proof_1
+def Frozen.bad : ℕ → ↑GaussianFoundations.Flow.line :=
+fun x => 1
+def Frozen.NontrivialCase : (ℕ → ↑GaussianFoundations.Flow.line) → Prop :=
+fun Fr => Fr 2 ≠ 1
+Frozen.nontrivialHeight {k : ℕ} {Fr : ℕ → ↑GaussianFoundations.Flow.line} (h : Frozen.Hyp Frozen.lineMap k Fr) :
+  Frozen.NontrivialCase Fr
+def Frozen.zeroRep : ↥GaussianFoundations.Flow.line.ker →ₜ* Matrix (Fin 0) (Fin 0) ℂ :=
+{ toMonoidHom := 1, continuous_toFun := Frozen.zeroRep._proof_2 }
+def ArtinLSeries.RegularizedArtinGRH : Prop :=
+∀ (K L : Type) [inst : Field K] [inst_1 : NumberField K] [inst_2 : Field L] [NumberField L] [inst_4 : Algebra K L]
+  [IsGalois K L] (V : Type) [inst_6 : AddCommGroup V] [inst_7 : Module ℂ V] [FiniteDimensional ℂ V]
+  (ρ : Representation ℂ Gal(L/K) V) (P : IsDedekindDomain.HeightOneSpectrum (NumberField.RingOfIntegers K) → ℂ → ℂ),
+  (∀ (v : IsDedekindDomain.HeightOneSpectrum (NumberField.RingOfIntegers K)), ArtinLSeries.IsEulerFactor ρ v (P v)) →
+    ∃ f,
+      Differentiable ℂ f ∧
+        (∀ (s : ℂ), 0 < s.re → f s = 0 → s.re = 1 / 2) ∧
+          ∀ (s : ℂ),
+            1 < s.re →
+              HasProd (fun v => (P v (↑(Ideal.absNorm v.asIdeal) ^ (-s)))⁻¹)
+                (f s / (s - 1) ^ Module.finrank ℂ ↥ρ.invariants)
+def ArtinLSeries.NumberFieldDifferentiableCondition_3 : Prop :=
+∀ (K : Type) [inst : Field K] [inst_1 : NumberField K],
+  ∃ Z,
+    Differentiable ℂ Z ∧
+      (∀ (s : ℂ), 1 < s.re → Z s = (s - 1) * NumberField.dedekindZeta K s) ∧
+        ∀ (s : ℂ), 0 < s.re → Z s = 0 → s.re = 1 / 2
+def ArtinLSeries.NumberFieldIsGaloisCondition_32 : Prop :=
+∀ (K L : Type) [inst : Field K] [inst_1 : NumberField K] [inst_2 : Field L] [NumberField L] [inst_4 : Algebra K L]
+  [IsGalois K L] (V : Type) [inst_6 : AddCommGroup V] [inst_7 : Module ℂ V] [FiniteDimensional ℂ V]
+  (ρ : Representation ℂ Gal(L/K) V) (P : IsDedekindDomain.HeightOneSpectrum (NumberField.RingOfIntegers K) → ℂ → ℂ),
+  (∀ (v : IsDedekindDomain.HeightOneSpectrum (NumberField.RingOfIntegers K)), ArtinLSeries.IsEulerFactor ρ v (P v)) →
+    ∃ f g,
+      Differentiable ℂ f ∧
+        Differentiable ℂ g ∧
+          (∃ s, g s ≠ 0) ∧
+            (∀ (s : ℂ), g s = 0 → s.re = 1 / 2) ∧
+              (∀ (s : ℂ), 0 < s.re → f s = 0 → s.re = 1 / 2) ∧
+                (∀ (s : ℂ),
+                    1 < s.re →
+                      HasProd (fun v => (P v (↑(Ideal.absNorm v.asIdeal) ^ (-s)))⁻¹)
+                        (f s / (g s * (s - 1) ^ Module.finrank ℂ ↥ρ.invariants))) ∧
+                  (Module.finrank ℂ V = 1 → ∀ (s : ℂ), g s = 1)
+def ArtinLSeries.IsEulerFactor : {K L : Type} →
+  [inst : Field K] →
+    [inst_1 : Field L] →
+      [inst_2 : Algebra K L] →
+        {V : Type} →
+          [inst_3 : AddCommGroup V] →
+            [inst_4 : Module ℂ V] →
+              Representation ℂ Gal(L/K) V →
+                IsDedekindDomain.HeightOneSpectrum (NumberField.RingOfIntegers K) → (ℂ → ℂ) → Prop :=
+fun {K L} [Field K] [Field L] [Algebra K L] {V} [AddCommGroup V] [Module ℂ V] ρ v P =>
+  ∃ Q,
+    Q.IsPrime ∧
+      Ideal.comap (algebraMap (NumberField.RingOfIntegers K) (NumberField.RingOfIntegers L)) Q = v.asIdeal ∧
+        ∃ σ,
+          ArtinLSeries.IsFrobeniusAt v σ Q ∧
+            ∃ A,
+              (∀ (x : ↥(ArtinLSeries.inertiaInvariants ρ Q)), ↑(A x) = (ρ σ) ↑x) ∧
+                ∀ (z : ℂ), P z = LinearMap.det (1 - z • A)
+def ArtinLSeries.IsFrobeniusAt : {K L : Type} →
+  [inst : Field K] →
+    [inst_1 : Field L] →
+      [inst_2 : Algebra K L] →
+        IsDedekindDomain.HeightOneSpectrum (NumberField.RingOfIntegers K) →
+          Gal(L/K) → Ideal (NumberField.RingOfIntegers L) → Prop :=
+fun {K L} [Field K] [Field L] [Algebra K L] v σ Q =>
+  ∀ (x : NumberField.RingOfIntegers L), σ • x - x ^ Nat.card (NumberField.RingOfIntegers K ⧸ v.asIdeal) ∈ Q
+def ArtinLSeries.inertiaInvariants : {K L : Type} →
+  [inst : Field K] →
+    [inst_1 : Field L] →
+      [inst_2 : Algebra K L] →
+        {V : Type} →
+          [inst_3 : AddCommGroup V] →
+            [inst_4 : Module ℂ V] →
+              Representation ℂ Gal(L/K) V → Ideal (NumberField.RingOfIntegers L) → Submodule ℂ V :=
+fun {K L} [Field K] [Field L] [Algebra K L] {V} [AddCommGroup V] [Module ℂ V] ρ Q =>
+  Representation.invariants (MonoidHom.comp ρ (Ideal.inertia Gal(L/K) Q).subtype)
+def ZeroFreeHalfPlane.AllRegularizedZetaZeroFreeRightOfHalf : Prop :=
+∀ (K : Type) [inst : Field K] [inst_1 : NumberField K],
+  ZeroFreeHalfPlane.HasZeroFreeRegularizedZetaContinuation K (1 / 2)
+def ZeroFreeHalfPlane.HasZeroFreeRegularizedZetaContinuation.{u_1} : (K : Type u_1) →
+  [inst : Field K] → [NumberField K] → ℝ → Prop :=
+fun K [Field K] [NumberField K] σ₀ =>
+  ∃ Z,
+    DifferentiableOn ℂ Z {s | σ₀ < s.re} ∧
+      (∀ (s : ℂ), 1 < s.re → Z s = (s - 1) * NumberField.dedekindZeta K s) ∧ ∀ (s : ℂ), σ₀ < s.re → Z s ≠ 0

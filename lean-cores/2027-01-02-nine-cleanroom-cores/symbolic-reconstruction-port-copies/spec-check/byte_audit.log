@@ -1,0 +1,125 @@
+== digests ==
+SHA256SUMS digest: 6d8ab1456df133edc3dc60cad88d9150d0022c37cd8bdb2a518062c098d6c545
+  OK  CLAIMS.md  f6690940193ca312ffd1eef19742fa4a2b9a379e8e396767b52bccf41215c145
+  OK  c1/CLAIM.md  115d7069dd6d328fff38c5eef1af7faa289365118db96973ab32553ae1f7e988
+  OK  c1/Frozen.lean  4f4bc47b59b02c15ff0aaa9871ad0b23f4ee83262bd0f85e84f62dff59ada9fa
+  OK  c1/TYPES.txt  8f295016e081540eb0dd4e363be2d38776fa8edbb48fb7bf2c129ef906e9e020
+  OK  c2/CLAIM.md  86ce14c4cafaf416f66db9416667ff8549e3150d72dc21199a1ba34c2bf98c22
+  OK  c2/Frozen.lean  a1a425d1e8b9835087bec9705827fd2bd1a6d2d62683a1ea04d9cbe0994ed8f0
+  OK  c2/TYPES.txt  8d1568741013f67935f7783ccc995d6f2c5522b54c5559031af80ec6ed0655ca
+  CLAIMS.md quotes c1/Frozen.lean: OK
+  CLAIMS.md quotes c2/Frozen.lean: OK
+  files present but not listed: []
+  files listed but not present: []
+== character inventory ==
+-- CLAIMS.md: 609 bytes, 8 newlines, CR=0, TAB=0, lines with trailing ws=0, ends with newline=True
+     no control / format / exotic-space characters
+-- c1/CLAIM.md: 2179 bytes, 18 newlines, CR=0, TAB=0, lines with trailing ws=0, ends with newline=True
+     U+03A3 x3   GREEK CAPITAL LETTER SIGMA
+     U+2264 x1   LESS-THAN OR EQUAL TO
+     no control / format / exotic-space characters
+-- c1/Frozen.lean: 5365 bytes, 151 newlines, CR=0, TAB=0, lines with trailing ws=0, ends with newline=True
+     U+00AC x2   NOT SIGN
+     U+00B7 x11  MIDDLE DOT
+     U+2115 x9   DOUBLE-STRUCK CAPITAL N
+     U+211D x1   DOUBLE-STRUCK CAPITAL R
+     U+2124 x6   DOUBLE-STRUCK CAPITAL Z
+     U+2192 x28  RIGHTWARDS ARROW
+     U+2200 x11  FOR ALL
+     U+2203 x3   THERE EXISTS
+     U+2211 x9   N-ARY SUMMATION
+     U+2227 x13  LOGICAL AND
+     U+2243 x1   ASYMPTOTICALLY EQUAL TO
+     U+2260 x1   NOT EQUAL TO
+     U+2264 x3   LESS-THAN OR EQUAL TO
+     U+27E8 x10  MATHEMATICAL LEFT ANGLE BRACKET
+     U+27E9 x10  MATHEMATICAL RIGHT ANGLE BRACKET
+     no control / format / exotic-space characters
+-- c1/TYPES.txt: 8477 bytes, 136 newlines, CR=0, TAB=0, lines with trailing ws=0, ends with newline=True
+     U+00AC x2   NOT SIGN
+     U+2115 x35  DOUBLE-STRUCK CAPITAL N
+     U+211D x1   DOUBLE-STRUCK CAPITAL R
+     U+2124 x4   DOUBLE-STRUCK CAPITAL Z
+     U+2191 x15  UPWARDS ARROW
+     U+2192 x117 RIGHTWARDS ARROW
+     U+2200 x15  FOR ALL
+     U+2203 x4   THERE EXISTS
+     U+2211 x9   N-ARY SUMMATION
+     U+2227 x16  LOGICAL AND
+     U+2264 x5   LESS-THAN OR EQUAL TO
+     U+27E8 x15  MATHEMATICAL LEFT ANGLE BRACKET
+     U+27E9 x15  MATHEMATICAL RIGHT ANGLE BRACKET
+     U+2983 x1   LEFT WHITE CURLY BRACKET
+     U+2984 x1   RIGHT WHITE CURLY BRACKET
+     no control / format / exotic-space characters
+-- c2/CLAIM.md: 3001 bytes, 23 newlines, CR=0, TAB=0, lines with trailing ws=0, ends with newline=True
+     U+03A3 x3   GREEK CAPITAL LETTER SIGMA
+     U+2090 x1   LATIN SUBSCRIPT SMALL LETTER A
+     no control / format / exotic-space characters
+-- c2/Frozen.lean: 12187 bytes, 327 newlines, CR=0, TAB=0, lines with trailing ws=0, ends with newline=True
+     U+00AC x4   NOT SIGN
+     U+00B7 x13  MIDDLE DOT
+     U+00D7 x3   MULTIPLICATION SIGN
+     U+03B1 x1   GREEK SMALL LETTER ALPHA
+     U+2115 x15  DOUBLE-STRUCK CAPITAL N
+     U+211D x2   DOUBLE-STRUCK CAPITAL R
+     U+2124 x6   DOUBLE-STRUCK CAPITAL Z
+     U+2192 x47  RIGHTWARDS ARROW
+     U+2200 x25  FOR ALL
+     U+2203 x7   THERE EXISTS
+     U+2211 x12  N-ARY SUMMATION
+     U+2227 x28  LOGICAL AND
+     U+2243 x2   ASYMPTOTICALLY EQUAL TO
+     U+2260 x4   NOT EQUAL TO
+     U+2264 x4   LESS-THAN OR EQUAL TO
+     U+27E8 x38  MATHEMATICAL LEFT ANGLE BRACKET
+     U+27E9 x38  MATHEMATICAL RIGHT ANGLE BRACKET
+     no control / format / exotic-space characters
+-- c2/TYPES.txt: 21494 bytes, 362 newlines, CR=0, TAB=0, lines with trailing ws=0, ends with newline=True
+     U+00AC x4   NOT SIGN
+     U+00D7 x8   MULTIPLICATION SIGN
+     U+2081 x2   SUBSCRIPT ONE
+     U+2082 x5   SUBSCRIPT TWO
+     U+2115 x68  DOUBLE-STRUCK CAPITAL N
+     U+211D x2   DOUBLE-STRUCK CAPITAL R
+     U+2124 x4   DOUBLE-STRUCK CAPITAL Z
+     U+2191 x34  UPWARDS ARROW
+     U+2192 x273 RIGHTWARDS ARROW
+     U+2200 x31  FOR ALL
+     U+2203 x9   THERE EXISTS
+     U+2211 x11  N-ARY SUMMATION
+     U+2227 x31  LOGICAL AND
+     U+224D x4   EQUIVALENT TO
+     U+2260 x1   NOT EQUAL TO
+     U+2264 x7   LESS-THAN OR EQUAL TO
+     U+25B8 x2   BLACK RIGHT-POINTING SMALL TRIANGLE
+     U+27E8 x55  MATHEMATICAL LEFT ANGLE BRACKET
+     U+27E9 x55  MATHEMATICAL RIGHT ANGLE BRACKET
+     U+2983 x4   LEFT WHITE CURLY BRACKET
+     U+2984 x4   RIGHT WHITE CURLY BRACKET
+     no control / format / exotic-space characters
+== Lean files ==
+-- c1 imports:
+      import Mathlib.Data.Multiset.ZeroCons
+      import Mathlib.Basic.Real.Basic
+      import Mathlib.Algebra.Order.BigOperators.Group.Finset
+      import Mathlib.Algebra.BigOperators.Ring.Finset
+      import Mathlib.Data.Fintype.Basic
+      import Mathlib.Logic.Relation
+   c1 identifier-like tokens with non-ASCII characters: ['ℕ', 'ℝ', 'ℤ']
+   c1 occurrences of 'sorry': 0, 'axiom': 0, 'unsafe': 0, 'opaque': 0, 'macro': 0, 'notation': 0, 'instance': 0, 'attribute': 0, 'set_option': 0, 'local ': 1, 'open ': 0
+-- c2 imports:
+      import Mathlib.Data.Multiset.ZeroCons
+      import Mathlib.Basic.Real.Basic
+      import Mathlib.Algebra.Order.BigOperators.Group.Finset
+      import Mathlib.Algebra.BigOperators.Ring.Finset
+      import Mathlib.Data.Fintype.Basic
+      import Mathlib.Logic.Relation
+   c2 identifier-like tokens with non-ASCII characters: ['α', 'ℕ', 'ℝ', 'ℤ']
+   c2 occurrences of 'sorry': 0, 'axiom': 0, 'unsafe': 0, 'opaque': 0, 'macro': 0, 'notation': 0, 'instance': 0, 'attribute': 0, 'set_option': 0, 'local ': 1, 'open ': 1
+-- c2 `namespace Fibre` block is byte-identical to c1 `namespace Frozen` block: True
+-- import headers identical: True
+-- c1 text after `end Frozen`: '\n'
+-- c2 after `end Fibre` starts with: '\n\nnamespace Frozen\nopen Fibre\n\nvariable '
+-- c2 text after final `end Frozen`: '\n'
+== overall: OK ==

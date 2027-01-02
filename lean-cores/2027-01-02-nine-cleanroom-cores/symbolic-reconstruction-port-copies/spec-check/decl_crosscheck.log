@@ -1,0 +1,40 @@
+== c1: 24 named declarations in source, 4 `example`s; 24 #check lines, 24 #print blocks in TYPES.txt ==
+   declared but no #check: []
+   declared but no #print: []
+   in TYPES.txt but not declared in source: []
+   kind mismatches (name, source, printed): []
+   occurrences of 'sorryAx' in TYPES.txt: 0
+   occurrences of 'sorry' in TYPES.txt: 0
+   occurrences of 'ofReduceBool' in TYPES.txt: 0
+   occurrences of 'native_decide' in TYPES.txt: 0
+   occurrences of 'Classical.choice' in TYPES.txt: 0
+   occurrences of 'propext' in TYPES.txt: 0
+   occurrences of 'Quot.sound' in TYPES.txt: 0
+   occurrences of 'axiom' in TYPES.txt: 0
+   -- uses of the Statement hypothesis `h` inside the printed term of Frozen.adapter:
+         (ExistsUnique.unique (h n r t B S (↑(f c)) (f c).property.left).right (Eq.refl (Frozen.pack B ↑c))
+         And.casesOn (h n r t B S (↑y) y.property.left) fun cov right =>
+      raw count of `h.left`: 0, `h.right`: 0, `h n r t B S`: 3
+== c2: 50 named declarations in source, 8 `example`s; 50 #check lines, 50 #print blocks in TYPES.txt ==
+   declared but no #check: []
+   declared but no #print: []
+   in TYPES.txt but not declared in source: []
+   kind mismatches (name, source, printed): []
+   occurrences of 'sorryAx' in TYPES.txt: 0
+   occurrences of 'sorry' in TYPES.txt: 0
+   occurrences of 'ofReduceBool' in TYPES.txt: 0
+   occurrences of 'native_decide' in TYPES.txt: 0
+   occurrences of 'Classical.choice' in TYPES.txt: 0
+   occurrences of 'propext' in TYPES.txt: 0
+   occurrences of 'Quot.sound' in TYPES.txt: 0
+   occurrences of 'axiom' in TYPES.txt: 0
+   -- uses of the Statement hypothesis `h` inside the printed term of Fibre.adapter:
+         (ExistsUnique.unique (h n r t B S (↑(f c)) (f c).property.left).right (Eq.refl (Fibre.pack B ↑c))
+         And.casesOn (h n r t B S (↑y) y.property.left) fun cov right =>
+      raw count of `h.left`: 0, `h.right`: 0, `h n r t B S`: 3
+   -- uses of the Statement hypothesis `h` inside the printed term of Frozen.adapter:
+         Exists.casesOn (Fibre.adapter h.left n r t B S fun y => ok y ∧ Frozen.Local T y) fun f h_1 =>
+         have unique := (h.right n r t B S L T (↑y) y.property.left).right aux;
+         Exists.casesOn ((h.right n r t B S L T (↑u) u.property.left).right u.property.right.right) fun w h =>
+      raw count of `h.left`: 1, `h.right`: 2, `h n r t B S`: 1
+== overall: OK ==

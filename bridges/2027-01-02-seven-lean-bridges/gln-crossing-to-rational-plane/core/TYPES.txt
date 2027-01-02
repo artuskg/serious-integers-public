@@ -1,0 +1,419 @@
+Frozen.Statement : Prop
+def Frozen.Statement : Prop :=
+GaussianFoundations.Seed.Claim → OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.HasFlat (EuclideanSpace ℝ (Fin 2)) ℚ
+Frozen.Consumer : Prop
+def Frozen.Consumer : Prop :=
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.HasFlat (EuclideanSpace ℝ (Fin 2)) ℚ
+Frozen.adapter : Frozen.Statement → Frozen.Consumer
+theorem Frozen.adapter : Frozen.Statement → Frozen.Consumer :=
+fun (h : Frozen.Statement) => h GaussianFoundations.Seed.claim
+Frozen.Demand : Type
+@[reducible] def Frozen.Demand : Type :=
+(k : ℕ) → (Fin 4 → Fin (2 ^ k)) → ℤ
+Frozen.good : Frozen.Demand
+def Frozen.good : Frozen.Demand :=
+fun (k : ℕ) => GaussianFoundations.Seed.crossing (2 ^ k)
+Frozen.bad : Frozen.Demand
+def Frozen.bad : Frozen.Demand :=
+fun (x : ℕ) (x_1 : Fin 4 → Fin (2 ^ x)) => if x_1 0 = x_1 1 ∧ x_1 2 = x_1 3 then 1 else 0
+Frozen.NontrivialCase (D : Frozen.Demand) : Prop
+def Frozen.NontrivialCase : Frozen.Demand → Prop :=
+fun (D : Frozen.Demand) => (D 1 fun (x : Fin 4) => 0) = 1 ∧ (D 1 fun (x : Fin 4) => 1) = 1 ∧ D 1 ![0, 0, 1, 0] = 0
+Frozen.Fits (D : Frozen.Demand) (δ C : ℝ) (k : ℕ) : Prop
+def Frozen.Fits : Frozen.Demand → ℝ → ℝ → ℕ → Prop :=
+fun (D : Frozen.Demand) (δ C : ℝ) (k : ℕ) =>
+  ∃ (S : Finset ((Fin 4 → Fin (2 ^ k)) → ℤ)),
+    ↑S.card ≤ 2 ^ (δ * ↑k) ∧
+      (∀ F ∈ S, GaussianFoundations.Seed.IsThin δ k F) ∧
+        GaussianFoundations.Seed.ofInt ℚ (D k) ∈ GaussianFoundations.Seed.nearSpan ℚ (2 ^ (-(C * ↑k))) S
+Frozen.Hyp (D : Frozen.Demand) : Prop
+def Frozen.Hyp : Frozen.Demand → Prop :=
+fun (D : Frozen.Demand) => ¬∀ (δ : ℝ), 0 < δ → ∀ (C : ℝ), ∀ᶠ (k : ℕ) in Filter.atTop, Frozen.Fits D δ C k
+Frozen.satisfier : Frozen.NontrivialCase Frozen.good ∧ Frozen.Hyp Frozen.good
+theorem Frozen.satisfier : Frozen.NontrivialCase Frozen.good ∧ Frozen.Hyp Frozen.good :=
+⟨⟨rfl, ⟨rfl, rfl⟩⟩, GaussianFoundations.Seed.claim⟩
+Frozen.fits_singleton (D : Frozen.Demand) (δ C : ℝ) (k : ℕ) (hδ : 0 ≤ δ)
+  (h : GaussianFoundations.Seed.IsThin δ k (D k)) : Frozen.Fits D δ C k
+theorem Frozen.fits_singleton : ∀ (D : Frozen.Demand) (δ C : ℝ) (k : ℕ),
+  0 ≤ δ → GaussianFoundations.Seed.IsThin δ k (D k) → Frozen.Fits D δ C k :=
+fun (D : Frozen.Demand) (δ C : ℝ) (k : ℕ) (hδ : 0 ≤ δ) (h : GaussianFoundations.Seed.IsThin δ k (D k)) =>
+  Exists.intro {D k}
+    ⟨Eq.mpr (id (congrArg (fun (_a : ℕ) => ↑_a ≤ 2 ^ (δ * ↑k)) (Finset.card_singleton (D k))))
+        (Eq.mpr (id (congrArg (fun (_a : ℝ) => _a ≤ 2 ^ (δ * ↑k)) Nat.cast_one))
+          (Real.one_le_rpow one_le_two (mul_nonneg hδ (Nat.cast_nonneg' k)))),
+      ⟨fun (F : (Fin 4 → Fin (2 ^ k)) → ℤ) (hF : F ∈ {D k}) =>
+        Eq.mpr
+          (id
+            (congrArg (fun (_a : (Fin 4 → Fin (2 ^ k)) → ℤ) => GaussianFoundations.Seed.IsThin δ k _a)
+              (Finset.mem_singleton.mp hF)))
+          h,
+        GaussianFoundations.Seed.mem_nearSpan
+          (le_of_lt
+            (Real.rpow_pos_of_pos
+              (Mathlib.Meta.Positivity.pos_of_isNat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 2))
+                (Eq.refl (Nat.ble 1 2)))
+              (-(C * ↑k))))
+          (Finset.mem_singleton_self (D k))⟩⟩
+Frozen.adjacentSquare (k : ℕ) : GaussianFoundations.Seed.IsSquare (2 ^ k) 1 (2 ^ k) 1 1 1 (Frozen.bad k)
+theorem Frozen.adjacentSquare : ∀ (k : ℕ), GaussianFoundations.Seed.IsSquare (2 ^ k) 1 (2 ^ k) 1 1 1 (Frozen.bad k) :=
+fun (k : ℕ) =>
+  Exists.intro (fun (a : Fin (2 ^ k)) (x : Fin 1) (i : Fin (2 ^ k)) (x_1 : Fin 1) => decide (a = i))
+    (Exists.intro (fun (b i : Fin (2 ^ k)) (x x_1 : Fin 1) => decide (b = i))
+      (Exists.intro (fun (c : Fin (2 ^ k)) (x : Fin 1) (j : Fin (2 ^ k)) (x_1 : Fin 1) => decide (c = j))
+        (Exists.intro (fun (d j : Fin (2 ^ k)) (x x_1 : Fin 1) => decide (d = j)) fun (x : Fin 4 → Fin (2 ^ k)) =>
+          Eq.mpr
+            (id
+              (congrArg (Eq (if x 0 = x 1 ∧ x 2 = x 3 then 1 else 0))
+                (Finset.sum_congr (Eq.refl Finset.univ) fun (x_1 : Fin (2 ^ k)) (a : x_1 ∈ Finset.univ) =>
+                  Eq.trans
+                    (Finset.sum_congr (Eq.refl Finset.univ) fun (x_2 : Fin 1) (a : x_2 ∈ Finset.univ) =>
+                      Finset.sum_congr (Eq.refl Finset.univ) fun (x_3 : Fin (2 ^ k)) (a : x_3 ∈ Finset.univ) =>
+                        Eq.trans
+                          (Finset.sum_congr (Eq.refl Finset.univ) fun (x_4 : Fin 1) (a : x_4 ∈ Finset.univ) =>
+                            Eq.trans
+                              (Finset.sum_congr (Eq.refl Finset.univ) fun (x_5 : Fin 1) (a : x_5 ∈ Finset.univ) =>
+                                Eq.trans
+                                  (Finset.sum_congr (Eq.refl Finset.univ) fun (x_6 : Fin 1) (a : x_6 ∈ Finset.univ) =>
+                                    ite_congr
+                                      (congr (congrArg And decide_eq_true_eq)
+                                        (congr (congrArg And decide_eq_true_eq)
+                                          (congr (congrArg And decide_eq_true_eq) decide_eq_true_eq)))
+                                      (fun (a : x 0 = x_1 ∧ x 1 = x_1 ∧ x 2 = x_3 ∧ x 3 = x_3) => Eq.refl 1)
+                                      fun (a : ¬(x 0 = x_1 ∧ x 1 = x_1 ∧ x 2 = x_3 ∧ x 3 = x_3)) => Eq.refl 0)
+                                  (Fin.sum_univ_one fun (i : Fin 1) =>
+                                    if x 0 = x_1 ∧ x 1 = x_1 ∧ x 2 = x_3 ∧ x 3 = x_3 then 1 else 0))
+                              (Fin.sum_univ_one fun (i : Fin 1) =>
+                                if x 0 = x_1 ∧ x 1 = x_1 ∧ x 2 = x_3 ∧ x 3 = x_3 then 1 else 0))
+                          (Fin.sum_univ_one fun (i : Fin 1) =>
+                            if x 0 = x_1 ∧ x 1 = x_1 ∧ x 2 = x_3 ∧ x 3 = x_3 then 1 else 0))
+                    (Fin.sum_univ_one fun (i : Fin 1) =>
+                      ∑ x_2 : Fin (2 ^ k), if x 0 = x_1 ∧ x 1 = x_1 ∧ x 2 = x_2 ∧ x 3 = x_2 then 1 else 0))))
+            (Eq.mpr
+              (id
+                (congrArg (fun (_a : ℤ) => (if x 0 = x 1 ∧ x 2 = x 3 then 1 else 0) = _a)
+                  (Fintype.sum_eq_single (x 0) fun (i : Fin (2 ^ k)) (hi : i ≠ x 0) =>
+                    of_eq_true
+                      (Eq.trans
+                        (congrFun'
+                          (congrArg Eq
+                            (Eq.trans
+                              (Finset.sum_congr (Eq.refl Finset.univ) fun (x_1 : Fin (2 ^ k)) (a : x_1 ∈ Finset.univ) =>
+                                ite_eq_right_of_eq_false 1 0
+                                  (Eq.trans
+                                    (congrFun' (congrArg And (eq_false (Ne.symm hi))) (x 1 = i ∧ x 2 = x_1 ∧ x 3 = x_1))
+                                    (false_and (x 1 = i ∧ x 2 = x_1 ∧ x 3 = x_1))))
+                              Finset.sum_const_zero))
+                          0)
+                        (eq_self 0)))))
+              (Eq.mpr
+                (id
+                  (congrArg (fun (_a : ℤ) => (if x 0 = x 1 ∧ x 2 = x 3 then 1 else 0) = _a)
+                    (Fintype.sum_eq_single (x 2) fun (j : Fin (2 ^ k)) (hj : j ≠ x 2) =>
+                      of_eq_true
+                        (Eq.trans
+                          (congrFun'
+                            (congrArg Eq
+                              (ite_eq_right_of_eq_false 1 0
+                                (Eq.trans
+                                  (congr (congrArg And (eq_self (x 0)))
+                                    (Eq.trans
+                                      (congrArg (And (x 1 = x 0))
+                                        (Eq.trans (congrFun' (congrArg And (eq_false (Ne.symm hj))) (x 3 = j))
+                                          (false_and (x 3 = j))))
+                                      (and_false (x 1 = x 0))))
+                                  (and_false True))))
+                            0)
+                          (eq_self 0)))))
+                (of_eq_true
+                  (Eq.trans
+                    (congrArg (Eq (if x 0 = x 1 ∧ x 2 = x 3 then 1 else 0))
+                      (ite_congr
+                        (Eq.trans
+                          (congr (congrArg And (eq_self (x 0)))
+                            (congr (congrArg And Frozen.adjacentSquare._simp_1_2)
+                              (Eq.trans (congr (congrArg And (eq_self (x 2))) Frozen.adjacentSquare._simp_1_2)
+                                (true_and (x 2 = x 3)))))
+                          (true_and (x 0 = x 1 ∧ x 2 = x 3)))
+                        (fun (a : x 0 = x 1 ∧ x 2 = x 3) => Eq.refl 1) fun (a : ¬(x 0 = x 1 ∧ x 2 = x 3)) => Eq.refl 0))
+                    (eq_self (if x 0 = x 1 ∧ x 2 = x 3 then 1 else 0)))))))))
+Frozen.excluded : ¬Frozen.Hyp Frozen.bad
+theorem Frozen.excluded : ¬Frozen.Hyp Frozen.bad :=
+fun (h : Frozen.Hyp Frozen.bad) =>
+  h fun (δ : ℝ) (hδ : 0 < δ) (C : ℝ) =>
+    Filter.Eventually.of_forall fun (k : ℕ) =>
+      Frozen.fits_singleton Frozen.bad δ C k (LT.lt.le hδ)
+        (have small := Real.one_le_rpow one_le_two (mul_nonneg (le_of_lt hδ) (Nat.cast_nonneg' k));
+        have large :=
+          Eq.mpr (id (congrArg (fun (_a : ℝ) => _a ≤ 2 ^ ((1 + δ) * ↑k)) (Nat.cast_pow 2 k)))
+            (Eq.mpr (id (congrArg (fun (_a : ℝ) => _a ^ k ≤ 2 ^ ((1 + δ) * ↑k)) Nat.cast_ofNat))
+              (Eq.mpr (id (congrArg (fun (_a : ℝ) => _a ≤ 2 ^ ((1 + δ) * ↑k)) (Eq.symm (Real.rpow_natCast 2 k))))
+                (Real.rpow_le_rpow_of_exponent_le one_le_two
+                  (Eq.mpr (id (congrArg (fun (_a : ℝ) => ↑k ≤ _a) (add_mul 1 δ ↑k)))
+                    (Eq.mpr (id (congrArg (fun (_a : ℝ) => ↑k ≤ _a + δ * ↑k) (one_mul ↑k)))
+                      (le_add_of_nonneg_right (mul_nonneg (le_of_lt hδ) (Nat.cast_nonneg' k))))))));
+        Exists.intro 1
+          (Exists.intro (2 ^ k)
+            (Exists.intro 1
+              (Exists.intro (2 ^ k)
+                (Exists.intro 1
+                  (Exists.intro 1
+                    (Exists.intro 1
+                      ⟨zero_le_one,
+                        ⟨le_rfl,
+                          ⟨Frozen.adjacentSquare k,
+                            ⟨large,
+                              ⟨large,
+                                Eq.mpr
+                                  (id
+                                    (congr
+                                      (congrArg And
+                                        (congr (congrArg LE.le Nat.cast_one)
+                                          (congrArg (HPow.hPow 2)
+                                            (congrFun'
+                                              (congrArg HMul.hMul
+                                                (Eq.trans (congrFun' (congrArg HAdd.hAdd (sub_self 1)) δ) (zero_add δ)))
+                                              ↑k))))
+                                      (congr
+                                        (congrArg And
+                                          (congr (congrArg LE.le Nat.cast_one)
+                                            (congrArg (HPow.hPow 2)
+                                              (congrFun'
+                                                (congrArg HMul.hMul
+                                                  (Eq.trans (congrFun' (congrArg HAdd.hAdd (sub_self 1)) δ)
+                                                    (zero_add δ)))
+                                                ↑k))))
+                                        (congr (congrArg And (congrFun' (congrArg LE.le Nat.cast_one) (2 ^ (δ * ↑k))))
+                                          (congrFun' (congrArg LE.le Nat.cast_one) (2 ^ (δ * ↑k)))))))
+                                  ⟨small, ⟨small, ⟨small, small⟩⟩⟩⟩⟩⟩⟩⟩)))))))
+Frozen.diagonalSquare (k : ℕ) : GaussianFoundations.Seed.IsSquare 1 1 1 1 (2 ^ k) (2 ^ k) (Frozen.good k)
+theorem Frozen.diagonalSquare : ∀ (k : ℕ), GaussianFoundations.Seed.IsSquare 1 1 1 1 (2 ^ k) (2 ^ k) (Frozen.good k) :=
+fun (k : ℕ) =>
+  Exists.intro (fun (a : Fin (2 ^ k)) (x x_1 : Fin 1) (p : Fin (2 ^ k)) => decide (a = p))
+    (Exists.intro (fun (b : Fin (2 ^ k)) (x x_1 : Fin 1) (q : Fin (2 ^ k)) => decide (b = q))
+      (Exists.intro (fun (c : Fin (2 ^ k)) (x x_1 : Fin 1) (p : Fin (2 ^ k)) => decide (c = p))
+        (Exists.intro (fun (d : Fin (2 ^ k)) (x x_1 : Fin 1) (q : Fin (2 ^ k)) => decide (d = q))
+          fun (x : Fin 4 → Fin (2 ^ k)) =>
+          Eq.mpr
+            (id
+              (congrArg (Eq (if x 0 = x 2 ∧ x 1 = x 3 then 1 else 0))
+                (Eq.trans
+                  (Finset.sum_congr (Eq.refl Finset.univ) fun (x_1 : Fin 1) (a : x_1 ∈ Finset.univ) =>
+                    Eq.trans
+                      (Finset.sum_congr (Eq.refl Finset.univ) fun (x_2 : Fin 1) (a : x_2 ∈ Finset.univ) =>
+                        Eq.trans
+                          (Finset.sum_congr (Eq.refl Finset.univ) fun (x_3 : Fin 1) (a : x_3 ∈ Finset.univ) =>
+                            Eq.trans
+                              (Finset.sum_congr (Eq.refl Finset.univ) fun (x_4 : Fin 1) (a : x_4 ∈ Finset.univ) =>
+                                Finset.sum_congr (Eq.refl Finset.univ)
+                                  fun (x_5 : Fin (2 ^ k)) (a : x_5 ∈ Finset.univ) =>
+                                  Finset.sum_congr (Eq.refl Finset.univ)
+                                    fun (x_6 : Fin (2 ^ k)) (a : x_6 ∈ Finset.univ) =>
+                                    ite_congr
+                                      (congr (congrArg And decide_eq_true_eq)
+                                        (congr (congrArg And decide_eq_true_eq)
+                                          (congr (congrArg And decide_eq_true_eq) decide_eq_true_eq)))
+                                      (fun (a : x 0 = x_5 ∧ x 1 = x_6 ∧ x 2 = x_5 ∧ x 3 = x_6) => Eq.refl 1)
+                                      fun (a : ¬(x 0 = x_5 ∧ x 1 = x_6 ∧ x 2 = x_5 ∧ x 3 = x_6)) => Eq.refl 0)
+                              (Fin.sum_univ_one fun (i : Fin 1) =>
+                                ∑ x_4 : Fin (2 ^ k),
+                                  ∑ x_5 : Fin (2 ^ k), if x 0 = x_4 ∧ x 1 = x_5 ∧ x 2 = x_4 ∧ x 3 = x_5 then 1 else 0))
+                          (Fin.sum_univ_one fun (i : Fin 1) =>
+                            ∑ x_3 : Fin (2 ^ k),
+                              ∑ x_4 : Fin (2 ^ k), if x 0 = x_3 ∧ x 1 = x_4 ∧ x 2 = x_3 ∧ x 3 = x_4 then 1 else 0))
+                      (Fin.sum_univ_one fun (i : Fin 1) =>
+                        ∑ x_2 : Fin (2 ^ k),
+                          ∑ x_3 : Fin (2 ^ k), if x 0 = x_2 ∧ x 1 = x_3 ∧ x 2 = x_2 ∧ x 3 = x_3 then 1 else 0))
+                  (Fin.sum_univ_one fun (i : Fin 1) =>
+                    ∑ x_1 : Fin (2 ^ k),
+                      ∑ x_2 : Fin (2 ^ k), if x 0 = x_1 ∧ x 1 = x_2 ∧ x 2 = x_1 ∧ x 3 = x_2 then 1 else 0))))
+            (Eq.mpr
+              (id
+                (congrArg (fun (_a : ℤ) => (if x 0 = x 2 ∧ x 1 = x 3 then 1 else 0) = _a)
+                  (Fintype.sum_eq_single (x 0) fun (p : Fin (2 ^ k)) (hp : p ≠ x 0) =>
+                    of_eq_true
+                      (Eq.trans
+                        (congrFun'
+                          (congrArg Eq
+                            (Eq.trans
+                              (Finset.sum_congr (Eq.refl Finset.univ) fun (x_1 : Fin (2 ^ k)) (a : x_1 ∈ Finset.univ) =>
+                                ite_eq_right_of_eq_false 1 0
+                                  (Eq.trans
+                                    (congrFun' (congrArg And (eq_false (Ne.symm hp))) (x 1 = x_1 ∧ x 2 = p ∧ x 3 = x_1))
+                                    (false_and (x 1 = x_1 ∧ x 2 = p ∧ x 3 = x_1))))
+                              Finset.sum_const_zero))
+                          0)
+                        (eq_self 0)))))
+              (Eq.mpr
+                (id
+                  (congrArg (fun (_a : ℤ) => (if x 0 = x 2 ∧ x 1 = x 3 then 1 else 0) = _a)
+                    (Fintype.sum_eq_single (x 1) fun (q : Fin (2 ^ k)) (hq : q ≠ x 1) =>
+                      of_eq_true
+                        (Eq.trans
+                          (congrFun'
+                            (congrArg Eq
+                              (ite_eq_right_of_eq_false 1 0
+                                (Eq.trans
+                                  (congr (congrArg And (eq_self (x 0)))
+                                    (Eq.trans (congrFun' (congrArg And (eq_false (Ne.symm hq))) (x 2 = x 0 ∧ x 3 = q))
+                                      (false_and (x 2 = x 0 ∧ x 3 = q))))
+                                  (and_false True))))
+                            0)
+                          (eq_self 0)))))
+                (of_eq_true
+                  (Eq.trans
+                    (congrArg (Eq (if x 0 = x 2 ∧ x 1 = x 3 then 1 else 0))
+                      (ite_congr
+                        (Eq.trans
+                          (congr (congrArg And (eq_self (x 0)))
+                            (Eq.trans
+                              (congr (congrArg And (eq_self (x 1)))
+                                (congr (congrArg And Frozen.diagonalSquare._simp_1_2) Frozen.diagonalSquare._simp_1_2))
+                              (true_and (x 0 = x 2 ∧ x 1 = x 3))))
+                          (true_and (x 0 = x 2 ∧ x 1 = x 3)))
+                        (fun (a : x 0 = x 2 ∧ x 1 = x 3) => Eq.refl 1) fun (a : ¬(x 0 = x 2 ∧ x 1 = x 3)) => Eq.refl 0))
+                    (eq_self (if x 0 = x 2 ∧ x 1 = x 3 then 1 else 0)))))))))
+Frozen.boundary (C : ℝ) (k : ℕ) : Frozen.Fits Frozen.good 1 C k
+theorem Frozen.boundary : ∀ (C : ℝ) (k : ℕ), Frozen.Fits Frozen.good 1 C k :=
+fun (C : ℝ) (k : ℕ) =>
+  Frozen.fits_singleton Frozen.good 1 C k zero_le_one
+    (Exists.intro 0
+      (Exists.intro 1
+        (Exists.intro 1
+          (Exists.intro 1
+            (Exists.intro 1
+              (Exists.intro (2 ^ k)
+                (Exists.intro (2 ^ k)
+                  ⟨le_rfl,
+                    ⟨zero_le_one,
+                      ⟨Frozen.diagonalSquare k,
+                        have hor :=
+                          Real.one_le_rpow one_le_two
+                            (mul_nonneg
+                              (le_of_lt
+                                (Right.add_pos_of_nonneg_of_pos
+                                  (Mathlib.Meta.Positivity.nonneg_of_isNat
+                                    (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_zero))
+                                  (Mathlib.Meta.Positivity.pos_of_isNat
+                                    (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_one) (Eq.refl (Nat.ble 1 1)))))
+                              (Nat.cast_nonneg' k));
+                        have ver :=
+                          Real.one_le_rpow one_le_two
+                            (Eq.mpr (id (congrArg (fun (_a : ℝ) => 0 ≤ (_a + 1) * ↑k) (sub_zero 1)))
+                              (mul_nonneg
+                                (le_of_lt
+                                  (add_pos'
+                                    (Mathlib.Meta.Positivity.pos_of_isNat
+                                      (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_one) (Eq.refl (Nat.ble 1 1)))
+                                    (Mathlib.Meta.Positivity.pos_of_isNat
+                                      (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_one) (Eq.refl (Nat.ble 1 1)))))
+                                (Nat.cast_nonneg' k)));
+                        have diag :=
+                          of_eq_true
+                            (Eq.trans
+                              (congr (congrArg LE.le (Nat.cast_pow 2 k))
+                                (Eq.trans (congrArg (HPow.hPow 2) (one_mul ↑k)) (Real.rpow_natCast 2 k)))
+                              (Std.le_refl._simp_1 (2 ^ k)));
+                        Eq.mpr
+                          (id
+                            (congr (congrArg And (congrFun' (congrArg LE.le Nat.cast_one) (2 ^ ((0 + 1) * ↑k))))
+                              (congr (congrArg And (congrFun' (congrArg LE.le Nat.cast_one) (2 ^ ((0 + 1) * ↑k))))
+                                (congr (congrArg And (congrFun' (congrArg LE.le Nat.cast_one) (2 ^ ((1 - 0 + 1) * ↑k))))
+                                  (congrFun'
+                                    (congrArg And (congrFun' (congrArg LE.le Nat.cast_one) (2 ^ ((1 - 0 + 1) * ↑k))))
+                                    (↑(2 ^ k) ≤ 2 ^ (1 * ↑k) ∧ ↑(2 ^ k) ≤ 2 ^ (1 * ↑k)))))))
+                          ⟨hor, ⟨hor, ⟨ver, ⟨ver, ⟨diag, diag⟩⟩⟩⟩⟩⟩⟩⟩)))))))
+Frozen.Fits._proof_1 : (1 + 1).AtLeastTwo
+theorem Frozen.Fits._proof_1 : (1 + 1).AtLeastTwo :=
+Nat.instAtLeastTwoHAddOfNat 1
+Frozen.NontrivialCase._proof_1 : NeZero (2 ^ 1)
+theorem Frozen.NontrivialCase._proof_1 : NeZero (2 ^ 1) :=
+Nat.instNeZeroHPow
+Frozen.adjacentSquare._simp_1_2.{u_1} {α : Sort u_1} {a b : α} : (a = b) = (b = a)
+theorem Frozen.adjacentSquare._simp_1_2.{u_1} : ∀ {α : Sort u_1} {a b : α}, (a = b) = (b = a) :=
+fun {α : Sort u_1} {a b : α} => propext eq_comm
+Frozen.bad._proof_1 : NeZero (3 + 1)
+theorem Frozen.bad._proof_1 : NeZero (3 + 1) :=
+Nat.instNeZeroSucc
+Frozen.bad.eq_1 (x✝ : ℕ) (x : Fin 4 → Fin (2 ^ x✝)) : Frozen.bad x✝ x = if x 0 = x 1 ∧ x 2 = x 3 then 1 else 0
+@[backward_defeq] theorem Frozen.bad.eq_1 : ∀ (x : ℕ) (x_1 : Fin 4 → Fin (2 ^ x)),
+  Frozen.bad x x_1 = if x_1 0 = x_1 1 ∧ x_1 2 = x_1 3 then 1 else 0 :=
+fun (x : ℕ) (x_1 : Fin 4 → Fin (2 ^ x)) => Eq.refl (Frozen.bad x x_1)
+Frozen.diagonalSquare._simp_1_2.{u_1} {α : Sort u_1} {a b : α} : (a = b) = (b = a)
+theorem Frozen.diagonalSquare._simp_1_2.{u_1} : ∀ {α : Sort u_1} {a b : α}, (a = b) = (b = a) :=
+fun {α : Sort u_1} {a b : α} => propext eq_comm
+Frozen.good.eq_1 (k : ℕ) : Frozen.good k = GaussianFoundations.Seed.crossing (2 ^ k)
+@[backward_defeq] theorem Frozen.good.eq_1 : ∀ (k : ℕ), Frozen.good k = GaussianFoundations.Seed.crossing (2 ^ k) :=
+fun (k : ℕ) => Eq.refl (Frozen.good k)
+GaussianFoundations.Seed.claim : GaussianFoundations.Seed.Claim
+def GaussianFoundations.Seed.Claim : Prop :=
+¬GaussianFoundations.Seed.CrossingBuilt
+def GaussianFoundations.Seed.CrossingBuilt : Prop :=
+∀ (δ : ℝ),
+  0 < δ →
+    ∀ (C : ℝ),
+      ∀ᶠ (k : ℕ) in Filter.atTop,
+        ∃ (𝓕 : Finset ((Fin 4 → Fin (2 ^ k)) → ℤ)),
+          ↑𝓕.card ≤ 2 ^ (δ * ↑k) ∧
+            (∀ F ∈ 𝓕, GaussianFoundations.Seed.IsThin δ k F) ∧
+              GaussianFoundations.Seed.ofInt ℚ (GaussianFoundations.Seed.crossing (2 ^ k)) ∈
+                GaussianFoundations.Seed.nearSpan ℚ (2 ^ (-(C * ↑k))) 𝓕
+def GaussianFoundations.Seed.IsThin : ℝ → (k : ℕ) → ((Fin 4 → Fin (2 ^ k)) → ℤ) → Prop :=
+fun (δ : ℝ) (k : ℕ) (F : (Fin 4 → Fin (2 ^ k)) → ℤ) =>
+  ∃ (θ : ℝ) (ab : ℕ) (bc : ℕ) (cd : ℕ) (da : ℕ) (ac : ℕ) (bd : ℕ),
+    0 ≤ θ ∧
+      θ ≤ 1 ∧
+        GaussianFoundations.Seed.IsSquare ab bc cd da ac bd F ∧
+          ↑ab ≤ 2 ^ ((θ + δ) * ↑k) ∧
+            ↑cd ≤ 2 ^ ((θ + δ) * ↑k) ∧
+              ↑bc ≤ 2 ^ ((1 - θ + δ) * ↑k) ∧ ↑da ≤ 2 ^ ((1 - θ + δ) * ↑k) ∧ ↑ac ≤ 2 ^ (δ * ↑k) ∧ ↑bd ≤ 2 ^ (δ * ↑k)
+def GaussianFoundations.Seed.IsSquare : {N : ℕ} → ℕ → ℕ → ℕ → ℕ → ℕ → ℕ → ((Fin 4 → Fin N) → ℤ) → Prop :=
+fun {N : ℕ} (ab bc cd da ac bd : ℕ) (F : (Fin 4 → Fin N) → ℤ) =>
+  ∃ (A : Fin N → Fin da → Fin ab → Fin ac → Bool) (B : Fin N → Fin ab → Fin bc → Fin bd → Bool) (C :
+    Fin N → Fin bc → Fin cd → Fin ac → Bool) (D : Fin N → Fin cd → Fin da → Fin bd → Bool),
+    ∀ (x : Fin 4 → Fin N),
+      F x =
+        ∑ i : Fin ab,
+          ∑ j : Fin bc,
+            ∑ k : Fin cd,
+              ∑ l : Fin da,
+                ∑ p : Fin ac,
+                  ∑ q : Fin bd,
+                    if A (x 0) l i p = true ∧ B (x 1) i j q = true ∧ C (x 2) j k p = true ∧ D (x 3) k l q = true then 1
+                    else 0
+def GaussianFoundations.Seed.crossing : (N : ℕ) → (Fin 4 → Fin N) → ℤ :=
+fun (N : ℕ) (x : Fin 4 → Fin N) => if x 0 = x 2 ∧ x 1 = x 3 then 1 else 0
+def GaussianFoundations.Seed.ofInt.{u_1, u_2} : {ι : Type u_1} → (K : Type u_2) → [IntCast K] → (ι → ℤ) → ι → K :=
+fun {ι : Type u_1} (K : Type u_2) [IntCast K] (Z : ι → ℤ) (i : ι) => ↑(Z i)
+def GaussianFoundations.Seed.nearSpan.{u_1, u_2} : {ι : Type u_1} →
+  (K : Type u_2) → [inst : Field K] → ℝ → Finset (ι → ℤ) → Submodule K (ι → K) :=
+fun {ι : Type u_1} (K : Type u_2) [Field K] (ε : ℝ) (𝓕 : Finset (ι → ℤ)) =>
+  Submodule.span K
+    (GaussianFoundations.Seed.ofInt K ''
+      {Z : ι → ℤ | GaussianFoundations.Seed.Near ε 𝓕 (GaussianFoundations.Seed.ofInt ℝ Z)})
+def GaussianFoundations.Seed.Near.{u_1} : {ι : Type u_1} → ℝ → Finset (ι → ℤ) → (ι → ℝ) → Prop :=
+fun {ι : Type u_1} (ε : ℝ) (𝓕 : Finset (ι → ℤ)) (v : ι → ℝ) =>
+  ∃ u ∈ Submodule.span ℝ (GaussianFoundations.Seed.ofInt ℝ '' ↑𝓕), ∀ (i : ι), |v i - u i| ≤ ε
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.HasFlat : (P K : Type) → [Dist P] → [Field K] → Prop :=
+fun (P K : Type) [Dist P] [Field K] => ∃ (F : TF P K), F.Modular ∧ F.dist = dist
+structure OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Modular {P K : Type} [Field K] (F : TF P K) : Prop
+number of parameters: 4
+fields:
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Modular.triv : F.Triv
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Modular.mono : ∀ {x t : Ten P K},
+      x.Supplies t → F.toFun t ≤ F.toFun x
+constructor:
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Modular.mk {P K : Type} [Field K] {F : TF P K} (triv : F.Triv)
+    (mono : ∀ {x t : Ten P K}, x.Supplies t → F.toFun t ≤ F.toFun x) : F.Modular
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ten.Supplies : {P K : Type} → [Field K] → Ten P K → Ten P K → Prop :=
+fun {P K : Type} [Field K] (x t : Ten P K) =>
+  (t.NZ → x.NZ) ∧
+    ∀ (c : ℝ),
+      1 < c → ∀ (e : ℝ), 0 < e → ∀ᶠ (N : ℕ) in Filter.atTop, ∀ n ≤ N, Lift.Approx (x ^ n) (t ^ n) (c ^ N) (e ^ N)
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.dist : {P K : Type} → [inst : Field K] → TF P K → P → P → ℝ :=
+fun {P K : Type} [Field K] (F : TF P K) (p q : P) => F.real (Ten.wire K p q Bool) / Real.log 2
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.real : {P K : Type} → [inst : Field K] → TF P K → Ten P K → ℝ :=
+fun {P K : Type} [Field K] (F : TF P K) (t : Ten P K) => WithBot.unbotD 0 (F.toFun t)
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.allowed_iff {P : Type} (d : P → P → ℝ) :
+  Dim.Allowed d ↔ ∃ (F : TF P ℚ), F.Modular ∧ F.dist = d
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.HasFlat.pull {P Q K : Type} [Field K] [Dist P] [Dist Q] (h : HasFlat P K)
+  (f : Q → P) (hd : ∀ (x y : Q), dist (f x) (f y) = dist x y) : HasFlat Q K

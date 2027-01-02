@@ -1,0 +1,120 @@
+
+== T0  text facts from the packet (casts, subtraction, division) ==
+PASS  Fits: slack δ and rate C are real, k is natural
+PASS  Fits: dictionary size bound is `↑S.card ≤ 2 ^ (δ * ↑k)` (casts to ℝ)
+PASS  Fits: tolerance is `2 ^ (-(C * ↑k))` with real negation
+PASS  IsThin: θ real, the six bond sizes natural
+PASS  IsThin: `1 - θ + δ` is a subtraction of reals (θ : ℝ), not a truncated ℕ subtraction
+PASS  kernel-checked proof term pins `2 ^ (δ * ↑k)` to Real.rpow with base (2:ℝ)
+PASS  kernel-checked proof term pins the tolerance `2 ^ (-(C * ↑k))` to Real.rpow
+PASS  the only division in TYPES.txt is `F.real (Ten.wire K p q Bool) / Real.log 2` (real division, log 2 ≠ 0)
+PASS  TYPES.txt has no truncating operation (Nat.sub, tsub, Nat.div, %, floor, ceil, toNat): []
+PASS  Frozen.bad is the adjacent pairing x0 = x1 ∧ x2 = x3
+PASS  Frozen.NontrivialCase is the three stated evaluations at k = 1
+
+== comparator self-test (n vs 2^e, exact) ==
+PASS  cmp_nat_two_pow agrees with 14 hand-computed comparisons (e.g. 5^3=125<2^7, 181^2<2^15<182^2)
+PASS  floor(2^(5/4)) = 2, floor(2^(3/2)) = 2, floor(2^(1/4)) = 1, floor(2^(9/2)) = 22
+
+== T1  satisfier: NontrivialCase good, and the distinguishing point ==
+PASS  NontrivialCase good: good 1 (0,0,0,0) = 1, good 1 (1,1,1,1) = 1, good 1 (0,0,1,0) = 0
+PASS  good 1 ![0,1,0,1] = 1 and bad 1 ![0,1,0,1] = 0 (Frozen.lean line 44)
+PASS  good 1 is non-constant on [2]^4 (values [0, 1])
+NOTE  `Hyp good` itself (= Seed.Claim) is an asymptotic statement; it is not decidable by a finite
+      computation and is not re-proved here.  Frozen.satisfier takes it from upstream Seed.claim.
+
+== T2  excluded: bad is thin at every slack δ > 0 (so ¬ Hyp bad) ==
+PASS  NontrivialCase bad: bad 1 (0,0,0,0) = 1, bad 1 (1,1,1,1) = 1, bad 1 (0,0,1,0) = 0
+PASS  adjacentSquare k=0: the Frozen witness (ab,bc,cd,da,ac,bd)=(1,1,1,1,1,1) reproduces bad k on all 1 points
+PASS  adjacentSquare k=1: the Frozen witness (ab,bc,cd,da,ac,bd)=(2,1,2,1,1,1) reproduces bad k on all 16 points
+PASS    (evaluator is discriminating: the same network is NOT good k at k=1)
+PASS  adjacentSquare k=2: the Frozen witness (ab,bc,cd,da,ac,bd)=(4,1,4,1,1,1) reproduces bad k on all 256 points
+PASS    (evaluator is discriminating: the same network is NOT good k at k=2)
+PASS  adjacentSquare k=3: the Frozen witness (ab,bc,cd,da,ac,bd)=(8,1,8,1,1,1) reproduces bad k on all 4096 points
+PASS    (evaluator is discriminating: the same network is NOT good k at k=3)
+PASS  thin bounds at θ = 1 and singleton size bound 1 ≤ 2^(δk) hold for δ in ['1/1000', '1/7', '1/3', '1/2', '1', '5/2'], k = 0..12
+PASS  the size bound 1 ≤ 2^(δk) fails for δ < 0, k > 0: `0 < δ` in Hyp is what Frozen.excluded uses (hδ.le)
+NOTE  with S = {bad k} the membership ofInt ℚ (bad k) ∈ nearSpan ℚ ε {bad k} holds with error 0 ≤ ε for
+      every ε = 2^(-(C k)) > 0, i.e. for every real C; hence Fits bad δ C k for all δ > 0, C, k.
+
+== T3  boundary: at δ = 1 the diagonal network makes good thin for every C and k ==
+PASS  diagonalSquare k=0: the Frozen witness (1,1,1,1,1,1) reproduces good k on all 1 points
+PASS  diagonalSquare k=1: the Frozen witness (1,1,1,1,2,2) reproduces good k on all 16 points
+PASS    (evaluator is discriminating: the same network is NOT bad k at k=1)
+PASS  diagonalSquare k=2: the Frozen witness (1,1,1,1,4,4) reproduces good k on all 256 points
+PASS    (evaluator is discriminating: the same network is NOT bad k at k=2)
+PASS  diagonalSquare k=3: the Frozen witness (1,1,1,1,8,8) reproduces good k on all 4096 points
+PASS    (evaluator is discriminating: the same network is NOT bad k at k=3)
+PASS  thin bounds at δ = 1, θ = 0 and size bound hold for k = 0..12
+PASS  the diagonal bound is an equality there: 2^k = 2^(1·k) for k = 0..12 (δ = 1 is exactly the edge)
+PASS  for δ = 1 - 1/m (m = 2, 10, 1000) and k = 1..12 the diagonal bound 2^k ≤ 2^(δk) is false: the diagonal witness needs δ ≥ 1
+PASS  concrete instance k = 1, C = 1: size bound 2^(δk) = 2  (`(S.card:ℝ) ≤ 2`)
+PASS  concrete instance k = 1, C = 1: tolerance 2^(-(C k)) = 1/2
+PASS  concrete instance: Fin (2^1) = Fin 2, so `crossing 2` and `IsThin 1 1` are the k = 1 objects
+NOTE  consequence for quantifier order: because Fits good 1 C k holds for ALL C and k, the reading
+      `∀ δ > 0, ∀ C, ¬ ∀ᶠ k, Fits good δ C k` is false at δ = 1.  Only the negation of the whole
+      ∀δ ∀C ∀ᶠk block (the Lean `Hyp good`) is a satisfiable hypothesis.
+
+== T4  own instance A: the third pairing x0 = x3 ∧ x1 = x2 is also excluded ==
+PASS  NontrivialCase own: own 1 (0,0,0,0) = 1, own 1 (1,1,1,1) = 1, own 1 (0,0,1,0) = 0
+PASS  own differs from good at (0,1,0,1)
+PASS  own differs from bad at (0,1,1,0)
+PASS  own k=0: network (ab,bc,cd,da,ac,bd)=(1,1,1,1,1,1) with A=[x0=l], B=[x1=j], C=[x2=j], D=[x3=l] reproduces own k on all 1 points
+PASS  own k=1: network (ab,bc,cd,da,ac,bd)=(1,2,1,2,1,1) with A=[x0=l], B=[x1=j], C=[x2=j], D=[x3=l] reproduces own k on all 16 points
+PASS  own k=2: network (ab,bc,cd,da,ac,bd)=(1,4,1,4,1,1) with A=[x0=l], B=[x1=j], C=[x2=j], D=[x3=l] reproduces own k on all 256 points
+PASS  own k=3: network (ab,bc,cd,da,ac,bd)=(1,8,1,8,1,1) with A=[x0=l], B=[x1=j], C=[x2=j], D=[x3=l] reproduces own k on all 4096 points
+PASS  thin bounds at θ = 0 and size bound hold for the same δ grid, k = 0..12  =>  Fits own δ C k always, so ¬ Hyp own
+NOTE  of the three perfect matchings of the four legs, {01|23} (bad) uses θ = 1, {03|12} (own) uses θ = 0,
+      and only {02|13} (good = crossing) is left for Hyp to be about.
+
+== T5  own instance B: exhaustive check that ¬ Fits good (1/4) 4 1 ==
+PASS  size bound: 2^(δk) = 2^(1/4), so |S| ≤ 1 (1 ≤ 2^(1/4) < 2)
+PASS  tolerance ε = 2^(-(C k)) = 1/16
+PASS  exists_theta criterion == literal IsThin bounds on θ ∈ {0,1/4,1/2,3/4,1} for all 729 size tuples in {0,1,2}^6
+PASS  sizes beyond the caps are inadmissible: any of ab..da ≥ 3, ac or bd ≥ 2, or max(ab,cd)·max(bc,da) ≥ 4
+admissible size tuples with every size ≥ 1: [(1, 1, 1, 1, 1, 1), (1, 1, 1, 2, 1, 1), (1, 1, 2, 1, 1, 1), (1, 2, 1, 1, 1, 1), (1, 2, 1, 2, 1, 1), (2, 1, 1, 1, 1, 1), (2, 1, 2, 1, 1, 1)]
+PASS  exactly 7 admissible tuples (a tuple with a size 0 gives the empty sum F = 0)
+  sizes (1, 1, 1, 1, 1, 1): |A|x|B|x|C|x|D| = 4x4x4x4 networks, 82 distinct functions
+  sizes (1, 1, 1, 2, 1, 1): |A|x|B|x|C|x|D| = 16x4x4x16 networks, 397 distinct functions
+  sizes (1, 1, 2, 1, 1, 1): |A|x|B|x|C|x|D| = 4x4x16x16 networks, 397 distinct functions
+  sizes (1, 2, 1, 1, 1, 1): |A|x|B|x|C|x|D| = 4x16x16x4 networks, 397 distinct functions
+  sizes (1, 2, 1, 2, 1, 1): |A|x|B|x|C|x|D| = 16x16x16x16 networks, 1856 distinct functions
+  sizes (2, 1, 1, 1, 1, 1): |A|x|B|x|C|x|D| = 16x16x4x4 networks, 397 distinct functions
+  sizes (2, 1, 2, 1, 1, 1): |A|x|B|x|C|x|D| = 16x16x16x16 networks, 1856 distinct functions
+networks covered: 147712 ; distinct thin functions at (δ,k) = (1/4,1): 2964
+PASS  regrouped evaluation equals the literal 6-fold IsSquare sum on one representative network per distinct function (5382 literal re-evaluations)
+PASS  fully literal exhaustive enumeration (all 147712 networks, 6-fold sum at all 16 points) yields exactly the same set of functions as the regrouped enumeration, for each of the 7 size tuples
+PASS  every enumerated F obeys rank_(01|23) F ≤ bc·da·ac·bd and rank_(03|12) F ≤ ab·cd·ac·bd (exact ranks)
+PASS  crossing 2 has flattening ranks (01|23, 03|12, 02|13) = (4, 4, 1)
+PASS  positive control: the enumeration contains bad 1 and own 1 (the two planar pairings are thin here)
+PASS  crossing 2 = good 1 is NOT among the thin functions at δ = 1/4, k = 1
+PASS  no thin function is a non-zero rational multiple of crossing 2 (found 0)
+PASS  lemma precondition: (a+b)·ε ≤ 2·max(F)·ε = 2·4/16 < 1 for all entries a, b of all thin F
+PASS  near-line lemma on a box: for entries a,b ≤ 4 and |z| ≤ 40, every integer pair (z1,z2) within ε=1/16 of a common real multiple c·(a,b) satisfies b·z1 = a·z2 (680 near pairs)
+PASS  contrast: at the coarse tolerance ε = 2/5 the integer point (0,1) is within ε of (2/5)·(1,2) but is not on the line -- nearSpan is genuinely larger than the span, which is what the rate C controls
+PASS  contrast: for C ≤ 0 (ε ≥ 1) Fits good δ C k holds with S = ∅ (u = 0 is within ε of the 0/1-valued crossing): non-positive rates are vacuous under `∀ C`
+CONCLUSION T5: with |S| ≤ 1, S = ∅ gives nearSpan = {0} (ε < 1) and S = {F} gives nearSpan ⊆ ℚ·F;
+               crossing 2 ≠ 0 is in neither, for every admissible F.  Hence ¬ Fits good (1/4) 4 1.
+NOTE  this is a finite-window probe that Fits has teeth below the δ = 1 boundary; it is NOT evidence for
+      Seed.Claim, which needs infinitely many k at one fixed (δ, C).
+
+== T6  extension of T5 by the rank bound: no single thin F is proportional to crossing when δk < 1, δ ≤ 1/4 ==
+PASS  for 22 (δ,k) pairs with δk < 1 (δ ∈ {1/100,1/8,1/5,1/4}) and all 6675 admissible (max(ab,cd), max(bc,da)): |S| ≤ 1 and min(bc·da·ac·bd, ab·cd·ac·bd) < N²
+PASS  contrast: at δ = 1/2, k = 1 the tuple (2,2,2,2,1,1) is admissible and the rank bound no longer excludes (the bound is not claimed beyond δ ≤ 1/4)
+
+== T7  Consumer side: which distance `dist` on EuclideanSpace ℝ (Fin 2) is ==
+PASS  at p = (3,4), q = 0: euclid(p,q)² = 25 (euclid = 5) while the Pi sup-distance is 4; upstream Plane.dist_emb : dist (emb x) (emb y) = euclid x y therefore pins the L² metric, not the sup metric
+PASS  Ten.wire ℚ p q Bool has the non-zero entry at (true,true): it is NZ, so F (wire) ≠ ⊥ and TF.real is the actual value, not the `unbotD 0` default
+
+== T8  own instance C: the dictionary-size bound is what gives the hypothesis its content ==
+PASS  for k = 0,1,2: every point indicator 1[x = a] is a square network with bonds (1,1,1,1,1,1), and crossing (2^k) is the exact sum of the 4^k indicators on its support (literal 6-fold sums)
+PASS  bonds (1,1,1,1,1,1) satisfy all six IsThin bounds for every δ ≥ 0, θ ∈ [0,1], k (grid: 5 slacks, 3 values of θ, k = 0..12)
+PASS  the indicator dictionary has 4^k = 2^(2k) elements: for k = 1..12 it violates `S.card ≤ 2^(δk)` at every tested δ < 2 and satisfies it at every tested δ ≥ 2
+CONCLUSION T8: without `S.card ≤ 2^(δk)` the inner predicate would hold for every δ > 0, C and k, so
+               CrossingBuilt would be true and Seed.Claim false.  The size bound, which the English gloss
+               in CLAIM.md does not spell out, is in Frozen.Statement's hypothesis exactly as upstream.
+
+== summary ==
+checks run: 70 ; failed: 0
+sys.flags: optimize=0 dont_write_bytecode=1 isolated=1 ; python 3.15.3
+RESULT: PASS

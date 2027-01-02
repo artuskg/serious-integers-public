@@ -1,0 +1,5 @@
+MODE: optimized (-O), dont_write_bytecode (-B)
+TOTAL_CHECKS_PASSED: 917
+INSTANCES_VERIFIED: seed_n2, satisfier_E1, excluded_E1, boundary_E0, own_E2_CAT0, quantifiers_consumer
+STATUS: PASS
+[WATCHDOG] exit_code=0 elapsed_s=0.0945 peak_rss_kib=27136 cap_kib=8388608

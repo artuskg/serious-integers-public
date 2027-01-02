@@ -1,0 +1,38 @@
+Frozen.Converse : Prop
+Frozen.Statement : Prop
+Frozen.Consumer : Prop
+Frozen.satisfier : Frozen.NontrivialCase Frozen.good ∧ Frozen.Hyp Frozen.good
+Frozen.badModular : Frozen.bad.Modular
+Frozen.excluded : ¬Frozen.Hyp Frozen.bad
+Frozen.boundary : HasFlat (EuclideanSpace ℝ (Fin 0)) ℚ
+Frozen.adapter : Frozen.Statement → Frozen.Consumer
+@euclideanHeight_of_rational : ∀ [SpectrumAPI] [ModularAPI] [PoweringAPI] [ExtensionAPI] [ModularExtensionAPI]
+  [CurvatureAPI] [PlacementAPI] [ModularMinimalAPI] [FlatsAPI], Modular.Flats → EuclideanHeight
+def Frozen.Converse : Prop :=
+Modular.Flats → ∀ (N : ℕ), HasFlat (EuclideanSpace ℝ (Fin N)) ℚ
+def Frozen.Statement : Prop :=
+(∀ (N : ℕ), HasFlat (EuclideanSpace ℝ (Fin N)) ℚ) → Modular.Flats
+def Frozen.Consumer : Prop :=
+∀ [SpectrumAPI] [ModularAPI] [PoweringAPI] [ExtensionAPI] [ModularExtensionAPI] [CurvatureAPI] [PlacementAPI]
+  [ModularMinimalAPI] [FlatsAPI], (∀ (N : ℕ), HasFlat (EuclideanSpace ℝ (Fin N)) ℚ) → EuclideanHeight
+def Frozen.Hyp : {n : ℕ} → OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF (EuclideanSpace ℝ (Fin n)) ℚ → Prop :=
+fun {n} F => F.Modular ∧ F.dist = dist
+def Frozen.NontrivialCase : {n : ℕ} →
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF (EuclideanSpace ℝ (Fin n)) ℚ → Prop :=
+fun {n} F => ∃ x y, 0 < F.dist x y
+def Frozen.good : OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF (EuclideanSpace ℝ (Fin 1)) ℚ :=
+Classical.choose Frozen.lineFlat
+def Frozen.bad : OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF (EuclideanSpace ℝ (Fin 1)) ℚ :=
+Frozen.good.pull fun x => 0
+def OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.HasFlat : (P K : Type) → [Dist P] → [Field K] → Prop :=
+fun P K [Dist P] [Field K] => ∃ F, F.Modular ∧ F.dist = dist
+def OAI.NumberTheory.Langlands.Tensor.Comparisons.Flats : {K : Type} → [inst : Field K] → Comparisons K → Prop :=
+fun {K} [Field K] R => ∀ (k : ℕ), ∃ p, p.MetricLaw Tariff.trivial ∧ p.Respects R
+def OAI.NumberTheory.Langlands.Tensor.Modular : {K : Type} → [inst : Field K] → Comparisons K :=
+fun {K} [Field K] {x} x_1 x_2 x_3 y =>
+  ∀ ⦃α β : Type⦄ [inst_1 : Finite α] [inst_2 : Finite β] ⦃A : Format x α⦄ ⦃B : Format x β⦄ ⦃t : α → K⦄ ⦃u : β → K⦄,
+    x_3 = Test.mk A t → y = Test.mk B u → Modular.Relation A t B u
+def OAI.NumberTheory.Langlands.Tensor.EuclideanHeight : Prop :=
+∀ (K : Type) [inst : Field K] [inst_1 : NumberField K] [NumberField.IsTotallyComplex K] (X : Type)
+  [inst_3 : NormedAddCommGroup X] [inst_4 : InnerProductSpace ℝ X] [FiniteDimensional ℝ X],
+  ∃ H, H.MetricLaw Tariff.trivial ∧ H.Homogeneous ∧ H.HeightBound

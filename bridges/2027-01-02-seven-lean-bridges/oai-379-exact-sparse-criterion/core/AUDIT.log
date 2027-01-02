@@ -1,0 +1,282 @@
+S1 | locked bridge replay and compiled import audit
+Audit UTC 2027-01-02T04:53:19.561722+00:00
+OFFICIAL EXIT 0 | transcript() PASS | REPLAY FORMAT 2 | leanchecker -v --fresh Proof once | REPLAY OK
+LOCK 8f5df78574b683a8ff78fc9d642e74aaac3758604d454f5383e28ca2482711c5 bridge
+REPLAY.log sha256 81f560d501ef5c6fc833d6df062ec4ab9acbc40e70959bcef0a8f92c1ad3fe23
+Work directory [path withheld]
+Toolchain bin [path withheld]
+LEAN_NUM_THREADS=5
+[path withheld]
+[path withheld]
+One exclusive /tmp/lean4341.bridge slot. nice -n 19, --local-safe, bridge -j5 -M32768, Proof maxHeartbeats=1000000.
+Launcher: nice -n 19 python3 -B -u tools/memcap.py --limit-mb 42000 --nice 0 --receipt <official>/memcap.jsonl -- python3 -B -u [path withheld] --local-safe --mode bridge --lock 8f5df78574b683a8ff78fc9d642e74aaac3758604d454f5383e28ca2482711c5
+Combined checker stdout/stderr written directly to REPLAY.log.
+Official memcap receipt {"started_utc": "2027-01-02T00:45:18Z", "ended_utc": "2027-01-02T04:48:08Z", "wall_s": 14570.424, "cmd": ["python3", "-B", "-u", [path withheld] "--local-safe", "--mode", "bridge", "--lock", "8f5df78574b683a8ff78fc9d642e74aaac3758604d454f5383e28ca2482711c5"], "pid": 37355, "limit_bytes": 42000000000, "stop_bytes": 41700000000, "sampled_peak_tree_bytes": 38989889536, "wait4_maxrss_bytes": 38979862528, "peak_bytes": 38989889536, "max_tree_procs": 3, "killed_by_cap": false, "timeout_s": null, "timed_out": false, "max_procs_limit": null, "killed_by_procs_cap": false, "escalated_sigkill": false, "monitor_error": null, "cleanup_error": null, "child_exit": 0, "memcap_exit": 0}
+No Lake, upstream scripts, build files, cloud runs or second fresh replay.
+
+===== Input and toolchain checks =====
+Workspace code snapshot 563c24e82e7679dd07ff8a5185e2e989b1fd0523
+ed644ff7ebbf9c6dc2d4ab093051908e82512357822fb6785654487e2a7d59f7 tools/check_frozen_lean_core.py
+f88a2d1299b07d5cc3ebf595cc535d5c2a8cf2406a4bc617584197b443730e78 tools/FROZEN_SPEC_LEAN_PIPELINE.md
+d9c8812a6944b44bddc4a5ca7f6d069973272a23f8422b52bbb3a8165845d706 tools/memcap.py
+a208c6793910658d808c5de1cac537d98a9362b9ef3f80f3570ace45507eb4dc trusted_imports/MANIFEST.json
+PIN HEAD constantterm-gln 9924a353b78b2920c20fdf585ae0e302d6206451
+PIN HEAD openai-math a2bbc6fd79ca59f967fa6599169d1e688ca75185
+PIN HEAD Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+MATCH prior pins 1b370cfcbf44e80d1b004ab1b1ab9a4c73951f9f7c242140bcff9bc577576554 lean
+MATCH prior pins cfde41cb11dde58c84e9c60c551fd104bb2fc1104ad44dca932a923120272a35 leanchecker
+MATCH prior pins 9d92f5a6ebe7a52066d0d0e7d6d9ebd20047346c03a2f4e25e3631b2018fdcb2 sources.tsv
+MATCH prior pins 8f5dfa404e72860931ca5166db7cc075326341ae566db88875e4668da256bb7b plan.json
+MATCH prior pins 7e815db1ebe0aee5bdf098d32510c2d6aa7041b176af073ca394e0d027f16023 roots
+MATCH prior pins 14aeb8d4c69f45d6d9a29adf04bb5fa23de9a50e1ca7afe3e26316abc69146fe Mathlib.olean
+Manifest PASS [return id withheld] 4 entries
+Manifest PASS [return id withheld] 15 entries
+Gate 1 byte identity PASS 8f5df78574b683a8ff78fc9d642e74aaac3758604d454f5383e28ca2482711c5 Frozen.lean
+Gate 1 byte identity PASS cdb35a78c94abca74aa9334bd377928295a678e8a473be89e4e3c2c28af62cc9 CLAIM.md
+Former specification c00382ca292da6e5f155b223b14aca498209803c2c9ea623ebf031ca44dd8a68 shared lines 1-72 and Original lines 76-86 identical modulo declaration name
+Prior conditional proof eac29cc16ab51ed1b3810c5095002224311166d8f9758bd6ceb6fd29e32c26fa
+Official build source SHA256 Frozen 8f5df78574b683a8ff78fc9d642e74aaac3758604d454f5383e28ca2482711c5
+Official compiled SHA256 Frozen c29a8e63d3f351c294cedcbdf2bf8a109ce27bfd8e50fb9c9c5fecce8f6fb2bf
+Official build source SHA256 Proof 2fa765a2b10324445c3ab4e9ecb9b660d041655ebdbdbb1b0e2e53c0edc3bdaa
+Official compiled SHA256 Proof 5ce7140e23d4effed8832693b0d12e2fadd76ff8a9649f54cd64830025923a27
+Frozen.olean identical to Gate 1 compiled object
+Gate 1 mode/import and LOCK rows identical. No tree or consumer tables.
+Direct import root sources vs pinned blobs and source plan:
+SOURCE 61d699d8ace6240934a751f1b1951339090d6e380b505041632227dd7eb73a29 ext:Mathlib@d13f23b7:Mathlib.lean
+SOURCE d8bbe2ccb831e0cbfa6937ec33edaef0c5c538ce34dd6fab22a10236493a9703 ext:constantterm-gln@9924a353:GaussianModel/Ramanujan/HardFields/FarMatrices/CrossingSquare.lean
+SOURCE 1a75f6a328ef08835a85f4d5b30de27a2bf987f7dedaf4e7cd9b423263c380fb ext:constantterm-gln@9924a353:GaussianModel/Ramanujan/HardFields/WireCrossingDiagonalArgument/Main.lean
+SOURCE 7e352ba3b42c68f8a738cc3bbc61ab98bb41ebaef1a69ce1b3bcf1781e4e05aa ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/FinitePlaneCriterion.lean
+SOURCE 2a87ce2ce95c1183506b903842f5ed5fa19039a21d23a298cb58fc3c3b18764f ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/NonlinearExpanders.lean
+SOURCE c13a4a814918968a34f48f7afa4aaffe6281621ab53663726cff3db4df2b7a57 ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/CollapseOracle.lean
+SOURCE d3c02e05be5153eae339c315a7fc5b226fa87ed9402f41246ba8c5500673bc7e ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/CollapseDescent.lean
+SOURCE 31813384cf22673097d2bdabba23fb2d17915ab1adb55fe2b9fd0a8db763a55b ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/TaggedWideCalendarReduction.lean
+SOURCE a04ee9bce27dce68aca690b699ab40d10367cba1883791c24890d2386c17a12c ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/GridTraceConstruction.lean
+SOURCE 5fc90c1c293ff04656e637ec324e1f22e0aac877864f331a8f3019681e11e8f0 ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/MatrixBound.lean
+SOURCE cc6a365057209f8a9347a8e2afd3ec4d2307ed71e33702e91cb6b7835a78e2e5 ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/GaussianNumeric.lean
+SOURCE babd36780571a29d3e151c4ac6aad848d145d272a496b1f7ad6a9fd4e17ebf39 ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/Homogenization.lean
+SOURCE 2295e1209e666d2dfcb4f027f2dbfba990e546f70dbacaa0bbded3de9c54569c ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/GraphWitnessBounds.lean
+SOURCE 2f8a65d281ba91ca63e8c5132732f41991ee7958686ef65ac958a96b6b2467c5 ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/FixedGridCircuit.lean
+SOURCE 3e70490030cf11f5e4fb6ab40e324c656800405a0e9436f9becf1567fda19e55 ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/Inclusions.lean
+Full compiled library reused as supplied. No rebuild or wholesale binary rehash.
+Source-only check against the matching Gate 1 Frozen.olean, before --lock. Strict flags, 1000000 heartbeats, no replay.
+Source check receipt {"started_utc": "2027-01-02T00:44:16Z", "ended_utc": "2027-01-02T00:45:00Z", "wall_s": 44.271, "cmd": ["python3", "-B", "-u", [path withheld] "-DmaxHeartbeats=1000000", "Proof.lean"], "pid": 35881, "limit_bytes": 42000000000, "stop_bytes": 41700000000, "sampled_peak_tree_bytes": 10167779328, "wait4_maxrss_bytes": 10146381824, "peak_bytes": 10167779328, "max_tree_procs": 2, "killed_by_cap": false, "timeout_s": null, "timed_out": false, "max_procs_limit": null, "killed_by_procs_cap": false, "escalated_sigkill": false, "monitor_error": null, "cleanup_error": null, "child_exit": 0, "memcap_exit": 0}
+
+===== Official axiom checks =====
+The checker checked the types and owners and all local declarations, including private helpers.
+The global Lean name of the theorem from module Proof is frozenCore.
+'Frozen.Statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.Consumer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.satisfier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.adapter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'frozenCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+===== Negative control from the same official invocation =====
+Retained control/Proof.lean follows.
+import Frozen
+private theorem helper : Frozen.Statement := sorry
+theorem frozenCore : Frozen.Statement := helper
+Control source SHA256 2e916c530eeec8c015c54219977180007cc8ebf9d6fa9f9dd41f6c28443f2d52
+Control object SHA256 0ab686491fa9c83e9556c37753a063b203cb46f8e3907cf9a401bcfac0ba3d1b
+NEGATIVE CONTROL OK
+The private sorry helper compiled. The identical kernel dependency audit rejected that module.
+Checker requires compile exit 0, audit exit nonzero and diagnostic containing "bad dependencies of".
+The checker consumes the child diagnostic and emits the marker above. No separate raw diagnostic is emitted.
+
+===== Compiled import audit: Inspect.lean (scratch only) =====
+import Proof
+
+open Lean in
+set_option maxHeartbeats 20000000 in
+run_cmd do
+  let env := (← getEnv).setExporting false
+  let modules := env.header.modules.map (·.module)
+  IO.println s!"Imported module count including Proof: {modules.size}"
+  IO.FS.writeFile "CLOSURE.txt" (String.join (modules.toList.map fun m => m.toString ++ "\n"))
+  for m in modules do
+    if m.toString.startsWith "OAI.Hierarchy.Descent" ||
+       m.toString.startsWith "OAI.Hierarchy.PrimeFlats" ||
+       m == `OAI.Hierarchy.PaperBounds || m == `OAI.Hierarchy.SeparationFromFlats then
+      throwError "excluded module {m}"
+  IO.println "No excluded modules"
+  let out ← IO.FS.Handle.mk "EDGES.tsv" .write
+  for mod in [`Frozen, `Proof] do
+    let some ix := env.getModuleIdx? mod | throwError "missing module {mod}"
+    let names := env.header.moduleData[ix.toNat]!.constNames
+    IO.println s!"{mod} declarations: {names.size}"
+    for n in names do
+      let some c := env.checked.get.find? n | throwError "missing {n}"
+      for k in c.getUsedConstantsAsSet do
+        if let some j := env.getModuleIdxFor? k then
+          let owner := modules[j.toNat]!
+          if owner == `Proof || owner == `Frozen || owner.toString.startsWith "OAI." ||
+             owner.toString.startsWith "GaussianModel." || owner.toString.startsWith "Lemmata." ||
+             owner.toString.startsWith "FixedPointTheorems." then
+            out.putStrLn s!"{mod}\t{n}\t{owner}\t{k}"
+    for n in (if mod == `Proof then [`frozenCore] else
+        [`Frozen.Statement, `Frozen.Consumer, `Frozen.satisfier, `Frozen.excluded,
+         `Frozen.boundary, `Frozen.adapter, `Frozen.specification]) do
+      unless names.contains n && env.getModuleIdxFor? n == some ix do
+        throwError "wrong owner of {n}"
+      IO.println s!"Declaration {n} in module {mod}"
+  out.flush
+  let some (.thmInfo th) := env.checked.get.find? `frozenCore | throwError "theorem missing"
+  unless th.type == mkConst `Frozen.Statement && th.levelParams.isEmpty do
+    throwError "extra parameter or wrong target"
+  IO.println "Closed target with no parameters: frozenCore : Frozen.Statement"
+
+#check frozenCore
+#check Frozen.adapter
+#check Frozen.specification
+example : Frozen.Consumer := Frozen.adapter frozenCore
+universe u
+example : Frozen.StatementAt.{u} := Frozen.specification.{u}.mp frozenCore
+Inspect.lean SHA256 1982618e47769174a39c583ab26869afcd719544924480288d530854458a25e1
+The only import is Proof. LEAN_PATH starts with the official work directory then the same bridge libraries.
+The audit work directory contains no competing module. The control directory is off the path.
+Exclusive slot, nice -n 19, LEAN_NUM_THREADS=5, lean -DautoImplicit=false -DwarningAsError=true -j5 -M32768 Inspect.lean
+Inspection memcap receipt {"started_utc": "2027-01-02T04:52:24Z", "ended_utc": "2027-01-02T04:52:43Z", "wall_s": 18.604, "cmd": ["python3", "-B", "-u", [path withheld] "Inspect.lean"], "pid": 78166, "limit_bytes": 42000000000, "stop_bytes": 41700000000, "sampled_peak_tree_bytes": 9973481472, "wait4_maxrss_bytes": 9953214464, "peak_bytes": 9973481472, "max_tree_procs": 2, "killed_by_cap": false, "timeout_s": null, "timed_out": false, "max_procs_limit": null, "killed_by_procs_cap": false, "escalated_sigkill": false, "monitor_error": null, "cleanup_error": null, "child_exit": 0, "memcap_exit": 0}
+
+===== Inspection stdout and stderr =====
+Imported module count including Proof: 23716
+No excluded modules
+Frozen declarations: 65
+Declaration Frozen.Statement in module Frozen
+Declaration Frozen.Consumer in module Frozen
+Declaration Frozen.satisfier in module Frozen
+Declaration Frozen.excluded in module Frozen
+Declaration Frozen.boundary in module Frozen
+Declaration Frozen.adapter in module Frozen
+Declaration Frozen.specification in module Frozen
+Proof declarations: 209
+Declaration frozenCore in module Proof
+Closed target with no parameters: frozenCore : Frozen.Statement
+frozenCore : Frozen.Statement
+Frozen.adapter : Frozen.Statement → Frozen.Consumer
+Frozen.specification.{u} : Frozen.Statement ↔ Frozen.StatementAt
+
+===== Import closure of the official Proof.olean =====
+23716 unique modules including Proof. 23715 dependencies.
+Exactly Gate 1 in load order followed by Proof, byte for byte.
+Full inventory [path withheld]
+Inventory format: one UTF-8 module name per LF-terminated row in environment order.
+Inventory SHA256 fb021540bce232d527d29020ec57c4b9b638358151c4a8fc45d4842dd93c695b
+Gate 1 inventory SHA256 d8e935ee55848ade63d7d659334df58954e4797ce70f6b633a857fa82fa26ad5
+Top-level counts {'Aesop': 132, 'Batteries': 192, 'FixedPointTheorems': 5, 'Frozen': 1, 'GaussianModel': 98, 'ImportGraph': 10, 'Init': 649, 'Lake': 1, 'Lean': 1218, 'LeanSearchClient': 4, 'Lemmata': 37, 'Mathlib': 8530, 'OAI': 12309, 'Plausible': 13, 'Proof': 1, 'ProofWidgets': 13, 'Qq': 14, 'Std': 489}
+MATCHES OAI.Hierarchy.Descent* 0 []
+MATCHES OAI.Hierarchy.PrimeFlats* 0 []
+MATCHES OAI.Hierarchy.PaperBounds 0 []
+MATCHES OAI.Hierarchy.SeparationFromFlats 0 []
+EXCLUDED MODULES 0 | PASS
+
+===== Selected direct dependencies in the compiled local modules =====
+Source constant followed by the referenced local or bridge constants. Lean and Mathlib references omitted here.
+frozenCore => Frozen.Normalization Frozen.Original Frozen.Restricted Frozen.SparseObligation Frozen.Statement OAI.Hierarchy.HasSpectralFlat OAI.LinearAlgebra.SpectralBooks.HasNonTreeWireMetric RamanujanBound.HardFields.CrossingBuilt _private.Proof.0.fromCrossingUpToTwo _private.Proof.0.normalization _private.Proof.0.planeOfNormalization _private.Proof.0.r5Restricted _private.Proof.0.sparseCriterion
+Frozen.adapter => Frozen.Consumer Frozen.Installed Frozen.Normalization Frozen.Original Frozen.OriginalConsumer Frozen.Restricted Frozen.SparseObligation Frozen.Statement Frozen.binaryScale Frozen.common Frozen.installRestricted Frozen.originalAdapter Frozen.rawValue OAI.Hierarchy.HasSpectralFlat OAI.LinearAlgebra.SpectralBooks.HasNonTreeWireMetric OAI.LinearAlgebra.SpectralBooks.SiteTensor.Raw OAI.LinearAlgebra.SpectralBooks.SiteTensor.Raw.Leg OAI.LinearAlgebra.SpectralBooks.SiteTensor.Raw.coeff OAI.LinearAlgebra.SpectralBooks.SiteTensor.TensorClass OAI.LinearAlgebra.SpectralBooks.SiteTensor.instCommSemiringTensorClass OAI.LinearAlgebra.SpectralBooks.SiteTensor.instLETensorClass OAI.LinearAlgebra.SpectralBooks.SiteTensor.ofRaw OAI.LinearAlgebra.SpectralBooks.SiteTensor.one_le_raw_spectralValue OAI.LinearAlgebra.SpectralBooks.SiteTensor.rawLogPrice OAI.LinearAlgebra.SpectralBooks.SpectralPlacementPrices OAI.LinearAlgebra.SpectralBooks.SpectralPlacementPrices.price OAI.LinearAlgebra.SpectralBooks.exists_jointly_convex_spectral_plane OAI.LinearAlgebra.SpectralBooks.normalizedSpectrum RamanujanBound.HardFields.CrossingBuilt RamanujanBound.HardFields.Far.IsMonotoneAdditiveOnTensorsPrice RamanujanBound.HardFields.Far.Stock RamanujanBound.HardFields.Far.st RamanujanBound.HardFields.not_crossingBuilt
+Frozen.installRestricted => Frozen.Delivery Frozen.Guard Frozen.Installed Frozen.Restricted Frozen.Restricted._proof_1 Frozen.rawValue._proof_1 OAI.Hierarchy.Catalyst.Approximation OAI.Hierarchy.Catalyst.Approximation.Gap OAI.Hierarchy.Catalyst.Approximation.PointwiseGap OAI.Hierarchy.Catalyst.Approximation.network OAI.Hierarchy.Catalyst.Approximation.size OAI.Hierarchy.Catalyst.Approximation.width OAI.Hierarchy.Catalyst.Port OAI.Hierarchy.Catalyst.Wire OAI.Hierarchy.CatalystSubstitution.Agrees OAI.Hierarchy.CatalystSubstitution.Host OAI.Hierarchy.CatalystSubstitution.Host.width OAI.Hierarchy.CatalystSubstitution.Occurrence OAI.Hierarchy.CatalystSubstitution.Sockets OAI.Hierarchy.CatalystSubstitution.exactValue OAI.Hierarchy.CatalystSubstitution.hostSize OAI.Hierarchy.CatalystSubstitution.install OAI.Hierarchy.CatalystSubstitution.socketsFinite OAI.Hierarchy.CatalystSubstitution.tableApprox OAI.Hierarchy.CollapseOracle.incidences OAI.Hierarchy.CollapseOracle.install_tags OAI.Hierarchy.CollapseOracle.tagCall OAI.Hierarchy.CorrectionBatch.independentCopies OAI.Hierarchy.CorrectionFrame.dataProduct OAI.Hierarchy.Tagged.coeff OAI.Hierarchy.Tagged.pins OAI.ThreeFlat.BitNetwork.cells OAI.ThreeFlat.BitNetwork.internal
+Frozen.originalAdapter => Frozen.Original Frozen.OriginalConsumer Frozen.OriginalConsumer._proof_1 Frozen.OriginalConsumer._proof_2 Frozen.OriginalConsumer._proof_3 Frozen.cofinal Frozen.collapse Frozen.r7 Frozen.rawValue._proof_1 OAI.Hierarchy.Catalyst.HasPointwiseCollapse OAI.Hierarchy.NonlinearExpanders.SpectralFamily OAI.Hierarchy.PolynomialFamily OAI.Hierarchy.Tagged.Feasible OAI.Hierarchy.UnboundedPrimeFieldFlats OAI.Hierarchy.VBP OAI.Hierarchy.VF OAI.Hierarchy.VNP OAI.Hierarchy.VP OAI.LinearAlgebra.SpectralBooks.formalOmega OAI.LinearAlgebra.SpectralBooks.stdNormalQuantile
+EDGES.tsv SHA256 0ac9eca563a0492d08b3789c756ac586f4c5f3979912ea74decdbec5218992e5 rows 2202
+EDGES.tsv full path [path withheld]
+Direct external modules across Frozen and Proof 97
+The next table includes private and generated declarations, controls and adapter. Owner files checked against Git blobs and the prebuilt source plan.
+local modules | source SHA256 | pin and file
+Proof | 0b56de706b746cdd220732b7de11e3e3ab5a7362f84dd32f6dd5b2f656f3ec63 | ext:constantterm-gln@9924a353:GaussianModel/Foundations/CostComplexityMeasures/SupportingFunctionalsPrice/FunctionalExistence.lean
+Frozen+Proof | d8bbe2ccb831e0cbfa6937ec33edaef0c5c538ce34dd6fab22a10236493a9703 | ext:constantterm-gln@9924a353:GaussianModel/Ramanujan/HardFields/FarMatrices/CrossingSquare.lean
+Frozen+Proof | e3517d2d2305559b48ca607e6dc434b372e4195187d2f80bf46fbcb9acb89b6b | ext:constantterm-gln@9924a353:GaussianModel/Ramanujan/HardFields/FarMatrices/NetworkComplexity.lean
+Frozen+Proof | 46c38815b611f5854d0b1d31c20afb98f9acf99131675166c2fddead17a08f41 | ext:constantterm-gln@9924a353:GaussianModel/Ramanujan/HardFields/FarMatrices/Tensor.lean
+Frozen+Proof | 2f529251b46cae5e77fbebab9412ea59495f5f7b4299764e2a5b8102677a1d1f | ext:constantterm-gln@9924a353:GaussianModel/Ramanujan/HardFields/FarMatrices/Wires.lean
+Frozen+Proof | 38f0c992397a57c9fbe96df78381b27a38805359ba866621cfd6f37abf3f4267 | ext:constantterm-gln@9924a353:GaussianModel/Ramanujan/HardFields/WireCrossingDiagonalArgument/Defs.lean
+Frozen+Proof | 1a75f6a328ef08835a85f4d5b30de27a2bf987f7dedaf4e7cd9b423263c380fb | ext:constantterm-gln@9924a353:GaussianModel/Ramanujan/HardFields/WireCrossingDiagonalArgument/Main.lean
+Frozen | 20b50c79608b46dcf18bef4088c769ff71fe0ab0c5a51873a95fe816f0979c08 | ext:openai-math@a2bbc6fd:lean/OAI/Computability/VPVNP/Classes.lean
+Proof | fc8249d1f952087e3c7bb819817d9a2dec109e7da3bec44dd07ff98d752f6f7a | ext:openai-math@a2bbc6fd:lean/OAI/Computability/VPVNP/RAMExecution.lean
+Proof | 7267c9e85250ac0ca8b670253156188d844815f4d9c1fb6b126e40beaa56dcfb | ext:openai-math@a2bbc6fd:lean/OAI/Computability/VPVNP/RAMMemory.lean
+Proof | 160eac4698abf7ff6eb674150d2c817fb560f242f39eb9dc623eb2a887ec4e84 | ext:openai-math@a2bbc6fd:lean/OAI/Computability/VPVNP/RAMSerialization.lean
+Proof | f9abf5bff4dcbd8906df357ea262b2f22cf8011d000423479a4860abcc6968d6 | ext:openai-math@a2bbc6fd:lean/OAI/Geometry/HyperbolicGroups/Basic.lean
+Frozen+Proof | 479f69524b9be70f6e73ccd27b6536691d6a17532a41f13d90efc8813a852178 | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/Catalyst.lean
+Frozen+Proof | db43b664c847f116071a7723477f7985791613f17a3f88f986928b9aec95330e | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/CatalystIndependentCopies.lean
+Frozen+Proof | 1a83cd01c085f6e7b08f14482b735e36fa37154da25d0093565a53b8be2ab7dc | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/CatalystSubstitutionCopiesNetwork.lean
+Frozen+Proof | 08cf8fa94fe11e40d96ddd02662ae7568e7566d01db07ba6802633942756c5c2 | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/CatalystSubstitutionHost.lean
+Frozen+Proof | 9d80500fa22f5d77878edf8dea06144bd5fa939a86e8c476c44bd9771f0daacc | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/CatalystSubstitutionInstall.lean
+Frozen | 89c29ac1e77e8ad44e3f5230904a4de463dad465c511bfb183ae24017052beca | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/Classes.lean
+Frozen+Proof | d3c02e05be5153eae339c315a7fc5b226fa87ed9402f41246ba8c5500673bc7e | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/CollapseDescent.lean
+Frozen+Proof | c13a4a814918968a34f48f7afa4aaffe6281621ab53663726cff3db4df2b7a57 | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/CollapseOracle.lean
+Frozen+Proof | f62dbb1ab5e97312a5fe5fae2c33e72e08ba732ed21d26e19d5a0dd3b1d89cc8 | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/CorrectionFrame.lean
+Proof | 948adcc6bfcd095851c12710d4d6384292266cfedf45b852e0f89a113f2945df | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/CubeExclusion.lean
+Proof | 816fec07b683cb2400248c2d821bfa1523ade4e81c12a832ba7f0d2dcc7dfba5 | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/ExcludedCubeExpanders.lean
+Frozen | 2f8a65d281ba91ca63e8c5132732f41991ee7958686ef65ac958a96b6b2467c5 | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/FixedGridCircuit.lean
+Frozen+Proof | 121879b976d700b81165907b5f2170d682bcaf67b27f32ede531a4dc6433ae97 | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/Flat.lean
+Proof | 98fb98c35bf6447f30c6d6a7eb420c6c1888a5b28789348afa1d0d6def24ce17 | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/FlatDiagonal.lean
+Frozen+Proof | 8ee74eaec76019df25ec9ac824733db8d4c0a2fa20993b6183dc43b08ae047b2 | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/FlatFieldTransfer.lean
+Frozen+Proof | 73c958cd9b7c3f3e78b2a9b8699f1ff1dae6b37a9e98618867955c03aef8f6f1 | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/FlatPrices.lean
+Frozen | d202e94103315e850cb0c124b9d6b340ad586b355c0a87ff024e9864cfe6896c | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/GraphClassification.lean
+Frozen | 90950a6165c24ff3ca5a23bc91f713a23f1547542c70b5e5bbacfb9e4112b6f6 | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/GraphContractions.lean
+Frozen | 2295e1209e666d2dfcb4f027f2dbfba990e546f70dbacaa0bbded3de9c54569c | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/GraphWitnessBounds.lean
+Frozen | 2ac4ae85d5db7bfec708d62e6a489608b778710ef4dd77b24db021941fa21561 | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/GraphWitnessSeparation.lean
+Frozen | 4f1d685c09aeb2458bae561e022a3c03f800dcb85dc7d998753e36a069cfeb6f | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/GridGraph.lean
+Proof | 94877cf956cc9e48c42dd1dcdbd0618c126ac0ded0ed7396d20f81c033cff0af | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/GridProgrammed.lean
+Proof | 324f96756de3662c9c384781fa554654406e58574bc47e892f28d24cc3009082 | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/GridScaleEnvelope.lean
+Proof | a04ee9bce27dce68aca690b699ab40d10367cba1883791c24890d2386c17a12c | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/GridTraceConstruction.lean
+Frozen | babd36780571a29d3e151c4ac6aad848d145d272a496b1f7ad6a9fd4e17ebf39 | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/Homogenization.lean
+Frozen | 3e70490030cf11f5e4fb6ab40e324c656800405a0e9436f9becf1567fda19e55 | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/Inclusions.lean
+Frozen | 5fc90c1c293ff04656e637ec324e1f22e0aac877864f331a8f3019681e11e8f0 | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/MatrixBound.lean
+Frozen | 7b1309dde35cfea95caa63a397951b80af564db0ccf822666abf953e1ca83f65 | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/MatrixFieldTransfer.lean
+Frozen | 478dd84810ea98578ed382e84356e7caf7dcd235f744809c287e1398819cdb7a | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/Models.lean
+Frozen+Proof | 2a87ce2ce95c1183506b903842f5ed5fa19039a21d23a298cb58fc3c3b18764f | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/NonlinearExpanders.lean
+Frozen | 34308804bab181ed218b8ccac0de68bf31035c03c022b4edf17219fdbf4ed145 | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/PathWitness.lean
+Frozen+Proof | a8a96988917cc08e776bc84309b486dd1af1409e50b043a9668aa5174d7c8a28 | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/PointwiseCollapse.lean
+Frozen | 90209601ab6e695f206b2c2783dd65a5c81a55deee9b3096ae29b7da9fa18587 | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/TaggedApproximation.lean
+Frozen+Proof | cb50f7b72ae315701fe5d275528b74c753c391535bcafa53b5d75804693ff4c7 | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/TaggedData.lean
+Proof | 70d44c7a987a83db0175523cfeede6b0e89588b05360fd0825c9701359aa75c7 | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/TaggedShorterChronology.lean
+Proof | 00f235aee24b550ebd2ecac928de3af8474e1b0ae8e570704cc316b20d8c9f32 | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/TaggedShorterControlSort.lean
+Proof | 5272fefa8d72c39af96714126d6823f5c36d95a40c374f2e93c4e25f3f54073e | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/TaggedShorterHistoryCost.lean
+Proof | 1064de673595fb4b14c13562f9fa3bc8b688ed22000c84d99d68f49f4e9720b0 | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/TaggedShorterHistoryOrder.lean
+Proof | 0443e0915fa73fcac302f636ba06fe1dfbd88884c3c7e35c9d290df0e414c286 | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/TaggedShorterHistorySort.lean
+Proof | 99385e9b3c207dc7775aeff7975ba5dd3ad813cab681e5a9ed6a1aaad0a84d3a | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/TaggedShorterObservedMemory.lean
+Frozen | 9c9e2a8b5d85910d1038c6a8aa2bc05944907400b330a0435fe1c9cb5130b87f | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/TaggedShorterPair.lean
+Proof | 31813384cf22673097d2bdabba23fb2d17915ab1adb55fe2b9fd0a8db763a55b | ext:openai-math@a2bbc6fd:lean/OAI/Hierarchy/TaggedWideCalendarReduction.lean
+Frozen | 67cfe295effad096987a77fabb344ab6485e1a11eb73fbe41a1dce1f486ba842 | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/ArithmeticExponent.lean
+Frozen | 4b9a493a4b3c561d48d21d8bb88bf6492fa9893feac384059195014fd003939f | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/CharacteristicAlternative.lean
+Proof | ae1378b805720e55c8f308173272ffeb358e9929b16074c2bd37548807d4c990 | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/ClassComparison.lean
+Proof | e9f9ed13670947cf7c7f4b8454989c6472177808c52fa8421f3fb22a9e3070a1 | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/ConcreteSpectrum.lean
+Proof | febeb4dc12473d0d5a4da81002b2ce4c4960f503a1f79ad5d9de786418cafedc | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/Crossing.lean
+Proof | 759cd5914e66fcce304812c4607cfe4979ee96591953b63eebccd3cbdd530e51 | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/DiagonalProduct.lean
+Proof | 355775bdb28eff29a1dc7cc5ed7d96880e7462baf3499efb70215199f4ff1d72 | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/DimensionLaw.lean
+Frozen | 6956d40ecdad1fb0e9ffa5e8620c26937db695314c343466e963dae4ddcfe863 | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/DualExponent.lean
+Frozen+Proof | 7e352ba3b42c68f8a738cc3bbc61ab98bb41ebaef1a69ce1b3bcf1781e4e05aa | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/FinitePlaneCriterion.lean
+Frozen | cc6a365057209f8a9347a8e2afd3ec4d2307ed71e33702e91cb6b7835a78e2e5 | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/GaussianNumeric.lean
+Frozen | 0b778f7622ed0320e33ba2c894955f191ced1232173c20c6aa65c04e46a627c3 | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/GaussianTest.lean
+Proof | e1e74b7248876ffd8e2ce5d61ee21f903c9a9e50e5a88bf8a58f25fc06bf098e | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/GridCubeExtension.lean
+Proof | ada9922f2f9fd8546003a95db4309638a359f40cf3f7d73308c84006c41c69be | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/PolynomialOverhead.lean
+Proof | ef94c9e4c2012102e5c556e76331045832d118707fca556167c48cede0570968 | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/PriceOrdinary.lean
+Proof | 502c7bdc5d93ac877db4dad0b2594df7f82703f7caf041481036c3091b1c34eb | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/PriceSelection.lean
+Frozen | 801af331f50a22667a36dbf0068afdaabd29349715ad4eb3a1588d85623e436b | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/Rank.lean
+Frozen+Proof | ae165cfd26faa7dd1e63986d5a1ec5df006383589a41b153a38e70d458004f3e | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/RawLogPrice.lean
+Proof | 7836dd45b89e8b8b92eaed82459017e31dbf921a23de5907ccdc6dec2dc31323 | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/RawPriceTransport.lean
+Proof | 4464f01ea475c8241dd911319dd8ad65c60b9242340a736c1bff2c7469f580d2 | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/SiteTensor/ComparisonBound.lean
+Proof | 25f8e0c52c6624aaea7a78120da001c55a5059a20ed9144bd88b1dd1a0658ccd | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/SiteTensor/Diagonal.lean
+Proof | 753eb3cb4720c796c675481ede7acb81d9e842a9368edd3abc5a9cd572f9b0b8 | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/SiteTensor/DiagonalEmbedding.lean
+Proof | 5e1e169c363480065433266e52b486d4887f71a1baf14a2744e6a546a14dce58 | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/SiteTensor/Nonzero.lean
+Proof | 12b0d0eac9c1f635359ab1c6ebe5b8e6fc323804fda6f2c418ea1461a9baa436 | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/SiteTensor/Push.lean
+Frozen+Proof | 1a03dc96ebde755e908df2595c3d3e6f1869ab86af2830959e582fe7b7280148 | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/SiteTensor/Quotient.lean
+Frozen+Proof | 1e90d70ab1c78ddbc99a4636f8697428cd03530af1e92ceed85c6cbed1f49ee0 | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/SiteTensor/Raw.lean
+Proof | a8fd4274b2e0cd435e414eb1a7708670756e8bc90419ca17e7d43a43bf8e84fd | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/SiteTensor/SumDef.lean
+Frozen+Proof | eb28fad34300340f34c0c60cfbf49511bb52a3fee2b5459ed8d664a72d0654d4 | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/SpectralSpace.lean
+Frozen+Proof | 887e3a28a2eb9ccac720ccb63d285c1e6c5ec476021e3d269df1e68debfa91f6 | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/Spectrum.lean
+Frozen+Proof | 458757713923c14c5fd3593edc9e9a3efe68bfd06cef2934f0d6bfb0b351ec8f | ext:openai-math@a2bbc6fd:lean/OAI/LinearAlgebra/SpectralBooks/TensorSemiring.lean
+Frozen+Proof | e66a53d0ab3d733ecce38b710397cfe71c57ab08811b9db8ba9f77b0707d7fe1 | ext:openai-math@a2bbc6fd:lean/OAI/ThreeFlat/BitNetwork.lean
+Frozen | 642d33285a010924e63f187e2399a7b79238f55a86759f89140b9adb207f5428 | ext:openai-math@a2bbc6fd:lean/OAI/ThreeFlat/BitNetwork/PinMap.lean
+Proof | 814109d6e1beced7c86bf58d2cadc8bddb4af5e25dc745b8928dc0c586dc8c77 | ext:openai-math@a2bbc6fd:lean/OAI/ThreeFlat/BitNetwork/UsedHidden.lean
+Proof | 18a57d5bb99cdedd487d6460ff8e6ce7cd0b5f10b81b36394d19996798ff9882 | ext:openai-math@a2bbc6fd:lean/OAI/ThreeFlat/BitNetworkGlue.lean
+Proof | 99bc156a03d1e381f8495cac6075055a2a2e4fc39b3ea91ae87081c679d86b3e | ext:openai-math@a2bbc6fd:lean/OAI/ThreeFlat/Diagonal/TraceSlotOrder.lean
+Proof | c62f43f1aaa6c1fd61b9c263aacd07a8742c326232612ee63071d229ab5345f5 | ext:openai-math@a2bbc6fd:lean/OAI/ThreeFlat/ExpanderBasic.lean
+Proof | 4fe1b204c9de35fc7b24dc3c204ace94cc89b9cfb1bd0b12ed04f0a9f60b91c5 | ext:openai-math@a2bbc6fd:lean/OAI/ThreeFlat/LocalTableNetwork.lean
+Proof | 3571df176e12114ed654c9ff6f450fde203cddc46428395620f62d1cb3be5253 | ext:openai-math@a2bbc6fd:lean/OAI/ThreeFlat/PrefixFlags.lean
+Frozen | a665ed322090c6c71d0ccc93955f3e1c27289112991433a2589d1b27165e192e | ext:openai-math@a2bbc6fd:lean/OAI/ThreeFlat/Routing/CallTagSort.lean
+Proof | 3ed54a63a1469fbeea1717c53c3801f8b16dc34d8f2f5b5413023ce52f322b48 | ext:openai-math@a2bbc6fd:lean/OAI/ThreeFlat/Routing/CompareBits.lean
+Proof | e7e7bf1b87111dc9df86864143a90f6dee24612c6894dcef18a045e21a0a263d | ext:openai-math@a2bbc6fd:lean/OAI/ThreeFlat/Routing/CompareWord.lean
+Frozen | 709fbd67a027477d6cc22b640e5ee6cf03d7c8fe5c4eef159ea50a9cf2463977 | ext:openai-math@a2bbc6fd:lean/OAI/ThreeFlat/Routing/Lookup.lean
+Proof | dbb4d8030a5329cac0318f01a30f08964f4a8750ab273de0cceddfc7e70107b7 | ext:openai-math@a2bbc6fd:lean/OAI/ThreeFlat/Routing/SwitchPins.lean
+Frozen+Proof | fd664f1a39bf8f302cc62115c028c68a41759606a6a060d63d33c882e8f82a85 | ext:openai-math@a2bbc6fd:lean/OAI/ThreeFlat/Routing/TypedWiring.lean
+DIRECT SOURCE CHECK PASS
+AUDIT OK

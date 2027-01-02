@@ -1,0 +1,111 @@
+Closed application of the planar crossing implication
+LOCK f181f37e36f95d19c9974580c79e4a6f2caa198c812dec41014226e726bdd687 bridge
+mode bridge GaussianModel.Foundations.PlanarCrossing.Main OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Complete OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.GeomImpl
+Lean 4.34.1 5045d0056413266e57c625dcd7c365b10e377c52
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+constantterm-gln 9924a353b78b2920c20fdf585ae0e302d6206451
+openai-math 0364b3e06d1c3b91010358658966a9ae79491f15
+
+Official replay directory [path withheld]
+Query directory [path withheld]
+SHA256 f181f37e36f95d19c9974580c79e4a6f2caa198c812dec41014226e726bdd687 Frozen.lean
+SHA256 12573ee938b128717fc8e83ce884bd65775267b829b75617edee60eb2ea089b2 Proof.lean
+SHA256 94ad00d43ad01ca87444a7b5e9ccc17fdf77fc0d9cec002c4be123be04cccb15 Frozen.olean
+SHA256 a6f250566b03496143974f621d65771aace972a165f7944d9eeb1845f0704958 Proof.olean
+SHA256 7acea33d91dec6b8ed7dd2cd5691c5f9ac5d6ea97ff2111c7d1e5ad7b9c7f9c3 REPLAY.log
+SHA256 ed644ff7ebbf9c6dc2d4ab093051908e82512357822fb6785654487e2a7d59f7 check_frozen_lean_core.py
+SHA256 5c03943f6ad79ac87a573df3d0369467df8aeb150bcb1275c5af51e1fba5bd59 plan.json
+SHA256 4cc5e81c768da5682f3e892e9c519c07b95459b75092ef4f22ae613022b5d50c dependencies.jsonl
+SHA256 7b5e85fea3c4d040819b531176879a111a92629ae9a82ce30f4dc11f33d6a998 inspect.log
+SHA256 a3a8e48f56067d7f07a07bd429ebd92bf07476840f3c4ca1dbcc97c819e51a99 run_trace.py
+SHA256 7bc3eb6e9e6351612dfe45ae83eaea5b431fcc2dc31cb297dc2ec6cdd66e6beb read_trace.py
+SHA256 f2e5902835cb4bc4216253213dcf4c8c0d3f6f2903d74a2c78b7895a69f5f67f FinalClosure.lean
+SHA256 82ba0e07e7935f901e10d1283c3e7ffd9f2ff77bdee2cacdcbbcd61dce595489 driver.log
+SHA256 199b4bf84b8659e74dc882167bd2aca2b0336564a5b81d69ee42bf273bf296e9 trace.tsv
+
+PASS transcript() verified both source digests and the full FORMAT 2 replay.
+PASS Gate 1 and replay have identical import and lock rows and identical Frozen.olean bytes.
+PASS The replay directory was first in LEAN_PATH. The query imports Proof only.
+PASS The kernel entries for Statement, Consumer, adapter, supplier, core and application have the required endpoints and application bodies.
+FinalCheck.application = Frozen.adapter frozenCore : OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.HasFlat (EuclideanSpace ℝ (Fin 2)) ℚ
+Frozen.adapter = fun h => h GaussianFoundations.Seed.claim
+
+Imported environment 10888 modules, exactly the Gate 1 inventory plus Proof.
+Exact upstream inventory 78 constantterm-gln and 64 openai-math modules, all source and object digests matched.
+Other roots Aesop, Batteries, Frozen, ImportGraph, Init, Lean, LeanSearchClient, Mathlib, Plausible, Proof, ProofWidgets, Qq, Std and Lake.Util.Casing
+Only BSD.Flat.Dim modules loaded Dim.Accessor, Dim.Approx, Dim.BV, Dim.GeomImpl, Dim.Plane.Plane, Dim.Precision
+PASS No common declaration names across GLN and OAI, including generated names. Neither project defines MvPolynomial.coeff here.
+Within-project equation lemmas reported by multiple modules 32 names. Traversal uses the kernel module index for each declaration.
+
+Traversal uses env.checked.get with private declarations visible and recursively follows ConstantInfo.getUsedConstantsAsSet.
+This covers types, values including opaque values, constructor lists and recursor families. Counts include the root.
+Each reachable axiom set was checked against collectAxioms and the three permitted names.
+supplier GaussianFoundations.Seed.claim 32823 constants 1188 modules 78 GLN 0 OAI [propext, Classical.choice, Quot.sound]
+adapter Frozen.adapter 32961 constants 1199 modules 78 GLN 5 OAI [propext, Classical.choice, Quot.sound]
+core frozenCore 44577 constants 1603 modules 2 GLN 62 OAI [propext, Classical.choice, Quot.sound]
+application FinalCheck.application 50723 constants 1760 modules 78 GLN 62 OAI [propext, Classical.choice, Quot.sound]
+The application count includes one extra module, FinalClosure, which owns only the local application in this traversal.
+PASS application closure = core closure union adapter closure union {FinalCheck.application}
+PASS All supplier references occur in the adapter. The core is independent of the supplier theorem and its module.
+Frozen references in core Frozen.Demand Frozen.Fits Frozen.Fits._proof_1 Frozen.Statement Frozen.good
+Frozen references in application Frozen.Consumer Frozen.Demand Frozen.Fits Frozen.Fits._proof_1 Frozen.Statement Frozen.adapter Frozen.good
+ABSENT Frozen.satisfier, Frozen.excluded and Frozen.boundary from the application closure.
+ABSENT GaussianFoundations.Seed.claim, Frozen.adapter, and GaussianFoundations.Seed.Rounds from the core closure.
+ABSENT BSD.Flat.Dim.Close, BSD.Flat.Dim.DimFinal and BSD.Flat.Dim.final_hasFlat from the imported environment and every closure.
+ABSENT ALP12 and every project-12 module from the imported environment and every closure. Exact allowlist checked, including rejection of P, Q, ALP12 and ArithmeticProofFramework roots.
+ABSENT Dim.GeomImpl.all_flats and Dim.GeomImpl.no_cube from the application closure.
+
+Paths of direct kernel references
+FinalCheck.application -> Frozen.adapter -> GaussianFoundations.Seed.claim
+FinalCheck.application -> frozenCore -> _private.Proof.0.nonTree -> OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.menu_complete
+FinalCheck.application -> frozenCore -> _private.Proof.0.nonTree -> _private.Proof.0.builtOfSupply -> _private.Proof.0.oneScale -> _private.Proof.0.twoGenerators -> GaussianFoundations.Seed.Near.mem
+FinalCheck.application -> frozenCore -> _private.Proof.0.planeOfFour -> _private.Proof.0.squareLimit -> _private.Proof.0.roofZoom -> _private.Proof.0.roofBounds -> OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.quad_strong
+FinalCheck.application -> frozenCore -> _private.Proof.0.planeOfFour -> _private.Proof.0.cubeOfLimit -> OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.GeomImpl.of_cube
+
+Direct references from reachable local declarations to pinned project declarations
+FinalClosure ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/LiftDefs.lean
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.HasFlat
+Frozen ext:constantterm-gln@9924a353:GaussianModel/Foundations/PlanarCrossing/Defs.lean
+  GaussianFoundations.Seed.Claim, GaussianFoundations.Seed.IsThin, GaussianFoundations.Seed.crossing, GaussianFoundations.Seed.nearSpan, GaussianFoundations.Seed.ofInt
+Frozen ext:constantterm-gln@9924a353:GaussianModel/Foundations/PlanarCrossing/Main.lean
+  GaussianFoundations.Seed.claim
+Frozen ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/LiftDefs.lean
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.HasFlat
+Proof ext:constantterm-gln@9924a353:GaussianModel/Foundations/PlanarCrossing/ApproximateSpans.lean
+  GaussianFoundations.Seed.Near.mem
+Proof ext:constantterm-gln@9924a353:GaussianModel/Foundations/PlanarCrossing/Defs.lean
+  GaussianFoundations.Seed.Claim, GaussianFoundations.Seed.CrossingBuilt, GaussianFoundations.Seed.IsSquare, GaussianFoundations.Seed.IsThin, GaussianFoundations.Seed.IsThin._proof_1, GaussianFoundations.Seed.Near, GaussianFoundations.Seed.crossing, GaussianFoundations.Seed.crossing._proof_1, GaussianFoundations.Seed.nearSpan, GaussianFoundations.Seed.ofInt, GaussianFoundations.Seed.ofInt_apply
+Proof ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/Diagonal.lean
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.wire, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ten.wire_nz
+Proof ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/Dim/Accessor.lean
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.allowed_iff
+Proof ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/Dim/Approx.lean
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Allowed, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Plane, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.euclid
+Proof ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/Dim/GeomImpl.lean
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.GeomImpl.closed, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.GeomImpl.of_cube, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.GeomImpl.pull, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.GeomImpl.realize, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.GeomImpl.scale
+Proof ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/Dim/Plane/Plane.lean
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Plane.E, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Plane.emb, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Plane.symm_dist
+Proof ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/Gate.lean
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Box.alphabet, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Box.coord, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Box.coord_eq, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Gate, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Gate.digital, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ker.Factor, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ker.In.factor, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ker.ofFactors, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ker.ofFactors_val, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.instMembershipGate
+Proof ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/Iso.lean
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Box.Iso.mk, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Box.Iso.toEquiv, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ten.Iso, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ten.Iso.mk, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ten.Iso.mul, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ten.Iso.piMul, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ten.Iso.piReindex, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ten.Iso.piSum, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ten.Iso.trans
+Proof ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/Kernel.lean
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ker.act_apply
+Proof ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/Lift/Combo.lean
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Term.src
+Proof ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/Lift/Complete.lean
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.MenuApprox, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.MenuApprox.iso, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.MenuSupply, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.WordTerm, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.menu_complete, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.wordProduct
+Proof ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/LiftDefs.lean
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.HasFlat, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ker.Digital, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Combo, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Small, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Term, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Torus, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Whole, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.whole_rat, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Modular
+Proof ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/Semiring.lean
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.rate_gap
+Proof ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/TF.lean
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Normalized, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.dist, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.mul, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.toFun
+Proof ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/TensorDefs.lean
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Box.I, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Box.fmt, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Box.leg, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ker, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ker.act, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ker.val, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ten, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ten.NZ, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ten.NZ.mul, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ten.instMul, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ten.instPowNatOfCommMonoid, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ten.pi, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ten.pi_val, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ten.toBox, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ten.val, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ten.wire, OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ten.wire_val
+Proof ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/H/HFormat.lean
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Format.agrees
+Proof ext:openai-math@0364b3e0:lean/OAI/NumberTheory/BirchSwinnertonDyer/CATBasic.lean
+  OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.Busemann, OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.CAT0, OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.IsMix, OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.IsMix.eq_mix, OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.clip, OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.clip_mem, OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.dist_mid_sq_le, OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.dist_mix_le, OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.dist_mix_left, OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.dist_mix_mix, OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.dist_mix_mix_le, OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.dist_mix_sq_le, OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.in_half, OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.instBusemann, OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.mid, OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.mid._proof_1, OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.mix, OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.mix.congr_simp, OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.mix_clip, OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.mix_mix, OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.mix_one, OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.mix_zero, OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.quad_strong
+
+PASS Frozen.adapter frozenCore uses GaussianFoundations.Seed.claim and supplies OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.HasFlat (EuclideanSpace ℝ (Fin 2)) ℚ

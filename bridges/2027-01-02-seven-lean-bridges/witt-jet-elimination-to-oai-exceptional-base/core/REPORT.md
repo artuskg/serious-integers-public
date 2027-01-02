@@ -1,0 +1,22 @@
+# Exceptional bases for one truncated Witt vector
+
+The closed term `Frozen.adapter frozenCore` proves the pinned `OAI.NumberTheory.ABC.Zero.BadBound`. A separate OAI-only replay checks `ConsumerCheck.applyBound` with that exact proposition as its explicit parameter. This keeps the two declarations of `MvPolynomial.coeff` found in X1 out of a common environment. The original joint import of GLN and the full vanishing consumer remains obstructed.
+
+## Bounds and proof
+
+Let `s ≥ 1`, let `K` be any field of characteristic the prime `p`, and take a nonzero OAI Witt polynomial on one length-`s` vector. For an order threshold `θ`, cover the base slots of all shifts satisfying `Low (wt p) θ`. All degree and order predicates are OAI's own. Neither sharper bound requires perfection of K.
+
+* **T1.** For `A = 0`, weighted degree zero forces a nonzero constant, so the cover at order `p^(s−1)` is empty. For positive A set `B = 3(sA+2)^(s+1)`. If `p > B` and the degree is at most `A p^(s−1)`, the cover has size at most `B < (8A)^(2^s)`. The adapter takes this explicit cutoff to the eventual assertion in `BadBound`.
+* **T4.** For positive integers A and θ, if `p > (sA+2)^s` and the degree is at most `Aθ`, the order-θ cover has size at most `(sA+2)^(s+1)`.
+
+The transport in `Proof.lean` lines 4–202 reindexes slots, identifies their monomial weights, commutes shifting with extension of scalars and translates order at the trivial valuation. For T1, `direct_cover` passes the elimination hypothesis to `twisted_cover`. At lines 232–234 that hypothesis supplies the polynomial, its nonvanishing, its degree bound and the estimate used at size zero and loss one. The Frobenius twist on the embedded field is injective, so pulling back the roots of the univariate polynomial preserves the count. Lines 283–341 prove the strict comparison and descend the cover.
+
+For T4, lines 343–526 stop with the last determinant before extracting a simple vanishing condition. With `D = (sA+2)^(s+1)`, the resulting first-slot polynomial has degree at most a positive `w` and root multiplicity at least `⌈w/D⌉` at each required base. Summing multiplicities bounds the number of distinct bases by D. Pullback along the embedding into the algebraic closure gives the result over K. The two arguments are combined at lines 528–538. The construction adapts the earlier local transport and multiplicity drafts to the restricted import set, with the shift identities proved here from the slot maps. The source archive manifest has SHA-256 `5b0a110983febaaf68e46e5594374d9176f2bb0a61e1da3501206dc58a7349d1`.
+
+## Replay and scope
+
+Lean 4.34.1, Mathlib `d13f23b7`, GLN `9924a353` and OAI `0364b3e0` were used locally in serial runs at nice 19 with a 36,000 MB cap. Both orders of GLN Main and OAI Zero.Statement compiled with Mathlib. The checked replay of `Proof` includes `Frozen` and its imports in one fresh kernel. It passed the seven axiom checks and rejected the invalid private helper. All reported axiom lists are exactly `propext`, `Classical.choice` and `Quot.sound`.
+
+`FINAL_CLOSURE.log` records the free-argument check, the stored calls and the declaration walks. The first conjunct passes its free argument to `direct_cover`, which passes it to `twisted_cover`. The kernel term applies it to all 16 arguments and eliminates the resulting existential. The core has no path to `Frozen.supply` or `WittJet.jet_elimination`. The closed BadBound term uses `Frozen.adapter → Frozen.boundT1 → Frozen.supply → WittJet.jet_elimination`. T1 uses the same supplier. T4 uses the descent lemmas independently. The closures contain 37,598 declarations for the core, 37,827 for the closed application, 37,816 for T1 and 37,600 for T4, each including its root. All four exclude `sorryAx`. The 2,507 names in 39 GLN modules and 88 names in four OAI modules have empty intersection, even when code generation entries are included.
+
+`CONSUMER_REPLAY.log` records the separate fresh replay. The explicit argument of `ConsumerCheck.applyBound` and the body of `Frozen.Consumer` are both literally the constant `OAI.NumberTheory.ABC.Zero.BadBound` owned by the same pinned object. The consumer applies `Vanishing.target_of_aux_bad Count.auxBound` to that argument. Its 45,396-declaration closure excludes both the native `Zero.badBound` proof and `sorryAx`. The result in that environment is the conditional implication to `Vanishing.TargetLemma`. There is no single-environment replay of a closed TargetLemma here. Independent specification review remains separate.

@@ -1,0 +1,147 @@
+@Frozen.HasOrder : {K : Type} → [Field K] → PowerSeries K → ℕ → Prop
+def Frozen.HasOrder : {K : Type} → [Field K] → PowerSeries K → ℕ → Prop :=
+fun {K} [Field K] f n => (∀ r < n, (PowerSeries.coeff r) f = 0) ∧ (PowerSeries.coeff n) f ≠ 0
+@Frozen.W : {K : Type} → [Field K] → (Fin 5 → PowerSeries K) → Fin 5 → PowerSeries K
+def Frozen.W : {K : Type} → [Field K] → (Fin 5 → PowerSeries K) → Fin 5 → PowerSeries K :=
+fun {K} [Field K] f i => (Matrix.of fun k j => (⇑PowerSeries.derivative)^[↑k] (f (i.succAbove j))).det
+@Frozen.D : {K : Type} → [inst : Field K] → (Fin 5 → PowerSeries K) → Fin 5 → LaurentSeries K
+def Frozen.D : {K : Type} → [inst : Field K] → (Fin 5 → PowerSeries K) → Fin 5 → LaurentSeries K :=
+fun {K} [Field K] f i =>
+  (HahnSeries.ofPowerSeries ℤ K) (Frozen.W f i) / ∏ j, (HahnSeries.ofPowerSeries ℤ K) (f (i.succAbove j))
+Frozen.signedV : (K : Type) → [Field K] → (Fin 5 → ℕ) → Fin 5 → K
+def Frozen.signedV : (K : Type) → [Field K] → (Fin 5 → ℕ) → Fin 5 → K :=
+fun K [Field K] m i => ∏ j, ∏ k > j, (↑(m (i.succAbove k)) - ↑(m (i.succAbove j)))
+Frozen.Row : (Fin 5 → ℕ) → ℕ → ℕ → ℕ → Prop
+def Frozen.Row : (Fin 5 → ℕ) → ℕ → ℕ → ℕ → Prop :=
+fun m a b c => 0 < a ∧ a < b ∧ b < c ∧ (List.ofFn m).Perm [0, 0, a, b, c]
+Frozen.Strict : (Fin 5 → ℕ) → Prop
+def Frozen.Strict : (Fin 5 → ℕ) → Prop :=
+fun m => ∃ a b c, Frozen.Row m a b c
+Frozen.Expansions : (K : Type) → Type → [Field K] → Type
+structure Frozen.Expansions (K P : Type) [Field K] : Type
+number of parameters: 3
+fields:
+  Frozen.Expansions.g : ℕ
+  Frozen.Expansions.d : ℕ
+  Frozen.Expansions.S : Finset P
+  Frozen.Expansions.T : Finset P
+  Frozen.Expansions.f : P → Fin 5 → PowerSeries K
+  Frozen.Expansions.m : P → Fin 5 → ℕ
+  Frozen.Expansions.w : P → ℕ
+constructor:
+  Frozen.Expansions.mk {K P : Type} [Field K] (g d : ℕ) (S T : Finset P) (f : P → Fin 5 → PowerSeries K)
+    (m : P → Fin 5 → ℕ) (w : P → ℕ) : Frozen.Expansions K P
+@Frozen.chi : {K P : Type} → [inst : Field K] → Frozen.Expansions K P → ℤ
+def Frozen.chi : {K P : Type} → [inst : Field K] → Frozen.Expansions K P → ℤ :=
+fun {K P} [Field K] x => 2 * ↑x.g - 2 + ↑x.S.card
+@Frozen.divisorBound : {K P : Type} → [inst : Field K] → Frozen.Expansions K P → P → Fin 5 → ℤ
+def Frozen.divisorBound : {K P : Type} → [inst : Field K] → Frozen.Expansions K P → P → Fin 5 → ℤ :=
+fun {K P} [Field K] x p i => if p ∈ x.S then ↑(x.m p i) - 6 else 0
+@Frozen.Hyp : {K P : Type} → [inst : Field K] → Frozen.Expansions K P → Prop
+structure Frozen.Hyp {K P : Type} [Field K] (x : Frozen.Expansions K P) : Prop
+number of parameters: 4
+fields:
+  Frozen.Hyp.positive : 0 < x.d
+  Frozen.Hyp.sections : ∀ (p : P) (i : Fin 5), Frozen.HasOrder (x.f p i) (x.m p i)
+  Frozen.Hyp.generates : ∀ (p : P), ∃ i, x.m p i = 0
+  Frozen.Hyp.relation : ∀ (p : P), ∑ i, x.f p i = 0
+  Frozen.Hyp.support : ∀ (p : P), p ∈ x.S ↔ ∃ i, 0 < x.m p i
+  Frozen.Hyp.degree : ∀ (i : Fin 5), ∑ p ∈ x.S, x.m p i = x.d
+  Frozen.Hyp.ordinary : ∀ (p : P), Frozen.HasOrder (Frozen.W (x.f p) 4) (x.w p)
+  Frozen.Hyp.covers : x.S ⊆ x.T
+  Frozen.Hyp.finite : ∀ p ∉ x.T, x.w p = 0
+  Frozen.Hyp.weight : ∑ p ∈ x.T, ↑(x.w p) = 4 * ↑x.d + 6 * (2 * ↑x.g - 2)
+constructor:
+  Frozen.Hyp.mk {K P : Type} [Field K] {x : Frozen.Expansions K P} (positive : 0 < x.d)
+    (sections : ∀ (p : P) (i : Fin 5), Frozen.HasOrder (x.f p i) (x.m p i)) (generates : ∀ (p : P), ∃ i, x.m p i = 0)
+    (relation : ∀ (p : P), ∑ i, x.f p i = 0) (support : ∀ (p : P), p ∈ x.S ↔ ∃ i, 0 < x.m p i)
+    (degree : ∀ (i : Fin 5), ∑ p ∈ x.S, x.m p i = x.d)
+    (ordinary : ∀ (p : P), Frozen.HasOrder (Frozen.W (x.f p) 4) (x.w p)) (covers : x.S ⊆ x.T)
+    (finite : ∀ p ∉ x.T, x.w p = 0) (weight : ∑ p ∈ x.T, ↑(x.w p) = 4 * ↑x.d + 6 * (2 * ↑x.g - 2)) : Frozen.Hyp x
+Frozen.Statement : Prop
+def Frozen.Statement : Prop :=
+∀ (K P : Type) [inst : Field K] [CharZero K] (x : Frozen.Expansions K P),
+  Frozen.Hyp x →
+    (∀ (p : P) (i : Fin 5),
+        Frozen.D (x.f p) i ≠ 0 ∧ Frozen.divisorBound x p i ≤ HahnSeries.order (Frozen.D (x.f p) i)) ∧
+      ↑x.d ≤ 6 * Frozen.chi x ∧
+        (∀ p ∈ x.S,
+            ¬Frozen.Strict (x.m p) →
+              ↑x.d + 1 ≤ 6 * Frozen.chi x ∧
+                ∀ (i : Fin 5), Frozen.divisorBound x p i + 1 ≤ HahnSeries.order (Frozen.D (x.f p) i)) ∧
+          (∀ p ∈ x.S, ∀ (i : Fin 5), x.m p i = 0 → (Frozen.D (x.f p) i).coeff (-6) = Frozen.signedV K (x.m p) i) ∧
+            (↑x.d = 6 * Frozen.chi x →
+              (∀ (p : P) (i : Fin 5), HahnSeries.order (Frozen.D (x.f p) i) = Frozen.divisorBound x p i) ∧
+                (∀ p ∈ x.S, Frozen.Strict (x.m p)) ∧
+                  ∀ p ∈ x.S, ∀ (i : Fin 5), x.m p i = 0 → (Frozen.D (x.f p) i).coeff (-6) ≠ 0)
+Frozen.Consumer : Prop
+def Frozen.Consumer : Prop :=
+∀ (K P : Type) [inst : Field K] [CharZero K] (x : Frozen.Expansions K P),
+  Frozen.Hyp x →
+    ↑x.d = 6 * Frozen.chi x →
+      (∃ a b c,
+          (∀ p ∈ x.S, Frozen.Row (x.m p) (a p) (b p) (c p)) ∧
+            ∑ p ∈ x.S, (↑(a p) + ↑(b p) + ↑(c p)) = 30 * Frozen.chi x) ∧
+        (∀ p ∉ x.S, (Frozen.D (x.f p) 4).coeff 0 ≠ 0) ∧
+          (∀ p ∈ x.S, HahnSeries.order (Frozen.D (x.f p) 4) + 6 = ↑(x.m p 4)) ∧
+            ∀ p ∈ x.S,
+              x.m p 4 = 0 →
+                (Frozen.D (x.f p) 4).coeff (-6) = Frozen.signedV K (x.m p) 4 ∧ Frozen.signedV K (x.m p) 4 ≠ 0
+Frozen.adapter : Frozen.Statement → Frozen.Consumer
+Frozen.cubicCoeff : Option ℂ → ℕ → Fin 5 → ℂ
+def Frozen.cubicCoeff : Option ℂ → ℕ → Fin 5 → ℂ :=
+fun x x_1 =>
+  match (motive := Option ℂ → ℕ → Fin 5 → ℂ) x, x_1 with
+  | Option.some t, 0 => ![1, 3 * t, 3 * t ^ 2, t ^ 3, -(1 + t) ^ 3]
+  | Option.some t, 1 => ![0, 3, 6 * t, 3 * t ^ 2, -3 * (1 + t) ^ 2]
+  | Option.some t, 2 => ![0, 0, 3, 3 * t, -3 * (1 + t)]
+  | Option.some val, 3 => ![0, 0, 0, 1, -1]
+  | Option.none, 0 => ![0, 0, 0, 1, -1]
+  | Option.none, 1 => ![0, 0, 3, 0, -3]
+  | Option.none, 2 => ![0, 3, 0, 0, -3]
+  | Option.none, 3 => ![1, 0, 0, 0, -1]
+  | x, n.succ.succ.succ.succ => 0
+Frozen.cubicOrder : Option ℂ → Fin 5 → ℕ
+def Frozen.cubicOrder : Option ℂ → Fin 5 → ℕ :=
+fun x =>
+  match (motive := Option ℂ → Fin 5 → ℕ) x with
+  | Option.none => ![3, 2, 1, 0, 0]
+  | Option.some t => if t = 0 then ![0, 1, 2, 3, 0] else if t = -1 then ![0, 0, 0, 0, 3] else 0
+Frozen.good : Frozen.Expansions ℂ (Option ℂ)
+def Frozen.good : Frozen.Expansions ℂ (Option ℂ) :=
+{ g := 0, d := 3, S := {Option.none, Option.some 0, Option.some (-1)},
+  T := {Option.none, Option.some 0, Option.some (-1)}, f := fun p i => PowerSeries.mk fun n => Frozen.cubicCoeff p n i,
+  m := Frozen.cubicOrder, w := fun x => 0 }
+@Frozen.NontrivialCase : {K P : Type} → [inst : Field K] → Frozen.Expansions K P → Prop
+def Frozen.NontrivialCase : {K P : Type} → [inst : Field K] → Frozen.Expansions K P → Prop :=
+fun {K P} [Field K] x =>
+  0 < Frozen.chi x ∧ 0 < x.d ∧ (∃ p, p ∉ x.S) ∧ (∃ p ∈ x.S, Frozen.Strict (x.m p)) ∧ ∃ p ∈ x.S, ¬Frozen.Strict (x.m p)
+Frozen.cubicRows : Frozen.Row (Frozen.good.m (Option.some 0)) 1 2 3 ∧ ¬Frozen.Strict (Frozen.good.m (Option.some (-1)))
+Frozen.cubicSections : ∀ (p : Option ℂ) (i : Fin 5), Frozen.HasOrder (Frozen.good.f p i) (Frozen.good.m p i)
+Frozen.cubicRelation : ∀ (p : Option ℂ), ∑ i, Frozen.good.f p i = 0
+Frozen.cubicOrdinary : ∀ (p : Option ℂ), Frozen.HasOrder (Frozen.W (Frozen.good.f p) 4) 0
+Frozen.satisfier : Frozen.NontrivialCase Frozen.good ∧ Frozen.Hyp Frozen.good
+Frozen.bad : Frozen.Expansions ℂ (Option ℂ)
+def Frozen.bad : Frozen.Expansions ℂ (Option ℂ) :=
+have __src := Frozen.good;
+{ g := __src.g, d := __src.d, S := __src.S, T := __src.T,
+  f := fun p i => if i = 4 then -Frozen.good.f p i else Frozen.good.f p i, m := __src.m, w := __src.w }
+Frozen.excluded : ¬Frozen.Hyp Frozen.bad
+Frozen.edge : Frozen.Expansions ℚ (Fin 3)
+def Frozen.edge : Frozen.Expansions ℚ (Fin 3) :=
+{ g := 0, d := 6, S := Finset.univ, T := Finset.univ,
+  f :=
+    have z := PowerSeries.X;
+    ![![z, z ^ 3, z ^ 6, 1, -(1 + z + z ^ 3 + z ^ 6)], ![z ^ 3, 1, -(1 + z + z ^ 3 + z ^ 6), z, z ^ 6],
+      ![z ^ 2, z ^ 3, 1, z ^ 5, -(1 + z ^ 2 + z ^ 3 + z ^ 5)]],
+  m := ![![1, 3, 6, 0, 0], ![3, 0, 0, 1, 6], ![2, 3, 0, 5, 0]], w := fun x => 4 }
+Frozen.edgeW : ∀ (p : Fin 3), Frozen.W (Frozen.edge.f p) 4 = ![-540, 540, 180] p * PowerSeries.X ^ 4
+Frozen.edgeHyp : Frozen.Hyp Frozen.edge
+Frozen.edgeCoefficient : (Frozen.D (Frozen.edge.f 0) 4).coeff (-6) = -540
+Frozen.boundary : Frozen.Hyp Frozen.edge ∧
+  ↑Frozen.edge.d = 6 * Frozen.chi Frozen.edge ∧
+    (Frozen.D (Frozen.edge.f 0) 4).coeff (-6) = -540 ∧
+      Frozen.signedV ℚ (Frozen.edge.m 0) 4 = -540 ∧
+        Frozen.signedV ℂ (Frozen.good.m (Option.some 0)) 4 = 12 ∧
+          Frozen.signedV ℂ (Frozen.good.m (Option.some 0)) 0 = -12 ∧
+            Frozen.signedV ℂ (Frozen.good.m (Option.some (-1))) 0 = 0 ∧ Frozen.signedV ℚ ![0, 0, 0, 1, 2] 0 = 0

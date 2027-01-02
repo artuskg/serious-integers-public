@@ -1,0 +1,310 @@
+verify_spec.py  python=3.15.3  [path withheld]
+
+=== A. Text checks (packet read as text only) === (t=0.0s)
+  sha256 f21ec2b8d68c03651ac1329b35ee5782f426b3157ca12167ac66ce0c2efc5c82  CLAIM.md (2170 bytes, 34 lines)
+  sha256 bc9805b94096f43577a29d1832ad0f1852bab438eb6859da247c8864ce5c3866  Frozen.lean (6937 bytes, 167 lines)
+  sha256 9a83dcbf642993b80d830cbf0fac7ff82697622b763aa692cb4a977bacb09679  TYPES.txt (6007 bytes, 92 lines)
+  sha256 1d251a398162ef26a981e2a2d2923b0b5ae12b8f16271647cf22aa1147dd79a8  refs/CrossingDefs.lean (1059 bytes, 29 lines)
+  sha256 ae33968decdcdf1a39b2ac879c909450c7a7164017cf864ea0cb27e8c17d27e6  refs/Route.lean (11485 bytes, 260 lines)
+  non-ASCII inventory of Frozen.lean:
+    U+00AC Sm NOT SIGN                                 x6
+    U+00B7 Po MIDDLE DOT                               x5
+    U+00D7 Sm MULTIPLICATION SIGN                      x11
+    U+03B1 Ll GREEK SMALL LETTER ALPHA                 x3
+    U+03B9 Ll GREEK SMALL LETTER IOTA                  x5
+    U+03BA Ll GREEK SMALL LETTER KAPPA                 x5
+    U+2082 No SUBSCRIPT TWO                            x6
+    U+208A Sm SUBSCRIPT PLUS SIGN                      x12
+    U+2115 Lu DOUBLE-STRUCK CAPITAL N                  x12
+    U+211A Lu DOUBLE-STRUCK CAPITAL Q                  x12
+    U+211D Lu DOUBLE-STRUCK CAPITAL R                  x2
+    U+2124 Lu DOUBLE-STRUCK CAPITAL Z                  x7
+    U+2192 Sm RIGHTWARDS ARROW                         x26
+    U+2200 Sm FOR ALL                                  x6
+    U+2203 Sm THERE EXISTS                             x2
+    U+2211 Sm N-ARY SUMMATION                          x3
+    U+2227 Sm LOGICAL AND                              x19
+    U+2260 Sm NOT EQUAL TO                             x2
+    U+2264 Sm LESS-THAN OR EQUAL TO                    x7
+    U+230A Ps LEFT FLOOR                               x12
+    U+230B Pe RIGHT FLOOR                              x12
+    U+27E8 Ps MATHEMATICAL LEFT ANGLE BRACKET          x16
+    U+27E9 Pe MATHEMATICAL RIGHT ANGLE BRACKET         x16
+[PASS] A2 Frozen.lean: no format/invisible/odd-space code points
+[PASS] A2 Frozen.lean: no ASCII control characters other than newline
+[PASS] A2 Frozen.lean: every non-ASCII letter is one of ι κ α ℕ ℤ ℚ ℝ (no homoglyph identifiers)
+  non-ASCII inventory of TYPES.txt:
+    U+00AC Sm NOT SIGN                                 x4
+    U+00D7 Sm MULTIPLICATION SIGN                      x13
+    U+03B1 Ll GREEK SMALL LETTER ALPHA                 x9
+    U+03B9 Ll GREEK SMALL LETTER IOTA                  x10
+    U+03BA Ll GREEK SMALL LETTER KAPPA                 x10
+    U+2082 No SUBSCRIPT TWO                            x3
+    U+208A Sm SUBSCRIPT PLUS SIGN                      x10
+    U+2115 Lu DOUBLE-STRUCK CAPITAL N                  x35
+    U+211A Lu DOUBLE-STRUCK CAPITAL Q                  x2
+    U+211D Lu DOUBLE-STRUCK CAPITAL R                  x1
+    U+2124 Lu DOUBLE-STRUCK CAPITAL Z                  x13
+    U+2191 Sm UPWARDS ARROW                            x2
+    U+2192 Sm RIGHTWARDS ARROW                         x99
+    U+21A5 So UPWARDS ARROW FROM BAR                   x1
+    U+2200 Sm FOR ALL                                  x6
+    U+2203 Sm THERE EXISTS                             x2
+    U+2211 Sm N-ARY SUMMATION                          x3
+    U+2227 Sm LOGICAL AND                              x16
+    U+2260 Sm NOT EQUAL TO                             x2
+    U+2264 Sm LESS-THAN OR EQUAL TO                    x6
+    U+230A Ps LEFT FLOOR                               x10
+    U+230B Pe RIGHT FLOOR                              x10
+[PASS] A2 TYPES.txt: no format/invisible/odd-space code points
+[PASS] A2 TYPES.txt: no ASCII control characters other than newline
+[PASS] A2 TYPES.txt: every non-ASCII letter is one of ι κ α ℕ ℤ ℚ ℝ (no homoglyph identifiers)
+  non-ASCII inventory of CLAIM.md:
+    U+00AC Sm NOT SIGN                                 x1
+    U+00D7 Sm MULTIPLICATION SIGN                      x4
+    U+2013 Pd EN DASH                                  x5
+    U+2014 Pd EM DASH                                  x1
+    U+2082 No SUBSCRIPT TWO                            x3
+    U+208A Sm SUBSCRIPT PLUS SIGN                      x10
+    U+211A Lu DOUBLE-STRUCK CAPITAL Q                  x2
+    U+211D Lu DOUBLE-STRUCK CAPITAL R                  x1
+    U+2200 Sm FOR ALL                                  x1
+    U+2212 Sm MINUS SIGN                               x3
+    U+2264 Sm LESS-THAN OR EQUAL TO                    x5
+    U+2265 Sm GREATER-THAN OR EQUAL TO                 x4
+    U+230A Ps LEFT FLOOR                               x10
+    U+230B Pe RIGHT FLOOR                              x10
+[PASS] A2 CLAIM.md: no format/invisible/odd-space code points
+[PASS] A2 CLAIM.md: no ASCII control characters other than newline
+[PASS] A2 CLAIM.md: every non-ASCII letter is one of ι κ α ℕ ℤ ℚ ℝ (no homoglyph identifiers)
+  non-ASCII inventory of refs/CrossingDefs.lean:
+    U+03B9 Ll GREEK SMALL LETTER IOTA                  x9
+    U+03BA Ll GREEK SMALL LETTER KAPPA                 x9
+    U+2115 Lu DOUBLE-STRUCK CAPITAL N                  x2
+    U+2124 Lu DOUBLE-STRUCK CAPITAL Z                  x2
+    U+2192 Sm RIGHTWARDS ARROW                         x6
+    U+21AA So RIGHTWARDS ARROW WITH HOOK               x2
+    U+2200 Sm FOR ALL                                  x1
+    U+2203 Sm THERE EXISTS                             x1
+    U+2211 Sm N-ARY SUMMATION                          x2
+    U+2227 Sm LOGICAL AND                              x1
+    U+27E8 Ps MATHEMATICAL LEFT ANGLE BRACKET          x2
+    U+27E9 Pe MATHEMATICAL RIGHT ANGLE BRACKET         x2
+[PASS] A2 refs/CrossingDefs.lean: no format/invisible/odd-space code points
+[PASS] A2 refs/CrossingDefs.lean: no ASCII control characters other than newline
+[PASS] A2 refs/CrossingDefs.lean: every non-ASCII letter is one of ι κ α ℕ ℤ ℚ ℝ (no homoglyph identifiers)
+[PASS] A3 Frozen.lean: no sorry/axiom/notation/macro/instance/attribute/set_option/variable/...
+  declarations: Frozen.Tensor(abbrev), Frozen.cut₂(def), Frozen.Hyp(def), Frozen.swap(def), Frozen.CrossesOver(def), Frozen.Crosses(abbrev), Frozen.bit(def), Frozen.delta(def), Frozen.Statement(def), Frozen.NontrivialCase(def), Frozen.good(def), Frozen.bad(def), Frozen.satisfier(theorem), Frozen.excluded(theorem), Frozen.boundary(theorem), Frozen.Route.side(def), Frozen.Route.Plate(abbrev), Frozen.Route.identity(def), Frozen.Route.half(def), Frozen.Route.Split(def), Frozen.Route.split_of_crosses(theorem), Frozen.Consumer(def), Frozen.adapter(theorem)
+[PASS] A3 Frozen.lean: declaration list is exactly the expected 23 names, each once :: ['Frozen.Tensor', 'Frozen.cut₂', 'Frozen.Hyp', 'Frozen.swap', 'Frozen.CrossesOver', 'Frozen.Crosses', 'Frozen.bit', 'Frozen.delta', 'Frozen.Statement', 'Frozen.NontrivialCase', 'Frozen.good', 'Frozen.bad', 'Frozen.satisfier', 'Frozen.excluded', 'Frozen.boundary', 'Frozen.Route.side', 'Frozen.Route.Plate', 'Frozen.Route.identity', 'Frozen.Route.half', 'Frozen.Route.Split', 'Frozen.Route.split_of_crosses', 'Frozen.Consumer', 'Frozen.adapter']
+[PASS] A3 Frozen.lean: the only `open` is `open scoped Classical in` (before Route.identity) :: ['open scoped Classical in']
+  upstream 14-19 : def Crosses (ι κ : Type*) (p q : ℕ) : Prop := by classical exact ∃ (a b : ι → κ → Fin p → ℤ) (c d : ι → κ → Fin q → ℤ), ∀ i i' j j', (if i = i' ∧ j = j' then 1 else 0) = (∑ k, a i j k * b i' j' k) + (∑ k, c i j' k * d i' j k)
+  frozen   34-39 : def CrossesOver (R : Type) [CommRing R] (ι κ : Type) (p q : ℕ) : Prop := by classical exact ∃ (a b : ι → κ → Fin p → R) (c d : ι → κ → Fin q → R), ∀ i i' j j', (if i = i' ∧ j = j' then 1 else 0) = (∑ k, a i j k * b i' j' k) + (∑ k, c i j' k * d i' j k)
+[PASS] A4 upstream header is `def Crosses (ι κ : Type*) (p q : ℕ) : Prop := by` :: def Crosses (ι κ : Type*) (p q : ℕ) : Prop := by
+[PASS] A4 frozen header is `def CrossesOver (R : Type) [CommRing R] (ι κ : Type) (p q : ℕ) : Prop := by` :: def CrossesOver (R : Type) [CommRing R] (ι κ : Type) (p q : ℕ) : Prop := by
+[PASS] A4 CrossesOver body == upstream Crosses body with ℤ replaced by R (5 lines, ws-normalised) :: upstream ℤ occurrences=2
+[PASS] A4 `abbrev Crosses (ι κ : Type) (p q : ℕ) : Prop := CrossesOver ℤ ι κ p q` :: abbrev Crosses (ι κ : Type) (p q : ℕ) : Prop := CrossesOver ℤ ι κ p q
+[PASS] A5 upstream variables: {P Q K L M : Type}, [Field K], {I J : Type} [Finite I] [Finite J] :: ('variable {P Q K L M : Type}', 'variable [Field K]', 'variable {I J : Type} [Finite I] [Finite J]')
+[PASS] A5 upstream opens Classical at namespace level (line 20) and is a noncomputable section (line 10) :: ('open scoped Classical', 'noncomputable section')
+[PASS] A5 side: frozen 102-103 == upstream 25-26 with Sort* -> Type :: def side {α : Type} (s : Bool) (x y : α) : α := match s with | false => x | true => y
+[PASS] A5 Plate: frozen 105 == upstream 33 :: abbrev Plate (I J K : Type) := ((I × I) × (J × J)) → K
+[PASS] A5 identity: frozen 107-109 == `open scoped Classical in` + noncomputable + upstream 35-36 :: noncomputable def identity (I J K : Type) [Zero K] [One K] : Plate I J K := fun ((i,i'),(j,j')) => if i = i' ∧ j = j' then 1 else 0
+[PASS] A5 half: frozen 111-114 == upstream 96-98 up to the explicit binder list {I J K : Type} [Field K] :: def half {I J K : Type} [Field K] (s : Bool) {n : ℕ} (A B : I → J → Fin n → ℤ) : Plate I J K := fun ((i,i'),(j,j')) => ∑ k, (A i (side s j j') k : K) * B i' (side s j' j) k
+[PASS] A5 upstream routed (155-164): input `Crosses I J ⌊Real.exp p⌋₊ ⌊Real.exp q⌋₊`, plates `side s (half false a b) (half true c d)`, identity `C false + C true = identity I J K` :: ('    (h : Crosses I J ⌊Real.exp p⌋₊ ⌊Real.exp q⌋₊) :', '      C false + C true = identity I J K ∧', '  refine ⟨fun s => side s (half false a b) (half true c d),?_,?_⟩', "    simpa [half,identity] using congrArg (Int.cast : ℤ → K) (h i i' j j').symm")
+[PASS] A5 upstream estimate (203-208) takes the same input `Crosses I J ⌊Real.exp p⌋₊ ⌊Real.exp q⌋₊` :: ('    (h : Crosses I J ⌊Real.exp p⌋₊ ⌊Real.exp q⌋₊) :', '  obtain ⟨C,sum,cost⟩ := routed F h')
+[PASS] A5 frozen Split body is the two-plate identity `half false a b + half true c d = identity I J K` :: ('  ∃ (a b : I → J → Fin p → ℤ) (c d : I → J → Fin q → ℤ),', '    half false a b + half true c d = identity I J K')
+[PASS] A6 Statement located in Frozen.lean and in TYPES.txt
+  normalised Statement: ∀K:Type[FieldK]m:ℕB:TensorKm,HypB→m.choose2≤Matrix.rank1-B∧∀ii'jj':Bool,deltaii'*deltajj'=biti-bitj*biti'-bitj'+deltaij'*deltai'j∧CrossesBoolBool11∧∀K:Type[FieldK],¬CrossesOverKFin3Fin321∧HypswapK3∧Matrix.rank1-swapK3=3∧¬CrossesFin3Fin321
+[PASS] A6 Statement source == TYPES.txt #print (modulo namespace prefix, whitespace, parentheses, `.rank` dot-notation and instance binder name) :: ∀K:Type[FieldK]m:ℕB:TensorKm,HypB→m.choose2≤Matrix.rank1-B∧∀ii'jj':Bool,deltaii'*deltajj'=biti-bitj*biti'-bitj'+deltaij'*deltai'j∧CrossesBoolBool11∧∀K:Type[FieldK],¬CrossesOverKFin3Fin321∧HypswapK3∧Matrix.rank1-swapK3=3∧¬CrossesFin3Fin321
+[PASS] A6 Consumer located in Frozen.lean and in TYPES.txt
+[PASS] A6 Consumer source == TYPES.txt #print (same normalisation) :: CrossesBoolBool⌊Real.exp0⌋₊⌊Real.exp0⌋₊∧∀K:Type[FieldK],Route.SplitBoolBoolK⌊Real.exp0⌋₊⌊Real.exp0⌋₊∧¬CrossesFin3Fin3⌊Real.expReal.log2⌋₊⌊Real.exp0⌋₊∧∀m:ℕpq:ℝ,1≤m→⌊Real.expq⌋₊=1→CrossesFinmFinm⌊Real.expp⌋₊⌊Real.expq⌋₊→m.choose2≤⌊Real.expp⌋₊
+[PASS] A6 TYPES.txt: Statement and Consumer are closed propositions; adapter : Statement → Consumer
+[PASS] A6 TYPES.txt: Matrix.rank is finrank of the range of mulVecLin over [CommSemiring R]
+[PASS] A6 TYPES.txt: CrossesOver print has no cast on the indicator side
+[PASS] A6 TYPES.txt: binder types of the quantified indices are (i i' : ι) (j j' : κ)
+[PASS] A8 Tensor: source line and TYPES.txt #print agree with the reading in REPORT section 2 :: abbrev Tensor (K : Type) (m : ℕ) := Matrix (Fin m × Fin m) (Fin m × Fin m) K
+[PASS] A8 cut₂: source line and TYPES.txt #print agree with the reading in REPORT section 2 :: Matrix.of fun r s => B (r.1, s.2) (s.1, r.2)
+[PASS] A8 Hyp: source line and TYPES.txt #print agree with the reading in REPORT section 2 :: 1 ≤ m ∧ (cut₂ B).rank ≤ 1
+[PASS] A8 swap: source line and TYPES.txt #print agree with the reading in REPORT section 2 :: (if r.1 = s.2 then 1 else 0) * (if s.1 = r.2 then 1 else 0)
+[PASS] A8 Crosses: source line and TYPES.txt #print agree with the reading in REPORT section 2 :: abbrev Crosses (ι κ : Type) (p q : ℕ) : Prop := CrossesOver ℤ ι κ p q
+[PASS] A8 bit: source line and TYPES.txt #print agree with the reading in REPORT section 2 :: def bit (i : Bool) : ℤ := if i then 1 else 0
+[PASS] A8 delta: source line and TYPES.txt #print agree with the reading in REPORT section 2 :: def delta (i j : Bool) : ℤ := if i = j then 1 else 0
+[PASS] A8 NontrivialCase: source line and TYPES.txt #print agree with the reading in REPORT section 2 :: 2 ≤ m ∧ B ≠ 0 ∧ B ≠ 1
+[PASS] A8 good: source line and TYPES.txt #print agree with the reading in REPORT section 2 :: def good : Tensor (ZMod 2) 3 := swap (ZMod 2) 3
+[PASS] A8 bad: source line and TYPES.txt #print agree with the reading in REPORT section 2 :: def bad : Tensor (ZMod 2) 3 := 1
+[PASS] A8 TYPES.txt has the signature `Frozen.bit (i : Bool) : ℤ`
+[PASS] A8 TYPES.txt has the signature `Frozen.delta (i j : Bool) : ℤ`
+[PASS] A8 TYPES.txt has the signature `Frozen.Hyp {K : Type} [Field K] {m : ℕ} (B : Frozen.Tensor K m) : Prop`
+[PASS] A8 TYPES.txt has the signature `Frozen.swap (K : Type) [Field K] (m : ℕ) : Frozen.Tensor K m`
+[PASS] A8 TYPES.txt has the signature `Frozen.CrossesOver (R : Type) [CommRing R] (ι κ : Type) (p q : ℕ) : Prop`
+[PASS] A8 TYPES.txt has the signature `Frozen.Crosses (ι κ : Type) (p q : ℕ) : Prop`
+[PASS] A8 TYPES.txt has the signature `Frozen.satisfier : Frozen.NontrivialCase Frozen.good ∧ Frozen.Hyp Frozen.good`
+[PASS] A8 TYPES.txt has the signature `Frozen.excluded : ¬Frozen.Hyp Frozen.bad`
+[PASS] A8 TYPES.txt has the signature `Frozen.boundary : Frozen.Hyp (Frozen.swap ℚ 1) ∧ Matrix.rank (1 - Frozen.swap ℚ 1) = Nat.choose 1 2`
+[PASS] A8 TYPES.txt: Route.half prints both integer tables under an explicit cast ↑ into K
+[PASS] A8 TYPES.txt: no cast arrow ↑ anywhere in the Statement print
+[PASS] A7 the Bool identity is character-for-character the same in CLAIM.md item 2 and in Statement
+[PASS] A7 `Crosses Bool Bool 1 1` occurs both in CLAIM.md and in Statement
+[PASS] A7 `CrossesOver K (Fin 3) (Fin 3) 2 1` occurs both in CLAIM.md and in Statement
+[PASS] A7 `Crosses (Fin 3) (Fin 3) 2 1` occurs both in CLAIM.md and in Statement
+[PASS] A7 `swap K 3` occurs both in CLAIM.md and in Statement
+[PASS] A7 Statement negates exactly the two crossing predicates CLAIM calls false
+[PASS] A7 Statement conjunct 1 is `Hyp B → m.choose 2 ≤ (1 - B).rank` and Hyp is `1 ≤ m ∧ (cut₂ B).rank ≤ 1`; CLAIM item 1 reads `m ≥ 1`, `rank(cut₂ B) ≤ 1`, `rank(I − B) ≥ choose(m, 2)` ::   1 ≤ m ∧ (cut₂ B).rank ≤ 1
+[PASS] A7 Statement conjunct 4(c) is `(1 - swap K 3).rank = 3`; CLAIM reads `rank(I − swap K 3) = 3`
+[PASS] A7 consumer formula `Crosses Bool Bool ⌊exp 0⌋₊ ⌊exp 0⌋₊` occurs both in CLAIM.md and in Consumer (Real. prefix dropped)
+[PASS] A7 consumer formula `Route.Split Bool Bool K ⌊exp 0⌋₊ ⌊exp 0⌋₊` occurs both in CLAIM.md and in Consumer (Real. prefix dropped)
+[PASS] A7 consumer formula `¬ Crosses (Fin 3) (Fin 3) ⌊exp (log 2)⌋₊ ⌊exp 0⌋₊` occurs both in CLAIM.md and in Consumer (Real. prefix dropped)
+[PASS] A7 consumer formula `Crosses (Fin m) (Fin m) ⌊exp p⌋₊ ⌊exp q⌋₊` occurs both in CLAIM.md and in Consumer (Real. prefix dropped)
+[PASS] A7 consumer formula `⌊exp q⌋₊ = 1` occurs both in CLAIM.md and in Consumer (Real. prefix dropped)
+[PASS] A7 Consumer ends with `m.choose 2 ≤ ⌊exp p⌋₊)` and CLAIM with `choose(m, 2) ≤ ⌊exp p⌋₊`
+[PASS] A7 adapter destructures Statement as ⟨bound, _, yes, _, no⟩ (conjuncts 2 and 4 are not consumed) and instantiates `bound ℚ m B hB`
+
+=== B. Self-tests of field arithmetic and rank routines === (t=0.0s)
+[PASS] B1 GF(2) satisfies the field axioms (exhaustive)
+[PASS] B1 GF(3) satisfies the field axioms (exhaustive)
+[PASS] B1 GF(4) satisfies the field axioms (exhaustive)
+[PASS] B1 GF(5) satisfies the field axioms (exhaustive)
+[PASS] B1 GF(7) satisfies the field axioms (exhaustive)
+[PASS] B2 rank over GF(2): generic == mod-p == bitmask == rank of transpose (400 random)
+[PASS] B2 rank over GF(3), GF(5), GF(7): generic == mod-p == rank of transpose (900 random)
+[PASS] B2 rank over GF(4), QQ: rank(L*R) <= inner dimension and == rank of transpose (400 random)
+[PASS] B3 Nat.choose_two_right: n.choose 2 == n * (n - 1) / 2 with truncated ℕ arithmetic, n = 0..300 :: choose(0,2)=0 choose(1,2)=0 choose(2,2)=1 choose(3,2)=3
+
+=== C. Statement conjunct 2 (Bool identity) and conjunct 3 (Crosses Bool Bool 1 1) === (t=0.0s)
+[PASS] C1 conjunct 2: delta i i' * delta j j' = (bit i - bit j)*(bit i' - bit j') + delta i j' * delta i' j on all 16 Bool quadruples (ℤ arithmetic, signed)
+[PASS] C1 the differences bit i - bit j take the value -1 (so ℤ, not truncated ℕ, subtraction is needed) :: [-1, 0, 1]
+[PASS] C1 control: with truncated subtraction the identity would FAIL on some quadruples (so the ℤ typing of bit/delta is load-bearing) :: failing quadruples=3
+[PASS] C2 conjunct 3: witness a=b=(bit i - bit j), c=d=delta satisfies the CrossesOver ℤ Bool Bool 1 1 body
+[PASS] C2 indicator (if i = i' ∧ j = j' then 1 else 0) == delta i i' * delta j j' on Bool
+[PASS] C2 control: CrossesOver GF(2) Bool Bool 1 0 and 0 1 have no witness (exhaustive), so `Crosses Bool Bool 1 1` is not a degenerate claim
+
+=== D. Given controls: satisfier, excluded, boundary === (t=0.0s)
+[PASS] D1 satisfier: 2 ≤ 3
+[PASS] D1 satisfier: good ≠ 0 (entry ((0,1),(1,0)) of swap is 1)
+[PASS] D1 satisfier: good ≠ 1 (entry ((0,1),(1,0)) of the identity is 0)
+[PASS] D1 satisfier: cut₂ good == vecMulVec d d with d r = [r.1 = r.2] (the Lean proof term)
+[PASS] D1 satisfier: Hyp good, i.e. 1 ≤ 3 and rank(cut₂ good) ≤ 1 over GF(2) :: rank=1
+[PASS] D1 satisfier meets the conclusion of conjunct 1: choose(3,2)=3 ≤ rank(1 - good) (char 2!) :: rank(1-good)=3
+[PASS] D1 satisfier: rank(good) itself is 9 (so Hyp is about cut₂, not about cut 1)
+[PASS] D2 excluded: cut₂ 1 == 1 on Fin 3 × Fin 3 (the Lean proof's rewrite)
+[PASS] D2 excluded: rank(cut₂ bad) = 9 > 1, hence ¬ Hyp bad :: rank=9
+[PASS] D2 excluded case really violates the conclusion: rank(1 - bad) = 0 < choose(3,2) = 3 (the hypothesis is necessary, not decorative) :: rank=0
+[PASS] D3 boundary: swap ℚ 1 == 1 (1×1)
+[PASS] D3 boundary: Hyp (swap ℚ 1): 1 ≤ 1 and rank(cut₂) ≤ 1 :: rank(cut₂)=1
+[PASS] D3 boundary: rank(1 - swap ℚ 1) = choose(1,2) = 0 :: rank=0
+[PASS] D3 below the boundary: m = 0 makes Hyp false (1 ≤ 0 fails), so conjunct 1 is silent there, exactly as CLAIM restricts to m ≥ 1; and choose(0,2)=0 anyway
+[PASS] D3 hypothesis boundary rank(cut₂ B) = 0: B = 0 satisfies Hyp and rank(1 - 0) = m² ≥ choose(m,2), m=1..4
+
+=== E. Conjunct 4(b),(c): Hyp (swap K 3) and rank(1 - swap K 3) = 3 on several fields === (t=0.0s)
+[PASS] E1 GF(2): Hyp (swap K 3) and rank(1 - swap K 3) = 3 :: rank(cut₂ swap)=1 rank(1-swap)=3
+[PASS] E1 GF(2): swap K 3 acts as (x_ij) ↦ (x_ji), i.e. it is the swap/transposition tensor
+[PASS] E1 GF(3): Hyp (swap K 3) and rank(1 - swap K 3) = 3 :: rank(cut₂ swap)=1 rank(1-swap)=3
+[PASS] E1 GF(3): swap K 3 acts as (x_ij) ↦ (x_ji), i.e. it is the swap/transposition tensor
+[PASS] E1 GF(4): Hyp (swap K 3) and rank(1 - swap K 3) = 3 :: rank(cut₂ swap)=1 rank(1-swap)=3
+[PASS] E1 GF(4): swap K 3 acts as (x_ij) ↦ (x_ji), i.e. it is the swap/transposition tensor
+[PASS] E1 GF(5): Hyp (swap K 3) and rank(1 - swap K 3) = 3 :: rank(cut₂ swap)=1 rank(1-swap)=3
+[PASS] E1 GF(5): swap K 3 acts as (x_ij) ↦ (x_ji), i.e. it is the swap/transposition tensor
+[PASS] E1 GF(7): Hyp (swap K 3) and rank(1 - swap K 3) = 3 :: rank(cut₂ swap)=1 rank(1-swap)=3
+[PASS] E1 GF(7): swap K 3 acts as (x_ij) ↦ (x_ji), i.e. it is the swap/transposition tensor
+[PASS] E1 QQ: Hyp (swap K 3) and rank(1 - swap K 3) = 3 :: rank(cut₂ swap)=1 rank(1-swap)=3
+[PASS] E1 QQ: swap K 3 acts as (x_ij) ↦ (x_ji), i.e. it is the swap/transposition tensor
+[PASS] E2 GF(2): rank(1 - swap K m) = choose(m,2) for m = 1..5 (bound of conjunct 1 is attained) :: [(1, 0, 0), (2, 1, 1), (3, 3, 3), (4, 6, 6), (5, 10, 10)]
+[PASS] E2 GF(3): rank(1 - swap K m) = choose(m,2) for m = 1..5 (bound of conjunct 1 is attained) :: [(1, 0, 0), (2, 1, 1), (3, 3, 3), (4, 6, 6), (5, 10, 10)]
+[PASS] E2 GF(4): rank(1 - swap K m) = choose(m,2) for m = 1..5 (bound of conjunct 1 is attained) :: [(1, 0, 0), (2, 1, 1), (3, 3, 3), (4, 6, 6), (5, 10, 10)]
+[PASS] E2 GF(5): rank(1 - swap K m) = choose(m,2) for m = 1..5 (bound of conjunct 1 is attained) :: [(1, 0, 0), (2, 1, 1), (3, 3, 3), (4, 6, 6), (5, 10, 10)]
+[PASS] E2 QQ: rank(1 - swap K m) = choose(m,2) for m = 1..5 (bound of conjunct 1 is attained) :: [(1, 0, 0), (2, 1, 1), (3, 3, 3), (4, 6, 6), (5, 10, 10)]
+
+=== F. Conjunct 1 on finite models: every B with rank(cut₂ B) ≤ 1 is B(i,j)(i',j') = U i j' * V i' j === (t=0.1s)
+[PASS] F0 GF(2), 4×4: the matrices of rank ≤ 1 are exactly the outer products u vᵀ (so enumerating (U,V) enumerates every B satisfying Hyp) :: rank≤1 count=226, distinct outer products=226
+[PASS] F0 outerB/cut₂ agree: cut₂ (outerB U V) (i,j') (i',j) = U i j' * V i' j (random GF(5), m=3)
+[PASS] F0 cut₂ is an involution and fixes the identity: cut₂ (cut₂ B) = B (random QQ, m=3), cut₂ 1 = 1 (m=1..4)
+[PASS] F0 fast builders of 1 - B agree with the direct transliteration (random cross-validation)
+[PASS] F1 GF(2) FULL (all U,V), m=1: min rank(1 - B) over the enumeration = 0 ≥ choose(m,2) = 0 (attained)  hist={0: 1, 1: 3} :: cases=4
+[PASS] F1 GF(2) FULL (all U,V), m=2: min rank(1 - B) over the enumeration = 1 ≥ choose(m,2) = 1 (attained)  hist={1: 6, 3: 138, 4: 112} :: cases=256
+[PASS] F1 GF(2) FULL (all U,V), m=3: min rank(1 - B) over the enumeration = 3 ≥ choose(m,2) = 3 (attained)  hist={3: 168, 6: 17640, 7: 16464, 8: 158368, 9: 69504} :: cases=262144
+[PASS] F1 GF(3) FULL (all U,V), m=1: min rank(1 - B) over the enumeration = 0 ≥ choose(m,2) = 0 (attained)  hist={0: 2, 1: 7} :: cases=9
+[PASS] F1 GF(3) FULL (all U,V), m=2: min rank(1 - B) over the enumeration = 1 ≥ choose(m,2) = 1 (attained)  hist={1: 48, 3: 3120, 4: 3393} :: cases=6561
+[PASS] F1 GF(4) FULL (all U,V), m=2: min rank(1 - B) over the enumeration = 1 ≥ choose(m,2) = 1 (attained)  hist={1: 180, 3: 26220, 4: 39136} :: cases=65536
+[PASS] F1 GF(2) NORMAL-FORM (U=diag, all V), m=2: min rank(1 - B) over the enumeration = 1 ≥ choose(m,2) = 1 (attained)  hist={1: 1, 3: 19, 4: 28} :: cases=48
+[PASS] F1 GF(2) NORMAL-FORM (U=diag, all V), m=3: min rank(1 - B) over the enumeration = 3 ≥ choose(m,2) = 3 (attained)  hist={3: 1, 6: 81, 7: 98, 8: 860, 9: 1008} :: cases=2048
+[PASS] F1 GF(2) NORMAL-FORM (U=diag, all V), m=4: min rank(1 - B) over the enumeration = 6 ≥ choose(m,2) = 6 (attained)  hist={6: 1, 10: 353, 12: 2702, 13: 15128, 14: 33208, 15: 134720, 16: 141568} :: cases=327680
+[PASS] F1 GF(3) NORMAL-FORM (U=diag, all V), m=2: min rank(1 - B) over the enumeration = 1 ≥ choose(m,2) = 1 (attained)  hist={1: 1, 3: 74, 4: 168} :: cases=243
+[PASS] F1 GF(3) NORMAL-FORM (U=diag, all V), m=3: min rank(1 - B) over the enumeration = 3 ≥ choose(m,2) = 3 (attained)  hist={3: 1, 6: 582, 7: 2483, 8: 26796, 9: 48870} :: cases=78732
+[PASS] F1 GF(4) NORMAL-FORM (U=diag, all V), m=2: min rank(1 - B) over the enumeration = 1 ≥ choose(m,2) = 1 (attained)  hist={1: 1, 3: 183, 4: 584} :: cases=768
+[PASS] F1 GF(5) NORMAL-FORM (U=diag, all V), m=2: min rank(1 - B) over the enumeration = 1 ≥ choose(m,2) = 1 (attained)  hist={1: 1, 3: 364, 4: 1510} :: cases=1875
+[PASS] F1 GF(7) NORMAL-FORM (U=diag, all V), m=2: min rank(1 - B) over the enumeration = 1 ≥ choose(m,2) = 1 (attained)  hist={1: 1, 3: 1014, 4: 6188} :: cases=7203
+[PASS] F2 normal-form enumeration attains exactly the same set of ranks as the full enumeration (GF(2) m=2,3; GF(3) m=2; GF(4) m=2) :: [('GF(2)', 2, [1, 3, 4], [1, 3, 4]), ('GF(2)', 3, [3, 6, 7, 8, 9], [3, 6, 7, 8, 9]), ('GF(3)', 2, [1, 3, 4], [1, 3, 4]), ('GF(4)', 2, [1, 3, 4], [1, 3, 4])]
+[PASS] F1 QQ grid {-1,0,1}^(4+4), m=2: min rank(1 - B) over the enumeration = 1 ≥ choose(m,2) = 1 (attained)  hist={1: 40, 3: 2432, 4: 4089} :: cases=6561
+[PASS] F3 GF(3), m=4: 600 sampled B with Hyp: min rank(1 - B) = 6 ≥ choose(m,2) = 6; the family V = U⁻ᵀ gives equality
+[PASS] F3 GF(4), m=3: 1500 sampled B with Hyp: min rank(1 - B) = 3 ≥ choose(m,2) = 3; the family V = U⁻ᵀ gives equality
+[PASS] F3 GF(4), m=4: 300 sampled B with Hyp: min rank(1 - B) = 6 ≥ choose(m,2) = 6; the family V = U⁻ᵀ gives equality
+[PASS] F3 GF(5), m=3: 1500 sampled B with Hyp: min rank(1 - B) = 3 ≥ choose(m,2) = 3; the family V = U⁻ᵀ gives equality
+[PASS] F3 GF(7), m=3: 1000 sampled B with Hyp: min rank(1 - B) = 3 ≥ choose(m,2) = 3; the family V = U⁻ᵀ gives equality
+[PASS] F3 GF(5), m=4: 300 sampled B with Hyp: min rank(1 - B) = 6 ≥ choose(m,2) = 6; the family V = U⁻ᵀ gives equality
+[PASS] F3 QQ, m=3: 400 sampled B with Hyp: min rank(1 - B) = 3 ≥ choose(m,2) = 3; the family V = U⁻ᵀ gives equality
+[PASS] F3 QQ, m=4: 120 sampled B with Hyp: min rank(1 - B) = 6 ≥ choose(m,2) = 6; the family V = U⁻ᵀ gives equality
+[PASS] F3 QQ, m=5: 20 sampled B with Hyp: min rank(1 - B) = 10 ≥ choose(m,2) = 10; the family V = U⁻ᵀ gives equality
+
+=== G. Conjunct 4(a) and conjunct 5 via ranks: CrossesOver K ι κ p 1 ⟺ ∃ c d, rank(1 - B_cd) ≤ p === (t=3.3s)
+[PASS] G1 GF(2), Fin 2: brute-force CrossesOver K (Fin 2) (Fin 2) 0 1 is False and agrees with ∃ c d, rank(1 - B_cd) ≤ 0
+[PASS] G1 GF(2), Fin 2: brute-force CrossesOver K (Fin 2) (Fin 2) 1 1 is True and agrees with ∃ c d, rank(1 - B_cd) ≤ 1
+[PASS] G2 GF(2) exhaustive over all 2^18 (c,d): min rank(1 - B_cd) = 3 > 2, so ¬ CrossesOver GF(2) (Fin 3) (Fin 3) 2 1; hist={3: 168, 6: 17640, 7: 16464, 8: 158368, 9: 69504}
+[PASS] G2 consequence for conjunct 5: an integral witness of Crosses (Fin 3) (Fin 3) 2 1 would reduce mod 2 to a GF(2) witness; none exists, so ¬ Crosses (Fin 3) (Fin 3) 2 1 over ℤ is true (not merely unrefuted)
+[PASS] G2 GF(3) exhaustive up to change of coordinates: min rank(1 - B_cd) = 3 > 2, so ¬ CrossesOver GF(3) (Fin 3) (Fin 3) 2 1
+[PASS] G2 GF(4): 2000 random (c,d): min rank(1 - B_cd) = 6 > 2 (no witness for (2,1) found)
+[PASS] G2 GF(5): 2000 random (c,d): min rank(1 - B_cd) = 6 > 2 (no witness for (2,1) found)
+[PASS] G2 GF(7): 1000 random (c,d): min rank(1 - B_cd) = 7 > 2 (no witness for (2,1) found)
+[PASS] G2 QQ: 300 random (c,d): min rank(1 - B_cd) = 8 > 2 (no witness for (2,1) found)
+[PASS] G3 sharpness: explicit integral witness of Crosses (Fin 3) (Fin 3) 3 1 (antisymmetrisers + swap)
+
+=== H. Own instances (not among the given controls) === (t=3.6s)
+[PASS] H1 GF(4): U = [[1,w,0],[0,1,w],[1,0,1]] is invertible :: [[3, 1, 2], [1, 3, 1], [3, 1, 3]]
+[PASS] H1 GF(4), m=3, B(i,j)(i',j') = U i j' * (U⁻ᵀ) i' j: B ≠ 0, B ≠ 1, B ≠ swap
+[PASS] H1 Hyp B holds (rank(cut₂ B) = 1 ≤ 1) and choose(3,2) = 3 ≤ rank(1 - B) = 3, with equality
+[PASS] H1 rank of B itself (cut 1) is 9: the instance satisfies Hyp only through the realignment :: 9
+[PASS] H2 QQ, m=2, U=[[1,2],[3,4]], V=[[0,1],[1,1]]: Hyp B (rank(cut₂ B) = 1) and choose(2,2) = 1 ≤ rank(1 - B) = 4
+[PASS] H3 GF(7), m=4, B = 3·swap: Hyp B and choose(4,2) = 6 ≤ rank(1 - B) = 16
+[PASS] H3 GF(7), m=4, B = -swap: Hyp B and rank(1 - B) = 10 = 16 - choose(4,2) ≥ 6 :: 10
+[PASS] H4 own excluded instance over QQ: B = 1 - E_(0,0),(0,0) has rank(1 - B) = 1 < 3 and rank(cut₂ B) = 8 > 1, so it violates the conclusion and is correctly rejected by Hyp
+[PASS] H5 GF(2), m=2: swap is nontrivial, satisfies Hyp, and rank(1 - swap) = 1 = choose(2,2)
+[PASS] H5 GF(3), m=2: swap is nontrivial, satisfies Hyp, and rank(1 - swap) = 1 = choose(2,2)
+[PASS] H5 QQ, m=2: swap is nontrivial, satisfies Hyp, and rank(1 - swap) = 1 = choose(2,2)
+
+=== I. Consumer and adapter replay === (t=3.6s)
+[PASS] I1 Route.Split Bool Bool GF(2) 1 1: the integral Bool witness, cast into K, satisfies half false a b + half true c d = identity
+[PASS] I1 Route.Split Bool Bool GF(3) 1 1: the integral Bool witness, cast into K, satisfies half false a b + half true c d = identity
+[PASS] I1 Route.Split Bool Bool GF(4) 1 1: the integral Bool witness, cast into K, satisfies half false a b + half true c d = identity
+[PASS] I1 Route.Split Bool Bool GF(5) 1 1: the integral Bool witness, cast into K, satisfies half false a b + half true c d = identity
+[PASS] I1 Route.Split Bool Bool GF(7) 1 1: the integral Bool witness, cast into K, satisfies half false a b + half true c d = identity
+[PASS] I1 Route.Split Bool Bool QQ 1 1: the integral Bool witness, cast into K, satisfies half false a b + half true c d = identity
+[PASS] I1 half false A B ((i,i'),(j,j')) = ∑ A i j k * B i' j' k and half true A B = ∑ A i j' k * B i' j k (the two summands of the crossing predicate, in the same order)
+[PASS] I1 on 200 random integer quadruples: Crosses-body over ℤ holds iff Split-body over QQ holds
+[PASS] I2 m=1: integral witness of Crosses (Fin m) (Fin m) 0 1; adapter replay: Hyp B, 1 - B = A * D, choose(m,2) = 0 ≤ rank(1 - B) = 0 ≤ width(A) = 0  (Consumer bullet 3 is tight)
+[PASS] I2 m=2: integral witness of Crosses (Fin m) (Fin m) 1 1; adapter replay: Hyp B, 1 - B = A * D, choose(m,2) = 1 ≤ rank(1 - B) = 1 ≤ width(A) = 1  (Consumer bullet 3 is tight)
+[PASS] I2 m=3: integral witness of Crosses (Fin m) (Fin m) 3 1; adapter replay: Hyp B, 1 - B = A * D, choose(m,2) = 3 ≤ rank(1 - B) = 3 ≤ width(A) = 3  (Consumer bullet 3 is tight)
+[PASS] I2 m=4: integral witness of Crosses (Fin m) (Fin m) 6 1; adapter replay: Hyp B, 1 - B = A * D, choose(m,2) = 6 ≤ rank(1 - B) = 6 ≤ width(A) = 6  (Consumer bullet 3 is tight)
+[PASS] I2 m=5: integral witness of Crosses (Fin m) (Fin m) 10 1; adapter replay: Hyp B, 1 - B = A * D, choose(m,2) = 10 ≤ rank(1 - B) = 10 ≤ width(A) = 10  (Consumer bullet 3 is tight)
+[PASS] I2 on 100 random integral quadruples (m=2): Crosses body ⟺ (1 - cut₂(vecMulVec u v) = A * D), i.e. the adapter's matrix encoding is exactly the crossing predicate with q = 1
+[PASS] I3 Consumer bullet 2 follows from bullet 3 shape: m=3, ⌊exp p⌋₊=2 would need choose(3,2)=3 ≤ 2 (false)
+[PASS] I3 m=2 tightness: Crosses (Fin 2) (Fin 2) 1 1 (transport of the Bool witness) and choose(2,2) = 1 ≤ 1
+
+=== J. Mutations: mis-definitions that the given controls rule out === (t=3.6s)
+[PASS] J1 if cut₂ were cut 1 (identity realignment): Hyp good would FAIL (rank 9) -> `satisfier` rules it out :: rank=9
+[PASS] J2 if cut₂ were the (i,i')|(j,j') realignment: Hyp bad would HOLD (rank 1) -> `excluded` rules it out (and conjunct 1 would then be false, since rank(1 - bad) = 0) :: rank=1
+[PASS] J3 the only other reading of 'rows (i,j'), columns (i',j)' (its transpose) has the same rank, so Hyp is insensitive to it (40 random GF(5) tensors)
+[PASS] J4 if `1` were the all-ones matrix: Hyp bad would HOLD (rank 1) -> `excluded` pins `1` to the identity :: rank(cut₂ J)=1
+[PASS] J5 if swap were (if r.1 = s.1)(if r.2 = s.2): it would equal 1, so `good ≠ 1` would FAIL -> `satisfier` rules it out
+[PASS] J6 constants: with choose(m+1,2) instead of choose(m,2) the boundary case (m=1: 0 vs 1) and conjunct 4(c) (m=3: 3 vs 6) would both FAIL
+[PASS] J7 direction: `rank(1 - B) ≤ choose(m,2)` (reversed inequality) is false on B = 0, m = 3 (9 > 3)
+
+=== K. Consumer numerals (floating point, illustration only; the exact facts are Real.exp_zero, Real.exp_log, Nat.floor_one, Nat.floor_ofNat) === (t=3.6s)
+[PASS] K1 exp 0 = 1 exactly, so ⌊exp 0⌋₊ = 1
+[PASS] K1 exp (log 2) = 2 up to rounding (|err| < 1e-12); exactly 2 in ℝ, so ⌊exp (log 2)⌋₊ = 2 :: 2.0
+[PASS] K2 the hypothesis ⌊exp q⌋₊ = 1 is satisfiable and bounded: q ∈ {0, 0.3, 0.69} give 1; q = -0.01 gives 0; q = 0.7 gives 2 (so it is the window 0 ≤ q < log 2, i.e. exactly one term on cut 2)
+[PASS] K2 ⌊exp p⌋₊ ranges over every natural number as p varies: p = -1 gives 0, p = log n + 1e-9 gives n (n=1..12)
+
+=== L. Lemma used in the proof sketch of conjunct 1 (REPORT section 6) === (t=3.6s)
+[PASS] L1 the matrix 1 - B is the operator X ↦ X - U Xᵀ V on m×m arrays (random GF(5), QQ, GF(4))
+[PASS] L2 rank(1 - B) is invariant under (U,V) ↦ (G⁻¹ U Hᵀ, Gᵀ V H⁻¹) (random GF(5), GF(4), QQ)
+[PASS] L3 U lower triangular, V upper triangular: ker(1 - B) meets {X : X_ab = 0 for a ≤ b} only in 0, so dim ker ≤ m(m+1)/2 and rank(1 - B) ≥ choose(m,2)  (1030 random triangular pairs)
+
+ALL 199 CHECKS PASSED in 3.8s

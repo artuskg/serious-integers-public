@@ -1,0 +1,93 @@
+====================================================================================================
+A. C1 given tests (testBook, Bits; good / bad / edge)
+   Book fields: {'typing': True, 'reach': True, 'live': True, 'small': True, 'pieces': True}
+   good  y=[{true},{false}; {true},{false}]  k=[1, 1]  NontrivialCase=True  Accept=True  Cover=True  #picks with pack=y: 1  pick=(some('true', 'false'), some('true', 'false'))  Statement-instance holds: True
+   bad   y=[{true},{true}; {false,true},{false,true}]  k=[1, 2]  NontrivialCase=False  Accept=False  Cover=False  #picks with pack=y: 0  Statement-instance holds: True
+   edge  y=[{false},{false}; {false},{false}]  k=[1, 1]  NontrivialCase=False  Accept=True  Cover=True  #picks with pack=y: 1  pick=(some('false', 'false'), some('false', 'false'))  Statement-instance holds: True
+   bad: link test passes, roots sum = 1 (passes), flux sum = 1 (fails) -> excluded only by the flux test
+   all 10000 Bool record families on testBook with cardinalities <= 3: 16 admitted, statement instance holds at every one
+====================================================================================================
+B. C1 instances of my own
+   -- B1 (alternative index, one tag absent)
+      Book fields: {'typing': True, 'reach': True, 'live': True, 'small': True, 'pieces': True}
+      6480 record families with cardinalities <= 2; admitted: 24; anchor-cardinality vectors of the admitted ones: {(1, 0, 1): 12, (1, 1, 0): 12}
+      max number of picks packing to one family: 1 (pack is injective)
+      non-admitted families: 6456; Cover false at 6210; no unique pick at 6417; conclusion nevertheless true at 1
+      example admitted family [{0},{false}; {},{}; {u}] -> Cover=True, unique pick (some(0, 'false'), none, some('u',))
+      Consumer (ok = parity predicate, random weight): |Expanded|=12, |NewAccepted|=12, pack is a bijection between them: True, weighted sums 2723 = 2723: True
+      Consumer (ok = True): |Expanded|=24, |NewAccepted|=24, bijection: True, sums equal: True
+   -- B2 (alternative tag 2 has an EMPTY state type)
+      Book fields: {'typing': True, 'reach': True, 'live': True, 'small': True, 'pieces': True}
+      1080 record families with cardinalities <= 2; admitted: 12; anchor-cardinality vectors of the admitted ones: {(1, 1, 0): 12}
+      max number of picks packing to one family: 1 (pack is injective)
+      non-admitted families: 1068; Cover false at 930; no unique pick at 1059; conclusion nevertheless true at 1
+      example admitted family [{0},{false}; {false},{7}; {}] -> Cover=True, unique pick (some(0, 'false'), some('false', 7), none)
+      Consumer (ok = parity predicate, random weight): |Expanded|=6, |NewAccepted|=6, pack is a bijection between them: True, weighted sums 715 = 715: True
+      Consumer (ok = True): |Expanded|=12, |NewAccepted|=12, bijection: True, sums equal: True
+   -- B3 (tag 1 has hit 2 at its only name; it can never be present)
+      Book fields: {'typing': True, 'reach': True, 'live': True, 'small': True, 'pieces': True}
+      admitted families and their picks: [('[{0}; {}]', '(some(0,), none)'), ('[{1}; {}]', '(some(1,), none)')]
+====================================================================================================
+C. C1 sweeps over small parameter boxes (cardinality level)
+   C.0 one tag, sizes 1-2, alphabets of 0-2 states, cardinalities <= 2: 110 families; #picks packing to a family is 1 exactly when all cardinalities are 0 or all are 1, else 0 (max seen 1)
+   C.1 all 786 (anchor, link) structures on <= 3 positions with reach: every one of the 2358 link-equal cardinality profiles in {0,1,2}^size is constant
+   C.2 n=1 r=1..2 t=0..2: books=100362, (book,k) pairs=501810, admitted=1984 (in 1984 books), violations of [Cover and all k<=1]=0, sorted k-profiles admitted=[(1,)]
+   C.2 n=2 r=1 t=0..2: books=149817, (book,k) pairs=2397072, admitted=4014 (in 3983 books), violations of [Cover and all k<=1]=0, sorted k-profiles admitted=[(0, 1)]
+   C.2 n=2 r=2 t=0..1: books=36932, (book,k) pairs=590912, admitted=5648 (in 5414 books), violations of [Cover and all k<=1]=0, sorted k-profiles admitted=[(0, 1), (1, 1)]
+   C.2 n=2 r=2 t=2: books=45033, (book,k) pairs=720528, admitted=11634 (in 10905 books), violations of [Cover and all k<=1]=0, sorted k-profiles admitted=[(0, 1), (1, 1)]
+   C.2 n=3 r=1 t=1: books=18317, (book,k) pairs=1172288, admitted=3561 (in 3335 books), violations of [Cover and all k<=1]=0, sorted k-profiles admitted=[(0, 0, 1)]
+   C.2 n=3 r=2 t=1: books=8165, (book,k) pairs=522560, admitted=9225 (in 6186 books), violations of [Cover and all k<=1]=0, sorted k-profiles admitted=[(0, 0, 1), (0, 1, 1)]
+   C.2 n=3 r=3 t=2 (random sample): books=5243, (book,k) pairs=335552, admitted=542 (in 522 books), violations of [Cover and all k<=1]=0, sorted k-profiles admitted=[(0, 0, 1), (0, 1, 1)]
+   C.2 n=4 r=2 t=2 (random sample): books=8380, (book,k) pairs=678780, admitted=727 (in 701 books), violations of [Cover and all k<=1]=0, sorted k-profiles admitted=[(0, 0, 0, 1), (0, 0, 1, 1)]
+   C.3 dropping one Book field at a time (these are NOT Books; they show what each field buys):
+      without live : fields={'typing': True, 'reach': True, 'live': False, 'small': True, 'pieces': True}  Accept=True Cover=True #picks=0 -> conclusion fails: True
+      without small: fields={'typing': True, 'reach': True, 'live': True, 'small': False, 'pieces': True}  Accept=True Cover=False #picks=1 -> conclusion fails: True
+      without reach: fields={'typing': True, 'reach': False, 'live': True, 'small': True, 'pieces': True}  Accept=True Cover=True #picks=0 -> conclusion fails: True
+      without pieces: fields={'typing': True, 'reach': True, 'live': True, 'small': True, 'pieces': False}  Accept=True Cover=False #picks=1 -> conclusion fails: True
+      without an anchor (size 0): pack none = pack (some emptyfun) = empty family, so `exists!` would fail; the field anchor : Fin (size d) excludes it
+====================================================================================================
+D. C2 given tests (layout good / bad / edge on testBook with the family Fibre.good, tap = True)
+   good: Layout fields={'typing': True, 'owned': True, 'separate': True}
+      darts (tag,port,copy)=[(0, 0, 0), (0, 1, 0), (1, 0, 0), (1, 1, 0)]
+      origin=[(0, 0), (0, 1), (1, 0), (1, 1)]  demand=[(1, 0), (1, 1), (0, 0), (0, 1)]
+      Accept=True  origin injective=True  Local=True  #involutions Linked=1  w={(0, 0, 0): (1, 0, 0), (0, 1, 0): (1, 1, 0), (1, 0, 0): (0, 0, 0), (1, 1, 0): (0, 1, 0)}  Statement-instance holds: True
+   bad: Layout fields={'typing': True, 'owned': True, 'separate': True}
+      darts (tag,port,copy)=[(0, 0, 0), (0, 1, 0), (1, 0, 0), (1, 1, 0)]
+      origin=[(0, 0), (0, 1), (1, 0), (1, 1)]  demand=[(1, 2), (1, 2), (0, 2), (0, 2)]
+      Accept=True  origin injective=True  Local=False  #involutions Linked=0  Statement-instance holds: True
+   edge: Layout fields={'typing': True, 'owned': True, 'separate': True}
+      darts (tag,port,copy)=[(0, 0, 0), (0, 1, 0), (1, 0, 0), (1, 1, 0)]
+      origin=[(0, 0), (0, 1), (1, 0), (1, 1)]  demand=[(0, 1), (0, 0), (1, 1), (1, 0)]
+      Accept=True  origin injective=True  Local=True  #involutions Linked=1  w={(0, 0, 0): (0, 1, 0), (0, 1, 0): (0, 0, 0), (1, 0, 0): (1, 1, 0), (1, 1, 0): (1, 0, 0)}  Statement-instance holds: True
+   (4th) other=false absent=true: Layout fields={'typing': True, 'owned': True, 'separate': True}
+      darts (tag,port,copy)=[(0, 0, 0), (0, 1, 0), (1, 0, 0), (1, 1, 0)]
+      origin=[(0, 0), (0, 1), (1, 0), (1, 1)]  demand=[(0, 2), (0, 2), (1, 2), (1, 2)]
+      Accept=True  origin injective=True  Local=False  #involutions Linked=0  Statement-instance holds: True
+====================================================================================================
+E. C2 instances of my own
+   -- E1 (alternatives sharing one source key; own_book with own_layout)
+      Layout fields: {'typing': True, 'owned': True, 'separate': True}
+      T = True: 6480 families (cards <= 2); admitted 24, of which Local holds at 24; statement instance holds at all.  Among the 6456 non-admitted: origin not injective at 6192, Local but not exactly one involution at 4482
+      T reads the record (tag 0, position 0 is not {2}): 6480 families (cards <= 2); admitted 24, of which Local holds at 16; statement instance holds at all.  Among the 6456 non-admitted: origin not injective at 6192, Local but not exactly one involution at 4008
+      T one-directional (a.tag <= b.tag): 6480 families (cards <= 2); admitted 24, of which Local holds at 0; statement instance holds at all.  Among the 6456 non-admitted: origin not injective at 6192, Local but not exactly one involution at 0
+      k=(1, 0, 1): Accept=True  darts=[(0, 0, 0), (0, 1, 0), (0, 2, 0), (2, 0, 0)]  origins=[(0, 0), (0, 1), (0, 2), (1, 0)]  injective=True  Local=True  #involutions=1  w={(0, 0, 0): (2, 0, 0), (0, 1, 0): (0, 2, 0), (0, 2, 0): (0, 1, 0), (2, 0, 0): (0, 0, 0)}
+      k=(1, 1, 0): Accept=True  darts=[(0, 0, 0), (0, 1, 0), (0, 2, 0), (1, 0, 0)]  origins=[(0, 0), (0, 1), (0, 2), (1, 0)]  injective=True  Local=True  #involutions=1  w={(0, 0, 0): (1, 0, 0), (0, 1, 0): (0, 2, 0), (0, 2, 0): (0, 1, 0), (1, 0, 0): (0, 0, 0)}
+      k=(1, 1, 1): Accept=False  darts=[(0, 0, 0), (0, 1, 0), (0, 2, 0), (1, 0, 0), (2, 0, 0)]  origins=[(0, 0), (0, 1), (0, 2), (1, 0), (1, 0)]  injective=False  Local=True  #involutions=0
+      Consumer [T = True; ok = True]: |Indexed|=24, |Physical|=24, fibrewise bijection over pack: True, weighted sums equal: True
+      Consumer [T = True; ok = tag 1 present]: |Indexed|=12, |Physical|=12, fibrewise bijection over pack: True, weighted sums equal: True
+      Consumer [T reads the record (tag 0, position 0 is not {2}); ok = True]: |Indexed|=16, |Physical|=16, fibrewise bijection over pack: True, weighted sums equal: True
+      Consumer [T reads the record (tag 0, position 0 is not {2}); ok = tag 1 present]: |Indexed|=8, |Physical|=8, fibrewise bijection over pack: True, weighted sums equal: True
+      Consumer [T one-directional (a.tag <= b.tag); ok = True]: |Indexed|=0, |Physical|=0, fibrewise bijection over pack: True, weighted sums equal: True
+      Consumer [T one-directional (a.tag <= b.tag); ok = tag 1 present]: |Indexed|=0, |Physical|=0, fibrewise bijection over pack: True, weighted sums equal: True
+   -- E2 (testBook, given good layout, but every multiset doubled: k = (2,2), not admitted)
+      Accept=False  #darts=8  origin injective=False  Local=True  #involutions=4
+   -- E3 (testBook, good family, given good layout: EVERY directed test on the 4 darts, off-diagonal values)
+      4096 directed tests; Local holds for 256; [Local -> exactly one involution] holds for 4096
+      (values T y a a never matter: Pair requires a != b)
+====================================================================================================
+F. C2 random sweep (random Books, admitted and non-admitted cardinality vectors, random Layouts and tests)
+   {'cases': 9971, 'admitted': 6000, 'adm_nonempty': 5032, 'adm_local': 1199, 'adm_local_nonempty': 231, 'bad': 0, 'non_adm': 3971, 'non_adm_inj_fail': 2353, 'non_adm_uniq_fail': 123}
+   admitted cases: 6000 (with at least one dart: 5032; Local holds: 1199; Local with at least one dart: 231); statement-instance violations: 0
+   non-admitted controls: 3971; origin not injective at 2353; Local but not exactly one involution at 123  (the checker can see failures)
+====================================================================================================
+RESULT: all checks passed

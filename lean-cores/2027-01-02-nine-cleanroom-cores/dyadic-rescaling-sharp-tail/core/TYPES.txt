@@ -1,0 +1,125 @@
+def Frozen.Statement : Prop :=
+∀ (J : ℕ) (d : Frozen.Data J), Frozen.Hyp d → Frozen.Post d
+def Frozen.Consumer : Prop :=
+¬Frozen.Rule → Frozen.Lower
+Frozen.adapter : Frozen.Statement → Frozen.Consumer
+def Frozen.scale : ℕ → ℕ → ℕ :=
+fun A w => (A + 1) * w
+def Frozen.span : ℕ → ℕ → ℕ → ℕ :=
+fun A w b => (A + 2) * w + b
+def Frozen.expo : ℕ → ℕ → ℕ → ℤ :=
+fun A w h => ↑(Frozen.scale A w) - ↑h
+structure Frozen.Data (J : ℕ) : Type
+number of parameters: 1
+fields:
+  Frozen.Data.A : ℕ
+  Frozen.Data.w : ℕ
+  Frozen.Data.b : ℕ
+  Frozen.Data.h : Fin J → ℕ
+  Frozen.Data.v : Fin J → ℝ
+  Frozen.Data.y : ℝ
+  Frozen.Data.z : ℤ
+constructor:
+  Frozen.Data.mk {J : ℕ} (A w b : ℕ) (h : Fin J → ℕ) (v : Fin J → ℝ) (y : ℝ) (z : ℤ) : Frozen.Data J
+def Frozen.Hyp : {J : ℕ} → Frozen.Data J → Prop :=
+fun {J} d =>
+  1 ≤ d.w ∧
+    d.b ≤ d.w ∧
+      J ≤ 2 ^ d.b ∧
+        (∀ (j : Fin J), |d.v j| ≤ 2 ^ (2 * d.w)) ∧
+          |1 / 2 ^ Frozen.scale d.A d.w * d.y - ∑ j, d.v j / 2 ^ d.h j - ↑d.z| ≤ 1 / 2 ^ (2 * (d.A + 1) * d.w)
+def Frozen.part : ℕ → ℕ → ℕ → ℕ → ℝ → ℝ :=
+fun A w b h v => if h ≤ Frozen.scale A w + Frozen.span A w b then 2 ^ Frozen.expo A w h * v else 0
+def Frozen.Post : {J : ℕ} → Frozen.Data J → Prop :=
+fun {J} d =>
+  ∑ j, |2 ^ Frozen.scale d.A d.w * (d.v j / 2 ^ d.h j) - Frozen.part d.A d.w d.b (d.h j) (d.v j)| ≤
+      1 / 2 ^ (d.A * d.w + 1) ∧
+    |d.y - ∑ j, Frozen.part d.A d.w d.b (d.h j) (d.v j) - 2 ^ (d.A * d.w) * ↑(2 ^ d.w * d.z)| ≤ (2 ^ (d.A * d.w))⁻¹
+def Frozen.good : Frozen.Data 2 :=
+{ A := 1, w := 1, b := 1, h := ![1, 6], v := ![-2, 4], y := 0, z := 1 }
+def Frozen.bad : Frozen.Data 2 :=
+have __src := Frozen.good;
+{ A := __src.A, w := __src.w, b := __src.b, h := ![1, 5], v := __src.v, y := __src.y, z := __src.z }
+def Frozen.edge : Frozen.Data 2 :=
+{ A := 1, w := 1, b := 1, h := fun x => 7, v := fun x => 4, y := 0, z := 0 }
+def Frozen.NontrivialCase : Frozen.Data 2 → Prop :=
+fun d => d.z ≠ 0 ∧ d.v 0 < 0 ∧ 0 < d.v 1 ∧ d.h 1 = Frozen.scale d.A d.w + Frozen.span d.A d.w d.b
+Frozen.satisfier : Frozen.NontrivialCase Frozen.good ∧ Frozen.Hyp Frozen.good
+Frozen.excluded : ¬Frozen.Hyp Frozen.bad
+Frozen.boundary :
+  Frozen.Hyp Frozen.edge ∧
+    Frozen.Post Frozen.edge ∧
+      ∑ j,
+          |2 ^ Frozen.scale Frozen.edge.A Frozen.edge.w * (Frozen.edge.v j / 2 ^ Frozen.edge.h j) -
+              Frozen.part Frozen.edge.A Frozen.edge.w Frozen.edge.b (Frozen.edge.h j) (Frozen.edge.v j)| =
+        1 / 4
+@[reducible] def Frozen.L : ℕ → Type :=
+fun w => Fin (2 ^ w)
+@[reducible] def Frozen.Input : ℕ → Type :=
+fun w => Fin 4 → Frozen.L w
+def Frozen.target : {w : ℕ} → Frozen.Input w → ℤ :=
+fun {w} x => if x 0 = x 2 ∧ x 1 = x 3 then 1 else 0
+structure Frozen.Square (w : ℕ) : Type
+number of parameters: 1
+fields:
+  Frozen.Square.p : ℕ
+  Frozen.Square.valid : self.p ≤ w
+  Frozen.Square.h : ℕ
+  Frozen.Square.f : Fin 4 → Frozen.L w → Frozen.L self.p → Frozen.L (w - self.p) → SignType
+constructor:
+  Frozen.Square.mk {w : ℕ} (p : ℕ) (valid : p ≤ w) (h : ℕ)
+    (f : Fin 4 → Frozen.L w → Frozen.L p → Frozen.L (w - p) → SignType) : Frozen.Square w
+def Frozen.native : {w : ℕ} → Frozen.Square w → Frozen.Input w → ℝ :=
+fun {w} s x =>
+  (∑ i, ∑ j, ∑ k, ∑ l, ↑(s.f 0 (x 0) i k) * ↑(s.f 1 (x 1) i l) * ↑(s.f 2 (x 2) j l) * ↑(s.f 3 (x 3) j k)) / 2 ^ s.h
+def Frozen.Fits : ℕ → ℕ → ℕ → Prop :=
+fun A w J =>
+  ∃ t Z,
+    ∀ (x : Frozen.Input w),
+      |1 / 2 ^ Frozen.scale A w * ↑(Frozen.target x) - ∑ j, Frozen.native (t j) x - ↑(Z x)| ≤ 1 / 2 ^ (2 * (A + 1) * w)
+structure Frozen.Code (w : ℕ) : Type
+number of parameters: 1
+fields:
+  Frozen.Code.p : ℕ
+  Frozen.Code.valid : self.p ≤ w
+  Frozen.Code.e : ℤ
+  Frozen.Code.f : Fin 4 → Frozen.L w → Frozen.L self.p → Frozen.L (w - self.p) → ℤ
+constructor:
+  Frozen.Code.mk {w : ℕ} (p : ℕ) (valid : p ≤ w) (e : ℤ) (f : Fin 4 → Frozen.L w → Frozen.L p → Frozen.L (w - p) → ℤ) :
+    Frozen.Code w
+def Frozen.evaluate : {w : ℕ} → Frozen.Code w → Frozen.Input w → ℤ :=
+fun {w} c x => ∑ i, ∑ j, ∑ l, ∑ k, c.f 0 (x 0) i k * c.f 1 (x 1) i l * c.f 2 (x 2) j l * c.f 3 (x 3) j k
+def Frozen.Small : {w : ℕ} → Frozen.Code w → ℕ → Prop :=
+fun {w} c m =>
+  |c.e| ≤ ↑m ∧ ∀ (a : Fin 4) (x : Frozen.L w) (i : Frozen.L c.p) (k : Frozen.L (w - c.p)), |c.f a x i k| ≤ 1
+def Frozen.Budget : ℕ → ℕ → ℕ → Prop :=
+fun A w b =>
+  ∃ J c,
+    J ≤ 2 ^ b ∧
+      (∀ (j : Fin J), Frozen.Small (c j) (Frozen.span A w b)) ∧
+        ∀ (x : Frozen.Input w),
+          ∃ z, |↑(Frozen.target x) - ∑ j, 2 ^ (c j).e * ↑(Frozen.evaluate (c j) x) - 2 ^ (A * w) * ↑z| ≤ (2 ^ (A * w))⁻¹
+def Frozen.Rule : Prop :=
+∀ (A D : ℕ), 0 < D → ∀ᶠ (w : ℕ) in Filter.atTop, Frozen.Budget A w (w / D)
+def Frozen.Lower : Prop :=
+∃ δ A, 0 < δ ∧ ∃ᶠ (w : ℕ) in Filter.atTop, ∀ (J : ℕ), ↑J ≤ 2 ^ (δ * ↑w) → ¬Frozen.Fits A w J
+def Frozen.numerator : {w : ℕ} → Frozen.Square w → Frozen.Input w → ℝ :=
+fun {w} s x => ∑ i, ∑ j, ∑ l, ∑ k, ↑(s.f 0 (x 0) i k) * ↑(s.f 1 (x 1) i l) * ↑(s.f 2 (x 2) j l) * ↑(s.f 3 (x 3) j k)
+Frozen.order {w : ℕ} (s : Frozen.Square w) (x : Frozen.Input w) : Frozen.native s x = Frozen.numerator s x / 2 ^ s.h
+Frozen.signReal (t : SignType) : |↑t| ≤ 1
+Frozen.signInt (t : SignType) : |↑t| ≤ 1
+Frozen.sum_bound {n : ℕ} (f : Fin n → ℝ) (R : ℝ) (h : ∀ (i : Fin n), |f i| ≤ R) : |∑ i, f i| ≤ ↑n * R
+Frozen.countBound {w : ℕ} (s : Frozen.Square w) (x : Frozen.Input w) : |Frozen.numerator s x| ≤ 2 ^ (2 * w)
+def Frozen.encode : {w : ℕ} → ℕ → ℕ → Frozen.Square w → Frozen.Code w :=
+fun {w} A b s =>
+  { p := s.p, valid := ⋯, e := if s.h ≤ Frozen.scale A w + Frozen.span A w b then Frozen.expo A w s.h else 0,
+    f := fun a x i k => if s.h ≤ Frozen.scale A w + Frozen.span A w b then ↑(s.f a x i k) else 0 }
+Frozen.size {w : ℕ} (A b : ℕ) (s : Frozen.Square w) : Frozen.Small (Frozen.encode A b s) (Frozen.span A w b)
+Frozen.value {w : ℕ} (A b : ℕ) (s : Frozen.Square w) (x : Frozen.Input w) :
+  2 ^ (Frozen.encode A b s).e * ↑(Frozen.evaluate (Frozen.encode A b s) x) =
+    Frozen.part A w b s.h (Frozen.numerator s x)
+Frozen.finiteTransfer (hs : Frozen.Statement) {w J b A : ℕ} (hw : 1 ≤ w) (hb : b ≤ w) (hj : J ≤ 2 ^ b)
+  (hf : Frozen.Fits A w J) : Frozen.Budget A w b
+Frozen.frequent (hs : Frozen.Statement) (hr : ¬Frozen.Rule) :
+  ∃ A D, 0 < D ∧ ∃ᶠ (w : ℕ) in Filter.atTop, ∀ J ≤ 2 ^ (w / D), ¬Frozen.Fits A w J
+Frozen.floorBudget (w D J : ℕ) (hd : 0 < D) (hw : 2 * D ≤ w) (hj : ↑J ≤ 2 ^ (1 / (2 * ↑D) * ↑w)) : J ≤ 2 ^ (w / D)

@@ -1,0 +1,58 @@
+== c1/Frozen.lean (5218 bytes, 148 lines)
+   U+00AC Sm x2    NOT SIGN
+   U+00B7 Po x9    MIDDLE DOT
+   U+00D7 Sm x2    MULTIPLICATION SIGN
+   U+03A3 Lu x2    GREEK CAPITAL LETTER SIGMA
+   U+2115 Lu x26   DOUBLE-STRUCK CAPITAL N
+   U+2192 Sm x17   RIGHTWARDS ARROW
+   U+2200 Sm x10   FOR ALL
+   U+2203 Sm x3    THERE EXISTS
+   U+2211 Sm x8    N-ARY SUMMATION
+   U+2227 Sm x22   LOGICAL AND
+   U+2228 Sm x2    LOGICAL OR
+   U+2243 Sm x1    ASYMPTOTICALLY EQUAL TO
+   U+2260 Sm x2    NOT EQUAL TO
+   U+2264 Sm x3    LESS-THAN OR EQUAL TO
+   U+27E8 Ps x18   MATHEMATICAL LEFT ANGLE BRACKET
+   U+27E9 Pe x18   MATHEMATICAL RIGHT ANGLE BRACKET
+   lines with GREEK CAPITAL LETTER SIGMA: 29 60
+   lines with N-ARY SUMMATION:            32 37 38 41 42 50 51 52
+   lines with '-', '/' or '%' outside comment delimiters and subtype braces: none
+   escape-hatch keywords present: none
+   lines with trailing whitespace: none
+== c1/CLAIM.md (1986 bytes, 9 lines)
+   U+03A3 Lu x1    GREEK CAPITAL LETTER SIGMA
+   U+1D62 Lm x1    LATIN SUBSCRIPT SMALL LETTER I
+   U+2026 Po x1    HORIZONTAL ELLIPSIS
+   U+2081 No x1    SUBSCRIPT ONE
+   U+2095 Lm x1    LATIN SUBSCRIPT SMALL LETTER H
+   lines with GREEK CAPITAL LETTER SIGMA: 5
+   lines with N-ARY SUMMATION:            -
+   lines with trailing whitespace: none
+== c1/TYPES.txt (21625 bytes, 378 lines)
+   U+00AC Sm x2    NOT SIGN
+   U+00D7 Sm x5    MULTIPLICATION SIGN
+   U+2081 No x2    SUBSCRIPT ONE
+   U+2082 No x14   SUBSCRIPT TWO
+   U+2115 Lu x73   DOUBLE-STRUCK CAPITAL N
+   U+2191 Sm x16   UPWARDS ARROW
+   U+2192 Sm x114  RIGHTWARDS ARROW
+   U+2200 Sm x17   FOR ALL
+   U+2203 Sm x3    THERE EXISTS
+   U+2211 Sm x8    N-ARY SUMMATION
+   U+2227 Sm x23   LOGICAL AND
+   U+2260 Sm x2    NOT EQUAL TO
+   U+2264 Sm x3    LESS-THAN OR EQUAL TO
+   U+25B8 So x4    BLACK RIGHT-POINTING SMALL TRIANGLE
+   U+27E8 Ps x122  MATHEMATICAL LEFT ANGLE BRACKET
+   U+27E9 Pe x122  MATHEMATICAL RIGHT ANGLE BRACKET
+   U+2983 Ps x6    LEFT WHITE CURLY BRACKET
+   U+2984 Pe x6    RIGHT WHITE CURLY BRACKET
+   lines with GREEK CAPITAL LETTER SIGMA: -
+   lines with N-ARY SUMMATION:            39 45 47 52 64 65
+   lines with trailing whitespace: none
+== [packet id withheld]/CLAIMS.md (299 bytes, 5 lines)
+   lines with GREEK CAPITAL LETTER SIGMA: -
+   lines with N-ARY SUMMATION:            -
+   lines with trailing whitespace: none
+invisible/format characters flagged: 0

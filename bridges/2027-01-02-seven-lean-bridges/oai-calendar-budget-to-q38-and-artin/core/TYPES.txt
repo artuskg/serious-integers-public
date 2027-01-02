@@ -1,0 +1,372 @@
+Frozen.Statement : Prop
+def Frozen.Statement : Prop :=
+CalendarEndpoint.CalendarStep ∧ Frozen.Primary
+CalendarEndpoint.CalendarStep : Prop
+def CalendarEndpoint.CalendarStep : Prop :=
+Frozen.Accounting → CalendarEndpoint.PermutationNZ
+CalendarEndpoint.PermutationNZ : Prop
+def CalendarEndpoint.PermutationNZ : Prop :=
+∀ (M : Type) [inst : Field M] [inst_1 : NumberField M] [IsGalois ℚ M] (H : Subgroup Gal(M/ℚ)) (F : ℂ → ℂ),
+  Differentiable ℂ F →
+    (∀ (s : ℂ),
+        1 < s.re →
+          F s =
+            (s - 1) ^ ArtinLSeries.artinLSeries_14 1 *
+              Complex.exp (ArtinLSeries.artinLSeries_6 (ArtinLSeries.artinLSeries_3 H 1) s)) →
+      ∀ (s : ℂ), 1 / 2 < s.re → F s ≠ 0
+Frozen.Primary : Prop
+def Frozen.Primary : Prop :=
+Frozen.FiniteLaw ∧
+  Frozen.PrimeBridge ∧ Frozen.PoleProducts ∧ Frozen.Accounting ∧ Frozen.Expansion ∧ Frozen.Selection ∧ Frozen.Sign
+Frozen.Consumer : Prop
+def Frozen.Consumer : Prop :=
+ZeroFreeHalfPlane.AllRegularizedZetaZeroFreeRightOfHalf ∧
+  ArtinLSeries.RegularizedArtinGRH ∧ ArtinLSeries.ArtinConjectureImpl
+Frozen.adapter : Frozen.Statement → Frozen.Consumer
+Frozen.SignConsumer : Prop
+def Frozen.SignConsumer : Prop :=
+∀ (M : Type) [inst : Field M] [inst_1 : NumberField M] [IsGalois ℚ M],
+  ArtinLSeries.NumberFieldDifferentiableCondition →
+    ArtinLSeries.NumberFieldIsGaloisCondition →
+      ArtinLSeries.NumberFieldDifferentiableCondition_2 →
+        ZeroFreeHalfPlane.AllRegularizedZetaZeroFreeRightOfHalf →
+          ArtinLSeries.FiniteDimensionalCharZeroCondition_2 →
+            ArtinLSeries.SubgroupZpowersCondition_2 →
+              ArtinLSeries.SubgroupCardCondition_2 →
+                ∀ {ι : Type} [inst_3 : Fintype ι] (H : ι → Subgroup Gal(M/ℚ)) (ψ : (i : ι) → ↥(H i) →* ℂˣ) (n : ι → ℤ)
+                  (χ : Gal(M/ℚ) → ℂ),
+                  (∀ (g : Gal(M/ℚ)), χ g = ∑ i, ↑(n i) * ArtinLSeries.artinLSeries_3 (H i) (ψ i) g) →
+                    ArtinLSeries.ArtinLSeriesCondition_12 χ →
+                      ∀ (m : ℕ),
+                        (↑(Nat.card Gal(M/ℚ)))⁻¹ * ∑ g, χ g = ↑m →
+                          ∃ f,
+                            Differentiable ℂ f ∧
+                              (∀ (s : ℂ), 0 < s.re → f s = 0 → s.re = 1 / 2) ∧
+                                ∀ (s : ℂ), 1 < s.re → Complex.exp (ArtinLSeries.artinLSeries_6 χ s) = f s / (s - 1) ^ m
+Frozen.signAdapter : Frozen.Primary → Frozen.SignConsumer
+CalendarEndpoint.rightOfHalf (p : CalendarEndpoint.PermutationNZ) :
+  ZeroFreeHalfPlane.AllRegularizedZetaZeroFreeRightOfHalf
+CalendarEndpoint.regular (invoke : Frozen.SignConsumer) (hG : ArtinLSeries.ArtinLSeriesCondition_13)
+  (hH : ArtinLSeries.NumberFieldDifferentiableCondition) (hZ : ArtinLSeries.NumberFieldDifferentiableCondition_2)
+  (hR : ArtinLSeries.NumberFieldIsGaloisCondition) (hr : ZeroFreeHalfPlane.AllRegularizedZetaZeroFreeRightOfHalf) :
+  ArtinLSeries.RegularizedArtinGRH
+CalendarEndpoint.toArtin (hg : ArtinLSeries.RegularizedArtinGRH) : ArtinLSeries.ArtinConjectureImpl
+CalendarEndpoint.withHalfPlane (h : Frozen.Primary) (hr : ZeroFreeHalfPlane.AllRegularizedZetaZeroFreeRightOfHalf) :
+  ArtinLSeries.RegularizedArtinGRH ∧ ArtinLSeries.ArtinConjectureImpl
+CalendarEndpoint.full (h : Frozen.Primary) (step : CalendarEndpoint.CalendarStep) :
+  ArtinLSeries.RegularizedArtinGRH ∧ ArtinLSeries.ArtinConjectureImpl
+Frozen.Match {M : Type} [Field M] [NumberField M] [IsGalois ℚ M] (H : Subgroup Gal(M/ℚ)) (F : ℂ → ℂ) : Prop
+def Frozen.Match : {M : Type} →
+  [inst : Field M] → [inst_1 : NumberField M] → [IsGalois ℚ M] → Subgroup Gal(M/ℚ) → (ℂ → ℂ) → Prop :=
+fun {M} [Field M] [NumberField M] [IsGalois ℚ M] H F =>
+  Differentiable ℂ F ∧
+    ∀ (s : ℂ),
+      1 < s.re →
+        F s =
+          (s - 1) ^ ArtinLSeries.artinLSeries_14 1 *
+            Complex.exp (ArtinLSeries.artinLSeries_6 (ArtinLSeries.artinLSeries_3 H 1) s)
+Frozen.satisfier (M : Type) [Field M] [NumberField M] [IsGalois ℚ M] [OAI.NumberTheory.BirchSwinnertonDyer.BSD.Places M]
+  (H : Subgroup Gal(M/ℚ)) :
+  Nonempty (OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar M) ∧ ∃ F, Frozen.Match H F ∧ F 2 ≠ 0
+Frozen.excluded (M : Type) [Field M] [NumberField M] [IsGalois ℚ M] (H : Subgroup Gal(M/ℚ)) : ¬Frozen.Match H fun x => 0
+Frozen.boundary (M : Type) [Field M] [NumberField M] [IsGalois ℚ M] (F : ℂ → ℂ) (h : Frozen.Match ⊤ F) :
+  F (1 / 2) ≠ 0 ∧ ¬1 / 2 < (1 / 2).re
+Frozen.FiniteLaw : Prop
+def Frozen.FiniteLaw : Prop :=
+∀ (M : Type) [inst : Field M] [inst_1 : NumberField M] [inst_2 : IsGalois ℚ M]
+  [inst_3 : OAI.NumberTheory.BirchSwinnertonDyer.BSD.Places M] (p : Nat.Primes) (j : ℕ) (f : Gal(M/ℚ) → ℝ),
+  (if p ∈ OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.clean M then
+      (OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.frobLaw M p ↑j).expect f
+    else 0) =
+    ∑ g, ZeroFreeHalfPlane.frobeniusWeight M g ↑p * f (g ^ j)
+Frozen.PrimeBridge : Prop
+def Frozen.PrimeBridge : Prop :=
+∀ (M : Type) [inst : Field M] [inst_1 : NumberField M] [inst_2 : IsGalois ℚ M]
+  [inst_3 : OAI.NumberTheory.BirchSwinnertonDyer.BSD.Places M] (T : ℝ) (F : Gal(M/ℚ) → ℝ → ℝ),
+  0 < T →
+    OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.BVTest F →
+      (∀ (g : Gal(M/ℚ)), ∀ t ∉ Set.Icc 0 T, F g t = 0) →
+        OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.dg M *
+            OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.pSum M (OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.cut M)
+              F F =
+          ArtinLSeries.iicExp (ZeroFreeHalfPlane.frobeniusWeight M) 0 T 0 (ArtinLSeries.expInProof_33 F)
+Frozen.ell (u : ℝ) : ℝ
+def Frozen.ell : ℝ → ℝ :=
+fun u => Real.log ((3 / 2 + u) / (1 - u))
+Frozen.massD (u : ℝ) : ℝ
+def Frozen.massD : ℝ → ℝ :=
+fun u => 1 / (1 - u) - 1 / (3 / 2 + u)
+Frozen.growTerm (u v x : ℝ) : ℝ
+def Frozen.growTerm : ℝ → ℝ → ℝ → ℝ :=
+fun u v x => Frozen.massD u * Frozen.ell v * Real.exp (x / 2)
+Frozen.decayTerm (u v x : ℝ) : ℝ
+def Frozen.decayTerm : ℝ → ℝ → ℝ → ℝ :=
+fun u v x => Frozen.ell u * Frozen.massD v * Real.exp (-x / 2)
+Frozen.PoleProducts : Prop
+def Frozen.PoleProducts : Prop :=
+∀ (M : Type) [inst : Field M] [inst_1 : NumberField M] (a b : Gal(M/ℚ))
+  (U V : OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window),
+  (U.slot a).μ * (V.slot b).ell = U.amp * V.amp * Frozen.growTerm U.θ V.θ (V.t - U.t) ∧
+    (U.slot a).ell * (V.slot b).μ = U.amp * V.amp * Frozen.decayTerm U.θ V.θ (V.t - U.t)
+Frozen.J {G : Type} [Group G] [Fintype G] (sh : G → ℕ → ℝ) (c : G) (u v x : ℝ) : ℝ
+def Frozen.J : {G : Type} → [Group G] → [Fintype G] → (G → ℕ → ℝ) → G → ℝ → ℝ → ℝ → ℝ :=
+fun {G} [Group G] [Fintype G] sh c u v x =>
+  have U := OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.unitBand u 1 1;
+  have V := OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.unitBand v (1 + x) c;
+  have q := fun F => ArtinLSeries.iicExp sh 0 (x + 2) 0 (ArtinLSeries.expInProof_33 F);
+  q (U + V) - q U - q V - (Frozen.growTerm u v x + Frozen.decayTerm u v x) / ↑(Fintype.card G)
+Frozen.shape (u t : ℝ) : ℂ
+def Frozen.shape : ℝ → ℝ → ℂ :=
+fun u t => OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.bandMellin u (1 / 2 + ↑t * Complex.I)
+Frozen.W (u v t : ℝ) : ℂ
+def Frozen.W : ℝ → ℝ → ℝ → ℂ :=
+fun u v t => (starRingEnd ℂ) (Frozen.shape u t) * Frozen.shape v t
+Frozen.Uniform {G : Type} (K : G → ℝ → ℝ → ℝ → ℝ) (θ : ℝ → G → ℂ) : Prop
+def Frozen.Uniform : {G : Type} → (G → ℝ → ℝ → ℝ → ℝ) → (ℝ → G → ℂ) → Prop :=
+fun {G} K θ =>
+  (∀ (c : G), Summable fun t => ‖θ t c‖ / (1 + |t|) ^ 2) ∧
+    ∀ (A : Finset ℝ) (ε : ℝ),
+      0 < ε →
+        ∃ S X,
+          0 ∈ S ∧
+            A ⊆ S ∧
+              (∀ t ∈ S, -t ∈ S) ∧
+                3 ≤ X ∧
+                  ∀ (c : G) (u v x : ℝ),
+                    u ∈ Set.Icc 0 (1 / 100) →
+                      v ∈ Set.Icc 0 (1 / 100) →
+                        X ≤ x →
+                          ‖↑(K c u v x) + ∑ t ∈ S, θ t c * Frozen.W u v t * Complex.exp (↑(t * x) * Complex.I)‖ ≤ ε
+Frozen.Expansion : Prop
+def Frozen.Expansion : Prop :=
+∀ (G : Type) [inst : Group G] [inst_1 : Fintype G] (sh : G → ℕ → ℝ),
+  ZeroFreeHalfPlane.PrimeCondition_3 sh →
+    ∀ (D : ArtinLSeries.MatrixInProof_3 sh), Frozen.Uniform (Frozen.J sh) D.aevalIdentity_4
+Frozen.bill {M : Type} [Field M] [NumberField M] [OAI.NumberTheory.BirchSwinnertonDyer.BSD.Places M]
+  (C : OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar M) (K : Gal(M/ℚ) → ℝ → ℝ → ℝ → ℝ) (s : Finset ℝ)
+  (n : ℝ → ℕ) (g : ℝ → Gal(M/ℚ)) : ℝ
+def Frozen.bill : {M : Type} →
+  [inst : Field M] →
+    [inst_1 : NumberField M] →
+      [inst_2 : OAI.NumberTheory.BirchSwinnertonDyer.BSD.Places M] →
+        OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar M →
+          (Gal(M/ℚ) → ℝ → ℝ → ℝ → ℝ) → Finset ℝ → (ℝ → ℕ) → (ℝ → Gal(M/ℚ)) → ℝ :=
+fun {M} [Field M] [NumberField M] [OAI.NumberTheory.BirchSwinnertonDyer.BSD.Places M] C K s n g =>
+  have U := insert 0 s;
+  have L := C.plan n g;
+  have w := fun t => C.w t (n t);
+  ∑ i ∈ U, ∑ j ∈ U with i < j, (w i).amp * (w j).amp * K ((L j).color * (L i).color⁻¹) (w i).θ (w j).θ (j - i)
+Frozen.Budget {M : Type} [Field M] [NumberField M] [OAI.NumberTheory.BirchSwinnertonDyer.BSD.Places M]
+  (C : OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar M) (K : Gal(M/ℚ) → ℝ → ℝ → ℝ → ℝ) : Prop
+def Frozen.Budget : {M : Type} →
+  [inst : Field M] →
+    [inst_1 : NumberField M] →
+      [inst_2 : OAI.NumberTheory.BirchSwinnertonDyer.BSD.Places M] →
+        OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar M → (Gal(M/ℚ) → ℝ → ℝ → ℝ → ℝ) → Prop :=
+fun {M} [Field M] [NumberField M] [OAI.NumberTheory.BirchSwinnertonDyer.BSD.Places M] C K =>
+  ∀ (s : Finset ℝ) (n : ℝ → ℕ) (g : ℝ → Gal(M/ℚ)),
+    (∀ t ∈ s, OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Allowed C.T t (n t)) →
+      OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.Separate s →
+        Frozen.bill C K s n g ≤
+          (C.C + 22) * (1 + ∑ t ∈ s, t * OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.amplitude t (n t) ^ 2)
+Frozen.Accounting : Prop
+def Frozen.Accounting : Prop :=
+∀ (M : Type) [inst : Field M] [inst_1 : NumberField M] [inst_2 : IsGalois ℚ M]
+  [inst_3 : OAI.NumberTheory.BirchSwinnertonDyer.BSD.Places M]
+  (C : OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar M),
+  Frozen.Budget C (Frozen.J (ZeroFreeHalfPlane.frobeniusWeight M)) ∧
+    ∀ (s : Finset ℝ) (n : ℝ → ℕ) (g : ℝ → Gal(M/ℚ)),
+      (∀ t ∈ s, OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Allowed C.T t (n t)) →
+        OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.Separate s →
+          have L := C.plan n g;
+          have U := insert 0 s;
+          Frozen.bill C (Frozen.J (ZeroFreeHalfPlane.frobeniusWeight M)) s n g =
+            OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.dg M *
+                OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.pSum M
+                  (OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.cut M) (L.test U) (L.test U) -
+              ∑ t ∈ U, (L t).pole (L.rate U)
+Frozen.Selection : Prop
+def Frozen.Selection : Prop :=
+∀ (M : Type) [inst : Field M] [inst_1 : NumberField M] [IsGalois ℚ M]
+  [inst_3 : OAI.NumberTheory.BirchSwinnertonDyer.BSD.Places M]
+  (C : OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar M) (K : Gal(M/ℚ) → ℝ → ℝ → ℝ → ℝ)
+  (θ : ℝ → Gal(M/ℚ) → ℂ),
+  Frozen.Budget C K → Frozen.Uniform K θ → ∑ c, θ 0 c = 0 → ∀ (γ : ℝ), ArtinLSeries.StarRingEndCondition (θ γ)
+Frozen.Sign : Prop
+def Frozen.Sign : Prop :=
+∀ (M : Type) [inst : Field M] [inst_1 : NumberField M] [IsGalois ℚ M]
+  (D : ArtinLSeries.MatrixInProof_3 (ZeroFreeHalfPlane.frobeniusWeight M)),
+  ∑ σ, D.aevalIdentity_4 0 σ = 0 → ∀ (γ : ℝ), ArtinLSeries.StarRingEndCondition (D.aevalIdentity_4 γ)
+ZeroFreeHalfPlane.AllRegularizedZetaZeroFreeRightOfHalf : Prop
+def ZeroFreeHalfPlane.AllRegularizedZetaZeroFreeRightOfHalf : Prop :=
+∀ (K : Type) [inst : Field K] [inst_1 : NumberField K],
+  ZeroFreeHalfPlane.HasZeroFreeRegularizedZetaContinuation K (1 / 2)
+def ZeroFreeHalfPlane.HasZeroFreeRegularizedZetaContinuation.{u_1} : (K : Type u_1) →
+  [inst : Field K] → [NumberField K] → ℝ → Prop :=
+fun K [Field K] [NumberField K] σ₀ =>
+  ∃ Z,
+    DifferentiableOn ℂ Z {s | σ₀ < s.re} ∧
+      (∀ (s : ℂ), 1 < s.re → Z s = (s - 1) * NumberField.dedekindZeta K s) ∧ ∀ (s : ℂ), σ₀ < s.re → Z s ≠ 0
+ArtinLSeries.RegularizedArtinGRH : Prop
+def ArtinLSeries.RegularizedArtinGRH : Prop :=
+∀ (K L : Type) [inst : Field K] [inst_1 : NumberField K] [inst_2 : Field L] [NumberField L] [inst_4 : Algebra K L]
+  [IsGalois K L] (V : Type) [inst_6 : AddCommGroup V] [inst_7 : Module ℂ V] [FiniteDimensional ℂ V]
+  (ρ : Representation ℂ Gal(L/K) V) (P : IsDedekindDomain.HeightOneSpectrum (NumberField.RingOfIntegers K) → ℂ → ℂ),
+  (∀ (v : IsDedekindDomain.HeightOneSpectrum (NumberField.RingOfIntegers K)), ArtinLSeries.IsEulerFactor ρ v (P v)) →
+    ∃ f,
+      Differentiable ℂ f ∧
+        (∀ (s : ℂ), 0 < s.re → f s = 0 → s.re = 1 / 2) ∧
+          ∀ (s : ℂ),
+            1 < s.re →
+              HasProd (fun v => (P v (↑(Ideal.absNorm v.asIdeal) ^ (-s)))⁻¹)
+                (f s / (s - 1) ^ Module.finrank ℂ ↥ρ.invariants)
+ArtinLSeries.ArtinConjectureImpl : Prop
+def ArtinLSeries.ArtinConjectureImpl : Prop :=
+∀ (K L : Type) [inst : Field K] [inst_1 : NumberField K] [inst_2 : Field L] [NumberField L] [inst_4 : Algebra K L]
+  [IsGalois K L] (V : Type) [inst_6 : AddCommGroup V] [inst_7 : Module ℂ V] [FiniteDimensional ℂ V]
+  (ρ : Representation ℂ Gal(L/K) V),
+  Nontrivial V →
+    (∀ (W : Submodule ℂ V), (∀ (g : Gal(L/K)), ∀ x ∈ W, (ρ g) x ∈ W) → W = ⊥ ∨ W = ⊤) →
+      (∃ g, ρ g ≠ 1) →
+        (∀ (v : IsDedekindDomain.HeightOneSpectrum (NumberField.RingOfIntegers K)),
+            ∃ P, ArtinLSeries.IsEulerFactor ρ v P) ∧
+          ∀ (P : IsDedekindDomain.HeightOneSpectrum (NumberField.RingOfIntegers K) → ℂ → ℂ),
+            (∀ (v : IsDedekindDomain.HeightOneSpectrum (NumberField.RingOfIntegers K)),
+                ArtinLSeries.IsEulerFactor ρ v (P v)) →
+              ∃ f,
+                Differentiable ℂ f ∧
+                  ∀ (s : ℂ), 1 < s.re → HasProd (fun v => (P v (↑(Ideal.absNorm v.asIdeal) ^ (-s)))⁻¹) (f s)
+def ArtinLSeries.artinLSeries_14.{u_1} : {H : Type u_1} → [inst : Group H] → (H →* ℂˣ) → ℕ :=
+fun {H} [Group H] ψ => if ψ = 1 then 1 else 0
+def ArtinLSeries.artinLSeries_3.{u_1} : {G : Type u_1} →
+  [inst : Group G] → [Fintype G] → (H : Subgroup G) → (↥H →* ℂˣ) → G → ℂ :=
+fun {G} [Group G] [Fintype G] H ψ g => ArtinLSeries.subtypeToMonoidHom H (fun h => ↑(ψ h)) g
+def ArtinLSeries.StarRingEndCondition.{u_1} : {G : Type u_1} → [Group G] → [Fintype G] → (G → ℂ) → Prop :=
+fun {G} [Group G] [Fintype G] θ => ∀ (φ : G → ℂ), 0 ≤ (∑ σ, θ σ * ∑ τ, φ (σ * τ) * (starRingEnd ℂ) (φ τ)).re
+structure ArtinLSeries.MatrixInProof_3.{u_1} {G : Type u_1} [Group G] [Fintype G] (sh : G → ℕ → ℝ) : Type (max 1 u_1)
+number of parameters: 4
+fields:
+  ArtinLSeries.MatrixInProof_3.idx : Type
+  ArtinLSeries.MatrixInProof_3.fin : Fintype self.idx
+  ArtinLSeries.MatrixInProof_3.fn : self.idx → ℂ → ℂ
+  ArtinLSeries.MatrixInProof_3.coef : G → self.idx → ℂ
+  ArtinLSeries.MatrixInProof_3.C : ℝ
+  ArtinLSeries.MatrixInProof_3.B : ℝ
+  ArtinLSeries.MatrixInProof_3.polynomialEqEval_2 : ∀ (k : self.idx), Differentiable ℂ (self.fn k)
+  ArtinLSeries.MatrixInProof_3.hValueNeZero_4 : ∀ (k : self.idx) (s : ℂ), 1 / 2 < s.re → self.fn k s ≠ 0
+  ArtinLSeries.MatrixInProof_3.rankLePow : ∀ (k : self.idx) (s : ℂ),
+      0 ≤ s.re → ‖self.fn k s‖ ≤ self.C * (1 + ‖s‖) ^ self.B
+  ArtinLSeries.MatrixInProof_3.lower : ∀ (k : self.idx) (t : ℝ), 1 / self.C ≤ ‖self.fn k (2 + ↑t * Complex.I)‖
+  ArtinLSeries.MatrixInProof_3.hCoefEqStarRingEnd : ∀ (σ : G) (k : self.idx),
+      self.coef σ⁻¹ k = (starRingEnd ℂ) (self.coef σ k)
+  ArtinLSeries.MatrixInProof_3.rootIff : ∀ (σ : G) (s : ℂ),
+      1 < s.re →
+        HasSum (ArtinLSeries.primeLog sh σ s)
+          (1 / (↑(Fintype.card G) * (s - 1)) - ∑ k, self.coef σ k * (deriv (self.fn k) s / self.fn k s))
+constructor:
+  ArtinLSeries.MatrixInProof_3.mk.{u_1} {G : Type u_1} [Group G] [Fintype G] {sh : G → ℕ → ℝ} (idx : Type)
+    [fin : Fintype idx] (fn : idx → ℂ → ℂ) (coef : G → idx → ℂ) (C B : ℝ)
+    (polynomialEqEval_2 : ∀ (k : idx), Differentiable ℂ (fn k))
+    (hValueNeZero_4 : ∀ (k : idx) (s : ℂ), 1 / 2 < s.re → fn k s ≠ 0)
+    (rankLePow : ∀ (k : idx) (s : ℂ), 0 ≤ s.re → ‖fn k s‖ ≤ C * (1 + ‖s‖) ^ B)
+    (lower : ∀ (k : idx) (t : ℝ), 1 / C ≤ ‖fn k (2 + ↑t * Complex.I)‖)
+    (hCoefEqStarRingEnd : ∀ (σ : G) (k : idx), coef σ⁻¹ k = (starRingEnd ℂ) (coef σ k))
+    (rootIff :
+      ∀ (σ : G) (s : ℂ),
+        1 < s.re →
+          HasSum (ArtinLSeries.primeLog sh σ s)
+            (1 / (↑(Fintype.card G) * (s - 1)) - ∑ k, coef σ k * (deriv (fn k) s / fn k s))) :
+    ArtinLSeries.MatrixInProof_3 sh
+def ArtinLSeries.MatrixInProof_3.aevalIdentity_4.{u_1} : {G : Type u_1} →
+  [inst : Group G] → [inst_1 : Fintype G] → {sh : G → ℕ → ℝ} → ArtinLSeries.MatrixInProof_3 sh → ℝ → G → ℂ :=
+fun {G} [Group G] [Fintype G] {sh} D γ σ => ∑ k, D.coef σ k * ↑(analyticOrderNatAt (D.fn k) (1 / 2 + ↑γ * Complex.I))
+ArtinLSeries.FiniteDimensionalSubalgebraCondition.expEqPow_2 {M : Type} [Field M] [NumberField M] [IsGalois ℚ M]
+  (hH : ArtinLSeries.NumberFieldDifferentiableCondition) (hR : ArtinLSeries.NumberFieldIsGaloisCondition)
+  (hZImpl : ArtinLSeries.NumberFieldDifferentiableCondition_2)
+  (nhdsInProof : ZeroFreeHalfPlane.AllRegularizedZetaZeroFreeRightOfHalf)
+  (errInProof_14 : ArtinLSeries.FiniteDimensionalCharZeroCondition_2)
+  (torsionPoints_3 : ArtinLSeries.SubgroupZpowersCondition_2) (hMI : ArtinLSeries.SubgroupCardCondition_2)
+  (hE :
+    ∀ (D : ArtinLSeries.MatrixInProof_3 (ZeroFreeHalfPlane.frobeniusWeight M)),
+      ∑ σ, D.aevalIdentity_4 0 σ = 0 →
+        (∀ (γ : ℝ), 0 ≤ (∑ σ, D.aevalIdentity_4 γ σ).re) →
+          ∀ (γ : ℝ), ArtinLSeries.StarRingEndCondition (D.aevalIdentity_4 γ))
+  {ι : Type} [Fintype ι] (H : ι → Subgroup Gal(M/ℚ)) (ψ : (i : ι) → ↥(H i) →* ℂˣ) (n : ι → ℤ) (χ : Gal(M/ℚ) → ℂ)
+  (hχ : ∀ (g : Gal(M/ℚ)), χ g = ∑ i, ↑(n i) * ArtinLSeries.artinLSeries_3 (H i) (ψ i) g)
+  (hpos : ArtinLSeries.ArtinLSeriesCondition_12 χ) (m : ℕ) (hm : (↑(Nat.card Gal(M/ℚ)))⁻¹ * ∑ g, χ g = ↑m) :
+  ∃ f,
+    Differentiable ℂ f ∧
+      (∀ (s : ℂ), 0 < s.re → f s = 0 → s.re = 1 / 2) ∧
+        ∀ (s : ℂ), 1 < s.re → Complex.exp (ArtinLSeries.artinLSeries_6 χ s) = f s / (s - 1) ^ m
+ArtinLSeries.FiniteDimensionalSubalgebraCondition.normBoundInProof_25 {M : Type} [Field M] [NumberField M]
+  [IsGalois ℚ M] (hH : ArtinLSeries.NumberFieldDifferentiableCondition) (hR : ArtinLSeries.NumberFieldIsGaloisCondition)
+  (H : Subgroup Gal(M/ℚ)) (ψ : ↥H →* ℂˣ) :
+  ∃ F,
+    Differentiable ℂ F ∧
+      (∀ (s : ℂ),
+          1 < s.re →
+            F s =
+              (s - 1) ^ ArtinLSeries.artinLSeries_14 ψ *
+                Complex.exp (ArtinLSeries.artinLSeries_6 (ArtinLSeries.artinLSeries_3 H ψ) s)) ∧
+        ∃ C B, ∀ (s : ℂ), -1 / 2 ≤ s.re → ‖F s‖ ≤ C * (1 + ‖s‖) ^ B
+ArtinLSeries.FiniteDimensionalSubalgebraCondition.valueNeZero_401 {M : Type} [Field M] [NumberField M] [IsGalois ℚ M]
+  {H : Subgroup Gal(M/ℚ)} {ψ : ↥H →* ℂˣ} {F : ℂ → ℂ}
+  (hSubIdentity_3 :
+    ∀ (s : ℂ),
+      1 < s.re →
+        F s =
+          (s - 1) ^ ArtinLSeries.artinLSeries_14 ψ *
+            Complex.exp (ArtinLSeries.artinLSeries_6 (ArtinLSeries.artinLSeries_3 H ψ) s))
+  (s : ℂ) (hs : 1 < s.re) : F s ≠ 0
+ArtinLSeries.FiniteDimensionalSubalgebraCondition.valueNeZero_270 {M : Type} [Field M] [NumberField M] [IsGalois ℚ M]
+  (F : ℂ → ℂ) (hF : Differentiable ℂ F)
+  (hSubIdentity_3 :
+    ∀ (s : ℂ),
+      1 < s.re →
+        F s =
+          (s - 1) ^ ArtinLSeries.artinLSeries_14 1 *
+            Complex.exp (ArtinLSeries.artinLSeries_6 (ArtinLSeries.artinLSeries_3 ⊤ 1) s)) :
+  F (1 / 2) ≠ 0
+ArtinLSeries.MulLeMulOfNonnegLeftCeilMonoTheory.isAlgebraicIdentity (K L : Type) [Field K] [NumberField K] [Field L]
+  [NumberField L] [Algebra K L] :
+  ∃ M x, ∃ (x_1 : NumberField M), ∃ x_2 x_3, ∃ (_ : IsScalarTower K L M) (_ : IsGalois ℚ M), IsGalois K M
+ArtinLSeries.MulLeMulOfNonnegLeftCeilMonoTheory.characterEqFinrank {K L M : Type} [Field K] [NumberField K] [Field L]
+  [NumberField L] [Field M] [NumberField M] [Algebra K L] [Algebra K M] [Algebra L M] [IsScalarTower K L M]
+  [IsGalois K L] [IsGalois K M] {V : Type} [AddCommGroup V] [Module ℂ V]
+  (hI : ArtinLSeries.SubgroupFiniteDimensionalCondition) [FiniteDimensional ℂ V] (ρ : Representation ℂ Gal(L/K) V) :
+  ∃ W x x_1,
+    ∃ (_ : FiniteDimensional ℂ W),
+      ∃ ρ',
+        (∀ (g : Gal(M/ℚ)), ρ'.character g = ArtinLSeries.galInProof_5 M ρ g) ∧
+          Module.finrank ℂ ↥ρ'.invariants = Module.finrank ℂ ↥ρ.invariants
+ArtinLSeries.GalIsDedekindDomainTheory.keyHeightOneSpectrum {K : Type} [Field K] [NumberField K] {M : Type} [Field M]
+  [NumberField M] [IsGalois ℚ M] [Algebra K M] [IsGalois K M] (φ : Gal(M/K) → ℂ) {s : ℂ} (hs : 1 < s.re) :
+  ArtinLSeries.artinLSeries_6
+      (ArtinLSeries.subtypeToMonoidHom (ArtinLSeries.subgroupGal K M) (ArtinLSeries.galInProof_3 φ)) s =
+    ArtinLSeries.artinLSeries_6 φ s
+ArtinLSeries.GalIsDedekindDomainTheory.expEqDedekindZeta {K L : Type} [Field K] [NumberField K] [Field L]
+  [NumberField L] [Algebra K L] [IsGalois K L] {s : ℂ} (hs : 1 < s.re) :
+  Complex.exp (ArtinLSeries.artinLSeries_6 (fun x => 1) s) = NumberField.dedekindZeta K s
+ArtinLSeries.GalIsDedekindDomainTheory.hasProdGtIdeal {K L : Type} [Field K] [NumberField K] [Field L] [NumberField L]
+  [Algebra K L] [IsGalois K L] {V : Type} [AddCommGroup V] [Module ℂ V] [FiniteDimensional ℂ V]
+  (ρ : Representation ℂ Gal(L/K) V) (P : IsDedekindDomain.HeightOneSpectrum (NumberField.RingOfIntegers K) → ℂ → ℂ)
+  (hP : ∀ (v : IsDedekindDomain.HeightOneSpectrum (NumberField.RingOfIntegers K)), ArtinLSeries.IsEulerFactor ρ v (P v))
+  {s : ℂ} (hs : 1 < s.re) :
+  HasProd (fun v => (P v (↑(Ideal.absNorm v.asIdeal) ^ (-s)))⁻¹)
+    (Complex.exp (ArtinLSeries.artinLSeries_6 (ArtinLSeries.isCyclotomicExtensionGalEquivZMod ρ) s))
+ArtinLSeries.GalIsDedekindDomainTheory.existsIsEulerFactor {K L : Type} [Field K] [NumberField K] [Field L]
+  [NumberField L] [Algebra K L] [IsGalois K L] {V : Type} [AddCommGroup V] [Module ℂ V] [FiniteDimensional ℂ V]
+  (ρ : Representation ℂ Gal(L/K) V) (v : IsDedekindDomain.HeightOneSpectrum (NumberField.RingOfIntegers K)) :
+  ∃ P, ArtinLSeries.IsEulerFactor ρ v P
+ArtinLSeries.unfoldEqInProof_13 {K L M : Type} [Field K] [NumberField K] [Field L] [NumberField L] [Field M]
+  [NumberField M] [Algebra K L] [Algebra K M] [Algebra L M] [IsScalarTower K L M] [IsGalois K L] [IsGalois K M]
+  [IsGalois ℚ M] {V : Type} [AddCommGroup V] [Module ℂ V] (ρ : Representation ℂ Gal(L/K) V) {s : ℂ} (hs : 1 < s.re) :
+  ArtinLSeries.artinLSeries_6 (ArtinLSeries.isCyclotomicExtensionGalEquivZMod ρ) s =
+    ArtinLSeries.artinLSeries_6 (ArtinLSeries.galInProof_5 M ρ) s
+ArtinLSeries.haveISubgroup : ArtinLSeries.ArtinLSeriesCondition_13
+DeductionImpl.mvPolynomialMatrix.normBoundInProof_14 : ArtinLSeries.NumberFieldDifferentiableCondition
+DeductionImpl.mvPolynomialMatrix.infinitePlaceNormBound : ArtinLSeries.NumberFieldIsGaloisCondition
+DeductionImpl.mvPolynomialMatrix.discrIdentity : ArtinLSeries.NumberFieldDifferentiableCondition_2
+OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.exists_calendar (K : Type) [Field K] [NumberField K]
+  [OAI.NumberTheory.BirchSwinnertonDyer.BSD.Places K] [IsGalois ℚ K] :
+  Nonempty (OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar K)

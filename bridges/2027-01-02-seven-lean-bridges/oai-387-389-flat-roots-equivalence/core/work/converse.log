@@ -1,0 +1,4 @@
+0fb1d3ad63dbd9e7e2b6324ac84b1f2ec1b78cbd2b197089bb363bbedc502553  Proof.lean lines 1 through 209
+Checked before starting the forward construction.
+Command: python3 -B work/local.py --local-safe test
+Exit 0, no compiler output.

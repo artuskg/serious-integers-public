@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "<output folder>/check_c1.py", line 1520, in <module>
+    sys.exit(main(sys.argv[1:]))
+             ~~~~^^^^^^^^^^^^^^
+  File "<output folder>/check_c1.py", line 1502, in main
+    vectors, pairing_counts = section_differential(lean, claim, corpus, extra)
+                              ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<output folder>/check_c1.py", line 1127, in section_differential
+    lv = lean.vector(r)
+  File "<output folder>/check_c1.py", line 292, in vector
+    self.injective(r), self.roots_zero(r), self.exists_unique_linked(r))
+                                           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "<output folder>/check_c1.py", line 274, in exists_unique_linked
+    return len(self.linked_functions(r)) == 1
+               ~~~~~~~~~~~~~~~~~~~~~^^^
+  File "<output folder>/check_c1.py", line 234, in linked_functions
+    assert size <= 2000000, "candidate product too large: %d" % size
+           ^^^^^^^^^^^^^^^
+AssertionError: candidate product too large: 387420489

@@ -1,0 +1,57 @@
+LOCAL-SAFE bridge, exclusive checker slot, nice +15, -j5 -M32768
+Official transcript validated 54ead881ee978433dea07c79b5874175da663366310c273b59483d61f4db7218 bridge
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Replay directory replay-mp77vonn
+Script 5a77c39e688176deff1fbb1fa04f1e1bd0e59847405c7c609c21f40927831a11 audit 30b97b5c654e5afc2c1cf72a1a3264dd693d93a0ca97cec0c5414d2f61a8ec3e
+OpenAI a2bbc6fd79ca59f967fa6599169d1e688ca75185 source blobs, checkout bytes, compiled source copies, stamps 244 verified outputs 1220
+Mathlib manifest, cache pin, Git d13f23b723b8a846827a245b89c10fc7d3f11612 Mathlib.olean 14aeb8d4c69f45d6d9a29adf04bb5fa23de9a50e1ca7afe3e26316abc69146fe
+checker ed644ff7ebbf9c6dc2d4ab093051908e82512357822fb6785654487e2a7d59f7
+Frozen 54ead881ee978433dea07c79b5874175da663366310c273b59483d61f4db7218 bridge
+INPUT Frozen source 54ead881ee978433dea07c79b5874175da663366310c273b59483d61f4db7218 olean d6645302464089c736e3d550554a586ae147aaaf0722b5a4d1d6e962404d26ca
+PROFILE Frozen sorry=0 admit=0 new_axiom=0 (checker code after masking comments)
+INPUT Proof source bd630970bf3bb9e6be07a65b1992f83a9531477707ece8ec4805803d1fccdad4 olean ecdbca48d7c2d42e27445508a0d5da64f4b5e03ae4145b20d22ed73debc91e32
+PROFILE Proof sorry=0 admit=0 new_axiom=0 (checker code after masking comments)
+Converse-only compilation checkpoint, Proof.lean lines 1-209 0fb1d3ad63dbd9e7e2b6324ac84b1f2ec1b78cbd2b197089bb363bbedc502553
+Single-root Lean import in each separate process, env.header.moduleNames, including root
+Environment probe SHA256 4368ca992c654dfca88886786f220368c8f27d7873c45f8f375f253049b80040
+DEPENDENCIES Frozen local_constants=14 new_axioms=0 outside_allowlist=0
+ENV_OK Frozen
+FORBIDDEN_IMPORTS Frozen EF.Closure=0 DimFinal=0 HeightProofFinal=1 OAI=244 transitive_including_root=10989
+Sorted module names with LF SHA256 ce4433540984f8ecc432bdc7652f37b5348d146aeefd8f963712653445dbe8c6
+DEPENDENCIES Proof local_constants=52 new_axioms=0 outside_allowlist=0
+OWNER Proof public theorem frozenCore exact=Frozen.Statement levelParams=0 extraBinders=0
+OWNER Proof private theorem _private.Proof.0.converse exact=Frozen.Converse levelParams=0 extraBinders=0
+CONVERSE_AXIOMS #[propext, Classical.choice, Quot.sound]
+ENV_OK Proof
+ADAPTER compiled example : Frozen.Consumer := Frozen.adapter frozenCore
+FORBIDDEN_IMPORTS Proof EF.Closure=0 DimFinal=0 HeightProofFinal=1 OAI=244 transitive_including_root=10990
+Sorted module names with LF SHA256 7e1476f251fc4feb560e7d5ccc281c513b082fe1abf26c3eddf91b854f569be1
+MODULE_DELTA Proof minus Frozen = {Proof}, all 244 OAI module names equal SOURCES.tsv for each root
+No EF.rational or Dim.final_hasFlat constants. HeightProofFinal is the downstream consumer.
+Internal OpenAI 387 <-> 389 substitution. The consumer retains all nine API premises.
+NEGATIVE omitted Proof.lean d4c23f8dc2ab5f9bd83e8f6ccb0c68a8843932b183f9d16a41a8b7f55b557c1e single changed declaration, final theorem unchanged
+COMPILED omitted Proof.olean 2ee3caeb620e3c522151ff52a052fb966134fb531ea6e8ddaa2e06d7217b5ff4
+DEPENDENCIES Proof local_constants=49 new_axioms=0 outside_allowlist=0
+OWNER Proof public theorem frozenCore exact=Frozen.Statement levelParams=0 extraBinders=0
+<stdin>:4:0: error: CONVERSE_COUNT expected 1 found 0
+NEGATIVE CONTROL OK omitted
+NEGATIVE wrong_type Proof.lean 725375e7c69815937d00ff64f75c82ff0b5abf149b88419c2c17b907a167c1e8 single changed declaration, final theorem unchanged
+COMPILED wrong_type Proof.olean 556fc4da7ea1b3d0712c71416e3d05e0c8a7b3893be4d587c7e6abaa580cacbf
+DEPENDENCIES Proof local_constants=50 new_axioms=0 outside_allowlist=0
+OWNER Proof public theorem frozenCore exact=Frozen.Statement levelParams=0 extraBinders=0
+<stdin>:4:0: error: CONVERSE_TYPE expected exact constant Frozen.Converse, got True
+NEGATIVE CONTROL OK wrong_type
+NEGATIVE extra_parameter Proof.lean 46fbe2f61c853ef31944bb874d199683e831696aee4382ad004d07e8732dc6f5 single changed declaration, final theorem unchanged
+COMPILED extra_parameter Proof.olean 973910a31b53a8308cd8cef38040392805397f87487d133114ebbe285429816a
+DEPENDENCIES Proof local_constants=52 new_axioms=0 outside_allowlist=0
+OWNER Proof public theorem frozenCore exact=Frozen.Statement levelParams=0 extraBinders=0
+<stdin>:4:0: error: CONVERSE_TYPE expected exact constant Frozen.Converse, got True → Frozen.Converse
+NEGATIVE CONTROL OK extra_parameter
+NEGATIVE expanded_type Proof.lean 15284216d8eece19a862354d90ebd594dcb2fe4ec12b60f6141099c1595cc31f single changed declaration, final theorem unchanged
+COMPILED expanded_type Proof.olean f93777a59db81c86f429a011d217c7f71a59920159fc0ded5f9ab7bb67624bea
+DEPENDENCIES Proof local_constants=52 new_axioms=0 outside_allowlist=0
+OWNER Proof public theorem frozenCore exact=Frozen.Statement levelParams=0 extraBinders=0
+<stdin>:4:0: error: CONVERSE_TYPE expected exact constant Frozen.Converse, got OAI.NumberTheory.Langlands.Tensor.Modular.Flats →
+  ∀ (N : ℕ), OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.HasFlat (EuclideanSpace ℝ (Fin N)) ℚ
+NEGATIVE CONTROL OK expanded_type
+AUDIT OK

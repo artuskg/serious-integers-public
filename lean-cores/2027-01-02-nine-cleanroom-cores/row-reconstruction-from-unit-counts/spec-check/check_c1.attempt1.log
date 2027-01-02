@@ -1,0 +1,184 @@
+check_c1.py  python 3.15  mode=full
+vector layout: H1 H2 H3 H4 H5 | Ca Cb Cc Cd Ce
+  H1 at most one root
+  H2 decoded source
+  H3 contributions
+  H4 reversed contributions
+  H5 balance
+  Ca rows named n = root cover
+  Cb rows named n <= roots
+  Cc names injective
+  Cd no root, no row
+  Ce exactly one involution
+
+[1] anchors: the three frozen instances
+good: v=2 k=2 darts=4
+  names=[1, 2] roots=['T', 'F'] children=[[1], []]
+  row 0 labels: (0,F) (1,F)
+  row 1 labels: (0,T) (1,T)
+  LeanModel  H1..H5|Ca..Ce = TTTTT|TTTTT
+  ClaimModel H1..H5|Ca..Ce = TTTTT|TTTTT
+  good: encoders agree on all ten components                     got=True  want=True  ok
+  rows named n / root cover: n=0:0/0 n=1:1/1 n=2:1/1 n=3:0/0 n=4:0/0 n=5:0/0
+  Linked functions (prefiltered enumeration): 1
+  Linked functions (all 256 functions walked): 1
+  good: literal and prefiltered enumerations agree               got=1     want=1     ok
+  pairings counted by ClaimModel: 1
+  w = (0,0)<->(1,0) (0,1)<->(1,1)
+  satisfier: NontrivialCase good                                 got=True  want=True  ok
+  satisfier: Hyp good                                            got=True  want=True  ok
+  good: claim hypotheses all hold                                got=True  want=True  ok
+  good: Statement conclusion holds                               got=True  want=True  ok
+  good: claim conclusions all hold                               got=True  want=True  ok
+bad: v=1 k=1 darts=1
+  names=[1] roots=['T'] children=[[1]]
+  row 0 labels: (0,F)
+  LeanModel  H1..H5|Ca..Ce = TTTTF|FTTTF
+  ClaimModel H1..H5|Ca..Ce = TTTTF|FTTTF
+  bad: encoders agree on all ten components                      got=True  want=True  ok
+  rows named n / root cover: n=0:0/0 n=1:1/1 n=2:0/1 n=3:0/0 n=4:0/0 n=5:0/0
+  Linked functions (prefiltered enumeration): 0
+  Linked functions (all 1 functions walked): 0
+  bad: literal and prefiltered enumerations agree                got=0     want=0     ok
+  pairings counted by ClaimModel: 0
+  excluded: Hyp bad                                              got=False want=False ok
+  boundary: Local bad                                            got=True  want=True  ok
+  bad: Balanced bad                                              got=False want=False ok
+  bad: only the balance hypothesis fails (claim reading)         got=(True, True, True, True, False) want=(True, True, True, True, False) ok
+  bad: Statement conclusion holds                                got=False want=False ok
+  bad: Cover fails                                               got=False want=False ok
+  bad: some Linked function exists                               got=False want=False ok
+edge: v=1 k=1 darts=2
+  names=[1] roots=['T'] children=[[]]
+  row 0 labels: (0,F) (0,T)
+  LeanModel  H1..H5|Ca..Ce = TTTTT|TTTTT
+  ClaimModel H1..H5|Ca..Ce = TTTTT|TTTTT
+  edge: encoders agree on all ten components                     got=True  want=True  ok
+  rows named n / root cover: n=0:0/0 n=1:1/1 n=2:0/0 n=3:0/0 n=4:0/0
+  Linked functions (prefiltered enumeration): 1
+  Linked functions (all 4 functions walked): 1
+  edge: literal and prefiltered enumerations agree               got=1     want=1     ok
+  pairings counted by ClaimModel: 1
+  w = (0,0)<->(0,1)
+  boundary: Hyp edge                                             got=True  want=True  ok
+  edge: claim hypotheses all hold                                got=True  want=True  ok
+  edge: Statement conclusion holds                               got=True  want=True  ok
+  edge: claim conclusions all hold                               got=True  want=True  ok
+
+[2] instances of my own
+mine: v=4 k=6 darts=10
+  names=[5, 3, 6, 4] roots=['F', 'T', 'F', 'F'] children=[[], [2, 0, 1], [], [1]]
+  row 0 labels: (2,T) (3,F)
+  row 1 labels: (0,T) (1,F)
+  row 2 labels: (1,T) (3,T)
+  row 3 labels: (0,F) (2,F) (4,F) (4,T)
+  LeanModel  H1..H5|Ca..Ce = TTTTT|TTTTT
+  ClaimModel H1..H5|Ca..Ce = TTTTT|TTTTT
+  mine: encoders agree on all ten components                     got=True  want=True  ok
+  rows named n / root cover: n=0:0/0 n=1:0/0 n=2:0/0 n=3:1/1 n=4:1/1 n=5:1/1 n=6:1/1 n=7:0/0 n=8:0/0 n=9:0/0
+  Linked functions (prefiltered enumeration): 1
+  pairings counted by ClaimModel: 1
+  w = (0,0)<->(3,1) (0,1)<->(2,1) (1,0)<->(3,0) (1,1)<->(2,0) (3,2)<->(3,3)
+  mine: Hyp                                                      got=True  want=True  ok
+  mine: claim hypotheses all hold                                got=True  want=True  ok
+  mine: Statement conclusion holds                               got=True  want=True  ok
+  mine: claim conclusions all hold                               got=True  want=True  ok
+empty group v=0 k=3: v=0 k=3 darts=0
+  names=[] roots=[] children=[]
+  LeanModel  H1..H5|Ca..Ce = TTTTT|TTTTT
+  ClaimModel H1..H5|Ca..Ce = TTTTT|TTTTT
+  empty group v=0 k=3: encoders agree on all ten components      got=True  want=True  ok
+  rows named n / root cover: n=0:0/0 n=1:0/0 n=2:0/0
+  Linked functions (prefiltered enumeration): 1
+  Linked functions (all 1 functions walked): 1
+  empty group v=0 k=3: literal and prefiltered enumerations agree got=1     want=1     ok
+  pairings counted by ClaimModel: 1
+  w = (empty function)
+  empty group v=0 k=3: expected pattern TTTTT|TTTTT              got=TTTTT|TTTTT want=TTTTT|TTTTT ok
+lone root, k=0, child lengths [0,0]: v=1 k=0 darts=0
+  names=[7] roots=['T'] children=[[0, 0]]
+  row 0 labels: -
+  LeanModel  H1..H5|Ca..Ce = TTTTT|TTTTT
+  ClaimModel H1..H5|Ca..Ce = TTTTT|TTTTT
+  lone root, k=0, child lengths [0,0]: encoders agree on all ten components got=True  want=True  ok
+  rows named n / root cover: n=0:0/0 n=1:0/0 n=2:0/0 n=3:0/0 n=4:0/0 n=5:0/0 n=6:0/0 n=7:1/1 n=8:0/0 n=9:0/0 n=10:0/0
+  Linked functions (prefiltered enumeration): 1
+  Linked functions (all 1 functions walked): 1
+  lone root, k=0, child lengths [0,0]: literal and prefiltered enumerations agree got=1     want=1     ok
+  pairings counted by ClaimModel: 1
+  w = (empty function)
+  lone root, k=0, child lengths [0,0]: expected pattern TTTTT|TTTTT got=TTTTT|TTTTT want=TTTTT|TTTTT ok
+no H1: two port-free roots, both named 1: v=2 k=0 darts=0
+  names=[1, 1] roots=['T', 'T'] children=[[], []]
+  row 0 labels: -
+  row 1 labels: -
+  LeanModel  H1..H5|Ca..Ce = FTTTT|TTFTT
+  ClaimModel H1..H5|Ca..Ce = FTTTT|TTFTT
+  no H1: two port-free roots, both named 1: encoders agree on all ten components got=True  want=True  ok
+  rows named n / root cover: n=0:0/0 n=1:2/2 n=2:0/0 n=3:0/0 n=4:0/0
+  Linked functions (prefiltered enumeration): 1
+  Linked functions (all 1 functions walked): 1
+  no H1: two port-free roots, both named 1: literal and prefiltered enumerations agree got=1     want=1     ok
+  pairings counted by ClaimModel: 1
+  w = (empty function)
+  no H1: two port-free roots, both named 1: expected pattern FTTTT|TTFTT got=FTTTT|TTFTT want=FTTTT|TTFTT ok
+  no H1: two port-free roots, both named 1: Hyp fails and the conclusion fails got=(False, False) want=(False, False) ok
+no H2: root with labels F F T T at one address: v=1 k=1 darts=4
+  names=[1] roots=['T'] children=[[]]
+  row 0 labels: (0,F) (0,F) (0,T) (0,T)
+  LeanModel  H1..H5|Ca..Ce = TFTTT|TTTTF
+  ClaimModel H1..H5|Ca..Ce = TFTTT|TTTTF
+  no H2: root with labels F F T T at one address: encoders agree on all ten components got=True  want=True  ok
+  rows named n / root cover: n=0:0/0 n=1:1/1 n=2:0/0 n=3:0/0 n=4:0/0
+  Linked functions (prefiltered enumeration): 2
+  Linked functions (all 256 functions walked): 2
+  no H2: root with labels F F T T at one address: literal and prefiltered enumerations agree got=2     want=2     ok
+  pairings counted by ClaimModel: 2
+  w = (0,0)<->(0,2) (0,1)<->(0,3)
+  w = (0,0)<->(0,3) (0,1)<->(0,2)
+  no H2: root with labels F F T T at one address: expected pattern TFTTT|TTTTF got=TFTTT|TTTTF want=TFTTT|TTTTF ok
+  no H2: root with labels F F T T at one address: Hyp fails and the conclusion fails got=(False, False) want=(False, False) ok
+no H3: rootless loop that pays its own span: v=1 k=1 darts=2
+  names=[1] roots=['F'] children=[[]]
+  row 0 labels: (0,F) (0,T)
+  LeanModel  H1..H5|Ca..Ce = TTFTT|FFTFT
+  ClaimModel H1..H5|Ca..Ce = TTFTT|FFTFT
+  no H3: rootless loop that pays its own span: encoders agree on all ten components got=True  want=True  ok
+  rows named n / root cover: n=0:0/0 n=1:1/0 n=2:0/0 n=3:0/0 n=4:0/0
+  Linked functions (prefiltered enumeration): 1
+  Linked functions (all 4 functions walked): 1
+  no H3: rootless loop that pays its own span: literal and prefiltered enumerations agree got=1     want=1     ok
+  pairings counted by ClaimModel: 1
+  w = (0,0)<->(0,1)
+  no H3: rootless loop that pays its own span: expected pattern TTFTT|FFTFT got=TTFTT|FFTFT want=TTFTT|FFTFT ok
+  no H3: rootless loop that pays its own span: Hyp fails and the conclusion fails got=(False, False) want=(False, False) ok
+no H4: one port-free row that is not a root: v=1 k=0 darts=0
+  names=[1] roots=['F'] children=[[]]
+  row 0 labels: -
+  LeanModel  H1..H5|Ca..Ce = TTTFT|FFTFT
+  ClaimModel H1..H5|Ca..Ce = TTTFT|FFTFT
+  no H4: one port-free row that is not a root: encoders agree on all ten components got=True  want=True  ok
+  rows named n / root cover: n=0:0/0 n=1:1/0 n=2:0/0 n=3:0/0 n=4:0/0
+  Linked functions (prefiltered enumeration): 1
+  Linked functions (all 1 functions walked): 1
+  no H4: one port-free row that is not a root: literal and prefiltered enumerations agree got=1     want=1     ok
+  pairings counted by ClaimModel: 1
+  w = (empty function)
+  no H4: one port-free row that is not a root: expected pattern TTTFT|FFTFT got=TTTFT|FFTFT want=TTTFT|FFTFT ok
+  no H4: one port-free row that is not a root: Hyp fails and the conclusion fails got=(False, False) want=(False, False) ok
+no H5: two non-root twins named 1, same label: v=2 k=1 darts=2
+  names=[1, 1] roots=['F', 'F'] children=[[], []]
+  row 0 labels: (0,T)
+  row 1 labels: (0,T)
+  LeanModel  H1..H5|Ca..Ce = TTTTF|FFFFF
+  ClaimModel H1..H5|Ca..Ce = TTTTF|FFFFF
+  no H5: two non-root twins named 1, same label: encoders agree on all ten components got=True  want=True  ok
+  rows named n / root cover: n=0:0/0 n=1:2/0 n=2:0/0 n=3:0/0 n=4:0/0
+  Linked functions (prefiltered enumeration): 0
+  Linked functions (all 4 functions walked): 0
+  no H5: two non-root twins named 1, same label: literal and prefiltered enumerations agree got=0     want=0     ok
+  pairings counted by ClaimModel: 0
+  no H5: two non-root twins named 1, same label: expected pattern TTTTF|FFFFF got=TTTTF|FFFFF want=TTTTF|FFFFF ok
+  no H5: two non-root twins named 1, same label: Hyp fails and the conclusion fails got=(False, False) want=(False, False) ok
+
+[3] differential test, LeanModel against ClaimModel

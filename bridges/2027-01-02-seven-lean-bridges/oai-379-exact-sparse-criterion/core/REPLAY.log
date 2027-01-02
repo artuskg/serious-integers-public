@@ -1,0 +1,17 @@
+mode bridge GaussianModel.Ramanujan.HardFields.FarMatrices.CrossingSquare GaussianModel.Ramanujan.HardFields.WireCrossingDiagonalArgument.Main OAI.LinearAlgebra.SpectralBooks.FinitePlaneCriterion OAI.Hierarchy.NonlinearExpanders OAI.Hierarchy.CollapseOracle OAI.Hierarchy.CollapseDescent OAI.Hierarchy.TaggedWideCalendarReduction OAI.Hierarchy.GridTraceConstruction OAI.Hierarchy.MatrixBound OAI.LinearAlgebra.SpectralBooks.GaussianNumeric OAI.Hierarchy.Homogenization OAI.Hierarchy.GraphWitnessBounds OAI.Hierarchy.FixedGridCircuit OAI.Hierarchy.Inclusions
+LOCK 8f5df78574b683a8ff78fc9d642e74aaac3758604d454f5383e28ca2482711c5 bridge
+work replay-2ajojj7k
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+REPLAY FORMAT 2
+replaying Proof with --fresh
+'Frozen.Statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.Consumer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.satisfier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.adapter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'frozenCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+NEGATIVE CONTROL OK
+Frozen 8f5df78574b683a8ff78fc9d642e74aaac3758604d454f5383e28ca2482711c5
+Proof 2fa765a2b10324445c3ab4e9ecb9b660d041655ebdbdbb1b0e2e53c0edc3bdaa
+REPLAY OK

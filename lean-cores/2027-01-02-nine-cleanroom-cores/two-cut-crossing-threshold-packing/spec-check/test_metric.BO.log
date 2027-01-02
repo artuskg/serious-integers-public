@@ -1,0 +1,38 @@
+== A1. premise of CrossingIneq at t = u = 1, p = q = 29/20 ==
+PASS  2*(1^2+1^2) = 4 < 841/200 = (29/20)^2+(29/20)^2
+PASS  (29/20)^2+(29/20)^2 = 841/200 = 4.205
+PASS  positivity 0 < 1, 0 < 29/20
+== A2. supPoints.StrictGap 400 (7989/20), sup metric ==
+      lhs = 400, first = 7989/20, second = 7989/20
+PASS  sup: lhs 1 1 = 400
+PASS  sup: first 1 1 (29/20) = 7989/20
+PASS  sup: second 1 1 (29/20) = 7989/20
+PASS  sup: R < L  (399.45 < 400)
+PASS  sup: the CrossingIneq conclusion fails at these points => not CrossingIneq SupPlane
+== A3. taxicabPoints.StrictGap 800 (7989/10), l1 metric ==
+      lhs = 800, first = 7989/10, second = 7989/10
+PASS  taxicab: lhs 1 1 = 800
+PASS  taxicab: first 1 1 (29/20) = 7989/10
+PASS  taxicab: second 1 1 (29/20) = 7989/10
+PASS  taxicab: R < L  (798.9 < 800)
+PASS  taxicab: the CrossingIneq conclusion fails => not CrossingIneq TaxicabPlane
+== A4. docstring: taxicabPoints = image of supPoints under (s,t) -> (s+t, s-t), doubling distances ==
+PASS  all eight taxicab points are the images of the sup points
+PASS  all 64 pairwise l1 distances are twice the sup distances
+== A5. Consumer: negated last premise of `dual` at flux's i, j (DualInput z 1 1) ==
+      sup: K = 400, i = 2, j = 2, dist a b = 1, dist c d = 1
+PASS  sup: at p = q = 29/20 the premise holds and both disjuncts fail => not DualInput
+PASS  sup: i = 2*dist a b, j = 2*dist c d, and sqrt 2 < 29/20 < 2
+      taxicab: K = 800, i = 4, j = 4, dist a b = 2, dist c d = 2
+PASS  taxicab: at p = q = 29/20 the premise holds and both disjuncts fail => not DualInput
+PASS  taxicab: i = 2*dist a b, j = 2*dist c d, and sqrt 2 < 29/20 < 2
+== B. illustration only (not asserted by the Statement): Euclidean metric ==
+      same eight points, Euclidean, p=q=1.45: lhs = 400, first = 400.055634759, second = 400.055634759
+PASS  Euclidean, p=q=29/20 (p^2+q^2 = 4.205 > 4): inequality HOLDS at the eight sup points
+      same eight points, Euclidean, p=q=1.40: lhs = 400, first = 399.984924081, second = 399.984924081
+PASS  Euclidean, p=q=7/5 (p^2+q^2 = 3.92 < 4 = (t+u)^2): inequality FAILS at the same points
+PASS  (1,2,29/10,6/5): 9 < 9.85 < 10 and max(p,q) = 2.9 < 3 = t+u
+      (1,2,2.9,1.2), wires at cos = 0.87, radius 1e6: lhs-first = 0.024088, lhs-second = 0.065765
+PASS  Euclidean inequality FAILS at (1,2,29/10,6/5): (t+u)^2 <= p^2+q^2 is necessary, not sufficient
+-- 23 checks, 0 failed --
+ALL CHECKS PASSED

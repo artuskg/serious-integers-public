@@ -1,0 +1,14 @@
+=== Independent Specification Verification ===
+python_version: 3.15.3
+debug_flag (__debug__): False
+dont_write_bytecode: True
+process_nice: 19
+memory_cap_bytes: 8388608000 (8000 MB)
+rlimit_setup: RLIMIT_AS=kernel_declined(current limit exceeds maximum limit), RLIMIT_DATA=kernel_declined(current limit exceeds maximum limit), RLIMIT_RSS=kernel_declined(current limit exceeds maximum limit)
+[CASE 1: satisfier (good)] Hyp=True (err=1/16 <= 1/16), Post=True (tail=0 <= 1/4, rescaled=1/4 <= 1/2)
+[CASE 2: excluded (bad)]   Hyp=False (err=1/8 > 1/16)
+[CASE 3: boundary (edge)]  Hyp=True (err=1/16 <= 1/16), Post=True (tail=1/4 == 1/4 [SHARP], rescaled=0 <= 1/2)
+[CASE 4: own_instance]     y=1417795/384 (non-dyadic), z=-5, Hyp=True (err=1/262144 == 1/262144), Post=True (tail=1/512 <= 1/128, rescaled=1/256 <= 1/64)
+[SUPPLEMENTARY]            A=0,b=0,J=0 Post=True; h=500 Post=True; w=0 guard rejects Hyp=False (Post2=3/2 > 1)
+[CONSUMER TRANSFER]        Square -> encode -> Code verified across all 16 inputs in Input(1)
+SUMMARY: passed=176 failed=0 max_rss_bytes=29048832 traced_peak_bytes=12256

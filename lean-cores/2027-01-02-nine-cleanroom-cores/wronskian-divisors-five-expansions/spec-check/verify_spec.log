@@ -1,0 +1,22 @@
+--- RUN 1: python3 -B ---
+=== Running Independent Cleanroom Audit Suite for Frozen.lean (C1) ===
+[PASS] Frozen.good (satisfier): g=0, d=3, |S|=3, |T|=3, chi=1, 6*chi-d=3, non_strict=1
+[PASS] Frozen.bad (excluded): Hyp.relation=False (coeff_0 sum at 0 is 2), other 9 Hyp fields=True
+[PASS] Adversarial relation-drop probe: without Hyp.relation, D(f_0, 0) == 0 despite other 9 Hyp fields holding
+[PASS] Frozen.edge (boundary d=6*chi): g=0, d=6, |S|=3, |T|=3, chi=1, 6*chi-d=0, non_strict=0
+[PASS] Frozen.boundary exact numerical checks (-540, 540, 180, 12, -12, 0, 0)
+[PASS] Frozen.edge + off-support point (Consumer p notin S): g=0, d=6, |S|=3, |T|=3, chi=1, 6*chi-d=0, non_strict=0
+[PASS] Own instance 1 (P^1 circuit, 7 non-strict marks): g=0, d=3, |S|=7, |T|=7, chi=5, 6*chi-d=27, non_strict=7
+[PASS] Own instance 2 (g=1, S subsetneq T subsetneq P): g=1, d=6, |S|=3, |T|=4, chi=3, 6*chi-d=12, non_strict=0
+=== ALL CHECKS PASSED ===
+--- RUN 2: python3 -B -O ---
+=== Running Independent Cleanroom Audit Suite for Frozen.lean (C1) ===
+[PASS] Frozen.good (satisfier): g=0, d=3, |S|=3, |T|=3, chi=1, 6*chi-d=3, non_strict=1
+[PASS] Frozen.bad (excluded): Hyp.relation=False (coeff_0 sum at 0 is 2), other 9 Hyp fields=True
+[PASS] Adversarial relation-drop probe: without Hyp.relation, D(f_0, 0) == 0 despite other 9 Hyp fields holding
+[PASS] Frozen.edge (boundary d=6*chi): g=0, d=6, |S|=3, |T|=3, chi=1, 6*chi-d=0, non_strict=0
+[PASS] Frozen.boundary exact numerical checks (-540, 540, 180, 12, -12, 0, 0)
+[PASS] Frozen.edge + off-support point (Consumer p notin S): g=0, d=6, |S|=3, |T|=3, chi=1, 6*chi-d=0, non_strict=0
+[PASS] Own instance 1 (P^1 circuit, 7 non-strict marks): g=0, d=3, |S|=7, |T|=7, chi=5, 6*chi-d=27, non_strict=7
+[PASS] Own instance 2 (g=1, S subsetneq T subsetneq P): g=1, d=6, |S|=3, |T|=4, chi=3, 6*chi-d=12, non_strict=0
+=== ALL CHECKS PASSED ===

@@ -1,0 +1,17 @@
+mode cleanroom
+LOCK 1a4d4f6c97228fb567b7ee048b728906d1f4cd34f2996273ba502df9b23c496e cleanroom
+work replay-791ok5lm
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+replaying Frozen with --fresh
+replaying Proof with --fresh
+'Frozen.Statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.Consumer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.satisfier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.adapter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'frozenCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+NEGATIVE CONTROL OK
+Frozen 1a4d4f6c97228fb567b7ee048b728906d1f4cd34f2996273ba502df9b23c496e
+Proof f46c48622e2f44f792f7f40797f080880a092c4392df64dff493591381a98960
+REPLAY OK

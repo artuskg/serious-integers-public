@@ -1,0 +1,55 @@
+== 1. arithmetic of the controls (units of log 2; log 2 > 0, so strict
+      inequalities and their squares scale faithfully) ==
+PASS  good: t != u  (5 != 1)
+PASS  good: t+u < max p q  (6 < 7)
+PASS  good: (t+u)^2, p^2+q^2, 2(t^2+u^2) = 36, 50, 52
+PASS  good: strict gap 36 < 50 < 52
+PASS  good: Hyp positivity 0<t, 0<u, 0<p, 0<q
+PASS  good: 0 < min p q  (conjunct-4 hypothesis)
+PASS  bad: q = 0, so `0 < q` fails  => not Hyp bad
+PASS  bad: `0 < min p q` fails  => outside conjunct 4 as well
+PASS  bad: conclusion (t+u)^2 <= p^2+q^2 would still hold (36 <= 49)
+PASS  edge: Hyp positivity
+PASS  edge: t+u = max p q  (6 = 6): strict hypothesis of conjunct 4 fails
+PASS  edge: (t+u)^2 <= p^2+q^2  (36 <= 37)
+== 2. rounded sizes and product capacity, n = 0..12 ==
+PASS  good: T*U <= P and 1 <= Q for n = 0..12  (64^n <= 128^n)
+PASS  bad: T*U <= P and Q = floor(exp 0) = 1 (not 0) for n = 0..12
+PASS  edge: T*U = P exactly for n = 0..12  (64^n = 64^n)
+== 3. literal Crosses identity, brute force, n = 0 and n = 1 ==
+PASS  good n=0: AtScale witness (delta, delta, 0, 0) at (T,U,P,Q)=(1,1,1,1)
+PASS  good n=0: single cut  Crosses (Fin 1) (Fin 1) 1 0
+PASS  good n=0: other orientation  Crosses (Fin 1) (Fin 1) 0 1
+PASS  good n=1: AtScale witness (delta, delta, 0, 0) at (T,U,P,Q)=(32,2,128,2)
+PASS  good n=1: single cut  Crosses (Fin 32) (Fin 2) 128 0
+PASS  good n=1: other orientation  Crosses (Fin 32) (Fin 2) 0 128
+PASS  bad n=0: AtScale witness (delta, delta, 0, 0) at (T,U,P,Q)=(1,1,1,1)
+PASS  bad n=0: single cut  Crosses (Fin 1) (Fin 1) 1 0
+PASS  bad n=0: other orientation  Crosses (Fin 1) (Fin 1) 0 1
+PASS  bad n=1: AtScale witness (delta, delta, 0, 0) at (T,U,P,Q)=(32,2,128,1)
+PASS  bad n=1: single cut  Crosses (Fin 32) (Fin 2) 128 0
+PASS  bad n=1: other orientation  Crosses (Fin 32) (Fin 2) 0 128
+PASS  edge n=0: AtScale witness (delta, delta, 0, 0) at (T,U,P,Q)=(1,1,1,1)
+PASS  edge n=0: single cut  Crosses (Fin 1) (Fin 1) 1 0
+PASS  edge n=0: other orientation  Crosses (Fin 1) (Fin 1) 0 1
+PASS  edge n=1: AtScale witness (delta, delta, 0, 0) at (T,U,P,Q)=(32,2,64,2)
+PASS  edge n=1: single cut  Crosses (Fin 32) (Fin 2) 64 0
+PASS  edge n=1: other orientation  Crosses (Fin 32) (Fin 2) 0 64
+PASS  negative control: rank T*U-1 = 63 with a wrapped index does NOT satisfy the identity
+== 4. Endpoint arithmetic (5,5,6,8) ==
+PASS  (5+5)^2 = 6^2 + 8^2  (100 = 100)
+PASS  not (6^2+8^2 < 4*5^2): lower-bound exclusion does not fire
+PASS  not (2(5^2+5^2) < 6^2+8^2): supplier premise does not fire
+PASS  max(6,8) = 8 < 10 = t+u: single-cut packing does not apply either
+== 5. tiny exhaustive mod-2 searches (no solution mod 2 => none over Z) ==
+PASS  Crosses (Fin 2) (Fin 1) 1 0 impossible (2 > 1)
+PASS  Crosses (Fin 2) (Fin 1) 2 0 possible
+PASS  Crosses (Fin 2) (Fin 2) 1 0 impossible
+PASS  Crosses (Fin 2) (Fin 2) 0 1 impossible
+PASS  Crosses (Fin 2) (Fin 2) 2 0 impossible (single cut needs T*U = 4)
+PASS  Crosses (Fin 2) (Fin 2) 0 2 impossible (other orientation)
+PASS  Crosses (Fin 2) (Fin 2) 1 1 solvable mod 2 (6 solutions): two cuts beat one
+PASS  integer witness for Crosses (Fin 2) (Fin 2) 1 1 (antisymmetric part + swap)
+PASS  Crosses (Fin 2) (Fin 2) 4 0 by packing
+-- 47 checks, 0 failed --
+ALL CHECKS PASSED

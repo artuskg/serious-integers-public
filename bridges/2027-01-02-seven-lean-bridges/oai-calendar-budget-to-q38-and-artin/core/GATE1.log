@@ -1,0 +1,12 @@
+mode bridge OAI.NumberTheory.BirchSwinnertonDyer.BSD.Canonical OAI.NumberTheory.BirchSwinnertonDyer.BSD.Discrim OAI.NumberTheory.BirchSwinnertonDyer.BSD.FPlace.Fiber OAI.NumberTheory.BirchSwinnertonDyer.BSD.FPlace.Relative OAI.NumberTheory.BirchSwinnertonDyer.BSD.PlaceLaws OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Places OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Score OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.BandsTransform OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Correlation OAI.NumberTheory.BirchSwinnertonDyer.Test P.GaloisPrimeEstimates.FrobeniusPrimeSums.CardIdealEqFinrank P.ArtinLFunctions.BrauerInduction.ArtinLSeriesCondition P.ArtinLFunctions.ExplicitFormula.IicExpEqExp P.ArtinLFunctions.ExplicitFormula.FinitePlaceLeLog P.ArtinLFunctions.ExplicitFormula.ExistsExpBoundAnalyticOrderNatAt P.ArtinLFunctions.ExplicitFormula.FinsuppIdentity P.ArtinLFunctions.ExplicitFormula.TermIdx P.ArtinLFunctions.ExplicitFormula.HasSumGtLog P.ArtinLFunctions.ArtinLSeriesFactorization.ExistsDifferentiableExp P.ArtinLFunctions.GaloisRepresentations.ExtendedRiemannHypothesis P.ArtinLFunctions.ArtinLSeriesFactorization.ExpEqDedekindZeta2 P.ArtinLFunctions.ArtinLSeriesFactorization.MulIdentity P.ArtinLFunctions.BrauerInduction.HaveISubgroup2 P.ArtinLFunctions.ArtinHolomorphy.Deduction OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Weil OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.FourierTransform OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.P1Signed OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.ArtinSigned OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.Boundary OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Location.Landau OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Level OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.ArtinRep.API
+LOCK 0f3455eb79f7ca36583f79e102deb03fe46694baf51fd98d5bc5dfeb7d055c06 bridge
+work replay-3z8i6igd
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'Frozen.Statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.Consumer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.satisfier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.adapter' depends on axioms: [propext, Classical.choice, Quot.sound]
+Frozen 0f3455eb79f7ca36583f79e102deb03fe46694baf51fd98d5bc5dfeb7d055c06
+GATE 1 COMPILED

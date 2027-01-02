@@ -1,0 +1,17 @@
+mode bridge GaussianModel.AbcAndZeta.WittVanishing.JetElimination.Main OAI.NumberTheory.ABC.Zero.Statement
+LOCK 16334b9404d7265c87465b92e98e7f8ce37b6e6236d6fbc93822fc2c4cd70e06 bridge
+work replay-vnmk9gc3
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+REPLAY FORMAT 2
+replaying Proof with --fresh
+'Frozen.Statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.Consumer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.satisfier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.adapter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'frozenCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+NEGATIVE CONTROL OK
+Frozen 16334b9404d7265c87465b92e98e7f8ce37b6e6236d6fbc93822fc2c4cd70e06
+Proof bd98d5bbd77ce2acf3fb1cdd4b19c83f3a3341299914a968b991c20c9f7337fe
+REPLAY OK

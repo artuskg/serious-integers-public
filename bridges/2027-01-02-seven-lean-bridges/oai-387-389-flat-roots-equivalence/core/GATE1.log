@@ -1,0 +1,12 @@
+mode bridge OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.DirectSum OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Modular OAI.NumberTheory.Langlands.Tensor.Flats OAI.NumberTheory.Langlands.Tensor.Limit OAI.NumberTheory.Langlands.Tensor.Modular.Boolean OAI.NumberTheory.Langlands.Tensor.Modular.Normal OAI.NumberTheory.Langlands.Tensor.Full OAI.NumberTheory.Langlands.Tensor.HeightProofFinal OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Seed OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.GeomImpl
+LOCK 54ead881ee978433dea07c79b5874175da663366310c273b59483d61f4db7218 bridge
+work replay-fdft0rex
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'Frozen.Statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.Consumer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.satisfier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.adapter' depends on axioms: [propext, Classical.choice, Quot.sound]
+Frozen 54ead881ee978433dea07c79b5874175da663366310c273b59483d61f4db7218
+GATE 1 COMPILED

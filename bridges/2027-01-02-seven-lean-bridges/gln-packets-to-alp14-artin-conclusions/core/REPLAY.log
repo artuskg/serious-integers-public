@@ -1,0 +1,19 @@
+mode bridge GaussianModel.Foundations.Motives.GaloisCurves.Covers GaussianModel.Foundations.Motives.NumberFields.Main P.ArtinLFunctions.ArtinHolomorphy.ArtinConjecture
+LOCK a8ec65fe659a77cfa07324cd5ab49cbd6ce6f9ae4f9a99e682482489793ef787 bridge constantterm-gln@9924a353
+consumers constantterm-gln@9924a353 | advisory text census
+UNCOVERED P.ArtinLFunctions.ArtinHolomorphy.ArtinConjecture: no table here lists a file of its tree
+work replay-7z97ab4s
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+replaying Frozen with --fresh
+replaying Proof with --fresh
+'Frozen.Statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.Consumer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.satisfier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frozen.adapter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'frozenCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+NEGATIVE CONTROL OK
+Frozen a8ec65fe659a77cfa07324cd5ab49cbd6ce6f9ae4f9a99e682482489793ef787
+Proof 6adf70a58c6f9da7755257a8ab5294cc4b494b5bdee259b2dcad3b24f45f349d
+REPLAY OK

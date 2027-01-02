@@ -1,0 +1,566 @@
+Prod.dist_eq.{u_1, u_2} {α : Type u_1} {β : Type u_2} [PseudoMetricSpace α] [PseudoMetricSpace β] {x y : α × β} :
+  dist x y = max (dist x.1 y.1) (dist x.2 y.2)
+WithLp.prod_dist_eq_add.{u_2, u_3} {p : ENNReal} {α : Type u_2} {β : Type u_3} [Dist α] [Dist β] (hp : 0 < p.toReal)
+  (f g : WithLp p (α × β)) : dist f g = (dist f.fst g.fst ^ p.toReal + dist f.snd g.snd ^ p.toReal) ^ (1 / p.toReal)
+EuclideanSpace.dist_eq.{u_7, u_8} {𝕜 : Type u_7} [RCLike 𝕜] {n : Type u_8} [Fintype n] (x y : EuclideanSpace 𝕜 n) :
+  dist x y = √(∑ i, dist (x.ofLp i) (y.ofLp i) ^ 2)
+@[reducible] def EuclideanSpace.{u_7, u_8} : Type u_7 → Type u_8 → Type (max u_7 u_8) :=
+fun 𝕜 n => PiLp 2 fun x => 𝕜
+@[instance_reducible] def WithLp.instProdDist.{u_2, u_3} : (p : ENNReal) →
+  (α : Type u_2) → (β : Type u_3) → [Dist α] → [Dist β] → Dist (WithLp p (α × β)) :=
+fun p α β [Dist α] [Dist β] =>
+  {
+    dist := fun f g =>
+      if _hp : p = 0 then (if dist f.fst g.fst = 0 then 0 else 1) + if dist f.snd g.snd = 0 then 0 else 1
+      else
+        if p = ⊤ then max (dist f.fst g.fst) (dist f.snd g.snd)
+        else (dist f.fst g.fst ^ p.toReal + dist f.snd g.snd ^ p.toReal) ^ (1 / p.toReal) }
+protected def Filter.Frequently.{u_1} : {α : Type u_1} → (α → Prop) → Filter α → Prop :=
+fun {α} p f => ¬∀ᶠ (x : α) in f, ¬p x
+protected def Filter.Eventually.{u_1} : {α : Type u_1} → (α → Prop) → Filter α → Prop :=
+fun {α} p f => {x | p x} ∈ f
+Frozen.Crosses.{u_1, u_2} (ι : Type u_1) (κ : Type u_2) (p q : ℕ) : Prop
+Frozen.CAT.CrossingIneq.{u_1} (X : Type u_1) [PseudoMetricSpace X] : Prop
+Frozen.H.Format.{u_1, u_2} (P : Type u_1) (I : Type u_2) : Type (max u_1 u_2)
+Frozen.H.Format.refl.{u_1, u_3} {P : Type u_1} {I : Type u_3} (F : Frozen.H.Format P I) (p : P) (i : I) : F.agrees p i i
+Frozen.H.Format.symm.{u_1, u_3} {P : Type u_1} {I : Type u_3} (F : Frozen.H.Format P I) {p : P} {i j : I}
+  (h : F.agrees p i j) : F.agrees p j i
+Frozen.H.Format.trans.{u_1, u_3} {P : Type u_1} {I : Type u_3} (F : Frozen.H.Format P I) {p : P} {i j k : I}
+  (h : F.agrees p i j) (h' : F.agrees p j k) : F.agrees p i k
+Frozen.H.Format.On.{u_1, u_3} {P : Type u_1} {I : Type u_3} (F : Frozen.H.Format P I) (t : Set P) : Prop
+Frozen.H.Format.mix.{u_1, u_3} {P : Type u_1} {I : Type u_3} (F : Frozen.H.Format P I) (s : Set P) (i j : I) : I
+Frozen.H.Format.mix_in.{u_1, u_3} {P : Type u_1} {I : Type u_3} (F : Frozen.H.Format P I) {s : Set P} {p : P}
+  (h : p ∈ s) {i j : I} : F.agrees p (F.mix s i j) i
+Frozen.H.Format.mix_out.{u_1, u_3} {P : Type u_1} {I : Type u_3} (F : Frozen.H.Format P I) {s : Set P} {p : P}
+  (h : p ∉ s) {i j : I} : F.agrees p (F.mix s i j) j
+Frozen.H.Format.Local.{u_1, u_3, u_6} {P : Type u_1} {I : Type u_3} (F : Frozen.H.Format P I) (p : P) {A : Sort u_6}
+  (f : I → A) : Prop
+Frozen.H.Format.leg.{u_1, u_6} {P : Type u_1} (p : P) (I : Type u_6) : Frozen.H.Format P I
+Frozen.H.Format.tiny.{u_6, u_7} (P : Type u_6) (I : Type u_7) [Subsingleton I] : Frozen.H.Format P I
+Frozen.H.Format.prod.{u_1, u_3, u_4} {P : Type u_1} {I : Type u_3} {J : Type u_4} (F : Frozen.H.Format P I)
+  (G : Frozen.H.Format P J) : Frozen.H.Format P (I × J)
+Frozen.H.Format.pi.{u_1, u_6, u_7} {P : Type u_1} {L : Type u_6} [Finite L] {ι : L → Type u_7}
+  (F : (l : L) → Frozen.H.Format P (ι l)) : Frozen.H.Format P ((l : L) → ι l)
+Frozen.H.Format.legs.{u_1, u_6, u_7} {P : Type u_1} {L : Type u_6} [Finite L] {ι : L → Type u_7} (x : L → P) :
+  Frozen.H.Format P ((l : L) → ι l)
+Frozen.H.Format.Sep.{u_1, u_3, u_6} {P : Type u_1} {I : Type u_3} (F : Frozen.H.Format P I) {R : Type u_6}
+  [CommMonoid R] (u : I → R) : Prop
+Frozen.Flat.Box (P : Type) : Type 1
+Frozen.Flat.Ten (P K : Type) : Type 1
+Frozen.Flat.Box.of {P I : Type} [Finite I] (f : Frozen.H.Format P I) : Frozen.Flat.Box P
+Frozen.Flat.Box.tensor {P K : Type} (b : Frozen.Flat.Box P) (u : b.I → K) : Frozen.Flat.Ten P K
+Frozen.Flat.Box.On {P : Type} (b : Frozen.Flat.Box P) (s : Finset P) : Prop
+Frozen.Flat.Box.unit (P : Type) : Frozen.Flat.Box P
+Frozen.Flat.Box.finiteProd {I J : Type} [Finite I] [Finite J] : Finite (I × J)
+Frozen.Flat.Box.prod {P : Type} (b c : Frozen.Flat.Box P) : Frozen.Flat.Box P
+Frozen.Flat.Box.pi {P L : Type} [Finite L] (b : L → Frozen.Flat.Box P) : Frozen.Flat.Box P
+Frozen.Flat.Box.leg {P : Type} (p : P) (I : Type) [Finite I] : Frozen.Flat.Box P
+Frozen.Flat.Box.legs {P L : Type} [Finite L] (x : L → P) (ι : L → Type) [∀ (l : L), Finite (ι l)] : Frozen.Flat.Box P
+Frozen.Flat.Ten.NZ {P K : Type} [Zero K] (t : Frozen.Flat.Ten P K) : Prop
+Frozen.Flat.Ten.scalar {P K : Type} (x : K) : Frozen.Flat.Ten P K
+Frozen.Flat.Ten.prod {P K : Type} [Mul K] (t u : Frozen.Flat.Ten P K) : Frozen.Flat.Ten P K
+Frozen.Flat.Ten.pi {P K L : Type} [CommMonoid K] [Finite L] (t : L → Frozen.Flat.Ten P K) : Frozen.Flat.Ten P K
+Frozen.Flat.Ten.power {P K : Type} [CommMonoid K] (t : Frozen.Flat.Ten P K) (n : ℕ) : Frozen.Flat.Ten P K
+Frozen.Flat.Ker {P : Type} (b c : Frozen.Flat.Box P) (K : Type) [CommMonoid K] : Type
+Frozen.Flat.Ker.act {P K : Type} {b c : Frozen.Flat.Box P} [CommSemiring K] (k : Frozen.Flat.Ker b c K) (u : b.I → K) :
+  c.I → K
+Frozen.Flat.Ten.diag {P : Type} (K : Type) [Zero K] [One K] (s : Finset P) (I : Type) [Finite I] : Frozen.Flat.Ten P K
+Frozen.Flat.Ten.wire {P : Type} (K : Type) [Zero K] [One K] (p q : P) (I : Type) [Finite I] : Frozen.Flat.Ten P K
+Frozen.Flat.Gate (K : Type) [CommGroupWithZero K] : Type
+Frozen.Flat.Gate.digital (K : Type) [Field K] : Frozen.Flat.Gate K
+Frozen.Flat.Ker.In {P K : Type} {b c : Frozen.Flat.Box P} [CommGroupWithZero K] (k : Frozen.Flat.Ker b c K)
+  (S : Frozen.Flat.Gate K) : Prop
+Frozen.Flat.LogVal (K : Type) [Field K] : Type
+Frozen.Flat.LogVal.trivial (K : Type) [Field K] : Frozen.Flat.LogVal K
+Frozen.Flat.TF (P K : Type) [Field K] : Type 1
+Frozen.Flat.TF.real {P K : Type} [Field K] (F : Frozen.Flat.TF P K) (t : Frozen.Flat.Ten P K) : ℝ
+Frozen.Flat.TF.width {P K : Type} [Field K] (F : Frozen.Flat.TF P K) (s : Finset P) : ℝ
+Frozen.Flat.TF.dist {P K : Type} [Field K] (F : Frozen.Flat.TF P K) (p q : P) : ℝ
+Frozen.Flat.TF.Triv {P K : Type} [Field K] (F : Frozen.Flat.TF P K) : Prop
+Frozen.Flat.Ker.Digital {P K : Type} [Field K] {b c : Frozen.Flat.Box P} (k : Frozen.Flat.Ker b c K) : Prop
+Frozen.Flat.Lift.Small {K : Type} [Field K] {I : Type} (r : ℝ) (u : I → K) : Prop
+Frozen.Flat.Lift.Whole {K : Type} [Field K] {I : Type} (u : I → K) : Prop
+Frozen.Flat.Lift.Torus {K : Type} [Field K] {I : Type} (r : ℝ) (u : I → K) : Prop
+Frozen.Flat.Lift.Combo {K : Type} [Field K] {I : Type} (S : (I → K) → Prop) (D r : ℝ) (u : I → K) : Prop
+Frozen.Flat.Lift.Term {P K : Type} [Field K] (x : Frozen.Flat.Ten P K) (b : Frozen.Flat.Box P) (u : b.I → K) : Prop
+Frozen.Flat.Lift.Approx {P K : Type} [Field K] (x t : Frozen.Flat.Ten P K) (D r : ℝ) : Prop
+Frozen.Flat.Ten.Supplies {P K : Type} [Field K] (x t : Frozen.Flat.Ten P K) : Prop
+Frozen.Flat.TF.Modular {P K : Type} [Field K] (F : Frozen.Flat.TF P K) : Prop
+Frozen.Flat.HasFlat (P K : Type) [Dist P] [Field K] : Prop
+Frozen.Plane : Type
+Frozen.SupPlane : Type
+Frozen.TaxicabPlane : Type
+Frozen.AtScale (t u p q : ℝ) (n : ℕ) : Prop
+Frozen.Rates : Type
+Frozen.Hyp (r : Frozen.Rates) : Prop
+Frozen.Packed (t u p q : ℝ) (n : ℕ) : Prop
+Frozen.QuadraticSupply : Prop
+Frozen.Points (X : Type) : Type
+Frozen.supPoints : Frozen.Points Frozen.SupPlane
+Frozen.taxicabPoints : Frozen.Points Frozen.TaxicabPlane
+Frozen.Points.lhs {X : Type} [PseudoMetricSpace X] (z : Frozen.Points X) (t u : ℝ) : ℝ
+Frozen.Points.first {X : Type} [PseudoMetricSpace X] (z : Frozen.Points X) (t u p : ℝ) : ℝ
+Frozen.Points.second {X : Type} [PseudoMetricSpace X] (z : Frozen.Points X) (t u q : ℝ) : ℝ
+Frozen.Points.StrictGap {X : Type} [PseudoMetricSpace X] (z : Frozen.Points X) (L R : ℝ) : Prop
+Frozen.Statement : Prop
+Frozen.bits (j : ℕ) : ℝ
+Frozen.good : Frozen.Rates
+Frozen.bad : Frozen.Rates
+Frozen.edge : Frozen.Rates
+Frozen.NontrivialCase (r : Frozen.Rates) : Prop
+Frozen.exp_bits (n j : ℕ) : Real.exp (↑n * Frozen.bits j) = ↑((2 ^ j) ^ n)
+Frozen.dyadic_control (n j k : ℕ) (hj : 6 ≤ j) :
+  Frozen.AtScale (Frozen.bits 5) (Frozen.bits 1) (Frozen.bits j) (Frozen.bits k) n
+Frozen.satisfier : Frozen.NontrivialCase Frozen.good ∧ Frozen.Hyp Frozen.good
+Frozen.excluded : ¬Frozen.Hyp Frozen.bad
+Frozen.Endpoint : Prop
+Frozen.boundary : Frozen.Endpoint
+Frozen.Route.side.{u_1} {α : Sort u_1} (s : Bool) (x y : α) : α
+Frozen.Route.Plate (I J K : Type) : Type
+Frozen.Route.identity (I J K : Type) [Zero K] [One K] : Frozen.Route.Plate I J K
+Frozen.Route.half {I J K : Type} [Field K] (s : Bool) {n : ℕ} (A B : I → J → Fin n → ℤ) : Frozen.Route.Plate I J K
+Frozen.Route.Split (I J K : Type) [Field K] (p q : ℕ) : Prop
+Frozen.Route.split_of_crosses {I J K : Type} [Field K] {p q : ℕ} (h : Frozen.Crosses I J p q) :
+  Frozen.Route.Split I J K p q
+Frozen.Route.Input (t u p q : ℝ) (n : ℕ) : Prop
+Frozen.Route.input_of_crosses {t u p q : ℝ} {n : ℕ} (h : Frozen.AtScale t u p q n) : Frozen.Route.Input t u p q n
+Frozen.Route.OneCut (T U P Q : ℕ) : Prop
+Frozen.Route.PackedInput (t u p q : ℝ) (n : ℕ) : Prop
+Frozen.Route.input_of_packed {t u p q : ℝ} {n : ℕ} (h : Frozen.Packed t u p q n) : Frozen.Route.PackedInput t u p q n
+Frozen.CAT.Rigidity.DualInput {X : Type} [MetricSpace X] (z : Frozen.Points X) (t u : ℝ) : Prop
+Frozen.CAT.Rigidity.blocks_dual {X : Type} [MetricSpace X] {z : Frozen.Points X} {L R : ℝ}
+  (hs : 2 * (1 ^ 2 + 1 ^ 2) < (29 / 20) ^ 2 + (29 / 20) ^ 2) (h : z.StrictGap L R) :
+  ¬Frozen.CAT.Rigidity.DualInput z 1 1
+Frozen.SymmetricBudgets (t : ℝ) : Set ℝ
+Frozen.Consumer : Prop
+Frozen.adapter : Frozen.Statement → Frozen.Consumer
+def Frozen.Crosses.{u_1, u_2} : Type u_1 → Type u_2 → ℕ → ℕ → Prop :=
+fun ι κ p q =>
+  ∃ a b c d,
+    ∀ (i i' : ι) (j j' : κ), (if i = i' ∧ j = j' then 1 else 0) = ∑ k, a i j k * b i' j' k + ∑ k, c i j' k * d i' j k
+def Frozen.CAT.CrossingIneq.{u_1} : (X : Type u_1) → [PseudoMetricSpace X] → Prop :=
+fun X [PseudoMetricSpace X] =>
+  ∀ {t u p q : ℝ},
+    0 < t →
+      0 < u →
+        0 < p →
+          0 < q →
+            2 * (t ^ 2 + u ^ 2) < p ^ 2 + q ^ 2 →
+              ∀ (x x' y y' a b c d : X),
+                t * dist x x' + u * dist y y' ≤
+                  max (t * (dist x a + dist x' b) + u * (dist y a + dist y' b) + p * dist a b)
+                    (t * (dist x c + dist x' d) + u * (dist y' c + dist y d) + q * dist c d)
+structure Frozen.H.Format.{u_1, u_2} (P : Type u_1) (I : Type u_2) : Type (max u_1 u_2)
+number of parameters: 2
+fields:
+  Frozen.H.Format.agrees : P → I → I → Prop
+  Frozen.H.Format.equivalence : ∀ (p : P), Equivalence (self.agrees p)
+  Frozen.H.Format.sep : ∀ {i j : I}, (∀ (p : P), self.agrees p i j) → i = j
+  Frozen.H.Format.exists_mix : ∀ (s : Set P) (i j : I), ∃ k, (∀ p ∈ s, self.agrees p k i) ∧ ∀ p ∉ s, self.agrees p k j
+  Frozen.H.Format.finite : ∀ (i j : I), {p | ¬self.agrees p i j}.Finite
+constructor:
+  Frozen.H.Format.mk.{u_1, u_2} {P : Type u_1} {I : Type u_2} (agrees : P → I → I → Prop)
+    (equivalence : ∀ (p : P), Equivalence (agrees p)) (sep : ∀ {i j : I}, (∀ (p : P), agrees p i j) → i = j)
+    (exists_mix : ∀ (s : Set P) (i j : I), ∃ k, (∀ p ∈ s, agrees p k i) ∧ ∀ p ∉ s, agrees p k j)
+    (finite : ∀ (i j : I), {p | ¬agrees p i j}.Finite) : Frozen.H.Format P I
+def Frozen.H.Format.On.{u_1, u_3} : {P : Type u_1} → {I : Type u_3} → Frozen.H.Format P I → Set P → Prop :=
+fun {P} {I} F t => ∀ p ∉ t, ∀ (i j : I), F.agrees p i j
+def Frozen.H.Format.mix.{u_1, u_3} : {P : Type u_1} → {I : Type u_3} → Frozen.H.Format P I → Set P → I → I → I :=
+fun {P} {I} F s i j => ⋯.choose
+def Frozen.H.Format.Local.{u_1, u_3, u_6} : {P : Type u_1} →
+  {I : Type u_3} → Frozen.H.Format P I → P → {A : Sort u_6} → (I → A) → Prop :=
+fun {P} {I} F p {A} f => ∀ ⦃i j : I⦄, F.agrees p i j → f i = f j
+def Frozen.H.Format.leg.{u_1, u_6} : {P : Type u_1} → P → (I : Type u_6) → Frozen.H.Format P I :=
+fun {P} p I => { agrees := fun q i j => p = q → i = j, equivalence := ⋯, sep := ⋯, exists_mix := ⋯, finite := ⋯ }
+def Frozen.H.Format.tiny.{u_6, u_7} : (P : Type u_6) → (I : Type u_7) → [Subsingleton I] → Frozen.H.Format P I :=
+fun P I [Subsingleton I] =>
+  { agrees := fun x x_1 x_2 => True, equivalence := ⋯, sep := ⋯, exists_mix := ⋯, finite := ⋯ }
+def Frozen.H.Format.prod.{u_1, u_3, u_4} : {P : Type u_1} →
+  {I : Type u_3} → {J : Type u_4} → Frozen.H.Format P I → Frozen.H.Format P J → Frozen.H.Format P (I × J) :=
+fun {P} {I} {J} F G =>
+  { agrees := fun p a b => F.agrees p a.1 b.1 ∧ G.agrees p a.2 b.2, equivalence := ⋯, sep := ⋯, exists_mix := ⋯,
+    finite := ⋯ }
+def Frozen.H.Format.pi.{u_1, u_6, u_7} : {P : Type u_1} →
+  {L : Type u_6} →
+    [Finite L] → {ι : L → Type u_7} → ((l : L) → Frozen.H.Format P (ι l)) → Frozen.H.Format P ((l : L) → ι l) :=
+fun {P} {L} [Finite L] {ι} F =>
+  { agrees := fun p a b => ∀ (l : L), (F l).agrees p (a l) (b l), equivalence := ⋯, sep := ⋯, exists_mix := ⋯,
+    finite := ⋯ }
+def Frozen.H.Format.legs.{u_1, u_6, u_7} : {P : Type u_1} →
+  {L : Type u_6} → [Finite L] → {ι : L → Type u_7} → (L → P) → Frozen.H.Format P ((l : L) → ι l) :=
+fun {P} {L} [Finite L] {ι} x => Frozen.H.Format.pi fun l => Frozen.H.Format.leg (x l) (ι l)
+def Frozen.H.Format.Sep.{u_1, u_3, u_6} : {P : Type u_1} →
+  {I : Type u_3} → Frozen.H.Format P I → {R : Type u_6} → [CommMonoid R] → (I → R) → Prop :=
+fun {P} {I} F {R} [CommMonoid R] u => ∀ (s : Set P) (i j : I), u (F.mix s i j) * u (F.mix s j i) = u i * u j
+structure Frozen.Flat.Box (P : Type) : Type 1
+number of parameters: 1
+fields:
+  Frozen.Flat.Box.I : Type
+  Frozen.Flat.Box.finite : Finite self.I
+  Frozen.Flat.Box.fmt : Frozen.H.Format P self.I
+constructor:
+  Frozen.Flat.Box.mk {P : Type} (I : Type) [finite : Finite I] (fmt : Frozen.H.Format P I) : Frozen.Flat.Box P
+structure Frozen.Flat.Ten (P K : Type) : Type 1
+number of parameters: 2
+parents:
+  Frozen.Flat.Ten.toBox : Frozen.Flat.Box P
+fields:
+  Frozen.Flat.Box.I : Type
+  Frozen.Flat.Box.finite : Finite self.I
+  Frozen.Flat.Box.fmt : Frozen.H.Format P self.I
+  Frozen.Flat.Ten.val : self.I → K
+constructor:
+  Frozen.Flat.Ten.mk {P K : Type} (toBox : Frozen.Flat.Box P) (val : toBox.I → K) : Frozen.Flat.Ten P K
+field notation resolution order:
+  Frozen.Flat.Ten, Frozen.Flat.Box
+def Frozen.Flat.Box.of : {P I : Type} → [Finite I] → Frozen.H.Format P I → Frozen.Flat.Box P :=
+fun {P I} [inst : Finite I] f => { I := I, finite := inst, fmt := f }
+@[reducible] def Frozen.Flat.Box.tensor : {P K : Type} → (b : Frozen.Flat.Box P) → (b.I → K) → Frozen.Flat.Ten P K :=
+fun {P K} b u => { toBox := b, val := u }
+@[reducible] def Frozen.Flat.Box.On : {P : Type} → Frozen.Flat.Box P → Finset P → Prop :=
+fun {P} b s => b.fmt.On ↑s
+def Frozen.Flat.Box.unit : (P : Type) → Frozen.Flat.Box P :=
+fun P => { I := Unit, finite := ⋯, fmt := Frozen.H.Format.tiny P Unit }
+def Frozen.Flat.Box.prod : {P : Type} → Frozen.Flat.Box P → Frozen.Flat.Box P → Frozen.Flat.Box P :=
+fun {P} b c => { I := b.I × c.I, finite := ⋯, fmt := b.fmt.prod c.fmt }
+def Frozen.Flat.Box.pi : {P L : Type} → [Finite L] → (L → Frozen.Flat.Box P) → Frozen.Flat.Box P :=
+fun {P L} [Finite L] b => { I := (a : L) → (b a).I, finite := ⋯, fmt := Frozen.H.Format.pi fun l => (b l).fmt }
+def Frozen.Flat.Box.leg : {P : Type} → P → (I : Type) → [Finite I] → Frozen.Flat.Box P :=
+fun {P} p I [Finite I] => Frozen.Flat.Box.of (Frozen.H.Format.leg p I)
+def Frozen.Flat.Box.legs : {P L : Type} →
+  [Finite L] → (L → P) → (ι : L → Type) → [∀ (l : L), Finite (ι l)] → Frozen.Flat.Box P :=
+fun {P L} [Finite L] x ι [∀ (l : L), Finite (ι l)] => Frozen.Flat.Box.of (Frozen.H.Format.legs x)
+def Frozen.Flat.Ten.NZ : {P K : Type} → [Zero K] → Frozen.Flat.Ten P K → Prop :=
+fun {P K} [Zero K] t => t.val ≠ 0
+def Frozen.Flat.Ten.scalar : {P K : Type} → K → Frozen.Flat.Ten P K :=
+fun {P K} x => (Frozen.Flat.Box.unit P).tensor fun x_1 => x
+def Frozen.Flat.Ten.prod : {P K : Type} → [Mul K] → Frozen.Flat.Ten P K → Frozen.Flat.Ten P K → Frozen.Flat.Ten P K :=
+fun {P K} [Mul K] t u => { toBox := t.prod u.toBox, val := fun i => t.val i.1 * u.val i.2 }
+def Frozen.Flat.Ten.pi : {P K L : Type} →
+  [CommMonoid K] → [Finite L] → (L → Frozen.Flat.Ten P K) → Frozen.Flat.Ten P K :=
+fun {P K L} [CommMonoid K] [Finite L] t =>
+  { toBox := Frozen.Flat.Box.pi fun l => (t l).toBox, val := fun i => ∏ᶠ (l : L), (t l).val (i l) }
+def Frozen.Flat.Ten.power : {P K : Type} → [CommMonoid K] → Frozen.Flat.Ten P K → ℕ → Frozen.Flat.Ten P K :=
+fun {P K} [CommMonoid K] t n => Frozen.Flat.Ten.pi fun x => t
+structure Frozen.Flat.Ker {P : Type} (b c : Frozen.Flat.Box P) (K : Type) [CommMonoid K] : Type
+number of parameters: 5
+fields:
+  Frozen.Flat.Ker.val : b.I → c.I → K
+  Frozen.Flat.Ker.sep : (b.fmt.prod c.fmt).Sep fun z => self.val z.1 z.2
+constructor:
+  Frozen.Flat.Ker.mk {P : Type} {b c : Frozen.Flat.Box P} {K : Type} [CommMonoid K] (val : b.I → c.I → K)
+    (sep : (b.fmt.prod c.fmt).Sep fun z => val z.1 z.2) : Frozen.Flat.Ker b c K
+def Frozen.Flat.Ker.act : {P K : Type} →
+  {b c : Frozen.Flat.Box P} → [inst : CommSemiring K] → Frozen.Flat.Ker b c K → (b.I → K) → c.I → K :=
+fun {P K} {b c} [CommSemiring K] k u j => ∑ᶠ (i : b.I), u i * k.val i j
+def Frozen.Flat.Ten.diag : {P : Type} →
+  (K : Type) → [Zero K] → [One K] → Finset P → (I : Type) → [Finite I] → Frozen.Flat.Ten P K :=
+fun {P} K [Zero K] [One K] s I [Finite I] =>
+  (Frozen.Flat.Box.legs Subtype.val fun x => I).tensor fun x => if ∃ i, x = fun x => i then 1 else 0
+def Frozen.Flat.Ten.wire : {P : Type} →
+  (K : Type) → [Zero K] → [One K] → P → P → (I : Type) → [Finite I] → Frozen.Flat.Ten P K :=
+fun {P} K [Zero K] [One K] p q I [Finite I] =>
+  ((Frozen.Flat.Box.leg p I).prod (Frozen.Flat.Box.leg q I)).tensor fun x => if x.1 = x.2 then 1 else 0
+structure Frozen.Flat.Gate (K : Type) [CommGroupWithZero K] : Type
+number of parameters: 2
+fields:
+  Frozen.Flat.Gate.has : K → Prop
+  Frozen.Flat.Gate.zero_mem : self.has 0
+  Frozen.Flat.Gate.one_mem : self.has 1
+  Frozen.Flat.Gate.mul_mem : ∀ {x y : K}, self.has x → self.has y → self.has (x * y)
+  Frozen.Flat.Gate.ratio_mem : ∀ {x y : K}, self.has x → self.has y → self.has (x⁻¹ * y) ∨ self.has (y⁻¹ * x)
+constructor:
+  Frozen.Flat.Gate.mk {K : Type} [CommGroupWithZero K] (has : K → Prop) (zero_mem : has 0) (one_mem : has 1)
+    (mul_mem : ∀ {x y : K}, has x → has y → has (x * y))
+    (ratio_mem : ∀ {x y : K}, has x → has y → has (x⁻¹ * y) ∨ has (y⁻¹ * x)) : Frozen.Flat.Gate K
+def Frozen.Flat.Gate.digital : (K : Type) → [inst : Field K] → Frozen.Flat.Gate K :=
+fun K [Field K] => { has := fun x => x = 0 ∨ x = 1 ∨ x = -1, zero_mem := ⋯, one_mem := ⋯, mul_mem := ⋯, ratio_mem := ⋯ }
+def Frozen.Flat.Ker.In : {P K : Type} →
+  {b c : Frozen.Flat.Box P} → [inst : CommGroupWithZero K] → Frozen.Flat.Ker b c K → Frozen.Flat.Gate K → Prop :=
+fun {P K} {b c} [CommGroupWithZero K] k S => ∀ (i : b.I) (j : c.I), S.has (k.val i j)
+structure Frozen.Flat.LogVal (K : Type) [Field K] : Type
+number of parameters: 2
+fields:
+  Frozen.Flat.LogVal.toFun : K → WithBot ℝ
+  Frozen.Flat.LogVal.map_zero : self.toFun 0 = ⊥
+  Frozen.Flat.LogVal.map_one : self.toFun 1 = 0
+  Frozen.Flat.LogVal.map_mul : ∀ (x y : K), self.toFun (x * y) = self.toFun x + self.toFun y
+  Frozen.Flat.LogVal.map_add_le_max : ∀ (x y : K), self.toFun (x + y) ≤ max (self.toFun x) (self.toFun y)
+constructor:
+  Frozen.Flat.LogVal.mk {K : Type} [Field K] (toFun : K → WithBot ℝ) (map_zero : toFun 0 = ⊥) (map_one : toFun 1 = 0)
+    (map_mul : ∀ (x y : K), toFun (x * y) = toFun x + toFun y)
+    (map_add_le_max : ∀ (x y : K), toFun (x + y) ≤ max (toFun x) (toFun y)) : Frozen.Flat.LogVal K
+def Frozen.Flat.LogVal.trivial : (K : Type) → [inst : Field K] → Frozen.Flat.LogVal K :=
+fun K [Field K] =>
+  { toFun := fun x => if x = 0 then ⊥ else 0, map_zero := ⋯, map_one := ⋯, map_mul := ⋯, map_add_le_max := ⋯ }
+structure Frozen.Flat.TF (P K : Type) [Field K] : Type 1
+number of parameters: 3
+fields:
+  Frozen.Flat.TF.toFun : Frozen.Flat.Ten P K → WithBot ℝ
+  Frozen.Flat.TF.logVal : Frozen.Flat.LogVal K
+  Frozen.Flat.TF.ne_bot_iff : ∀ (t : Frozen.Flat.Ten P K), self.toFun t ≠ ⊥ ↔ t.NZ
+  Frozen.Flat.TF.scalar : ∀ (x : K), self.toFun (Frozen.Flat.Ten.scalar x) = self.logVal.toFun x
+  Frozen.Flat.TF.mul : ∀ (t u : Frozen.Flat.Ten P K), self.toFun (t.prod u) = self.toFun t + self.toFun u
+  Frozen.Flat.TF.act_le : ∀ {b c : Frozen.Flat.Box P} (k : Frozen.Flat.Ker b c K),
+      (∀ (i : b.I) (j : c.I), self.logVal.toFun (k.val i j) ≤ 0) →
+        ∀ (u : b.I → K), self.toFun (c.tensor (k.act u)) ≤ self.toFun (b.tensor u)
+  Frozen.Flat.TF.add_bound : ∀ (s : Finset P),
+      ∃ C,
+        ∀ (b : Frozen.Flat.Box P),
+          b.On s →
+            ∀ (u v : b.I → K),
+              self.toFun (b.tensor (u + v)) ≤ max (self.toFun (b.tensor u)) (self.toFun (b.tensor v)) + ↑C
+constructor:
+  Frozen.Flat.TF.mk {P K : Type} [Field K] (toFun : Frozen.Flat.Ten P K → WithBot ℝ) (logVal : Frozen.Flat.LogVal K)
+    (ne_bot_iff : ∀ (t : Frozen.Flat.Ten P K), toFun t ≠ ⊥ ↔ t.NZ)
+    (scalar : ∀ (x : K), toFun (Frozen.Flat.Ten.scalar x) = logVal.toFun x)
+    (mul : ∀ (t u : Frozen.Flat.Ten P K), toFun (t.prod u) = toFun t + toFun u)
+    (act_le :
+      ∀ {b c : Frozen.Flat.Box P} (k : Frozen.Flat.Ker b c K),
+        (∀ (i : b.I) (j : c.I), logVal.toFun (k.val i j) ≤ 0) →
+          ∀ (u : b.I → K), toFun (c.tensor (k.act u)) ≤ toFun (b.tensor u))
+    (add_bound :
+      ∀ (s : Finset P),
+        ∃ C,
+          ∀ (b : Frozen.Flat.Box P),
+            b.On s → ∀ (u v : b.I → K), toFun (b.tensor (u + v)) ≤ max (toFun (b.tensor u)) (toFun (b.tensor v)) + ↑C) :
+    Frozen.Flat.TF P K
+def Frozen.Flat.TF.real : {P K : Type} → [inst : Field K] → Frozen.Flat.TF P K → Frozen.Flat.Ten P K → ℝ :=
+fun {P K} [Field K] F t => WithBot.unbotD 0 (F.toFun t)
+def Frozen.Flat.TF.width : {P K : Type} → [inst : Field K] → Frozen.Flat.TF P K → Finset P → ℝ :=
+fun {P K} [Field K] F s => F.real (Frozen.Flat.Ten.diag K s Bool) / Real.log 2
+def Frozen.Flat.TF.dist : {P K : Type} → [inst : Field K] → Frozen.Flat.TF P K → P → P → ℝ :=
+fun {P K} [Field K] F p q => F.real (Frozen.Flat.Ten.wire K p q Bool) / Real.log 2
+def Frozen.Flat.TF.Triv : {P K : Type} → [inst : Field K] → Frozen.Flat.TF P K → Prop :=
+fun {P K} [Field K] F => F.logVal = Frozen.Flat.LogVal.trivial K
+@[reducible] def Frozen.Flat.Ker.Digital : {P K : Type} →
+  [inst : Field K] → {b c : Frozen.Flat.Box P} → Frozen.Flat.Ker b c K → Prop :=
+fun {P K} [Field K] {b c} k => k.In (Frozen.Flat.Gate.digital K)
+def Frozen.Flat.Lift.Small : {K : Type} → [Field K] → {I : Type} → ℝ → (I → K) → Prop :=
+fun {K} [Field K] {I} r u => ∀ (i : I) (σ : K →+* ℂ), ‖σ (u i)‖ ≤ r
+def Frozen.Flat.Lift.Whole : {K : Type} → [Field K] → {I : Type} → (I → K) → Prop :=
+fun {K} [Field K] {I} u => ∀ (i : I), IsIntegral ℤ (u i)
+def Frozen.Flat.Lift.Torus : {K : Type} → [Field K] → {I : Type} → ℝ → (I → K) → Prop :=
+fun {K} [Field K] {I} r u => ∃ v, Frozen.Flat.Lift.Whole (u - v) ∧ Frozen.Flat.Lift.Small r v
+def Frozen.Flat.Lift.Combo : {K : Type} → [Field K] → {I : Type} → ((I → K) → Prop) → ℝ → ℝ → (I → K) → Prop :=
+fun {K} [Field K] {I} S D r u =>
+  ∃ J x f, ↑(Fintype.card J) ≤ D ∧ (∀ (j : J), S (f j)) ∧ Frozen.Flat.Lift.Torus r (u - ∑ j, f j)
+def Frozen.Flat.Lift.Term : {P K : Type} →
+  [Field K] → Frozen.Flat.Ten P K → (b : Frozen.Flat.Box P) → (b.I → K) → Prop :=
+fun {P K} [Field K] x b u => ∃ k s, k.Digital ∧ u = s • k.act x.val
+def Frozen.Flat.Lift.Approx : {P K : Type} → [Field K] → Frozen.Flat.Ten P K → Frozen.Flat.Ten P K → ℝ → ℝ → Prop :=
+fun {P K} [Field K] x t D r => ∀ (s : K), Frozen.Flat.Lift.Combo (Frozen.Flat.Lift.Term x t.toBox) D r (s • t.val)
+def Frozen.Flat.Ten.Supplies : {P K : Type} → [Field K] → Frozen.Flat.Ten P K → Frozen.Flat.Ten P K → Prop :=
+fun {P K} [Field K] x t =>
+  (t.NZ → x.NZ) ∧
+    ∀ (c : ℝ),
+      1 < c →
+        ∀ (e : ℝ),
+          0 < e → ∀ᶠ (N : ℕ) in Filter.atTop, ∀ n ≤ N, Frozen.Flat.Lift.Approx (x.power n) (t.power n) (c ^ N) (e ^ N)
+structure Frozen.Flat.TF.Modular {P K : Type} [Field K] (F : Frozen.Flat.TF P K) : Prop
+number of parameters: 4
+fields:
+  Frozen.Flat.TF.Modular.triv : F.Triv
+  Frozen.Flat.TF.Modular.mono : ∀ {x t : Frozen.Flat.Ten P K}, x.Supplies t → F.toFun t ≤ F.toFun x
+constructor:
+  Frozen.Flat.TF.Modular.mk {P K : Type} [Field K] {F : Frozen.Flat.TF P K} (triv : F.Triv)
+    (mono : ∀ {x t : Frozen.Flat.Ten P K}, x.Supplies t → F.toFun t ≤ F.toFun x) : F.Modular
+def Frozen.Flat.HasFlat : (P K : Type) → [Dist P] → [Field K] → Prop :=
+fun P K [Dist P] [Field K] => ∃ F, F.Modular ∧ F.dist = dist
+@[reducible] def Frozen.Plane : Type :=
+EuclideanSpace ℝ (Fin 2)
+@[reducible] def Frozen.SupPlane : Type :=
+ℝ × ℝ
+@[reducible] def Frozen.TaxicabPlane : Type :=
+WithLp 1 (ℝ × ℝ)
+def Frozen.AtScale : ℝ → ℝ → ℝ → ℝ → ℕ → Prop :=
+fun t u p q n =>
+  Frozen.Crosses (Fin ⌈Real.exp (↑n * t)⌉₊) (Fin ⌈Real.exp (↑n * u)⌉₊) ⌊Real.exp (↑n * p)⌋₊ ⌊Real.exp (↑n * q)⌋₊
+structure Frozen.Rates : Type
+number of parameters: 0
+fields:
+  Frozen.Rates.t : ℝ
+  Frozen.Rates.u : ℝ
+  Frozen.Rates.p : ℝ
+  Frozen.Rates.q : ℝ
+constructor:
+  Frozen.Rates.mk (t u p q : ℝ) : Frozen.Rates
+def Frozen.Hyp : Frozen.Rates → Prop :=
+fun r => 0 < r.t ∧ 0 < r.u ∧ 0 < r.p ∧ 0 < r.q ∧ ∃ᶠ (n : ℕ) in Filter.atTop, Frozen.AtScale r.t r.u r.p r.q n
+def Frozen.Packed : ℝ → ℝ → ℝ → ℝ → ℕ → Prop :=
+fun t u p q n =>
+  have T := ⌈Real.exp (↑n * t)⌉₊;
+  have U := ⌈Real.exp (↑n * u)⌉₊;
+  have P := ⌊Real.exp (↑n * p)⌋₊;
+  have Q := ⌊Real.exp (↑n * q)⌋₊;
+  Frozen.AtScale t u p q n ∧
+    (T * U ≤ P ∧ 1 ≤ Q ∧ Frozen.Crosses (Fin T) (Fin U) P 0 ∨ T * U ≤ Q ∧ 1 ≤ P ∧ Frozen.Crosses (Fin T) (Fin U) 0 Q)
+def Frozen.QuadraticSupply : Prop :=
+∀ {t u p q : ℝ},
+  0 < t →
+    0 < u → 0 < p → 0 < q → 2 * (t ^ 2 + u ^ 2) < p ^ 2 + q ^ 2 → ∀ᶠ (n : ℕ) in Filter.atTop, Frozen.AtScale t u p q n
+structure Frozen.Points (X : Type) : Type
+number of parameters: 1
+fields:
+  Frozen.Points.x : X
+  Frozen.Points.x' : X
+  Frozen.Points.y : X
+  Frozen.Points.y' : X
+  Frozen.Points.a : X
+  Frozen.Points.b : X
+  Frozen.Points.c : X
+  Frozen.Points.d : X
+constructor:
+  Frozen.Points.mk {X : Type} (x x' y y' a b c d : X) : Frozen.Points X
+def Frozen.supPoints : Frozen.Points Frozen.SupPlane :=
+{ x := (100, 0), x' := (-100, 0), y := (0, 100), y' := (0, -100), a := (1 / 2, 1 / 2), b := (-1 / 2, -1 / 2),
+  c := (1 / 2, -1 / 2), d := (-1 / 2, 1 / 2) }
+def Frozen.taxicabPoints : Frozen.Points Frozen.TaxicabPlane :=
+{ x := WithLp.toLp 1 (100, 100), x' := WithLp.toLp 1 (-100, -100), y := WithLp.toLp 1 (100, -100),
+  y' := WithLp.toLp 1 (-100, 100), a := WithLp.toLp 1 (1, 0), b := WithLp.toLp 1 (-1, 0), c := WithLp.toLp 1 (0, 1),
+  d := WithLp.toLp 1 (0, -1) }
+def Frozen.Points.lhs : {X : Type} → [PseudoMetricSpace X] → Frozen.Points X → ℝ → ℝ → ℝ :=
+fun {X} [PseudoMetricSpace X] z t u => t * dist z.x z.x' + u * dist z.y z.y'
+def Frozen.Points.first : {X : Type} → [PseudoMetricSpace X] → Frozen.Points X → ℝ → ℝ → ℝ → ℝ :=
+fun {X} [PseudoMetricSpace X] z t u p =>
+  t * (dist z.x z.a + dist z.x' z.b) + u * (dist z.y z.a + dist z.y' z.b) + p * dist z.a z.b
+def Frozen.Points.second : {X : Type} → [PseudoMetricSpace X] → Frozen.Points X → ℝ → ℝ → ℝ → ℝ :=
+fun {X} [PseudoMetricSpace X] z t u q =>
+  t * (dist z.x z.c + dist z.x' z.d) + u * (dist z.y' z.c + dist z.y z.d) + q * dist z.c z.d
+def Frozen.Points.StrictGap : {X : Type} → [PseudoMetricSpace X] → Frozen.Points X → ℝ → ℝ → Prop :=
+fun {X} [PseudoMetricSpace X] z L R =>
+  z.lhs 1 1 = L ∧ z.first 1 1 (29 / 20) = R ∧ z.second 1 1 (29 / 20) = R ∧ R < L ∧ ¬Frozen.CAT.CrossingIneq X
+def Frozen.Statement : Prop :=
+(Frozen.Flat.HasFlat Frozen.Plane ℚ →
+    ∀ (t u p q : ℝ), Frozen.Hyp { t := t, u := u, p := p, q := q } → (t + u) ^ 2 ≤ p ^ 2 + q ^ 2) ∧
+  (∀ (t : ℝ),
+      0 < t →
+        (t + t) ^ 2 = 4 * t ^ 2 ∧
+          4 * t ^ 2 = 2 * (t ^ 2 + t ^ 2) ∧
+            ∀ (ε : ℝ),
+              0 < ε →
+                ∃ p q,
+                  0 < p ∧
+                    0 < q ∧
+                      4 * t ^ 2 < p ^ 2 + q ^ 2 ∧
+                        p ^ 2 + q ^ 2 < 4 * t ^ 2 + ε ∧ ∀ᶠ (n : ℕ) in Filter.atTop, Frozen.AtScale t t p q n) ∧
+    (Frozen.QuadraticSupply →
+        ∀ (t p q : ℝ),
+          0 < t → 0 < p → 0 < q → 4 * t ^ 2 < p ^ 2 + q ^ 2 → ∀ᶠ (n : ℕ) in Filter.atTop, Frozen.AtScale t t p q n) ∧
+      (∀ (t u p q : ℝ),
+          0 < t → 0 < u → t ≠ u → t + u < max p q → 0 < min p q → ∀ᶠ (n : ℕ) in Filter.atTop, Frozen.Packed t u p q n) ∧
+        (∀ (t u : ℝ),
+            0 < t →
+              0 < u →
+                t ≠ u →
+                  ∃ p q,
+                    t + u < max p q ∧
+                      0 < min p q ∧
+                        (t + u) ^ 2 < p ^ 2 + q ^ 2 ∧
+                          p ^ 2 + q ^ 2 < 2 * (t ^ 2 + u ^ 2) ∧ ∀ᶠ (n : ℕ) in Filter.atTop, Frozen.Packed t u p q n) ∧
+          2 * (1 ^ 2 + 1 ^ 2) < (29 / 20) ^ 2 + (29 / 20) ^ 2 ∧
+            Frozen.supPoints.StrictGap 400 (7989 / 20) ∧ Frozen.taxicabPoints.StrictGap 800 (7989 / 10)
+def Frozen.bits : ℕ → ℝ :=
+fun j => ↑j * Real.log 2
+def Frozen.good : Frozen.Rates :=
+{ t := Frozen.bits 5, u := Frozen.bits 1, p := Frozen.bits 7, q := Frozen.bits 1 }
+def Frozen.bad : Frozen.Rates :=
+{ t := Frozen.bits 5, u := Frozen.bits 1, p := Frozen.bits 7, q := Frozen.bits 0 }
+def Frozen.edge : Frozen.Rates :=
+{ t := Frozen.bits 5, u := Frozen.bits 1, p := Frozen.bits 6, q := Frozen.bits 1 }
+def Frozen.NontrivialCase : Frozen.Rates → Prop :=
+fun r =>
+  r.t ≠ r.u ∧
+    r.t + r.u < max r.p r.q ∧
+      (r.t + r.u) ^ 2 < r.p ^ 2 + r.q ^ 2 ∧
+        r.p ^ 2 + r.q ^ 2 < 2 * (r.t ^ 2 + r.u ^ 2) ∧ ∀ (n : ℕ), Frozen.AtScale r.t r.u r.p r.q n
+def Frozen.Endpoint : Prop :=
+Frozen.Hyp Frozen.edge ∧
+  Frozen.edge.t + Frozen.edge.u = max Frozen.edge.p Frozen.edge.q ∧
+    (∀ (n : ℕ),
+        ⌈Real.exp (↑n * Frozen.edge.t)⌉₊ * ⌈Real.exp (↑n * Frozen.edge.u)⌉₊ = ⌊Real.exp (↑n * Frozen.edge.p)⌋₊ ∧
+          Frozen.AtScale Frozen.edge.t Frozen.edge.u Frozen.edge.p Frozen.edge.q n) ∧
+      (5 + 5) ^ 2 = 6 ^ 2 + 8 ^ 2 ∧ ¬6 ^ 2 + 8 ^ 2 < 4 * 5 ^ 2 ∧ ¬2 * (5 ^ 2 + 5 ^ 2) < 6 ^ 2 + 8 ^ 2
+def Frozen.Route.side.{u_1} : {α : Sort u_1} → Bool → α → α → α :=
+fun {α} s x y =>
+  match s with
+  | false => x
+  | true => y
+@[reducible] def Frozen.Route.Plate : Type → Type → Type → Type :=
+fun I J K => (I × I) × J × J → K
+def Frozen.Route.identity : (I J K : Type) → [Zero K] → [One K] → Frozen.Route.Plate I J K :=
+fun I J K [Zero K] [One K] x =>
+  match x with
+  | ((i, i'), j, j') => if i = i' ∧ j = j' then 1 else 0
+def Frozen.Route.half : {I J K : Type} →
+  [Field K] → Bool → {n : ℕ} → (I → J → Fin n → ℤ) → (I → J → Fin n → ℤ) → Frozen.Route.Plate I J K :=
+fun {I J K} [Field K] s {n} A B x =>
+  match x with
+  | ((i, i'), j, j') => ∑ k, ↑(A i (Frozen.Route.side s j j') k) * ↑(B i' (Frozen.Route.side s j' j) k)
+def Frozen.Route.Split : Type → Type → (K : Type) → [Field K] → ℕ → ℕ → Prop :=
+fun I J K [Field K] p q =>
+  ∃ a b c d, Frozen.Route.half false a b + Frozen.Route.half true c d = Frozen.Route.identity I J K
+def Frozen.Route.Input : ℝ → ℝ → ℝ → ℝ → ℕ → Prop :=
+fun t u p q n =>
+  Frozen.AtScale t u p q n ∧
+    ∀ (K : Type) [inst : Field K],
+      Frozen.Route.Split (Fin ⌈Real.exp (↑n * t)⌉₊) (Fin ⌈Real.exp (↑n * u)⌉₊) K ⌊Real.exp (↑n * p)⌋₊
+        ⌊Real.exp (↑n * q)⌋₊
+def Frozen.Route.OneCut : ℕ → ℕ → ℕ → ℕ → Prop :=
+fun T U P Q =>
+  ∃ a b c d,
+    (T * U ≤ P ∧ 1 ≤ Q ∧ c = 0 ∧ d = 0 ∨ T * U ≤ Q ∧ 1 ≤ P ∧ a = 0 ∧ b = 0) ∧
+      ∀ (i i' : Fin T) (j j' : Fin U),
+        (if i = i' ∧ j = j' then 1 else 0) = ∑ k, a i j k * b i' j' k + ∑ k, c i j' k * d i' j k
+def Frozen.Route.PackedInput : ℝ → ℝ → ℝ → ℝ → ℕ → Prop :=
+fun t u p q n =>
+  Frozen.Route.Input t u p q n ∧
+    Frozen.Route.OneCut ⌈Real.exp (↑n * t)⌉₊ ⌈Real.exp (↑n * u)⌉₊ ⌊Real.exp (↑n * p)⌋₊ ⌊Real.exp (↑n * q)⌋₊
+def Frozen.CAT.Rigidity.DualInput : {X : Type} → [MetricSpace X] → Frozen.Points X → ℝ → ℝ → Prop :=
+fun {X} [MetricSpace X] z t u =>
+  have K := t * dist z.x z.x' + u * dist z.y z.y';
+  have i := K - (t * (dist z.x z.a + dist z.x' z.b) + u * (dist z.y z.a + dist z.y' z.b));
+  have j := K - (t * (dist z.x z.c + dist z.x' z.d) + u * (dist z.y' z.c + dist z.y z.d));
+  ∀ p > 0, ∀ q > 0, 2 * (t ^ 2 + u ^ 2) < p ^ 2 + q ^ 2 → i ≤ p * dist z.a z.b ∨ j ≤ q * dist z.c z.d
+def Frozen.SymmetricBudgets : ℝ → Set ℝ :=
+fun t => {v | ∃ p q, Frozen.Hyp { t := t, u := t, p := p, q := q } ∧ p ^ 2 + q ^ 2 = v}
+def Frozen.Consumer : Prop :=
+(Frozen.Flat.HasFlat Frozen.Plane ℚ →
+    ∀ (t u p q : ℝ),
+      0 < t →
+        0 < u →
+          0 < p → 0 < q → p ^ 2 + q ^ 2 < (t + u) ^ 2 → ∀ᶠ (n : ℕ) in Filter.atTop, ¬Frozen.Route.Input t u p q n) ∧
+  (Frozen.Flat.HasFlat Frozen.Plane ℚ → ∀ (t : ℝ), 0 < t → IsGLB (Frozen.SymmetricBudgets t) (4 * t ^ 2)) ∧
+    (Frozen.QuadraticSupply →
+        ∀ (t p q : ℝ),
+          0 < t →
+            0 < p → 0 < q → 4 * t ^ 2 < p ^ 2 + q ^ 2 → ∀ᶠ (n : ℕ) in Filter.atTop, Frozen.Route.Input t t p q n) ∧
+      (Frozen.QuadraticSupply → ∀ᶠ (n : ℕ) in Filter.atTop, Frozen.Route.Input 1 1 (29 / 20) (29 / 20) n) ∧
+        (∀ (t u p q : ℝ),
+            0 < t →
+              0 < u →
+                t ≠ u →
+                  t + u < max p q → 0 < min p q → ∀ᶠ (n : ℕ) in Filter.atTop, Frozen.Route.PackedInput t u p q n) ∧
+          (∀ (t u : ℝ),
+              0 < t →
+                0 < u →
+                  t ≠ u →
+                    ∃ p q,
+                      t + u < max p q ∧
+                        0 < min p q ∧
+                          (t + u) ^ 2 < p ^ 2 + q ^ 2 ∧
+                            p ^ 2 + q ^ 2 < 2 * (t ^ 2 + u ^ 2) ∧
+                              ∀ᶠ (n : ℕ) in Filter.atTop, Frozen.Route.PackedInput t u p q n) ∧
+            (∀ᶠ (n : ℕ) in Filter.atTop,
+                Frozen.Route.PackedInput 2 (1 / 10) (211 / 100) (1 / 100) n ∧
+                  Frozen.Route.PackedInput 2 (1 / 10) (1 / 100) (211 / 100) n) ∧
+              ¬Frozen.CAT.Rigidity.DualInput Frozen.supPoints 1 1 ∧
+                ¬Frozen.CAT.Rigidity.DualInput Frozen.taxicabPoints 1 1
+theorem Frozen.satisfier : Frozen.NontrivialCase Frozen.good ∧ Frozen.Hyp Frozen.good :=
+⋯
+theorem Frozen.excluded : ¬Frozen.Hyp Frozen.bad :=
+⋯
+theorem Frozen.boundary : Frozen.Endpoint :=
+⋯
+theorem Frozen.adapter : Frozen.Statement → Frozen.Consumer :=
+⋯

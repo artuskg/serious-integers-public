@@ -1,0 +1,92 @@
+def Matrix.rank.{um, un, uR} : {m : Type um} →
+  {n : Type un} → {R : Type uR} → [Fintype n] → [CommSemiring R] → Matrix m n R → ℕ :=
+fun {m : Type um} {n : Type un} {R : Type uR} [Fintype n] [CommSemiring R] (A : Matrix m n R) =>
+  Module.finrank R ↥A.mulVecLin.range
+Nat.choose_two_right (n : ℕ) : n.choose 2 = n * (n - 1) / 2
+Frozen.Tensor (K : Type) (m : ℕ) : Type
+Frozen.cut₂ {K : Type} {m : ℕ} (B : Frozen.Tensor K m) : Frozen.Tensor K m
+Frozen.Hyp {K : Type} [Field K] {m : ℕ} (B : Frozen.Tensor K m) : Prop
+Frozen.swap (K : Type) [Field K] (m : ℕ) : Frozen.Tensor K m
+Frozen.CrossesOver (R : Type) [CommRing R] (ι κ : Type) (p q : ℕ) : Prop
+Frozen.Crosses (ι κ : Type) (p q : ℕ) : Prop
+Frozen.bit (i : Bool) : ℤ
+Frozen.delta (i j : Bool) : ℤ
+Frozen.Statement : Prop
+Frozen.NontrivialCase {K : Type} [Field K] {m : ℕ} (B : Frozen.Tensor K m) : Prop
+Frozen.good : Frozen.Tensor (ZMod 2) 3
+Frozen.bad : Frozen.Tensor (ZMod 2) 3
+Frozen.Route.side {α : Type} (s : Bool) (x y : α) : α
+Frozen.Route.Plate (I J K : Type) : Type
+Frozen.Route.identity (I J K : Type) [Zero K] [One K] : Frozen.Route.Plate I J K
+Frozen.Route.half {I J K : Type} [Field K] (s : Bool) {n : ℕ} (A B : I → J → Fin n → ℤ) : Frozen.Route.Plate I J K
+Frozen.Route.Split (I J K : Type) [Field K] (p q : ℕ) : Prop
+Frozen.Consumer : Prop
+Frozen.satisfier : Frozen.NontrivialCase Frozen.good ∧ Frozen.Hyp Frozen.good
+Frozen.excluded : ¬Frozen.Hyp Frozen.bad
+Frozen.boundary : Frozen.Hyp (Frozen.swap ℚ 1) ∧ Matrix.rank (1 - Frozen.swap ℚ 1) = Nat.choose 1 2
+Frozen.Route.split_of_crosses {I J K : Type} [Field K] {p q : ℕ} (h : Frozen.Crosses I J p q) :
+  Frozen.Route.Split I J K p q
+Frozen.adapter : Frozen.Statement → Frozen.Consumer
+@[reducible] def Frozen.Tensor : Type → ℕ → Type :=
+fun (K : Type) (m : ℕ) => Matrix (Fin m × Fin m) (Fin m × Fin m) K
+def Frozen.cut₂ : {K : Type} → {m : ℕ} → Frozen.Tensor K m → Frozen.Tensor K m :=
+fun {K : Type} {m : ℕ} (B : Frozen.Tensor K m) => Matrix.of fun (r s : Fin m × Fin m) => B (r.1, s.2) (s.1, r.2)
+def Frozen.Hyp : {K : Type} → [Field K] → {m : ℕ} → Frozen.Tensor K m → Prop :=
+fun {K : Type} [Field K] {m : ℕ} (B : Frozen.Tensor K m) => 1 ≤ m ∧ Matrix.rank (Frozen.cut₂ B) ≤ 1
+def Frozen.swap : (K : Type) → [Field K] → (m : ℕ) → Frozen.Tensor K m :=
+fun (K : Type) [Field K] (m : ℕ) =>
+  Matrix.of fun (r s : Fin m × Fin m) => (if r.1 = s.2 then 1 else 0) * if s.1 = r.2 then 1 else 0
+def Frozen.CrossesOver : (R : Type) → [CommRing R] → Type → Type → ℕ → ℕ → Prop :=
+fun (R : Type) [CommRing R] (ι κ : Type) (p q : ℕ) =>
+  ∃ (a : ι → κ → Fin p → R) (b : ι → κ → Fin p → R) (c : ι → κ → Fin q → R) (d : ι → κ → Fin q → R),
+    ∀ (i i' : ι) (j j' : κ),
+      (if i = i' ∧ j = j' then 1 else 0) = ∑ k : Fin p, a i j k * b i' j' k + ∑ k : Fin q, c i j' k * d i' j k
+@[reducible] def Frozen.Crosses : Type → Type → ℕ → ℕ → Prop :=
+fun (ι κ : Type) (p q : ℕ) => Frozen.CrossesOver ℤ ι κ p q
+def Frozen.bit : Bool → ℤ :=
+fun (i : Bool) => if i = true then 1 else 0
+def Frozen.delta : Bool → Bool → ℤ :=
+fun (i j : Bool) => if i = j then 1 else 0
+def Frozen.Statement : Prop :=
+(∀ (K : Type) [inst : Field K] (m : ℕ) (B : Frozen.Tensor K m), Frozen.Hyp B → m.choose 2 ≤ Matrix.rank (1 - B)) ∧
+  (∀ (i i' j j' : Bool),
+      Frozen.delta i i' * Frozen.delta j j' =
+        (Frozen.bit i - Frozen.bit j) * (Frozen.bit i' - Frozen.bit j') + Frozen.delta i j' * Frozen.delta i' j) ∧
+    Frozen.Crosses Bool Bool 1 1 ∧
+      (∀ (K : Type) [inst : Field K],
+          ¬Frozen.CrossesOver K (Fin 3) (Fin 3) 2 1 ∧
+            Frozen.Hyp (Frozen.swap K 3) ∧ Matrix.rank (1 - Frozen.swap K 3) = 3) ∧
+        ¬Frozen.Crosses (Fin 3) (Fin 3) 2 1
+def Frozen.NontrivialCase : {K : Type} → [Field K] → {m : ℕ} → Frozen.Tensor K m → Prop :=
+fun {K : Type} [Field K] {m : ℕ} (B : Frozen.Tensor K m) => 2 ≤ m ∧ B ≠ 0 ∧ B ≠ 1
+def Frozen.good : Frozen.Tensor (ZMod 2) 3 :=
+Frozen.swap (ZMod 2) 3
+def Frozen.bad : Frozen.Tensor (ZMod 2) 3 :=
+1
+def Frozen.Route.side : {α : Type} → Bool → α → α → α :=
+fun {α : Type} (s : Bool) (x y : α) =>
+  match s with
+  | false => x
+  | true => y
+@[reducible] def Frozen.Route.Plate : Type → Type → Type → Type :=
+fun (I J K : Type) => (I × I) × J × J → K
+def Frozen.Route.identity : (I J K : Type) → [Zero K] → [One K] → Frozen.Route.Plate I J K :=
+fun (I J K : Type) [Zero K] [One K] (x : (I × I) × J × J) =>
+  match x with
+  | ((i, i'), j, j') => if i = i' ∧ j = j' then 1 else 0
+def Frozen.Route.half : {I J K : Type} →
+  [Field K] → Bool → {n : ℕ} → (I → J → Fin n → ℤ) → (I → J → Fin n → ℤ) → Frozen.Route.Plate I J K :=
+fun {I J K : Type} [Field K] (s : Bool) {n : ℕ} (A B : I → J → Fin n → ℤ) (x : (I × I) × J × J) =>
+  match x with
+  | ((i, i'), j, j') => ∑ k : Fin n, ↑(A i (Frozen.Route.side s j j') k) * ↑(B i' (Frozen.Route.side s j' j) k)
+def Frozen.Route.Split : Type → Type → (K : Type) → [Field K] → ℕ → ℕ → Prop :=
+fun (I J K : Type) [Field K] (p q : ℕ) =>
+  ∃ (a : I → J → Fin p → ℤ) (b : I → J → Fin p → ℤ) (c : I → J → Fin q → ℤ) (d : I → J → Fin q → ℤ),
+    Frozen.Route.half false a b + Frozen.Route.half true c d = Frozen.Route.identity I J K
+def Frozen.Consumer : Prop :=
+Frozen.Crosses Bool Bool ⌊Real.exp 0⌋₊ ⌊Real.exp 0⌋₊ ∧
+  (∀ (K : Type) [inst : Field K], Frozen.Route.Split Bool Bool K ⌊Real.exp 0⌋₊ ⌊Real.exp 0⌋₊) ∧
+    ¬Frozen.Crosses (Fin 3) (Fin 3) ⌊Real.exp (Real.log 2)⌋₊ ⌊Real.exp 0⌋₊ ∧
+      ∀ (m : ℕ) (p q : ℝ),
+        1 ≤ m →
+          ⌊Real.exp q⌋₊ = 1 → Frozen.Crosses (Fin m) (Fin m) ⌊Real.exp p⌋₊ ⌊Real.exp q⌋₊ → m.choose 2 ≤ ⌊Real.exp p⌋₊

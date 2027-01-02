@@ -1,0 +1,8 @@
+[PASS] Static packet, UnitElimination specialization, and Consumer constant checks passed.
+[PASS] Arithmetic & uniformity inequalities verified (exact grid + universal inductive bound).
+[PASS] Control 1 (Satisfier s=2, A=1, p=193): exact cover S={1} (fake slotwise gives 193 > 192).
+[PASS] Control 2 (Excluded s=2, A=1, p=193) & overweight counterexample (193 bases) verified.
+[PASS] Control 3 (Boundary s=1, A=0, p=2): S=empty, |S|=0 <= 0.
+[PASS] Own Instance 4a (s=2, A=2, p=37 exhaustive 1369 shifts): hits=[(2, 5), (7, 11)], S=[2, 7] (<= 216).
+[PASS] Own Instance 4b (s=2, A=2, p=653 > 648): exact cover S=[2, 7], |S|=2 <= 216 <= 648 < 65536.
+[PASS] Own Instance 4c (s=2, A=1, theta=7, p=19 & imperfect field F_43(t) at s=1, A=1, p=43) verified.

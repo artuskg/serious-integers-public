@@ -1,0 +1,1589 @@
+POST-REPLAY KERNEL DEPENDENCY AUDIT
+Official work replay-x5d3nnw8 diagnostics bridge/phase2/audit01
+Gate 1 and replay lock 0f3455eb79f7ca36583f79e102deb03fe46694baf51fd98d5bc5dfeb7d055c06 bridge
+Transcript parser passed, format 2, one fresh Proof replay including Frozen and imports, negative control passed.
+Lean 4.34.1 5045d0056413266e57c625dcd7c365b10e377c52, local exclusive bridge slot, -j5 -M32768, max process-tree RSS limit 36000 MB.
+SHA256 ed644ff7ebbf9c6dc2d4ab093051908e82512357822fb6785654487e2a7d59f7 check_frozen_lean_core.py
+SHA256 0f3455eb79f7ca36583f79e102deb03fe46694baf51fd98d5bc5dfeb7d055c06 Frozen.lean
+SHA256 b777a5cd9d9575908f3e07e4f39bb0956ea5c33853997e3c648ecb53c092acaf Proof.lean
+SHA256 6430969210aa6ef29d00ffeef0c74f457abb598edc1eff8ca5096c8e99c2e8a6 GATE1.log
+SHA256 6102d42fe27d2ea1e4f150ac9f12fc52736bc17955ed9054d20e32fdd2731a00 TYPES.txt
+SHA256 24d15a59689e935ccfba4ca2cba36e8632b338234f24be77b02e3a72e267d4e8 REPLAY.log
+SHA256 30ce37731d31b208d4c4c22bb50754598bbf9e4b7cc34199c23cf80943de896b Frozen.olean
+SHA256 484ef636f067ea63ce46bae77a72f6b579b616a67b3b7da587dfe42f661a462f Proof.olean
+SHA256 5ff18fdcb6b847f7ef7bce3a9dffaac4279d5d4969d48dad699ee30201e83fde Audit.lean
+SHA256 c0825e34a976a83887744baf9a7b28e1341b96b80ec3fd7f9271b0829e0ba2ad run_audit.py
+SHA256 cba8a5d04b0373f0a02ee9772e6ba30beabdc3510a04c1a3590c43e9eb605c52 trace.tsv
+SHA256 b1a3cc0417873cb82d84e94f076c4590c6e4e48a46b7d3a05902ffd68503fc6e audit.stdout
+SHA256 c652e50e951d3677b7c3f059020993f1708b3d81603bf258f6b3594f2a67bd69 verify01.py
+JointAudit.atOne (M : Type) [Field M] [NumberField M] [IsGalois ℚ M] (H : Subgroup Gal(M/ℚ)) (F : ℂ → ℂ)
+  (h : Frozen.Match H F) : F 1 ≠ 0
+Singleton term with a free:
+  id
+    (sub_le_iff_le_add'.mp
+      (Eq.mp
+        (congrArg
+          (fun _a =>
+            _a ≤ (c.C + 22) * (1 + ∑ t ∈ {t}, t * OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.amplitude t n ^ 2))
+          ((a K c).right {t} (fun x => n) (fun x => g)
+            (Eq.mpr
+              (id
+                (Eq.trans
+                  (forall_congr fun u =>
+                    implies_congr Finset.mem_singleton._simp_1
+                      (Eq.refl (OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Allowed c.T u n)))
+                  forall_eq._simp_1))
+              ht)
+            (of_eq_true
+              (Eq.trans (congrFun' (congrArg Set.Pairwise (Finset.coe_singleton t)) fun x y => 3 ≤ |x - y|)
+                (Set.pairwise_singleton._simp_1 t fun x y => 3 ≤ |x - y|)))))
+        ((a K c).left {t} (fun x => n) (fun x => g)
+          (Eq.mpr
+            (id
+              (Eq.trans
+                (forall_congr fun u =>
+                  implies_congr Finset.mem_singleton._simp_1
+                    (Eq.refl (OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Allowed c.T u n)))
+                forall_eq._simp_1))
+            ht)
+          (of_eq_true
+            (Eq.trans (congrFun' (congrArg Set.Pairwise (Finset.coe_singleton t)) fun x y => 3 ≤ |x - y|)
+              (Set.pairwise_singleton._simp_1 t fun x y => 3 ≤ |x - y|))))))
+HEADS OK    frozenCore = And.intro endpointCalendar (assemble expansion selection)
+APPLIED OK  Frozen.adapter frozenCore : Frozen.Consumer
+TARGET OK   ZeroFreeHalfPlane.AllRegularizedZetaZeroFreeRightOfHalf AND ArtinLSeries.RegularizedArtinGRH AND ArtinLSeries.ArtinConjectureImpl; no binder
+OPEN STEP   a : Frozen.Accounting |- endpointTransport (endpointSigned (endpointOne a))
+TRANSPORT   free signed-order input applied to K, instances, irreducible, s and strict inequality
+OPEN EDGE   endpointSigned uses free singleton proof at epResidue
+OPEN EDGE   epResidue uses free singleton proof at epLower
+OPEN EDGE   epLower uses free singleton proof at endpointBands
+OPEN EDGE   endpointBands uses free singleton proof at endpointNarrow
+OPEN EDGE   endpointNarrow uses free singleton proof at endpointSingle
+OPEN USE    (a K c).1 and (a K c).2 both occur after beta and zeta reduction
+SAME INPUT  all five arguments match, including admissibility and separation
+CLOSURE     calendar _private.Proof.0.endpointCalendar 138713 constants #[propext, Classical.choice, Quot.sound]
+CLOSURE     adapter Frozen.adapter 127421 constants #[propext, Classical.choice, Quot.sound]
+CLOSURE     core frozenCore 141441 constants #[propext, Classical.choice, Quot.sound]
+CLOSURE     application JointAudit.applied 146864 constants #[propext, Classical.choice, Quot.sound]
+The open-term checks inspect theorem values with fresh variables for lambda binders. They remove metadata, beta redexes and let/have bindings before checking applications.
+Closure walks ConstantInfo.getUsedConstantsAsSet recursively, including types, bodies, private declarations, and inductive metadata. The counts include each root.
+ROOT calendar _private.Proof.0.endpointCalendar 138713 distinct constants 4017 owners #[propext, Classical.choice, Quot.sound]
+ROOT adapter Frozen.adapter 127421 distinct constants 3937 owners #[propext, Classical.choice, Quot.sound]
+ROOT core frozenCore 141441 distinct constants 4105 owners #[propext, Classical.choice, Quot.sound]
+ROOT application JointAudit.applied 146864 distinct constants 4484 owners #[propext, Classical.choice, Quot.sound]
+Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612 Mathlib.olean 14aeb8d4c69f45d6d9a29adf04bb5fa23de9a50e1ca7afe3e26316abc69146fe
+PIN openai-math 0364b3e06d1c3b91010358658966a9ae79491f15 835 modules, sorted module/source/object digest 0368082da08d3e556b55300284bee3f712880aad1a7ea097c7c49e2871212204
+PIN alpoge-anon-claude d4095ece07abc1a29b3b774a14932f72dc158b13 365 modules, sorted module/source/object digest 3d910407105420a58ac91f5dcdb47c28e39a43ca7a6e54b3c1c8e65260db8a05
+Verified 5068 import files against bridge/modules.json b2087efb321aa471e1f84fd4aa74706425993a71faeba4a4ef68e31964f957af
+Source bytes match the pinned Git blobs. Staged objects match the recorded inputs. The fresh replay checks their declarations.
+Reused 186 named primary helpers with a single changed return type. Previous source SHA-256 0c12bfebc73dc78702633fcae472d5573dbf2f243d596ecb23aa3c84a83c68af
+Calendar closure contains all 30 new named helpers, zero primary helpers, no Calendar.bound, no sign or matrix construction.
+Full core includes account and Calendar.bound. Application uses the actual SignConsumer and three native endpoints, no controls.
+No PowerSeriesCondition or sorryAx in applied closure. No earlier zero-location result. P1.Location imports consist solely of Landau.
+ABSENT ArtinLSeries.MatrixInProof_3.aevalIdentity_278
+ABSENT ArtinLSeries.artinConjecture_2
+ABSENT ArtinLSeries.torsionPointsGal
+ABSENT OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.weil_two
+ABSENT OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.weil_two_band
+ABSENT OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Location.locate
+ABSENT OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Location.nonneg
+ABSENT OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.weil_two_band
+DIRECT JointAudit.applied Frozen.Consumer Frozen.adapter frozenCore
+DIRECT frozenCore And.intro CalendarEndpoint.CalendarStep Frozen.Primary Frozen.Statement _private.Proof.0.assemble _private.Proof.0.endpointCalendar _private.Proof.0.expansion _private.Proof.0.selection
+DIRECT _private.Proof.0.endpointCalendar CalendarEndpoint.CalendarStep Frozen.Accounting _private.Proof.0.endpointOne _private.Proof.0.endpointSigned _private.Proof.0.endpointTransport
+DIRECT _private.Proof.0.assemble AlgEquiv AlgEquiv.aut AlgEquiv.fintype And And.intro And.left ArtinLSeries.MatrixInProof_3 ArtinLSeries.MatrixInProof_3.aevalIdentity_4 ArtinLSeries.StarRingEndCondition Classical.choice CommSemiring.toSemiring Complex Complex.instAddCommMonoid Complex.instZero DivisionRing.toRatAlgebra Eq Field Field.toDivisionRing Field.toSemifield Finset Finset.instInsert Finset.instSetLike Finset.sum Finset.univ Frozen.Accounting Frozen.Budget Frozen.Expansion Frozen.FiniteLaw Frozen.J Frozen.PoleProducts Frozen.Primary Frozen.PrimeBridge Frozen.Selection Frozen.Sign Frozen.bill HMul.hMul HSub.hSub Insert.insert IsGalois Membership.mem Nat Nonempty Nonempty.casesOn NumberField NumberField.to_charZero NumberField.to_finiteDimensional OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Allowed OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.Separate OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.T OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.exists_calendar OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.plan OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Plan OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Plan.rate OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Plan.test OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Slot.pole OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.cut OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.dg OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.pSum OAI.NumberTheory.BirchSwinnertonDyer.BSD.Places OAI.NumberTheory.BirchSwinnertonDyer.BSD.Places.nonempty OfNat.ofNat Rat Rat.commSemiring Rat.instField Real Real.decidableEq Real.instAddCommMonoid Real.instMul Real.instSub Real.instZero Semifield.toCommSemiring SetLike.instMembership Zero.toOfNat0 ZeroFreeHalfPlane.frobeniusWeight ZeroFreeHalfPlane.primeConditionPrimeDiscr _private.Proof.0.account _private.Proof.0.bridge _private.Proof.0.law _private.Proof.0.poles instHMul instHSub
+DIRECT Frozen.adapter And And.intro And.left And.right ArtinLSeries.ArtinConjectureImpl ArtinLSeries.RegularizedArtinGRH CalendarEndpoint.CalendarStep CalendarEndpoint.full CalendarEndpoint.rightOfHalf Frozen.Accounting Frozen.Consumer Frozen.Expansion Frozen.FiniteLaw Frozen.PoleProducts Frozen.Primary Frozen.PrimeBridge Frozen.Selection Frozen.Sign Frozen.Statement ZeroFreeHalfPlane.AllRegularizedZetaZeroFreeRightOfHalf
+DIRECT CalendarEndpoint.full And And.left And.right ArtinLSeries.ArtinConjectureImpl ArtinLSeries.RegularizedArtinGRH CalendarEndpoint.CalendarStep CalendarEndpoint.rightOfHalf CalendarEndpoint.withHalfPlane Frozen.Accounting Frozen.Expansion Frozen.FiniteLaw Frozen.PoleProducts Frozen.Primary Frozen.PrimeBridge Frozen.Selection Frozen.Sign
+DIRECT CalendarEndpoint.withHalfPlane And And.intro ArtinLSeries.ArtinConjectureImpl ArtinLSeries.RegularizedArtinGRH ArtinLSeries.haveISubgroup CalendarEndpoint.regular CalendarEndpoint.toArtin DeductionImpl.mvPolynomialMatrix.discrIdentity DeductionImpl.mvPolynomialMatrix.infinitePlaceNormBound DeductionImpl.mvPolynomialMatrix.normBoundInProof_14 Frozen.Primary Frozen.signAdapter ZeroFreeHalfPlane.AllRegularizedZetaZeroFreeRightOfHalf
+DIRECT Frozen.signAdapter AlgEquiv AlgEquiv.aut AlgEquiv.fintype And And.right ArtinLSeries.ArtinLSeriesCondition_12 ArtinLSeries.FiniteDimensionalCharZeroCondition_2 ArtinLSeries.FiniteDimensionalSubalgebraCondition.expEqPow_2 ArtinLSeries.MatrixInProof_3 ArtinLSeries.MatrixInProof_3.aevalIdentity_4 ArtinLSeries.NumberFieldDifferentiableCondition ArtinLSeries.NumberFieldDifferentiableCondition_2 ArtinLSeries.NumberFieldIsGaloisCondition ArtinLSeries.StarRingEndCondition ArtinLSeries.SubgroupCardCondition_2 ArtinLSeries.SubgroupZpowersCondition_2 ArtinLSeries.artinLSeries_3 CommSemiring.toSemiring Complex Complex.instAddCommMonoid Complex.instIntCast Complex.instInv Complex.instMul Complex.instNatCast Complex.instSemiring Complex.instZero Complex.re DivInvMonoid.toMonoid DivisionRing.toRatAlgebra Eq Field Field.toDivisionRing Field.toSemifield Finset.sum Finset.univ Fintype Frozen.Accounting Frozen.Expansion Frozen.FiniteLaw Frozen.PoleProducts Frozen.Primary Frozen.PrimeBridge Frozen.Selection Frozen.Sign Frozen.SignConsumer Frozen.SignConsumer._proof_1 Group.toDivInvMonoid HMul.hMul Int Int.cast Inv.inv IsGalois LE.le Membership.mem Monoid.toMulOneClass MonoidHom MulOneClass.toMulOne Nat Nat.card Nat.cast NumberField NumberField.to_charZero NumberField.to_finiteDimensional OfNat.ofNat Rat Rat.commSemiring Rat.instField Real Real.instLE Real.instZero Semifield.toCommSemiring Semiring.toMonoid SetLike.instMembership Subgroup Subgroup.instSetLike SubmonoidClass.toMulOneClass Subtype Units Units.instMulOneClass Zero.toOfNat0 ZeroFreeHalfPlane.AllRegularizedZetaZeroFreeRightOfHalf ZeroFreeHalfPlane.frobeniusWeight instHMul
+DIRECT CalendarEndpoint.rightOfHalf AlgEquiv AlgEquiv.aut AlgEquiv.fintype Algebra Algebra.id Algebra.toSMul And And.casesOn And.intro ArtinLSeries.FiniteDimensionalSubalgebraCondition.artinLSeriesEqOne ArtinLSeries.FiniteDimensionalSubalgebraCondition.normBoundInProof_25 ArtinLSeries.GalIsDedekindDomainTheory.expEqDedekindZeta ArtinLSeries.GalIsDedekindDomainTheory.keyHeightOneSpectrum ArtinLSeries.MulLeMulOfNonnegLeftCeilMonoTheory.isAlgebraicIdentity ArtinLSeries.artinLSeries_14 ArtinLSeries.artinLSeries_3 ArtinLSeries.artinLSeries_6 ArtinLSeries.galInProof_3 ArtinLSeries.subgroupGal ArtinLSeries.subtypeToMonoidHom CalendarEndpoint.PermutationNZ CommCStarAlgebra.toNormedCommRing CommSemiring.toSemiring Complex Complex.addCommGroup Complex.exp Complex.instDenselyNormedField Complex.instMul Complex.instNorm Complex.instNormedField Complex.instOne Complex.instSemiring Complex.instSub Complex.instZero Complex.re DeductionImpl.mvPolynomialMatrix.infinitePlaceNormBound DeductionImpl.mvPolynomialMatrix.normBoundInProof_14 DenselyNormedField.toNontriviallyNormedField Differentiable Differentiable.differentiableOn DifferentiableOn DivInvMonoid.toDiv DivInvMonoid.toMonoid DivisionRing.toRatAlgebra Eq Eq.mpr Eq.refl Exists Exists.casesOn Exists.intro Field Field.toDivisionRing Field.toSemifield Group.toDivInvMonoid HAdd.hAdd HDiv.hDiv HMul.hMul HPow.hPow HSub.hSub IsGalois IsScalarTower LE.le LT.lt Membership.mem Monoid.toMulOneClass Monoid.toNPow MonoidHom MulOneClass.toMulOne NPow.toPow Nat Nat.instAtLeastTwoHAddOfNat Nat.instNeZeroSucc Ne Neg.neg NontriviallyNormedField.toNormedField Norm.norm NormedCommRing.toSeminormedCommRing NormedField.toField NormedField.toNormedCommRing NumberField NumberField.dedekindZeta NumberField.to_charZero NumberField.to_finiteDimensional OfNat.ofNat One.toOfNat1 PseudoMetricSpace.toUniformSpace Rat Rat.commSemiring Rat.instField Rat.numberField Real Real.instAdd Real.instDivInvMonoid Real.instLE Real.instLT Real.instMul Real.instNatCast Real.instNeg Real.instOne Real.instPow Semifield.toCommSemiring SeminormedCommRing.toSeminormedRing SeminormedRing.toPseudoMetricSpace Semiring.toModule Semiring.toMonoid Set.ofPred SetLike.instMembership Subgroup Subgroup.instSetLike Subgroup.instSubgroupClass Subgroup.toGroup SubgroupClass.toSubmonoidClass SubmonoidClass.toMulOneClass Subtype UniformSpace.toTopologicalSpace Units Units.instMulOneClass Zero.toOfNat0 ZeroFreeHalfPlane.AllRegularizedZetaZeroFreeRightOfHalf ZeroFreeHalfPlane.AllRegularizedZetaZeroFreeRightOfHalf._proof_1 ZeroFreeHalfPlane.HasZeroFreeRegularizedZetaContinuation congrArg id instCommCStarAlgebraComplex instHAdd instHDiv instHMul instHPow instHSub instOfNatAtLeastTwo instOfNatNat instOneMonoidHom pow_one
+DIRECT CalendarEndpoint.regular AddCommGroup AddCommGroup.toAddCommMonoid AddGroupWithOne.toAddMonoidWithOne AlgEquiv AlgEquiv.aut AlgEquiv.fintype Algebra Algebra.id Algebra.toSMul And And.casesOn And.intro ArtinLSeries.ArtinLSeriesCondition_12 ArtinLSeries.ArtinLSeriesCondition_13 ArtinLSeries.FiniteDimensionalCharZeroCondition_2 ArtinLSeries.FiniteDimensionalRepresentation_3 ArtinLSeries.FiniteDimensionalRepresentation_4 ArtinLSeries.FiniteDimensionalRepresentation_5 ArtinLSeries.FiniteDimensionalRepresentation_5._proof_1 ArtinLSeries.GalIsDedekindDomainTheory.hasProdGtIdeal ArtinLSeries.GenusPlaceCondition ArtinLSeries.IsEulerFactor ArtinLSeries.MulLeMulOfNonnegLeftCeilMonoTheory.characterEqFinrank ArtinLSeries.MulLeMulOfNonnegLeftCeilMonoTheory.isAlgebraicIdentity ArtinLSeries.NumberFieldDifferentiableCondition ArtinLSeries.NumberFieldDifferentiableCondition_2 ArtinLSeries.NumberFieldDifferentiableCondition_3._proof_1 ArtinLSeries.NumberFieldIsGaloisCondition ArtinLSeries.NumberFieldIsGaloisCondition_32._proof_1 ArtinLSeries.RegularizedArtinGRH ArtinLSeries.StarRingEndCondition ArtinLSeries.SubgroupCardCondition_2 ArtinLSeries.SubgroupFiniteDimensionalCondition ArtinLSeries.SubgroupZpowersCondition_2 ArtinLSeries.artinLSeries_3 ArtinLSeries.artinLSeries_6 ArtinLSeries.galInProof_5 ArtinLSeries.isCyclotomicExtensionGalEquivZMod ArtinLSeries.unfoldEqInProof_13 CharZero.infinite CommCStarAlgebra.toNormedCommRing CommRing.toCommMonoid CommRing.toCommSemiring CommRing.toRing CommSemiring.toSemiring Complex Complex.addCommGroup Complex.commRing Complex.exp Complex.instAddCommMonoid Complex.instDenselyNormedField Complex.instDivInvMonoid Complex.instField Complex.instIntCast Complex.instInv Complex.instMul Complex.instNatCast Complex.instNeg Complex.instNormedField Complex.instOne Complex.instPow Complex.instSemiring Complex.instSub Complex.instZero Complex.re DFunLike.coe DenselyNormedField.toNontriviallyNormedField Differentiable DivInvMonoid.toDiv DivInvMonoid.toMonoid DivisionRing.toRatAlgebra Eq Eq.mp Eq.mpr Eq.refl Eq.symm Eq.trans Exists Exists.casesOn Exists.intro Field Field.toDivisionRing Field.toSemifield FiniteDimensional Finset Finset.instSetLike Finset.sum Finset.sum_congr Finset.univ Fintype Frozen.SignConsumer Frozen.ell._proof_2 Group.toDivInvMonoid HDiv.hDiv HMul.hMul HPow.hPow HSub.hSub HasProd Ideal Ideal.absNorm IdemSemiring.toSemiring Int Int.cast Inv.inv IsDedekindDomain.HeightOneSpectrum IsDedekindDomain.HeightOneSpectrum.asIdeal IsGalois IsScalarTower LE.le LT.lt Membership.mem Module Module.finrank Monoid.toMulOneClass Monoid.toNPow MonoidHom MonoidWithZeroHom MonoidWithZeroHom.funLike MulOneClass.toMulOne NPow.toPow Nat Nat.card Nat.cast Nat.instMulZeroOneClass Neg.neg NontriviallyNormedField.toNormedField NormedCommRing.toSeminormedCommRing NormedField.toField NormedField.toNormedCommRing NumberField NumberField.RingOfIntegers NumberField.RingOfIntegers.instCharZero_1 NumberField.RingOfIntegers.instIsDedekindDomain NumberField.instCommRingRingOfIntegers NumberField.to_charZero NumberField.to_finiteDimensional OfNat.ofNat One.toOfNat1 PseudoMetricSpace.toUniformSpace Rat Rat.commSemiring Rat.instField Rat.numberField Real Real.instDivInvMonoid Real.instLE Real.instLT Real.instNatCast Real.instOne Real.instZero Representation Representation.character Representation.invariants Ring.toAddGroupWithOne Semifield.toCommSemiring SeminormedCommRing.toSeminormedRing SeminormedRing.toPseudoMetricSpace Semiring.toModule Semiring.toMonoid SetLike.instMembership Subgroup Subgroup.instSetLike Submodule Submodule.addCommMonoid Submodule.idemSemiring Submodule.module Submodule.setLike SubmonoidClass.toMulOneClass Subtype SummationFilter.unconditional True UniformSpace.toTopologicalSpace Units Units.instMulOneClass Zero.toOfNat0 ZeroFreeHalfPlane.AllRegularizedZetaZeroFreeRightOfHalf congrArg eq_self id instCommCStarAlgebraComplex instHDiv instHMul instHPow instHSub instMulZeroOneClassOfSemiring instOfNatAtLeastTwo of_eq_true
+DIRECT CalendarEndpoint.toArtin AddCommGroup AddCommGroup.toAddCommMonoid AlgEquiv AlgEquiv.aut Algebra Algebra.id And And.casesOn And.intro ArtinLSeries.ArtinConjectureImpl ArtinLSeries.GalIsDedekindDomainTheory.existsIsEulerFactor ArtinLSeries.IsEulerFactor ArtinLSeries.NumberFieldDifferentiableCondition_3._proof_1 ArtinLSeries.NumberFieldIsGaloisCondition_32._proof_1 ArtinLSeries.RegularizedArtinGRH ArtinLSeries.RegularizedHolomorphy._proof_1 Bot.bot CommGroupWithZero.toDivisionCommMonoid CommRing.toCommMonoid CommRing.toCommSemiring CommSemiring.toSemiring Complex Complex.addCommGroup Complex.commRing Complex.instDenselyNormedField Complex.instDivInvMonoid Complex.instField Complex.instInv Complex.instNatCast Complex.instNeg Complex.instNontrivial Complex.instNormedField Complex.instOne Complex.instPow Complex.instSemiring Complex.instSub Complex.instZero Complex.re DFunLike.coe DenselyNormedField.toNontriviallyNormedField Differentiable DivInvMonoid.toDiv DivInvMonoid.toMonoid DivisionCommMonoid.toDivisionMonoid DivisionMonoid.toDivInvOneMonoid Eq Eq.mp Eq.mpr Eq.rec Eq.symm Eq.trans Exists Exists.casesOn Exists.intro False False.elim Field Field.toDivisionRing Field.toSemifield FiniteDimensional Group.toDivInvMonoid HDiv.hDiv HPow.hPow HSub.hSub HasProd Ideal Ideal.absNorm IdemSemiring.toSemiring Inv.inv IsDedekindDomain.HeightOneSpectrum IsDedekindDomain.HeightOneSpectrum.asIdeal IsGalois LT.lt LinearMap LinearMap.ext LinearMap.instFunLike Membership.mem Module Module.End.instOne Module.End.instSemiring Module.finrank Monoid.toMulOneClass Monoid.toNPow MonoidHom.instFunLike MonoidWithZeroHom MonoidWithZeroHom.funLike MulOne.toOne MulOneClass.toMulOne MulZeroOneClass.toMulOneClass NPow.toPow Nat Nat.cast Nat.instMulZeroOneClass Ne Neg.neg Nontrivial NontriviallyNormedField.toNormedField NormedCommRing.toSeminormedCommRing NormedField.toField NormedField.toNormedCommRing NumberField NumberField.RingOfIntegers NumberField.RingOfIntegers.instIsDedekindDomain NumberField.instCommRingRingOfIntegers OfNat.ofNat One.toOfNat1 Or Or.casesOn PseudoMetricSpace.toUniformSpace Real Real.instDivInvMonoid Real.instLT Real.instNatCast Real.instOne Real.instZero Representation Representation.invariants RingHom.id Semifield.toCommGroupWithZero Semifield.toCommSemiring SeminormedCommRing.toSeminormedRing SeminormedRing.toPseudoMetricSpace Semiring.toModule Semiring.toMonoid Semiring.toNonAssocSemiring SetLike.instMembership Submodule Submodule.addCommMonoid Submodule.idemSemiring Submodule.instBot Submodule.instTop Submodule.mem_top Submodule.module Submodule.setLike Subtype SummationFilter SummationFilter.unconditional Top.top True UniformSpace.toTopologicalSpace Zero.toOfNat0 congrArg congrFun' div_one eq_self finrank_bot id instHDiv instHPow instHSub instMulZeroOneClassOfSemiring instOfNatAtLeastTwo instOfNatNat of_eq_true optParam pow_zero
+CALENDAR-EDGE _private.Proof.0.endpointBands _private.Proof.0.endpointDyadic _private.Proof.0.endpointNarrow _private.Proof.0.endpointSingle
+CALENDAR-EDGE _private.Proof.0.endpointCalendar _private.Proof.0.endpointOne _private.Proof.0.endpointSigned _private.Proof.0.endpointTransport
+CALENDAR-EDGE _private.Proof.0.endpointDyadic _private.Proof.0.endpointPower
+CALENDAR-EDGE _private.Proof.0.endpointEstimate -
+CALENDAR-EDGE _private.Proof.0.endpointNarrow _private.Proof.0.endpointEstimate _private.Proof.0.endpointSingle
+CALENDAR-EDGE _private.Proof.0.endpointOne _private.Proof.0.endpointSingle
+CALENDAR-EDGE _private.Proof.0.endpointPower -
+CALENDAR-EDGE _private.Proof.0.endpointSigned _private.Proof.0.endpointSingle _private.Proof.0.epMellin _private.Proof.0.epMellinNZ _private.Proof.0.epResidue
+CALENDAR-EDGE _private.Proof.0.endpointSingle -
+CALENDAR-EDGE _private.Proof.0.endpointTransport -
+CALENDAR-EDGE _private.Proof.0.epAbscissa _private.Proof.0.epCoeff _private.Proof.0.epSupport
+CALENDAR-EDGE _private.Proof.0.epCoeff _private.Proof.0.epMellin
+CALENDAR-EDGE _private.Proof.0.epCross _private.Proof.0.epCoeff _private.Proof.0.epScale _private.Proof.0.epScaleLeft _private.Proof.0.epSeries _private.Proof.0.epSeriesValue _private.Proof.0.epShift
+CALENDAR-EDGE _private.Proof.0.epFinite _private.Proof.0.epCoeff _private.Proof.0.epSupport
+CALENDAR-EDGE _private.Proof.0.epInitial _private.Proof.0.epAbscissa _private.Proof.0.epCoeff _private.Proof.0.epSeriesValue _private.Proof.0.epSummable
+CALENDAR-EDGE _private.Proof.0.epLower _private.Proof.0.endpointBands _private.Proof.0.endpointSingle _private.Proof.0.epCross _private.Proof.0.epInitial _private.Proof.0.epSeriesValue
+CALENDAR-EDGE _private.Proof.0.epMean _private.Proof.0.epCoeff _private.Proof.0.epMellin _private.Proof.0.epProject
+CALENDAR-EDGE _private.Proof.0.epMellin -
+CALENDAR-EDGE _private.Proof.0.epMellinNZ _private.Proof.0.epMellin
+CALENDAR-EDGE _private.Proof.0.epMixed _private.Proof.0.epMellin
+CALENDAR-EDGE _private.Proof.0.epProject _private.Proof.0.epCoeff _private.Proof.0.epMellin
+CALENDAR-EDGE _private.Proof.0.epResidue _private.Proof.0.endpointSingle _private.Proof.0.epAbscissa _private.Proof.0.epCoeff _private.Proof.0.epFinite _private.Proof.0.epLower _private.Proof.0.epMean _private.Proof.0.epMellin _private.Proof.0.epProject _private.Proof.0.epSeriesValue _private.Proof.0.epSummable
+CALENDAR-EDGE _private.Proof.0.epScale _private.Proof.0.epScaleLeft _private.Proof.0.epScaleRight
+CALENDAR-EDGE _private.Proof.0.epScaleLeft -
+CALENDAR-EDGE _private.Proof.0.epScaleRight _private.Proof.0.epScaleLeft
+CALENDAR-EDGE _private.Proof.0.epSeries _private.Proof.0.epCoeff _private.Proof.0.epMellin _private.Proof.0.epMixed
+CALENDAR-EDGE _private.Proof.0.epSeriesValue _private.Proof.0.epCoeff
+CALENDAR-EDGE _private.Proof.0.epShift -
+CALENDAR-EDGE _private.Proof.0.epSummable _private.Proof.0.epCoeff _private.Proof.0.epSeries
+CALENDAR-EDGE _private.Proof.0.epSupport _private.Proof.0.epCoeff _private.Proof.0.epMellin
+Direct project supplier files 82 distinct reached project files 1168
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/ArtinCoind.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.ArtinRep.coind
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Canonical.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.Places.nonempty OAI.NumberTheory.BirchSwinnertonDyer.BSD.instPlacesSubtypeMemIntermediateField
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Common/ArtinRep/EulerDefs.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.ArtinRep.euler
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Common/ArtinRep/Parameters.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.ArtinRep.dMinus OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.ArtinRep.dPlus OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.ArtinRep.logConductor
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Common/CommonEulerDefs.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Euler.L
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Common/Irr.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Irr OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Irr.Mat OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Irr.char OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Irr.coeff OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Irr.coeff_apply OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Irr.coeff_char OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Irr.d OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Irr.instFintypeOfFinite OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Irr.instOne OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Irr.matrix OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Irr.one_char OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Irr.trace_matrix
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Common/Law.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Law OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Law.expect OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Law.expect_eq OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Law.expect_point OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Law.instFunLikeReal OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Law.point
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Common/Level.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.ArtinRep.decompose OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Irr.artin
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Common/Relation.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.ArtinRep.Combo OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.ArtinRep.invDim_triv
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Common/RepArtinDefs.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.ArtinRep OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.ArtinRep.toFiniteRep OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.ArtinRep.triv
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Common/RepFinite.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.FiniteRep.character OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.FiniteRep.invDim
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Discrim.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.not_dvd_discr_iff_ramificationIdx
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/FPlace/Fiber.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.FPlace.asIdeal_below OAI.NumberTheory.BirchSwinnertonDyer.BSD.FPlace.asIdeal_injective OAI.NumberTheory.BirchSwinnertonDyer.BSD.FPlace.below_rat OAI.NumberTheory.BirchSwinnertonDyer.BSD.FPlace.instFintypeSubtypeEqBelow OAI.NumberTheory.BirchSwinnertonDyer.BSD.FPlace.natCast_mem OAI.NumberTheory.BirchSwinnertonDyer.BSD.FPlace.ramificationIdx
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/FPlace/Relative.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.FPlace.frobOver OAI.NumberTheory.BirchSwinnertonDyer.BSD.FPlace.frobOver_spec
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/FieldBasic.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.FPlace OAI.NumberTheory.BirchSwinnertonDyer.BSD.FPlace.asIdeal OAI.NumberTheory.BirchSwinnertonDyer.BSD.FPlace.below OAI.NumberTheory.BirchSwinnertonDyer.BSD.FPlace.equivPrime OAI.NumberTheory.BirchSwinnertonDyer.BSD.FPlace.p OAI.NumberTheory.BirchSwinnertonDyer.BSD.FPlace.q OAI.NumberTheory.BirchSwinnertonDyer.BSD.FPlace.q_eq OAI.NumberTheory.BirchSwinnertonDyer.BSD.FPlace.toPrime OAI.NumberTheory.BirchSwinnertonDyer.BSD.GalAbs OAI.NumberTheory.BirchSwinnertonDyer.BSD.Places OAI.NumberTheory.BirchSwinnertonDyer.BSD.instPlacesRat OAI.NumberTheory.BirchSwinnertonDyer.BSD.ratPlace
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Frob.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Euler.instBaseFPlace
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/H/HBand.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Band.a OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Band.b OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Band.len
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P1/ArtinArch.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.invArch
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P1/ArtinSigned.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.signedOrder.congr_simp OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.signedOrder_eq
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P1/Bands/Calendar.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Allowed OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.C OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.Separate OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.Separate._proof_1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.T OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.T3 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.Tpos OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.amp OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.anchor OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.bound OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.cost OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.exists_calendar OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.notin OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.plan OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.plan_later OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.plan_zero OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.pos OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.theta OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.time OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.valid OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.w OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.θ OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Eligible OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Plan.rate.eq_1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.amplitude OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.amplitude._proof_1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.amplitude.eq_1
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P1/Bands/Score.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.clean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.cut OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.tail
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P1/Bands/Slot.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Plan OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Plan.test OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Plan.test_insert OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Plan.test_singleton OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Slot OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Slot.band OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Slot.bv OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Slot.color OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Slot.ell OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Slot.ell_pos OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Slot.l2 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Slot.l2_two OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Slot.m OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Slot.mass_minus OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Slot.mass_plus OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Slot.nonneg OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Slot.prime_down OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Slot.prime_two OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Slot.test OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Slot.μ OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Slot.μ_pos OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.dg OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.dg.eq_1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.dg_pos OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.one_le_dg
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P1/Bands/Stream.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Plan.rate OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Slot.pole OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Slot.pole.eq_1
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P1/Bands/Window.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.amp OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.amp._proof_1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.amp_le OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.anchor OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.anchor._proof_2 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.anchor._proof_4 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.anchor._proof_6 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.anchor._proof_7 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.anchor._proof_8 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.anchor_amp OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.anchor_cost OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.anchor_μ OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.cost OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.ell OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.l2 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.m OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.mk OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.mk.congr_simp OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.mpos OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.narrow OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.narrow._proof_1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.narrow._proof_2 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.narrow_amp OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.narrow_ell OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.narrow_test OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.narrow_μ OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.nn OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.pos OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.sep OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.size OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.slot OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.small OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.t OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.test OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.tiny OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window.θ
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P1/BandsDefs.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.bandMellin OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.bandSet OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.bandSet._proof_1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.bandSet._proof_2 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.unitBand
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P1/BandsTransform.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.bandEnds_lower OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.bandEnds_upper OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.bandMellin.eq_1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.bandMellin_conj OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.bandMellin_eq OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.bandMellin_interval OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.bandMellin_ne_zero OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.continuousAt_bandMellin OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.fourier_unitBand OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.norm_bandMellin_le OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.unitBand_bvTest OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.unitBand_eq_zero OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.unitBand_ne_zero OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.unitBand_self
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P1/Dedekind.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.triv_L
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P1/Extension.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.ord_combo OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.xi_coind_right
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P1/FourierBasic.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.BVTest OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.BVTest.bv OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.l2Sq OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.mass
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P1/FourierDefs.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.corr OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.corr_def OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.fourier
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P1/FourierTransform.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.fourier_smul
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P1/Location/Landau.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Location.landau
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P1/MFunc/Boundary.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.finite_matches OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.finite_ord
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P1/MFunc/Clear.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.poleFactor
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P1/MFunc/Group.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.instInv OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.instMul OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.linear OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.linear_apply OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.mul_apply_left OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.ord_linear OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.ord_mul
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P1/MeromorphicBasic.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.ofEntire OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.ord OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.ord_zero OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.toFun
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P1/P1Basic.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.InStrip OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.inStrip_one_sub
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P1/P1Signed.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.signedOrder_one_real OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.signedOrder_summable
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P1/Places.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.frobDist_unram
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P1/PrimeCorr.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.BVTest.hasSum_pSum OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.BVTest.pSum_add_left OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.BVTest.pSum_add_right OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.BVTest.pSum_sum_left OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.BVTest.pSum_sum_right OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.BVTest.pTerm_le_pSum_add OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.PrimeIndex OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.pCorr OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.pCorr._proof_1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.pCorr.eq_1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.pSum OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.pSum_nonneg OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.pTerm OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.primeTime OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.primeWeight OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.primeWeight._proof_1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.primeWeight_pos
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P1/SignedOrder.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.Matches OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.continuation OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.continuation_eq OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.ext_right OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.inStrip_of_signedOrder_ne_zero OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.signedOrder
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P1/Spectral.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.ofReal_weil OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.weil OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.weilH OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.weilH.eq_1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.weilSum OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.weilSum._proof_1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.weilSum.eq_1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.weilSum_conj
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P1/Weil.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.BVTest.hasSum_weilSum OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.BVTest.weil_add OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.BVTest.weil_eq OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.primeWeight.eq_1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.weil_shift OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.yTerm OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.yTerm_lower
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/P1/Xi.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Y OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.xi
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/PlaceLaws.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.AbovePrime OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.expect_frobLaw OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.frobLaw OAI.NumberTheory.BirchSwinnertonDyer.BSD.FPlace.frobDist
+SUPPLIER ext:openai-math@0364b3e06d1c3b91010358658966a9ae79491f15:lean/OAI/NumberTheory/BirchSwinnertonDyer/Test.lean OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.BVTest.add OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.BVTest.mass_add OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.BVTest.measurable OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.BVTest.smul OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.BVTest.sub OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.BVTest.sum OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.mass.congr_simp
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/Coeff.lean ArtinLSeries.NumberFieldDifferentiableCondition ArtinLSeries.NumberFieldDifferentiableCondition_2
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/Deduction.lean DeductionImpl.mvPolynomialMatrix.discrIdentity DeductionImpl.mvPolynomialMatrix.infinitePlaceNormBound DeductionImpl.mvPolynomialMatrix.normBoundInProof_14
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinHolomorphy/NumberFieldIsGaloisCondition.lean ArtinLSeries.NumberFieldIsGaloisCondition
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/ArtinLSeriesCondition.lean ArtinLSeries.ArtinLSeriesCondition_12 ArtinLSeries.artinLSeries_14
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/ArtinLSeriesEqOne.lean ArtinLSeries.FiniteDimensionalSubalgebraCondition.artinLSeriesEqOne
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/ExistsDifferentiableExp.lean ArtinLSeries.FiniteDimensionalSubalgebraCondition.expEqPow_2 ArtinLSeries.FiniteDimensionalSubalgebraCondition.valueNeZero_401
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/ExpEqDedekindZeta2.lean ArtinLSeries.GalIsDedekindDomainTheory.expEqDedekindZeta
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/GalFixedField.lean ArtinLSeries.GalIsDedekindDomainTheory.PadicAlgClCondition_2.fixedFieldIdentity
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/NormBound.lean ArtinLSeries.FiniteDimensionalSubalgebraCondition.normBoundInProof_25
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/ArtinLSeriesFactorization/PrimeDiscr.lean ArtinLSeries.artinLSeries_6 ArtinLSeries.galInProof_3 ArtinLSeries.isCyclotomicExtensionGalEquivZMod ArtinLSeries.subgroupGal
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/BrauerInduction/ArtinLSeriesCondition.lean ArtinLSeries.ArtinLSeriesCondition_13 ArtinLSeries.FiniteDimensionalCharZeroCondition_2 ArtinLSeries.FiniteDimensionalRepresentation_3 ArtinLSeries.FiniteDimensionalRepresentation_4 ArtinLSeries.FiniteDimensionalRepresentation_5 ArtinLSeries.FiniteDimensionalRepresentation_5._proof_1 ArtinLSeries.GenusPlaceCondition ArtinLSeries.StarRingEndCondition ArtinLSeries.SubgroupCardCondition_2 ArtinLSeries.SubgroupFiniteDimensionalCondition ArtinLSeries.SubgroupZpowersCondition_2 ArtinLSeries.artinLSeries_3 ArtinLSeries.subtypeToMonoidHom
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/BrauerInduction/HaveISubgroup2.lean ArtinLSeries.haveISubgroup
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/ExplicitFormula/CexpTopology.lean ArtinLSeries.EVariationOnBoundedVariationOnTheory.cexpInProof_6 ArtinLSeries.EVariationOnBoundedVariationOnTheory.cexpInProof_7 ArtinLSeries.EVariationOnBoundedVariationOnTheory.rangeWittVector
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/ExplicitFormula/ExistsExpBoundAnalyticOrderNatAt.lean ArtinLSeries.AnalyticOrderNatAtDivTheory.existsExpBoundAnalyticOrderNatAt
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/ExplicitFormula/FinitePlaceLeLog.lean ArtinLSeries.MatrixInProof_3.finitePlaceLeLog
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/ExplicitFormula/FinsuppIdentity.lean ArtinLSeries.AnalyticOrderNatAtDivTheory.finsuppIdentity_8
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/ExplicitFormula/HasSumGtLog.lean ArtinLSeries.EVariationOnBoundedVariationOnTheory.CharZeroMatrixCondition_4.expIdentity_296 ArtinLSeries.EVariationOnBoundedVariationOnTheory.CharZeroMatrixCondition_4.inlEqMonomial ArtinLSeries.EVariationOnBoundedVariationOnTheory.hasSumGtLog_5
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/ExplicitFormula/IicExpEqExp.lean ArtinLSeries.IntegralConjReToComplexTheory.cexpEqExp_16 ArtinLSeries.IntegralConjReToComplexTheory.cexpEqStarRingEnd ArtinLSeries.IntegralConjReToComplexTheory.cexpIdentity_18 ArtinLSeries.IntegralConjReToComplexTheory.cexpIdentity_47 ArtinLSeries.IntegralConjReToComplexTheory.coefEqConjIdentity ArtinLSeries.IntegralConjReToComplexTheory.conjIdentityEqZero ArtinLSeries.MatrixInProof_3.iicExpEqExp
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/ExplicitFormula/IntegrableEqCexp.lean ArtinLSeries.EVariationOnBoundedVariationOnTheory.IntegrableOnExpMulComplexIicTheory.continuousCexp_4 ArtinLSeries.EVariationOnBoundedVariationOnTheory.IntegrableOnExpMulComplexIicTheory.iccLeM ArtinLSeries.EVariationOnBoundedVariationOnTheory.integrableEqCexp_2
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/ExplicitFormula/IntegrableGtCexp2.lean ArtinLSeries.EVariationOnBoundedVariationOnTheory.integrableGtCexp
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/ExplicitFormula/Matrix.lean ArtinLSeries.MatrixInProof_3 ArtinLSeries.MatrixInProof_3.aevalIdentity_4 ArtinLSeries.MatrixInProof_3.aevalIdentity_4._proof_1 ArtinLSeries.MatrixInProof_3.coef ArtinLSeries.MatrixInProof_3.fin ArtinLSeries.MatrixInProof_3.fn ArtinLSeries.MatrixInProof_3.hCoefEqStarRingEnd ArtinLSeries.MatrixInProof_3.hValueNeZero_4 ArtinLSeries.MatrixInProof_3.idx ArtinLSeries.MatrixInProof_3.polynomialEqEval_2 ArtinLSeries.primeLog
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/ExplicitFormula/Target.lean ArtinLSeries.ContDiffHasCompactSupportCondition ArtinLSeries.MatrixInProof_3.conjIdentity ArtinLSeries.MatrixInProof_3.expBound ArtinLSeries.MatrixInProof_3.expBoundConjIdentity ArtinLSeries.cexpInProof_4 ArtinLSeries.expInProof_33 ArtinLSeries.expInProof_33._proof_1 ArtinLSeries.iicExp
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/ExplicitFormula/TermIdx.lean ArtinLSeries.IUnionIocIntCastSummableAbsIntRpowTheory.completionIdentity ArtinLSeries.IUnionIocIntCastSummableAbsIntRpowTheory.completionIdentityLePow ArtinLSeries.IUnionIocIntCastSummableAbsIntRpowTheory.iooLeAdd ArtinLSeries.IUnionIocIntCastSummableAbsIntRpowTheory.summableInProof_21 ArtinLSeries.IUnionIocIntCastSummableAbsIntRpowTheory.term._proof_1 ArtinLSeries.MatrixInProof_3.continuousGtExpBound
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/GaloisRepresentations/ExistsIsEulerFactor.lean ArtinLSeries.GalIsDedekindDomainTheory.existsIsEulerFactor
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/GaloisRepresentations/ExtendedRiemannHypothesis.lean ArtinLSeries.unfoldEqInProof_13
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/GaloisRepresentations/GalRestrictNormalHom.lean ArtinLSeries.galInProof_5
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/GaloisRepresentations/HasProdGtIdeal.lean ArtinLSeries.GalIsDedekindDomainTheory.hasProdGtIdeal
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/GaloisRepresentations/IsAlgebraicIdentity.lean ArtinLSeries.MulLeMulOfNonnegLeftCeilMonoTheory.isAlgebraicIdentity
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/GaloisRepresentations/IsFrobeniusAt.lean ArtinLSeries.ArtinConjectureImpl ArtinLSeries.IsEulerFactor ArtinLSeries.RegularizedHolomorphy._proof_1
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/GaloisRepresentations/KeyHeightOneSpectrum.lean ArtinLSeries.GalIsDedekindDomainTheory.keyHeightOneSpectrum
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/GaloisRepresentations/MulIdentity.lean ArtinLSeries.MulLeMulOfNonnegLeftCeilMonoTheory.characterEqFinrank
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ArtinLFunctions/GaloisRepresentations/RegularizedArtinGRH.lean ArtinLSeries.NumberFieldDifferentiableCondition_3._proof_1 ArtinLSeries.NumberFieldIsGaloisCondition_32._proof_1 ArtinLSeries.RegularizedArtinGRH
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/ClassFieldTheory/RiemannHypothesisReductions/HasZeroFreeRegularizedZetaContinuation.lean ZeroFreeHalfPlane.AllRegularizedZetaZeroFreeRightOfHalf ZeroFreeHalfPlane.AllRegularizedZetaZeroFreeRightOfHalf._proof_1 ZeroFreeHalfPlane.HasZeroFreeRegularizedZetaContinuation
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/FrobeniusPrimeSums/CardEqUniv.lean ZeroFreeHalfPlane.cardEqP ZeroFreeHalfPlane.isMaximalHprimeEq ZeroFreeHalfPlane.pNeBot ZeroFreeHalfPlane.spanIsMaximal
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/FrobeniusPrimeSums/CardIdealEqFinrank.lean ZeroFreeHalfPlane.frobeniusWeight.eq_1 ZeroFreeHalfPlane.primeConditionPrimeDiscr
+SUPPLIER ext:alpoge-anon-claude@d4095ece07abc1a29b3b774a14932f72dc158b13:projects/14-l-function-zeros/src/P/GaloisPrimeEstimates/FrobeniusPrimeSums/FrobeniusWeight.lean ZeroFreeHalfPlane.PrimeCondition_3 ZeroFreeHalfPlane.frobeniusWeight ZeroFreeHalfPlane.frobeniusWeight._proof_1
+OWNER 31 OAI.NumberTheory.BirchSwinnertonDyer.Arch
+OWNER 11 OAI.NumberTheory.BirchSwinnertonDyer.ArtinCoind
+OWNER 9 OAI.NumberTheory.BirchSwinnertonDyer.BSD.AbsoluteImpl.AbsoluteImpl
+OWNER 2 OAI.NumberTheory.BirchSwinnertonDyer.BSD.AdeleGlobal
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.AdeleLocal
+OWNER 37 OAI.NumberTheory.BirchSwinnertonDyer.BSD.ArchDecomp
+OWNER 26 OAI.NumberTheory.BirchSwinnertonDyer.BSD.ArrayPrice
+OWNER 22 OAI.NumberTheory.BirchSwinnertonDyer.BSD.ArtinEuler
+OWNER 24 OAI.NumberTheory.BirchSwinnertonDyer.BSD.ArtinGlobal
+OWNER 16 OAI.NumberTheory.BirchSwinnertonDyer.BSD.ArtinTrace
+OWNER 35 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Below
+OWNER 13 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.Convex
+OWNER 2 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.Crossing
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.CrossingIneq.Rigidity
+OWNER 28 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.Hilbert
+OWNER 21 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.Midpoint
+OWNER 17 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.Rigidity.Flux
+OWNER 39 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.Rigidity.Sector
+OWNER 15 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.RigidityCore
+OWNER 23 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.Saturation
+OWNER 52 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.UL
+OWNER 25 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CAT.ULCAT
+OWNER 42 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CFT.Auxiliary.Auxiliary
+OWNER 95 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CFT.Basic
+OWNER 71 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CFT.Block
+OWNER 46 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CFT.Character
+OWNER 44 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CFT.Dirichlet.Dirichlet
+OWNER 33 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CFT.First
+OWNER 15 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CFT.GChar.LocalNorm
+OWNER 27 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CFT.GChar.Upper
+OWNER 50 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CFT.GlobalWave
+OWNER 75 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CFT.Herbrand
+OWNER 21 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CFT.LocalLattice
+OWNER 75 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CFT.Period
+OWNER 45 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CFT.RP.Restricted
+OWNER 56 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CFT.Rational
+OWNER 56 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CFT.Ray
+OWNER 41 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CFT.Ray.ArchTest.ArchWave
+OWNER 23 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CFT.Ray.FiniteTest.FiniteWave
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CFT.Ray.Tate
+OWNER 48 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CFT.Ray.Wave
+OWNER 21 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CFT.Reciprocity
+OWNER 29 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CFT.Scaling
+OWNER 41 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CFT.Standard.Standard
+OWNER 71 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CFT.Theta
+OWNER 57 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CFT.Unit
+OWNER 24 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CFT.UnitIndex
+OWNER 3 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Canonical
+OWNER 10 OAI.NumberTheory.BirchSwinnertonDyer.BSD.CanonicalImpl.CanonicalImpl
+OWNER 12 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Centralize
+OWNER 45 OAI.NumberTheory.BirchSwinnertonDyer.BSD.ClosureNorm
+OWNER 2 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Admissible
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Artin
+OWNER 3 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.ArtinRep.API
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.ArtinRep.ArtinConductor
+OWNER 11 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.ArtinRep.Brauer
+OWNER 7 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.ArtinRep.CoindCharacter
+OWNER 23 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.ArtinRep.Cyclic
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.ArtinRep.EulerDefs
+OWNER 38 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.ArtinRep.Parameters
+OWNER 19 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Br.Arch
+OWNER 50 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Br.Char.Resolution
+OWNER 33 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Br.Descent
+OWNER 32 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Br.Global
+OWNER 45 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Br.Local
+OWNER 91 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Br.Symbol
+OWNER 29 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Brauer.Brauer
+OWNER 7 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.BrauerArtinDefs
+OWNER 10 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.BrauerBasic
+OWNER 8 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.ByPlace
+OWNER 30 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.CRep.Ambient
+OWNER 39 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.CRep.Cochain
+OWNER 14 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.CRep.Continuous
+OWNER 40 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.CRep.Efface
+OWNER 9 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.CRep.Extend
+OWNER 9 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.CRep.GalRep
+OWNER 128 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.CRep.H1
+OWNER 51 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.CRep.LowDegree
+OWNER 36 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.CRep.Map
+OWNER 17 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.CRep.SES
+OWNER 26 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.CRep.Strict
+OWNER 13 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.CRep.UnramCohom
+OWNER 11 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.CohomCharacter
+OWNER 7 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.CohomKummer
+OWNER 13 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Coind
+OWNER 24 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.CommonEulerDefs
+OWNER 12 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Cyclic.Shift
+OWNER 5 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.CyclicInertia
+OWNER 8 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.CycloDefs
+OWNER 5 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Degree
+OWNER 24 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Disc
+OWNER 50 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Duty.Cut
+OWNER 6 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Duty.Fee
+OWNER 4 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Duty.Global
+OWNER 67 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Euler.Analytic
+OWNER 7 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Euler.Induce
+OWNER 12 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.EulerImpl.EulerImpl
+OWNER 6 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.EulerTrace
+OWNER 5 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Eventual
+OWNER 10 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.GalMackey
+OWNER 57 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.GalRam
+OWNER 44 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Herbrand.Upper
+OWNER 55 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Irr
+OWNER 24 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Irr.Fourier
+OWNER 2 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Irr.Law
+OWNER 53 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Law
+OWNER 18 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Level
+OWNER 9 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.LevelTower
+OWNER 18 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.LocalMackey
+OWNER 17 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Mackey
+OWNER 3 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.MackeyMore
+OWNER 25 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Mass
+OWNER 65 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Mu
+OWNER 16 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Nonneg.Nonneg
+OWNER 32 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Ops
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Primes
+OWNER 44 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Prism
+OWNER 22 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Relation
+OWNER 78 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Rep
+OWNER 31 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.RepArtinDefs
+OWNER 19 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.RepFinite
+OWNER 18 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Shapiro
+OWNER 9 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Simplex.CohomSimplex
+OWNER 10 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.Tensor
+OWNER 55 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.WeilCores
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Common.WeilEuler
+OWNER 49 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Completion
+OWNER 9 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Conj
+OWNER 21 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Degree
+OWNER 4 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Discrim
+OWNER 9 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Early
+OWNER 7 OAI.NumberTheory.BirchSwinnertonDyer.BSD.FPlace.Action
+OWNER 28 OAI.NumberTheory.BirchSwinnertonDyer.BSD.FPlace.CardLocal
+OWNER 11 OAI.NumberTheory.BirchSwinnertonDyer.BSD.FPlace.Coset
+OWNER 15 OAI.NumberTheory.BirchSwinnertonDyer.BSD.FPlace.Different
+OWNER 34 OAI.NumberTheory.BirchSwinnertonDyer.BSD.FPlace.Fiber
+OWNER 11 OAI.NumberTheory.BirchSwinnertonDyer.BSD.FPlace.Relative
+OWNER 31 OAI.NumberTheory.BirchSwinnertonDyer.BSD.FactorPrice
+OWNER 36 OAI.NumberTheory.BirchSwinnertonDyer.BSD.FieldAbsolute
+OWNER 33 OAI.NumberTheory.BirchSwinnertonDyer.BSD.FieldAction
+OWNER 25 OAI.NumberTheory.BirchSwinnertonDyer.BSD.FieldArch
+OWNER 119 OAI.NumberTheory.BirchSwinnertonDyer.BSD.FieldBasic
+OWNER 12 OAI.NumberTheory.BirchSwinnertonDyer.BSD.FieldFactor
+OWNER 13 OAI.NumberTheory.BirchSwinnertonDyer.BSD.FieldProduct
+OWNER 25 OAI.NumberTheory.BirchSwinnertonDyer.BSD.FieldWeights
+OWNER 25 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.BlockKernel
+OWNER 40 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.BlockOps
+OWNER 55 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Blocks
+OWNER 50 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Capacity.Cube
+OWNER 10 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Capacity.Impl
+OWNER 17 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Capacity.Loss
+OWNER 28 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Capacity.Model
+OWNER 41 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Capacity.Motion
+OWNER 30 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Capacity.Resource
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.CapacityAPI
+OWNER 20 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.CapacityDefs
+OWNER 39 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Class
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.ClassTF.Geometry
+OWNER 12 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Collision.Asymptotic
+OWNER 63 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Collision.Bags
+OWNER 29 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Collision.Count
+OWNER 29 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Collision.Expand
+OWNER 14 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Collision.Finite
+OWNER 79 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Collision.Jets
+OWNER 47 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Collision.Model
+OWNER 52 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Comparison.Comparison
+OWNER 39 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Cost
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.CrossingAPI
+OWNER 2 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.CrossingDefs
+OWNER 20 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.CrossingImpl.CrossingImpl
+OWNER 17 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.CrossingImpl.Gadget
+OWNER 31 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.CrossingImpl.Route
+OWNER 43 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Diagonal
+OWNER 15 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Abig.Abig
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Accessor
+OWNER 27 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Algebra
+OWNER 64 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Allocate
+OWNER 61 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Approx
+OWNER 33 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Arrow.Arrow
+OWNER 85 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.BN.Bitonic
+OWNER 71 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.BV
+OWNER 2 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Binary
+OWNER 7 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.BitSeen
+OWNER 34 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Box
+OWNER 10 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.BridgeAPI
+OWNER 40 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.BridgeFinal
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Cataly.API
+OWNER 33 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Cataly.Assemble.Balance
+OWNER 58 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Cataly.Assemble.Finish
+OWNER 88 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Cataly.Assemble.Join
+OWNER 49 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Cataly.Assemble.Pack
+OWNER 59 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Cataly.Assemble.Planner
+OWNER 140 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Cataly.Assemble.Size
+OWNER 91 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Cataly.Assemble.Stage
+OWNER 46 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Cataly.Top
+OWNER 31 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Cir.Certified
+OWNER 8 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Cir.Complete
+OWNER 26 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Cir.Products
+OWNER 21 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Cir.SimOps
+OWNER 26 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Cir.Simple
+OWNER 5 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Cir.Size
+OWNER 42 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Close
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.API
+OWNER 36 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Access
+OWNER 97 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Append
+OWNER 57 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Backend
+OWNER 21 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Backend.Finish
+OWNER 60 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Batch
+OWNER 22 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Bid.Stress
+OWNER 57 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Board
+OWNER 12 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Compose
+OWNER 61 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.CompressTier
+OWNER 65 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Defs
+OWNER 68 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Device
+OWNER 29 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Driver
+OWNER 31 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Emit
+OWNER 24 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.EngineStep
+OWNER 68 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Estimates
+OWNER 24 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Execute
+OWNER 34 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Fit
+OWNER 110 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Grid
+OWNER 45 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.GridOps
+OWNER 18 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Impl
+OWNER 60 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Init.Geometry
+OWNER 49 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Init.Network
+OWNER 28 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Init.Setup
+OWNER 92 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Layout
+OWNER 96 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Log
+OWNER 35 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Offer
+OWNER 78 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Pack.Geometry
+OWNER 36 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Pack.Mixer.Mixer
+OWNER 56 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Pack.Proof
+OWNER 74 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Pack.Slots
+OWNER 81 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Pack.Stats
+OWNER 34 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Panel
+OWNER 47 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Parts
+OWNER 55 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Payload
+OWNER 97 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Plan
+OWNER 30 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Price
+OWNER 22 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Providers
+OWNER 50 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.ReflTier
+OWNER 69 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.RunStep
+OWNER 42 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Seat
+OWNER 2 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Shuffle.API
+OWNER 24 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Shuffle.Impl.Impl
+OWNER 69 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Shuffle.Plane
+OWNER 99 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Shuffle.Port
+OWNER 47 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Shuffle.Read
+OWNER 48 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Shuffle.ReadShrink
+OWNER 164 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Shuffle.Shrink
+OWNER 130 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Shuffle.Six
+OWNER 58 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Source.Addr
+OWNER 46 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Stack
+OWNER 93 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.TierNat
+OWNER 56 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.TierOps
+OWNER 45 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.TierSolve
+OWNER 61 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Tools
+OWNER 78 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Typecheck
+OWNER 104 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Wall
+OWNER 68 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Workshop
+OWNER 31 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Compress.Workshop.Merge
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.CompressAPI
+OWNER 17 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Covers
+OWNER 22 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Delivery.Route
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.DimFinal
+OWNER 8 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Easy.Point
+OWNER 41 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Expander.Amplify
+OWNER 34 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Expander.Average
+OWNER 51 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Expander.Gap
+OWNER 39 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Expander.Seed
+OWNER 44 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Fake
+OWNER 7 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Flow
+OWNER 25 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.GeomImpl
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Growth.Grow
+OWNER 44 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Growth.L.Logs
+OWNER 33 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Growth.L.Value
+OWNER 56 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Growth.Linear
+OWNER 2 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Growth.Ops
+OWNER 39 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Growth.Poly
+OWNER 15 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Growth.Scalar
+OWNER 6 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Growth.Signs
+OWNER 29 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.HCompose
+OWNER 10 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Lanes
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Layer.API
+OWNER 61 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Layer.Accurate
+OWNER 34 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Layer.Ask
+OWNER 82 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Layer.Box
+OWNER 46 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Layer.Impl
+OWNER 76 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Layer.Kit
+OWNER 31 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Layer.Kit.Exchange
+OWNER 102 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Layer.Kit.Factory
+OWNER 66 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Layer.Kit.Layout
+OWNER 58 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Layer.Kit.Material.Protocol
+OWNER 89 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Layer.Kit.Path
+OWNER 63 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Layer.Kit.Planner
+OWNER 89 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Layer.Kit.Play
+OWNER 51 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Layer.Kit.Slice
+OWNER 65 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Layer.Mask
+OWNER 73 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Layer.Material
+OWNER 49 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Layer.Ops
+OWNER 40 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Layer.Pay
+OWNER 39 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Layer.Realize
+OWNER 73 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Layer.Short
+OWNER 57 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Layer.Spec
+OWNER 52 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Layer.Stock
+OWNER 96 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Matcher.Expansion
+OWNER 102 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Matcher.Perm
+OWNER 72 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Matcher.Signals
+OWNER 20 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.MatcherAPI
+OWNER 47 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.MomentImpl.MomentImpl
+OWNER 89 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Motif.Columns
+OWNER 121 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Motif.Motif
+OWNER 31 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.MotifImpl
+OWNER 36 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Net
+OWNER 10 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.OpenFor
+OWNER 33 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Params
+OWNER 27 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Params.Fold
+OWNER 8 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Params.Front
+OWNER 6 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Params.Result
+OWNER 39 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Params.Setup
+OWNER 65 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Params.Socket
+OWNER 4 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Params.Spec
+OWNER 74 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Params.Static
+OWNER 30 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Plane.Plane
+OWNER 42 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Planner
+OWNER 66 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Plate
+OWNER 82 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Precision
+OWNER 22 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Prim
+OWNER 54 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Prim.Arithmetic
+OWNER 9 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Prim.Logic
+OWNER 13 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Prim.Lookup
+OWNER 17 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Prim.Scan
+OWNER 33 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Prim.Sweep
+OWNER 69 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Radix.Lane
+OWNER 57 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Radix.Light
+OWNER 48 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Radix.Partition
+OWNER 45 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Radix.Switch
+OWNER 2 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.RadixAPI
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.ReflAPI
+OWNER 64 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Reflex.Compiler.Capacity
+OWNER 98 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Reflex.Compiler.Compiler
+OWNER 45 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Reflex.Compiler.Correct
+OWNER 24 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Reflex.Compiler.End
+OWNER 20 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Reflex.Cut
+OWNER 99 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Reflex.HW.Hardware
+OWNER 36 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Reflex.Identity
+OWNER 48 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Reflex.KV.KV
+OWNER 51 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Reflex.Machine
+OWNER 15 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Reflex.Pay
+OWNER 54 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Reflex.Program
+OWNER 39 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Reflex.Relay
+OWNER 15 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Reflex.Side.Side
+OWNER 15 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Reflex.Side.Small
+OWNER 18 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Reflex.SlotPrice
+OWNER 42 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Reflex.Stream.SlotCircuit
+OWNER 71 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Reflex.Stream.Stream
+OWNER 28 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Reflex.Window.Window
+OWNER 41 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Rules
+OWNER 33 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Signed
+OWNER 50 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Sim
+OWNER 113 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Slot
+OWNER 31 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Splice
+OWNER 77 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Splice.Impl.SpliceImpl
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Splice.SpliceAPI
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Step.API
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Step.MotifAPI
+OWNER 16 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Tag
+OWNER 35 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.View
+OWNER 20 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Width
+OWNER 50 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Wire.Collapse
+OWNER 42 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.Wire.Wire
+OWNER 20 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.DirectSum
+OWNER 6 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Duality
+OWNER 52 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.DualityImpl.Catalyst
+OWNER 60 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Envelope.Balance
+OWNER 31 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Envelope.Branch
+OWNER 38 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Envelope.Coefficients
+OWNER 42 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Envelope.Fare
+OWNER 29 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Envelope.Interleave
+OWNER 40 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Envelope.Plan.Retile
+OWNER 58 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Envelope.Play
+OWNER 65 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Envelope.Radial
+OWNER 49 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Envelope.Rate.Stabilize
+OWNER 36 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Envelope.Regularize
+OWNER 79 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Envelope.Resample
+OWNER 22 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Envelope.Rich
+OWNER 20 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Envelope.Rotor.Layers
+OWNER 52 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Envelope.Rotor.Rotor
+OWNER 18 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Envelope.Zoom.Zoom
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Euclidean
+OWNER 40 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Extend
+OWNER 36 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Gate
+OWNER 27 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Geometry
+OWNER 17 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Height
+OWNER 105 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Iso
+OWNER 65 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Kernel
+OWNER 40 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Barrier
+OWNER 30 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Boxed
+OWNER 89 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Combo
+OWNER 42 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Complete
+OWNER 15 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Diagonal
+OWNER 33 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Extract
+OWNER 29 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Field
+OWNER 20 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Lattice
+OWNER 26 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Layout
+OWNER 61 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Mass
+OWNER 35 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Mesh
+OWNER 30 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Midpoint
+OWNER 26 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Probe
+OWNER 76 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Recurrence
+OWNER 22 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Seed
+OWNER 38 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Signs
+OWNER 40 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Split
+OWNER 23 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Template
+OWNER 35 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Tile
+OWNER 38 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Travel
+OWNER 3 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.LiftAPI
+OWNER 49 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.LiftDefs
+OWNER 7 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Modular
+OWNER 85 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Operations
+OWNER 25 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Ordinary
+OWNER 13 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Preserve
+OWNER 70 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Rate
+OWNER 42 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Semiring
+OWNER 57 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF
+OWNER 19 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Compact
+OWNER 18 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Convex
+OWNER 2 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Defs
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Dense
+OWNER 10 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Final
+OWNER 2 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.GlobalDefs
+OWNER 28 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Infinite
+OWNER 21 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.PriceAPI
+OWNER 2 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Rigidity
+OWNER 31 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Sector
+OWNER 17 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Switch
+OWNER 8 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.TFKind
+OWNER 36 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TF.Test
+OWNER 103 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TensorDefs
+OWNER 11 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.TensorExtension
+OWNER 36 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Words
+OWNER 13 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Formalism
+OWNER 14 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Frob
+OWNER 36 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Gal
+OWNER 17 OAI.NumberTheory.BirchSwinnertonDyer.BSD.GlobalDefs
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.API
+OWNER 25 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Adelic
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.BN.Accessor
+OWNER 19 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.BN.Antenna
+OWNER 64 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.BN.Archive
+OWNER 69 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.BN.Arena
+OWNER 49 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.BN.Cheap
+OWNER 31 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.BN.Compile
+OWNER 76 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.BN.Core
+OWNER 23 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.BN.Force
+OWNER 58 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.BN.Foundation
+OWNER 63 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.BN.Job
+OWNER 47 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.BN.Ledger
+OWNER 27 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.BN.Model
+OWNER 72 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.BN.Patch
+OWNER 30 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.BN.Port
+OWNER 53 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.BN.Read
+OWNER 23 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.BN.Separate
+OWNER 104 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.BN.World
+OWNER 75 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.BNLens
+OWNER 60 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.BandAlg
+OWNER 41 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.BandAlg.Proj
+OWNER 58 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Basic
+OWNER 61 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Beta
+OWNER 10 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Bits
+OWNER 74 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Bose
+OWNER 39 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Bose.Algebra
+OWNER 15 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Bose.BoseAPI
+OWNER 27 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Bose.Comparison
+OWNER 39 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Bose.Extrusion
+OWNER 28 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Bose.Free
+OWNER 50 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Bose.Ops
+OWNER 14 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Bose.Paths
+OWNER 22 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Bose.Star
+OWNER 44 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Bose.Zones
+OWNER 27 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Bounds
+OWNER 71 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.BoxDefs
+OWNER 2 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.BoxPrice
+OWNER 15 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.CPlus
+OWNER 12 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.CPlusModel
+OWNER 29 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.CalEcho
+OWNER 24 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.CalSector
+OWNER 36 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.CalSensor
+OWNER 46 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Cap
+OWNER 50 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.CapPrice
+OWNER 97 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Cell
+OWNER 99 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Config
+OWNER 17 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Copy
+OWNER 16 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Copy.Decode
+OWNER 48 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Copy.Newton
+OWNER 10 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Copy.Width
+OWNER 27 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.CoreImpl
+OWNER 23 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Cube
+OWNER 86 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Cut
+OWNER 45 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.DRow
+OWNER 26 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Deep
+OWNER 45 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Delay
+OWNER 63 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Depot.Frame
+OWNER 52 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Depot.Means
+OWNER 56 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Depot.Single
+OWNER 59 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.DeskDefs
+OWNER 45 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.DeskEcho
+OWNER 44 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.DeskLens
+OWNER 32 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Detector
+OWNER 49 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Device
+OWNER 9 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.DeviceDefs
+OWNER 6 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.DigitPrice
+OWNER 88 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Dynamic
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Envelope
+OWNER 17 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Etch
+OWNER 112 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Factor
+OWNER 21 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Facts
+OWNER 10 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Fee
+OWNER 65 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Flow
+OWNER 76 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Font
+OWNER 31 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Force
+OWNER 65 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Fork
+OWNER 21 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Formula
+OWNER 14 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Frequency
+OWNER 34 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Frequency.CW.Uniqueness
+OWNER 54 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Frequency.Gaussian
+OWNER 26 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Frequency.Lam
+OWNER 33 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Frequency.Mix
+OWNER 26 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Frequency.Moments.Moments
+OWNER 22 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Frequency.Nu
+OWNER 32 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.FrequencyDefs
+OWNER 33 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Front
+OWNER 61 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Bin
+OWNER 28 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Boost
+OWNER 60 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Clock
+OWNER 13 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Cube
+OWNER 21 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Cubic.CubicVote
+OWNER 28 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Deposit
+OWNER 27 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.DepositRun
+OWNER 39 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Fan
+OWNER 35 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Fan.Fork
+OWNER 24 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Fan.Prep
+OWNER 20 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Fan.Switch
+OWNER 20 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Fan.Trim
+OWNER 49 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Ink
+OWNER 9 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Knob.SelectorBoost
+OWNER 24 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Knob.SelectorPair
+OWNER 46 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Knob.SelectorRun
+OWNER 2 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Local
+OWNER 21 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Mesh.Comb
+OWNER 42 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Patch
+OWNER 11 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Power
+OWNER 9 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.PowerGate
+OWNER 30 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Prefix
+OWNER 45 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.PrefixGate
+OWNER 42 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.PrefixGate.Recovery
+OWNER 50 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Realize.Chart
+OWNER 29 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Realize.Hit
+OWNER 13 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Realize.Spectral
+OWNER 26 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Residual
+OWNER 44 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Selector
+OWNER 35 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Separate
+OWNER 57 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Shop
+OWNER 22 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Sign
+OWNER 33 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Span
+OWNER 98 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Spectrum
+OWNER 11 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Square
+OWNER 24 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Tile
+OWNER 32 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Token
+OWNER 43 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Token.Bound
+OWNER 25 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Token.Color
+OWNER 41 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Token.Jet
+OWNER 54 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Token.Node
+OWNER 20 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.Token.Node.Step
+OWNER 13 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Gates.TokenGate
+OWNER 40 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Germ
+OWNER 33 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.HBand
+OWNER 127 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.HFormat
+OWNER 28 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Harvest
+OWNER 33 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.ImplBand
+OWNER 82 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.ImplBase
+OWNER 54 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.ImplSector
+OWNER 42 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.ImplSensor
+OWNER 53 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Ink
+OWNER 6 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Ink.BetaImpl
+OWNER 36 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Ink.Col
+OWNER 59 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Ink.Lamp
+OWNER 28 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Ink.Len
+OWNER 34 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Ink.Rates
+OWNER 42 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Ink.Shade
+OWNER 38 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Ink.Worth
+OWNER 31 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Ink.Xi
+OWNER 32 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Install
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Instance
+OWNER 84 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Join
+OWNER 23 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Kit
+OWNER 14 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Lam
+OWNER 63 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Layout
+OWNER 12 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.LensPrice
+OWNER 47 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Listener
+OWNER 46 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Map
+OWNER 88 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Mask
+OWNER 57 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Mask.Identities
+OWNER 44 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Mask.Pricing
+OWNER 15 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Mask.Symbols
+OWNER 23 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.MaskAPI
+OWNER 44 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Mean
+OWNER 49 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Motion
+OWNER 20 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Moves
+OWNER 90 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Newton
+OWNER 39 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Nib
+OWNER 10 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Norms
+OWNER 40 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Ordinary
+OWNER 20 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Output
+OWNER 16 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.OutputMask
+OWNER 48 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.PF.Fund
+OWNER 49 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.PState.Stack
+OWNER 29 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Bill
+OWNER 11 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Caps
+OWNER 23 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Coil
+OWNER 38 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Compare
+OWNER 21 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Dyadic
+OWNER 26 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Grain
+OWNER 12 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Grain.Reduction
+OWNER 2 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Intervals
+OWNER 17 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Market
+OWNER 10 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Merge
+OWNER 3 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Moving
+OWNER 10 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Ordinary
+OWNER 36 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Request
+OWNER 6 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Resize
+OWNER 75 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Rig
+OWNER 35 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Round
+OWNER 81 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Schedule
+OWNER 29 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Sector.Sector
+OWNER 19 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Shows
+OWNER 51 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Spectral.Spectral
+OWNER 53 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Spin.Marker
+OWNER 32 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Spin.Tape
+OWNER 55 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Stack
+OWNER 16 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Surface
+OWNER 46 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Wave
+OWNER 33 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Width
+OWNER 29 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Wiring.Boutique
+OWNER 29 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Packet.Wiring.Wire
+OWNER 16 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.PacketBase
+OWNER 22 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.PacketListen
+OWNER 32 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Physical
+OWNER 115 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Placement
+OWNER 43 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Plus.CPlusImpl
+OWNER 13 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Pot
+OWNER 20 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Premium
+OWNER 45 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Prism
+OWNER 60 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Prism.Mute
+OWNER 29 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.ProbeImpl
+OWNER 29 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.ProjImpl
+OWNER 48 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Promotion
+OWNER 29 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Proto
+OWNER 37 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Quiet
+OWNER 63 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Quotes
+OWNER 37 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.RecordImpl
+OWNER 55 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Reel
+OWNER 22 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.RowLen
+OWNER 62 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Scales.Correction
+OWNER 69 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Scales.Scales
+OWNER 35 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Settlement
+OWNER 53 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Shell
+OWNER 55 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Solo
+OWNER 28 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Stairs
+OWNER 108 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Stock
+OWNER 2 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Stock.API
+OWNER 18 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Stock.Agree
+OWNER 36 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Stock.Core
+OWNER 39 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Stock.Fork.Motion
+OWNER 33 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Stock.Ops
+OWNER 44 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Stock.Side
+OWNER 27 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Stock.SplitImpl
+OWNER 4 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Stock.Unlock
+OWNER 35 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Stock.Upgrade
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Supply
+OWNER 26 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Table.Table
+OWNER 36 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Tagged
+OWNER 33 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Tariff
+OWNER 29 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Tent
+OWNER 19 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Tests
+OWNER 112 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Tilt
+OWNER 42 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Tone
+OWNER 22 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Transport
+OWNER 12 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Triangle
+OWNER 32 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Tuning
+OWNER 68 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Twist
+OWNER 45 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Twist.Level
+OWNER 38 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Wave
+OWNER 86 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.WittDepth
+OWNER 56 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.WittListen
+OWNER 4 OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Zoom.Zoom
+OWNER 37 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Height
+OWNER 11 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Herbrand
+OWNER 2 OAI.NumberTheory.BirchSwinnertonDyer.BSD.LawAPI
+OWNER 9 OAI.NumberTheory.BirchSwinnertonDyer.BSD.LocalBasic
+OWNER 11 OAI.NumberTheory.BirchSwinnertonDyer.BSD.LocalDegree
+OWNER 4 OAI.NumberTheory.BirchSwinnertonDyer.BSD.LocalDegreeImpl.LocalDegreeImpl
+OWNER 39 OAI.NumberTheory.BirchSwinnertonDyer.BSD.LocalExtension
+OWNER 55 OAI.NumberTheory.BirchSwinnertonDyer.BSD.LocalGalois
+OWNER 16 OAI.NumberTheory.BirchSwinnertonDyer.BSD.LocalGlobal
+OWNER 40 OAI.NumberTheory.BirchSwinnertonDyer.BSD.LocalInt
+OWNER 16 OAI.NumberTheory.BirchSwinnertonDyer.BSD.LocalRam
+OWNER 33 OAI.NumberTheory.BirchSwinnertonDyer.BSD.LocalResidue
+OWNER 40 OAI.NumberTheory.BirchSwinnertonDyer.BSD.LocalValuation
+OWNER 4 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.ArchBounds
+OWNER 24 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.ArtinArch
+OWNER 7 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.ArtinSigned
+OWNER 44 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar
+OWNER 21 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Charge
+OWNER 30 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Collision.Collision
+OWNER 40 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Ledger
+OWNER 31 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Local
+OWNER 35 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Prefix.Prefix
+OWNER 57 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Score
+OWNER 54 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Slot
+OWNER 68 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Stream
+OWNER 71 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Window
+OWNER 5 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.BandsDefs
+OWNER 18 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.BandsTransform
+OWNER 15 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Cheb.Interval
+OWNER 2 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Chebotarev
+OWNER 8 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Continue
+OWNER 16 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Corr
+OWNER 18 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Correlation
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Decay
+OWNER 10 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Dedekind
+OWNER 34 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Digamma
+OWNER 18 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Extension
+OWNER 3 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Formula
+OWNER 4 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.FormulaTerms
+OWNER 10 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.FourierBasic
+OWNER 7 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.FourierDefs
+OWNER 33 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.FourierTransform
+OWNER 10 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.HS
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Hecke
+OWNER 35 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Hecke.HeckeImpl
+OWNER 6 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Impl.Formula
+OWNER 5 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Integral
+OWNER 3 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Inversion
+OWNER 20 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Laplace
+OWNER 48 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Location.Landau
+OWNER 34 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Log
+OWNER 15 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.LogShift.Shift
+OWNER 4 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.Boundary
+OWNER 10 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.Clear
+OWNER 16 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.Contour
+OWNER 6 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.Disk
+OWNER 59 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.Group
+OWNER 37 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.Hadamard
+OWNER 32 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.Heights
+OWNER 6 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.Poisson
+OWNER 24 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MFunc.Reflection
+OWNER 22 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.MeromorphicBasic
+OWNER 27 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Mixed
+OWNER 3 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.P1Arch
+OWNER 10 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.P1Basic
+OWNER 4 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.P1Signed
+OWNER 34 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Places
+OWNER 17 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Precount.Heights
+OWNER 43 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.PrimeCorr
+OWNER 6 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Right
+OWNER 14 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.SignedOrder
+OWNER 16 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Spectral
+OWNER 20 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Vertical
+OWNER 27 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Weil
+OWNER 3 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Xi
+OWNER 17 OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Zeta.Real
+OWNER 11 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Partition
+OWNER 6 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Place.Finsum
+OWNER 15 OAI.NumberTheory.BirchSwinnertonDyer.BSD.PlaceLaws
+OWNER 3 OAI.NumberTheory.BirchSwinnertonDyer.BSD.ProductImpl
+OWNER 15 OAI.NumberTheory.BirchSwinnertonDyer.BSD.RamificationAbsolute
+OWNER 6 OAI.NumberTheory.BirchSwinnertonDyer.BSD.RamificationBasic
+OWNER 5 OAI.NumberTheory.BirchSwinnertonDyer.BSD.RamificationDefs
+OWNER 16 OAI.NumberTheory.BirchSwinnertonDyer.BSD.RamificationDistance
+OWNER 6 OAI.NumberTheory.BirchSwinnertonDyer.BSD.RamificationGlobal
+OWNER 25 OAI.NumberTheory.BirchSwinnertonDyer.BSD.RamificationLocal
+OWNER 9 OAI.NumberTheory.BirchSwinnertonDyer.BSD.RecordPrice
+OWNER 23 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Square
+OWNER 14 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Tensor
+OWNER 14 OAI.NumberTheory.BirchSwinnertonDyer.BSD.TensorInertia
+OWNER 105 OAI.NumberTheory.BirchSwinnertonDyer.BSD.Trop.Proof
+OWNER 70 OAI.NumberTheory.BirchSwinnertonDyer.BSD.ZHat
+OWNER 8 OAI.NumberTheory.BirchSwinnertonDyer.BSD.ZHat.ZHatLift
+OWNER 4 OAI.NumberTheory.BirchSwinnertonDyer.BSD.ZHat.ZHatMore
+OWNER 16 OAI.NumberTheory.BirchSwinnertonDyer.BV
+OWNER 65 OAI.NumberTheory.BirchSwinnertonDyer.Barycenter
+OWNER 4 OAI.NumberTheory.BirchSwinnertonDyer.BaseChange
+OWNER 11 OAI.NumberTheory.BirchSwinnertonDyer.Bounds
+OWNER 2 OAI.NumberTheory.BirchSwinnertonDyer.Bus
+OWNER 61 OAI.NumberTheory.BirchSwinnertonDyer.CATBasic
+OWNER 13 OAI.NumberTheory.BirchSwinnertonDyer.CategoryTheory.ExactPair
+OWNER 34 OAI.NumberTheory.BirchSwinnertonDyer.Classes
+OWNER 19 OAI.NumberTheory.BirchSwinnertonDyer.ComplexesSES
+OWNER 16 OAI.NumberTheory.BirchSwinnertonDyer.Decomposition
+OWNER 3 OAI.NumberTheory.BirchSwinnertonDyer.Frobenius
+OWNER 10 OAI.NumberTheory.BirchSwinnertonDyer.Level
+OWNER 6 OAI.NumberTheory.BirchSwinnertonDyer.Ray
+OWNER 17 OAI.NumberTheory.BirchSwinnertonDyer.RepBasic
+OWNER 1 OAI.NumberTheory.BirchSwinnertonDyer.Representation.Character
+OWNER 56 OAI.NumberTheory.BirchSwinnertonDyer.Representation.Coind
+OWNER 12 OAI.NumberTheory.BirchSwinnertonDyer.Representation.CoindCharacter
+OWNER 13 OAI.NumberTheory.BirchSwinnertonDyer.Representation.Criterion
+OWNER 6 OAI.NumberTheory.BirchSwinnertonDyer.Representation.Equiv
+OWNER 5 OAI.NumberTheory.BirchSwinnertonDyer.Representation.Induction
+OWNER 28 OAI.NumberTheory.BirchSwinnertonDyer.Representation.Perm
+OWNER 25 OAI.NumberTheory.BirchSwinnertonDyer.Test
+OWNER 3 OAI.NumberTheory.BirchSwinnertonDyer.Unitary
+OWNER 50 OAI.NumberTheory.BirchSwinnertonDyer.Variation
+OWNER 28 OAI.NumberTheory.BirchSwinnertonDyer.WeilCoind
+OWNER 20 P.ArtinLFunctions.ArtinHolomorphy.Coeff
+OWNER 5 P.ArtinLFunctions.ArtinHolomorphy.Deduction
+OWNER 2 P.ArtinLFunctions.ArtinHolomorphy.NumberFieldIsGaloisCondition
+OWNER 4 P.ArtinLFunctions.ArtinLSeriesFactorization.AnalyticOrderNatAtIdentity
+OWNER 17 P.ArtinLFunctions.ArtinLSeriesFactorization.ArtinLSeries
+OWNER 2 P.ArtinLFunctions.ArtinLSeriesFactorization.ArtinLSeriesCondition
+OWNER 7 P.ArtinLFunctions.ArtinLSeriesFactorization.ArtinLSeriesEqOne
+OWNER 6 P.ArtinLFunctions.ArtinLSeriesFactorization.CardIdentity
+OWNER 1 P.ArtinLFunctions.ArtinLSeriesFactorization.CardIdentity2
+OWNER 11 P.ArtinLFunctions.ArtinLSeriesFactorization.CardNonneg
+OWNER 1 P.ArtinLFunctions.ArtinLSeriesFactorization.ComplexEmbeddingEqOne
+OWNER 14 P.ArtinLFunctions.ArtinLSeriesFactorization.DedekindZetaEqIdeal
+OWNER 14 P.ArtinLFunctions.ArtinLSeriesFactorization.DifferentiableEqGamma
+OWNER 3 P.ArtinLFunctions.ArtinLSeriesFactorization.DifferentiableEqGamma2
+OWNER 15 P.ArtinLFunctions.ArtinLSeriesFactorization.DualNumber
+OWNER 6 P.ArtinLFunctions.ArtinLSeriesFactorization.ExistsDifferentiableExp
+OWNER 10 P.ArtinLFunctions.ArtinLSeriesFactorization.ExistsGalIsArithFrobAt
+OWNER 2 P.ArtinLFunctions.ArtinLSeriesFactorization.ExpEqDedekindZeta
+OWNER 12 P.ArtinLFunctions.ArtinLSeriesFactorization.ExpEqDedekindZeta2
+OWNER 4 P.ArtinLFunctions.ArtinLSeriesFactorization.ExpEqNrComplexPlaces
+OWNER 2 P.ArtinLFunctions.ArtinLSeriesFactorization.ExpIdentity
+OWNER 1 P.ArtinLFunctions.ArtinLSeriesFactorization.FinrankBoundEqCard
+OWNER 4 P.ArtinLFunctions.ArtinLSeriesFactorization.FinrankBoundEqI
+OWNER 15 P.ArtinLFunctions.ArtinLSeriesFactorization.GalFinitePrimesOver
+OWNER 18 P.ArtinLFunctions.ArtinLSeriesFactorization.GalFinrank
+OWNER 12 P.ArtinLFunctions.ArtinLSeriesFactorization.GalFinrank2
+OWNER 7 P.ArtinLFunctions.ArtinLSeriesFactorization.GalFixedField
+OWNER 6 P.ArtinLFunctions.ArtinLSeriesFactorization.GalIdentity
+OWNER 14 P.ArtinLFunctions.ArtinLSeriesFactorization.HasSumGt
+OWNER 7 P.ArtinLFunctions.ArtinLSeriesFactorization.HeightOneSpectrumAsIdeal
+OWNER 8 P.ArtinLFunctions.ArtinLSeriesFactorization.HeightOneSpectrumEqAsIdeal
+OWNER 5 P.ArtinLFunctions.ArtinLSeriesFactorization.HyNcard
+OWNER 32 P.ArtinLFunctions.ArtinLSeriesFactorization.Ideal
+OWNER 22 P.ArtinLFunctions.ArtinLSeriesFactorization.IdealGal
+OWNER 7 P.ArtinLFunctions.ArtinLSeriesFactorization.IdealGal2
+OWNER 18 P.ArtinLFunctions.ArtinLSeriesFactorization.LinearMapIdentity
+OWNER 2 P.ArtinLFunctions.ArtinLSeriesFactorization.LogAbsNorm
+OWNER 18 P.ArtinLFunctions.ArtinLSeriesFactorization.MulIdentity
+OWNER 5 P.ArtinLFunctions.ArtinLSeriesFactorization.NormBound
+OWNER 17 P.ArtinLFunctions.ArtinLSeriesFactorization.NormLeC
+OWNER 1 P.ArtinLFunctions.ArtinLSeriesFactorization.OrderIdentity
+OWNER 18 P.ArtinLFunctions.ArtinLSeriesFactorization.PolynomialMvPolynomial
+OWNER 1 P.ArtinLFunctions.ArtinLSeriesFactorization.PowIff
+OWNER 2 P.ArtinLFunctions.ArtinLSeriesFactorization.PowIffInertia
+OWNER 39 P.ArtinLFunctions.ArtinLSeriesFactorization.Prime
+OWNER 24 P.ArtinLFunctions.ArtinLSeriesFactorization.PrimeDiscr
+OWNER 5 P.ArtinLFunctions.ArtinLSeriesFactorization.PrimeDiscrIdentity
+OWNER 1 P.ArtinLFunctions.ArtinLSeriesFactorization.ProdIdentity
+OWNER 16 P.ArtinLFunctions.ArtinLSeriesFactorization.SubgroupZpowers
+OWNER 6 P.ArtinLFunctions.ArtinLSeriesFactorization.SummablePrimeDiscr
+OWNER 7 P.ArtinLFunctions.ArtinLSeriesFactorization.ToFunIdentity
+OWNER 6 P.ArtinLFunctions.ArtinLSeriesFactorization.ValueNeZero
+OWNER 2 P.ArtinLFunctions.ArtinLSeriesFactorization.ValueNeZero2
+OWNER 4 P.ArtinLFunctions.ArtinLSeriesFactorization.ValueNeZero3
+OWNER 4 P.ArtinLFunctions.ArtinLSeriesFactorization.ValuePos
+OWNER 14 P.ArtinLFunctions.BrauerInduction.ArtinLSeriesCondition
+OWNER 1 P.ArtinLFunctions.BrauerInduction.CardCardNeZero
+OWNER 2 P.ArtinLFunctions.BrauerInduction.CardCardPos
+OWNER 3 P.ArtinLFunctions.BrauerInduction.CharacterIdentity
+OWNER 1 P.ArtinLFunctions.BrauerInduction.CharacterIdentity2
+OWNER 1 P.ArtinLFunctions.BrauerInduction.EndMapOne
+OWNER 5 P.ArtinLFunctions.BrauerInduction.ExistsSubgroup
+OWNER 3 P.ArtinLFunctions.BrauerInduction.FinBasisMatrix
+OWNER 4 P.ArtinLFunctions.BrauerInduction.FinrankEqCharacter
+OWNER 15 P.ArtinLFunctions.BrauerInduction.HaveISubgroup
+OWNER 1 P.ArtinLFunctions.BrauerInduction.HaveISubgroup2
+OWNER 2 P.ArtinLFunctions.BrauerInduction.IndexSubgroup
+OWNER 46 P.ArtinLFunctions.BrauerInduction.Invariants
+OWNER 1 P.ArtinLFunctions.BrauerInduction.KeyCharacter
+OWNER 1 P.ArtinLFunctions.BrauerInduction.MIdentity
+OWNER 23 P.ArtinLFunctions.BrauerInduction.MulAction
+OWNER 4 P.ArtinLFunctions.BrauerInduction.NontrivialSubmoduleCondition
+OWNER 5 P.ArtinLFunctions.BrauerInduction.NormalLeSubgroup
+OWNER 1 P.ArtinLFunctions.BrauerInduction.OrderOfCard
+OWNER 1 P.ArtinLFunctions.BrauerInduction.PrimeMembership
+OWNER 23 P.ArtinLFunctions.BrauerInduction.Proj
+OWNER 12 P.ArtinLFunctions.BrauerInduction.RangeEqTop
+OWNER 1 P.ArtinLFunctions.BrauerInduction.SNeCharacter
+OWNER 7 P.ArtinLFunctions.BrauerInduction.SubgroupCondition5Add
+OWNER 9 P.ArtinLFunctions.BrauerInduction.SubgroupConditionCharacter
+OWNER 5 P.ArtinLFunctions.BrauerInduction.SubgroupConditionGt
+OWNER 8 P.ArtinLFunctions.BrauerInduction.SubgroupEqSum
+OWNER 9 P.ArtinLFunctions.BrauerInduction.Subtype
+OWNER 1 P.ArtinLFunctions.ExplicitFormula.CardLeSqrt
+OWNER 1 P.ArtinLFunctions.ExplicitFormula.CexpIdentity
+OWNER 4 P.ArtinLFunctions.ExplicitFormula.CexpIdentity2
+OWNER 15 P.ArtinLFunctions.ExplicitFormula.CexpIdentity3
+OWNER 1 P.ArtinLFunctions.ExplicitFormula.CexpLeAdd
+OWNER 3 P.ArtinLFunctions.ExplicitFormula.CexpTopology
+OWNER 2 P.ArtinLFunctions.ExplicitFormula.DifferentiableCexp
+OWNER 1 P.ArtinLFunctions.ExplicitFormula.ExistsExpBoundAnalyticOrderNatAt
+OWNER 5 P.ArtinLFunctions.ExplicitFormula.FinitePlaceLeLog
+OWNER 3 P.ArtinLFunctions.ExplicitFormula.FinsuppIdentity
+OWNER 8 P.ArtinLFunctions.ExplicitFormula.HasSumGtLog
+OWNER 1 P.ArtinLFunctions.ExplicitFormula.HasSumGtLog2
+OWNER 12 P.ArtinLFunctions.ExplicitFormula.IicExpEqExp
+OWNER 7 P.ArtinLFunctions.ExplicitFormula.IntegrableEqCexp
+OWNER 1 P.ArtinLFunctions.ExplicitFormula.IntegrableGtCexp
+OWNER 3 P.ArtinLFunctions.ExplicitFormula.IntegrableGtCexp2
+OWNER 1 P.ArtinLFunctions.ExplicitFormula.IntegralIdentity2
+OWNER 1 P.ArtinLFunctions.ExplicitFormula.IntegralLeEVariationOn
+OWNER 3 P.ArtinLFunctions.ExplicitFormula.LogDerivLeMul
+OWNER 17 P.ArtinLFunctions.ExplicitFormula.Matrix
+OWNER 1 P.ArtinLFunctions.ExplicitFormula.NormBound
+OWNER 8 P.ArtinLFunctions.ExplicitFormula.PolynomialEvalEval
+OWNER 8 P.ArtinLFunctions.ExplicitFormula.Target
+OWNER 10 P.ArtinLFunctions.ExplicitFormula.TermIdx
+OWNER 1 P.ArtinLFunctions.GaloisRepresentations.AlgEquivRestrictNormalHom
+OWNER 6 P.ArtinLFunctions.GaloisRepresentations.ExistsIsEulerFactor
+OWNER 2 P.ArtinLFunctions.GaloisRepresentations.ExtendedRiemannHypothesis
+OWNER 1 P.ArtinLFunctions.GaloisRepresentations.GalRestrictNormalHom
+OWNER 1 P.ArtinLFunctions.GaloisRepresentations.HasProdGtExp
+OWNER 7 P.ArtinLFunctions.GaloisRepresentations.HasProdGtIdeal
+OWNER 3 P.ArtinLFunctions.GaloisRepresentations.HasSumEqLinearMap
+OWNER 1 P.ArtinLFunctions.GaloisRepresentations.IsAlgebraicIdentity
+OWNER 8 P.ArtinLFunctions.GaloisRepresentations.IsFrobeniusAt
+OWNER 23 P.ArtinLFunctions.GaloisRepresentations.KeyHeightOneSpectrum
+OWNER 6 P.ArtinLFunctions.GaloisRepresentations.MulIdentity
+OWNER 3 P.ArtinLFunctions.GaloisRepresentations.RegularizedArtinGRH
+OWNER 3 P.ClassFieldTheory.ArtinReciprocity.AlgEquivMemUnder
+OWNER 1 P.ClassFieldTheory.ArtinReciprocity.AsIdealDvdFractionalIdeal
+OWNER 3 P.ClassFieldTheory.ArtinReciprocity.CardIdentityFiniteOrInfinite
+OWNER 10 P.ClassFieldTheory.ArtinReciprocity.CardLeLog
+OWNER 5 P.ClassFieldTheory.ArtinReciprocity.ComapIdentity
+OWNER 2 P.ClassFieldTheory.ArtinReciprocity.DedekindZetaIdentity
+OWNER 13 P.ClassFieldTheory.ArtinReciprocity.EmbeddingOfIsRealIdentity
+OWNER 1 P.ClassFieldTheory.ArtinReciprocity.EmbeddingOfIsRealPos
+OWNER 1 P.ClassFieldTheory.ArtinReciprocity.EmbeddingOfIsRealPos2
+OWNER 4 P.ClassFieldTheory.ArtinReciprocity.EmbeddingOfIsRealPos3
+OWNER 4 P.ClassFieldTheory.ArtinReciprocity.EmbeddingOfIsRealPos4
+OWNER 27 P.ClassFieldTheory.ArtinReciprocity.ExistsLinearMapExistsExtend
+OWNER 7 P.ClassFieldTheory.ArtinReciprocity.ExistsNhdsWithinIoi
+OWNER 2 P.ClassFieldTheory.ArtinReciprocity.ExistsNumberFieldIsGalois
+OWNER 1 P.ClassFieldTheory.ArtinReciprocity.ExistsNumberFieldIsGalois2
+OWNER 3 P.ClassFieldTheory.ArtinReciprocity.ExistsSubmoduleAlgebraMap
+OWNER 4 P.ClassFieldTheory.ArtinReciprocity.FinrankLocalIndex
+OWNER 3 P.ClassFieldTheory.ArtinReciprocity.FractionalIdealIdentity
+OWNER 8 P.ClassFieldTheory.ArtinReciprocity.GalIntermediateField
+OWNER 6 P.ClassFieldTheory.ArtinReciprocity.GalMapMul
+OWNER 22 P.ClassFieldTheory.ArtinReciprocity.GalMulIdentity
+OWNER 3 P.ClassFieldTheory.ArtinReciprocity.HasSumGtIdeal
+OWNER 1 P.ClassFieldTheory.ArtinReciprocity.HeightOneSpectrumEqFractionalIdeal
+OWNER 1 P.ClassFieldTheory.ArtinReciprocity.HspanIntermediateField
+OWNER 8 P.ClassFieldTheory.ArtinReciprocity.Ideal
+OWNER 5 P.ClassFieldTheory.ArtinReciprocity.IdealEqIntermediateField
+OWNER 6 P.ClassFieldTheory.ArtinReciprocity.IdealEqOne
+OWNER 4 P.ClassFieldTheory.ArtinReciprocity.IdealEqRestrictScalars
+OWNER 6 P.ClassFieldTheory.ArtinReciprocity.IdealIdentity
+OWNER 5 P.ClassFieldTheory.ArtinReciprocity.IdealRelNorm
+OWNER 3 P.ClassFieldTheory.ArtinReciprocity.IffInfinitePlaceComap
+OWNER 1 P.ClassFieldTheory.ArtinReciprocity.InertiaIffRamificationIdx
+OWNER 1 P.ClassFieldTheory.ArtinReciprocity.InertiaIffUnder
+OWNER 1 P.ClassFieldTheory.ArtinReciprocity.InfinitePlace
+OWNER 5 P.ClassFieldTheory.ArtinReciprocity.InfinitePlaceAlgebraMap
+OWNER 8 P.ClassFieldTheory.ArtinReciprocity.InfinitePlaceIsReal
+OWNER 3 P.ClassFieldTheory.ArtinReciprocity.IntNormMemM
+OWNER 1 P.ClassFieldTheory.ArtinReciprocity.IntermediateFieldIff
+OWNER 3 P.ClassFieldTheory.ArtinReciprocity.IsArithFrobAtRestrictNormal
+OWNER 4 P.ClassFieldTheory.ArtinReciprocity.IsArithFrobAtValuationBound
+OWNER 6 P.ClassFieldTheory.ArtinReciprocity.IsComplex
+OWNER 5 P.ClassFieldTheory.ArtinReciprocity.IsCoprimeIffTop
+OWNER 9 P.ClassFieldTheory.ArtinReciprocity.IsCoprimeIffTop2
+OWNER 4 P.ClassFieldTheory.ArtinReciprocity.IsCoprimeIffTop3
+OWNER 3 P.ClassFieldTheory.ArtinReciprocity.IsDedekindDomainHeightOneSpectrum
+OWNER 7 P.ClassFieldTheory.ArtinReciprocity.IsDedekindDomainStrictBound
+OWNER 7 P.ClassFieldTheory.ArtinReciprocity.IsDedekindDomainStrictBound2
+OWNER 7 P.ClassFieldTheory.ArtinReciprocity.IsMaximalEqIdeal
+OWNER 8 P.ClassFieldTheory.ArtinReciprocity.IsMaximalEqPow
+OWNER 1 P.ClassFieldTheory.ArtinReciprocity.IsMaximalEqQ
+OWNER 1 P.ClassFieldTheory.ArtinReciprocity.LocalIndexLeSubgroup
+OWNER 2 P.ClassFieldTheory.ArtinReciprocity.ModulusEqIdeal
+OWNER 5 P.ClassFieldTheory.ArtinReciprocity.MulNeZeroIdeal
+OWNER 4 P.ClassFieldTheory.ArtinReciprocity.NormEqOne
+OWNER 3 P.ClassFieldTheory.ArtinReciprocity.NormLeB
+OWNER 6 P.ClassFieldTheory.ArtinReciprocity.NormLeDedekindZeta
+OWNER 16 P.ClassFieldTheory.ArtinReciprocity.NumberFieldIsGaloisCondition
+OWNER 4 P.ClassFieldTheory.ArtinReciprocity.OneLeCardIdeal
+OWNER 22 P.ClassFieldTheory.ArtinReciprocity.OrderReductionHypotheses
+OWNER 24 P.ClassFieldTheory.ArtinReciprocity.PrimeDvdPolynomial
+OWNER 7 P.ClassFieldTheory.ArtinReciprocity.PrimeEqMul
+OWNER 2 P.ClassFieldTheory.ArtinReciprocity.PrimeIdealZetaSumBound
+OWNER 14 P.ClassFieldTheory.ArtinReciprocity.QuotientCarrier
+OWNER 25 P.ClassFieldTheory.ArtinReciprocity.QuotientCarrierDistinct
+OWNER 4 P.ClassFieldTheory.ArtinReciprocity.QuotientCarrierEqIsCoprime
+OWNER 3 P.ClassFieldTheory.ArtinReciprocity.QuotientCarrierEqIsDedekindDomain
+OWNER 10 P.ClassFieldTheory.ArtinReciprocity.RelNormSpanSingletonMulSpanSingleton
+OWNER 6 P.ClassFieldTheory.ArtinReciprocity.RestrictNormalEqPow
+OWNER 2 P.ClassFieldTheory.ArtinReciprocity.RestrictNormalGal
+OWNER 9 P.ClassFieldTheory.ArtinReciprocity.SubgroupBound
+OWNER 5 P.ClassFieldTheory.ArtinReciprocity.SubgroupEqTop
+OWNER 12 P.ClassFieldTheory.ArtinReciprocity.SubgroupIffAsIdeal
+OWNER 12 P.ClassFieldTheory.ArtinReciprocity.SumEqCard
+OWNER 1 P.ClassFieldTheory.ArtinReciprocity.TendstoInvNhdsGTZeroTendstoNhdsWithinOfTendstoNhdsOfEventuallyWithin
+OWNER 1 P.ClassFieldTheory.ArtinReciprocity.ToFunArithmeticFunction
+OWNER 1 P.ClassFieldTheory.ArtinReciprocity.TopNeBotIdealSubset
+OWNER 3 P.ClassFieldTheory.ArtinReciprocity.UnitsValPowEqPowValEq
+OWNER 12 P.ClassFieldTheory.ArtinReciprocity.UnivStrictBound
+OWNER 2 P.ClassFieldTheory.ArtinReciprocity.ValuationBoundIdentity
+OWNER 2 P.ClassFieldTheory.ArtinReciprocity.ValuationBoundIffIdeal
+OWNER 5 P.ClassFieldTheory.ArtinReciprocity.ValuePos
+OWNER 20 P.ClassFieldTheory.HerbrandQuotients.AddMonoidEnd
+OWNER 6 P.ClassFieldTheory.HerbrandQuotients.AddMonoidEqN
+OWNER 8 P.ClassFieldTheory.HerbrandQuotients.AddMonoidHomMemKerMem
+OWNER 16 P.ClassFieldTheory.HerbrandQuotients.AdicCompletionEqOrderOf
+OWNER 13 P.ClassFieldTheory.HerbrandQuotients.CardEqOne
+OWNER 6 P.ClassFieldTheory.HerbrandQuotients.CardIdentity
+OWNER 2 P.ClassFieldTheory.HerbrandQuotients.ComapEqIdeal
+OWNER 1 P.ClassFieldTheory.HerbrandQuotients.ExistsInfinitePlaceLog
+OWNER 57 P.ClassFieldTheory.HerbrandQuotients.ExistsSubmoduleFieldExact
+OWNER 27 P.ClassFieldTheory.HerbrandQuotients.FEqZero
+OWNER 1 P.ClassFieldTheory.HerbrandQuotients.FinrankBound
+OWNER 3 P.ClassFieldTheory.HerbrandQuotients.FinrankEqCard
+OWNER 28 P.ClassFieldTheory.HerbrandQuotients.FinrankIdentity
+OWNER 1 P.ClassFieldTheory.HerbrandQuotients.FinrankIdentity2
+OWNER 3 P.ClassFieldTheory.HerbrandQuotients.IffComapAddMonoid
+OWNER 7 P.ClassFieldTheory.HerbrandQuotients.InfinitePlaceEqCard
+OWNER 2 P.ClassFieldTheory.HerbrandQuotients.MulIdentity
+OWNER 6 P.ClassFieldTheory.HerbrandQuotients.OneIdentity
+OWNER 56 P.ClassFieldTheory.HerbrandQuotients.PowEqSubmoduleField
+OWNER 2 P.ClassFieldTheory.HerbrandQuotients.ProdIdentity
+OWNER 2 P.ClassFieldTheory.HerbrandQuotients.QuotientGroupEqOrderOf
+OWNER 4 P.ClassFieldTheory.HerbrandQuotients.RangeLeKer
+OWNER 4 P.ClassFieldTheory.HerbrandQuotients.RangeOfSurjective
+OWNER 10 P.ClassFieldTheory.HerbrandQuotients.RangeTorsion
+OWNER 11 P.ClassFieldTheory.HerbrandQuotients.SubgroupLeCard
+OWNER 45 P.ClassFieldTheory.HerbrandQuotients.SubmoduleFieldCondition
+OWNER 9 P.ClassFieldTheory.HerbrandQuotients.SubmoduleFieldEquiv
+OWNER 17 P.ClassFieldTheory.HerbrandQuotients.UnitsMemSubgroup
+OWNER 3 P.ClassFieldTheory.HerbrandQuotients.XEqZero
+OWNER 15 P.ClassFieldTheory.IdealLSeries.AckMembershipIdentity
+OWNER 8 P.ClassFieldTheory.IdealLSeries.CoeffEqOne
+OWNER 16 P.ClassFieldTheory.IdealLSeries.DedekindZetaEqLog
+OWNER 20 P.ClassFieldTheory.IdealLSeries.DivisorsEqCoeff
+OWNER 2 P.ClassFieldTheory.IdealLSeries.HeightOneSpectrumIdeal
+OWNER 3 P.ClassFieldTheory.IdealLSeries.LSeriesEqExp
+OWNER 9 P.ClassFieldTheory.IdealLSeries.LSeriesLeFinrank
+OWNER 5 P.ClassFieldTheory.IdealLSeries.LSeriesLeOne
+OWNER 3 P.ClassFieldTheory.IdealLSeries.LogBound
+OWNER 9 P.ClassFieldTheory.IdealLSeries.LogEqHeightOneSpectrum
+OWNER 12 P.ClassFieldTheory.IdealLSeries.MvPolynomial
+OWNER 1 P.ClassFieldTheory.IdealLSeries.NormLeC
+OWNER 1 P.ClassFieldTheory.IdealLSeries.NotMemEmptyIffFalse
+OWNER 2 P.ClassFieldTheory.KummerIndexBounds.EmbeddingOfIsRealIff
+OWNER 21 P.ClassFieldTheory.KummerIndexBounds.IdealEqSubgroupOf
+OWNER 6 P.ClassFieldTheory.KummerIndexBounds.IndexIdentity
+OWNER 13 P.ClassFieldTheory.KummerIndexBounds.LocalIndex
+OWNER 2 P.ClassFieldTheory.KummerIndexBounds.LocalIndexLeIndex
+OWNER 9 P.ClassFieldTheory.KummerIndexBounds.SubgroupEqCard
+OWNER 9 P.ClassFieldTheory.KummerIndexBounds.SubgroupIffFractionalIdeal
+OWNER 15 P.ClassFieldTheory.KummerIndexBounds.SurjectiveEqMultiplicative
+OWNER 8 P.ClassFieldTheory.KummerIndexBounds.TendstoIdentity
+OWNER 8 P.ClassFieldTheory.LSeriesContinuation.AevalIdentity
+OWNER 5 P.ClassFieldTheory.LSeriesContinuation.AevalIdentityEqCard
+OWNER 2 P.ClassFieldTheory.LSeriesContinuation.BasisOfFractionalIdealIdentity
+OWNER 11 P.ClassFieldTheory.LSeriesContinuation.CardIdentity
+OWNER 9 P.ClassFieldTheory.LSeriesContinuation.CardModulus
+OWNER 1 P.ClassFieldTheory.LSeriesContinuation.CardModulusEqZero
+OWNER 1 P.ClassFieldTheory.LSeriesContinuation.ClassGroupEqIsCoprime
+OWNER 5 P.ClassFieldTheory.LSeriesContinuation.ContinuousConjIdentity
+OWNER 3 P.ClassFieldTheory.LSeriesContinuation.DifferentiableEqExp
+OWNER 8 P.ClassFieldTheory.LSeriesContinuation.DifferentiableEqExp2
+OWNER 2 P.ClassFieldTheory.LSeriesContinuation.DifferentiableEqMul
+OWNER 1 P.ClassFieldTheory.LSeriesContinuation.DiscrIdentity
+OWNER 5 P.ClassFieldTheory.LSeriesContinuation.DiscrIdentity2
+OWNER 12 P.ClassFieldTheory.LSeriesContinuation.EmbeddingOfIsRealExp
+OWNER 1 P.ClassFieldTheory.LSeriesContinuation.ExistsFractionalIdeal
+OWNER 3 P.ClassFieldTheory.LSeriesContinuation.ExpBound
+OWNER 4 P.ClassFieldTheory.LSeriesContinuation.ExpConjIdentity
+OWNER 2 P.ClassFieldTheory.LSeriesContinuation.ExpEqVolume
+OWNER 9 P.ClassFieldTheory.LSeriesContinuation.ExpIdentity
+OWNER 3 P.ClassFieldTheory.LSeriesContinuation.ExpIdentity2
+OWNER 4 P.ClassFieldTheory.LSeriesContinuation.ExpPos
+OWNER 16 P.ClassFieldTheory.LSeriesContinuation.ExpPos2
+OWNER 1 P.ClassFieldTheory.LSeriesContinuation.FractionalIdealDistinct
+OWNER 3 P.ClassFieldTheory.LSeriesContinuation.FractionalIdealEqNorm
+OWNER 2 P.ClassFieldTheory.LSeriesContinuation.FractionalIdealIdentity
+OWNER 4 P.ClassFieldTheory.LSeriesContinuation.FractionalIdealIdentity2
+OWNER 11 P.ClassFieldTheory.LSeriesContinuation.GammaLeExp
+OWNER 2 P.ClassFieldTheory.LSeriesContinuation.IdealEqNorm
+OWNER 1 P.ClassFieldTheory.LSeriesContinuation.IdealEqToFun
+OWNER 11 P.ClassFieldTheory.LSeriesContinuation.IdealEqUnits
+OWNER 16 P.ClassFieldTheory.LSeriesContinuation.IdealIdentity
+OWNER 1 P.ClassFieldTheory.LSeriesContinuation.IdealIdentity2
+OWNER 7 P.ClassFieldTheory.LSeriesContinuation.InfinitePlaceEqOne
+OWNER 1 P.ClassFieldTheory.LSeriesContinuation.InfinitePlaceNormBound
+OWNER 11 P.ClassFieldTheory.LSeriesContinuation.IntegrableEqFinrank
+OWNER 1 P.ClassFieldTheory.LSeriesContinuation.IntegrableEqGamma
+OWNER 19 P.ClassFieldTheory.LSeriesContinuation.IntegrableEqNrComplexPlaces
+OWNER 4 P.ClassFieldTheory.LSeriesContinuation.IsRealInfinitePlace
+OWNER 34 P.ClassFieldTheory.LSeriesContinuation.LogSpaceEqENNReal
+OWNER 7 P.ClassFieldTheory.LSeriesContinuation.LogSpaceLeR
+OWNER 13 P.ClassFieldTheory.LSeriesContinuation.MellinConvergentEqFinrank
+OWNER 5 P.ClassFieldTheory.LSeriesContinuation.ModulusOneIdentityEq
+OWNER 1 P.ClassFieldTheory.LSeriesContinuation.MulEqFinrank
+OWNER 8 P.ClassFieldTheory.LSeriesContinuation.NormBound
+OWNER 9 P.ClassFieldTheory.LSeriesContinuation.NormBound2
+OWNER 1 P.ClassFieldTheory.LSeriesContinuation.NormBound3
+OWNER 5 P.ClassFieldTheory.LSeriesContinuation.NormLeExp
+OWNER 7 P.ClassFieldTheory.LSeriesContinuation.NormLeFinrank
+OWNER 10 P.ClassFieldTheory.LSeriesContinuation.NrComplexPlacesIdentity
+OWNER 12 P.ClassFieldTheory.LSeriesContinuation.OneLeCexp
+OWNER 3 P.ClassFieldTheory.LSeriesContinuation.PolyIdentity
+OWNER 7 P.ClassFieldTheory.LSeriesContinuation.SubEqLogSpace
+OWNER 7 P.ClassFieldTheory.LSeriesContinuation.SubmoduleEqCard
+OWNER 1 P.ClassFieldTheory.LSeriesContinuation.SubmoduleIdentity
+OWNER 24 P.ClassFieldTheory.LSeriesContinuation.SubmoduleIdentity2
+OWNER 9 P.ClassFieldTheory.LSeriesContinuation.SumEqAddSubgroupOf
+OWNER 1 P.ClassFieldTheory.LSeriesContinuation.SumEqClassGroup
+OWNER 7 P.ClassFieldTheory.LSeriesContinuation.Summable
+OWNER 9 P.ClassFieldTheory.LSeriesContinuation.SummableEqMixedEmbedding
+OWNER 18 P.ClassFieldTheory.LSeriesContinuation.SummableEqZLattice
+OWNER 3 P.ClassFieldTheory.LSeriesContinuation.SummableMemMixedEmbedding
+OWNER 7 P.ClassFieldTheory.LSeriesContinuation.SummableUnitAddTorus
+OWNER 5 P.ClassFieldTheory.LSeriesContinuation.ToFun
+OWNER 1 P.ClassFieldTheory.LSeriesContinuation.ToFunEqZero
+OWNER 1 P.ClassFieldTheory.LSeriesContinuation.ToFunIdentity
+OWNER 27 P.ClassFieldTheory.LSeriesContinuation.TorsionOrderEqMixedEmbedding
+OWNER 8 P.ClassFieldTheory.LSeriesContinuation.UnitAddTorusEqExp
+OWNER 1 P.ClassFieldTheory.LSeriesContinuation.UnitAddTorusMFourierCoeff
+OWNER 1 P.ClassFieldTheory.LSeriesContinuation.UnitsIdentity
+OWNER 3 P.ClassFieldTheory.LSeriesContinuation.UnivEqTorsionOrder
+OWNER 6 P.ClassFieldTheory.LocalNormIndex.AdicCompletionIdentity
+OWNER 8 P.ClassFieldTheory.LocalNormIndex.AdicCompletionIdentity2
+OWNER 5 P.ClassFieldTheory.LocalNormIndex.AdicCompletionMemAdd
+OWNER 1 P.ClassFieldTheory.LocalNormIndex.AlgebraMapIdentity
+OWNER 1 P.ClassFieldTheory.LocalNormIndex.AlgebraMapIdentity2
+OWNER 2 P.ClassFieldTheory.LocalNormIndex.AlgebraMapIdentity3
+OWNER 5 P.ClassFieldTheory.LocalNormIndex.ArithmeticAction
+OWNER 2 P.ClassFieldTheory.LocalNormIndex.ArithmeticActionEqT
+OWNER 6 P.ClassFieldTheory.LocalNormIndex.ArithmeticActionIdentity
+OWNER 3 P.ClassFieldTheory.LocalNormIndex.ArithmeticActionMemAdd
+OWNER 4 P.ClassFieldTheory.LocalNormIndex.ExistsIsAlgebraicExistsIntegral
+OWNER 10 P.ClassFieldTheory.LocalNormIndex.FinrankLeLocalIndex
+OWNER 1 P.ClassFieldTheory.LocalNormIndex.FinrankLeLocalIndex2
+OWNER 1 P.ClassFieldTheory.LocalNormIndex.GalMemAdd
+OWNER 6 P.ClassFieldTheory.LocalNormIndex.IdealLeSub
+OWNER 9 P.ClassFieldTheory.LocalNormIndex.IndexEqFinrank
+OWNER 14 P.ClassFieldTheory.LocalNormIndex.IndexNeZero
+OWNER 8 P.ClassFieldTheory.LocalNormIndex.IsUnit
+OWNER 1 P.ClassFieldTheory.LocalNormIndex.RangeIdentity
+OWNER 3 P.ClassFieldTheory.LocalNormIndex.SubMemAdd
+OWNER 3 P.ClassFieldTheory.LocalNormIndex.Subgroup
+OWNER 1 P.ClassFieldTheory.LocalNormIndex.SubgroupAdicCompletion
+OWNER 5 P.ClassFieldTheory.LocalNormIndex.SubgroupAdicCompletion2
+OWNER 10 P.ClassFieldTheory.LocalNormIndex.ValuedLeMultiplicative
+OWNER 2 P.ClassFieldTheory.LocalNormIndex.WMemIdeal
+OWNER 10 P.ClassFieldTheory.LocalNormIndex.XEqZero
+OWNER 6 P.ClassFieldTheory.LocalNormIndex.YMemAdd
+OWNER 3 P.ClassFieldTheory.RiemannHypothesisReductions.HasZeroFreeRegularizedZetaContinuation
+OWNER 21 P.GaloisPrimeEstimates.ChebyshevLaplaceTransforms.MellinIciIndicator
+OWNER 10 P.GaloisPrimeEstimates.FrobeniusPrimeSums.CardEqUniv
+OWNER 3 P.GaloisPrimeEstimates.FrobeniusPrimeSums.CardIdealEqFinrank
+OWNER 3 P.GaloisPrimeEstimates.FrobeniusPrimeSums.FrobeniusWeight
+CENSUS calendar OAI 27973 constants from 810 modules, P 159 constants from 19 modules
+CENSUS core OAI 28364 constants from 815 modules, P 287 constants from 44 modules
+CENSUS adapter OAI 16896 constants from 450 modules, P 2464 constants from 331 modules
+CENSUS application OAI 28364 constants from 815 modules, P 2577 constants from 353 modules
+Cross-project name comparison on the same import set
+OAI 835 modules 56799 names, ALP14 365 modules 3530 names, cross-project collisions 2
+NumberField.dedekindZeta.congr_simp in OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Dedekind theorem=true typeAndLevelsEqual=true proofEqual=true
+NumberField.dedekindZeta.congr_simp in P.ArtinLFunctions.ArtinLSeriesFactorization.PolynomialMvPolynomial theorem=true typeAndLevelsEqual=true proofEqual=true
+NumberField.dedekindZeta.congr_simp in P.ArtinLFunctions.ArtinLSeriesFactorization.ValueNeZero theorem=true typeAndLevelsEqual=true proofEqual=true
+NumberField.dedekindZeta.congr_simp in P.ArtinLFunctions.GaloisRepresentations.ExtendedRiemannHypothesis2 theorem=true typeAndLevelsEqual=true proofEqual=true
+NumberField.dedekindZeta.congr_simp in P.ClassFieldTheory.LSeriesContinuation.DiscrIdentity2 theorem=true typeAndLevelsEqual=true proofEqual=true
+NumberField.dedekindZeta.congr_simp in P.ClassFieldTheory.ArtinReciprocity.DedekindZetaIdentity theorem=true typeAndLevelsEqual=true proofEqual=true
+NumberField.dedekindZeta.congr_simp in P.ClassFieldTheory.IdealLSeries.LSeriesLeFinrank theorem=true typeAndLevelsEqual=true proofEqual=true
+Module.Basis.traceDual.congr_simp in OAI.NumberTheory.BirchSwinnertonDyer.BSD.CFT.Block theorem=true typeAndLevelsEqual=true proofEqual=true
+Module.Basis.traceDual.congr_simp in OAI.NumberTheory.BirchSwinnertonDyer.BSD.H.Twist theorem=true typeAndLevelsEqual=true proofEqual=true
+Module.Basis.traceDual.congr_simp in P.ClassFieldTheory.LSeriesContinuation.BasisOfFractionalIdealIdentity theorem=true typeAndLevelsEqual=true proofEqual=true
+Complete post-replay Lean query follows. The project owner census above binds its output to the pinned sources.
+BEGIN Audit.lean
+import Proof
+import Lean
+
+open Lean
+
+namespace JointAudit
+
+theorem applied : Frozen.Consumer := Frozen.adapter frozenCore
+
+example : ZeroFreeHalfPlane.AllRegularizedZetaZeroFreeRightOfHalf ∧
+    ArtinLSeries.RegularizedArtinGRH ∧ ArtinLSeries.ArtinConjectureImpl :=
+  Frozen.adapter frozenCore
+
+open NumberField in
+theorem atOne (M : Type) [Field M] [NumberField M] [IsGalois ℚ M]
+    (H : Subgroup Gal(M/ℚ)) (F : ℂ → ℂ) (h : Frozen.Match H F) : F 1 ≠ 0 := by
+  have joint := frozenCore
+  exact joint.1 joint.2.2.2.2.1 M H F h.1 h.2 1 (by norm_num)
+
+#check JointAudit.atOne
+
+private def infoOf (env : Environment) (n : Name) : CoreM ConstantInfo := do
+  let some c := env.checked.get.find? n | throwError "unresolved kernel name {n}"
+  return c
+
+private def bodyOf (env : Environment) (n : Name) : CoreM Expr := do
+  let some v := (← infoOf env n).value? true | throwError "no body {n}"
+  return v
+
+private def helper (env : Environment) (user : Name) : CoreM Name := do
+  let some i := env.getModuleIdx? `Proof | throwError "missing Proof"
+  let hits := env.header.moduleData[i.toNat]!.constNames.filter fun n =>
+    privateToUserName n == user && isPrivateName n
+  unless hits.size == 1 do throwError "expected unique {user}, found {hits}"
+  return hits[0]!
+
+private def owner (env : Environment) (n : Name) : Name :=
+  match env.getModuleIdxFor? n with
+  | some i => env.header.moduleNames[i.toNat]!
+  | none => `LocalAudit
+
+private def clean (e : Expr) : CoreM Expr :=
+  Core.transform e (post := fun t => return .done t.consumeMData)
+
+private def normalBody (b : Expr) : MetaM Expr := do
+  let e ← Core.betaReduce (← clean b)
+  let e ← Meta.zetaReduce e (zetaDelta := false) (zetaHave := true) (beta := true)
+  Core.betaReduce (← clean e)
+
+private def checkHeads (env : Environment) : CoreM Unit := do
+  let pair := fun (a b : Expr) => mkApp2 (mkConst `And) a b
+  let target := pair (mkConst `CalendarEndpoint.CalendarStep) (mkConst `Frozen.Primary)
+  let consumer := pair (mkConst `ZeroFreeHalfPlane.AllRegularizedZetaZeroFreeRightOfHalf)
+    (pair (mkConst `ArtinLSeries.RegularizedArtinGRH) (mkConst `ArtinLSeries.ArtinConjectureImpl))
+  unless (← clean (← bodyOf env `Frozen.Statement)) == target do throwError "joint target"
+  unless (← clean (← bodyOf env `Frozen.Consumer)) == consumer do throwError "consumer drift"
+  let some (.thmInfo used) := env.checked.get.find? `JointAudit.applied | throwError "application"
+  unless used.type == mkConst `Frozen.Consumer && used.levelParams.isEmpty &&
+      (← clean used.value) == mkApp (mkConst `Frozen.adapter) (mkConst `frozenCore) do
+    throwError "wrong applied term"
+  let core ← infoOf env `frozenCore
+  unless core.isTheorem && core.type == mkConst `Frozen.Statement && core.levelParams.isEmpty do
+    throwError "core type"
+  let term ← clean (← bodyOf env `frozenCore)
+  let primary := mkApp2 (mkConst (← helper env `assemble)) (mkConst (← helper env `expansion))
+    (mkConst (← helper env `selection))
+  unless term.isAppOfArity `And.intro 4 &&
+      term.getAppArgs[2]! == mkConst (← helper env `endpointCalendar) &&
+      term.getAppArgs[3]! == primary do throwError "unexpected joint proof {term}"
+  IO.println "HEADS OK    frozenCore = And.intro endpointCalendar (assemble expansion selection)"
+  IO.println "APPLIED OK  Frozen.adapter frozenCore : Frozen.Consumer"
+  IO.println "TARGET OK   ZeroFreeHalfPlane.AllRegularizedZetaZeroFreeRightOfHalf AND ArtinLSeries.RegularizedArtinGRH AND ArtinLSeries.ArtinConjectureImpl; no binder"
+
+private def projUse (base : Expr) (idx : Nat) (e : Expr) : Bool :=
+  let f := e.getAppFn
+  let args := e.getAppArgs
+  match f with
+  | .proj `And j x => j == idx && x == base && args.size == 5
+  | .const n _ => n == (if idx == 0 then `And.left else `And.right) &&
+      args.size == 8 && args[2]! == base
+  | _ => false
+
+private def checkPath (env : Environment) : MetaM Unit := do
+  let step ← helper env `endpointCalendar
+  let one ← helper env `endpointOne
+  let single ← helper env `endpointSingle
+  let transport ← helper env `endpointTransport
+  let signed ← helper env `endpointSigned
+  unless (← infoOf env step).type == mkConst `CalendarEndpoint.CalendarStep do
+    throwError "unexpected step type"
+  Meta.lambdaTelescope (← bodyOf env step) fun xs b => do
+    unless xs.size == 1 && (← Meta.inferType xs[0]!) == mkConst `Frozen.Accounting do
+      throwError "missing free accounting argument"
+    let target := mkApp (mkConst transport) (mkApp (mkConst signed) (mkApp (mkConst one) xs[0]!))
+    let actual ← normalBody b
+    unless actual == target do throwError "unexpected step body {actual}"
+    IO.println "OPEN STEP   a : Frozen.Accounting |- endpointTransport (endpointSigned (endpointOne a))"
+  Meta.lambdaTelescope (← bodyOf env transport) fun xs b => do
+    let e ← normalBody b
+    let hit := e.find? fun a => a.getAppFn == xs[0]! && a.getAppNumArgs == 7
+    unless hit.isSome do throwError "transport failed to apply its signed-order input"
+    IO.println "TRANSPORT   free signed-order input applied to K, instances, irreducible, s and strict inequality"
+  for (fromN, toN) in [(`endpointSigned, `epResidue), (`epResidue, `epLower),
+                        (`epLower, `endpointBands), (`endpointBands, `endpointNarrow),
+                        (`endpointNarrow, `endpointSingle)] do
+    let fromId ← helper env fromN
+    let toId ← helper env toN
+    Meta.lambdaTelescope (← bodyOf env fromId) fun xs b => do
+      unless !xs.isEmpty && (← Meta.inferType xs[0]!) == mkConst single do
+        throwError "first argument of {fromN}"
+      let e ← normalBody b
+      let hit := e.find? fun a =>
+        if toId == single then a.getAppFn == xs[0]! && a.getAppNumArgs == 10
+        else a.isAppOf toId && a.getAppArgs[0]? == some xs[0]!
+      unless hit.isSome do throwError "no live argument from {fromN} to {toN}"
+      IO.println s!"OPEN EDGE   {fromN} uses free singleton proof at {toN}"
+  Meta.lambdaTelescope (← bodyOf env one) fun xs b => do
+    unless xs.size == 11 && (← Meta.inferType xs[0]!) == mkConst `Frozen.Accounting do
+      throwError "unexpected singleton binders {xs.size}"
+    let base := mkAppN xs[0]! (xs.extract 1 7)
+    let e ← normalBody b
+    let some leftUse := e.find? (projUse base 0) | throwError "no live budget in {e}"
+    let some rightUse := e.find? (projUse base 1) | throwError "no live identity in {e}"
+    let tail5 := fun (t : Expr) => t.getAppArgs.extract (t.getAppNumArgs - 5) t.getAppNumArgs
+    unless tail5 leftUse == tail5 rightUse && !leftUse.hasLooseBVars && !rightUse.hasLooseBVars do
+      throwError "different instantiations of the two accounting projections"
+    IO.println "OPEN USE    (a K c).1 and (a K c).2 both occur after beta and zeta reduction"
+    IO.println "SAME INPUT  all five arguments match, including admissibility and separation"
+    logInfo m!"Singleton term with a free:{indentExpr e}"
+
+private partial def visit (env : Environment) (n : Name) : StateT NameSet CoreM Unit := do
+  if (← get).contains n then return
+  modify fun s => s.insert n
+  let c ← infoOf env n
+  for d in c.getUsedConstantsAsSet do
+    visit env d
+
+private def traceRoot (h : IO.FS.Handle) (env : Environment) (k : String) (root : Name) : CoreM Unit := do
+  let (_, reached) ← (visit env root).run {}
+  let axs ← collectAxioms root
+  unless !reached.contains `sorryAx && axs.size == 3 &&
+      axs.all (fun a => #[`propext, `Classical.choice, `Quot.sound].contains a) do
+    throwError "invalid axiom set at {root}: {axs}"
+  let names := reached.toArray.qsort Name.lt
+  let mut chunk := ""
+  for n in names do
+    let m := owner env n
+    chunk := chunk ++ s!"DEP\t{k}\t{m}\t{n}\n"
+    if k == "application" && (m == `Proof || m == `Frozen || m == `LocalAudit) then
+      let c ← infoOf env n
+      for d in c.getUsedConstantsAsSet.toArray.qsort Name.lt do
+        chunk := chunk ++ s!"EDGE\t{m}\t{n}\t{owner env d}\t{d}\n"
+    if chunk.utf8ByteSize ≥ 65536 then
+      h.putStr chunk
+      chunk := ""
+  h.putStr chunk
+  h.putStrLn s!"ROOT\t{k}\t{root}\t{names.size}\t{axs}"
+  h.flush
+  IO.println s!"CLOSURE     {k} {root} {names.size} constants {axs}"
+
+set_option maxHeartbeats 200000000 in
+set_option maxRecDepth 8192 in
+run_cmd do
+  let env := (← getEnv).setExporting false
+  let some file ← IO.getEnv "CLOSURE_ROWS" | throwError "missing trace destination"
+  let h ← IO.FS.Handle.mk file .write
+  for m in env.header.moduleNames do
+    if (`OAI).isPrefixOf m || (`P).isPrefixOf m then h.putStrLn s!"MODULE\t{m}"
+  for n in [`OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Location.locate,
+            `OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Location.nonneg,
+            `OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.weil_two_band,
+            `OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.weil_two_band,
+            `OAI.NumberTheory.BirchSwinnertonDyer.BSD.P1.Bands.Calendar.weil_two,
+            `ArtinLSeries.MatrixInProof_3.aevalIdentity_278, `ArtinLSeries.torsionPointsGal,
+            `ArtinLSeries.artinConjecture_2] do
+    if (env.checked.get.find? n).isSome then throwError "forbidden import {n}"
+    h.putStrLn s!"ABSENT\t{n}"
+  h.flush
+  Elab.Command.liftCoreM <| checkHeads env
+  Elab.Command.liftTermElabM <| checkPath env
+  let step ← Elab.Command.liftCoreM <| helper env `endpointCalendar
+  for (k, root) in [("calendar", step), ("adapter", `Frozen.adapter),
+                    ("core", `frozenCore), ("application", `JointAudit.applied)] do
+    Elab.Command.liftCoreM <| traceRoot h env k root
+  h.flush
+
+end JointAudit
+END Audit.lean
+FINAL CLOSURE OK

@@ -256,6 +256,8 @@ The packaged driver awaits its first independent end-to-end kernel run. Rows 27 
 - **Check something.** [Verification requests](VERIFY.md) · [Lean replay guide](LEAN.md) · [Reproduction bundle](attacks/wave-24/repro/)
 - **Cross-library Lean 4.34.1 bridges.** [Four Lean 4.34.1 bridges (31 Dec 2026)](bridges/2026-12-31-four-lean-bridges/README.md) (`constantterm/gln`, `alpoge-anon-claude`, `openai/math`)
 - **Crossing to characteristic-zero grid bounds.** [Two Lean 4.34.1 bridges (1 Jan 2027)](bridges/2027-01-01-gln-crossing-to-char0-grid-bounds/README.md) (`constantterm/gln` planar crossing to `openai/math` rational modular flats and characteristic-zero fixed-cut and grid circuit bounds)
+- **Seven additional cross-library Lean 4.34.1 bridges.** [Seven Lean 4.34.1 bridges (2 Jan 2027)](bridges/2027-01-02-seven-lean-bridges/README.md) (`constantterm/gln`, `alpoge-anon-claude`, `openai/math`, including the 387/389 flat-roots equivalence and proved every-field core)
+- **Standalone cleanroom Lean 4.34.1 cores.** [Nine cleanroom Lean 4.34.1 cores (2 Jan 2027)](lean-cores/2027-01-02-nine-cleanroom-cores/README.md) (zero external upstream imports; completes 22/22 owned kernel-checked declarations)
 - **Try something new.** [Open questions](QUESTIONS.md) · [Research index](wiki/INDEX.md), which includes earlier attempts
 - **How we work.** [Methods](METHODS.md) · [Contributing](CONTRIBUTING.md)
 - **Reuse.** [`llms.txt`](llms.txt) for machine readers · [License](LICENSE)

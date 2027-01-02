@@ -1,0 +1,38 @@
+=== C1 Specification & Instance Verification ===
+
+[1] Given satisfier (Frozen.good):
+    q = 2, y = [0, 2], NontrivialCase = True, Hyp = True
+    V(0) = 0.0000000000, V(2) = 0.6931471806, I = 0.0, D_mu = 0.0
+    LHS (offDiag) = 1.3862943611 (= 2*log(2))
+    RHS           = 60.0436533891 (= 24 + 52*log(2))
+    Slack         = 58.6573590280 >= 0  [PASS]
+
+[2] Given excluded case (Frozen.bad):
+    q = 2, y = [0, 0], injective = False -> Hyp = False
+    Lean junk offDiag (via Real.log 0 = 0) = 0.0000000000 (vs mathematical -inf), RHS = 57.2710646669
+    Excluded cleanly by Hyp.distinct (Function.Injective)  [PASS]
+
+[3] Given boundary case (Frozen.single / Frozen.Endpoint):
+    q = 1 (lower endpoint of 1 <= q), y = [1] (on unit-circle support)
+    V(1) = 0.0000000000, I = 0.0, D_mu = 0.0
+    LHS (offDiag) = 0.0000000000
+    RHS           = 20.3177661667 (= 12*(1 + log(2)))
+    Slack         = 20.3177661667 >= 0  [PASS]
+
+[4] Custom instance (unbounded density A(w) = sqrt(2/|w|) on unit disk, R = 1):
+    d_mu(rho e^{i theta}) = (1 / (2*sqrt(rho))) d_rho (d_theta / 2*pi) on (0, 1] x (0, 2*pi]
+    I = -1.0000000000 (nonzero negative energy)
+    D_mu = 1.3465735903 (= 1 + 0.5*log(2), unbounded A on support)
+    Ball bound check across non-zero w grid: max mu(B(w,r))/min(1,A(w)r) = 1.000000 <= 1
+    At mu-null origin w = 0, mu(B(0, 1e-6))/1e-6 = 1000.0 (confirming ae quantifier in Hyp.disks is essential)
+    Points y = [0 (singular support), 1/4 (interior), -1 (boundary), 2i (exterior)], q = 4
+    LHS (offDiag) = 2.0712292016
+    RHS           = 209.9939037786
+    Slack         = 207.9226745770 >= 0  [PASS]
+
+    Multi-scale q = 8 cluster check (eps in [1e-6, 10]): min slack = 492.703123 >= 0  [PASS]
+
+[5] Downstream Consumer & adapter check (rescaled R = 4 custom measure, m = 4, d = 40):
+    I = 0.3862943611, H = 14.9923834379 >= 0, S = 0.5000000000 >= 0, J = 18.3756402741
+    D_mu = 0.3535533906 <= 100*T = 507.6189040063
+    D_g = 2.0712292016 <= Statement RHS = 162.2781750260 <= Consumer RHS = 40607.0067387770  [PASS]

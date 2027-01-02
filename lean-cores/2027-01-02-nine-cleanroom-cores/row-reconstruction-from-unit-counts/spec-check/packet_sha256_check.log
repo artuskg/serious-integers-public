@@ -1,0 +1,12 @@
+packet: [packet id withheld]
+command: shasum -a 256 -c SHA256SUMS (run inside the packet folder)
+CLAIMS.md: OK
+c1/CLAIM.md: OK
+c1/Frozen.lean: OK
+c1/TYPES.txt: OK
+exit status: 0
+
+hash of c1/Frozen.lean stated in CLAIMS.md:
+SHA-256 `682895cf1bf089297fa5289fd86ed5b1a7249daffc64b4df8bd5fc319cdee770`
+hash of c1/Frozen.lean computed:
+682895cf1bf089297fa5289fd86ed5b1a7249daffc64b4df8bd5fc319cdee770  c1/Frozen.lean

@@ -1,0 +1,275 @@
+Pinned local Lean 4.34.1, Mathlib d13f23b7, OAI 0364b3e0. Serial runs with nice -n 19, memcap --limit-mb 36000 and --local-safe bridge slot.
+The audit invocation, output and exit code follow. The official fresh replay is recorded separately in REPLAY.log. The audit query is reproduced verbatim at the end.
+OAI/NumberTheory/ABC/Zero/Statement.olean 62575f53dce3df80d8d86f0143d56b5f1d5c441f9172dde30aacdeb263da4aa8
+OAI/NumberTheory/ABC/Zero/Statement.olean.private 15cf0e6b451698031e6e7634006e3ab22c9af38af8a56f39e2c7fb20e16038c5
+OAI/NumberTheory/ABC/Zero/Statement.olean.server bd8e2c3847c515261719ba6b4061c29fdb48056502aa842341d5f6d565809746
+GLN 9924a353. LEAN_PATH starts with the official replay directory, then GLN, OAI and Mathlib.
+Official replay-vnmk9gc3 checked against the submitted sources. All 39 GLN modules matched the pinned inventory.
+Frozen.lean 16334b9404d7265c87465b92e98e7f8ce37b6e6236d6fbc93822fc2c4cd70e06
+Frozen.olean 33ddc11d3584be876e357383a9cc9ea4534ccd20bd47b6882a23884a19c236fd
+Proof.lean bd98d5bbd77ce2acf3fb1cdd4b19c83f3a3341299914a968b991c20c9f7337fe
+Proof.olean fbcd6c54261ba485f8017f627842aa9581e3a3d44daf279a2fbf45a7a0aba7f3
+check Final02.lean, 2026-12-31T15:55:18Z to 2026-12-31T15:55:27Z, memcap exit 0, peak 5992923136 bytes
+
+=== Audit ===
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+lean -DautoImplicit=false -DwarningAsError=true -j5 -M32768 Final02.lean
+frozenCore.left : Frozen.UnitElimination → Frozen.DirectBound
+Frozen.adapter frozenCore : Frozen.Consumer
+Frozen.boundT1 frozenCore : Frozen.DirectBound
+Frozen.boundT4 frozenCore : Frozen.DivisorBound
+'frozenCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FinalCheck.application' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FinalCheck.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FinalCheck.divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE ForMathlib.Compatibility02.Aliases declarations 39 extra 0
+MODULE ForMathlib.Compatibility02.ScopedAutomation declarations 22 extra 105
+MODULE ForMathlib.Compatibility.Declarations declarations 509 extra 86
+MODULE ForMathlib.Compatibility.Statements declarations 170 extra 95
+MODULE ForMathlib.Compatibility.ShortNames declarations 875 extra 66
+MODULE ForMathlib.SumInjOnLemmas declarations 3 extra 31
+MODULE ForMathlib.MatrixLemmas declarations 3 extra 31
+MODULE ForMathlib.Compatibility02.Lemmas declarations 36 extra 0
+MODULE ForMathlib.Polynomial.Divisibility.Resultant declarations 9 extra 0
+MODULE ForMathlib.Compatibility02.Zeta declarations 35 extra 72
+MODULE ForMathlib.Compatibility02.LemmasPart03 declarations 20 extra 0
+MODULE ForMathlib.Combinatorics.WeightedSimplex declarations 3 extra 0
+MODULE ForMathlib.LinearAlgebra.Determinant.Bounds declarations 14 extra 0
+MODULE ForMathlib.LinearAlgebra.Determinant.Pivoting declarations 4 extra 0
+MODULE ForMathlib.LinearAlgebra.Rank.Basic declarations 15 extra 0
+MODULE ForMathlib.Valuation.Ball declarations 21 extra 1
+MODULE ForMathlib.Valuation.Congruence declarations 30 extra 1
+MODULE ForMathlib.Valuation.Polynomial.Basic declarations 10 extra 0
+MODULE ForMathlib.Valuation.Basic declarations 41 extra 5
+MODULE ForMathlib.Valuation.IntegralClosure.Basic declarations 10 extra 0
+MODULE ForMathlib.Valuation.Extension.Basic declarations 13 extra 0
+MODULE ForMathlib.Valuation.Gauss.Norm declarations 36 extra 0
+MODULE ForMathlib.Derivation.Basic declarations 52 extra 9
+MODULE ForMathlib.Polynomial.Divisibility.Relations declarations 12 extra 0
+MODULE ForMathlib.CommutativeAlgebra.Affine.DifferentialIdeal declarations 11 extra 0
+MODULE ForMathlib.Compatibility.Lemmas declarations 124 extra 0
+MODULE ForMathlib.Field.Transcendence.AlgebraicIndependent declarations 15 extra 0
+MODULE ForMathlib.WittJet.Weight declarations 40 extra 31
+MODULE ForMathlib.WittJet.Teichmuller declarations 10 extra 0
+MODULE ForMathlib.WittJet.Isobaric declarations 36 extra 0
+MODULE ForMathlib.WittJet.Basic declarations 40 extra 6
+MODULE ForMathlib.WittJet.Pullback declarations 13 extra 0
+MODULE ForMathlib.WittJet.Hasse declarations 29 extra 0
+MODULE ForMathlib.WittJet.Normalised declarations 12 extra 0
+MODULE ForMathlib.WittJet.Ball declarations 48 extra 0
+MODULE ForMathlib.WittJet.Disc declarations 36 extra 0
+MODULE GaussianModel.AbcAndZeta.WittVanishing.JetElimination.Defs declarations 21 extra 2
+MODULE GaussianModel.AbcAndZeta.WittVanishing.JetElimination.Eliminant declarations 52 extra 226
+MODULE GaussianModel.AbcAndZeta.WittVanishing.JetElimination.Main declarations 38 extra 120
+MODULE OAI.NumberTheory.ABC.Witt.Vec declarations 54 extra 16
+MODULE OAI.NumberTheory.ABC.Witt.Weight declarations 12 extra 0
+MODULE OAI.NumberTheory.ABC.Witt.Defs declarations 18 extra 26
+MODULE OAI.NumberTheory.ABC.Zero.Statement declarations 4 extra 2
+GLN 39 modules 2507 names. OAI 4 modules 88 names.
+CROSS-PROJECT declaration names 0 including codegen extras 0
+OWNER OAI.NumberTheory.ABC.Zero.BadBound OAI.NumberTheory.ABC.Zero.Statement
+OWNER WittJet.jet_elimination GaussianModel.AbcAndZeta.WittVanishing.JetElimination.Main
+OWNER frozenCore Proof
+OWNER Frozen.supply Frozen
+IDENTITY Frozen.Consumer body is exactly mkConst OAI.NumberTheory.ABC.Zero.BadBound
+TERM FinalCheck.application = Frozen.adapter frozenCore, type OAI.NumberTheory.ABC.Zero.BadBound
+TERM FinalCheck.direct = Frozen.boundT1 frozenCore, type Frozen.DirectBound
+TERM FinalCheck.divisor = Frozen.boundT4 frozenCore, type Frozen.DivisorBound
+TERM frozenCore.1 first lambda has type Frozen.UnitElimination and body.hasLooseBVar 0 = true
+TERM premise forwarded to _private.Proof.0.direct_cover, argument 1, call arity 14
+TERM premise forwarded to _private.Proof.0.twisted_cover, argument 10, call arity 20
+TERM _private.Proof.0.twisted_cover applies the supplied variable to 16 arguments
+TERM eliminant obtained by Exists.casesOn on that application
+EDGE FinalCheck.application → Frozen.adapter
+EDGE Frozen.adapter → Frozen.boundT1
+EDGE Frozen.boundT1 → Frozen.supply
+EDGE Frozen.supply → WittJet.jet_elimination
+CLOSURE frozenCore declarations 37598 sorryAx 0 axioms #[propext, Classical.choice, Quot.sound]
+CLOSURE FinalCheck.application declarations 37827 sorryAx 0 axioms #[propext, Classical.choice, Quot.sound]
+CLOSURE FinalCheck.direct declarations 37816 sorryAx 0 axioms #[propext, Classical.choice, Quot.sound]
+CLOSURE FinalCheck.divisor declarations 37600 sorryAx 0 axioms #[propext, Classical.choice, Quot.sound]
+REACH Frozen.supply core=false application=true T1=true T4=false
+REACH WittJet.jet_elimination core=false application=true T1=true T4=false
+FINAL CLOSURE OK
+def OAI.NumberTheory.ABC.Zero.BadBound : Prop :=
+∀ (s : ℕ) [inst : NeZero s] (A : ℕ),
+  ∀ᶠ (p : ℕ) in Filter.atTop,
+    ∀ [inst_1 : Fact (Nat.Prime p)] {K : Type} [inst_2 : Field K] [CharP K p] [PerfectRing K p]
+      (f : OAI.NumberTheory.ABC.Witt.WP Unit s K),
+      f ≠ 0 →
+        OAI.NumberTheory.ABC.Witt.Deg (OAI.NumberTheory.ABC.Witt.wt p) (↑A * ↑p ^ (s - 1)) f →
+          ∃ (S : Finset K),
+            S.card ≤ (8 * A) ^ 2 ^ s ∧
+              ∀ (z : Unit → OAI.NumberTheory.ABC.Witt.W p s K),
+                OAI.NumberTheory.ABC.Witt.Low (OAI.NumberTheory.ABC.Witt.wt p) (↑p ^ (s - 1))
+                    ((OAI.NumberTheory.ABC.Witt.shift z) f) →
+                  (z ()).slot 0 ∈ S
+exit 0
+
+=== Audit source ===
+Final02.lean 63f7cea7091a6a71add54e88dba29a9e99051c4192a4ea78615f992e9429dc11
+import Proof
+
+open Lean
+namespace FinalCheck
+set_option Elab.async false
+
+theorem application : OAI.NumberTheory.ABC.Zero.BadBound := Frozen.adapter frozenCore
+theorem direct : Frozen.DirectBound := Frozen.boundT1 frozenCore
+theorem divisor : Frozen.DivisorBound := Frozen.boundT4 frozenCore
+
+#check (frozenCore.1 : Frozen.UnitElimination → Frozen.DirectBound)
+#check (Frozen.adapter frozenCore : OAI.NumberTheory.ABC.Zero.BadBound)
+#check (Frozen.boundT1 frozenCore : Frozen.DirectBound)
+#check (Frozen.boundT4 frozenCore : Frozen.DivisorBound)
+#print axioms frozenCore
+#print axioms FinalCheck.application
+#print axioms FinalCheck.direct
+#print axioms FinalCheck.divisor
+
+private partial def visit (env : Environment) (n : Name) : StateT NameSet CoreM Unit := do
+  if (← get).contains n then return
+  modify fun names => names.insert n
+  let some c := env.checked.get.find? n | throwError "unresolved dependency {n}"
+  for dep in c.getUsedConstantsAsSet do visit env dep
+
+private def checkedClosure (env : Environment) (root : Name) : CoreM NameSet := do
+  let (_, nodes) ← (visit env root).run {}
+  let expected := #[`propext, `Classical.choice, `Quot.sound]
+  let axs ← collectAxioms root
+  let mut found : NameSet := {}
+  for n in nodes do
+    if let some (.axiomInfo _) := env.checked.get.find? n then found := found.insert n
+  unless !nodes.contains `sorryAx && found.size == 3 && axs.size == 3 &&
+      expected.all (fun n => found.contains n && axs.contains n) do
+    throwError "axiom sets for {root} {axs} {found.toArray}"
+  IO.println s!"CLOSURE {root} declarations {nodes.size} sorryAx 0 axioms {axs}"
+  return nodes
+
+private def term (env : Environment) (n : Name) : CoreM Expr := do
+  let some (.thmInfo c) := env.checked.get.find? n | throwError "no theorem {n}"
+  return c.value.consumeMData
+
+private def helper (env : Environment) (n : Name) : CoreM Name := do
+  let some i := env.getModuleIdx? `Proof | throwError "no Proof"
+  let a := env.header.moduleData[i.toNat]!.constNames.filter (fun d => privateToUserName d == n)
+  unless a.size == 1 do throwError "private name {n} matches {a}"
+  return a[0]!
+
+private def marker : FVarId := ⟨`elimMarker⟩
+
+private partial def markedBody (e : Expr) (idx : Nat := 0) : CoreM (Nat × Expr) := do
+  let .lam _ ty body .default := e.consumeMData
+    | match e.consumeMData with
+      | .lam _ _ rest _ => return ← markedBody rest (idx + 1)
+      | _ => throwError "no UnitElimination binder"
+  if ty.consumeMData == mkConst `Frozen.UnitElimination then
+    unless body.hasLooseBVar 0 do throwError "unused UnitElimination at {idx}"
+    return (idx, body.instantiate1 (mkFVar marker))
+  return ← markedBody body (idx + 1)
+
+private def usesArgument (body : Expr) (callee : Name) (idx : Nat) : CoreM Unit := do
+  let some call := body.find? (fun e => e.isAppOf callee && e.getAppNumArgs > idx &&
+      (e.getAppArgs[idx]!).consumeMData.eta.isFVarOf marker)
+    | throwError "missing forwarded premise at {callee} {idx}"
+  IO.println s!"TERM premise forwarded to {callee}, argument {idx+1}, call arity {call.getAppNumArgs}"
+
+private def checkModules (env : Environment) : CoreM Unit := do
+  let expected := #[`OAI.NumberTheory.ABC.Witt.Vec, `OAI.NumberTheory.ABC.Witt.Weight,
+    `OAI.NumberTheory.ABC.Witt.Defs, `OAI.NumberTheory.ABC.Zero.Statement]
+  let mut oai : NameSet := {}
+  let mut gln : NameSet := {}
+  let mut oaiExtra : NameSet := {}
+  let mut glnExtra : NameSet := {}
+  let mut ng : Nat := 0
+  let mut no : Nat := 0
+  for m in env.header.moduleNames do
+    let isO := m.getRoot == `OAI
+    if isO || [`GaussianModel, `ForMathlib].contains m.getRoot then
+      let some i := env.getModuleIdx? m | throwError "no index for {m}"
+      let data := env.header.moduleData[i.toNat]!
+      IO.println s!"MODULE {m} declarations {data.constNames.size} extra {data.extraConstNames.size}"
+      if isO then
+        no := no + 1
+        unless expected.contains m do throwError "unexpected OAI module {m}"
+        for n in data.constNames do oai := oai.insert n
+        for n in data.extraConstNames do oaiExtra := oaiExtra.insert n
+      else
+        ng := ng + 1
+        for n in data.constNames do gln := gln.insert n
+        for n in data.extraConstNames do glnExtra := glnExtra.insert n
+  unless no == 4 && ng == 39 && expected.all env.header.moduleNames.contains do
+    throwError "external module counts {no} {ng}"
+  let shared := gln ∩ oai
+  let sharedAll := (gln ∪ glnExtra) ∩ (oai ∪ oaiExtra)
+  IO.println s!"GLN {ng} modules {gln.size} names. OAI {no} modules {oai.size} names."
+  IO.println s!"CROSS-PROJECT declaration names {shared.size} including codegen extras {sharedAll.size}"
+  unless shared.isEmpty && sharedAll.isEmpty do
+    throwError "common names {shared.toArray} including extra {sharedAll.toArray}"
+  for (n,m) in [(`OAI.NumberTheory.ABC.Zero.BadBound,`OAI.NumberTheory.ABC.Zero.Statement),
+      (`WittJet.jet_elimination,`GaussianModel.AbcAndZeta.WittVanishing.JetElimination.Main),
+      (`frozenCore,`Proof),(`Frozen.supply,`Frozen)] do
+    let some i := env.getModuleIdxFor? n | throwError "no owner for {n}"
+    unless env.header.moduleNames[i.toNat]! == m do throwError "owner mismatch {n}"
+    IO.println s!"OWNER {n} {m}"
+  for n in [`OAI.NumberTheory.ABC.Zero.badBound, `OAI.NumberTheory.ABC.Vanishing.target_of_aux_bad] do
+    unless (env.checked.get.find? n).isNone do throwError "unexpected {n}"
+
+set_option maxHeartbeats 420000000 in
+run_cmd do
+  Lean.Elab.Command.liftCoreM do
+    let env := (← getEnv).setExporting false
+    checkModules env
+    let jet := `WittJet.jet_elimination
+    let target := `OAI.NumberTheory.ABC.Zero.BadBound
+    let some (.defnInfo c) := env.checked.get.find? `Frozen.Consumer | throwError "no Consumer"
+    unless c.value.consumeMData == mkConst target do throwError "changed Consumer"
+    IO.println s!"IDENTITY Frozen.Consumer body is exactly mkConst {target}"
+    for (root,proj,ty) in [(`FinalCheck.application,`Frozen.adapter,target),
+        (`FinalCheck.direct,`Frozen.boundT1,`Frozen.DirectBound),
+        (`FinalCheck.divisor,`Frozen.boundT4,`Frozen.DivisorBound)] do
+      let some (.thmInfo h) := env.checked.get.find? root | throwError "no endpoint {root}"
+      unless h.type.consumeMData == mkConst ty &&
+          h.value.consumeMData == mkApp (mkConst proj) (mkConst `frozenCore) do
+        throwError "unexpected stored application {root}"
+      IO.println s!"TERM {root} = {proj} frozenCore, type {ty}"
+    let core ← term env `frozenCore
+    unless core.isAppOfArity `And.intro 4 do throwError "core shape"
+    let lhs := (core.getAppArgs[2]!).consumeMData
+    let (idx, body) ← markedBody lhs
+    unless idx == 0 do throwError "first binder"
+    IO.println "TERM frozenCore.1 first lambda has type Frozen.UnitElimination and body.hasLooseBVar 0 = true"
+    let directName ← helper env `direct_cover
+    let twistedName ← helper env `twisted_cover
+    let (di,db) ← markedBody (← term env directName)
+    let (ti,tb) ← markedBody (← term env twistedName)
+    usesArgument body directName di
+    usesArgument db twistedName ti
+    let some call := tb.find? (fun e => e.getAppFn.consumeMData.isFVarOf marker && e.getAppNumArgs == 16)
+      | throwError "eliminator not applied to all 16 arguments"
+    IO.println s!"TERM {twistedName} applies the supplied variable to {call.getAppNumArgs} arguments"
+    let some use := tb.find? (fun e => e.getAppFn.isConst && [`Exists.casesOn, `Exists.elim, `Exists.rec].contains e.getAppFn.constName! &&
+        e.getAppArgs.any fun a => a.consumeMData == call)
+      | throwError "eliminator result is not a major premise of existential elimination"
+    IO.println s!"TERM eliminant obtained by {use.getAppFn.constName!} on that application"
+    for (a,b) in [(`FinalCheck.application,`Frozen.adapter),(`Frozen.adapter,`Frozen.boundT1),
+        (`Frozen.boundT1,`Frozen.supply),(`Frozen.supply,jet)] do
+      unless (← term env a).getUsedConstantsAsSet.contains b do throwError "lost dependency {a} → {b}"
+      IO.println s!"EDGE {a} → {b}"
+    let plain ← checkedClosure env `frozenCore
+    let app ← checkedClosure env `FinalCheck.application
+    let t1 ← checkedClosure env `FinalCheck.direct
+    let t4 ← checkedClosure env `FinalCheck.divisor
+    for n in [`Frozen.supply,jet] do
+      unless !plain.contains n && !t4.contains n && app.contains n && t1.contains n do
+        throwError "wrong discharge route for {n}"
+      IO.println s!"REACH {n} core=false application=true T1=true T4=false"
+    unless plain.contains directName && plain.contains twistedName && app.contains target do
+      throwError "missing transport"
+    IO.println "FINAL CLOSURE OK"
+
+set_option pp.funBinderTypes true
+set_option pp.fullNames true
+#print OAI.NumberTheory.ABC.Zero.BadBound
+
+end FinalCheck

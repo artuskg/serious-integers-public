@@ -1,0 +1,62 @@
+declarations in Frozen.lean: 26
+  Key             #check lines: 1  #print heads: 1  ok
+  flip            #check lines: 1  #print heads: 1  ok
+  seg             #check lines: 1  #print heads: 1  ok
+  tiles           #check lines: 1  #print heads: 1  ok
+  Rows            #check lines: 1  #print heads: 1  ok
+  Dart            #check lines: 1  #print heads: 1  ok
+  key             #check lines: 1  #print heads: 1  ok
+  span            #check lines: 1  #print heads: 1  ok
+  roots           #check lines: 1  #print heads: 1  ok
+  Local           #check lines: 1  #print heads: 1  ok
+  Balanced        #check lines: 1  #print heads: 1  ok
+  Hyp             #check lines: 1  #print heads: 1  ok
+  Linked          #check lines: 1  #print heads: 1  ok
+  Cover           #check lines: 1  #print heads: 1  ok
+  Statement       #check lines: 1  #print heads: 1  ok
+  Posted          #check lines: 1  #print heads: 1  ok
+  Wired           #check lines: 1  #print heads: 1  ok
+  Consumer        #check lines: 1  #print heads: 1  ok
+  adapter         #check lines: 1  #print heads: 1  ok
+  good            #check lines: 1  #print heads: 1  ok
+  NontrivialCase  #check lines: 1  #print heads: 1  ok
+  satisfier       #check lines: 1  #print heads: 1  ok
+  bad             #check lines: 1  #print heads: 1  ok
+  excluded        #check lines: 1  #print heads: 1  ok
+  edge            #check lines: 1  #print heads: 1  ok
+  boundary        #check lines: 1  #print heads: 1  ok
+names headed in TYPES.txt but not declared in Frozen.lean: none
+same order in both files: yes
+#check types with an instance-implicit binder: none
+  Key             uses Frozen: -                                        other qualified: -
+  flip            uses Frozen: Key                                      other qualified: -
+  seg             uses Frozen: -                                        other qualified: -
+  tiles           uses Frozen: tiles._f                                 other qualified: List.brecOn
+  Rows            uses Frozen: Key Rows.children Rows.degree Rows.label Rows.mark Rows.mk Rows.name Rows.root Rows.source other qualified: -
+  Dart            uses Frozen: Rows                                     other qualified: -
+  key             uses Frozen: Dart Key Rows                            other qualified: -
+  span            uses Frozen: Rows seg                                 other qualified: -
+  roots           uses Frozen: Rows                                     other qualified: -
+  Local           uses Frozen: Dart Rows flip key roots span tiles      other qualified: -
+  Balanced        uses Frozen: Key Rows flip key                        other qualified: -
+  Hyp             uses Frozen: Balanced Local Rows                      other qualified: -
+  Linked          uses Frozen: Dart Rows flip key                       other qualified: Function.Involutive
+  Cover           uses Frozen: Rows roots span                          other qualified: -
+  Statement       uses Frozen: Cover Hyp Linked Rows roots              other qualified: Function.Injective
+  Posted          uses Frozen: Hyp Rows                                 other qualified: -
+  Wired           uses Frozen: Hyp Linked Rows                          other qualified: Function.Injective
+  Consumer        uses Frozen: Rows Wired                               other qualified: -
+  good            uses Frozen: Rows seg                                 other qualified: -
+  NontrivialCase  uses Frozen: Rows flip key roots                      other qualified: -
+  bad             uses Frozen: Rows seg                                 other qualified: -
+  edge            uses Frozen: Rows                                     other qualified: -
+occurrences of sorry            in TYPES.txt: 0
+occurrences of sorryAx          in TYPES.txt: 0
+occurrences of ofReduceBool     in TYPES.txt: 0
+occurrences of native_decide    in TYPES.txt: 0
+occurrences of Classical.choice in TYPES.txt: 0
+occurrences of propext          in TYPES.txt: 0
+occurrences of Quot.sound       in TYPES.txt: 0
+occurrences of unsafe           in TYPES.txt: 0
+occurrences of implemented_by   in TYPES.txt: 0
+problems: 0

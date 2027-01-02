@@ -1,0 +1,238 @@
+
+== S0 interpreter mode ==
+python 3.15.3
+sys.flags.optimize = 1
+sys.flags.isolated = 1
+sys.dont_write_bytecode = True
+
+== S1 packet integrity ==
+listed files: CLAIMS.md, c1/CLAIM.md, c1/Frozen.lean, c1/TYPES.txt
+[PASS] sha256 matches SHA256SUMS for CLAIMS.md :: e3c70a081d68c34aadfee4cb1973abfd85fe113f257745121c8f2ca5ee176283
+[PASS] sha256 matches SHA256SUMS for c1/CLAIM.md :: 3f625fc45b81187aa26999fb59924444a87eac40a022ec69b3749c5ed7425e78
+[PASS] sha256 matches SHA256SUMS for c1/Frozen.lean :: 9e69137161facfb0ebd4bb0a6d3ed80274aee0d50f2e33c4982e321ef08146c6
+[PASS] sha256 matches SHA256SUMS for c1/TYPES.txt :: ad5fc5d6f06b878dc8aef0735dc4e0ad8eaff58e276ba0a1d9014225bfe62a34
+[PASS] packet holds exactly the listed files plus SHA256SUMS :: CLAIMS.md, SHA256SUMS, c1/CLAIM.md, c1/Frozen.lean, c1/TYPES.txt
+[PASS] CLAIMS.md quotes the Frozen.lean digest that SHA256SUMS carries :: 9e69137161facfb0ebd4bb0a6d3ed80274aee0d50f2e33c4982e321ef08146c6
+[PASS] CLAIMS.md presents exactly one claim (C1)
+
+== S2 text hygiene (hidden or confusable characters) ==
+c1/Frozen.lean: non-ASCII inventory
+   U+00AC x4   Sm NOT SIGN
+   U+03B4 x14  Ll GREEK SMALL LETTER DELTA
+   U+03B5 x6   Ll GREEK SMALL LETTER EPSILON
+   U+03B8 x9   Ll GREEK SMALL LETTER THETA
+   U+03B9 x13  Ll GREEK SMALL LETTER IOTA
+   U+03BC x2   Ll GREEK SMALL LETTER MU
+   U+1DA0 x2   Lm MODIFIER LETTER SMALL F
+   U+2013 x2   Pd EN DASH
+   U+2022 x1   Po BULLET
+   U+2082 x3   No SUBSCRIPT TWO
+   U+2083 x3   No SUBSCRIPT THREE
+   U+2115 x18  Lu DOUBLE-STRUCK CAPITAL N
+   U+211A x2   Lu DOUBLE-STRUCK CAPITAL Q
+   U+211D x31  Lu DOUBLE-STRUCK CAPITAL R
+   U+2124 x17  Lu DOUBLE-STRUCK CAPITAL Z
+   U+2192 x55  Sm RIGHTWARDS ARROW
+   U+2200 x11  Sm FOR ALL
+   U+2203 x8   Sm THERE EXISTS
+   U+2208 x3   Sm ELEMENT OF
+   U+2211 x11  Sm N-ARY SUMMATION
+   U+2227 x20  Sm LOGICAL AND
+   U+2264 x14  Sm LESS-THAN OR EQUAL TO
+   U+27E8 x3   Ps MATHEMATICAL LEFT ANGLE BRACKET
+   U+27E9 x3   Pe MATHEMATICAL RIGHT ANGLE BRACKET
+   U+1D4D5 x10  Lu MATHEMATICAL BOLD SCRIPT CAPITAL F
+[PASS] c1/Frozen.lean has no control, format, combining or odd-space characters
+[PASS] c1/Frozen.lean uses only the reviewed non-ASCII code points (Greek letters, double-struck and script capitals, subscripts, mathematical operators, brackets, dash)
+c1/CLAIM.md: non-ASCII inventory
+   U+03B4 x2   Ll GREEK SMALL LETTER DELTA
+   U+03B5 x2   Ll GREEK SMALL LETTER EPSILON
+   U+03B7 x7   Ll GREEK SMALL LETTER ETA
+   U+03B8 x3   Ll GREEK SMALL LETTER THETA
+   U+2080 x4   No SUBSCRIPT ZERO
+   U+2081 x4   No SUBSCRIPT ONE
+   U+2082 x4   No SUBSCRIPT TWO
+   U+2083 x4   No SUBSCRIPT THREE
+   U+2090 x1   Lm LATIN SUBSCRIPT SMALL LETTER A
+   U+2211 x2   Sm N-ARY SUMMATION
+   U+2212 x8   Sm MINUS SIGN
+   U+2264 x7   Sm LESS-THAN OR EQUAL TO
+[PASS] c1/CLAIM.md has no control, format, combining or odd-space characters
+[PASS] c1/CLAIM.md uses only the reviewed non-ASCII code points (Greek letters, double-struck and script capitals, subscripts, mathematical operators, brackets, dash)
+[PASS] Frozen.lean: the en dash occurs only inside comments and the typographic minus sign nowhere, so every '-' in code is ASCII
+non-ASCII identifier tokens in code: i₂₃ δ ε θ ι μ ᶠ ℕ ℚ ℝ ℤ 𝓕
+[PASS] non-ASCII identifier tokens are exactly the reviewed set :: i₂₃ δ ε θ ι μ ᶠ ℕ ℚ ℝ ℤ 𝓕
+top-level command heads: abbrev x1, def x19, end x1, example x3, import x15, lemma x3, namespace x1, noncomputable x1, structure x1, theorem x4, variable x1
+[PASS] no top-level command other than import/namespace/variable/def/lemma/theorem/structure/abbrev/example/end
+[PASS] no notation, instance, option, axiom or sorry appears in the code
+imports (15):
+   Mathlib.Analysis.SpecialFunctions.Pow.Real
+   Mathlib.Basic.Sign.Basic
+   Mathlib.LinearAlgebra.Span.Basic
+   Mathlib.Algebra.BigOperators.Fin
+   Mathlib.Algebra.BigOperators.Group.Finset.Pi
+   Mathlib.Algebra.Order.BigOperators.Group.Finset
+   Mathlib.Data.Fintype.Prod
+   Mathlib.Data.Fin.VecNotation
+   Mathlib.Order.Filter.AtTopBot.Basic
+   Mathlib.Tactic.NormNum
+   Mathlib.Tactic.Positivity
+   Mathlib.Tactic.Linarith
+   Mathlib.Tactic.FieldSimp
+   Mathlib.Tactic.Ring
+   Mathlib.Tactic.LinearCombination
+NOTE import paths under Mathlib.Basic.* (cannot be resolved from inside the packet): Mathlib.Basic.Sign.Basic
+
+== S3 the indicator D ==
+[PASS] crossing and oppositePairIndicator share the body 'if x 0 = x 2 ∧ x 1 = x 3 then 1 else 0' :: [('0', '2', '1', '3'), ('0', '2', '1', '3')]
+[PASS] CLAIM.md defines D by x0 = x2 and x1 = x3
+
+== S4 planar side: wiring and bounds, Lean source vs CLAIM.md ==
+[PASS] IsSquare takes its lengths in the order ab bc cd da ac bd
+[PASS] four Boolean functions found in IsSquare :: [('A', 'da', 'ab', 'ac'), ('B', 'ab', 'bc', 'bd'), ('C', 'bc', 'cd', 'ac'), ('D', 'cd', 'da', 'bd')]
+[PASS] IsSquare sum binders and indicator parsed from the source
+[PASS] every IsSquare index is bound once, used in exactly two functions, at one length :: [('i', 'ab'), ('j', 'bc'), ('k', 'cd'), ('l', 'da'), ('p', 'ac'), ('q', 'bd')]
+Lean  sum order -> lengths: [('i', 'ab'), ('j', 'bc'), ('k', 'cd'), ('l', 'da'), ('p', 'ac'), ('q', 'bd')]
+Lean  factor A(x 0): [('l', 'da'), ('i', 'ab'), ('p', 'ac')]
+Lean  factor B(x 1): [('i', 'ab'), ('j', 'bc'), ('q', 'bd')]
+Lean  factor C(x 2): [('j', 'bc'), ('k', 'cd'), ('p', 'ac')]
+Lean  factor D(x 3): [('k', 'cd'), ('l', 'da'), ('q', 'bd')]
+[PASS] CLAIM.md wiring sentence parsed
+Claim sum order -> lengths: [('i', 'ab'), ('j', 'bc'), ('k', 'cd'), ('l', 'da'), ('r', 'ac'), ('s', 'bd')]
+[PASS] summation order carries the same lengths ab,bc,cd,da,ac,bd
+Claim factor 0: ['l', 'i', 'r'] lengths ['da', 'ab', 'ac'] | Lean renamed: ['l', 'i', 'r'] lengths ['da', 'ab', 'ac']
+Claim factor 1: ['i', 'j', 's'] lengths ['ab', 'bc', 'bd'] | Lean renamed: ['i', 'j', 's'] lengths ['ab', 'bc', 'bd']
+Claim factor 2: ['j', 'k', 'r'] lengths ['bc', 'cd', 'ac'] | Lean renamed: ['j', 'k', 'r'] lengths ['bc', 'cd', 'ac']
+Claim factor 3: ['k', 'l', 's'] lengths ['cd', 'da', 'bd'] | Lean renamed: ['k', 'l', 's'] lengths ['cd', 'da', 'bd']
+[PASS] all four functions take the same indices, in the same argument slots, at the same lengths (A,B,C,D <-> A,B,C,E)
+[PASS] IsThin binds theta in [0,1] and passes the lengths to IsSquare in declaration order
+Lean  bounds (delta renamed eta): [('ab', 'θ+η'), ('ac', 'η'), ('bc', '1−θ+η'), ('bd', 'η'), ('cd', 'θ+η'), ('da', '1−θ+η')]
+Claim bounds:                     [('ab', 'θ+η'), ('ac', 'η'), ('bc', '1−θ+η'), ('bd', 'η'), ('cd', 'θ+η'), ('da', '1−θ+η')]
+[PASS] the six length bounds carry the same exponents on the same lengths
+[PASS] CrossingBuilt quantifies: all slack>0, all real C, eventually in k, exists a finite family
+[PASS] CrossingBuilt uses one slack for the cardinality and for thinness
+[PASS] CrossingBuilt places D over Q in the rational near span at 2^(-(C*k))
+[PASS] Near: one u in the real span, then all coordinates, non-strict
+[PASS] nearSpan: K-span of the casts of all near integer arrays
+[PASS] Claim is the negation of all of CrossingBuilt
+[PASS] Statement is Claim -> DyadicCycleLowerBound
+
+== S5 dyadic side: wiring and constants, Lean source vs CLAIM.md ==
+[PASS] table field: Fin 4, Fin(2^N), Fin(2^p), Fin(2^(N-p)) -> SignType
+[PASS] structure carries hp : p <= N (N - p is exact)
+[PASS] contract sum binders and four factors parsed from the source :: [('0', '0', 'hAbel', 'signType_10'), ('1', '1', 'hAbel', 'signType_9'), ('2', '2', 'i₂₃', 'signType_9'), ('3', '3', 'i₂₃', 'signType_10')]
+[PASS] the whole parenthesised sum is divided by 2 ^ t.h
+[PASS] each contract index is bound once and used exactly twice, always in one slot kind :: [('hAbel', 3), ('i₂₃', 3), ('signType_10', 3), ('signType_9', 3)]
+Lean  sum order -> range: [('hAbel', 'p'), ('i₂₃', 'p'), ('signType_10', 'n-p'), ('signType_9', 'n-p')]
+Lean  factor t(0, x 0, hAbel, signType_10)
+Lean  factor t(1, x 1, hAbel, signType_9)
+Lean  factor t(2, x 2, i₂₃, signType_9)
+Lean  factor t(3, x 3, i₂₃, signType_10)
+[PASS] CLAIM.md contraction formula parsed :: [('0', '₀', 'i', 'l'), ('1', '₁', 'i', 'j'), ('2', '₂', 'k', 'j'), ('3', '₃', 'k', 'l')]
+Claim factor t(0,x0,i,l) | Lean renamed: t(0,x0,i,l)
+Claim factor t(1,x1,i,j) | Lean renamed: t(1,x1,i,j)
+Claim factor t(2,x2,k,j) | Lean renamed: t(2,x2,k,j)
+Claim factor t(3,x3,k,l) | Lean renamed: t(3,x3,k,l)
+[PASS] contraction: same four factors, same shared indices, same ranges (i,k in Fin(2^p); l,j in Fin(2^(n-p)))
+[PASS] approximation: exists family of J tables and integer Z, then all x
+[PASS] approximation body: |scale*D - sum of contractions - Z| <= acc
+[PASS] lower bound: exists real delta>0 and natural C, frequently in N, all J with real comparison
+[PASS] lower bound: scale 1/2^(C*N), tolerance 1/2^(2*C*N)
+
+== S6 TYPES.txt agrees with the source and settles the elaboration ==
+named declarations in Frozen.lean: 29
+[PASS] TYPES.txt carries one #check entry for each named declaration of Frozen.lean and for nothing else :: 29 entries
+[PASS] TYPES.txt lists them in the source order
+[PASS] TYPES.txt: IsThin cd bound as a real power
+[PASS] TYPES.txt: adapter has type Statement -> Consumer
+[PASS] TYPES.txt: Statement is a closed Prop, no binders
+[PASS] TYPES.txt: satisfier type
+[PASS] TYPES.txt: excluded type
+[PASS] TYPES.txt: boundary type
+[PASS] TYPES.txt: Hyp body as elaborated
+[PASS] TYPES.txt: NontrivialCase body as elaborated
+[PASS] TYPES.txt: Statement
+[PASS] TYPES.txt: Claim
+[PASS] TYPES.txt: CrossingBuilt uses Eventually atTop
+[PASS] TYPES.txt: cardinality bound: real power, k cast to R
+[PASS] TYPES.txt: thinness at the same slack and width
+[PASS] TYPES.txt: membership with tolerance 2 ^ (-(C * k)) as a real power
+[PASS] TYPES.txt: IsThin ab bound as a real power
+[PASS] TYPES.txt: IsThin bc, da, ac, bd bounds as real powers
+[PASS] TYPES.txt: IsThin calls Frozen.IsSquare, not a root IsSquare
+[PASS] TYPES.txt: IsSquare indicator as elaborated
+[PASS] TYPES.txt: Near as elaborated
+[PASS] TYPES.txt: nearSpan as elaborated
+[PASS] TYPES.txt: table field as elaborated
+[PASS] TYPES.txt: hp field as elaborated
+[PASS] TYPES.txt: contract factors 0 and 1 as elaborated
+[PASS] TYPES.txt: contract factor 2 as elaborated
+[PASS] TYPES.txt: contract factor 3, then the division
+[PASS] TYPES.txt: approximation body as elaborated
+[PASS] TYPES.txt: lower bound uses Frequently atTop
+[PASS] TYPES.txt: lower bound body as elaborated: no cast on C, N or on the quotients
+[PASS] TYPES.txt: Consumer as elaborated
+[PASS] TYPES.txt: adapter term applies the Statement
+[PASS] TYPES.txt shows no natural-number quotient or power cast into R (no truncated division)
+[PASS] boundary proof term: the sum body is the contraction alone; Z is subtracted outside the sum
+[PASS] edgeValue proof term: the two inner sums run over Fin (2 ^ (1 - 0)), the two outer sums over Fin (2 ^ 0) :: natSub at [4180, 6443], card_unique at [8689, 9780]
+
+== S7 executable model built from the parsed wiring ==
+[PASS] edgeTable parsed: p, h and the sign rule
+edgeTable: N = 1, p = 0, h = 4, entry = -1 if v = 0 else 1
+
+== S8 packet fixtures: satisfier, excluded, boundary ==
+[PASS] width 1 has 16 points
+[PASS] edgeValue: edgeTable.contract x = -1/4 at all 16 points
+[PASS] tight: |D/2 - T - good| = 1/4 at all 16 points
+[PASS] satisfier, first half: NontrivialCase good (good(0000) = 1, good(0010) = 0, T(0000) < 0)
+[PASS] satisfier, second half: Hyp good
+[PASS] excluded: Hyp bad fails, exactly at the four points with D = 1, where the value is 3/4 :: [(0, 0, 0, 0), (0, 1, 0, 1), (1, 0, 1, 0), (1, 1, 1, 1)]
+[PASS] excluded: bad meets the bound with equality wherever D = 0
+[PASS] boundary: HasDyadicCycleApproximation 1 1 (1/2^(1*1)) (1/2^(2*1*1)) holds with t = edgeTable, Z = good, and the worst point equals the tolerance :: worst = 1/4
+[PASS] for edgeTable the only admissible carry is Z = D (searched z in -6..6)
+[PASS] boundary is sharp: the same pair fails at tolerance 1/4 - 1/1000 (so a strict '<' would reject it)
+[PASS] a truncated-division reading (1/2 -> 0, 1/4 -> 0) rejects the boundary pair (edgeTable, good)
+[PASS] the file instantiates the lower-bound scale and tolerance at C = N = 1 with the same expression shape and closes it by boundary
+
+== S9 own instances, dyadic side ==
+[PASS] own instance: all-ones table (p = 0, h = 4) with zero carry satisfies the N = C = 1 inequalities :: worst = 1/4
+[PASS] own instance: all-ones table (p = 1, h = 4) with zero carry satisfies the N = C = 1 inequalities :: worst = 1/4
+[PASS] own instance: J = 0 at N = C = 1 admits no carry at a point with D = 1 (searched z in -6..6; dist(1/2, Z) = 1/2 > 1/4 in general)
+[PASS] own instance: C = 0 is useless as a witness: J = 0, Z = 0 satisfies |D - 0 - 0| <= 1 at N = 0 :: worst = 1
+[PASS] own instance: C = 0 is useless as a witness: J = 0, Z = 0 satisfies |D - 0 - 0| <= 1 at N = 1 :: worst = 1
+[PASS] own instance: C = 0 is useless as a witness: J = 0, Z = 0 satisfies |D - 0 - 0| <= 1 at N = 2 :: worst = 1
+[PASS] own instance: N = 0 (one point, natural zero) is never a witness for C = 1: J = 0, Z = D gives error 0 <= 1 :: worst = 0
+[PASS] sign sensitivity: negating the D term breaks the boundary pair :: worst = 5/4
+[PASS] own instance J = 2: each h = 5 copy of the edge table contracts to -1/8
+[PASS] own instance J = 2: the pair of tables with the single carry Z = D satisfies the N = C = 1 inequalities (carry subtracted once) :: worst = 1/4
+[PASS] own instance J = 2: with the carry inside the sum (once per table) no carry in -6..6 works at a point with D = 1, so the two readings differ and the placement of Z matters
+[PASS] own instance N = 2, C = 1: 16 = 2^(2N) rank-one tables (p = 0, h = 2, entries 0/1) give D/4 exactly with zero carry :: worst = 0
+[PASS] own instance N = 2, C = 1: 4 = 2^N tables with p = 1, h = 2 give D/4 exactly with zero carry (so width 2 is no witness once delta >= 1) :: worst = 0
+[PASS] own instance N = 2, C = 1: dropping one of the 4 tables leaves an error of 1/4 > 1/16 with zero carry :: worst = 1/4 at (3, 0, 3, 0)
+
+== S10 own instance, planar side: tables as thin squares ==
+[PASS] each of A,B,C,D has one slot from {ab,cd}, one from {bc,da}, one from {ac,bd}
+[PASS] 2^h * contract(x) = sum over 16 sign patterns of (+-1) * IsSquare-sum(x), with (ab,bc,cd,da,ac,bd) = (2^p, 2^(n-p), 2^p, 2^(n-p), 1, 1) :: 15 random tables, widths 1 and 2, every p, every point
+[PASS] those lengths meet the thin bounds at theta = p/n already with slack 0 (exact integer comparison)
+[PASS] real-power bounds at width 2, slack 1/2, theta 1/4: (ab,bc,ac) = (2,5,2) admitted, with ac = 2 = 2^1 on the boundary; 3, 6, 3 rejected
+
+== S11 own instance, planar side: near span at width 1 ==
+[PASS] edgeTable splits into one nonzero Boolean square: the constant array 4 (sign pattern -,+,+,+) :: {(-1, 1, 1, 1): {4}}
+[PASS] u = -(1/2^h) * 4 = -1/4 equals the contraction
+[PASS] carry Z = good lies within 2^(-2CN) + 2^(-CN) = 3/4 of -u
+[PASS] W = D - 2^(CN) Z lies within 2^(-CN) = 1/2 of 2^(CN) u
+[PASS] D = W + 2^(CN) Z, a rational combination of two near arrays
+[PASS] D is within exactly 1/2 of (1/8) * (constant 4): near at tolerance 1/2 = 2^(-1*1), on the boundary of '<='
+[PASS] S = {constant 4}, tolerance 1/2: every 0/1 array is near, so D is in the rational near span (C = 1 at width 1)
+[PASS] S = {constant 4}, tolerance 1/4: among 0/1 arrays only the two constants are near, and D is not constant (C = 2 at width 1)
+
+== S12 Consumer against Statement (propositional skeleton) ==
+   Claim=False Bound=False -> Statement=True Consumer=True
+   Claim=False Bound=True -> Statement=True Consumer=True
+   Claim=True Bound=False -> Statement=False Consumer=False
+   Claim=True Bound=True -> Statement=True Consumer=True
+[PASS] Consumer and Statement have the same truth table in (Claim, DyadicCycleLowerBound): the Consumer is neither weaker nor stronger
+[PASS] both fail in exactly one row: Claim true, bound false
+
+RESULT: all 120 checks passed

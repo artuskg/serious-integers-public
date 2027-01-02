@@ -1,0 +1,305 @@
+def OAI.NumberTheory.ABC.Zero.BadBound : Prop :=
+∀ (s : ℕ) [inst : NeZero s] (A : ℕ),
+  ∀ᶠ (p : ℕ) in Filter.atTop,
+    ∀ [inst_1 : Fact (Nat.Prime p)] {K : Type} [inst_2 : Field K] [CharP K p] [PerfectRing K p]
+      (f : OAI.NumberTheory.ABC.Witt.WP Unit s K),
+      f ≠ 0 →
+        OAI.NumberTheory.ABC.Witt.Deg (OAI.NumberTheory.ABC.Witt.wt p) (↑A * ↑p ^ (s - 1)) f →
+          ∃ (S : Finset K),
+            S.card ≤ (8 * A) ^ 2 ^ s ∧
+              ∀ (z : Unit → OAI.NumberTheory.ABC.Witt.W p s K),
+                OAI.NumberTheory.ABC.Witt.Low (OAI.NumberTheory.ABC.Witt.wt p) (↑p ^ (s - 1))
+                    ((OAI.NumberTheory.ABC.Witt.shift z) f) →
+                  (z ()).slot 0 ∈ S
+@WittJet.jet_elimination : ∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {ι K : Type} [inst_1 : Field K] {m : ℕ}
+  {Q : WittJet.JetRing K fun (x : ι) => m + 1} [CharP K p] [PerfectField K] [inst_4 : Fintype ι] [Infinite K] {N θ : ℕ},
+  0 < N →
+    0 < θ →
+      Q ≠ 0 →
+        WittJet.eliminationDegree (Fintype.card ι) m N < p →
+          Q ∈ WittJet.totalWeightLE p K (fun (x : ι) => m + 1) (N * θ) →
+            ∃ (h : MvPolynomial ι K),
+              h ≠ 0 ∧
+                h.totalDegree ≤ WittJet.eliminationDegree (Fintype.card ι) m N ∧
+                  ∀ (S : Type) [inst_6 : CommRing S] [inst_7 : Algebra K S] [inst_8 : CharP S p]
+                    (v : Valuation S NNReal) [inst_9 : Valuation.IsTrivialOn K v] {x : ι → WittVector p S} {σ ρ : ℝ},
+                    0 ≤ σ →
+                      0 ≤ ρ →
+                        (∀ (l : ι), Valuation.WittSizeLE K v (m + 1) σ (x l)) →
+                          v.HasOrderAt x (↑θ) (↑θ * (↑N * σ - ρ)) Q →
+                            (MvPolynomial.aeval fun (l : ι) => (WittJet.firstCoordPow (m + 1)) (x l)) h ∈
+                              Valuation.ball K v ((↑(WittJet.eliminationDegree (Fintype.card ι) m N) * σ - ρ) * ↑p ^ m)
+def WittJet.eliminationDegree : ℕ → ℕ → ℕ → ℕ :=
+fun (r m N : ℕ) => (r + 2) * ((r * m + 1) * N + 2) ^ (r * m + 2)
+Frozen.UnitElimination : Prop
+Frozen.DirectBound : Prop
+Frozen.DivisorBound : Prop
+Frozen.Statement : Prop
+Frozen.Consumer : Prop
+Frozen.Poly : Type
+Frozen.point : Unit → OAI.NumberTheory.ABC.Witt.W 193 2 (ZMod 193)
+Frozen.topSlot : Frozen.Poly
+Frozen.extra : Unit × Fin 2 →₀ ℕ
+Frozen.overJet : Frozen.Poly
+@Frozen.back : [Fact (Nat.Prime 193)] → Frozen.Poly → Frozen.Poly
+@Frozen.atPoint : [Fact (Nat.Prime 193)] → Frozen.Poly → Frozen.Poly
+Frozen.good : Frozen.Poly
+Frozen.bad : Frozen.Poly
+Frozen.Hyp : Frozen.Poly → Prop
+Frozen.NontrivialCase : Frozen.Poly → Prop
+@Frozen.supply : Frozen.UnitElimination
+Frozen.boundT1 : Frozen.Statement → Frozen.DirectBound
+Frozen.boundT4 : Frozen.Statement → Frozen.DivisorBound
+Frozen.adapter : Frozen.Statement → Frozen.Consumer
+Frozen.badBound : Frozen.Statement → OAI.NumberTheory.ABC.Zero.BadBound
+Frozen.prime193 : Fact (Nat.Prime 193)
+@Frozen.slotShift : ∀ [inst : Fact (Nat.Prime 193)] (z : Unit → OAI.NumberTheory.ABC.Witt.W 193 2 (ZMod 193)) (i : Unit)
+  (j : Fin 2),
+  (OAI.NumberTheory.ABC.Witt.shift z) (MvPolynomial.X (i, j)) =
+    ((OAI.NumberTheory.ABC.Witt.W.map MvPolynomial.C) (z i) + OAI.NumberTheory.ABC.Witt.wx i).slot j
+@Frozen.shiftCancel : ∀ [inst : Fact (Nat.Prime 193)] (z : Unit → OAI.NumberTheory.ABC.Witt.W 193 2 (ZMod 193))
+  (f : Frozen.Poly), (OAI.NumberTheory.ABC.Witt.shift z) ((OAI.NumberTheory.ABC.Witt.shift (-z)) f) = f
+@Frozen.shiftDegree : ∀ [inst : Fact (Nat.Prime 193)] (z : Unit → OAI.NumberTheory.ABC.Witt.W 193 2 (ZMod 193))
+  {f : Frozen.Poly} {d : ℝ},
+  OAI.NumberTheory.ABC.Witt.Deg (OAI.NumberTheory.ABC.Witt.wt 193) d f →
+    OAI.NumberTheory.ABC.Witt.Deg (OAI.NumberTheory.ABC.Witt.wt 193) d ((OAI.NumberTheory.ABC.Witt.shift z) f)
+@Frozen.back_spec : ∀ [inst : Fact (Nat.Prime 193)] (f : Frozen.Poly),
+  Frozen.atPoint (Frozen.back f) = f ∧
+    (f ≠ 0 → Frozen.back f ≠ 0) ∧
+      ∀ (d : ℝ),
+        OAI.NumberTheory.ABC.Witt.Deg (OAI.NumberTheory.ABC.Witt.wt 193) d (Frozen.back f) ↔
+          OAI.NumberTheory.ABC.Witt.Deg (OAI.NumberTheory.ABC.Witt.wt 193) d f
+@Frozen.satisfierAt : ∀ [Fact (Nat.Prime 193)], Frozen.NontrivialCase Frozen.good ∧ Frozen.Hyp Frozen.good
+Frozen.satisfier : Frozen.NontrivialCase Frozen.good ∧ Frozen.Hyp Frozen.good
+@Frozen.testCover : ∀ [inst : Fact (Nat.Prime 193)],
+  Frozen.Statement → (∃ (S : Finset (ZMod 193)), S.card ≤ 192 ∧ 1 ∈ S) ∧ ∃ (S : Finset (ZMod 193)), S.card ≤ 64 ∧ 1 ∈ S
+@Frozen.overweightAt : ∀ [inst : Fact (Nat.Prime 193)],
+  Frozen.bad ≠ 0 ∧
+    Frozen.atPoint Frozen.bad = Frozen.overJet ∧
+      OAI.NumberTheory.ABC.Witt.Low (OAI.NumberTheory.ABC.Witt.wt 193) 193 (Frozen.atPoint Frozen.bad) ∧
+        OAI.NumberTheory.ABC.Witt.Deg (OAI.NumberTheory.ABC.Witt.wt 193) 194 Frozen.bad ∧
+          ¬OAI.NumberTheory.ABC.Witt.Deg (OAI.NumberTheory.ABC.Witt.wt 193) 193 Frozen.bad
+Frozen.overweight : Frozen.bad ≠ 0 ∧
+  Frozen.atPoint Frozen.bad = Frozen.overJet ∧
+    OAI.NumberTheory.ABC.Witt.Low (OAI.NumberTheory.ABC.Witt.wt 193) 193 (Frozen.atPoint Frozen.bad) ∧
+      OAI.NumberTheory.ABC.Witt.Deg (OAI.NumberTheory.ABC.Witt.wt 193) 194 Frozen.bad ∧
+        ¬OAI.NumberTheory.ABC.Witt.Deg (OAI.NumberTheory.ABC.Witt.wt 193) 193 Frozen.bad
+Frozen.excluded : ¬Frozen.Hyp Frozen.bad
+Frozen.boundary : 1 ≠ 0 ∧
+  OAI.NumberTheory.ABC.Witt.Deg (OAI.NumberTheory.ABC.Witt.wt 2) 0 1 ∧
+    ∃ (S : Finset (ZMod 2)),
+      S.card ≤ (8 * 0) ^ 2 ^ 1 ∧
+        ∀ (z : Unit → OAI.NumberTheory.ABC.Witt.W 2 1 (ZMod 2)),
+          OAI.NumberTheory.ABC.Witt.Low (OAI.NumberTheory.ABC.Witt.wt 2) (2 ^ (1 - 1))
+              ((OAI.NumberTheory.ABC.Witt.shift z) 1) →
+            (z ()).slot 0 ∈ S
+Frozen.Statement → OAI.NumberTheory.ABC.Zero.BadBound : Prop
+def Frozen.UnitElimination : Prop :=
+∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {K : Type} [inst_1 : Field K] {m : ℕ}
+  {Q : WittJet.JetRing K fun (x : Unit) => m + 1} [CharP K p] [PerfectField K] [Infinite K] {A θ : ℕ},
+  0 < A →
+    0 < θ →
+      Q ≠ 0 →
+        WittJet.eliminationDegree 1 m A < p →
+          Q ∈ WittJet.totalWeightLE p K (fun (x : Unit) => m + 1) (A * θ) →
+            ∃ (h : MvPolynomial Unit K),
+              h ≠ 0 ∧
+                h.totalDegree ≤ WittJet.eliminationDegree 1 m A ∧
+                  ∀ (S : Type) [inst_5 : CommRing S] [inst_6 : Algebra K S] [inst_7 : CharP S p]
+                    (v : Valuation S NNReal) [inst_8 : Valuation.IsTrivialOn K v] {x : Unit → WittVector p S} {σ ρ : ℝ},
+                    0 ≤ σ →
+                      0 ≤ ρ →
+                        (∀ (i : Unit), Valuation.WittSizeLE K v (m + 1) σ (x i)) →
+                          v.HasOrderAt x (↑θ) (↑θ * (↑A * σ - ρ)) Q →
+                            (MvPolynomial.aeval fun (i : Unit) => (WittJet.firstCoordPow (m + 1)) (x i)) h ∈
+                              Valuation.ball K v ((↑(WittJet.eliminationDegree 1 m A) * σ - ρ) * ↑p ^ m)
+def Frozen.DirectBound : Prop :=
+(∀ (s : ℕ) [NeZero s] (p : ℕ) [inst : Fact (Nat.Prime p)] {K : Type} [inst_1 : Field K] [CharP K p]
+    (f : OAI.NumberTheory.ABC.Witt.WP Unit s K),
+    f ≠ 0 →
+      OAI.NumberTheory.ABC.Witt.Deg (OAI.NumberTheory.ABC.Witt.wt p) 0 f →
+        ∀ (z : Unit → OAI.NumberTheory.ABC.Witt.W p s K),
+          ¬OAI.NumberTheory.ABC.Witt.Low (OAI.NumberTheory.ABC.Witt.wt p) (↑p ^ (s - 1))
+              ((OAI.NumberTheory.ABC.Witt.shift z) f)) ∧
+  ∀ (s : ℕ) [inst : NeZero s] (A : ℕ),
+    0 < A →
+      3 * (s * A + 2) ^ (s + 1) < (8 * A) ^ 2 ^ s ∧
+        ∀ (p : ℕ) [inst_1 : Fact (Nat.Prime p)],
+          3 * (s * A + 2) ^ (s + 1) < p →
+            ∀ {K : Type} [inst_2 : Field K] [CharP K p] (f : OAI.NumberTheory.ABC.Witt.WP Unit s K),
+              f ≠ 0 →
+                OAI.NumberTheory.ABC.Witt.Deg (OAI.NumberTheory.ABC.Witt.wt p) (↑A * ↑p ^ (s - 1)) f →
+                  ∃ (S : Finset K),
+                    S.card ≤ 3 * (s * A + 2) ^ (s + 1) ∧
+                      ∀ (z : Unit → OAI.NumberTheory.ABC.Witt.W p s K),
+                        OAI.NumberTheory.ABC.Witt.Low (OAI.NumberTheory.ABC.Witt.wt p) (↑p ^ (s - 1))
+                            ((OAI.NumberTheory.ABC.Witt.shift z) f) →
+                          (z ()).slot 0 ∈ S
+def Frozen.DivisorBound : Prop :=
+∀ (s : ℕ) [inst : NeZero s] (A θ p : ℕ) [inst_1 : Fact (Nat.Prime p)],
+  0 < A →
+    0 < θ →
+      (s * A + 2) ^ s < p →
+        ∀ {K : Type} [inst_2 : Field K] [CharP K p] (f : OAI.NumberTheory.ABC.Witt.WP Unit s K),
+          f ≠ 0 →
+            OAI.NumberTheory.ABC.Witt.Deg (OAI.NumberTheory.ABC.Witt.wt p) (↑(A * θ)) f →
+              ∃ (S : Finset K),
+                S.card ≤ (s * A + 2) ^ (s + 1) ∧
+                  ∀ (z : Unit → OAI.NumberTheory.ABC.Witt.W p s K),
+                    OAI.NumberTheory.ABC.Witt.Low (OAI.NumberTheory.ABC.Witt.wt p) (↑θ)
+                        ((OAI.NumberTheory.ABC.Witt.shift z) f) →
+                      (z ()).slot 0 ∈ S
+def Frozen.Statement : Prop :=
+(Frozen.UnitElimination → Frozen.DirectBound) ∧ Frozen.DivisorBound
+def Frozen.Consumer : Prop :=
+OAI.NumberTheory.ABC.Zero.BadBound
+@[reducible] def Frozen.Poly : Type :=
+OAI.NumberTheory.ABC.Witt.WP Unit 2 (ZMod 193)
+def Frozen.point : Unit → OAI.NumberTheory.ABC.Witt.W 193 2 (ZMod 193) :=
+fun (x : Unit) => { slot := fun (x : Fin 2) => 1 }
+def Frozen.topSlot : Frozen.Poly :=
+MvPolynomial.X ((), 1)
+def Frozen.extra : Unit × Fin 2 →₀ ℕ :=
+(fun₀ | ((), 0) => 1) + fun₀ | ((), 1) => 1
+def Frozen.overJet : Frozen.Poly :=
+(MvPolynomial.monomial Frozen.extra) 1
+def Frozen.back : [Fact (Nat.Prime 193)] → Frozen.Poly → Frozen.Poly :=
+fun [Fact (Nat.Prime 193)] (f : Frozen.Poly) => (OAI.NumberTheory.ABC.Witt.shift (-Frozen.point)) f
+def Frozen.atPoint : [Fact (Nat.Prime 193)] → Frozen.Poly → Frozen.Poly :=
+fun [Fact (Nat.Prime 193)] (f : Frozen.Poly) => (OAI.NumberTheory.ABC.Witt.shift Frozen.point) f
+def Frozen.good : Frozen.Poly :=
+Frozen.back Frozen.topSlot
+def Frozen.bad : Frozen.Poly :=
+Frozen.back Frozen.overJet
+def Frozen.Hyp : Frozen.Poly → Prop :=
+fun (f : Frozen.Poly) =>
+  Nat.Prime 193 ∧
+    CharP (ZMod 193) 193 ∧
+      0 < 1 ∧
+        3 * (2 * 1 + 2) ^ (2 + 1) < 193 ∧
+          f ≠ 0 ∧ OAI.NumberTheory.ABC.Witt.Deg (OAI.NumberTheory.ABC.Witt.wt 193) (1 * 193 ^ (2 - 1)) f
+def Frozen.NontrivialCase : Frozen.Poly → Prop :=
+fun (f : Frozen.Poly) =>
+  (Frozen.point ()).slot 0 = 1 ∧
+    (Frozen.point ()).slot 0 ≠ 0 ∧
+      Frozen.atPoint f = Frozen.topSlot ∧
+        OAI.NumberTheory.ABC.Witt.Low (OAI.NumberTheory.ABC.Witt.wt 193) 193 (Frozen.atPoint f) ∧
+          ¬OAI.NumberTheory.ABC.Witt.Low (OAI.NumberTheory.ABC.Witt.wt 193) 194 (Frozen.atPoint f)
+@[reducible] def OAI.NumberTheory.ABC.Witt.WP.{u_1, u_2} : Type u_1 →
+  ℕ → (R : Type u_2) → [CommSemiring R] → Type (max u_2 u_1) :=
+fun (σ : Type u_1) (s : ℕ) (R : Type u_2) [CommSemiring R] => MvPolynomial (σ × Fin s) R
+structure OAI.NumberTheory.ABC.Witt.W.{u_1} (p s : ℕ) (R : Type u_1) : Type u_1
+number of parameters: 3
+fields:
+  OAI.NumberTheory.ABC.Witt.W.slot : Fin s → R
+constructor:
+  OAI.NumberTheory.ABC.Witt.W.mk.{u_1} {p s : ℕ} {R : Type u_1} (slot : Fin s → R) : OAI.NumberTheory.ABC.Witt.W p s R
+def OAI.NumberTheory.ABC.Witt.wt.{u_1} : {s : ℕ} → {σ : Type u_1} → ℕ → σ × Fin s → ℝ :=
+fun {s : ℕ} {σ : Type u_1} (p : ℕ) (i : σ × Fin s) => ↑p ^ ↑i.2
+def OAI.NumberTheory.ABC.Witt.OnSupp.{u_1, u_3} : {σ : Type u_1} →
+  {R : Type u_3} → [inst : CommSemiring R] → ((σ →₀ ℕ) → Prop) → MvPolynomial σ R → Prop :=
+fun {σ : Type u_1} {R : Type u_3} [CommSemiring R] (P : (σ →₀ ℕ) → Prop) (f : MvPolynomial σ R) => ∀ m ∈ f.support, P m
+def OAI.NumberTheory.ABC.Witt.Deg.{u_1, u_3} : {σ : Type u_1} →
+  {R : Type u_3} → [inst : CommSemiring R] → (σ → ℝ) → ℝ → MvPolynomial σ R → Prop :=
+fun {σ : Type u_1} {R : Type u_3} [CommSemiring R] (w : σ → ℝ) (d : ℝ) (f : MvPolynomial σ R) =>
+  OAI.NumberTheory.ABC.Witt.OnSupp (fun (m : σ →₀ ℕ) => (Finsupp.weight w) m ≤ d) f
+def OAI.NumberTheory.ABC.Witt.Low.{u_1, u_3} : {σ : Type u_1} →
+  {R : Type u_3} → [inst : CommSemiring R] → (σ → ℝ) → ℝ → MvPolynomial σ R → Prop :=
+fun {σ : Type u_1} {R : Type u_3} [CommSemiring R] (w : σ → ℝ) (d : ℝ) (f : MvPolynomial σ R) =>
+  OAI.NumberTheory.ABC.Witt.OnSupp (fun (m : σ →₀ ℕ) => d ≤ (Finsupp.weight w) m) f
+def OAI.NumberTheory.ABC.Witt.shift.{u_1, u_3} : {p s : ℕ} →
+  {σ : Type u_1} →
+    {R : Type u_3} →
+      [inst : CommRing R] →
+        [Fact (Nat.Prime p)] →
+          (σ → OAI.NumberTheory.ABC.Witt.W p s R) →
+            OAI.NumberTheory.ABC.Witt.WP σ s R →ₐ[R] OAI.NumberTheory.ABC.Witt.WP σ s R :=
+fun {p s : ℕ} {σ : Type u_1} {R : Type u_3} [CommRing R] [Fact (Nat.Prime p)]
+    (z : σ → OAI.NumberTheory.ABC.Witt.W p s R) =>
+  OAI.NumberTheory.ABC.Witt.waeval fun (i : σ) =>
+    (OAI.NumberTheory.ABC.Witt.W.map MvPolynomial.C) (z i) + OAI.NumberTheory.ABC.Witt.wx i
+def OAI.NumberTheory.ABC.Witt.waeval.{u_1, u_3, u_4} : {p s : ℕ} →
+  {σ : Type u_1} →
+    {R : Type u_3} →
+      {A : Type u_4} →
+        [inst : CommRing R] →
+          [inst_1 : CommRing A] →
+            [inst_2 : Algebra R A] →
+              (σ → OAI.NumberTheory.ABC.Witt.W p s A) → OAI.NumberTheory.ABC.Witt.WP σ s R →ₐ[R] A :=
+fun {p s : ℕ} {σ : Type u_1} {R : Type u_3} {A : Type u_4} [CommRing R] [CommRing A] [Algebra R A]
+    (x : σ → OAI.NumberTheory.ABC.Witt.W p s A) =>
+  MvPolynomial.aeval fun (i : σ × Fin s) => (x i.1).slot i.2
+def OAI.NumberTheory.ABC.Witt.wx.{u_1, u_3} : {p s : ℕ} →
+  {σ : Type u_1} →
+    {R : Type u_3} → [inst : CommRing R] → σ → OAI.NumberTheory.ABC.Witt.W p s (OAI.NumberTheory.ABC.Witt.WP σ s R) :=
+fun {p s : ℕ} {σ : Type u_1} {R : Type u_3} [CommRing R] (i : σ) => { slot := fun (j : Fin s) => MvPolynomial.X (i, j) }
+def OAI.NumberTheory.ABC.Witt.W.map.{u_1, u_2, u_3} : {p s : ℕ} →
+  {R : Type u_1} →
+    {S : Type u_2} →
+      [inst : Fact (Nat.Prime p)] →
+        [inst_1 : CommRing R] →
+          [inst_2 : CommRing S] →
+            {F : Type u_3} →
+              [inst_3 : FunLike F R S] →
+                [RingHomClass F R S] → F → OAI.NumberTheory.ABC.Witt.W p s R →+* OAI.NumberTheory.ABC.Witt.W p s S :=
+fun {p s : ℕ} {R : Type u_1} {S : Type u_2} [Fact (Nat.Prime p)] [CommRing R] [CommRing S] {F : Type u_3}
+    [FunLike F R S] [RingHomClass F R S] (f : F) =>
+  OAI.NumberTheory.ABC.Witt.W.ofDesc
+    (fun (x : OAI.NumberTheory.ABC.Witt.W p s R) => { slot := fun (j : Fin s) => f (x.slot j) })
+    (OAI.NumberTheory.ABC.Witt.W.ofFull.comp (WittVector.map ↑f)) ⋯
+def OAI.NumberTheory.ABC.Witt.W.ofFull.{u_1} : {p s : ℕ} →
+  {R : Type u_1} →
+    [inst : Fact (Nat.Prime p)] → [inst_1 : CommRing R] → WittVector p R →+* OAI.NumberTheory.ABC.Witt.W p s R :=
+fun {p s : ℕ} {R : Type u_1} [Fact (Nat.Prime p)] [CommRing R] =>
+  OAI.NumberTheory.ABC.Witt.W.mathRingEquiv.symm.toRingHom.comp (WittVector.truncate s)
+@[reducible] def WittJet.JetRing.{u_1, u_3} : {ι : Type u_1} →
+  (K : Type u_3) → [CommSemiring K] → (ι → ℕ) → Type (max u_3 u_1) :=
+fun {ι : Type u_1} (K : Type u_3) [CommSemiring K] (dep : ι → ℕ) => MvPolynomial (WittJet.WittIndex dep) K
+@[reducible] def WittJet.WittIndex.{u_1} : {ι : Type u_1} → (ι → ℕ) → Type u_1 :=
+fun {ι : Type u_1} (dep : ι → ℕ) => (l : ι) × Fin (dep l)
+@[reducible] def WittJet.totalWeightLE.{u_1, u_3} : {ι : Type u_1} →
+  ℕ → (K : Type u_3) → [inst : CommSemiring K] → (dep : ι → ℕ) → ℕ → Submodule K (WittJet.JetRing K dep) :=
+fun {ι : Type u_1} (p : ℕ) (K : Type u_3) [CommSemiring K] (dep : ι → ℕ) (d : ℕ) =>
+  MvPolynomial.weightLE K (WittJet.coordWeight p dep 1) d
+def WittJet.coordWeight.{u_1, u_3} : {ι : Type u_1} →
+  {M : Type u_3} → [AddCommMonoid M] → ℕ → (dep : ι → ℕ) → (ι → M) → WittJet.WittIndex dep → M :=
+fun {ι : Type u_1} {M : Type u_3} [AddCommMonoid M] (p : ℕ) (dep : ι → ℕ) (ω : ι → M) (v : WittJet.WittIndex dep) =>
+  p ^ ↑v.snd • ω v.fst
+def WittJet.firstCoordPow.{u_1} : {p : ℕ} →
+  [inst : Fact (Nat.Prime p)] → {S : Type u_1} → [inst_1 : CommRing S] → [CharP S p] → ℕ → WittVector p S →+* S :=
+fun {p : ℕ} [Fact (Nat.Prime p)] {S : Type u_1} [CommRing S] [CharP S p] (n : ℕ) =>
+  (iterateFrobenius S p (n - 1)).comp WittVector.constantCoeff
+@[reducible] def Valuation.WittSizeLE.{u_1, u_2} : {p : ℕ} →
+  (K : Type u_1) →
+    {S : Type u_2} →
+      [inst : CommRing K] →
+        [inst_1 : CommRing S] →
+          [inst_2 : Algebra K S] →
+            (v : Valuation S NNReal) → [Valuation.IsTrivialOn K v] → ℕ → ℝ → WittVector p S → Prop :=
+fun {p : ℕ} (K : Type u_1) {S : Type u_2} [CommRing K] [CommRing S] [Algebra K S] (v : Valuation S NNReal)
+    [Valuation.IsTrivialOn K v] (n : ℕ) (c : ℝ) (x : WittVector p S) =>
+  WittVector.IsIsobaricBelow (Valuation.ball K v) n c x
+def Valuation.HasOrderAt.{u_1, u_2, u_3} : {ι : Type u_1} →
+  {K : Type u_2} →
+    {S : Type u_3} →
+      {p : ℕ} →
+        [Fact (Nat.Prime p)] →
+          [inst : CommRing K] →
+            [inst_1 : CommRing S] →
+              [inst_2 : Algebra K S] →
+                {dep : ι → ℕ} →
+                  (v : Valuation S NNReal) →
+                    (ι → WittVector p S) → [Valuation.IsTrivialOn K v] → ℝ → ℝ → WittJet.JetRing K dep → Prop :=
+fun {ι : Type u_1} {K : Type u_2} {S : Type u_3} {p : ℕ} [Fact (Nat.Prime p)] [CommRing K] [CommRing S] [Algebra K S]
+    {dep : ι → ℕ} (v : Valuation S NNReal) (x : ι → WittVector p S) [Valuation.IsTrivialOn K v] (t c : ℝ)
+    (F : WittJet.JetRing K dep) =>
+  ∀ (I : WittJet.WittIndex dep →₀ ℕ),
+    ↑((WittJet.monomialWeight p) I) < t → MvPolynomial.coeff I ((WittJet.translate dep x) F) ∈ Valuation.ball K v c
+def Valuation.ball.{u_1, u_2} : (K : Type u_1) →
+  {S : Type u_2} →
+    [inst : CommRing K] →
+      [inst_1 : CommRing S] →
+        [inst_2 : Algebra K S] → (v : Valuation S NNReal) → [Valuation.IsTrivialOn K v] → ℝ → Submodule K S :=
+fun (K : Type u_1) {S : Type u_2} [CommRing K] [CommRing S] [Algebra K S] (v : Valuation S NNReal)
+    [Valuation.IsTrivialOn K v] (c : ℝ) =>
+  { carrier := {y : S | ↑(v y) ≤ Real.exp c}, add_mem' := ⋯, zero_mem' := ⋯, smul_mem' := ⋯ }

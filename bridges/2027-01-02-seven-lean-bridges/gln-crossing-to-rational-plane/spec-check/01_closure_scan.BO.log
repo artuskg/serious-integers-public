@@ -1,0 +1,426 @@
+== A. packet text ==
+PASS  Frozen.lean imports are exactly the four modules CLAIM.md lists, in order
+PASS  Frozen.lean uses plain `import` (no `import all`, no `meta import`)
+PASS  Frozen.lean is not itself a `module` file
+PASS  CLAIM.md names import GaussianModel.Foundations.PlanarCrossing.Main
+PASS  CLAIM.md names import OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Lift.Complete
+PASS  CLAIM.md names import OAI.NumberTheory.BirchSwinnertonDyer.BSD.Flat.Dim.GeomImpl
+PASS  Frozen.Statement body is `Seed.Claim → HasFlat (EuclideanSpace ℝ (Fin 2)) ℚ`
+PASS  Frozen.Consumer body is `HasFlat (EuclideanSpace ℝ (Fin 2)) ℚ`
+PASS  Frozen.adapter is `fun h => h GaussianFoundations.Seed.claim`
+PASS  CLAIM.md states the same implication with the same two identifiers and arguments
+PASS  TYPES.txt #print of Frozen.Statement agrees with Frozen.lean
+PASS  TYPES.txt #print of Frozen.Consumer agrees with Frozen.lean
+PASS  TYPES.txt: Seed.Claim := ¬ Seed.CrossingBuilt
+PASS  TYPES.txt: HasFlat P K := ∃ F : TF P K, F.Modular ∧ F.dist = dist
+PASS  TYPES.txt contains: Frozen.adapter : Frozen.Statement → Frozen.Consumer
+PASS  TYPES.txt contains: fun (h : Frozen.Statement) => h GaussianFoundations.Seed.claim
+PASS  TYPES.txt contains: Frozen.satisfier : Frozen.NontrivialCase Frozen.good ∧ Frozen.Hyp Frozen.good
+PASS  TYPES.txt contains: ⟨⟨rfl, ⟨rfl, rfl⟩⟩, GaussianFoundations.Seed.claim⟩
+PASS  TYPES.txt contains: Frozen.excluded : ¬Frozen.Hyp Frozen.bad
+PASS  TYPES.txt contains: Frozen.boundary (C : ℝ) (k : ℕ) : Frozen.Fits Frozen.good 1 C k
+PASS  TYPES.txt contains: Frozen.adjacentSquare (k : ℕ) : GaussianFoundations.Seed.IsSquare (2 ^ k) 1 (2 ^ k) 1 1 1 (Frozen.bad k)
+PASS  TYPES.txt contains: Frozen.diagonalSquare (k : ℕ) : GaussianFoundations.Seed.IsSquare 1 1 1 1 (2 ^ k) (2 ^ k) (Frozen.good k)
+PASS  TYPES.txt contains: GaussianFoundations.Seed.claim : GaussianFoundations.Seed.Claim
+PASS  TYPES.txt contains: fun (D : Frozen.Demand) => ¬∀ (δ : ℝ), 0 < δ → ∀ (C : ℝ), ∀ᶠ (k : ℕ) in Filter.atTop, Frozen.Fits D δ C k
+PASS  TYPES.txt contains no `sorry` / `sorryAx`
+PASS  Frozen.lean carries: NontrivialCase bad (anonymous example)
+PASS  Frozen.lean carries: ¬ Hyp bad re-stated (anonymous example)
+PASS  Frozen.lean carries: concrete boundary instance k=1, C=1, tolerance 1/2
+PASS  Frozen.lean carries: Consumer ↔ Dim.Allowed dist on EuclideanSpace ℝ (Fin 2)
+PASS  Statement and Consumer are elaborated before every `open` in Frozen.lean (no scoped notation/instances can reach them)
+PASS  The only commands before `def Statement` are the four imports and `namespace Frozen`
+PASS  Frozen.lean contains none of: sorry/axiom/admit/native_decide/unsafe/opaque/set_option/notation/macro/syntax/instance/attribute/variable/local/scoped  (found: {})
+
+== B. import closure (text) ==
+full closure (every import edge):      GaussianModel.Foundations files = 78, OAI...BSD files = 61
+public closure (public edges past hop1): GaussianModel.Foundations files = 78, OAI...BSD files = 40
+PASS  every in-scope module of the full closure exists as a file (missing: [])
+PASS  every `import` token in the closure was parsed as an import line (anomalies: [])
+LIMIT 3 closure module(s) lie outside the two permitted directories and were NOT read: ['OAI.NumberTheory.BirchSwinnertonDyer.Bus', 'OAI.NumberTheory.BirchSwinnertonDyer.CATBasic', 'OAI.NumberTheory.BirchSwinnertonDyer.Ray']
+  unread OAI.NumberTheory.BirchSwinnertonDyer.Bus is imported by: BSD:CAT.Saturation [public import]
+    one import chain: Frozen -> BSD:Flat.Dim.GeomImpl -> BSD:Flat.Dim.Plane.Plane -> BSD:CAT.Saturation -> OAI.NumberTheory.BirchSwinnertonDyer.Bus
+    in public closure: True
+  unread OAI.NumberTheory.BirchSwinnertonDyer.CATBasic is imported by: BSD:CAT.Crossing [public import]; BSD:CAT.Midpoint [public import]; BSD:CAT.ULCAT [public import]
+    one import chain: Frozen -> BSD:Flat.Dim.GeomImpl -> BSD:Flat.ClassTF.Geometry -> BSD:Flat.Lift.Midpoint -> BSD:Flat.Modular -> BSD:Flat.Class -> BSD:Flat.TF.Convex -> BSD:Flat.CrossingImpl.CrossingImpl -> BSD:CAT.Crossing -> OAI.NumberTheory.BirchSwinnertonDyer.CATBasic
+    in public closure: True
+  unread OAI.NumberTheory.BirchSwinnertonDyer.Ray is imported by: BSD:CAT.Rigidity.Sector [public import]
+    one import chain: Frozen -> BSD:Flat.Dim.GeomImpl -> BSD:Flat.TensorExtension -> BSD:CAT.CrossingIneq.Rigidity -> BSD:CAT.RigidityCore -> BSD:CAT.Rigidity.Sector -> OAI.NumberTheory.BirchSwinnertonDyer.Ray
+    in public closure: False
+  `module` files: GaussianModel 0 of 78 ; OAI...BSD 61 of 61
+PASS  declaring module of Seed.Claim / Seed.CrossingBuilt (PlanarCrossing.Defs) is in the PUBLIC closure of Frozen.lean
+PASS  declaring module of Seed.claim (PlanarCrossing.Main) is in the PUBLIC closure of Frozen.lean
+PASS  declaring module of HasFlat / TF.Modular / Ten.Supplies (Flat.LiftDefs) is in the PUBLIC closure of Frozen.lean
+PASS  declaring module of TF / TF.dist (Flat.TF) is in the PUBLIC closure of Frozen.lean
+PASS  declaring module of Ten / Box / Ten.wire (Flat.TensorDefs) is in the PUBLIC closure of Frozen.lean
+PASS  declaring module of Dim.allowed_iff (Flat.Dim.Accessor) is in the PUBLIC closure of Frozen.lean
+PASS  declaring module of Dim.Allowed / euclid (Flat.Dim.Approx) is in the PUBLIC closure of Frozen.lean
+  closure(GLN PlanarCrossing.Main): 78 readable files, unread modules reached: []
+  closure(BSD Flat.LiftDefs (declares HasFlat, TF.Modular, Ten.Supplies)): 5 readable files, unread modules reached: []
+  closure(BSD Flat.Lift.Complete): 25 readable files, unread modules reached: []
+  closure(BSD Flat.Dim.Approx (declares Allowed, euclid, Plane)): 8 readable files, unread modules reached: []
+  closure(BSD Flat.Dim.Plane.Plane (declares Plane.E, emb, dist_emb)): 13 readable files, unread modules reached: ['OAI.NumberTheory.BirchSwinnertonDyer.Bus', 'OAI.NumberTheory.BirchSwinnertonDyer.CATBasic']
+  closure(BSD Flat.Dim.GeomImpl): 61 readable files, unread modules reached: ['OAI.NumberTheory.BirchSwinnertonDyer.Bus', 'OAI.NumberTheory.BirchSwinnertonDyer.CATBasic', 'OAI.NumberTheory.BirchSwinnertonDyer.Ray']
+  closure(BSD Flat.Dim.Close (excluded by CLAIM.md)): 260 readable files, unread modules reached: ['OAI.NumberTheory.BirchSwinnertonDyer.Barycenter', 'OAI.NumberTheory.BirchSwinnertonDyer.Bus', 'OAI.NumberTheory.BirchSwinnertonDyer.CATBasic', 'OAI.NumberTheory.BirchSwinnertonDyer.Ray']
+  closure(BSD Flat.Dim.DimFinal (excluded by CLAIM.md)): 262 readable files, unread modules reached: ['OAI.NumberTheory.BirchSwinnertonDyer.Barycenter', 'OAI.NumberTheory.BirchSwinnertonDyer.Bus', 'OAI.NumberTheory.BirchSwinnertonDyer.CATBasic', 'OAI.NumberTheory.BirchSwinnertonDyer.Ray']
+PASS  closure of GaussianModel.Foundations.PlanarCrossing.Main is entirely inside the permitted directory (every file behind Seed.Claim / Seed.claim was read)
+PASS  closure of BSD.Flat.LiftDefs is entirely inside the permitted directory (HasFlat, TF, TF.Modular, Ten.Supplies are elaborated in a fully-read environment)
+PASS  closure of BSD.Flat.Lift.Complete is entirely inside the permitted directory
+  unread modules already present when Plane.dist_emb / Plane.symm_dist were elaborated: ['OAI.NumberTheory.BirchSwinnertonDyer.Bus', 'OAI.NumberTheory.BirchSwinnertonDyer.CATBasic'] ; not yet: ['OAI.NumberTheory.BirchSwinnertonDyer.Ray']
+PASS  every unread module is in the closure of BSD.Flat.Dim.GeomImpl (so all of them were present when GeomImpl.all_flats : ... HasFlat (EuclideanSpace ℝ (Fin n)) ℚ was elaborated and proved through Plane.emb.symm / Plane.symm_dist)
+  closure(Frozen) minus closure(GeomImpl): 78 modules, all read as text: True
+PASS  everything Frozen.lean imports beyond closure(GeomImpl) is a file that was read (so any instance Frozen sees and GeomImpl does not is covered by the instance scan below)
+  read closure files by top namespace: [('GaussianModel.Foundations.PlanarCrossing', 78), ('OAI...BSD.CAT', 11), ('OAI...BSD.Flat', 49), ('OAI...BSD.H', 1)]
+PASS  every GaussianModel closure file is under GaussianModel.Foundations.PlanarCrossing
+PASS  every unread module is in the closure of BSD.Flat.Dim.DimFinal (import acyclicity => no unread module can import DimFinal / final_hasFlat)
+PASS  every unread module is in the closure of BSD.Flat.Dim.Close (import acyclicity => no unread module can import Dim.Close)
+external (not followed) import roots in full closure: ['Mathlib']
+PASS  all not-followed imports are Lean core / Mathlib-ecosystem roots (no third project module)
+PASS  the two upstream projects do not import each other inside the closure
+watch Dim.Close        exists_upstream=True in_full_closure=False in_public_closure=False
+watch Dim.DimFinal     exists_upstream=True in_full_closure=False in_public_closure=False
+watch Dim.BridgeFinal  exists_upstream=True in_full_closure=False in_public_closure=False
+watch Flat.Euclidean   exists_upstream=True in_full_closure=False in_public_closure=False
+PASS  BSD.Flat.Dim.Close is NOT in the full import closure
+PASS  BSD.Flat.Dim.DimFinal is NOT in the full import closure
+PASS  BSD.Flat.Euclidean is NOT in the full import closure
+closure files importing Dim.Close: []
+closure files importing Dim.DimFinal: []
+
+== C. declaration sites of the names the Statement unfolds to ==
+Seed.Claim                 1 site(s): GLN:PlanarCrossing.Defs:39
+PASS  closure has exactly 1 declaration site(s) for Seed.Claim
+Seed.CrossingBuilt         1 site(s): GLN:PlanarCrossing.Defs:34
+PASS  closure has exactly 1 declaration site(s) for Seed.CrossingBuilt
+Seed.IsThin                1 site(s): GLN:PlanarCrossing.Defs:28
+PASS  closure has exactly 1 declaration site(s) for Seed.IsThin
+Seed.IsSquare              1 site(s): GLN:PlanarCrossing.Defs:22
+PASS  closure has exactly 1 declaration site(s) for Seed.IsSquare
+Seed.crossing              1 site(s): GLN:PlanarCrossing.Defs:20
+PASS  closure has exactly 1 declaration site(s) for Seed.crossing
+Seed.ofInt                 1 site(s): GLN:PlanarCrossing.Defs:7
+PASS  closure has exactly 1 declaration site(s) for Seed.ofInt
+Seed.nearSpan              1 site(s): GLN:PlanarCrossing.Defs:14
+PASS  closure has exactly 1 declaration site(s) for Seed.nearSpan
+Seed.Near                  1 site(s): GLN:PlanarCrossing.Defs:11
+PASS  closure has exactly 1 declaration site(s) for Seed.Near
+Seed.claim                 1 site(s): GLN:PlanarCrossing.Main:17
+PASS  closure has exactly 1 declaration site(s) for Seed.claim
+Flat.HasFlat               1 site(s): BSD:Flat.LiftDefs:76
+PASS  closure has exactly 1 declaration site(s) for Flat.HasFlat
+Flat.TF                    1 site(s): BSD:Flat.TF:87
+PASS  closure has exactly 1 declaration site(s) for Flat.TF
+Flat.TF.Modular            1 site(s): BSD:Flat.LiftDefs:60
+PASS  closure has exactly 1 declaration site(s) for Flat.TF.Modular
+Flat.Ten.Supplies          1 site(s): BSD:Flat.LiftDefs:55
+PASS  closure has exactly 1 declaration site(s) for Flat.Ten.Supplies
+Flat.Ten                   1 site(s): BSD:Flat.TensorDefs:46
+PASS  closure has exactly 1 declaration site(s) for Flat.Ten
+Flat.Box                   1 site(s): BSD:Flat.TensorDefs:38
+PASS  closure has exactly 1 declaration site(s) for Flat.Box
+Flat.LogVal                1 site(s): BSD:Flat.TF:23
+PASS  closure has exactly 1 declaration site(s) for Flat.LogVal
+Dim.Allowed                1 site(s): BSD:Flat.Dim.Approx:236
+PASS  closure has exactly 1 declaration site(s) for Dim.Allowed
+Dim.allowed_iff            1 site(s): BSD:Flat.Dim.Accessor:10
+PASS  closure has exactly 1 declaration site(s) for Dim.allowed_iff
+Dim.Step                   1 site(s): BSD:Flat.Dim.Approx:260
+PASS  closure has exactly 1 declaration site(s) for Dim.Step
+Dim.euclid                 1 site(s): BSD:Flat.Dim.Approx:35
+PASS  closure has exactly 1 declaration site(s) for Dim.euclid
+H.Format                   1 site(s): BSD:H.HFormat:32
+mention of final_hasFlat   0 site(s):
+PASS  closure has exactly 0 declaration site(s) for mention of final_hasFlat
+
+-- verbatim upstream definition text (whitespace-squeezed), with file hashes --
+  sha256 f7ca87c4938e8acf90b78250693eb150cadd136c5328b57d9d1ba34e7bbaff54  <external>/constantterm-gln/GaussianModel/Foundations/PlanarCrossing/Defs.lean
+  sha256 b2a7bc44539e28605887e289e79eda4f83c0d860da6b9aea2887eb1cc1d21661  <external>/constantterm-gln/GaussianModel/Foundations/PlanarCrossing/Main.lean
+  sha256 6c232426307413d3458c4a7fd689a62e8c73611efc43ed81485bfd175ff27cb2  <external>/openai-math/lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/LiftDefs.lean
+  sha256 14888b8b03014cfbb66f5165f6cece46e0503b6752f96c9c4b361fd57c633e76  <external>/openai-math/lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/TF.lean
+  sha256 47b2244fc785f7759f3fa04b64fcc69749766799b882ad8eaf234c18d7cafe80  <external>/openai-math/lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/TensorDefs.lean
+  sha256 d470e1a575481c6e92d74639d38c4dbda78a83101f1f7a0f0c7656cc895b7f34  <external>/openai-math/lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/Gate.lean
+  sha256 dc41b37366eb9e0ff79cee33f8fa578d5137213055300b5b78f0315f9f2351da  <external>/openai-math/lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/H/HFormat.lean
+  sha256 df3d1980020b16a276dbe4c7cc93537b15aef31be039c62bfb325893a9004ffd  <external>/openai-math/lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/Modular.lean
+  sha256 59c175e5a81ac2492fb314f74483c4ecb3cd11b8b9cdedbedb258d23dbe803ef  <external>/openai-math/lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/Lift/Complete.lean
+  sha256 28928023d1884c5c1a38e77d2d0533e7bec63340b8b2e9e20843ef7d7fd058cb  <external>/openai-math/lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/Dim/Approx.lean
+  sha256 1e92bd490e148e3c0bb1975b92e940e0e68a09dd907e12eb47bcc7c21d5fd5b0  <external>/openai-math/lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/Dim/Accessor.lean
+  sha256 b3e9665a738bf82cdbd46bdc8edc8352b79e35a0e3e6c40392753d8a27d310b0  <external>/openai-math/lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/Dim/Plane/Plane.lean
+  sha256 f83f78cdb0862d0424a4fbd92d1fc15ff8f1be93b3901119dcbd6fa8b851be5a  <external>/openai-math/lean/OAI/NumberTheory/BirchSwinnertonDyer/BSD/Flat/Dim/GeomImpl.lean
+PASS  GLN Defs contains verbatim: def ofInt (K : Type*) [IntCast K] (Z : ι → ℤ) : ι → K := fun i => Z i
+PASS  GLN Defs contains verbatim: def Near (ε : ℝ) (𝓕 : Finset (ι → ℤ)) (v : ι → ℝ) : Prop := ∃ u ∈ Submodule.span ℝ (ofInt ℝ '' (𝓕 : Set (ι → ℤ
+PASS  GLN Defs contains verbatim: def nearSpan (K : Type*) [Field K] (ε : ℝ) (𝓕 : Finset (ι → ℤ)) : Submodule K (ι → K) := Submodule.span K (ofI
+PASS  GLN Defs contains verbatim: def crossing (N : ℕ) (x : Fin 4 → Fin N) : ℤ := if x 0 = x 2 ∧ x 1 = x 3 then 1 else 0
+PASS  GLN Defs contains verbatim: def IsSquare {N : ℕ} (ab bc cd da ac bd : ℕ) (F : (Fin 4 → Fin N) → ℤ) : Prop := ∃ (A : Fin N → Fin da → Fin a
+PASS  GLN Defs contains verbatim: def IsThin (δ : ℝ) (k : ℕ) (F : (Fin 4 → Fin (2 ^ k)) → ℤ) : Prop := ∃ (θ : ℝ) (ab bc cd da ac bd : ℕ), 0 ≤ θ
+PASS  GLN Defs contains verbatim: def CrossingBuilt : Prop := ∀ δ : ℝ, 0 < δ → ∀ C : ℝ, ∀ᶠ k : ℕ in Filter.atTop, ∃ 𝓕 : Finset ((Fin 4 → Fin (2
+PASS  GLN Defs contains verbatim: def Claim : Prop := ¬ CrossingBuilt
+PASS  GLN Main contains verbatim: theorem claim : Claim :=
+PASS  BSD LiftDefs contains verbatim: def HasFlat (P K : Type) [Dist P] [Field K] : Prop := ∃ F : TF P K, F.Modular ∧ F.dist = dist
+PASS  BSD LiftDefs contains verbatim: structure TF.Modular (F : TF P K) : Prop where triv : F.Triv mono {x t : Ten P K} : x.Supplies t → F t ≤ F x
+PASS  BSD LiftDefs contains verbatim: def Ten.Supplies (x t : Ten P K) : Prop := (t.NZ → x.NZ) ∧ ∀ c : ℝ, 1 < c → ∀ e : ℝ, 0 < e → ∀ᶠ N : ℕ in atTop
+PASS  BSD LiftDefs contains verbatim: def Approx (x t : Ten P K) (D r : ℝ) : Prop := ∀ s : K, Combo (Term x t.toBox) D r (s • t.val)
+PASS  BSD LiftDefs contains verbatim: def Term (x : Ten P K) (b : Box P) (u : b.I → K) : Prop := ∃ (k : Ker x.toBox b K) (s : K), k.Digital ∧ u = s
+PASS  BSD LiftDefs contains verbatim: def Combo {I : Type} (S : (I → K) → Prop) (D r : ℝ) (u : I → K) : Prop := ∃ (J : Type) (_ : Fintype J) (f : J
+PASS  BSD LiftDefs contains verbatim: def Torus {I : Type} (r : ℝ) (u : I → K) : Prop := ∃ v, Whole (u - v) ∧ Small r v
+PASS  BSD LiftDefs contains verbatim: def Small {I : Type} (r : ℝ) (u : I → K) : Prop := ∀ i (σ : K →+* ℂ), ‖σ (u i)‖ ≤ r
+PASS  BSD LiftDefs contains verbatim: def Whole {I : Type} (u : I → K) : Prop := ∀ i, IsIntegral ℤ (u i)
+PASS  BSD TF contains verbatim: def real (F : TF P K) (t : Ten P K) : ℝ := (F t).unbotD 0
+PASS  BSD TF contains verbatim: def dist (F : TF P K) (p q : P) : ℝ := F.real (Ten.wire K p q Bool) / Real.log 2
+PASS  BSD TF contains verbatim: def Triv (F : TF P K) : Prop := F.logVal = LogVal.trivial K
+PASS  BSD TF contains verbatim: structure TF (P K : Type) [Field K] where toFun : Ten P K → WithBot ℝ logVal : LogVal K ne_bot_iff (t) : toFun
+PASS  BSD TensorDefs contains verbatim: ((Box.leg p I).prod (Box.leg q I)).tensor fun x => if x.1 = x.2 then 1 else 0
+PASS  BSD Gate contains verbatim: def digital (K : Type) [Field K] : Gate K where has x := x = 0 ∨ x = 1 ∨ x = -1
+PASS  BSD Dim.Approx contains verbatim: abbrev Plane (k : ℕ) := Fin k → ℝ
+PASS  BSD Dim.Approx contains verbatim: def euclid (x y : Plane k) : ℝ := Real.sqrt (∑ i, (x i - y i)^2)
+PASS  BSD Dim.Approx contains verbatim: public def Allowed {P : Type} (d : P → P → ℝ) : Prop := ∃ F : TF P ℚ, F.Modular ∧ F.dist = d
+PASS  BSD Dim.Approx contains verbatim: structure Step (k : ℕ) : Prop where pos : 1 ≤ k yes : Allowed (@euclid k) no : ¬ Allowed (@euclid (k+1))
+PASS  BSD Dim.Accessor contains verbatim: public theorem allowed_iff {P : Type} (d : P → P → ℝ) : Allowed d ↔ ∃ F : TF P ℚ, F.Modular ∧ F.dist = d := by
+PASS  BSD Dim.Plane contains verbatim: abbrev E (k : ℕ) := EuclideanSpace ℝ (Fin k)
+PASS  BSD Dim.Plane contains verbatim: def emb : Plane k ≃ₗ[ℝ] E k := (WithLp.linearEquiv 2 ℝ (Plane k)).symm
+PASS  BSD Dim.Plane contains verbatim: @[simp] theorem dist_emb (x y : Plane k) : dist (emb x) (emb y) = euclid x y := by
+PASS  BSD Dim.Plane contains verbatim: @[simp] theorem symm_dist (x y : E k) : euclid (emb.symm x) (emb.symm y) = dist x y := by
+PASS  BSD Dim.GeomImpl contains verbatim: theorem all_flats (seed : ∃ F : TF Bool ℚ, F.Modular ∧ F.dist true false = 1) (h : ∀ k, ¬ Step k) (n : ℕ) : Ha
+PASS  BSD Dim.GeomImpl contains verbatim: have g : Allowed (@euclid n) := by
+PASS  BSD Dim.GeomImpl contains verbatim: apply (allowed_iff _).mp simpa using pull g Plane.emb.symm
+  Frozen Hyp with Fits inlined and D k := crossing (2 ^ k):
+    ¬ ∀ δ : ℝ, 0 < δ → ∀ C : ℝ, ∀ᶠ k : ℕ in Filter.atTop, ∃ 𝓕 : Finset ((Fin 4 → Fin (2 ^ k)) → ℤ), (𝓕.card : ℝ) ≤ 2 ^ (δ * k) ∧ (∀ F ∈ 𝓕, IsThin δ k F) ∧ ofInt ℚ (crossing (2 ^ k)) ∈ nearSpan ℚ (2 ^ (-(C * k))) 𝓕
+  upstream ¬ CrossingBuilt body:
+    ¬ ∀ δ : ℝ, 0 < δ → ∀ C : ℝ, ∀ᶠ k : ℕ in Filter.atTop, ∃ 𝓕 : Finset ((Fin 4 → Fin (2 ^ k)) → ℤ), (𝓕.card : ℝ) ≤ 2 ^ (δ * k) ∧ (∀ F ∈ 𝓕, IsThin δ k F) ∧ ofInt ℚ (crossing (2 ^ k)) ∈ nearSpan ℚ (2 ^ (-(C * k))) 𝓕
+PASS  Frozen `Hyp` (with `Fits` inlined, D k := crossing (2 ^ k), S renamed 𝓕) is token-for-token the upstream `¬ CrossingBuilt`
+PASS  Frozen.lean carries `example : Hyp good = Seed.Claim := rfl`
+PASS  Frozen.lean carries `example : Statement = (Hyp good → Consumer) := rfl`
+
+-- closure lines mentioning HasFlat (comments stripped) --
+  BSD:Flat.Dim.GeomImpl:125: (h : ∀ k, ¬ Step k) (n : ℕ) : HasFlat (EuclideanSpace ℝ (Fin n)) ℚ := by
+  BSD:Flat.Modular:49: lemma HasFlat.pull [Dist P] [Dist Q] (h : HasFlat P K) (f : Q → P)
+  BSD:Flat.Modular:50: (hd : ∀ x y, dist (f x) (f y) = dist x y) : HasFlat Q K := by
+  BSD:Flat.LiftDefs:76: def HasFlat (P K : Type) [Dist P] [Field K] : Prop :=
+HasFlat lines in closure: 4
+PASS  the only closure lines mentioning HasFlat are its definition, HasFlat.pull (2 lines) and the conditional GeomImpl.all_flats -- no unconditional proof of the consequent in the read closure
+-- closure declaration heads mentioning Allowed / Step / euclid as a conclusion or hypothesis --
+  BSD:Flat.Dim.GeomImpl:29: theorem realize (h : Allowed d) : ∃ (X : Type) (_ : MetricSpace X) (_ : CompleteSpace X) (_ : CAT.CAT0 X), Allowed (dist : X → X → ℝ) ∧ ∃ f : P → X, ∀ p q, dist (f p) (f q) = d p q
+  BSD:Flat.Dim.GeomImpl:37: theorem pull (h : Allowed d) (f : Q → P) : Allowed (fun a b => d (f a) (f b))
+  BSD:Flat.Dim.GeomImpl:42: theorem scale (h : Allowed d) {r : ℝ} (hr : 0 ≤ r) : Allowed (fun a b => r * d a b)
+  BSD:Flat.Dim.GeomImpl:53: theorem closed (P : Type) : IsClosed {d : P → P → ℝ | Allowed d}
+  BSD:Flat.Dim.GeomImpl:87: theorem of_cube {k : ℕ} {d : (Fin (k+1) → Bool) → (Fin (k+1) → Bool) → ℝ} (hd : Allowed d) {r : ℝ} (hr : 0 < r) (he : ∀ x y, d x y ^ 2 = ∑ i, if x i = y i then 0 else r) : Allowed (@euclid (k+1))
+  BSD:Flat.Dim.GeomImpl:107: theorem no_cube {k : ℕ} (h : Step k) {d : (Fin (k+1) → Bool) → (Fin (k+1) → Bool) → ℝ} (hd : Allowed d) {r : ℝ} (hr : 0 < r) (he : ∀ x y, d x y ^ 2 = ∑ i, if x i = y i then 0 else r) : False
+  BSD:Flat.Dim.GeomImpl:114: theorem base {F : TF Bool ℚ} (h : F.Modular) (he : F.dist true false = 1) : Allowed (@euclid 1)
+  BSD:Flat.Dim.GeomImpl:124: theorem all_flats (seed : ∃ F : TF Bool ℚ, F.Modular ∧ F.dist true false = 1) (h : ∀ k, ¬ Step k) (n : ℕ) : HasFlat (EuclideanSpace ℝ (Fin n)) ℚ
+  BSD:Flat.Dim.Approx:236: public def Allowed {P : Type} (d : P → P → ℝ) : Prop
+  BSD:Flat.Dim.Approx:260: structure Step (k : ℕ) : Prop
+  BSD:Flat.Dim.Accessor:10: public theorem allowed_iff {P : Type} (d : P → P → ℝ) : Allowed d ↔ ∃ F : TF P ℚ, F.Modular ∧ F.dist = d
+declaration heads mentioning Allowed/Step: 11
+
+== D. marker scan of the full closure (comments stripped) ==
+marker totals gln: {}
+marker totals oai: {}
+PASS  closure source text has no `sorry` (count 0)
+PASS  closure source text has no `admit` (count 0)
+PASS  closure source text has no `axiom` (count 0)
+PASS  closure source text has no `native_decide` (count 0)
+PASS  closure source text has no `implemented_by` (count 0)
+PASS  closure source text has no `extern` (count 0)
+PASS  closure source text has no `unsafe` (count 0)
+PASS  closure source text has no `opaque` (count 0)
+PASS  closure source text has no `ofReduceBool` (count 0)
+set_option census gln: [('maxHeartbeats 1000000', 3)]
+set_option census oai: []
+PASS  no upstream `set_option` of the debug.* / skipKernelTC / trust* / autoImplicit family in the closure (found: [])
+compiler-trusting tactic / meta-command census: {}
+PASS  closure source text uses no bv_decide, no `decide +native`, no run_cmd / initialize (nothing that adds Lean.ofReduceBool or mutates the environment outside declarations)
+
+-- instance declarations whose head mentions a notation-bearing class --
+instance commands in closure: gln=3 oai=52 ; with a watched class in the head: 36
+  [oai] BSD:Flat.Class:25: instance : CoeFun (ClassTF K) (fun _ => {P : Type} → TF P K → Prop) :=
+  [oai] BSD:Flat.TF:32: instance : CoeFun (LogVal K) (fun _ => K → WithBot ℝ) := ⟨LogVal.toFun⟩
+  [oai] BSD:Flat.TF:98: instance : CoeFun (TF P K) (fun _ => Ten P K → WithBot ℝ) := ⟨TF.toFun⟩
+  [oai] BSD:Flat.TensorDefs:90: instance : Mul (Box P) := ⟨prod⟩
+  [oai] BSD:Flat.TensorDefs:98: instance : Pow (Box P) ℕ := ⟨fun b n => pi (fun _ : Fin n => b)⟩
+  [oai] BSD:Flat.TensorDefs:138: instance [Mul K] : SMul K (Ten P K) :=
+  [oai] BSD:Flat.TensorDefs:149: instance [Zero K] : Zero (Ten P K) := ⟨scalar 0⟩
+  [oai] BSD:Flat.TensorDefs:151: instance [One K] : One (Ten P K) := ⟨scalar 1⟩
+  [oai] BSD:Flat.TensorDefs:164: instance [Mul K] : Mul (Ten P K) := ⟨prod⟩
+  [oai] BSD:Flat.TensorDefs:175: instance [CommMonoid K] : Pow (Ten P K) ℕ := ⟨fun t n => pi (fun _ : Fin n => t)⟩
+  [oai] BSD:Flat.TensorDefs:224: instance [CommSemiring K] : LE (Ten P K) := ⟨Ten.Res⟩
+  [oai] BSD:H.HFormat:99: instance [Finite I] (p : P) : Finite (F.Class p) := by unfold Class; infer_instance
+  [oai] BSD:H.HFormat:104: instance [h : Nonempty I] (p : P) : Nonempty (F.Class p) := h.map (F.coord p)
+  [oai] BSD:Flat.CrossingImpl.Route:170: instance (r : ℝ) : Nonempty (Letters r) := ⟨⟨0,Nat.ceil_pos.mpr (by positivity)⟩⟩
+  [oai] BSD:Flat.Collision.Bags:53: instance statesFinite (e : ℕ) : Fintype (States e) :=
+  [oai] BSD:Flat.Collision.Bags:56: instance (e : ℕ) : Nonempty (States e) := ⟨⟨0, by simp⟩⟩
+  [oai] BSD:Flat.TF.Compact:150: instance [Finite P] : CompactSpace {F : TF P K // F.Normalized} :=
+  [oai] BSD:Flat.Gate:60: instance : Membership K (Gate K) := ⟨Gate.has⟩
+  [oai] BSD:Flat.Gate:81: instance : Top (Gate K) :=
+  [oai] BSD:Flat.Kernel:48: instance : SMul K (Ker b c K) := ⟨fun x k => ⟨fun i j => x * k.val i j,
+  [oai] BSD:Flat.Kernel:86: instance : Zero (Ker b c K) := ⟨const _ _ 0⟩
+  [oai] BSD:Flat.Kernel:268: instance : Preorder (Ten P K) where
+  [oai] BSD:Flat.Iso:27: instance {b c : Box P} : CoeFun (Box.Iso b c) (fun _ => b.I → c.I) := ⟨fun e => e.toEquiv⟩
+  [oai] BSD:Flat.Iso:137: instance : CoeFun (Iso t u) (fun _ => t.I → u.I) := ⟨fun e => e.toEquiv⟩
+  [oai] BSD:Flat.Blocks:38: instance : CoeFun (Emb b c) (fun _ => b.I → c.I) := ⟨Emb.toFun⟩
+  [oai] BSD:Flat.Blocks:218: instance : Add (Ten P K) :=
+  [oai] BSD:Flat.DualityImpl.Catalyst:33: instance : One (Stock P K) := ⟨cl 1⟩
+  [oai] BSD:Flat.DualityImpl.Catalyst:34: instance : Zero (Stock P K) := ⟨cl 0⟩
+  [oai] BSD:Flat.DualityImpl.Catalyst:46: instance : Mul (Stock P K) := ⟨Quotient.map₂ (· * ·) fun _ _ h _ _ k =>
+  [oai] BSD:Flat.DualityImpl.Catalyst:71: instance : Add (Stock P K) := ⟨Quotient.map₂ (· + ·) fun _ _ h _ _ k =>
+  [oai] BSD:CAT.ULCAT:89: instance : MetricSpace (Zoom r X) where
+  [oai] BSD:CAT.UL:52: instance : PseudoMetricSpace (Pre l o) where
+  [oai] BSD:CAT.UL:71: instance : MetricSpace (UL l o) :=
+  [oai] BSD:CAT.UL:79: instance : Zero (UL l o) := ⟨mk l o o⟩
+  [oai] (local/scoped) BSD:Flat.Dim.BV:203: scoped instance {n : ℕ} : Fintype (BitVec n) := Fintype.ofEquiv _ (bitVecEquiv n).symm
+  [gln] GLN:PlanarCrossing.Machines:139: instance (P : CountedTileSet) (h w : ℕ) : Fintype (P.Placed h w) := inferInstanceAs (Fintype (_ × _))
+non-scoped arithmetic/order/metric instances, by principal (first) type argument:
+  ok   [oai] BSD:Flat.TensorDefs:90: Mul on (Box P)  (principal head `Box` is an upstream-declared type: True)
+  ok   [oai] BSD:Flat.TensorDefs:98: Pow on (Box P)  (principal head `Box` is an upstream-declared type: True)
+  ok   [oai] BSD:Flat.TensorDefs:149: Zero on (Ten P K)  (principal head `Ten` is an upstream-declared type: True)
+  ok   [oai] BSD:Flat.TensorDefs:151: One on (Ten P K)  (principal head `Ten` is an upstream-declared type: True)
+  ok   [oai] BSD:Flat.TensorDefs:164: Mul on (Ten P K)  (principal head `Ten` is an upstream-declared type: True)
+  ok   [oai] BSD:Flat.TensorDefs:175: Pow on (Ten P K)  (principal head `Ten` is an upstream-declared type: True)
+  ok   [oai] BSD:Flat.TensorDefs:224: LE on (Ten P K)  (principal head `Ten` is an upstream-declared type: True)
+  ok   [oai] BSD:Flat.Kernel:86: Zero on (Ker b c K)  (principal head `Ker` is an upstream-declared type: True)
+  ok   [oai] BSD:Flat.Kernel:268: Preorder on (Ten P K)  (principal head `Ten` is an upstream-declared type: True)
+  ok   [oai] BSD:Flat.Blocks:218: Add on (Ten P K)  (principal head `Ten` is an upstream-declared type: True)
+  ok   [oai] BSD:Flat.DualityImpl.Catalyst:33: One on (Stock P K)  (principal head `Stock` is an upstream-declared type: True)
+  ok   [oai] BSD:Flat.DualityImpl.Catalyst:34: Zero on (Stock P K)  (principal head `Stock` is an upstream-declared type: True)
+  ok   [oai] BSD:Flat.DualityImpl.Catalyst:46: Mul on (Stock P K)  (principal head `Stock` is an upstream-declared type: True)
+  ok   [oai] BSD:Flat.DualityImpl.Catalyst:71: Add on (Stock P K)  (principal head `Stock` is an upstream-declared type: True)
+  ok   [oai] BSD:CAT.ULCAT:89: MetricSpace on (Zoom r X)  (principal head `Zoom` is an upstream-declared type: True)
+  ok   [oai] BSD:CAT.UL:52: PseudoMetricSpace on (Pre l o)  (principal head `Pre` is an upstream-declared type: True)
+  ok   [oai] BSD:CAT.UL:71: MetricSpace on (UL l o)  (principal head `UL` is an upstream-declared type: True)
+  ok   [oai] BSD:CAT.UL:79: Zero on (UL l o)  (principal head `UL` is an upstream-declared type: True)
+PASS  no global upstream instance of an arithmetic/order/metric class whose principal type is ℝ, ℚ, ℕ, ℤ, Fin _, a function type, EuclideanSpace, PiLp, WithLp or a bare type variable (nothing in the read files can re-interpret `dist`, `^`, `≤`, casts in the Statement)
+PASS  every other arithmetic/order/metric instance in the read files is on a type declared upstream (Box, Ten, Ker, Stock, Zoom, Pre, UL, ...), never on a Mathlib carrier
+
+-- every instance command in the read closure, class-agnostic --
+classes declared in the read closure: 2
+  class Ctx          GLN:PlanarCrossing.Circuit.PropertyCircuits:89: class Ctx (Ω : Type)
+  class MixClosed    BSD:CAT.Convex:92: attribute [class] MixClosed
+PASS  no class declared in the read closure has an `extends` clause (so none of them carries a parent projection instance into a Mathlib class such as Dist, MetricSpace, Field, LE)  found: []
+  ok       [oai] BSD:Flat.Class:25: CoeFun (ClassTF K) (fun _ => {P : Type} → TF P K → Prop)   <Mathlib/core class; args: upstream=ClassTF, compound=fun _ => {P : Type} → TF P K>
+  ok       [oai] BSD:Flat.TF:32: CoeFun (LogVal K) (fun _ => K → WithBot ℝ)   <Mathlib/core class; args: upstream=LogVal, compound=fun _ => K → WithBot ℝ>
+  ok       [oai] BSD:Flat.TF:66: TopologicalSpace (LogVal K)   <Mathlib/core class; args: upstream=LogVal>
+  ok       [oai] BSD:Flat.TF:72: T2Space (LogVal K)   <Mathlib/core class; args: upstream=LogVal>
+  ok       [oai] BSD:Flat.TF:98: CoeFun (TF P K) (fun _ => Ten P K → WithBot ℝ)   <Mathlib/core class; args: upstream=TF, compound=fun _ => Ten P K → WithBot ℝ>
+  ok       [oai] BSD:Flat.TF:137: TopologicalSpace (TF P K)   <Mathlib/core class; args: upstream=TF>
+  ok       [oai] BSD:Flat.TF:143: T2Space (TF P K)   <Mathlib/core class; args: upstream=TF>
+  ok       [oai] BSD:Flat.TensorDefs:90: Mul (Box P)   <Mathlib/core class; args: upstream=Box>
+  ok       [oai] BSD:Flat.TensorDefs:98: Pow (Box P) ℕ   <Mathlib/core class; args: upstream=Box, carrier=ℕ>
+  ok       [oai] BSD:Flat.TensorDefs:138: SMul K (Ten P K)   <Mathlib/core class; args: var=K, upstream=Ten>
+  ok       [oai] BSD:Flat.TensorDefs:149: Zero (Ten P K)   <Mathlib/core class; args: upstream=Ten>
+  ok       [oai] BSD:Flat.TensorDefs:151: One (Ten P K)   <Mathlib/core class; args: upstream=Ten>
+  ok       [oai] BSD:Flat.TensorDefs:164: Mul (Ten P K)   <Mathlib/core class; args: upstream=Ten>
+  ok       [oai] BSD:Flat.TensorDefs:175: Pow (Ten P K) ℕ   <Mathlib/core class; args: upstream=Ten, carrier=ℕ>
+  ok       [oai] BSD:Flat.TensorDefs:224: LE (Ten P K)   <Mathlib/core class; args: upstream=Ten>
+  ok       [oai] BSD:H.HFormat:99: Finite (F.Class p)   <Mathlib/core class; args: upstream=F.Class>
+  ok       [oai] BSD:H.HFormat:104: Nonempty (F.Class p)   <Mathlib/core class; args: upstream=F.Class>
+  ok       [oai] BSD:H.HFormat:207: Subsingleton (Format P I)   <Mathlib/core class; args: upstream=Format>
+  ok       [oai] BSD:Flat.CrossingImpl.Route:170: Nonempty (Letters r)   <Mathlib/core class; args: upstream=Letters>
+  ok       [oai] BSD:Flat.Collision.Bags:53: Fintype (States e)   <Mathlib/core class; args: upstream=States>
+  ok       [oai] BSD:Flat.Collision.Bags:56: Nonempty (States e)   <Mathlib/core class; args: upstream=States>
+  ok       [oai] BSD:Flat.TF.Compact:150: CompactSpace {F : TF P K // F.Normalized}   <Mathlib/core class; args: upstream={_ : TF // _}>
+  ok       [oai] BSD:Flat.Gate:60: Membership K (Gate K)   <Mathlib/core class; args: var=K, upstream=Gate>
+  ok       [oai] BSD:Flat.Gate:81: Top (Gate K)   <Mathlib/core class; args: upstream=Gate>
+  ok       [oai] BSD:Flat.Kernel:48: SMul K (Ker b c K)   <Mathlib/core class; args: var=K, upstream=Ker>
+  ok       [oai] BSD:Flat.Kernel:86: Zero (Ker b c K)   <Mathlib/core class; args: upstream=Ker>
+  ok       [oai] BSD:Flat.Kernel:268: Preorder (Ten P K)   <Mathlib/core class; args: upstream=Ten>
+  ok       [oai] BSD:Flat.Iso:27: CoeFun (Box.Iso b c) (fun _ => b.I → c.I)   <Mathlib/core class; args: upstream=Box.Iso, compound=fun _ => b.I → c.I>
+  ok       [oai] BSD:Flat.Iso:137: CoeFun (Iso t u) (fun _ => t.I → u.I)   <Mathlib/core class; args: upstream=Iso, compound=fun _ => t.I → u.I>
+  ok       [oai] BSD:Flat.Blocks:38: CoeFun (Emb b c) (fun _ => b.I → c.I)   <Mathlib/core class; args: upstream=Emb, compound=fun _ => b.I → c.I>
+  ok       [oai] BSD:Flat.Blocks:218: Add (Ten P K)   <Mathlib/core class; args: upstream=Ten>
+  scoped   [oai] BSD:Flat.Cost:98: ContinuousAdd (WithBot ℝ)   <Mathlib/core class; args: carrier=WithBot>
+  ok       [oai] BSD:Flat.DualityImpl.Catalyst:33: One (Stock P K)   <Mathlib/core class; args: upstream=Stock>
+  ok       [oai] BSD:Flat.DualityImpl.Catalyst:34: Zero (Stock P K)   <Mathlib/core class; args: upstream=Stock>
+  ok       [oai] BSD:Flat.DualityImpl.Catalyst:46: Mul (Stock P K)   <Mathlib/core class; args: upstream=Stock>
+  ok       [oai] BSD:Flat.DualityImpl.Catalyst:60: CommMonoidWithZero (Stock P K)   <Mathlib/core class; args: upstream=Stock>
+  ok       [oai] BSD:Flat.DualityImpl.Catalyst:71: Add (Stock P K)   <Mathlib/core class; args: upstream=Stock>
+  ok       [oai] BSD:Flat.DualityImpl.Catalyst:101: CommSemiring (Stock P K)   <Mathlib/core class; args: upstream=Stock>
+  ok       [oai] BSD:CAT.ULCAT:35: CAT0 (UL l o)   <class NOT declared in the read files; args: upstream=UL>
+  ok       [oai] BSD:CAT.ULCAT:89: MetricSpace (Zoom r X)   <Mathlib/core class; args: upstream=Zoom>
+  ok       [oai] BSD:CAT.ULCAT:116: Busemann (Zoom r X)   <class NOT declared in the read files; args: upstream=Zoom>
+  ok       [oai] BSD:CAT.ULCAT:128: CAT0 (Zoom r X)   <class NOT declared in the read files; args: upstream=Zoom>
+  ok       [oai] BSD:CAT.ULCAT:136: CompleteSpace (Zoom r X)   <Mathlib/core class; args: upstream=Zoom>
+  ok       [oai] BSD:CAT.UL:52: PseudoMetricSpace (Pre l o)   <Mathlib/core class; args: upstream=Pre>
+  ok       [oai] BSD:CAT.UL:71: MetricSpace (UL l o)   <Mathlib/core class; args: upstream=UL>
+  ok       [oai] BSD:CAT.UL:79: Zero (UL l o)   <Mathlib/core class; args: upstream=UL>
+  ok       [oai] BSD:CAT.UL:237: CompleteSpace (UL l o)   <Mathlib/core class; args: upstream=UL>
+  REVIEW   [oai] BSD:CAT.Hilbert:26: CAT0 E   <class NOT declared in the read files; args: var=E>
+  ok-own   [oai] BSD:CAT.Convex:104: MixClosed (univ : Set X)   <class declared in the read files; args: term=univ : Set X>
+  REVIEW   [oai] BSD:CAT.Convex:149: Busemann s   <class NOT declared in the read files; args: var=s>
+  REVIEW   [oai] BSD:CAT.Convex:167: CAT0 s   <class NOT declared in the read files; args: var=s>
+  scoped   [oai] BSD:Flat.Dim.BV:203: Fintype (BitVec n)   <Mathlib/core class; args: carrier=BitVec>
+  ok-own   [gln] GLN:PlanarCrossing.Circuit.PropertyCircuits:101: Ctx (Ω × ℕ)   <class declared in the read files; args: compound=Ω × ℕ>
+  ok       [gln] GLN:PlanarCrossing.Circuit.PropertyCircuits:113: Ctx (With Ω)   <class declared in the read files; args: upstream=With>
+  ok       [gln] GLN:PlanarCrossing.Machines:139: Fintype (P.Placed h w)   <Mathlib/core class; args: upstream=P.Placed>
+instance commands: 55 ; verdicts: {'REVIEW': 3, 'ok': 48, 'ok-own': 2, 'scoped': 2} ; unparsed heads: 0
+  legend: ok = some explicit argument is headed by an upstream-declared type, so the instance cannot
+          apply to a Mathlib carrier; ok-own = instance of a class declared in the read files (no
+          `extends`); scoped = local/scoped, and the Statement precedes every `open` of Frozen.lean;
+          FLAG = Mathlib/core class on Mathlib-only arguments; REVIEW = class declared in an unread
+          module, on arguments that are not upstream-headed.
+PASS  all 55 instance commands of the read closure were parsed (class and every explicit argument)
+PASS  no global upstream instance of a Mathlib/core class (ANY class) has only Mathlib-typed arguments (ℝ, ℚ, ℕ, ℤ, Fin _, function/product types, EuclideanSpace/PiLp/WithLp, bare type variables): every such instance has an argument headed by an upstream-declared type
+classes used in instance heads but declared neither in the read files nor in the Mathlib/core list: ['Busemann', 'CAT0']  (6 instance commands)
+  ok     BSD:CAT.ULCAT:35: `instance [∀ i, CAT0 (X i)] : CAT0 (UL l o)`
+         fields supplied: ['exists_strong'] ; metric-data fields among them: [] ; `with`-inheritance: False
+  ok     BSD:CAT.ULCAT:116: `instance [Busemann X] : Busemann (Zoom r X)`
+         fields supplied: ['exists_mix', 'dist_mix_mix_le'] ; metric-data fields among them: [] ; `with`-inheritance: False
+  ok     BSD:CAT.ULCAT:128: `instance [CAT0 X] : CAT0 (Zoom r X)`
+         fields supplied: ['exists_strong'] ; metric-data fields among them: [] ; `with`-inheritance: False
+  REVIEW BSD:CAT.Hilbert:26: `instance (priority := low) : CAT0 E`  [priority low]
+         fields supplied: ['exists_strong'] ; metric-data fields among them: [] ; `with`-inheritance: False
+  REVIEW BSD:CAT.Convex:149: `instance [h : MixClosed s] : Busemann s`
+         fields supplied: ['exists_mix', 'dist_mix_mix_le'] ; metric-data fields among them: [] ; `with`-inheritance: False
+  REVIEW BSD:CAT.Convex:167: `instance [CAT0 X] {s : Set X} [MixClosed s] : CAT0 s`
+         fields supplied: ['exists_strong'] ; metric-data fields among them: [] ; `with`-inheritance: False
+PASS  every instance of a class declared in an unread module (6 instance commands) supplies only the fields exists_strong / exists_mix / dist_mix_mix_le and inherits from no constructed structure: none of them constructs a `dist`, a norm or an inner product  (fields seen: ['dist_mix_mix_le', 'exists_mix', 'exists_strong'])
+PASS  the REVIEW instances are exactly: Busemann ↥s and CAT0 ↥s (BSD.CAT.Convex), CAT0 E (BSD.CAT.Hilbert)
+  Mathlib metric instances declared in the read closure: [('BSD:CAT.UL', 'MetricSpace', '(UL l o)'), ('BSD:CAT.UL', 'PseudoMetricSpace', '(Pre l o)'), ('BSD:CAT.ULCAT', 'MetricSpace', '(Zoom r X)')]
+PASS  the only metric structures constructed in the read closure are MetricSpace (UL l o), PseudoMetricSpace (Pre l o), MetricSpace (Zoom r X): each on an upstream type, each by a Mathlib class
+LIMIT the classes Busemann, CAT0 are used by 6 instance commands in the read closure but are declared in modules that could not be read (OAI.NumberTheory.BirchSwinnertonDyer.Bus, OAI.NumberTheory.BirchSwinnertonDyer.CATBasic, OAI.NumberTheory.BirchSwinnertonDyer.Ray); whether they bundle a metric as a parent structure is therefore not read from their declarations.  Text evidence against it (checked above): every one of those instance commands supplies only the fields dist_mix_mix_le / exists_mix / exists_strong, and the metrics of the carriers Zoom and UL are constructed by separate MetricSpace instances.
+-- other instance-producing or resolution-altering commands in the read closure --
+  attribute [instance]                             3
+      BSD:Flat.TensorDefs:43: attribute [instance] Box.finite
+      BSD:Flat.Dim.BV:35: attribute [instance] Expansion.finite
+      GLN:PlanarCrossing.PlaneGraphs:71: attribute [instance] Box.fintype
+  @[instance] def                                  0
+  deriving instance                                0
+  default_instance                                 0
+  unif_hint                                        0
+  attribute [reducible/irreducible/semireducible]  1
+      GLN:PlanarCrossing.RibbonCutting.Main:36: attribute [local irreducible] Framed.port Framed.len Framed.elt Framed.part Framed.half Framed.Shows Framed.idx
+  class abbrev                                     0
+PASS  the read closure contains no `@[instance]` definition, no `deriving instance`, no `default_instance`, no `unif_hint` and no `class abbrev`
+      accepted: Box.finite : (s : Box ..) → Finite s.I   [BSD:Flat.TensorDefs:43]
+      accepted: Expansion.finite : (s : Expansion ..) → Fintype s.Choice   [BSD:Flat.Dim.BV:35]
+      accepted: Box.fintype : (s : Box ..) → Fintype s.Tile   [GLN:PlanarCrossing.PlaneGraphs:71]
+PASS  every `attribute [instance]` command in the read closure promotes an instance-implicit field `[f : Finite/Fintype T]` of an upstream structure, i.e. an instance on a projection `s.T` of that structure (it cannot apply to ℝ, ℚ, ℕ, ℤ, Fin _, function types or EuclideanSpace)
+PASS  every reducibility attribute command in the read closure is `local` (1 found; it ends with its own section/file and cannot change how Frozen.lean unfolds anything)
+  occurrences of the keyword `instance` in the read closure: 58 accounted for, 0 other
+PASS  every occurrence of the keyword `instance` in the read closure lies in an instance command or an `attribute [instance]` command listed above (no instance declaration escaped the census)
+  `deriving` clauses on upstream-declared types: 1 ; handlers: ['DecidableEq']
+PASS  every `deriving` clause in the read closure derives a structural class for the type being declared (an upstream type), nothing arithmetic or metric
+PASS  metric-instance carrier `Zoom` is declared as a structure / plain def in BSD:CAT.ULCAT (not an abbrev, not marked reducible)
+PASS  metric-instance carrier `Pre` is declared as a structure / plain def in BSD:CAT.UL (not an abbrev, not marked reducible)
+PASS  metric-instance carrier `UL` is declared as a structure / plain def in BSD:CAT.UL (not an abbrev, not marked reducible)
+non-scoped Dist/Metric/Norm/Field instances on a bare type variable: 0
+PASS  no global upstream Dist/Metric/Norm/Field instance on a bare type variable
+
+-- notation / macro / syntax commands in the closure --
+notation-like commands in closure: gln=8 oai=0
+  [gln] GLN:PlanarCrossing.Circuit.Part01:151: syntax "easy_hyp" : tactic
+  [gln] GLN:PlanarCrossing.Circuit.Part01:152: macro_rules | `(tactic| easy_hyp) => `(tactic| first
+  [gln] GLN:PlanarCrossing.Circuit.Part01:160: syntax "easy_fixed" : tactic
+  [gln] GLN:PlanarCrossing.Circuit.Part01:161: macro_rules | `(tactic| easy_fixed) => `(tactic| first
+  [gln] GLN:PlanarCrossing.Circuit.Part01:166: macro "easy_short" : tactic => `(tactic| first
+  [gln] GLN:PlanarCrossing.Circuit.Part01:171: macro "easy_step" : tactic => `(tactic| first
+  [gln] GLN:PlanarCrossing.Circuit.Part01:183: syntax "easy" (" [" term,* "]")? : tactic
+  [gln] GLN:PlanarCrossing.Circuit.Part01:184: macro_rules
+PASS  no global upstream notation whose token is exactly one of the Statement/hypothesis tokens (found: [])
+PASS  no upstream closure file mentions a `Frozen` namespace (no name shadowing possible): []
+PASS  no upstream closure declaration named EuclideanSpace / Real / Rat / Fin: []
+
+== summary ==
+checks failed: 0
+coverage limits: 2
+  LIMIT: 3 closure module(s) lie outside the two permitted directories and were NOT read: ['OAI.NumberTheory.BirchSwinnertonDyer.Bus', 'OAI.NumberTheory.BirchSwinnertonDyer.CATBasic', 'OAI.NumberTheory.BirchSwinnertonDyer.Ray']
+  LIMIT: the classes Busemann, CAT0 are used by 6 instance commands in the read closure but are declared in modules that could not be read (OAI.NumberTheory.BirchSwinnertonDyer.Bus, OAI.NumberTheory.BirchSwinnertonDyer.CATBasic, OAI.NumberTheory.BirchSwinnertonDyer.Ray); whether they bundle a metric as a parent structure is therefore not read from their declarations.  Text evidence against it (checked above): every one of those instance commands supplies only the fields dist_mix_mix_le / exists_mix / exists_strong, and the metrics of the carriers Zoom and UL are constructed by separate MetricSpace instances.
+python optimize flag (sys.flags.optimize) = 1 ; dont_write_bytecode = 1
+RESULT: PASS (all checks) WITH 2 COVERAGE LIMIT(S) -- see LIMIT lines

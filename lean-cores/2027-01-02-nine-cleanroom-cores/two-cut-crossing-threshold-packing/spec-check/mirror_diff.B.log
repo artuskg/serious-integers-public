@@ -1,0 +1,85 @@
+PASS  Crosses: identical text
+PASS  CAT.CrossingIneq: identical text
+PASS  H.Format: identical text
+PASS  Format.On: identical text
+PASS  Format.mix: identical text
+PASS  Format.Local: identical text
+PASS  Format.leg: identical text
+PASS  Format.tiny: identical text
+PASS  Format.prod: identical text
+PASS  Format.pi: identical text
+PASS  Format.legs: identical text
+PASS  Format.Sep: identical text
+PASS  Box: identical text
+PASS  Ten: identical text
+PASS  Box.of: identical text
+PASS  Box.tensor: identical text
+PASS  Box.On: identical text
+PASS  Box.unit: identical text
+PASS  Box.prod: equal after 1 listed substitution(s)
+        ⟨_,b.fmt.prod c.fmt⟩  ->  @Box.mk P _ (@finiteProd _ _ b.finite c.finite) (b.fmt.prod c.fmt)
+PASS  Box.pi: equal after 1 listed substitution(s)
+        ⟨_,Format.pi fun l => (b l).fmt⟩  ->  @Box.mk P _ (@Pi.finite L (fun l => (b l).I) _ (fun l => (b l).finite)) (Format.pi fun l => (b l).fmt)
+PASS  Box.leg: identical text
+PASS  Box.legs: identical text
+PASS  Ten.NZ: identical text
+PASS  Ten.scalar: identical text
+PASS  Ten.prod: identical text
+PASS  Ten.pi: identical text
+PASS  Ker: identical text
+PASS  Ker.act: identical text
+PASS  Ten.diag: identical text
+PASS  Ten.wire: identical text
+PASS  Gate: identical text
+PASS  Gate.digital: equal after 1 listed substitution(s)
+        def digital  ->  def Gate.digital
+PASS  Ker.In: equal after 2 listed substitution(s)
+        def In (k  ->  def Ker.In {b c : Box P} [CommGroupWithZero K] (k
+        k.val i j ∈ S  ->  S.has (k.val i j)
+PASS  LogVal: identical text
+PASS  LogVal.trivial: identical text
+PASS  TF: equal after 3 listed substitution(s)
+        = logVal x  ->  = logVal.toFun x
+        toFun (t * u)  ->  toFun (t.prod u)
+        logVal (k.val i j)  ->  logVal.toFun (k.val i j)
+PASS  TF.real: equal after 1 listed substitution(s)
+        (F t).unbotD 0  ->  (F.toFun t).unbotD 0
+PASS  TF.width: identical text
+PASS  TF.dist: identical text
+PASS  TF.Triv: identical text
+PASS  Ker.Digital: identical text
+PASS  Lift.Small: identical text
+PASS  Lift.Whole: identical text
+PASS  Lift.Torus: identical text
+PASS  Lift.Combo: identical text
+PASS  Lift.Term: identical text
+PASS  Lift.Approx: identical text
+PASS  Ten.Supplies: equal after 1 listed substitution(s)
+        Lift.Approx (x^n) (t^n)  ->  Lift.Approx (x.power n) (t.power n)
+PASS  TF.Modular: equal after 1 listed substitution(s)
+        F t ≤ F x  ->  F.toFun t ≤ F.toFun x
+PASS  HasFlat: identical text
+PASS  Route.side: identical text
+PASS  Route.Plate: identical text
+PASS  Route.identity: identical text
+PASS  Route.half: identical text
+== supplier signatures ==
+        refs  : theorem eventually_crosses {t u p q : ℝ} (ht : 0 < t) (hu : 0 < u) (hp : 0 < p) (hq : 0 < q) (h : 2 * (t^2 + u^2) < p^2 + q^2) : ∀ᶠ n : ℕ in atTop, Crosses (Fin ⌈Real.exp (n*t)⌉₊) (Fin ⌈Real.exp (n*u)⌉₊) ⌊Real.exp (n*p)⌋₊ ⌊Real.exp (n*q)⌋₊ := by exact Collision.eventually_crosses_core ht hu hp hq h
+        Frozen: def QuadraticSupply : Prop := ∀ {t u p q : ℝ}, 0 < t → 0 < u → 0 < p → 0 < q → 2 * (t^2 + u^2) < p^2 + q^2 → ∀ᶠ n : ℕ in atTop, AtScale t u p q n
+PASS  upstream eventually_crosses: positivity, 2*(t^2+u^2) < p^2+q^2, eventual rounded Crosses
+PASS  Frozen.QuadraticSupply: the same hypotheses and conclusion through AtScale
+PASS  Frozen.AtScale unfolds to exactly the rounded Crosses expression of eventually_crosses
+        refs  : theorem final_hasFlat (n : ℕ) : HasFlat (EuclideanSpace ℝ (Fin n)) ℚ := by exact dim_induction dim_saving n
+PASS  upstream final_hasFlat n : HasFlat (EuclideanSpace ℝ (Fin n)) ℚ
+PASS  Frozen.Plane := EuclideanSpace ℝ (Fin 2)  (final_hasFlat 2)
+PASS  Frozen.SupPlane := ℝ × ℝ and Frozen.TaxicabPlane := WithLp 1 (ℝ × ℝ)
+== flux / dual shape used by DualInput ==
+PASS  upstream dual: last premise  ∀ p>0, ∀ q>0, 2(t^2+u^2) < p^2+q^2 → i ≤ p*a ∨ j ≤ q*b
+PASS  upstream flux: K, i, j as mirrored, dual applied with a = dist a b, b = dist c d
+PASS  Frozen DualInput: the same K, i, j and premise at the packaged points
+== hygiene ==
+PASS  Frozen.lean contains no `sorry`, `admit` or `axiom` token
+PASS  noted: refs register Box.finite as an instance, Frozen passes it explicitly (Box.prod, Box.pi)
+identical: 46   equal after listed substitutions: 8 (Box.prod, Box.pi, Gate.digital, Ker.In, TF, TF.real, Ten.Supplies, TF.Modular)
+-- 65 checks, 0 failed --
+ALL CHECKS PASSED
